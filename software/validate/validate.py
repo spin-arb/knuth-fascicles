@@ -29,7 +29,13 @@ locator       a unit, item or page locator is not of the schema's form, or an er
 unit-ref      a concept's defined_in/occurs_in or an erratum's unit names a section of an
               inventoried work (one with a units/<work>/ directory) that has no record
 concept-ref   a relation target, unit defines/uses, merged_into or errata concepts entry names a
-              concept with no record (targets written scheme:value, e.g. person:..., are external)
+              concept with no record, or is written scheme:value with a scheme other than
+              person: and oeis:A000000 (the only external targets the schema defines)
+person        a person registry row (inventory/vocabularies/people/people.tsv) is malformed (id
+              form, Wikidata QID form, unknown QID without standing unknown, a QID used twice), or
+              a relation misuses a person (attributed-to/named-after must target person:, and only
+              they may)
+person-ref    a person: relation target has no row in the person registry
 inverse       a unit's defines/uses and the concepts' defined_in/occurs_in disagree: a concept
               whose defined_in names the unit belongs in its defines, one whose occurs_in (only)
               names it in its uses, and every entry naming a concept record must be so backed
@@ -107,6 +113,11 @@ RE_ITEM = re.compile(rf"^{WORK}:{SECTION}:{ITEM}$")
 RE_PAGE = re.compile(rf"^{WORK}:{PAGE}$")
 RE_CONCEPT = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 RE_EXTERNAL = re.compile(r"^[a-z][a-z0-9-]*:\S+$")
+RE_PERSON = re.compile(r"^person:[a-z0-9]+(?:-[a-z0-9]+)*$")
+RE_OEIS = re.compile(r"^oeis:A[0-9]{6}$")
+RE_QID = re.compile(r"^Q[1-9][0-9]*$")
+PEOPLE_COLUMNS = ["id", "label", "wikidata", "standing", "evidence"]
+PERSON_RELATIONS = {"attributed-to", "named-after"}
 RE_PRINTED_REF = re.compile(r"^(?:%s) \S.*$" % "|".join(re.escape(k) for k in PRINTED_REF_KINDS))
 RE_DATE = re.compile(r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
 
@@ -217,6 +228,7 @@ class Inventory:
         self.concept_records: list[tuple[Path, dict]] = []
         self.errata_rows: list[tuple[Path, int, dict]] = []
         self.inventoried_works: set[str] = set()
+        self.people: dict[str, Path] = {}
 
     # ---- loading and per-record rules -------------------------------------------------------
     def run(self) -> list[tuple[str, str, str]]:
@@ -231,6 +243,9 @@ class Inventory:
             self.concept(path)
         for path in sorted((self.inv / "errata").glob("*/*.tsv")):
             self.errata(path)
+        people = self.inv / "vocabularies" / "people" / "people.tsv"
+        if people.exists():
+            self.people_registry(people)
         self.references()
         return self.rep.problems
 
@@ -326,6 +341,11 @@ class Inventory:
                 continue
             if r["rel"] not in RELATIONS:
                 rep.add(path, "vocabulary", f"{where} rel '{r['rel']}' not in the relation vocabulary")
+            is_person = isinstance(r["to"], str) and r["to"].startswith("person:")
+            if r["rel"] in PERSON_RELATIONS and not is_person:
+                rep.add(path, "person", f"{where} {r['rel']} must target a person: id, not '{r['to']}'")
+            elif is_person and r["rel"] not in PERSON_RELATIONS:
+                rep.add(path, "person", f"{where} {r['rel']} may not target a person ('{r['to']}')")
             check_standing(path, r["standing"], where, rep)
         for i, f in enumerate(d["facets"]):
             where = f"facets[{i}]"
@@ -388,6 +408,40 @@ class Inventory:
             check_locator(path, row["item"], f"{where} item", rep, ("item", "page"))
             self.errata_rows.append((path, n, row))
 
+    def people_registry(self, path: Path) -> None:
+        """inventory/vocabularies/people/people.tsv: one row per person: id (README, People)."""
+        rep = self.rep
+        header, rows = load_tsv(path, rep)
+        if header is None:
+            return
+        missing = [c for c in PEOPLE_COLUMNS if c not in header]
+        if missing:
+            rep.add(path, "required", f"missing column(s) {', '.join(missing)}")
+            return
+        qids: dict[str, str] = {}
+        for n, row in rows:
+            where = f"line {n}"
+            if not RE_PERSON.match(row["id"]):
+                rep.add(path, "person", f"{where} id '{row['id']}' is not person:<kebab-case>")
+            elif row["id"] in self.people:
+                rep.add(path, "duplicate-id", f"{where} '{row['id']}' repeated")
+            else:
+                self.people[row["id"]] = path
+            for col in ("label", "evidence"):
+                if not row[col].strip():
+                    rep.add(path, "required", f"{where} {col} is empty")
+            check_standing(path, row["standing"], where, rep)
+            q = row["wikidata"]
+            if q == "unknown":
+                if row["standing"] != "unknown":
+                    rep.add(path, "person", f"{where} wikidata unknown needs standing unknown")
+            elif not RE_QID.match(q):
+                rep.add(path, "person", f"{where} wikidata '{q}' is not a QID or unknown")
+            elif q in qids:
+                rep.add(path, "person", f"{where} {q} also names {qids[q]}: one person, one id")
+            else:
+                qids[q] = row["id"]
+
     # ---- cross-record rules -----------------------------------------------------------------
     def unit_ref(self, path: Path, loc: str, where: str) -> None:
         kind = locator_kind(loc) if isinstance(loc, str) else None
@@ -400,7 +454,16 @@ class Inventory:
     def concept_ref(self, path: Path, target, where: str) -> None:
         if not isinstance(target, str) or target in ("", "none", "unknown"):
             return
+        if target in self.concepts:
+            return
+        if target.startswith("person:"):
+            if target not in self.people:
+                self.rep.add(path, "person-ref", f"{where} '{target}' has no row in vocabularies/people/people.tsv")
+            return
+        if RE_OEIS.match(target):
+            return
         if RE_EXTERNAL.match(target):
+            self.rep.add(path, "concept-ref", f"{where} '{target}' is not a concept, person:<id> or oeis:A000000")
             return
         if target not in self.concepts:
             self.rep.add(path, "concept-ref", f"{where} '{target}' has no concept record")

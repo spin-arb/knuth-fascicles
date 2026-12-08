@@ -51,6 +51,8 @@ alias; a merged concept leaves its record with `merged_into`.
 | page | `<work>:p<page>[:l<line>]` (roman numerals as printed) | `v4f7:p23:l-11` (11th line from the bottom) |
 | concept | kebab-case noun phrase | `dancing-links`, `exact-cover-problem`, `algorithm-7-2-2-1x` |
 | erratum | `<errata-source>:<n>` (ordinal in file order) plus its printed key | `err4f7.textxt:57` = `4f7.23 line -11 (26.01.31)` |
+| person | `person:<kebab-case name>`, a row in `vocabularies/people/people.tsv` (see People) | `person:robert-e-tarjan`, `person:pingala` |
+| OEIS sequence | `oeis:A<6 digits>`, as a `counts` target when no sequence concept is recorded | `oeis:A000170` |
 
 Knuth's own names are primary keys wherever he gives them: "Algorithm 7.2.2.1X" is
 `algorithm-7-2-2-1x` with label "Algorithm X (exact cover via dancing links)". A fascicle section
@@ -183,6 +185,7 @@ occurs_in = ["v4b:7.2.2.1", "v4f7:7.2.2.3"]
 relations = [
   { rel = "implements", to = "reversible-deletion", standing = "observed", evidence = "v4b:7.2.2.1" },
   { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "v4b:7.2.2.1" },
+  { rel = "attributed-to", to = "person:h-hitotumatu", standing = "observed", evidence = "pf5c:7.2.2.1 p.59" },
 ]
 facets = [
   { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "classification judgement" },
@@ -253,9 +256,9 @@ the `ontology-design` programme when a real distinction is being lost.
 | `reduces-to` | problem → problem | an encoding of A as B is given (SAT encodings in 7.2.2.2) |
 | `proves` | theorem → statement concept | the theorem establishes the statement |
 | `analyses` | unit/theorem → algorithm | running time, memory or behaviour analysis |
-| `counts` | concept → sequence (OEIS) | the sequence enumerates instances of the concept |
+| `counts` | concept → sequence concept or `oeis:` id | the sequence enumerates instances of the concept |
 | `exemplifies` | puzzle/example → concept | an instance used to teach the concept |
-| `attributed-to` / `named-after` | concept → person | history and naming, from Knuth's historical notes |
+| `attributed-to` / `named-after` | concept → `person:` id | history and naming, from Knuth's historical notes; only these two relations take a person |
 | `incorporated-into` | unit → unit | fascicle section to hardcover section |
 | `corrects` | erratum → unit item | the erratum changes that item (see errata) |
 
@@ -295,6 +298,39 @@ kept. A correction to another code or match is an ordinary edit with the replace
 pinned authority. Re-adding a withdrawn placement needs a new reading that answers the recorded
 objection and cites the withdrawal. First applied by `research/crosswalk/contested-placements/`
 (8 December 2026).
+
+### People: `vocabularies/people/people.tsv`
+
+People are not concepts: they have no locators, content or facets, only an identity that the
+historical notes credit. A relation names one as `person:<id>`, and every such id has exactly one
+row in the person registry:
+
+```
+id	label	wikidata	standing	evidence
+person:robert-e-tarjan	Robert Tarjan	Q92638	observed	Wikidata Q92638 read 2026-12-08: computer scientist b.1948
+```
+
+- `id`: `person:` plus a kebab-case ASCII form of the name as the citing source prints it, with
+  initials where the source gives only initials (`person:j-l-doob`, `person:alan-turing`). Ids are
+  stable like every other id: an existing id is never respelled to match a later convention.
+  Before minting one, look for the person in the registry (by name and QID); a new person whose
+  form collides with an existing id gets a distinguishing word read from the sources (an existing
+  example is `person:vaclav-havel-mathematician`).
+- `label`: the name as conventionally written, with diacritics: Wikidata's English label or alias
+  when an item is matched, otherwise the name as the citing source prints it.
+- `wikidata` and `standing`: the person's Wikidata item and the standing of that identification.
+  `observed` when the item's label, description and birth/death years, read from Wikidata, agree
+  with the field and date the citing record gives; `provisional` when one item fits but its
+  statements do not settle it; `unknown` (with `wikidata = unknown`) when no item is found or two
+  remain, naming the candidates in `evidence`. A QID identifies one row only, so a duplicate
+  person shows up as a repeated QID.
+- `evidence`: what was read, when, and where the lookup is recorded.
+
+The registry exports as `foaf:Person` (or `schema:Person`) resources with `owl:sameAs` to the
+Wikidata entity for observed rows. The validator's `person` and `person-ref` rules enforce the
+form, that every `person:` target has a row, and that only `attributed-to` and `named-after` take
+one. Introduced by `research/ontology/person-identifiers/` (8 December 2026) for the 66 person ids
+already in concept records; no record changed.
 
 ## Errata records: `errata/<errata-source>/<page-range>.tsv`
 
@@ -363,7 +399,8 @@ inventory/
   units/<work>/        one TOML per section (and work-level records <work>/_work.toml)
   concepts/            one TOML per concept
   errata/<source>/     TSV rows per page range of one errata source
-  vocabularies/        pinned extracts and notes for MSC2020, ACM CCS 2012, OEIS, ...
+  vocabularies/        pinned extracts and notes for MSC2020, ACM CCS 2012, OEIS, ...;
+                       people/people.tsv, the person registry
 sources/
   registry.tsv         pinned primary sources
   knuth/errata/        Knuth's errata TeX files, unmodified

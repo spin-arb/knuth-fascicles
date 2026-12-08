@@ -1,0 +1,79 @@
+target	concept	rel	standing	evidence
+person:r-connelly	ace-now	attributed-to	observed	pf5a:mpr p.39 (sources/registry.tsv:fasc5a.ps.gz): answer 82: variant of Connelly's 'Say Red'
+person:aloysius-lilius	algorithm-1-3-2e	attributed-to	observed	v1f1:1.3.2´ p.49 (sources/registry.tsv:fasc1.ps.gz)
+person:christopher-clavius	algorithm-1-3-2e	attributed-to	observed	v1f1:1.3.2´ p.49 (sources/registry.tsv:fasc1.ps.gz)
+person:narayana-pandita	algorithm-7-2-1-7n	attributed-to	observed	pf4b:7.2.1.7 p.26: exercise 16 is credited to Narayana Pandita, 1356 (sources/registry.tsv:fasc4b.ps.gz)
+person:wei-hwa-huang	algorithm-7-2-2-1m	attributed-to	observed	pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): independent 2007 generalisation of Algorithm X that preceded the current form
+person:i-rivin	algorithm-7-2-2-1n	attributed-to	observed	pf5c:7.2.2.1 answer 40, p.128 (sources/registry.tsv:fasc5c.ps.gz): printed as 'I. Rivin, R. Zabih, and J. Lamping' for the n queens case
+person:donald-e-knuth	algorithm-7-2-2-1x	attributed-to	observed	pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): general exact cover version in Knuth's 2000 tribute to Hoare
+person:m-nishino	algorithm-7-2-2-1z	attributed-to	observed	pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): M. Nishino, N. Yasuda, S. Minato, M. Nagata, AAAI 31 (2017), 868-874
+person:leonhard-euler	algorithm-7-2-2-4f	attributed-to	observed	pf8a:7.2.2.4 p.9 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Path flipping'; programs.html entry HAM-EULER (sources/registry.tsv:programs.html)
+person:pang-c-chen	algorithm-7-2-2-9c	attributed-to	observed	pf9c:7.2.2.9 p.6 (sources/registry.tsv:fasc9c.ps.gz)
+person:donald-e-knuth	algorithm-7-2-2e	attributed-to	observed	pf5b:7.2.2 p.26: Hall and Knuth (1965), Knuth Math. Comp. 29 (1975) 121-136 (sources/registry.tsv:fasc5b.ps.gz)
+person:robert-j-walker	algorithm-7-2-2w	attributed-to	observed	pf5b:7.2.2 p.5 (sources/registry.tsv:fasc5b.ps.gz)
+person:robert-e-tarjan	algorithm-7-4-1-2t	attributed-to	observed	pf12a:7.4.1.2 p.6 (sources/registry.tsv:fasc12a.ps.gz); p.16 historical notes
+person:robert-e-tarjan	algorithm-7-4-1-2w	attributed-to	observed	pf12a:7.4.1.2 p.13 (sources/registry.tsv:fasc12a.ps.gz): Tarjan, IPL 3 (1974), 13-15
+person:john-hopcroft	algorithm-7-5-1h	attributed-to	observed	pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz); exercise 6 (p.8) calls it Hopcroft and Karp's Algorithm H
+person:richard-m-karp	algorithm-7-5-1h	attributed-to	observed	pf14a:7.5.1 p.2 (sources/registry.tsv:fasc14a.ps.gz)
+person:vaclav-havel-mathematician	algorithm-7h	attributed-to	observed	pf0a:7 p.29 cites V. Havel, Casopis pro Pestovani Matematiky 80 (1955) (sources/registry.tsv:fasc0a.ps.gz)
+person:claude-berge	augmenting-path	attributed-to	observed	pf14a:7.5.1 p.1 (sources/registry.tsv:fasc14a.ps.gz): Berge, PNAS 43 (1957)
+person:john-hopcroft	biconnected-component	attributed-to	observed	pf12a:7.4.1.2 p.15 (sources/registry.tsv:fasc12a.ps.gz): 'the Hopcroft-Tarjan [algorithm] for bicomponents'
+person:robert-e-tarjan	biconnected-component	attributed-to	observed	pf12a:7.4.1.2 p.15 (sources/registry.tsv:fasc12a.ps.gz)
+person:alan-turing	bombe	attributed-to	provisional	pf9b p.6 margin index hints: Bombe; involution; Turing; Welchman
+person:roger-joseph-boscovich	boscovich-partition-algorithm	attributed-to	observed	pf4b:7.2.1.7 p.21: Giornale de' Letterati 1747-1748 (sources/registry.tsv:fasc4b.ps.gz)
+person:f-p-cantelli	cantelli-inequality	attributed-to	observed	pf5a:mpr p.34 (sources/registry.tsv:fasc5a.ps.gz): answer 48
+person:i-j-bienayme	chebyshevs-inequality	attributed-to	observed	pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Bienaymé and Chebyshev
+person:p-l-chebyshev	chebyshevs-inequality	attributed-to	observed	pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Bienaymé and Chebyshev
+person:emil-post	clone-of-operations	attributed-to	observed	pf7a p.95 (sources/registry.tsv:fasc7a.ps.gz)
+person:s-m-ross	conditional-expectation-inequality	attributed-to	observed	pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): Ross 1994
+person:h-hitotumatu	dancing-links	attributed-to	observed	pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): Hitotumatu and Noshita, IPL 8 (1979)
+person:k-noshita	dancing-links	attributed-to	observed	pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz)
+person:nils-nilsson	depth-first-search	attributed-to	observed	pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the term introduced by Nilsson (1969), popularised in his 1971 book
+person:charles-pierre-tremaux	depth-first-search	attributed-to	observed	pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the connected undirected case devised by Trémaux in the 19th century (via Lucas 1882); first proved valid by König (1936)
+person:john-hopcroft	depth-first-search	attributed-to	observed	pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): its usefulness for graph algorithms discovered by Hopcroft and Tarjan
+person:robert-e-tarjan	depth-first-search	attributed-to	observed	pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): its usefulness for graph algorithms discovered by Hopcroft and Tarjan
+person:j-l-doob	doob-martingale	attributed-to	observed	pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Doob 1940, 1953
+person:c-m-fortuin	fkg-inequality	attributed-to	observed	pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)
+person:p-w-kasteleyn	fkg-inequality	attributed-to	observed	pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)
+person:j-ginibre	fkg-inequality	attributed-to	observed	pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)
+person:oystein-ore	galois-connection	attributed-to	observed	pf7a p.93: the name 'Galois connection', Trans. Amer. Math. Soc. 55 (1944) (sources/registry.tsv:fasc7a.ps.gz)
+person:carl-friedrich-hindenburg	hindenburg-combinatorial-school	attributed-to	observed	pf4b:7.2.1.7 p.21: founder of the school (sources/registry.tsv:fasc4b.ps.gz)
+person:w-hoeffding	hoeffding-azuma-inequality	attributed-to	observed	pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Hoeffding 1963
+person:k-azuma	hoeffding-azuma-inequality	attributed-to	observed	pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Azuma 1967
+person:pingala	indian-prosody-ranking	attributed-to	observed	pf4b:7.2.1.7 p.1: Chandahsastra (sources/registry.tsv:fasc4b.ps.gz)
+person:kedara	indian-prosody-ranking	attributed-to	observed	pf4b:7.2.1.7 p.2: Vrttaratnakara (sources/registry.tsv:fasc4b.ps.gz)
+person:j-l-w-v-jensen	jensens-inequality	attributed-to	observed	pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Acta Mathematica 30 (1906)
+person:a-n-kolmogorov	kolmogorovs-inequality	attributed-to	observed	pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Kolmogorov 1928
+oeis:A014552	langford-pairs	counts	observed	OEIS A014552 counts solutions up to reversal; pf5b counts both a solution and its dual (n=4: 2 = 2 x a(4)) (research/inventory/concepts-backtracking/authorities.tsv)
+person:edsger-w-dijkstra	lemma-7-4-1-2s	attributed-to	observed	pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): Lemma S based largely on Dijkstra (1976), Chapter 25
+person:ramon-llull	llull-combinatorial-art	attributed-to	observed	pf4b:7.2.1.7 p.8: c. 1232-1316 (sources/registry.tsv:fasc4b.ps.gz)
+person:anatoly-maltsev	maltsev-operation	attributed-to	observed	pf7a p.103 (sources/registry.tsv:fasc7a.ps.gz)
+person:a-a-markov	markovs-inequality	attributed-to	observed	pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Markov 1907
+person:j-l-doob	martingale	attributed-to	observed	pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Stochastic Processes (1953)
+person:c-mcdiarmid	method-of-bounded-differences	attributed-to	observed	pf5a:mpr p.10 (sources/registry.tsv:fasc5a.ps.gz): McDiarmid 1989
+person:a-z-broder	minwise-independent-permutations	attributed-to	observed	pf5a:mpr p.44 (sources/registry.tsv:fasc5a.ps.gz): answer 111
+oeis:A000170	n-queens-problem	counts	observed	OEIS A000170 'Number of ways of placing n nonattacking queens on an n X n board', cites pre-fascicle 5B (research/inventory/concepts-backtracking/authorities.tsv)
+person:r-p-savage	nontransitive-dice	attributed-to	observed	pf5a:mpr p.27 (sources/registry.tsv:fasc5a.ps.gz): answer 1
+person:r-e-a-c-paley	paley-zygmund-inequality	attributed-to	observed	pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): named in exercise 118
+person:a-zygmund	paley-zygmund-inequality	attributed-to	observed	pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): named in exercise 118
+person:ugo-montanari	path-consistency	attributed-to	observed	pf7a p.107 (sources/registry.tsv:fasc7a.ps.gz)
+person:solomon-w-golomb	pentomino	named-after	observed	pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz): Golomb's terms and his trademark letter
+person:henry-dudeney	perfect-digital-invariant	attributed-to	observed	pf9b:7.2.2.8 p.11 (sources/registry.tsv:fasc9b.ps.gz) subsection opens with Dudeney (1923)
+person:g-polya	polya-urn-model	attributed-to	observed	pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923
+person:f-eggenberger	polya-urn-model	attributed-to	observed	pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923
+person:piet-hein	polycube	attributed-to	observed	pf5c:7.2.2.1 pp.18-19 (sources/registry.tsv:fasc5c.ps.gz): Soma, 1933; UK patent 420,349 (1934)
+person:solomon-w-golomb	polyomino	named-after	observed	pf5c:7.2.2.1 p.15 (sources/registry.tsv:fasc5c.ps.gz): Golomb's suggestion, AMM 61 (1954)
+person:robert-w-floyd	reversible-memory-stack	attributed-to	observed	pf5b:7.2.2 p.15 (sources/registry.tsv:fasc5b.ps.gz)
+person:takakazu-seki	seki-permutation-rule	attributed-to	observed	pf4b:7.2.1.7 p.6: 1683 booklet on elimination (sources/registry.tsv:fasc4b.ps.gz)
+person:frank-harary	strong-component	attributed-to	observed	pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the term 'strongly connected' introduced by Harary (1955)
+oeis:A109741	sudoku	counts	observed	pf5c:7.2.2.1 p.12 (5,472,730,538 nonisomorphic squares); OEIS A109741 'Number of inequivalent (completed) n^2 X n^2 sudokus', term a(3) = 5472730538 (oeis.org JSON, 2026-12-04)
+person:howard-garns	sudoku	attributed-to	observed	pf5c:7.2.2.1 p.10 (sources/registry.tsv:fasc5c.ps.gz)
+person:david-eppstein	theorem-7-2-2-1e	attributed-to	observed	pf5c:7.2.2.1 p.36 and exercise 182 (p.83) (sources/registry.tsv:fasc5c.ps.gz)
+person:andrei-a-bulatov	theorem-7-2-2-3d	attributed-to	observed	pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)
+person:dmitriy-n-zhuk	theorem-7-2-2-3d	attributed-to	observed	pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)
+person:thomas-j-schaefer	theorem-7-2-2-3d	attributed-to	observed	pf7a p.97: the Boolean case (sources/registry.tsv:fasc7a.ps.gz)
+person:robert-e-tarjan	theorem-7-4-1-2t	attributed-to	observed	pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz)
+person:denes-konig	theorem-7b	attributed-to	observed	pf0a:7 p.17 cites D. Konig, Math. Annalen 77 (1916) (sources/registry.tsv:fasc0a.ps.gz)
+person:james-bernoulli	tot-tibi-problem	attributed-to	observed	pf4b:7.2.1.7 p.16: first correct count, 3312 (sources/registry.tsv:fasc4b.ps.gz)
+person:a-wald	wald-equation	attributed-to	observed	pf5a:mpr p.39 (sources/registry.tsv:fasc5a.ps.gz): answer 83
+person:john-wallis	wallis-factorization-algorithm	attributed-to	observed	pf4b:7.2.1.7 p.19: Discourse of Combinations (1685), chapter 3 (sources/registry.tsv:fasc4b.ps.gz)
