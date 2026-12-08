@@ -1,0 +1,30 @@
+concept	printed_locator	test	where	detail	result
+implication-digraph	v4f0:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+implication-digraph	v4f0:7.1.1	A	draft p.15 -> v4f0 p.61	terms ['implication', 'digraph']	carries
+implication-digraph	v4f0:7.1.1	B	err4f0.textxt:380 v4f0.60 -> draft p.14 (offset +46)	old text 'in a paper' found on draft [14]	agree
+implication-digraph	v4f0:7.1.1	B	err4f0.textxt:387 v4f0.61	no usable old text (in {\eq(42)} (08.10.07))	uninformative
+implication-digraph	v4f0:7.1.1	B	err4f0.textxt:391 v4f0.62	no usable old text (line $-10$ (10.02.01))	uninformative
+two-sat	v4a:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+two-sat	v4a:7.1.1	A	draft p.11 -> v4a p.57	terms ['2SAT', 'Krom']	carries
+two-sat	v4a:7.1.1	A	draft p.14 -> v4a p.60	terms ['2SAT', 'Krom']	carries
+two-sat	v4a:7.1.1	B	err4a.textxt:276 v4a.60	no usable old text (line 2 (22.02.28))	uninformative
+two-sat	v4f0:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+two-sat	v4f0:7.1.1	A	draft p.11 -> v4f0 p.57	terms ['2SAT', 'Krom']	carries
+two-sat	v4f0:7.1.1	A	draft p.14 -> v4f0 p.60	terms ['2SAT', 'Krom']	carries
+two-sat	v4f0:7.1.1	B	err4f0.textxt:376 v4f0.56 -> draft p.10 (offset +46)	old text 'truth tables' found on draft [10]	agree
+two-sat	v4f0:7.1.1	B	err4f0.textxt:380 v4f0.60 -> draft p.14 (offset +46)	old text 'in a paper' found on draft [14]	agree
+two-sat	v4f0:7.1.1	B	err4f0.textxt:387 v4f0.61	no usable old text (in {\eq(42)} (08.10.07))	uninformative
+langford-pairs	v4f0:7	C	record	printed in ['defined_in']; draft pf0a:7 in ['defined_in']	agree
+langford-pairs	v4f0:7	A	draft p.1 -> v4f0 p.1	terms ['Langford']	miss
+langford-pairs	v4f0:7	A	draft p.2 -> v4f0 p.2	terms ['Langford']	carries
+langford-pairs	v4f0:7	A	draft p.8 -> v4f0 p.8	terms ['Langford']	carries
+langford-pairs	v4f0:7	B	err4f0.textxt:254 v4f0.8 -> draft p.8 (offset +0)	old text 'Annals of Math' found on draft []	uninformative
+langford-pairs	v4f0:7	B	err4f0.textxt:259 v4f0.8 -> draft p.8 (offset +0)	old text 'coding and cryptography' found on draft [8]	agree
+implication-digraph	v4a:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+implication-digraph	v4a:7.1.1	A	draft p.15 -> v4a p.61	terms ['implication', 'digraph']	carries
+implication-digraph	v4a:7.1.1	B	err4a.textxt:276 v4a.60	no usable old text (line 2 (22.02.28))	uninformative
+langford-pairs	v4a:7	C	record	printed in ['defined_in']; draft pf0a:7 in ['defined_in']	agree
+langford-pairs	v4a:7	A	draft p.1 -> v4a p.unknown	terms ['Langford']	miss
+langford-pairs	v4a:7	A	draft p.2 -> v4a p.2	terms ['Langford']	carries
+langford-pairs	v4a:7	A	draft p.8 -> v4a p.8	terms ['Langford']	carries
+langford-pairs	v4a:7	B	draft p.1	printed page unknown: no offset claimed, not tested	untested

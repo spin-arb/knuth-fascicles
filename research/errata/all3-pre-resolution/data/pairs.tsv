@@ -1,0 +1,5 @@
+answer_row	text_row	section	answer_page	exercise	match
+all3-pre.ps.gz:96	all3-pre.ps.gz:13	5.1.2	601	22	exercise 22 (p.34) and answer 22 (p.601) both rename the summation variable k to p, both 2012-04-13
+all3-pre.ps.gz:103	all3-pre.ps.gz:17	5.1.4	615	45	new exercise 45 (p.72, Steingrimsson-Williams arrays) and new answer 45, both 2020-08-11
+all3-pre.ps.gz:118	all3-pre.ps.gz:41	5.3.4	666	4	p.229 text now says all values are exact, citing the answer to exercise 4, and answer 4 last three lines replaced (Bundala-Zavodny values), both 2013-11-16
+all3-pre.ps.gz:128	all3-pre.ps.gz:74	6.2.2	713	50	new exercise 50 (p.458, linking a permutation inserted by Algorithm T in O(n)) 2021-09-16 and new answer 50 (Tarjan bottom-up solution) 2021-09-17
