@@ -1,0 +1,128 @@
+concept	printed_locator	test	where	detail	result
+pentomino	v4b:7.2.2.1	C	record	printed in ['defined_in']; draft pf5c:7.2.2.1 in ['defined_in']	agree
+pentomino	v4b:7.2.2.1	A	draft p.16 -> v4b p.80	terms ['pentomino']	carries
+pentomino	v4b:7.2.2.1	A	draft p.17 -> v4b p.81	terms ['pentomino']	carries
+pentomino	v4b:7.2.2.1	A	draft p.46 -> v4b p.110	terms ['pentomino']	carries
+pentomino	v4b:7.2.2.1	B	err4b.textxt:352 v4b.88 -> draft p.24	old text 'the color of any other option' found on draft [24]	agree
+pentomino	v4b:7.2.2.1	B	err4b.textxt:357 v4b.90 -> draft p.26	old text 'like cover' found on draft [26]	agree
+pentomino	v4b:7.2.2.1	B	err4b.textxt:357 v4b.90 -> draft p.26	old text 'like hide' found on draft [26]	agree
+pentomino	v4b:7.2.2.1	B	err4b.textxt:362 v4b.91	no usable old text (line $-6$ (22.12.17))	uninformative
+pentomino	v4b:7.2.2.1	B	err4b.textxt:366 v4b.95 -> draft p.31	old text 'to find them' found on draft [31]	agree
+pentomino	v4b:7.2.2.1	B	err4b.textxt:371 v4b.102	no usable old text (in {\eq(86)} (23.01.19))	uninformative
+pentomino	v4b:7.2.2.1	B	err4b.textxt:375 v4b.102 -> draft p.38	old text 'average length' found on draft [38]	agree
+pentomino	v4b:7.2.2.1	B	err4b.textxt:379 v4b.109	no usable old text (in {\eq(103)} (25.01.02))	uninformative
+pentomino	v4b:7.2.2.1	B	err4b.textxt:383 v4b.109	no usable old text (in {\eq(105)} (25.01.02))	uninformative
+pentomino	v4b:7.2.2.1	B	err4b.textxt:387 v4b.110	no usable old text (in step P3 (26.03.11))	uninformative
+pentomino	v4b:7.2.2.1	B	err4b.textxt:391 v4b.110 -> draft p.46	old text 'of its option, go' found on draft [46]	agree
+pentomino	v4b:7.2.2.1	B	err4b.textxt:396 v4b.111 -> draft p.47	old text 'solutions' found on draft [46, 47, 48]	agree
+combinatorial-nullstellensatz	v4f5:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+combinatorial-nullstellensatz	v4f5:mpr	A	draft p.23 -> v4f5 p.23	terms ['Nullstellensatz']	carries
+combinatorial-nullstellensatz	v4f5:mpr	B	err4f5.textxt:275 v4f5.23	no usable old text (line 6 of exercise 112 (20.02.26))	uninformative
+combinatorial-nullstellensatz	v4f5:mpr	B	err4f5.textxt:281 v4f5.24 -> draft p.24	old text 'divergence of' found on draft [24]	agree
+stopping-rule	v4b:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+stopping-rule	v4b:mpr	A	draft p.7 -> v4b p.7	terms ['stopping rule']	carries
+stopping-rule	v4b:mpr	A	draft p.8 -> v4b p.8	terms ['stopping rule']	carries
+stopping-rule	v4b:mpr	A	draft p.20 -> v4b p.20	terms ['stopping rule']	carries
+stopping-rule	v4b:mpr	B	err4b.textxt:261 v4b.21 -> draft p.21	old text 'random bit' found on draft [21, 22]	agree
+algorithm-7-2-2-2i	v4f6:7.2.2.2:alg-I	C	record	printed in ['defined_in']; draft pf6a:7.2.2.2 in ['defined_in']	agree
+algorithm-7-2-2-2i	v4f6:7.2.2.2:alg-I	A	draft p.61	heading ['Algorithm I'] on draft p.61: True; printed item p.61 in listed [61]: True	agree
+primary-and-secondary-items	v4f5:7.2.2.1	C	record	printed in ['defined_in']; draft pf5c:7.2.2.1 in ['defined_in']	agree
+primary-and-secondary-items	v4f5:7.2.2.1	A	draft p.6 -> v4f5 p.68	terms ['primary item', 'secondary item', 'required and elective']	carries
+primary-and-secondary-items	v4f5:7.2.2.1	A	draft p.7 -> v4f5 p.69	terms ['primary item', 'secondary item', 'required and elective']	carries
+primary-and-secondary-items	v4f5:7.2.2.1	A	draft p.8 -> v4f5 p.70	terms ['primary item', 'secondary item', 'required and elective']	carries
+primary-and-secondary-items	v4f5:7.2.2.1	A	draft p.13 -> v4f5 p.75	terms ['primary item', 'secondary item', 'required and elective']	miss
+primary-and-secondary-items	v4f5:7.2.2.1	A	draft p.24 -> v4f5 p.86	terms ['primary item', 'secondary item', 'required and elective']	carries
+primary-and-secondary-items	v4f5:7.2.2.1	B	err4f5.textxt:436 v4f5.71 -> draft p.9	old text 'amendment of' found on draft [9]	agree
+primary-and-secondary-items	v4f5:7.2.2.1	B	err4f5.textxt:440 v4f5.78 -> draft p.16	old text 'consecutive letters' found on draft [16]	agree
+primary-and-secondary-items	v4f5:7.2.2.1	B	err4f5.textxt:444 v4f5.84	no usable old text (line 24 (21.06.22))	uninformative
+primary-and-secondary-items	v4f5:7.2.2.1	B	err4f5.textxt:451 v4f5.84 -> draft p.22	old text 'Exercises' found on draft [22]	agree
+primary-and-secondary-items	v4f5:7.2.2.1	B	err4f5.textxt:455 v4f5.87 -> draft p.25	old text 'never examined' found on draft [25]	agree
+primary-and-secondary-items	v4f5:7.2.2.1	B	err4f5.textxt:460 v4f5.87	no usable old text (line 7 of Table 2 (21.09.19))	uninformative
+union-inequality	v4b:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+union-inequality	v4b:mpr	A	draft p.11 -> v4b p.11	terms ['union inequality']	miss
+union-inequality	v4b:mpr	A	draft p.14 -> v4b p.14	terms ['union inequality']	carries
+lemma-7-2-2-2l	v4f6:7.2.2.2:lemma-L	C	record	printed in ['defined_in']; draft pf6a:7.2.2.2 in ['defined_in']	agree
+lemma-7-2-2-2l	v4f6:7.2.2.2:lemma-L	A	draft p.82	heading ['Lemma L'] on draft p.82: True; printed item p.82 in listed [82]: True	agree
+jensens-inequality	v4f5:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+jensens-inequality	v4f5:mpr	A	draft p.4 -> v4f5 p.4	terms ['Jensen', 'convex function', 'concave function']	carries
+jensens-inequality	v4f5:mpr	B	err4f5.textxt:245 v4f5.4 -> draft p.4	old text 'with probability' found on draft [4]	agree
+backtrack-cost-estimation	v4f5:7.2.2	C	record	printed in ['defined_in']; draft pf5b:7.2.2 in ['defined_in']	agree
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.19 -> v4f5 p.45	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	carries
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.20 -> v4f5 p.46	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	carries
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.21 -> v4f5 p.47	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	carries
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.22 -> v4f5 p.48	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	carries
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.26 -> v4f5 p.52	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	carries
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.30 -> v4f5 p.56	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	carries
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.31 -> v4f5 p.57	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	carries
+backtrack-cost-estimation	v4f5:7.2.2	A	draft p.32 -> v4f5 p.58	terms ['Monte Carlo', 'estimating the size', 'estimating the number', 'estimate']	miss
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:350 v4f5.44	no usable old text (line 2 of step C6 (20.05.30))	uninformative
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:354 v4f5.47	no usable old text (line 6 (20.06.05))	uninformative
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:358 v4f5.48 -> draft p.22	old text 'shaky grounds' found on draft [22]	agree
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:362 v4f5.48 -> draft p.22	old text 'P. Diaconis and S. Chatterjee' found on draft [22]	agree
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:373 v4f5.51 -> draft p.25	old text 'a student named' found on draft [25]	agree
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:385 v4f5.54	no usable old text (new rating for exercise 19 (20.11.14))	uninformative
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:389 v4f5.55	no usable old text (line 9 of exercise 37 (20.12.22))	uninformative
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:395 v4f5.56	no usable old text (new rating for exercise 46 (20.08.17))	uninformative
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:399 v4f5.58	no usable old text (new rating for exercise 69 (19.12.05))	uninformative
+backtrack-cost-estimation	v4f5:7.2.2	B	err4f5.textxt:403 v4f5.59	no usable old text (in {9(D)} of Table 666 (20.10.24))	uninformative
+resolution-refutation	v4f6:7.2.2.2	C	record	printed in ['defined_in']; draft pf6a:7.2.2.2 in ['defined_in']	agree
+resolution-refutation	v4f6:7.2.2.2	A	draft p.54 -> v4f6 p.54	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4f6:7.2.2.2	A	draft p.55 -> v4f6 p.55	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4f6:7.2.2.2	A	draft p.57 -> v4f6 p.57	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4f6:7.2.2.2	A	draft p.59 -> v4f6 p.59	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4f6:7.2.2.2	A	draft p.60 -> v4f6 p.60	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+minwise-independent-permutations	v4b:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+minwise-independent-permutations	v4b:mpr	A	draft p.23 -> v4b p.23	terms ['minwise', 'Jaccard', 'minhash']	carries
+doob-martingale	v4b:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+doob-martingale	v4b:mpr	A	draft p.9 -> v4b p.9	terms ['Doob']	carries
+doob-martingale	v4b:mpr	A	draft p.10 -> v4b p.10	terms ['Doob']	carries
+relative-entropy	v4f5:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+relative-entropy	v4f5:mpr	A	draft p.24 -> v4f5 p.24	terms ['relative entropy', 'Kullback', 'mutual information', 'joint entropy']	carries
+relative-entropy	v4f5:mpr	B	err4f5.textxt:275 v4f5.23	no usable old text (line 6 of exercise 112 (20.02.26))	uninformative
+relative-entropy	v4f5:mpr	B	err4f5.textxt:281 v4f5.24 -> draft p.24	old text 'divergence of' found on draft [24]	agree
+polya-urn-model	v4b:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+polya-urn-model	v4b:mpr	A	draft p.6 -> v4b p.6	terms ['urn']	carries
+polya-urn-model	v4b:mpr	A	draft p.19 -> v4b p.19	terms ['urn']	carries
+polyomino	v4f5:7.2.2.1	C	record	printed in ['defined_in']; draft pf5c:7.2.2.1 in ['defined_in']	agree
+polyomino	v4f5:7.2.2.1	A	draft p.15 -> v4f5 p.77	terms ['omino']	carries
+polyomino	v4f5:7.2.2.1	A	draft p.16 -> v4f5 p.78	terms ['omino']	carries
+polyomino	v4f5:7.2.2.1	A	draft p.17 -> v4f5 p.79	terms ['omino']	carries
+polyomino	v4f5:7.2.2.1	A	draft p.18 -> v4f5 p.80	terms ['omino']	carries
+polyomino	v4f5:7.2.2.1	A	draft p.42 -> v4f5 p.104	terms ['omino']	carries
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:440 v4f5.78 -> draft p.16	old text 'consecutive letters' found on draft [16]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:444 v4f5.84	no usable old text (line 24 (21.06.22))	uninformative
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:451 v4f5.84 -> draft p.22	old text 'Exercises' found on draft [22]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:455 v4f5.87 -> draft p.25	old text 'never examined' found on draft [25]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:460 v4f5.87	no usable old text (line 7 of Table 2 (21.09.19))	uninformative
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:473 v4f5.88	no usable old text (in first line of {\eq(55)} (20.03.27))	uninformative
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:478 v4f5.88 -> draft p.26	old text 'This covers' found on draft [26]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:482 v4f5.88 -> draft p.26	old text 'This uncovers' found on draft [26]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:486 v4f5.96 -> draft p.34	old text 'partially covers' found on draft [34]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:490 v4f5.96 -> draft p.34	old text 'uncovers' found on draft [34]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:494 v4f5.100 -> draft p.38	old text 'see exercise' found on draft [38, 39]	agree
+polyomino	v4f5:7.2.2.1	B	err4f5.textxt:498 v4f5.102 -> draft p.40	old text 'evenually' found on draft [40]	agree
+watched-literals	v4b:7.2.2.2	C	record	printed in ['defined_in']; draft pf6a:7.2.2.2 in ['defined_in']	agree
+watched-literals	v4b:7.2.2.2	A	draft p.30 -> v4b p.214	terms ['watch']	carries
+watched-literals	v4b:7.2.2.2	A	draft p.31 -> v4b p.215	terms ['watch']	carries
+watched-literals	v4b:7.2.2.2	A	draft p.32 -> v4b p.216	terms ['watch']	carries
+watched-literals	v4b:7.2.2.2	B	err4b.textxt:562 v4b.214 -> draft p.30	old text 'we can find another nonfalse literal' found on draft [30]	agree
+watched-literals	v4b:7.2.2.2	B	err4b.textxt:568 v4b.214 -> draft p.30	old text 'Moreover, our new' found on draft [30]	agree
+watched-literals	v4b:7.2.2.2	B	err4b.textxt:575 v4b.215 -> draft p.31	old text 'unit clauses' found on draft [31, 32]	agree
+sat-restarts	v4f6:7.2.2.2	C	record	printed in ['defined_in']; draft pf6a:7.2.2.2 in ['defined_in']	agree
+sat-restarts	v4f6:7.2.2.2	A	draft p.75 -> v4f6 p.75	terms ['restart', 'flushing', 'agility']	carries
+sat-restarts	v4f6:7.2.2.2	A	draft p.76 -> v4f6 p.76	terms ['restart', 'flushing', 'agility']	carries
+sat-restarts	v4f6:7.2.2.2	B	err4f6.textxt:477 v4f6.74	no usable old text (in {\eq(124)} (19.12.16))	uninformative
+sat-threshold	v4f6:7.2.2.2	C	record	printed in ['defined_in']; draft pf6a:7.2.2.2 in ['defined_in']	agree
+sat-threshold	v4f6:7.2.2.2	A	draft p.50 -> v4f6 p.50	terms ['threshold', 'phase transition', 'crossover']	carries
+sat-threshold	v4f6:7.2.2.2	A	draft p.51 -> v4f6 p.51	terms ['threshold', 'phase transition', 'crossover']	carries
+sat-threshold	v4f6:7.2.2.2	B	err4f6.textxt:413 v4f6.51 -> draft p.51	old text 'See A. C. Kaporis' found on draft [51]	agree
+sat-threshold	v4f6:7.2.2.2	B	err4f6.textxt:419 v4f6.51 -> draft p.51	old text 'to appear' found on draft [51]	agree
+sat-threshold	v4f6:7.2.2.2	B	err4f6.textxt:423 v4f6.52	no usable old text (line 6 after {\eq(84)} (21.11.11))	uninformative
+resolution-refutation	v4b:7.2.2.2	C	record	printed in ['defined_in']; draft pf6a:7.2.2.2 in ['defined_in']	agree
+resolution-refutation	v4b:7.2.2.2	A	draft p.54 -> v4b p.238	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4b:7.2.2.2	A	draft p.55 -> v4b p.239	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4b:7.2.2.2	A	draft p.57 -> v4b p.241	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4b:7.2.2.2	A	draft p.59 -> v4b p.243	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+resolution-refutation	v4b:7.2.2.2	A	draft p.60 -> v4b p.244	terms ['refutation', 'resolution proof', 'extended resolution']	carries
+fair-sequence	v4f5:mpr	C	record	printed in ['defined_in']; draft pf5a:mpr in ['defined_in']	agree
+fair-sequence	v4f5:mpr	A	draft p.7 -> v4f5 p.7	terms ['fair']	carries

@@ -1,0 +1,21 @@
+concept	printed_locator	printed_pages	verdict	A_draft_reading	B_agree/contradict/uninformative	C_record	page_level_misses	note
+pentomino	v4b:7.2.2.1	16->80,17->81,46->110	agrees	pass	7/0/5	pass		
+combinatorial-nullstellensatz	v4f5:mpr	23->23	agrees	pass	1/0/1	pass		
+stopping-rule	v4b:mpr	7->7,8->8,20->20	agrees	pass	1/0/0	pass		
+algorithm-7-2-2-2i	v4f6:7.2.2.2:alg-I	61	agrees	pass	0/0/0	pass		offset not locally tested
+primary-and-secondary-items	v4f5:7.2.2.1	6->68,7->69,8->70,13->75,24->86	agrees	pass	4/0/2	pass	13	
+union-inequality	v4b:mpr	11->11,14->14	agrees	pass	0/0/0	pass	11	offset not locally tested
+lemma-7-2-2-2l	v4f6:7.2.2.2:lemma-L	82	agrees	pass	0/0/0	pass		offset not locally tested
+jensens-inequality	v4f5:mpr	4->4	agrees	pass	1/0/0	pass		
+backtrack-cost-estimation	v4f5:7.2.2	19->45,20->46,21->47,22->48,26->52,30->56,31->57,32->58	agrees	pass	3/0/7	pass	32	
+resolution-refutation	v4f6:7.2.2.2	54->54,55->55,57->57,59->59,60->60	agrees	pass	0/0/0	pass		offset not locally tested
+minwise-independent-permutations	v4b:mpr	23->23	agrees	pass	0/0/0	pass		offset not locally tested
+doob-martingale	v4b:mpr	9->9,10->10	agrees	pass	0/0/0	pass		offset not locally tested
+relative-entropy	v4f5:mpr	24->24	agrees	pass	1/0/1	pass		
+polya-urn-model	v4b:mpr	6->6,19->19	agrees	pass	0/0/0	pass		offset not locally tested
+polyomino	v4f5:7.2.2.1	15->77,16->78,17->79,18->80,42->104	agrees	pass	9/0/3	pass		
+watched-literals	v4b:7.2.2.2	30->214,31->215,32->216	agrees	pass	3/0/0	pass		
+sat-restarts	v4f6:7.2.2.2	75->75,76->76	agrees	pass	0/0/1	pass		offset not locally tested
+sat-threshold	v4f6:7.2.2.2	50->50,51->51	agrees	pass	2/0/1	pass		
+resolution-refutation	v4b:7.2.2.2	54->238,55->239,57->241,59->243,60->244	agrees	pass	0/0/0	pass		offset not locally tested
+fair-sequence	v4f5:mpr	7->7	agrees	pass	0/0/0	pass		offset not locally tested
