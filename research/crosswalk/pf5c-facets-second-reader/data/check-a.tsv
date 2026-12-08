@@ -1,0 +1,71 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-2-2-1c-dollar	msc2020	90C27	broadMatch	yes	Combinatorial optimization
+algorithm-7-2-2-1c-dollar	msc2020	90C57	relatedMatch	yes	Polyhedral combinatorics, branch-and-bound, branch-and-cut
+algorithm-7-2-2-1c-dollar	wikidata	Q2393251	relatedMatch	yes	Dancing Links: a technique for reverting a deleted node from a circular doubly linked list (enwiki 'Dancing links', rev 2572548392)
+algorithm-7-2-2-1c-dollar	wikipedia	en:Dancing_links	relatedMatch	yes	enwiki sitelink of Q2393251
+algorithm-7-2-2-1c	msc2020	68R05	broadMatch	yes	Combinatorics in computer science
+algorithm-7-2-2-1c	wikidata	Q6424025	relatedMatch	yes	Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542)
+algorithm-7-2-2-1c	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	yes	enwiki sitelink of Q6424025
+algorithm-7-2-2-1m	msc2020	68R05	broadMatch	yes	Combinatorics in computer science
+algorithm-7-2-2-1m	wikidata	Q2393251	relatedMatch	yes	Dancing Links: a technique for reverting a deleted node from a circular doubly linked list (enwiki 'Dancing links', rev 2572548392)
+algorithm-7-2-2-1m	wikipedia	en:Dancing_links	relatedMatch	yes	enwiki sitelink of Q2393251
+algorithm-7-2-2-1n	msc2020	05A15	relatedMatch	yes	Exact enumeration problems, generating functions
+algorithm-7-2-2-1n	msc2020	68R05	broadMatch	yes	Combinatorics in computer science
+algorithm-7-2-2-1n	wikidata	Q380679	broadMatch	yes	dynamic programming: problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively (enwiki 'Dynamic programming', rev 2567766024)
+algorithm-7-2-2-1n	wikipedia	en:Dynamic_programming	broadMatch	yes	enwiki sitelink of Q380679
+algorithm-7-2-2-1n	wikidata	Q388260	relatedMatch	yes	exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171)
+algorithm-7-2-2-1n	wikipedia	en:Exact_cover	relatedMatch	yes	enwiki sitelink of Q388260
+algorithm-7-2-2-1p	msc2020	68Q27	broadMatch	yes	Parameterized complexity, tractability and kernelization
+algorithm-7-2-2-1p	msc2020	68R05	relatedMatch	yes	Combinatorics in computer science
+algorithm-7-2-2-1p	wikidata	Q388260	relatedMatch	yes	exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171)
+algorithm-7-2-2-1p	wikipedia	en:Exact_cover	relatedMatch	yes	enwiki sitelink of Q388260
+algorithm-7-2-2-1x-dollar	msc2020	90C27	broadMatch	yes	Combinatorial optimization
+algorithm-7-2-2-1x-dollar	wikidata	Q6424025	relatedMatch	yes	Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542)
+algorithm-7-2-2-1x-dollar	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	yes	enwiki sitelink of Q6424025
+algorithm-7-2-2-1z	msc2020	68P05	relatedMatch	yes	Data structures
+algorithm-7-2-2-1z	msc2020	68R05	broadMatch	yes	Combinatorics in computer science
+algorithm-7-2-2-1z	wikidata	Q8069463	relatedMatch	yes	Zero-suppressed decision diagram: kind of binary decision diagram (enwiki 'Zero-suppressed decision diagram', rev 2568977732)
+algorithm-7-2-2-1z	wikipedia	en:Zero-suppressed_decision_diagram	relatedMatch	yes	enwiki sitelink of Q8069463
+factoring-an-exact-cover-problem	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+factoring-an-exact-cover-problem	msc2020	05B45	relatedMatch	yes	Combinatorial aspects of tessellation and tiling problems
+factoring-an-exact-cover-problem	wikidata	Q388260	relatedMatch	yes	exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171)
+factoring-an-exact-cover-problem	wikipedia	en:Exact_cover	relatedMatch	yes	enwiki sitelink of Q388260
+lemma-7-2-2-1d	msc2020	68W40	broadMatch	yes	Analysis of algorithms
+lemma-7-2-2-1d	msc2020	68T20	relatedMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+lemma-7-2-2-1d	wikidata	Q6424025	relatedMatch	yes	Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542)
+lemma-7-2-2-1d	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	yes	enwiki sitelink of Q6424025
+local-equivalence	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+mcc-problem	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+mcc-problem	msc2020	90C10	relatedMatch	yes	Integer programming
+mcc-problem	wikidata	Q1192100	relatedMatch	yes	set cover problem: classical problem in combinatorics (enwiki 'Set cover problem', rev 2361565883)
+mcc-problem	wikipedia	en:Set_cover_problem	relatedMatch	yes	enwiki sitelink of Q1192100
+min-cost-exact-cover	msc2020	90C27	broadMatch	yes	Combinatorial optimization
+min-cost-exact-cover	msc2020	90C09	relatedMatch	yes	Boolean programming
+min-cost-exact-cover	wikidata	Q388260	relatedMatch	yes	exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171)
+min-cost-exact-cover	wikipedia	en:Exact_cover	relatedMatch	yes	enwiki sitelink of Q388260
+mrv-heuristic	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+option-preprocessing	msc2020	68Q27	broadMatch	yes	Parameterized complexity, tractability and kernelization
+pentomino	msc2020	05B50	broadMatch	yes	Polyominoes
+pentomino	msc2020	00A08	relatedMatch	yes	Recreational mathematics
+polycube	msc2020	05B50	broadMatch	yes	Polyominoes
+polycube	msc2020	52C22	relatedMatch	yes	Tilings in \(n\) dimensions (aspects of discrete geometry)
+polyomino	msc2020	05B50	broadMatch	yes	Polyominoes
+polyomino	msc2020	05B45	relatedMatch	yes	Combinatorial aspects of tessellation and tiling problems
+primary-and-secondary-items	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+primary-and-secondary-items	wikidata	Q388260	relatedMatch	yes	exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171)
+primary-and-secondary-items	wikipedia	en:Exact_cover	relatedMatch	yes	enwiki sitelink of Q388260
+progress-report	msc2020	68W40	relatedMatch	yes	Analysis of algorithms
+progress-report	wikidata	Q798554	relatedMatch	yes	backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124)
+progress-report	wikipedia	en:Backtracking	relatedMatch	yes	enwiki sitelink of Q798554
+sudoku	msc2020	05B15	broadMatch	yes	Orthogonal arrays, Latin squares, Room squares
+sudoku	msc2020	00A08	relatedMatch	yes	Recreational mathematics
+theorem-7-2-2-1e	msc2020	68W40	broadMatch	yes	Analysis of algorithms
+theorem-7-2-2-1e	wikidata	Q6424025	relatedMatch	yes	Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542)
+theorem-7-2-2-1e	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	yes	enwiki sitelink of Q6424025
+theorem-7-2-2-1s	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+theorem-7-2-2-1s	wikidata	Q388260	relatedMatch	yes	exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171)
+theorem-7-2-2-1s	wikipedia	en:Exact_cover	relatedMatch	yes	enwiki sitelink of Q388260
+xcc-problem	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+xcc-problem	msc2020	68R05	relatedMatch	yes	Combinatorics in computer science
+xcc-problem	wikidata	Q388260	relatedMatch	yes	exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171)
+xcc-problem	wikipedia	en:Exact_cover	relatedMatch	yes	enwiki sitelink of Q388260

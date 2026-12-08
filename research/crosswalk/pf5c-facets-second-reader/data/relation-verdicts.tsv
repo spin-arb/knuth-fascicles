@@ -1,0 +1,4 @@
+concept	rel	to	verdict	page	note
+algorithm-7-2-2-1c-dollar	implements	branch-and-bound	agree	pf5c p.54	branching on an item while rejecting any partial solution whose lower-bounded cost reaches the cutoff T (pp.53-54) is the branch-and-bound scheme; Knuth does not use the name here, so the name stays a classification
+dancing-links	applied-to	discrete-dissection	agree	pf9b p.20	the five dissection cases that need it use a rudimentary bipartite matching algorithm, such as dancing links
+mrv-heuristic	specialises	dynamic-variable-ordering	agree	pf5b p.26	pf5b p.10 introduces dynamic ordering of choices and p.26 traces the idea of dynamic ordering by branching on variables with the fewest remaining choices (margin: minimum remaining values); pf5c p.61 exercise 9 names that choice MRV
