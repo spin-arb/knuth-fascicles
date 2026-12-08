@@ -1,0 +1,29 @@
+id = "theorem-7-2-2-3d"
+label = "Theorem 7.2.2.3D (the CSP dichotomy theorem)"
+aliases = ["Theorem D (Section 7.2.2.3)", "CSP dichotomy theorem", "Bulatov-Zhuk dichotomy theorem", "Feder-Vardi dichotomy conjecture"]
+type = "theorem"
+summary = """For a finite set of relations Gamma on a finite domain, CSPs over Gamma are solvable by a known polynomial-time algorithm if Gamma has a lax weak near-unanimity (LWNU) polymorphism, and NP-complete otherwise."""
+defined_in = ["pf7a:7.2.2.3:thm-D"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If Gamma (finite, on a finite domain) has an LWNU polymorphism, every CSP over Gamma is decidable by a known polynomial-time algorithm; otherwise the family is NP-complete. The proof is beyond the book: hardness from universal algebra, tractability from the 2017 algorithms of Andrei A. Bulatov and of Dmitriy N. Zhuk.", at = "pf7a:p97", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.97" },
+  { kind = "history", text = "Ladner (1975) showed NP-intermediate problems exist if P != NP, so a dichotomy is not automatic; Schaefer (1978) proved it for {0,1} and Bulatov (JACM 2006) for {0,1,2}, where the tractable clones are known.", at = "pf7a:p97", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.97" },
+  { kind = "theorem", text = "Equivalent conditions: an LWNU polymorphism exists iff a lax Taylor term exists, iff there are ternary polymorphisms p, q with p(x,y,x) = q(x,y,x) and p(x,y,y) = q(x,x,y) = q(y,x,x) (a lax Maroti pair); tractability therefore depends only on the ternary polymorphisms (exercises 442, 447).", at = "pf7a:p98", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.98" },
+  { kind = "example", text = "G = {12,21,13,23,30} on {0..3} has 126760 ternary polymorphisms, four of them LWNU, among them f = (0 present? 0 : 3 present? 3 : median); so CSP(G) is tractable. f is near-unanimous for (x,y) = (0,1), (0,2), (0,3), (1,2), (2,1), (3,1), (3,2) only.", at = "pf7a:p98", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.98; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "example", text = "Z = {12,23,31,20,30} has k 4^(4^(k-1) - 3^(k-1)) k-ary polymorphisms but no LWNU, so CSP(Z) can be NP-complete; a gadget for the NP-complete {002,020,200} is built from Z (exercises 400, 452, 453).", at = "pf7a:p98", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.98; counts for k <= 3 and the absence of binary and ternary LWNUs recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "method", text = "Per-variable domains are reconciled with the single-domain theory by adding the unary relations D minus {a}; this can only remove polymorphisms (exercise 441), makes every polymorphism idempotent, and turns lax WNU and lax Taylor terms into WNU and Taylor terms.", at = "pf7a:p98", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.98" },
+]
+relations = [
+  { rel = "requires", to = "near-unanimity-operation", standing = "observed", evidence = "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "csp-polymorphism", standing = "observed", evidence = "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "generalises", to = "potent-relation-set", standing = "provisional", evidence = "judgement: potency (no non-projection polymorphism, p.90) is an extreme case of having no LWNU polymorphism" },
+  { rel = "attributed-to", to = "person:andrei-a-bulatov", standing = "observed", evidence = "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "attributed-to", to = "person:dmitriy-n-zhuk", standing = "observed", evidence = "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "attributed-to", to = "person:thomas-j-schaefer", standing = "observed", evidence = "pf7a p.97: the Boolean case (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68Q17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.96-98: P versus NP-complete dichotomy for constraint languages; match strength is a classification judgement, no second reader yet" },
+  { scheme = "msc2020", code = "08A70", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: universal-algebraic characterisation of tractability; match strength is a classification judgement, no second reader yet" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.97: complexity classification of constraint languages; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

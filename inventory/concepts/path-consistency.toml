@@ -1,0 +1,22 @@
+id = "path-consistency"
+label = "Path consistency"
+aliases = ["path consistent CSP", "Montanari's path consistency"]
+type = "technique"
+summary = """For binary CSPs, the condition (and the filtering that enforces it) that every allowed pair of values of two variables extends to every third variable; stronger and costlier than domain consistency because it removes pairs from relations, including relations between unconstrained pairs."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "With binary relations R_uv, R_uw, R_vw, a pair ab in R_uv is kept only if some c has ac in R_uw and bc in R_vw; otherwise u = a, v = b would wipe out w, so ab is removed, possibly triggering further removals. A CSP is path consistent when no such removal applies to any triple.", at = "pf7a:p84", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.84" },
+  { kind = "cost", text = "An Algorithm-D-like process makes any binary CSP path consistent in polynomial time but can be slow: it deletes pairs from relations rather than values from domains and must consider all n^2 relations, including complete relations between variables the given problem does not constrain directly.", at = "pf7a:p84", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.84" },
+  { kind = "history", text = "Montanari's 1974 refinement R_ij <- R_ij ∩ R_ik R_kk R_kj (Boolean matrix products), iterated to a fixed point, achieves a form of path consistency; it was modelled on Floyd's all-shortest-paths algorithm (exercise 479).", at = "pf7a:p107", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.107" },
+]
+relations = [
+  { rel = "generalises", to = "definition-7-2-2-3v", standing = "provisional", evidence = "judgement: pf7a p.84 calls path consistency a stronger condition than domain consistency (Definition V, p.51)" },
+  { rel = "applied-to", to = "connected-row-convex-constraint", standing = "observed", evidence = "pf7a pp.84-85 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "attributed-to", to = "person:ugo-montanari", standing = "observed", evidence = "pf7a p.107 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a consistency technique for pruning CSP search; match strength is a classification judgement, no second reader yet" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: constraint propagation; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

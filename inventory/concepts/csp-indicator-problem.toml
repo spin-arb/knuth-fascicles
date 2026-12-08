@@ -1,0 +1,23 @@
+id = "csp-indicator-problem"
+label = "Indicator problem I_k(Gamma)"
+aliases = ["indicator problem", "gadget construction via indicator problems"]
+type = "problem"
+summary = """The CSP whose solutions are the k-ary polymorphisms of a set of relations Gamma: one variable per argument k-tuple with domain D, and one constraint per relation R and k x m matrix of R's tuples. Its solutions also supply gadgets that express new relations from Gamma."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For Gamma on D = {0..d-1}, I_k(Gamma) has d^k variables [x_1..x_k] with domain D; each m-ary R in Gamma with t tuples contributes t^k m-ary constraints, one per k x m matrix with rows in R, requiring the column-named variables to form a tuple of R. A constraint whose matrix repeats a column has fewer than t ways to be met.", at = "pf7a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.87" },
+  { kind = "example", text = "S_{0,2,3} = 'x + y + z != 1' = {000,011,101,110,111} has exactly nine ternary polymorphisms: 0, 1, x, y, z and the ORs of two or three variables. Columns [001][010][011] of I_3 give R-hat = {000,011,101,111}, so I_3 is a gadget for R-hat from R, simplifying to R-hat(x,y,z) = R(x,y,z) & R(x,z,z).", at = "pf7a:p88", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.88; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "example", text = "M = {000,001,011,111} (x <= y <= z) has 20 ternary polymorphisms, more than R's 9, so no gadget for R exists in terms of M; I_4({R}) has 17 solutions and its columns [0101][1010][1100] give the clause T = 'not (x'y'z)' with T(x,y,z) = exists v,w: R(v,w,z) R(v,x,x) R(w,y,y), while R = T(x,y,z) T(y,z,x) T(z,x,y).", at = "pf7a:p89", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.89; all recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "example", text = "With S = {001,010,100} (one-in-three), the four solutions of I_4({S}) give the 5-ary relation {11001,00100,00111,11101} as columns [1001][1001][0111][0010][1011], using 12 auxiliary variables.", at = "pf7a:p90", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.90; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "theorem", text = "The closure of Gamma, Inv(Pol(Gamma)), is the set of relations obtainable as gadgets from Gamma (exercise 409); an equivalent relational-clone description uses the empty and full unary relations, products, projections and equality selections, operations familiar from database joins.", at = "pf7a:p96", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.96" },
+]
+relations = [
+  { rel = "specialises", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.87: the indicator problem is itself a CSP (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "solves", to = "csp-polymorphism", standing = "observed", evidence = "pf7a p.87: its solutions are the k-ary polymorphisms (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "08A70", match = "broadMatch", standing = "provisional", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.87-90: computing polymorphisms and gadgets of constraint languages; match strength is a classification judgement, no second reader yet" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.87: a CSP constructed from a constraint language; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

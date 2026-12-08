@@ -1,0 +1,23 @@
+id = "near-unanimity-operation"
+label = "Near-unanimity (NU) operation and its weakenings"
+aliases = ["NU operation", "near unanimity polymorphism", "majority operation", "weak near-unanimity (WNU)", "lax weak near-unanimity (LWNU)", "Taylor term", "Maroti pair", "idempotent operation", "core"]
+type = "mathematical-object"
+summary = """A k-ary operation (k > 2) returning x whenever all but one argument equal x; weak versions (WNU, lax WNU) only require the k one-off values to agree. NU polymorphisms give decomposable relations with small stubs (Lemma 7.2.2.3N, Algorithm 7.2.2.3N); LWNU polymorphisms are the tractability criterion of Theorem 7.2.2.3D."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "f is idempotent if f(x,...,x) = x; near unanimity (NU) if k > 2 and f(y,x,..,x) = f(x,y,x,..,x) = ... = f(x,..,x,y) = x; weak NU (WNU) if idempotent and those k values merely agree; lax WNU (LWNU) if they agree without idempotence. For k = 2, WNU and LWNU reduce to commutativity. Ternary NU operations are the majority operations.", at = "pf7a:p97", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.97" },
+  { kind = "definition", text = "A lax Taylor term is a k-ary polymorphism satisfying k identities f(u_i1..u_ik) = f(v_i1..v_ik) over {x,y} with u_ii != v_ii; Taylor's classic notion adds idempotence. A lax Maroti pair is p, q ternary with p(x,y,x) = q(x,y,x), p(x,y,y) = q(x,x,y) = q(y,x,x).", at = "pf7a:p98", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.98" },
+  { kind = "theorem", text = "A relation with a k-ary NU polymorphism is decomposable: it is the intersection of its (k-1)-wise projections; conversely a decomposable relational clone of that kind has a k-ary NU polymorphism (Baker and Pixley 1975; Jeavons, Cohen and Cooper 1998).", at = "pf7a:p100", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.100" },
+  { kind = "data", text = "412922 of the 2^27 ternary relations on {0,1,2} have a ternary NU polymorphism, but only 2756 have a Maltsev one (exercise 464).", at = "pf7a:p103", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.103; read only" },
+  { kind = "definition", text = "Gamma is a core if every unary polymorphism is a permutation; a tractable core has a WNU polymorphism (exercise 443), which survives fixing a variable. Y = {001,010,100,222} is tractable but not a core (the constant 2 is a polymorphism).", at = "pf7a:p106", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.106" },
+]
+relations = [
+  { rel = "specialises", to = "csp-polymorphism", standing = "observed", evidence = "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "generalises", to = "median-algebra", standing = "provisional", evidence = "judgement: the median <xyz> is a ternary NU (majority) operation; pf7a p.103 contrasts NU's 'majority' with Maltsev's 'minority'" },
+]
+facets = [
+  { scheme = "msc2020", code = "08B05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.97-98: near-unanimity, Taylor and Maroti identities as Mal'tsev-type conditions; match strength is a classification judgement, no second reader yet" },
+  { scheme = "msc2020", code = "08A70", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: polymorphism conditions for CSP tractability; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

@@ -1,0 +1,29 @@
+id = "csp-polymorphism"
+label = "Polymorphism of a relation (or of a CSP)"
+aliases = ["polymorphism", "Pol(Gamma)", "relation-preserving operation", "endomorphism of a relation set"]
+type = "mathematical-object"
+summary = """A k-ary operation f on the domain is a polymorphism of an m-ary relation R if applying f to the columns of any k x m matrix whose rows lie in R yields a row in R; polymorphisms explain every tractable CSP family in the section and are computed as solutions of the indicator problem."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "f(x_1..x_k) is a polymorphism of R if for any k tuples of R (repetitions allowed) the tuple of f-values taken column by column is in R; of a set of relations if of each; of a CSP if of every constraint relation. Unary polymorphisms are the endomorphisms (exercise 442).", at = "pf7a:p86", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.86" },
+  { kind = "history", text = "Footnote: the word also names polymorphic function symbols in programming languages, a different notion credited to Christopher Strachey; independently Bodnarchuk, Kaluzhnin, Kotov and Romov used 'polymorphism' for relation-preserving functions.", at = "pf7a:p86", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.86; the language named on p.86 was corrected from ML to CPL in Volume 4 Fascicle 7 (err4f7.textxt:56)" },
+  { kind = "theorem", text = "The four tractable families met so far are each characterised by a ternary polymorphism: max for max-closed, median for CRC, a ternary operation for implicational (exercise 391), and (x - y + z) mod d for linear equations mod d (exercise 392).", at = "pf7a:p86", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.86" },
+  { kind = "data", text = "The OR relation {01,10,11} has 2, 6, 40, 1376, 1314816 k-ary polymorphisms for k = 1..5; for k = 3 these are twice the solutions of a six-clause 2SAT formula on the values f(001)..f(110) (f(111) = 1, f(000) free).", at = "pf7a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.87; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt by the indicator problem for k <= 4 and by counting independent sets of the covering graph for k = 4, 5" },
+  { kind = "theorem", text = "The polymorphisms of the relation x <= y on {0,1} are exactly the monotone Boolean functions, counted by Dedekind's problem.", at = "pf7a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.87; k <= 4 recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt (3, 6, 20, 168)" },
+  { kind = "data", text = "Ternary OR {001,...,111} has 38 ternary polymorphisms, not 40: two solutions for binary OR fail (exercise 395).", at = "pf7a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.87; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "data", text = "Search spaces: 2^9 = 512 binary relations on {0,1,2}, each ternary operation a table of 27 values, 3^27 (about 7.6 x 10^12) candidates.", at = "pf7a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.87" },
+  { kind = "theorem", text = "Projections x_j are polymorphisms of every relation, so the indicator problem I_k always has at least k solutions; compositions of polymorphisms are polymorphisms, so Pol(Gamma) is a clone.", at = "pf7a:p88", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.88" },
+  { kind = "method", text = "Data compression: polymorphisms let a few seed tuples generate a relation; e.g. a max-closed m x n relation is fixed by m + n row and column minima.", at = "pf7a:p99", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.99" },
+]
+relations = [
+  { rel = "requires", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.86 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "monotone-boolean-function", standing = "observed", evidence = "pf7a p.87: polymorphisms of x <= y (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "csp-indicator-problem", standing = "observed", evidence = "pf7a p.87 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "08A70", match = "broadMatch", standing = "provisional", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.86-88: operations preserving relations, the universal-algebra tool for CSP complexity; match strength is a classification judgement, no second reader yet" },
+  { scheme = "msc2020", code = "08A40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.86: k-ary operations on a finite domain; match strength is a classification judgement, no second reader yet" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.86: polymorphisms of constraint languages; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

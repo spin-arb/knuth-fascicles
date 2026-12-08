@@ -1,0 +1,21 @@
+id = "theorem-7-2-2-3f"
+label = "Theorem 7.2.2.3F (one indicator problem decides potency)"
+aliases = ["Theorem F (Section 7.2.2.3)"]
+type = "theorem"
+summary = """For a set of relations Gamma on a domain of size d >= 3, Gamma is potent iff the indicator problem I_d(Gamma) has exactly d solutions."""
+defined_in = ["pf7a:7.2.2.3:thm-F"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Let Gamma be on D with |D| = d >= 3. Then Gamma is potent iff I_d(Gamma) has exactly d solutions (only the d projections).", at = "pf7a:p91", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.91" },
+  { kind = "proof", text = "If some k-ary non-projection polymorphism exists, take k minimal: k < d is impossible (pad it to a d-ary non-projection); k > d forces f to be full (else identifying arguments gives a smaller one), and exercise 420 shows a full polymorphism with k > d has an identification of two arguments with essential arity >= k - 2 > 1, again smaller and not a projection.", at = "pf7a:p92", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.92" },
+  { kind = "limitation", text = "Without the theorem, potency needs infinitely many tests (I_k with exactly k solutions for every k); I_6 of the ternary shortcut already has 729 variables.", at = "pf7a:p91", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.91" },
+]
+relations = [
+  { rel = "applied-to", to = "potent-relation-set", standing = "observed", evidence = "pf7a p.91 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "csp-indicator-problem", standing = "observed", evidence = "pf7a p.91 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "08A40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.91-92: a finite test for an operation clone to be trivial (projections only); match strength is a classification judgement, no second reader yet" },
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.91: deciding NP-hardness of a constraint language; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

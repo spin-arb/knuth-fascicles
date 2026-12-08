@@ -1,0 +1,18 @@
+id = "theorem-7-2-2-3p"
+label = "Theorem 7.2.2.3P (closed sets of a polarity correspond)"
+aliases = ["Theorem P (Section 7.2.2.3)"]
+type = "theorem"
+summary = """For a relation between sets A and B, the polarity maps give an inclusion-reversing one-to-one correspondence between the closed subsets of A and those of B."""
+defined_in = ["pf7a:7.2.2.3:thm-P"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "The closed subsets of A and of B are in one-to-one correspondence by X -> X up and Y -> Y down, which are mutually inverse on closed sets, and X_0 is contained in X_1 iff their images satisfy the reverse inclusion.", at = "pf7a:p93", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.93" },
+  { kind = "example", text = "In the 3 x 5 example both sides have seven closed sets with mirror-image inclusion diagrams (173); the argument works for infinite A and B alike.", at = "pf7a:p93", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.93; bijection recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+]
+relations = [
+  { rel = "applied-to", to = "galois-connection", standing = "observed", evidence = "pf7a p.93 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "06A15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.93: the correspondence theorem for Galois connections; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

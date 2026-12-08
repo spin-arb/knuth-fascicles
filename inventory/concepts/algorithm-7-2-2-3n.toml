@@ -1,0 +1,24 @@
+id = "algorithm-7-2-2-3n"
+label = "Algorithm 7.2.2.3N (near unanimity CSP solver)"
+aliases = ["Algorithm N (Section 7.2.2.3)"]
+type = "algorithm"
+summary = """An online, polynomial-time 'thought experiment' that solves any CSP whose constraints all have a given k-ary NU polymorphism by maintaining a compact stub of the set of all solutions so far, adding constraints one at a time."""
+defined_in = ["pf7a:7.2.2.3:alg-N"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: a k-ary NU operation f on D = {0..d-1}, n > k >= 3 variables, and a stream of constraints each of arity r < k preserved by f (larger ones decompose by Lemma N). Output: a solution, or unsuccessful termination when the constraints so far are unsatisfiable.", at = "pf7a:p102", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.102" },
+  { kind = "method", text = "N1 starts from a compact stub of D^n (all tuples with arbitrary values on k-1 chosen coordinates and 0 elsewhere). For each new constraint R on coordinates beta, it rebuilds the stub S from the old stub S_0: for every (k-1)-subset alpha, it closes the projection of S_0 onto alpha joined with beta under f (a dictionary of l-tuples, l <= 2k-2), and for each tuple whose beta-part satisfies R contributes a witnessing tuple of <S_0> (steps N3-N5); S empty means unsatisfiable (N4).", at = "pf7a:p102", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.102; step N5 detail p.103" },
+  { kind = "invariant", text = "S is a compact stub of T = <S_0> ∩ R(j_1..j_r), the set of tuples meeting all constraints so far; contributing a tuple adds it only if it brings a new (k-1)-wise projection.", at = "pf7a:p102", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.102" },
+  { kind = "cost", text = "Polynomial for fixed k: step N5 takes time bounded independently of n and runs O(n^(k-1)) times per constraint; the closure applies (144) m^k times where m <= d^l.", at = "pf7a:p103", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.103" },
+  { kind = "limitation", text = "Knuth presents it as a thought experiment showing why exponential time is avoidable, not for practical use.", at = "pf7a:p99", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.99" },
+]
+relations = [
+  { rel = "solves", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.102: f-invariant CSPs (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "lemma-7-2-2-3n", standing = "observed", evidence = "pf7a pp.99-102 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "near-unanimity-operation", standing = "observed", evidence = "pf7a p.102 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68Q25", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-103: a polynomial-time algorithm for NU-closed CSPs; match strength is a classification judgement, no second reader yet" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.102: a CSP solver; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

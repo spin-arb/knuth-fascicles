@@ -1,0 +1,25 @@
+id = "theorem-7-2-2-3i"
+label = "Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)"
+aliases = ["Theorem I (Section 7.2.2.3)"]
+type = "theorem"
+summary = """Every CSP whose constraints are all implicational can be solved or proved unsatisfiable in time linear in the length of its specification, by domain refinement, an implication digraph on bindings, Tarjan's strong components and a reverse topological assignment."""
+defined_in = ["pf7a:7.2.2.3:thm-I"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Every CSP whose constraints are all implicational can be solved, or shown unsatisfiable, in linear time.", at = "pf7a:p80", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.80" },
+  { kind = "method", text = "Proof by algorithm: (1) refine each D_v to its intersection with every A_vw (and D_w with B_vw), failing if a domain empties; (2) build a digraph whose vertices are the bindings (v, a) plus a special vertex for 'impossible', with an arc (v,a) -> (w,b) when a correspondence maps a to b or a two-fan forces w = b because v != its centre a_vw, and an arc to the impossible vertex when the forced value is outside D_w; (3) find strong components with Algorithm 7.4.1.2T; a component is bad if it is the impossible vertex, holds two values of one variable, or reaches a bad component; (4) visit the remaining acyclic component digraph in reverse topological order, assigning a sink component's bindings when its first variable is still unset.", at = "pf7a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.81" },
+  { kind = "proof", text = "Correctness rests on a symmetry of the digraph: if a path leads from (v_1,a_1) to (v_t,a_t) and a'_t != a_t is another value of v_t, then a reverse path leads from (v_t,a'_t) back to some (v_1,a'_1) with every a'_j != a_j; this holds for one step of a correspondence or two-fan and extends by induction (exercise 370).", at = "pf7a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.82" },
+  { kind = "example", text = "Four variables w, x in {0..4}, y, z in {0..5}, with C_wz and C_xy complete, C_wy the correspondence and C_xz the two-fan of Fig. 119: refinement gives D_w = {0,2,4}, D_x = {0,3}, D_y = {1,4}, D_z = {1,4,5}; discarding the bad components leaves an acyclic digraph whose rightmost-sink traversal assigns x = 3, z = 5, w = 2, y = 4.", at = "pf7a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.81; domains and the solution recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "cost", text = "Linear means O(sum_v (1 + |D_v|) + sum_vw (1 + |A_vw| + |B_vw|)) with domains and A, B as linked lists, a correspondence given by its table both ways and a two-fan by its centre values; refinement is linear by exercise 371 and Tarjan's algorithm is linear.", at = "pf7a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.82" },
+  { kind = "limitation", text = "Knuth's later corrections to the proof as printed in Volume 4 Fascicle 7: the chosen domain element must avoid bad components (line before (140)), and 'connection' should read 'correspondence' (after (140)).", at = "pf7a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.82; err4f7.textxt:51, err4f7.textxt:52 (inventory/errata/err4f7.textxt/p1-112.tsv)" },
+]
+relations = [
+  { rel = "applied-to", to = "implicational-constraint", standing = "observed", evidence = "pf7a p.80 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "strong-component", standing = "observed", evidence = "pf7a p.81: strong components by Algorithm 7.4.1.2T (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "generalises", to = "two-sat", standing = "provisional", evidence = "judgement: the binding digraph with bad components is the implication-digraph method for 2SAT lifted to larger domains (pf7a p.81; Section 7.2.2.2 treats 2SAT that way); Knuth does not say so on these pages" },
+]
+facets = [
+  { scheme = "msc2020", code = "68Q25", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.80-82: a linear-time decision procedure for a CSP class; match strength is a classification judgement, no second reader yet" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: solving a class of constraint problems; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

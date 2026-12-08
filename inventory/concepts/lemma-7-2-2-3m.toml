@@ -1,0 +1,19 @@
+id = "lemma-7-2-2-3m"
+label = "Lemma 7.2.2.3M (Maltsev seeds: equal forkings suffice)"
+aliases = ["Lemma M (Section 7.2.2.3)"]
+type = "theorem"
+summary = """If R has a Maltsev polymorphism f, any subset with the same forkings as R generates R under f."""
+defined_in = ["pf7a:7.2.2.3:lemma-M"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If f is a Maltsev polymorphism of R and R' has the same forkings as R, then <R'>_f = R; the level-1 forkings give equal first projections and the later ones give <projection to the first i coordinates of R'> equal to that of R for i = 2..m (exercise 467).", at = "pf7a:p104", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.104" },
+  { kind = "example", text = "The 12-tuple P' of (201) has all the forkings of the 64-tuple relation P of Fig. 120 and generates it under bitwise parity.", at = "pf7a:p105", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.105; recomputed in research/inventory/pf7a-tractable-csp/data/stubs-run.txt" },
+  { kind = "limitation", text = "The text after the proof says the construction is 'for use in Theorem M'; Volume 4 Fascicle 7 corrects this to Algorithm M.", at = "pf7a:p104", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.104; err4f7.textxt:61" },
+]
+relations = [
+  { rel = "applied-to", to = "maltsev-operation", standing = "observed", evidence = "pf7a p.104 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "08A70", match = "broadMatch", standing = "provisional", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.104: generating Maltsev-closed relations from forkings; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

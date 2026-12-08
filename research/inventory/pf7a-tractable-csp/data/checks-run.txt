@@ -1,0 +1,75 @@
+AGREE	fig119 complete is implicational	ours=True	printed=True	pf7a:p80
+AGREE	fig119 correspondence is implicational	ours=True	printed=True	pf7a:p80
+AGREE	fig119 two-fan is implicational	ours=True	printed=True	pf7a:p80
+AGREE	(135) refined domains	ours={'w': [0, 2, 4], 'x': [0, 3], 'y': [1, 4], 'z': [1, 4, 5]}	printed={'w': [0, 2, 4], 'x': [0, 3], 'y': [1, 4], 'z': [1, 4, 5]}	pf7a:p81
+AGREE	example solution w=2,x=3,y=4,z=5 is a solution	ours=True	printed=True	pf7a:p82
+AGREE	example: number of solutions (not printed)	ours=4	printed=4	ours only
+AGREE	implicational 2x2: formula vs brute force	ours=16	printed=16	ours
+AGREE	implicational 2x3: formula vs brute force	ours=46	printed=46	ours
+AGREE	implicational 3x3: formula vs brute force	ours=155	printed=155	ours
+AGREE	implicational 3x4: formula vs brute force	ours=418	printed=418	ours
+AGREE	implicational 4x4: formula vs brute force	ours=1202	printed=1202	ours
+AGREE	implicational relations on 10x10 (P_{10,10})	ours=261820760	printed=261820760	pf7a:p85
+AGREE	implicational 3x3, 4x4 vs answer 385's table	ours=(155, 1202)	printed=(155, 1202)	pf7a:p241 (answer 385)
+AGREE	max-closed 2x2: brute force vs poly-Bernoulli B_m^(-n)	ours=14	printed=14	ours
+AGREE	max-closed 2x3: brute force vs poly-Bernoulli B_m^(-n)	ours=46	printed=46	ours
+AGREE	max-closed 3x3: brute force vs poly-Bernoulli B_m^(-n)	ours=230	printed=230	ours
+AGREE	max-closed 3x4: brute force vs poly-Bernoulli B_m^(-n)	ours=1066	printed=1066	ours
+AGREE	max-closed 4x4: brute force vs poly-Bernoulli B_m^(-n)	ours=6902	printed=6902	ours
+AGREE	max-closed relations on 10x10 (Q_{10,10})	ours=8787513806478134	printed=8787513806478134	pf7a:p85 (poly-Bernoulli per answer 386)
+AGREE	CRC <=> median-closed on all 2x3 relations	ours=True	printed=True	pf7a:p85 (exercise 381)
+AGREE	CRC <=> median-closed on all 3x3 relations	ours=True	printed=True	pf7a:p85 (exercise 381)
+AGREE	CRC <=> median-closed on all 3x4 relations	ours=True	printed=True	pf7a:p85 (exercise 381)
+AGREE	CRC <=> median-closed on all 4x4 relations	ours=True	printed=True	pf7a:p85 (exercise 381)
+AGREE	Fig.119: complete and two-fan are CRC, correspondence is not	ours=(True, True, False)	printed=(True, True, False)	pf7a:p85
+AGREE	semilattice 1v3, 2v3	ours=(4, 4)	printed=(4, 4)	pf7a:p83
+AGREE	semilattice: x v y = max(x,y) otherwise	ours=True	printed=True	pf7a:p83
+AGREE	OR: 1-ary polymorphisms	ours=2	printed=2	pf7a:p87
+AGREE	OR: 2-ary polymorphisms	ours=6	printed=6	pf7a:p87
+AGREE	OR: 3-ary polymorphisms	ours=40	printed=40	pf7a:p87
+AGREE	OR: 4-ary polymorphisms	ours=1376	printed=1376	pf7a:p87
+AGREE	OR: 5-ary polymorphisms (independent-set count)	ours=1314816	printed=1314816	pf7a:p87
+AGREE	OR: 4-ary polymorphisms (independent-set count)	ours=1376	printed=1376	pf7a:p87
+AGREE	<=: 1-ary polymorphisms = monotone Boolean functions (Dedekind)	ours=3	printed=3	pf7a:p87 (values: Dedekind numbers, our own)
+AGREE	<=: 2-ary polymorphisms = monotone Boolean functions (Dedekind)	ours=6	printed=6	pf7a:p87 (values: Dedekind numbers, our own)
+AGREE	<=: 3-ary polymorphisms = monotone Boolean functions (Dedekind)	ours=20	printed=20	pf7a:p87 (values: Dedekind numbers, our own)
+AGREE	<=: 4-ary polymorphisms = monotone Boolean functions (Dedekind)	ours=168	printed=168	pf7a:p87 (values: Dedekind numbers, our own)
+AGREE	ternary OR: ternary polymorphisms	ours=38	printed=38	pf7a:p87
+AGREE	S_{0,2,3}: ternary polymorphisms	ours=9	printed=9	pf7a:p88
+AGREE	columns [001][010][011] tuples	ours=[(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)]	printed=[(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)]	pf7a:p89
+AGREE	(153) Rhat(x,y,z) = R(x,y,z) & R(x,z,z)	ours={(0, 0, 0), (1, 0, 1), (1, 1, 1), (0, 1, 1)}	printed={(0, 0, 0), (1, 0, 1), (1, 1, 1), (0, 1, 1)}	pf7a:p89
+AGREE	M has 20 ternary polymorphisms	ours=20	printed=20	pf7a:p89
+AGREE	M(x,y,z) = R(x,y,y) & R(y,z,z)	ours={(0, 0, 0), (0, 0, 1), (1, 1, 1), (0, 1, 1)}	printed={(0, 0, 0), (0, 0, 1), (1, 1, 1), (0, 1, 1)}	pf7a:p89
+AGREE	I_4({R}) solutions	ours=17	printed=17	pf7a:p89
+AGREE	(155) R = T(x,y,z) T(y,z,x) T(z,x,y)	ours={(1, 0, 1), (1, 1, 0), (0, 0, 0), (1, 1, 1), (0, 1, 1)}	printed={(1, 0, 1), (1, 1, 0), (0, 0, 0), (1, 1, 1), (0, 1, 1)}	pf7a:p89
+AGREE	(156) T = exists v,w: R(v,w,z) R(v,x,x) R(w,y,y)	ours={(1, 0, 1), (1, 1, 0), (0, 1, 0), (0, 0, 0), (1, 0, 0), (1, 1, 1), (0, 1, 1)}	printed={(1, 0, 1), (1, 1, 0), (0, 1, 0), (0, 0, 0), (1, 0, 0), (1, 1, 1), (0, 1, 1)}	pf7a:p89
+AGREE	I_4({R}) columns [0101][1010][1100] give T	ours={(1, 0, 1), (1, 1, 0), (0, 1, 0), (0, 0, 0), (1, 0, 0), (1, 1, 1), (0, 1, 1)}	printed={(1, 0, 1), (1, 1, 0), (0, 1, 0), (0, 0, 0), (1, 0, 0), (1, 1, 1), (0, 1, 1)}	pf7a:p89
+AGREE	S=S_1(x,y,z): I_1 has k solutions (projections only)	ours=1	printed=1	pf7a:p90 (potent: exercise 400)
+AGREE	S=S_1(x,y,z): I_2 has k solutions (projections only)	ours=2	printed=2	pf7a:p90 (potent: exercise 400)
+AGREE	S=S_1(x,y,z): I_3 has k solutions (projections only)	ours=3	printed=3	pf7a:p90 (potent: exercise 400)
+AGREE	S=S_1(x,y,z): I_4 has k solutions (projections only)	ours=4	printed=4	pf7a:p90 (potent: exercise 400)
+AGREE	(157) gadget columns [1001][1001][0111][0010][1011] give R	ours={(1, 1, 1, 0, 1), (0, 0, 1, 0, 0), (1, 1, 0, 0, 1), (0, 0, 1, 1, 1)}	printed={(1, 1, 1, 0, 1), (0, 0, 1, 0, 0), (1, 1, 0, 0, 1), (0, 0, 1, 1, 1)}	pf7a:p90
+AGREE	ternary shortcut: I_3 has 3 solutions	ours=3	printed=3	pf7a:p91
+AGREE	(160) gadget columns [122][012][012][102][010] give R	ours={(2, 2, 2, 2, 0), (1, 0, 0, 1, 0), (2, 1, 1, 0, 1)}	printed={(2, 2, 2, 2, 0), (1, 0, 0, 1, 0), (2, 1, 1, 0, 1)}	pf7a:p91
+AGREE	x!=y on 3 values: 1-ary polymorphisms = k*d!	ours=6	printed=6	pf7a:p91 (exercise 401)
+AGREE	x!=y on 3 values: 2-ary polymorphisms = k*d!	ours=12	printed=12	pf7a:p91 (exercise 401)
+AGREE	x!=y on 3 values: 3-ary polymorphisms = k*d!	ours=18	printed=18	pf7a:p91 (exercise 401)
+AGREE	essential arity of q, k=7, d=3	ours=5	printed=5	pf7a:p91
+AGREE	closed subsets of A	ours=['{}', '0', '1', '2', '01', '12', '012']	printed=['{}', '0', '1', '2', '01', '12', '012']	pf7a:p93
+AGREE	closed subsets of B	ours=['0', '01234', '02', '034', '13', '3', '{}']	printed=['0', '01234', '02', '034', '13', '3', '{}']	pf7a:p93
+AGREE	X={0,2}: closure	ours=012	printed=012	pf7a:p92
+AGREE	Theorem P: up/down are inverse bijections on closed sets	ours=True	printed=True	pf7a:p93
+AGREE	6x1+7x2+8x3 in clone of x+2y	ours=True	printed=True	pf7a:p94
+AGREE	7x1+8x2+9x3 in clone of x+2y	ours=False	printed=False	pf7a:p94
+AGREE	(176) exactly one odd coefficient <=> in clone (k=3, sum<=24)	ours=True	printed=True	pf7a:p95
+AGREE	G: ternary polymorphisms	ours=126760	printed=126760	pf7a:p98
+AGREE	G: ternary LWNU polymorphisms	ours=4	printed=4	pf7a:p98
+AGREE	(188) is a polymorphism of G and LWNU	ours=True	printed=True	pf7a:p98
+AGREE	(188) satisfies NU (182) exactly for (x,y) in	ours=[(0, 1), (0, 2), (0, 3), (1, 2), (2, 1), (3, 1), (3, 2)]	printed=[(0, 1), (0, 2), (0, 3), (1, 2), (2, 1), (3, 1), (3, 2)]	pf7a:p98
+AGREE	Z: 1-ary polymorphisms = k*4^(4^(k-1)-3^(k-1))	ours=1	printed=1	pf7a:p98
+AGREE	Z: 2-ary polymorphisms = k*4^(4^(k-1)-3^(k-1))	ours=8	printed=8	pf7a:p98
+AGREE	Z: 3-ary polymorphisms = k*4^(4^(k-1)-3^(k-1))	ours=49152	printed=49152	pf7a:p98
+AGREE	Z: ternary LWNU polymorphisms	ours=0	printed=0	pf7a:p98
+AGREE	Z: binary LWNU (commutative) polymorphisms	ours=0	printed=0	pf7a:p98
+
+73 agree, 0 differ
