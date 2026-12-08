@@ -3,7 +3,7 @@ label = "Gray codes for integer partitions"
 aliases = ["Savage's Gray code for partitions", "L(m,n) and M(m,n) paths"]
 type = "mathematical-object"
 summary = """Listings of all partitions of n in which each step adds 1 to one part and subtracts 1 from another, i.e. moves one Ferrers dot (pf3b p.15); there are 52 for n = 7 and 2,291,100,484 for n = 10, and Carla D. Savage (1989) gave recursive paths L(m,n), M(m,n), patched around the anomaly L(4,6) (pp.15-17, Theorem 7.2.1.4S)."""
-defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.15" }
@@ -14,3 +14,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

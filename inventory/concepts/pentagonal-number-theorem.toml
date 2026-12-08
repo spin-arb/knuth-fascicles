@@ -3,7 +3,7 @@ label = "Euler's pentagonal number theorem"
 aliases = ["Euler's identity (18) of Section 7.2.1.4"]
 type = "theorem"
 summary = """Euler's identity that prod (1 - z^k) has only coefficients 0 and +-1, at the generalised pentagonal exponents (pf3b p.5, eq. (18)), with a Ferrers-diagram proof in exercise 5.1.1-14; it yields the recurrence (20) for p(n) (p.6)."""
-defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4"]
 occurs_in = []
 relations = [
 
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

@@ -1,0 +1,41 @@
+concept	v4a_item	draft_item	printed_page	unit_label	concept_label	unit_record	label
+algorithm-7-2-1-3c	v4a:7.2.1.3:alg-C	pf3a:7.2.1.3:alg-C	367	Algorithm C (Chase's sequence)	Algorithm 7.2.1.3C (Chase's sequence)	agree	agree
+algorithm-7-2-1-3f	v4a:7.2.1.3:alg-F	pf3a:7.2.1.3:alg-F	361	Algorithm F (Filling a rucksack)	Algorithm 7.2.1.3F (Filling a rucksack)	agree	agree
+algorithm-7-2-1-3l	v4a:7.2.1.3:alg-L	pf3a:7.2.1.3:alg-L	358	Algorithm L (Lexicographic combinations)	Algorithm 7.2.1.3L (Lexicographic combinations)	agree	agree
+algorithm-7-2-1-3r	v4a:7.2.1.3:alg-R	pf3a:7.2.1.3:alg-R	363	Algorithm R (Revolving-door combinations)	Algorithm 7.2.1.3R (Revolving-door combinations)	agree	agree
+algorithm-7-2-1-3t	v4a:7.2.1.3:alg-T	pf3a:7.2.1.3:alg-T	359	Algorithm T (Lexicographic combinations)	Algorithm 7.2.1.3T (Lexicographic combinations, tuned)	agree	agree
+algorithm-7-2-1-4h	v4a:7.2.1.4:alg-H	pf3b:7.2.1.4:alg-H	392	Algorithm H (Partitions into m parts)	Algorithm 7.2.1.4H (Partitions into m parts)	agree	agree
+algorithm-7-2-1-4p	v4a:7.2.1.4:alg-P	pf3b:7.2.1.4:alg-P	392	Algorithm P (Partitions in reverse lexicographic order)	Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)	agree	agree
+algorithm-7-2-1-5h	v4a:7.2.1.5:alg-H	pf3b:7.2.1.5:alg-H	416	Algorithm H (Restricted growth strings in lexicographic order)	Algorithm 7.2.1.5H (Restricted growth strings in lexicographic order)	agree	agree
+algorithm-7-2-1-5m	v4a:7.2.1.5:alg-M	pf3b:7.2.1.5:alg-M	429	Algorithm M (Multipartitions in decreasing lexicographic order)	Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)	agree	agree
+alphametic	v4a:7.2.1.2:alg-T	pf2b:7.2.1.2:alg-T	323	Algorithm T (Plain change transitions)	Alphametic	agree	n/a (occurrence)
+alphametic	v4a:7.2.1.2:alg-X	pf2b:7.2.1.2:alg-X	334	Algorithm X (Lexicographic permutations with restricted prefixes)	Alphametic	agree	n/a (occurrence)
+balanced-gray-code	v4a:7.2.1.1:thm-D	pf2a:7.2.1.1:thm-D	294	Theorem D	Balanced Gray cycle	agree	n/a (occurrence)
+balanced-gray-code	v4a:7.2.1.1:cor-B	pf2a:7.2.1.1:cor-B	294	Corollary B	Balanced Gray cycle	agree	n/a (occurrence)
+cayley-graph	v4a:7.2.1.2:thm-R	pf2b:7.2.1.2:thm-R	338	Theorem R	Cayley graph	agree	n/a (occurrence)
+focus-pointers	v4a:7.2.1.1:alg-L	pf2a:7.2.1.1:alg-L	290	Algorithm L (Loopless Gray binary generation)	Focus pointers	agree	n/a (occurrence)
+focus-pointers	v4a:7.2.1.1:alg-H	pf2a:7.2.1.1:alg-H	300	Algorithm H (Loopless reflected mixed-radix Gray generation)	Focus pointers	agree	n/a (occurrence)
+focus-pointers	v4a:7.2.1.1:alg-K	pf2a:7.2.1.1:alg-K	301	Algorithm K (Loopless reflected subforest generation)	Focus pointers	agree	n/a (occurrence)
+loopless-generation	v4a:7.2.1.1:alg-L	pf2a:7.2.1.1:alg-L	290	Algorithm L (Loopless Gray binary generation)	Loopless generation	agree	n/a (occurrence)
+loopless-generation	v4a:7.2.1.1:alg-H	pf2a:7.2.1.1:alg-H	300	Algorithm H (Loopless reflected mixed-radix Gray generation)	Loopless generation	agree	n/a (occurrence)
+loopless-generation	v4a:7.2.1.1:alg-K	pf2a:7.2.1.1:alg-K	301	Algorithm K (Loopless reflected subforest generation)	Loopless generation	agree	n/a (occurrence)
+majorization	v4a:7.2.1.4:ex-54	pf3b:7.2.1.4:ex-54	412	exercise 54	Majorization of partitions	agree	n/a (occurrence)
+majorization	v4a:7.2.1.4:ex-55	pf3b:7.2.1.4:ex-55	412-413	exercise 55	Majorization of partitions	agree	n/a (occurrence)
+majorization	v4a:7.2.1.4:ex-56	pf3b:7.2.1.4:ex-56	413-414	exercise 56	Majorization of partitions	agree	n/a (occurrence)
+majorization	v4a:7.2.1.4:ex-57	pf3b:7.2.1.4:ex-57	414	exercise 57	Majorization of partitions	agree	n/a (occurrence)
+majorization	v4a:7.2.1.4:ex-58	pf3b:7.2.1.4:ex-58	414	exercise 58	Majorization of partitions	agree	n/a (occurrence)
+majorization	v4a:7.2.1.4:ex-63	pf3b:7.2.1.4:ex-63	414	exercise 63	Majorization of partitions	agree	n/a (occurrence)
+sims-table	v4a:7.2.1.2:lemma-S	pf2b:7.2.1.2:lemma-S	327	Lemma S	Sims table	agree	n/a (occurrence)
+sims-table	v4a:7.2.1.2:alg-G	pf2b:7.2.1.2:alg-G	329	Algorithm G (General permutation generator)	Sims table	agree	n/a (occurrence)
+sims-table	v4a:7.2.1.2:alg-H	pf2b:7.2.1.2:alg-H	335	Algorithm H (Dual permutation generator)	Sims table	agree	n/a (occurrence)
+theorem-7-2-1-3k	v4a:7.2.1.3:thm-K	pf3a:7.2.1.3:thm-K	372	Theorem K	Theorem 7.2.1.3K (Kruskal-Katona theorem)	agree	agree
+theorem-7-2-1-3l	v4a:7.2.1.3:thm-L	pf3a:7.2.1.3:thm-L	360	Theorem L	Theorem 7.2.1.3L (rank of a combination in lexicographic order)	agree	agree
+theorem-7-2-1-3m	v4a:7.2.1.3:thm-M	pf3a:7.2.1.3:thm-M	373	Theorem M	Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)	agree	agree
+theorem-7-2-1-3n	v4a:7.2.1.3:thm-N	pf3a:7.2.1.3:thm-N	365	Theorem N	Theorem 7.2.1.3N (near-perfect genlex listings)	agree	agree
+theorem-7-2-1-3p	v4a:7.2.1.3:thm-P	pf3a:7.2.1.3:thm-P	369	Theorem P	Theorem 7.2.1.3P (perfect schemes)	agree	agree
+theorem-7-2-1-3w	v4a:7.2.1.3:thm-W	pf3a:7.2.1.3:thm-W	376	Theorem W	Theorem 7.2.1.3W (Wang-Wang theorem on the discrete torus)	agree	agree
+theorem-7-2-1-4c	v4a:7.2.1.4:thm-C	pf3b:7.2.1.4:thm-C	403	Theorem C	Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)	agree	agree
+theorem-7-2-1-4d	v4a:7.2.1.4:thm-D	pf3b:7.2.1.4:thm-D	398	Theorem D	Theorem 7.2.1.4D (Dedekind's functional equation for P(z))	agree	agree
+theorem-7-2-1-4e	v4a:7.2.1.4:thm-E	pf3b:7.2.1.4:thm-E	400	Theorem E	Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)	agree	agree
+theorem-7-2-1-4h	v4a:7.2.1.4:thm-H	pf3b:7.2.1.4:thm-H	404	Theorem H	Theorem 7.2.1.4H (cost bound for Algorithm H)	agree	agree
+theorem-7-2-1-4s	v4a:7.2.1.4:thm-S	pf3b:7.2.1.4:thm-S	407	Theorem S	Theorem 7.2.1.4S (Savage's Gray paths for partitions)	agree	agree

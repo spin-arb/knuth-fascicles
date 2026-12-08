@@ -3,7 +3,7 @@ label = "Shadow (and upper shadow) of a set of combinations"
 aliases = ["lower shadow", "upper shadow", "Kruskal's function kappa_t N"]
 type = "mathematical-object"
 summary = """The shadow of a t-combination is the set of its (t-1)-element subsets, and the shadow of a family A the union of its members' shadows; the upper shadow adds one element from a universe U; both apply to multicombinations too (pf3a p.18). Minimal shadow sizes are given by Kruskal's function kappa_t N (p.19) and approximated with Takagi's function (p.20, Fig. 27)."""
-defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "combination", standing = "observed", evidence = "pf3a p.18" },
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

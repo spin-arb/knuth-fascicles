@@ -3,7 +3,7 @@ label = "Combinatorial number system"
 aliases = ["combinatorial representation of degree t", "combinadic"]
 type = "notation"
 summary = """Every nonnegative N is written uniquely as a sum of binomial coefficients C(c_t,t)+...+C(c_1,1) with c_t > ... > c_1 >= 0; Theorem 7.2.1.3L shows this sum is the rank of c_t...c_1 in lexicographic order (pf3a p.6, eq. (20)), with a citation to Ernesto Pascal (1887). An 'alternating' variant ranks combinations in revolving-door order (p.9)."""
-defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "combination", standing = "observed", evidence = "pf3a p.6: the representation is read off a t-combination" }
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

@@ -1,0 +1,27 @@
+concept	locator	carried_page	region	contents_span	verdict
+bell-number	v4a:7.2.1.5	418	text	415-440	agree
+binomial-tree	v4a:7.2.1.3	360	text	355-390	agree
+chases-sequence	v4a:7.2.1.3	365	text	355-390	agree
+combination	v4a:7.2.1.3	355	text	355-390	agree
+combinatorial-number-system	v4a:7.2.1.3	360	text	355-390	agree
+conjugate-partition	v4a:7.2.1.4	394	text	390-415	agree
+ferrers-diagram	v4a:7.2.1.4	393	text	390-415	agree
+gray-path	v4a:7.2.1.1	315	text	281-319	agree
+integer-partition	v4a:7.2.1.4	390	text	390-415	agree
+monotonic-gray-code	v4a:7.2.1.1	690	answers		not checked (contents give no per-section answer pages)
+multiset-combination	v4a:7.2.1.3	370	text	355-390	agree
+multiset-partition	v4a:7.2.1.5	428	text	415-440	agree
+near-perfect-combination-scheme	v4a:7.2.1.3	365	text	355-390	agree
+partition-function	v4a:7.2.1.4	395	text	390-415	agree
+partition-gray-code	v4a:7.2.1.4	405	text	390-415	agree
+partition-into-m-parts	v4a:7.2.1.4	394	text	390-415	agree
+pentagonal-number-theorem	v4a:7.2.1.4	395	text	390-415	agree
+random-set-partition	v4a:7.2.1.5	426	text	415-440	agree
+restricted-growth-string	v4a:7.2.1.5	416	text	415-440	agree
+revolving-door-gray-code	v4a:7.2.1.3	362	text	355-390	agree
+set-partition-gray-code	v4a:7.2.1.5	417	text	415-440	agree
+set-partition	v4a:7.2.1.5	415	text	415-440	agree
+shadow	v4a:7.2.1.3	372	text	355-390	agree
+stirling-subset-number	v4a:7.2.1.5	424	text	415-440	agree
+universal-cycle-of-permutations	v4a:7.2.1.2	722	answers		not checked (contents give no per-section answer pages)
+walsh-function	v4a:7.2.1.1	685	answers		not checked (contents give no per-section answer pages)

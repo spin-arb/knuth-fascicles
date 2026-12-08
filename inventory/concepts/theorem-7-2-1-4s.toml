@@ -3,7 +3,7 @@ label = "Theorem 7.2.1.4S (Savage's Gray paths for partitions)"
 aliases = []
 type = "theorem"
 summary = """The recursively defined Gray paths L(m,n) and M(m,n) exist for all partitions with the stated bounds, except for the anomalous L(4,6), which is patched (pf3b p.17), following Carla D. Savage (1989)."""
-defined_in = ["v4f3:7.2.1.4:thm-S", "v4f3:7.2.1.4", "pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4:thm-S", "v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4:thm-S"]
 occurs_in = []
 relations = [
   { rel = "proves", to = "partition-gray-code", standing = "observed", evidence = "pf3b p.17" }
@@ -13,3 +13,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

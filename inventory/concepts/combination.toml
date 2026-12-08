@@ -3,7 +3,7 @@ label = "Combination ((s,t)-combination)"
 aliases = ["t-combination of n things", "(s,t)-combination", "k-subset"]
 type = "mathematical-object"
 summary = """A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabulated for s = t = 3 in Table 1 (pp.2-3)."""
-defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3"]
 occurs_in = ["pf3b:7.2.1.4"]
 relations = [
   { rel = "specialises", to = "multiset-permutation", standing = "observed", evidence = "pf3a p.4: (s,t)-combinations as bit strings are the permutations of the multiset {s*0, t*1}" },
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: multiset-permutation
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

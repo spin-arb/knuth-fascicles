@@ -3,7 +3,7 @@ label = "Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)"
 aliases = ["Macaulay's theorem"]
 type = "theorem"
 summary = """The multiset analogue of Theorem 7.2.1.3K: the N lexicographically smallest t-multicombinations have the smallest shadow (pf3a p.19), going back to F. S. Macaulay; Whipple's proof method (1928) is the one extended to Theorem 7.2.1.3W (p.22)."""
-defined_in = ["v4f3:7.2.1.3:thm-M", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:thm-M", "v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3:thm-M"]
 occurs_in = []
 relations = [
   { rel = "proves", to = "shadow", standing = "observed", evidence = "pf3a p.19" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

@@ -4,7 +4,7 @@ aliases = ["dominance order", "alpha majorizes beta", "alpha >= beta (majorizati
 type = "mathematical-object"
 summary = """The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62)."""
 defined_in = ["pf0a:7", "v4f3:7.2.1.4", "pf3b:7.2.1.4"]
-occurs_in = ["pf0a:7:lemma-M", "pf0a:7:cor-H", "pf3b:7.2.1.4:ex-54", "pf3b:7.2.1.4:ex-55", "pf3b:7.2.1.4:ex-56", "pf3b:7.2.1.4:ex-57", "pf3b:7.2.1.4:ex-58", "pf3b:7.2.1.4:ex-63", "pf3b:7.2.1.4:fig-32"]
+occurs_in = ["pf0a:7:lemma-M", "pf0a:7:cor-H", "pf3b:7.2.1.4:ex-54", "pf3b:7.2.1.4:ex-55", "pf3b:7.2.1.4:ex-56", "pf3b:7.2.1.4:ex-57", "pf3b:7.2.1.4:ex-58", "pf3b:7.2.1.4:ex-63", "pf3b:7.2.1.4:fig-32", "v4a:7.2.1.4:ex-54", "v4a:7.2.1.4:ex-55", "v4a:7.2.1.4:ex-56", "v4a:7.2.1.4:ex-57", "v4a:7.2.1.4:ex-58", "v4a:7.2.1.4:ex-63"]
 relations = [
   { rel = "applied-to", to = "graphical-degree-sequence", standing = "observed", evidence = "pf0a:7 p.30, Lemma M (sources/registry.tsv:fasc0a.ps.gz)" },
   { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ..." },
@@ -36,3 +36,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: term:gale-ryser-theorem, term:muirhead-inequality (see pf3b 7.2.1.4.exercise-semantics.tsv)
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

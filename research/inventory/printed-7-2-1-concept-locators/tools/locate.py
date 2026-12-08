@@ -91,21 +91,24 @@ def main():
                         elif l in dpage and dpage[l][0] == draft:
                             named.append((dpage[l][1], f"draft page of named printed item {l} (item alignment)"))
                     pages = sorted(set(named))
-                items = []
+                items = {}  # named draft item -> the list its printed item joins
                 m = re.match(r"(algorithm|theorem)-" + sec.replace(".", "-") + r"([a-z])(-[a-z-]+)?$", d["id"])
                 if m:
-                    items.append(f"{draft}:{sec}:{'alg' if m.group(1) == 'algorithm' else 'thm'}-{m.group(2).upper()}{m.group(3) or ''}")
-                items += [l for l in locs if l.startswith(f"{draft}:{sec}:") and l not in items]
-                items = [i for i in items if i in a4]
+                    items[f"{draft}:{sec}:{'alg' if m.group(1) == 'algorithm' else 'thm'}-{m.group(2).upper()}{m.group(3) or ''}"] = key
+                for k2 in ("defined_in", "occurs_in"):
+                    for l in lists[k2]:
+                        if l.startswith(f"{draft}:{sec}:"):
+                            items.setdefault(l, k2)
+                items = {i: k2 for i, k2 in items.items() if i in a4}
                 for work in ["v4a"] + ([FASC[sec]] if sec in FASC else []):
                     if any(l == f"{work}:{sec}" or l.startswith(f"{work}:{sec}:") for l in locs):
                         continue
                     if work == "v4a" and items:
-                        for it in items:
+                        for it, k2 in items.items():
                             r = a4[it]
-                            rows.append({"concept": d["id"], "list": key, "draft_locator": dl, "work": work, "printed_locator": r["v4a_item"], "standing": r["standing"],
+                            rows.append({"concept": d["id"], "list": k2, "draft_locator": dl, "work": work, "printed_locator": r["v4a_item"], "standing": r["standing"],
                                          "basis": f"item alignment {it} -> {r['v4a_item']} printed p.{r['printed_page']} ({r['basis']})"})
-                            adds.append((key, r["v4a_item"]))
+                            adds.append((k2, r["v4a_item"]))
                         continue
                     loc = std = basis = None
                     cands = [s for s in segs if s["draft"] == draft and s["section"] == sec] if work == "v4a" else [z for z in zones[work] if z["draft"] == draft]
@@ -127,7 +130,7 @@ def main():
                 mm = pat.search(txt)
                 inner = mm.group(2)
                 txt = txt[:mm.start()] + f"{key} = [{inner}{', ' if inner.strip() else ''}\"{loc}\"]" + txt[mm.end():]
-            note = "# printed locators for the 7.1.1-7.1.4/7.2.1.1-7.2.1.5 drafts added 2026-12-08 from the draft item alignment and page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-1-7-2-1-concept-locators/data/locators.tsv"
+            note = "# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv"
             if note not in txt:
                 txt = txt.rstrip("\n") + "\n" + note + "\n"
             open(p, "w", encoding="utf-8").write(txt)

@@ -3,7 +3,7 @@ label = "Stirling numbers of the second kind (set partitions into m blocks)"
 aliases = ["{n over m} for set partitions", "Stirling subset numbers"]
 type = "sequence"
 summary = """The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estimates them uniformly in m by the saddle point method (an asymptotic expansion first obtained by Moser and Wyman, 1957), locates the block count of the largest one (eq. (47)) and compares it with the Bell number."""
-defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5", "v4a:7.2.1.5"]
 occurs_in = []
 relations = [
   { rel = "specialises", to = "bell-number", standing = "observed", evidence = "pf3b p.34: summing over m gives varpi_n" }
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

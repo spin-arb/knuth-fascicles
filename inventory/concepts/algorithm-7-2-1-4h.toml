@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.4H (Partitions into m parts)"
 aliases = ["Hindenburg's method"]
 type = "algorithm"
 summary = """Visits all partitions of n into exactly m parts in colex order, as in C. F. Hindenburg's 1779 dissertation; usually only a_1 and a_2 change (pf3b p.2, steps H1-H6). It lists partitions in lexicographic order of their conjugates (p.4); Theorem 7.2.1.4H bounds its cost."""
-defined_in = ["v4f3:7.2.1.4:alg-H", "v4f3:7.2.1.4", "pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4:alg-H", "v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4:alg-H"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "partition-into-m-parts", standing = "observed", evidence = "pf3b p.2" },
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

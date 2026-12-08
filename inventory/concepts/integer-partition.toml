@@ -3,7 +3,7 @@ label = "Partition of an integer"
 aliases = ["partition", "integer partition"]
 type = "mathematical-object"
 summary = """A way to write n as a sum of positive integers without regard to order, formally a nonincreasing sequence a_1 >= a_2 >= ... summing to n; the number of nonzero terms is its number of parts (pf3b p.1). Other representations: part counts c_1...c_n (p.3), Ferrers diagrams, conjugates, and the rim as an (n,n)-combination with n inversions (pp.3-5). Five of Stanley's Twelvefold Way entries involve partitions (pp.0-1)."""
-defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4"]
 occurs_in = ["pf3b:7.2.1.5"]
 relations = [
   { rel = "counts", to = "partition-function", standing = "observed", evidence = "pf3b p.5: p(n) is the number of partitions of n" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

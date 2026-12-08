@@ -3,7 +3,7 @@ label = "Balanced Gray cycle"
 aliases = ["balanced Gray code"]
 type = "mathematical-object"
 summary = """A Gray cycle whose transition counts (how often each coordinate changes) are as nearly equal as possible; Theorem D and Corollary B of 7.2.1.1 show balanced n-bit cycles exist, after Tootill's 4-bit example, and err4f2 adds the title to exercise 51 and an explicit proof with the Bakos-Adam-Pollak history to answer 51."""
-defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1:thm-D", "pf2a:7.2.1.1:cor-B"]
+defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1:thm-D", "pf2a:7.2.1.1:cor-B", "v4a:7.2.1.1:thm-D", "v4a:7.2.1.1:cor-B"]
 occurs_in = ["v4f2:7.2.1.1:ex-51", "v4f2:7.2.1.1:ans-51"]
 relations = [
   { rel = "specialises", to = "gray-cycle", standing = "observed", evidence = "pf2a p.14 = v4f2 p.14 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Tootill's cycle and Theorem D" },
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

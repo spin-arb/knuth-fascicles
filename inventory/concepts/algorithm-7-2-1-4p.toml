@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)"
 aliases = ["McKay's partition algorithm"]
 type = "algorithm"
 summary = """Visits all partitions of n from 'n' down to '11...1', tracking the last part q that exceeds 1; the common case just splits a trailing 2 into 1+1 (pf3b p.2, steps P1-P6, following J. K. S. McKay, 1970). Its step counts are expressed exactly through p(n) on pp.13-14."""
-defined_in = ["v4f3:7.2.1.4:alg-P", "v4f3:7.2.1.4", "pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4:alg-P", "v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4:alg-P"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "integer-partition", standing = "observed", evidence = "pf3b p.2" }
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

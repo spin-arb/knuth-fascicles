@@ -3,7 +3,7 @@ label = "Universal cycle of permutations"
 aliases = []
 type = "mathematical-object"
 summary = """A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols whose successive windows correspond one-to-one with the permutations; err4f2 adds Williams's explicit constructions as exercise and answer 112 (via Hamiltonian cycles in a two-generator Cayley graph) and moves the counting problem to exercise 113."""
-defined_in = ["v4f2:7.2.1.2:ex-111", "pf2b:7.2.1.2"]
+defined_in = ["v4f2:7.2.1.2:ex-111", "pf2b:7.2.1.2", "v4a:7.2.1.2"]
 occurs_in = ["v4f2:7.2.1.2:ex-112", "v4f2:7.2.1.2:ans-112", "v4f2:7.2.1.2:ans-113"]
 relations = [
   { rel = "requires", to = "cayley-graph", standing = "observed", evidence = "err4f2.textxt:67 (sources/knuth/errata/err4f2.textxt): exercise 112(a) equates universal cycles with Cayley-graph Hamiltonian cycles" },
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

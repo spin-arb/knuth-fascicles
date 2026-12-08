@@ -3,7 +3,7 @@ label = "Binomial tree T_n"
 aliases = ["binomial trees"]
 type = "data-structure"
 summary = """The trees T_n in which T_n is T_{n-1} with an extra copy of T_{n-1} attached (pf3a p.6, eq. (21)), so level t has C(n,t) nodes and root-to-node label paths list the t-combinations in lexicographic order; Algorithms 7.2.1.3L and T traverse one level, and Algorithm F explores the tree in preorder (pp.6-7)."""
-defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "combination", standing = "observed", evidence = "pf3a p.6: level-t paths of T_n are the t-combinations" }
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

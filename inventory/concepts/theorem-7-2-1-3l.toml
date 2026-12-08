@@ -3,7 +3,7 @@ label = "Theorem 7.2.1.3L (rank of a combination in lexicographic order)"
 aliases = ["Lehmer's rank formula"]
 type = "theorem"
 summary = """The combination c_t...c_2c_1 is visited after exactly C(c_t,t)+...+C(c_2,2)+C(c_1,1) others by Algorithms 7.2.1.3L and T, a property noticed by Derrick Lehmer (1964) (pf3a pp.5-6); it underlies the combinatorial number system."""
-defined_in = ["v4f3:7.2.1.3:thm-L", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:thm-L", "v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3:thm-L"]
 occurs_in = []
 relations = [
   { rel = "proves", to = "combinatorial-number-system", standing = "observed", evidence = "pf3a p.6" },
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv
