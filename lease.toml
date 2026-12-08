@@ -1,13 +1,13 @@
-id = "open-questions--pf14a-ex16-tchoukaillon-graphs"
+id = "reproduce-and-verify--pf8a-knight-tours-4x8"
 holder = "claude-code"
-instance = "e69269c0cfe6631c"
-session = "aa2f55497f1f"
-claimed_at = "2026-12-08T11:57:17+00:00"
-expires = "2026-12-08T19:57:17+00:00"
-owned_paths = ["research/open-questions/pf14a-ex16-tchoukaillon-graphs/"]
-mechanisms = ["oq:pf14a:ex-16"]
-programmes = ["open-questions"]
-question = "pf14a exercise 16 [46]: does a Tchoukaillon graph (one that may drive Hopcroft-Karp Algorithm H to satisfy exercise 15(a)'s equal-length, minimum-SAP assumption every round) exist for every s? Formalise the condition, verify answer 15(d)'s s=16 example mechanically, establish free literature status, and search small s computationally."
-checkpoint = "claude/project-thread-lpvrb3"
+instance = "90672085113914ed"
+session = "f107c5d2ae53"
+claimed_at = "2026-12-08T11:57:27+00:00"
+expires = "2026-12-08T14:57:27+00:00"
+owned_paths = ["research/verify/pf8a-knight-tours-4x8/"]
+mechanisms = ["verify:pf8a:ans-37"]
+programmes = ["reproduce-and-verify"]
+question = "Does independent enumeration reproduce pf8a answer 37 (p.77): per-start counts 7630, 2740, 2066, 3108 from row-1 cells 1-4 of the 4x8 board, none from row 2, total 62,176 tours all open, 1904 tours whose sloka permutation is a single cycle, and only two tours (answer 36(ii)'s and its reversed 180-degree rotation) admitting 12 distinct syllables?"
+checkpoint = "claude/project-thread-uc7isr"
 base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
 released = false
