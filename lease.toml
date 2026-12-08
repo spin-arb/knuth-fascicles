@@ -11,4 +11,4 @@ question = "Which of the 11 provisional err1f1 rows can be raised to observed by
 draws_on = ["research/errata/err1f1@567dba683b5b739e2ce1aa7f66cf7635ebc883bf", "research/inventory/v1f1-mmix-draft@567dba683b5b739e2ce1aa7f66cf7635ebc883bf"]
 checkpoint = "claude/project-thread-85fpak"
 base = "567dba683b5b739e2ce1aa7f66cf7635ebc883bf"
-released = false
+released = true
