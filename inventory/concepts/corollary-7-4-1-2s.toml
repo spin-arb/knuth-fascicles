@@ -11,7 +11,7 @@ relations = [
   { rel = "requires", to = "connected-component", standing = "observed", evidence = "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): the parenthetical restatement in terms of connected components" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "observed", evidence = "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.9: characterises the strong components through the depth-first forest; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

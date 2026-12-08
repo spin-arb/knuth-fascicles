@@ -1,0 +1,42 @@
+concept	rel	to	standing_before	verdict	standing_after	page	note
+strong-component	generalises	connected-component	provisional	kept-provisional	provisional	pf12a p.3, p.6	the pages state that an undirected graph is a digraph with two opposite arcs per edge (p.3) and define strong components (p.6), from which the identity follows, but no page says strong components generalise connected components
+theorem-7-4-1-2t	requires	lemma-7-4-1-2s	provisional	promote	observed	pf12a p.9, p.34 (answer 60)	the proof of Theorem T (answer 60) begins 'According to Lemma S' and rests on it; p.9 introduces LOW as the ingredient missing from Lemma S's structure
+algorithm-7-4-1-2d	implements	depth-first-search	observed	agree	observed	pf12a p.4	locator read: the page states the relation
+algorithm-7-4-1-2d	solves	graph-search	observed	agree	observed	pf12a p.4	locator read: the page states the relation
+algorithm-7-4-1-2q	solves	graph-search	observed	agree	observed	pf12a p.3	locator read: the page states the relation
+algorithm-7-4-1-2t	solves	strong-component	observed	agree	observed	pf12a p.10	locator read: the page states the relation
+algorithm-7-4-1-2t	implements	depth-first-search	observed	agree	observed	pf12a p.6	locator read: the page states the relation
+algorithm-7-4-1-2t	attributed-to	person:robert-e-tarjan	observed	agree	observed	pf12a p.6	locator read: the page states the relation
+algorithm-7-4-1-2w	variant-of	algorithm-7-4-1-2t	observed	agree	observed	pf12a p.14	locator read: the page states the relation
+algorithm-7-4-1-2w	solves	weak-component	observed	agree	observed	pf12a p.14	locator read: the page states the relation
+algorithm-7-4-1-2w	solves	strong-component	observed	agree	observed	pf12a p.14	locator read: the page states the relation
+algorithm-7-4-1-2w	attributed-to	person:robert-e-tarjan	observed	agree	observed	pf12a p.13	locator read: the page states the relation
+algorithm-7-5-1h	solves	bipartite-matching	observed	agree	observed	pf14a p.4	locator read: the page states the relation
+algorithm-7-5-1h	implements	augmenting-path	observed	agree	observed	pf14a p.2	locator read: the page states the relation
+algorithm-7-5-1h	attributed-to	person:john-hopcroft	observed	agree	observed	pf14a p.2	locator read: the page states the relation
+algorithm-7-5-1h	attributed-to	person:richard-m-karp	observed	agree	observed	pf14a p.2	locator read: the page states the relation
+augmenting-path	applied-to	bipartite-matching	observed	agree	observed	pf14a p.1	locator read: the page states the relation
+augmenting-path	attributed-to	person:claude-berge	observed	agree	observed	pf14a p.1	locator read: the page states the relation
+corollary-7-4-1-2s	requires	lemma-7-4-1-2s	observed	agree	observed	pf12a p.9	locator read: the page states the relation
+corollary-7-4-1-2s	requires	strong-component	observed	agree	observed	pf12a p.9	locator read: the page states the relation
+corollary-7-4-1-2s	requires	connected-component	observed	agree	observed	pf12a p.9	locator read: the page states the relation
+corollary-7-5-1k	analyses	algorithm-7-5-1h	observed	agree	observed	pf14a p.5	locator read: the page states the relation
+corollary-7-5-1k	requires	theorem-7-5-1h	observed	agree	observed	pf14a p.5	locator read: the page states the relation
+depth-first-search	applied-to	graph-search	observed	agree	observed	pf12a p.4	locator read: the page states the relation
+depth-first-search	attributed-to	person:nils-nilsson	observed	agree	observed	pf12a p.16	locator read: the page states the relation
+depth-first-search	attributed-to	person:charles-pierre-tremaux	observed	agree	observed	pf12a p.16	locator read: the page states the relation
+depth-first-search	attributed-to	person:john-hopcroft	observed	agree	observed	pf12a p.16	locator read: the page states the relation
+depth-first-search	attributed-to	person:robert-e-tarjan	observed	agree	observed	pf12a p.16	locator read: the page states the relation
+lemma-7-4-1-2s	analyses	algorithm-7-4-1-2t	observed	agree	observed	pf12a p.8	locator read: the page states the relation
+lemma-7-4-1-2s	requires	depth-first-search	observed	agree	observed	pf12a p.8	locator read: the page states the relation
+lemma-7-4-1-2s	requires	strong-component	observed	agree	observed	pf12a p.8	locator read: the page states the relation
+lemma-7-4-1-2s	attributed-to	person:edsger-w-dijkstra	observed	agree	observed	pf12a p.16	locator read: the page states the relation
+lemma-7-4-1-2w	requires	weak-component	observed	agree	observed	pf12a p.12	locator read: the page states the relation
+strong-component	attributed-to	person:frank-harary	observed	agree	observed	pf12a p.16	locator read: the page states the relation
+theorem-7-4-1-2d	analyses	algorithm-7-4-1-2d	observed	agree	observed	pf12a p.6	locator read: the page states the relation
+theorem-7-4-1-2d	requires	depth-first-search	observed	agree	observed	pf12a p.6	locator read: the page states the relation
+theorem-7-4-1-2t	analyses	algorithm-7-4-1-2t	observed	agree	observed	pf12a p.10	locator read: the page states the relation
+theorem-7-4-1-2t	attributed-to	person:robert-e-tarjan	observed	agree	observed	pf12a p.9	locator read: the page states the relation
+theorem-7-5-1h	analyses	algorithm-7-5-1h	observed	agree	observed	pf14a p.5	locator read: the page states the relation
+theorem-7-5-1h	requires	augmenting-path	observed	agree	observed	pf14a p.5	locator read: the page states the relation
+weak-component	requires	strong-component	observed	agree	observed	pf12a p.11	locator read: the page states the relation

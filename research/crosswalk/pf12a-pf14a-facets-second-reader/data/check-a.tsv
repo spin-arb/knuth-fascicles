@@ -1,0 +1,38 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-4-1-2d	wikidata	Q816319	closeMatch	yes	'depth-first search' (rev 2576314042, enwiki 'Depth-first search'; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)
+algorithm-7-4-1-2d	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7-4-1-2q	wikidata	Q907955	broadMatch	yes	'graph traversal' (rev 2484891731, enwiki 'Graph traversal'; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)
+algorithm-7-4-1-2q	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7-4-1-2t	acm-ccs-2012	10010917	broadMatch	no	
+algorithm-7-4-1-2t	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7-4-1-2t	msc2020	68R10	broadMatch	yes	Graph theory (including graph drawing) in computer science
+algorithm-7-4-1-2t	msc2020	05C40	relatedMatch	yes	Connectivity
+algorithm-7-4-1-2w	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7-4-1-2w	msc2020	05C40	relatedMatch	yes	Connectivity
+algorithm-7-5-1h	wikidata	Q730933	relatedMatch	yes	'Dinic's algorithm' (rev 2569275136, enwiki 'Dinic's algorithm'; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)
+algorithm-7-5-1h	msc2020	05C70	broadMatch	yes	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)
+algorithm-7-5-1h	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7-5-1h	msc2020	68R10	broadMatch	yes	Graph theory (including graph drawing) in computer science
+augmenting-path	msc2020	05C70	broadMatch	yes	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)
+bipartite-matching	msc2020	05C70	broadMatch	yes	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)
+bipartite-matching	msc2020	05D15	broadMatch	yes	Transversal (matching) theory
+bipartite-matching	msc2020	68R10	broadMatch	yes	Graph theory (including graph drawing) in computer science
+connected-component	msc2020	05C40	broadMatch	yes	Connectivity
+corollary-7-4-1-2s	msc2020	05C40	broadMatch	yes	Connectivity
+corollary-7-5-1k	msc2020	68W40	broadMatch	yes	Analysis of algorithms
+corollary-7-5-1k	msc2020	05C85	relatedMatch	yes	Graph algorithms (graph-theoretic aspects)
+depth-first-search	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+depth-first-search	msc2020	68R10	broadMatch	yes	Graph theory (including graph drawing) in computer science
+graph-search	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+graph-search	msc2020	68R10	broadMatch	yes	Graph theory (including graph drawing) in computer science
+lemma-7-4-1-2s	msc2020	05C40	broadMatch	yes	Connectivity
+lemma-7-4-1-2w	msc2020	05C40	broadMatch	yes	Connectivity
+strong-component	msc2020	05C40	broadMatch	yes	Connectivity
+strong-component	msc2020	05C20	broadMatch	yes	Directed graphs (digraphs), tournaments
+theorem-7-4-1-2d	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+theorem-7-4-1-2t	msc2020	05C40	broadMatch	yes	Connectivity
+theorem-7-4-1-2t	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+theorem-7-5-1h	msc2020	05C70	broadMatch	yes	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)
+theorem-7-5-1h	msc2020	68W40	relatedMatch	yes	Analysis of algorithms
+weak-component	msc2020	05C40	broadMatch	yes	Connectivity
+weak-component	msc2020	05C20	broadMatch	yes	Directed graphs (digraphs), tournaments

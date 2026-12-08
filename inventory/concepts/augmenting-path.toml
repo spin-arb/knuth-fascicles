@@ -12,7 +12,7 @@ relations = [
 facets = [
   { scheme = "wikidata", code = "Q552367", match = "relatedMatch", standing = "observed", evidence = "Wikidata Q552367 rev 2454571347 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Berge's lemma', description 'theorem in graph theory'; Berge's lemma is the theorem that a matching is maximum iff it has no augmenting path; the item is the theorem, this record the technique" },
   { scheme = "wikipedia", code = "en:Berge's_theorem", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q552367 (rev 2454571347), title resolved by the Wikipedia API on 2026-12-04" },
-  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)" }
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "observed", evidence = "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.1: alternating paths that enlarge a matching (Berge); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:claude-berge

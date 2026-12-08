@@ -6,7 +6,7 @@ summary = """Vertices u and v of a digraph are in the same strong component when
 defined_in = ["pf12a:7.4.1.2"]
 occurs_in = []
 relations = [
-  { rel = "generalises", to = "connected-component", standing = "provisional", evidence = "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz) treats an undirected graph as a digraph with each edge as two opposite arcs, so mutual reachability there is reachability; the relation is our reading" },
+  { rel = "generalises", to = "connected-component", standing = "provisional", evidence = "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz) treats an undirected graph as a digraph with each edge as two opposite arcs, so mutual reachability there is reachability; the relation is our reading; second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader, pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.3, p.6: kept provisional: the pages state that an undirected graph is a digraph with two opposite arcs per edge (p.3) and define strong components (p.6), from which the identity follows, but no page says strong components generalise connected components" },
   { rel = "attributed-to", to = "person:frank-harary", standing = "observed", evidence = "pf12a:7.4.1.2 p.16 (sources/registry.tsv:fasc12a.ps.gz): the term 'strongly connected' introduced by Harary (1955)" }
 ]
 facets = [
@@ -14,8 +14,8 @@ facets = [
   { scheme = "wikipedia", code = "en:Strongly_connected_component", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q2003238 (rev 2541428628), title resolved by the Wikipedia API on 2026-12-04" },
   { scheme = "mathworld", code = "StronglyConnectedComponent", match = "exactMatch", standing = "observed", evidence = "https://mathworld.wolfram.com/StronglyConnectedComponent.html read 2026-12-04 (page description): maximal subdigraph with a directed path between every ordered pair of distinct vertices" },
   { scheme = "nist-dads", code = "stronglyConnectedCompo", match = "exactMatch", standing = "observed", evidence = "https://xlinux.nist.gov/dads/HTML/stronglyConnectedCompo.html read 2026-12-04 (Definition): maximal subgraph in which every vertex is reachable from every other" },
-  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" },
-  { scheme = "msc2020", code = "05C20", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments" }
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "observed", evidence = "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.6: classes of mutual reachability; 'strongly connected'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" },
+  { scheme = "msc2020", code = "05C20", match = "broadMatch", standing = "observed", evidence = "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.6: defined for any digraph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:frank-harary
