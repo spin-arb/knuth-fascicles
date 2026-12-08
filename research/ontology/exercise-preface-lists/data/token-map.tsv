@@ -1,0 +1,22 @@
+old_token	rows	new_tokens
+credit query (preface p.iv)	32	attribution-wanted
+credit query for the answer (preface p.iv)	1	attribution-wanted(answer)
+credit-wanted	100	attribution-wanted
+credited to unpublished work of Craige Schensted (preface p.iv)	3	credited-unpublished:Schensted
+credited-unpublished	1	credited-unpublished
+preface:attribution-wanted	448	attribution-wanted
+preface:credited-unpublished:Heule	1	credited-unpublished:Heule
+preface:credited-unpublished:Ira Gessel	1	credited-unpublished:Gessel
+preface:credited-unpublished:Nikolai Beluhov	2	credited-unpublished:Beluhov
+preface:credited-unpublished:answers:Pemantle/Pittel/Randall/Katz	3	unpublished-cited-in-answer:Pemantle+Pittel+Randall+Katz
+preface:research-problem	35	research-problem
+preface:unsolved-not-research-rated	1	unsolved-unrated
+preface:unsolved-question-in-answer	90	unsolved-in-answer
+research problem (preface p.iv)	9	research-problem
+research-level	22	research-problem
+research-topic	2	research-topic
+unresolved historical problems posed in the answer (preface p.iv)	1	historical-question-in-answer
+unsolved question posed in the answer (preface p.iv)	3	unsolved-in-answer
+unsolved question posed in the answer (preface p.iv, part (m))	1	unsolved-in-answer(m)
+unsolved-in-answer	10	unsolved-in-answer
+unsolved-in-answer,credit-wanted	5	unsolved-in-answer;attribution-wanted

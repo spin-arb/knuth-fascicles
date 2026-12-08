@@ -4,10 +4,10 @@ pf5a:mpr:ex-2	2	12	M32	32	false	pdf33	false			observed	sources/registry.tsv:fasc
 pf5a:mpr:ex-3	3	12	22	22	false	28	false			observed	sources/registry.tsv:fasc5a.ps.gz p.12; answer p.28
 pf5a:mpr:ex-4	4	12	22	22	false	28	false			observed	sources/registry.tsv:fasc5a.ps.gz p.12; answer p.28
 pf5a:mpr:ex-5	5	13	HM22	22	true	28	false			observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.28
-pf5a:mpr:ex-6	6	13	M22	22	true	28	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.28
+pf5a:mpr:ex-6	6	13	M22	22	true	28	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.28
 pf5a:mpr:ex-7	7	13	M30	30	false	28	false			observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.28
-pf5a:mpr:ex-8	8	13	M20	20	true	29	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.29
-pf5a:mpr:ex-9	9	13	M20	20	false	29	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.29
+pf5a:mpr:ex-8	8	13	M20	20	true	29	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.29
+pf5a:mpr:ex-9	9	13	M20	20	false	29	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.29
 pf5a:mpr:ex-10	10	13	M21	21	true	29	false			observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.29
 pf5a:mpr:ex-11	11	13	M20	20	false	29	false			observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.29
 pf5a:mpr:ex-12	12	13	21	21	false	29	false			observed	sources/registry.tsv:fasc5a.ps.gz p.13; answer p.29
@@ -17,7 +17,7 @@ pf5a:mpr:ex-15	15	14	12	12	false	29	false			observed	sources/registry.tsv:fasc5a
 pf5a:mpr:ex-16	16	14	M15	15	false	29	false			observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.29
 pf5a:mpr:ex-17	17	14	15	15	true	29	false			observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.29
 pf5a:mpr:ex-18	18	14	20	20	false	29	false			observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.29
-pf5a:mpr:ex-19	19	14	HM28	28	true	29	false	preface:attribution-wanted	nobody knows	observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.29
+pf5a:mpr:ex-19	19	14	HM28	28	true	29	false	attribution-wanted	nobody knows	observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.29
 pf5a:mpr:ex-20	20	14	M18	18	false	30	false			observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.30
 pf5a:mpr:ex-21	21	14	M20	20	false	30	false			observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.30
 pf5a:mpr:ex-22	22	14	M20	20	true	30	false			observed	sources/registry.tsv:fasc5a.ps.gz p.14; answer p.30
@@ -30,13 +30,13 @@ pf5a:mpr:ex-28	28	15	HM28	28	false	31	false			observed	sources/registry.tsv:fasc
 pf5a:mpr:ex-29	29	15	HM29	29	false	31	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.31
 pf5a:mpr:ex-30	30	15	HM34	34	false	32	false		conjectured	observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.32
 pf5a:mpr:ex-31	31	15	M20	20	true	32	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.32
-pf5a:mpr:ex-32	32	15	M21	21	false	32	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.32
-pf5a:mpr:ex-33	33	15	M20	20	false	33	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
+pf5a:mpr:ex-32	32	15	M21	21	false	32	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.32
+pf5a:mpr:ex-33	33	15	M20	20	false	33	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
 pf5a:mpr:ex-34	34	15	M17	17	false	33	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
 pf5a:mpr:ex-35	35	15	M22	22	true	33	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
 pf5a:mpr:ex-36	36	15	M21	21	false	33	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
 pf5a:mpr:ex-37	37	15	M20	20	true	33	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
-pf5a:mpr:ex-38	38	15	M26	26	false	33	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
+pf5a:mpr:ex-38	38	15	M26	26	false	33	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
 pf5a:mpr:ex-39	39	15	HM21	21	true	33	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
 pf5a:mpr:ex-40	40	15	M16	16	false	33	false			observed	sources/registry.tsv:fasc5a.ps.gz p.15; answer p.33
 pf5a:mpr:ex-41	41	16	HM21	21	false	33	false			observed	sources/registry.tsv:fasc5a.ps.gz p.16; answer p.33
@@ -71,7 +71,7 @@ pf5a:mpr:ex-69	69	18	M20	20	false	37	false			observed	sources/registry.tsv:fasc5
 pf5a:mpr:ex-70	70	19	M25	25	false	37	false			observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.37
 pf5a:mpr:ex-71	71	19	M21	21	false	38	false			observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.38
 pf5a:mpr:ex-72	72	19	M21	21	false	38	false			observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.38
-pf5a:mpr:ex-73	73	19	M24	24	false	38	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.38
+pf5a:mpr:ex-73	73	19	M24	24	false	38	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.38
 pf5a:mpr:ex-74	74	19	M20	20	false	38	false			observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.38
 pf5a:mpr:ex-75	75	19	M25	25	false	38	false			observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.38
 pf5a:mpr:ex-76	76	19	M20	20	false	38	false			observed	sources/registry.tsv:fasc5a.ps.gz p.19; answer p.38
@@ -86,7 +86,7 @@ pf5a:mpr:ex-84	84	20	HM21	21	false	39	false			observed	sources/registry.tsv:fasc
 pf5a:mpr:ex-85	85	20	M20	20	false	39	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.39
 pf5a:mpr:ex-86	86	20	M22	22	true	39	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.39
 pf5a:mpr:ex-87	87	20	M18	18	false	39	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.39
-pf5a:mpr:ex-88	88	20	HM30	30	true	39	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.39
+pf5a:mpr:ex-88	88	20	HM30	30	true	39	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.39
 pf5a:mpr:ex-89	89	20	M17	17	false	40	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.40
 pf5a:mpr:ex-90	90	20	HM25	25	false	40	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.40
 pf5a:mpr:ex-91	91	20	M20	20	false	40	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.40
@@ -94,7 +94,7 @@ pf5a:mpr:ex-92	92	20	M20	20	true	40	false			observed	sources/registry.tsv:fasc5a
 pf5a:mpr:ex-93	93	20	M20	20	false	40	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.40
 pf5a:mpr:ex-94	94	20	M22	22	true	40	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.40
 pf5a:mpr:ex-95	95	20	M20	20	false	40	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.40
-pf5a:mpr:ex-96	96	20	HM22	22	false	41	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.41
+pf5a:mpr:ex-96	96	20	HM22	22	false	41	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.41
 pf5a:mpr:ex-97	97	20	HM21	21	true	41	false			observed	sources/registry.tsv:fasc5a.ps.gz p.20; answer p.41
 pf5a:mpr:ex-98	98	21	M21	21	true	41	false			observed	sources/registry.tsv:fasc5a.ps.gz p.21; answer p.41
 pf5a:mpr:ex-99	99	21	HM30	30	false	41	false			observed	sources/registry.tsv:fasc5a.ps.gz p.21; answer p.41
@@ -129,4 +129,4 @@ pf5a:mpr:ex-127	127	25	HM30	30	false	48	false			observed	sources/registry.tsv:fa
 pf5a:mpr:ex-128	128	25	HM26	26	true	48	false			observed	sources/registry.tsv:fasc5a.ps.gz p.25; answer p.48
 pf5a:mpr:ex-129	129	26	HM28	28	false	49	false			observed	sources/registry.tsv:fasc5a.ps.gz p.26; answer p.49
 pf5a:mpr:ex-130	130	26	HM30	30	false	49	false			observed	sources/registry.tsv:fasc5a.ps.gz p.26; answer p.49
-pf5a:mpr:ex-131	131	26	HM30	30	false	50	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.26; answer p.50
+pf5a:mpr:ex-131	131	26	HM30	30	false	50	false	attribution-wanted		observed	sources/registry.tsv:fasc5a.ps.gz p.26; answer p.50

@@ -13,7 +13,7 @@ pf0b:7.1.1:ex-11	11	34	M25	25	false	52	false			observed	sources/registry.tsv:fas
 pf0b:7.1.1:ex-12	12	34	M23	23	true	52	false			observed	sources/registry.tsv:fasc0b.ps.gz p.34; answer p.52
 pf0b:7.1.1:ex-13	13	34	20	20	true	52	false			observed	sources/registry.tsv:fasc0b.ps.gz p.34; answer p.52
 pf0b:7.1.1:ex-14	14	34	20	20	false	53	false			observed	sources/registry.tsv:fasc0b.ps.gz p.34; answer p.53
-pf0b:7.1.1:ex-15	15	35	M20	20	true	53	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.53
+pf0b:7.1.1:ex-15	15	35	M20	20	true	53	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.53
 pf0b:7.1.1:ex-16	16	35	13	13	false	53	false			observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.53
 pf0b:7.1.1:ex-17	17	35	10	10	false	53	false			observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.53
 pf0b:7.1.1:ex-18	18	35	20	20	true	53	false			observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.53
@@ -23,34 +23,34 @@ pf0b:7.1.1:ex-21	21	35	M20	20	false	53	false			observed	sources/registry.tsv:fas
 pf0b:7.1.1:ex-22	22	35	20	20	false	53	false			observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.53
 pf0b:7.1.1:ex-23	23	35	15	15	false	53	false			observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.53
 pf0b:7.1.1:ex-24	24	35	M20	20	false	54	false			observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.54
-pf0b:7.1.1:ex-25	25	35	M21	21	false	54	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.54
+pf0b:7.1.1:ex-25	25	35	M21	21	false	54	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.54
 pf0b:7.1.1:ex-26	26	35	M23	23	false	54	false			observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.54
-pf0b:7.1.1:ex-27	27	35	M31	31	false	54	false	unsolved question posed in the answer (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.54
+pf0b:7.1.1:ex-27	27	35	M31	31	false	54	false	unsolved-in-answer		observed	sources/registry.tsv:fasc0b.ps.gz p.35; answer p.54
 pf0b:7.1.1:ex-28	28	36	21	21	false	55	false			observed	sources/registry.tsv:fasc0b.ps.gz p.36; answer p.55
 pf0b:7.1.1:ex-29	29	36	22	22	false	55	false			observed	sources/registry.tsv:fasc0b.ps.gz p.36; answer p.55
 pf0b:7.1.1:ex-30	30	36	27	27	true	55	false			observed	sources/registry.tsv:fasc0b.ps.gz p.36; answer p.55
 pf0b:7.1.1:ex-31	31	36	28	28	true	56	false			observed	sources/registry.tsv:fasc0b.ps.gz p.36; answer p.56
 pf0b:7.1.1:ex-32	32	37	M29	29	true	56	false			observed	sources/registry.tsv:fasc0b.ps.gz p.37; answer p.56
 pf0b:7.1.1:ex-33	33	37	M21	21	false	56	false			observed	sources/registry.tsv:fasc0b.ps.gz p.37; answer p.56
-pf0b:7.1.1:ex-34	34	38	HM37	37	true	57	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.38; answer p.57
+pf0b:7.1.1:ex-34	34	38	HM37	37	true	57	false	attribution-wanted(b,c,d)		observed	sources/registry.tsv:fasc0b.ps.gz p.38; answer p.57
 pf0b:7.1.1:ex-35	35	38	M25	25	true	57	false			observed	sources/registry.tsv:fasc0b.ps.gz p.38; answer p.57
 pf0b:7.1.1:ex-36	36	39	M21	21	false	58	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.58
 pf0b:7.1.1:ex-37	37	39	M31	31	true	58	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.58
 pf0b:7.1.1:ex-38	38	39	05	5	false	58	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.58
 pf0b:7.1.1:ex-39	39	39	25	25	true	58	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.58
 pf0b:7.1.1:ex-40	40	39	23	23	false	59	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
-pf0b:7.1.1:ex-41	41	39	20	20	false	59	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
+pf0b:7.1.1:ex-41	41	39	20	20	false	59	false	attribution-wanted(solution-2)		observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
 pf0b:7.1.1:ex-42	42	39	20	20	false	59	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
 pf0b:7.1.1:ex-43	43	39	20	20	false	59	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
 pf0b:7.1.1:ex-44	44	39	M23	23	false	59	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
 pf0b:7.1.1:ex-45	45	39	M20	20	false	59	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
 pf0b:7.1.1:ex-46	46	39	20	20	false	59	false			observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
-pf0b:7.1.1:ex-47	47	39	20	20	false	59	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
+pf0b:7.1.1:ex-47	47	39	20	20	false	59	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.39; answer p.59
 pf0b:7.1.1:ex-48	48	40	21	21	true	59	false			observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.59
 pf0b:7.1.1:ex-49	49	40	22	22	false	60	false			observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
-pf0b:7.1.1:ex-50	50	40	HM42	42	false	60	false			observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
+pf0b:7.1.1:ex-50	50	40	HM42	42	false	60	project			observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
 pf0b:7.1.1:ex-51	51	40	22	22	true	60	false			observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
-pf0b:7.1.1:ex-52	52	40	25	25	false	60	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
+pf0b:7.1.1:ex-52	52	40	25	25	false	60	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
 pf0b:7.1.1:ex-53	53	40	23	23	false	60	false			observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
 pf0b:7.1.1:ex-54	54	40	20	20	false	60	false			observed	sources/registry.tsv:fasc0b.ps.gz p.40; answer p.60
 pf0b:7.1.1:ex-55	55	41	30	30	true	61	false			observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.61
@@ -60,14 +60,14 @@ pf0b:7.1.1:ex-58	58	41	37	37	true	61	false			observed	sources/registry.tsv:fasc0
 pf0b:7.1.1:ex-59	59	41	M20	20	true	62	false			observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
 pf0b:7.1.1:ex-60	60	41	12	12	false	62	false			observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
 pf0b:7.1.1:ex-61	61	41	13	13	false	62	false			observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
-pf0b:7.1.1:ex-62	62	41	25	25	false	62	false	credited to unpublished work of Craige Schensted (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
+pf0b:7.1.1:ex-62	62	41	25	25	false	62	false	credited-unpublished:Schensted		observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
 pf0b:7.1.1:ex-63	63	41	20	20	false	62	false			observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
 pf0b:7.1.1:ex-64	64	41	23	23	false	62	false			observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
 pf0b:7.1.1:ex-65	65	41	M21	21	true	62	false			observed	sources/registry.tsv:fasc0b.ps.gz p.41; answer p.62
 pf0b:7.1.1:ex-66	66	42	M25	25	true	62	false			observed	sources/registry.tsv:fasc0b.ps.gz p.42; answer p.62
-pf0b:7.1.1:ex-67	67	42	M30	30	true	63	false	credited to unpublished work of Craige Schensted (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.42; answer p.63
-pf0b:7.1.1:ex-68	68	43	46	46	false	63	true	research problem (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.43; answer p.63
-pf0b:7.1.1:ex-69	69	43	M26	26	true	63	false	credited to unpublished work of Craige Schensted (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.43; answer p.63
+pf0b:7.1.1:ex-67	67	42	M30	30	true	63	false	credited-unpublished:Schensted		observed	sources/registry.tsv:fasc0b.ps.gz p.42; answer p.63
+pf0b:7.1.1:ex-68	68	43	46	46	false	63	true	research-problem		observed	sources/registry.tsv:fasc0b.ps.gz p.43; answer p.63
+pf0b:7.1.1:ex-69	69	43	M26	26	true	63	false	credited-unpublished:Schensted		observed	sources/registry.tsv:fasc0b.ps.gz p.43; answer p.63
 pf0b:7.1.1:ex-70	70	43	M20	20	true	63	false			observed	sources/registry.tsv:fasc0b.ps.gz p.43; answer p.63
 pf0b:7.1.1:ex-71	71	43	M21	21	true	63	false			observed	sources/registry.tsv:fasc0b.ps.gz p.43; answer p.63
 pf0b:7.1.1:ex-72	72	43	M22	22	false	63	false			observed	sources/registry.tsv:fasc0b.ps.gz p.43; answer p.63
@@ -81,7 +81,7 @@ pf0b:7.1.1:ex-79	79	44	M27	27	true	65	false			observed	sources/registry.tsv:fasc
 pf0b:7.1.1:ex-80	80	44	27	27	false	65	false			observed	sources/registry.tsv:fasc0b.ps.gz p.44; answer p.65
 pf0b:7.1.1:ex-81	81	44	16	16	false	65	false			observed	sources/registry.tsv:fasc0b.ps.gz p.44; answer p.65
 pf0b:7.1.1:ex-82	82	44	25	25	false	65	false			observed	sources/registry.tsv:fasc0b.ps.gz p.44; answer p.65
-pf0b:7.1.1:ex-83	83	45	28	28	true	66	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.66
+pf0b:7.1.1:ex-83	83	45	28	28	true	66	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.66
 pf0b:7.1.1:ex-84	84	45	30	30	false	66	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.66
 pf0b:7.1.1:ex-85	85	45	M22	22	true	66	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.66
 pf0b:7.1.1:ex-86	86	45	15	15	false	67	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
@@ -89,14 +89,14 @@ pf0b:7.1.1:ex-87	87	45	24	24	false	67	false			observed	sources/registry.tsv:fasc
 pf0b:7.1.1:ex-88	88	45	M21	21	false	67	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
 pf0b:7.1.1:ex-89	89	45	24	24	false	67	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
 pf0b:7.1.1:ex-90	90	45	21	21	true	67	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
-pf0b:7.1.1:ex-91	91	45	46	46	false	67	true	research problem (preface p.iv)	answer: not yet known even in a special case (answer p.67)	observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
-pf0b:7.1.1:ex-92	92	45	46	46	false	none printed	true	research problem (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.45; no answer printed (answers 91 and 93 adjacent on p.67)
+pf0b:7.1.1:ex-91	91	45	46	46	false	67	true	research-problem	answer: not yet known even in a special case (answer p.67)	observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
+pf0b:7.1.1:ex-92	92	45	46	46	false	none printed	true	research-problem		observed	sources/registry.tsv:fasc0b.ps.gz p.45; no answer printed (answers 91 and 93 adjacent on p.67)
 pf0b:7.1.1:ex-93	93	45	M20	20	false	67	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
 pf0b:7.1.1:ex-94	94	45	M21	21	false	67	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
-pf0b:7.1.1:ex-95	95	45	M25	25	false	67	false	unsolved question posed in the answer (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
+pf0b:7.1.1:ex-95	95	45	M25	25	false	67	false	unsolved-in-answer		observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.67
 pf0b:7.1.1:ex-96	96	45	HM25	25	false	68	false			observed	sources/registry.tsv:fasc0b.ps.gz p.45; answer p.68
 pf0b:7.1.1:ex-97	97	46	10	10	false	68	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.68
-pf0b:7.1.1:ex-98	98	46	M23	23	false	68	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.68
+pf0b:7.1.1:ex-98	98	46	M23	23	false	68	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.68
 pf0b:7.1.1:ex-99	99	46	20	20	true	68	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.68
 pf0b:7.1.1:ex-100	100	46	20	20	false	68	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.68
 pf0b:7.1.1:ex-101	101	46	M23	23	false	68	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.68
@@ -104,10 +104,10 @@ pf0b:7.1.1:ex-102	102	46	M21	21	false	68	false			observed	sources/registry.tsv:f
 pf0b:7.1.1:ex-103	103	46	HM25	25	false	69	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.69
 pf0b:7.1.1:ex-104	104	46	25	25	false	69	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.69
 pf0b:7.1.1:ex-105	105	46	M25	25	false	69	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.69
-pf0b:7.1.1:ex-106	106	46	M25	25	true	69	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.69
+pf0b:7.1.1:ex-106	106	46	M25	25	true	69	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.69
 pf0b:7.1.1:ex-107	107	46	17	17	false	70	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.70
 pf0b:7.1.1:ex-108	108	46	M21	21	false	70	false			observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.70
-pf0b:7.1.1:ex-109	109	46	M25	25	false	70	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.70
+pf0b:7.1.1:ex-109	109	46	M25	25	false	70	false	attribution-wanted(g,h)		observed	sources/registry.tsv:fasc0b.ps.gz p.46; answer p.70
 pf0b:7.1.1:ex-110	110	47	M23	23	false	70	false			observed	sources/registry.tsv:fasc0b.ps.gz p.47; answer p.70
 pf0b:7.1.1:ex-111	111	47	M36	36	false	71	false			observed	sources/registry.tsv:fasc0b.ps.gz p.47; answer p.71
 pf0b:7.1.1:ex-112	112	48	M37	37	true	71	false			observed	sources/registry.tsv:fasc0b.ps.gz p.48; answer p.71
@@ -116,19 +116,19 @@ pf0b:7.1.1:ex-114	114	48	20	20	false	72	false			observed	sources/registry.tsv:fa
 pf0b:7.1.1:ex-115	115	48	M22	22	false	72	false			observed	sources/registry.tsv:fasc0b.ps.gz p.48; answer p.72
 pf0b:7.1.1:ex-116	116	48	HM28	28	true	72	false			observed	sources/registry.tsv:fasc0b.ps.gz p.48; answer p.72
 pf0b:7.1.1:ex-117	117	48	M26	26	false	73	false			observed	sources/registry.tsv:fasc0b.ps.gz p.48; answer p.73
-pf0b:7.1.1:ex-118	118	49	29	29	false	73	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.73
-pf0b:7.1.1:ex-119	119	49	M48	48	false	74	true	research problem (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.74
+pf0b:7.1.1:ex-118	118	49	29	29	false	73	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.73
+pf0b:7.1.1:ex-119	119	49	M48	48	false	74	true	research-problem		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.74
 pf0b:7.1.1:ex-120	120	49	23	23	false	74	false			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.74
-pf0b:7.1.1:ex-121	121	49	M23	23	true	74	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.74
-pf0b:7.1.1:ex-122	122	49	M25	25	false	75	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
-pf0b:7.1.1:ex-123	123	49	46	46	false	75	true	research problem (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
+pf0b:7.1.1:ex-121	121	49	M23	23	true	74	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.74
+pf0b:7.1.1:ex-122	122	49	M25	25	false	75	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
+pf0b:7.1.1:ex-123	123	49	46	46	false	75	true	research-problem		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
 pf0b:7.1.1:ex-124	124	49	20	20	false	75	false			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
-pf0b:7.1.1:ex-125	125	49	18	18	false	75	false			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
-pf0b:7.1.1:ex-126	126	49	23	23	false	75	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
-pf0b:7.1.1:ex-127	127	49	M25	25	false	75	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
-pf0b:7.1.1:ex-128	128	49	20	20	true	76	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.76
+pf0b:7.1.1:ex-125	125	49	18	18	false	75	false	attribution-wanted(answer)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
+pf0b:7.1.1:ex-126	126	49	23	23	false	75	false	attribution-wanted(c)		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
+pf0b:7.1.1:ex-127	127	49	M25	25	false	75	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.75
+pf0b:7.1.1:ex-128	128	49	20	20	true	76	false	attribution-wanted		observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.76
 pf0b:7.1.1:ex-129	129	49	M25	25	false	76	false			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.76
 pf0b:7.1.1:ex-130	130	49	M21	21	false	76	false			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.76
-pf0b:7.1.1:ex-131	131	49	HM42	42	false	76	false			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.76
+pf0b:7.1.1:ex-131	131	49	HM42	42	false	76	project			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.76
 pf0b:7.1.1:ex-132	132	49	HM30	30	true	76	false			observed	sources/registry.tsv:fasc0b.ps.gz p.49; answer p.76
 pf0b:7.1.1:ex-133	133	50	20	20	true	77	false			observed	sources/registry.tsv:fasc0b.ps.gz p.50; answer p.77

@@ -8,7 +8,7 @@ v4f1:7.1.3:ex-6	6	52	M22	22	false	149	false			provisional	pf1a:7.1.3:ex-6 source
 v4f1:7.1.3:ex-7	7	52	M22	22	false	149	false			provisional	pf1a:7.1.3:ex-7 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.71 + 78
 v4f1:7.1.3:ex-8	8	52	M22	22	true	149	false			provisional	pf1a:7.1.3:ex-8 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.71 + 78; answer err4f1.textxt:64 p.149
 v4f1:7.1.3:ex-9	9	52	M26	26	false	149	false			provisional	pf1a:7.1.3:ex-9 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.71 + 78; err4f1.textxt:24 p.52
-v4f1:7.1.3:ex-10	10	52	HM40	40	false	149	true			provisional	pf1a:7.1.3:ex-10 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.71 + 78; answer err4f1.textxt:65 p.149
+v4f1:7.1.3:ex-10	10	52	HM40	40	false	149	project			provisional	pf1a:7.1.3:ex-10 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.71 + 78; answer err4f1.textxt:65 p.149
 v4f1:7.1.3:ex-11	11	52	M26	26	true	151	false			provisional	pf1a:7.1.3:ex-11 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.73 + 78
 v4f1:7.1.3:ex-12	12	52	M26	26	false	151	false			provisional	pf1a:7.1.3:ex-12 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.73 + 78
 v4f1:7.1.3:ex-13	13	52	M32	32	false	151	false			provisional	pf1a:7.1.3:ex-13 sources/registry.tsv:fasc1a.ps.gz p.52 + 0; answer p.73 + 78
@@ -125,7 +125,7 @@ v4f1:7.1.3:ex-123	123	62	M23	23	false	168	false			provisional	pf1a:7.1.3:ex-123 
 v4f1:7.1.3:ex-124	124	62	M38	38	false	168	false			provisional	pf1a:7.1.3:ex-124 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.90 + 78; answer err4f1.textxt:79 p.168
 v4f1:7.1.3:ex-125	125	62	M33	33	false	169	false			provisional	pf1a:7.1.3:ex-125 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.91 + 78
 v4f1:7.1.3:ex-126	126	62	M46	46	false	169	true		answers p.91: conjecture	provisional	pf1a:7.1.3:ex-126 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.91 + 78
-v4f1:7.1.3:ex-127	127	62	HM40	40	false	169	true			provisional	pf1a:7.1.3:ex-127 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.91 + 78
+v4f1:7.1.3:ex-127	127	62	HM40	40	false	169	project			provisional	pf1a:7.1.3:ex-127 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.91 + 78
 v4f1:7.1.3:ex-128	128	62	M46	46	false	169	true			provisional	pf1a:7.1.3:ex-128 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.91 + 78; answer err4f1.textxt:80 p.169
 v4f1:7.1.3:ex-129	129	62	M46	46	false	unknown	true			provisional	pf1a:7.1.3:ex-129 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.none printed (p.91) + 78
 v4f1:7.1.3:ex-130	130	62	M46	46	false	169	true			provisional	pf1a:7.1.3:ex-130 sources/registry.tsv:fasc1a.ps.gz p.62 + 0; answer p.91 + 78
@@ -161,7 +161,7 @@ v4f1:7.1.3:ex-159	159	64	M34	34	false	174	false			provisional	pf1a:7.1.3:ex-159 
 v4f1:7.1.3:ex-160	160	64	M29	29	false	174	false			provisional	pf1a:7.1.3:ex-160 sources/registry.tsv:fasc1a.ps.gz p.64 + 0; answer p.96 + 78
 v4f1:7.1.3:ex-161	161	64	20	20	false	175	false			provisional	pf1a:7.1.3:ex-161 sources/registry.tsv:fasc1a.ps.gz p.64 + 0; answer p.97 + 78
 v4f1:7.1.3:ex-162	162	64	HM37	37	true	175	false			provisional	pf1a:7.1.3:ex-162 sources/registry.tsv:fasc1a.ps.gz p.64 + 0; answer p.97 + 78
-v4f1:7.1.3:ex-163	163	64	HM41	41	false	175	true			provisional	pf1a:7.1.3:ex-163 sources/registry.tsv:fasc1a.ps.gz p.64 + 0; answer p.97 + 78
+v4f1:7.1.3:ex-163	163	64	HM41	41	false	175	project			provisional	pf1a:7.1.3:ex-163 sources/registry.tsv:fasc1a.ps.gz p.64 + 0; answer p.97 + 78
 v4f1:7.1.3:ex-164	164	64	23	23	false	175	false			provisional	pf1a:7.1.3:ex-164 sources/registry.tsv:fasc1a.ps.gz p.64 + 0; answer p.97 + 78
 v4f1:7.1.3:ex-165	165	65	21	21	false	175	false			provisional	pf1a:7.1.3:ex-165 sources/registry.tsv:fasc1a.ps.gz p.65 + 0; answer p.97 + 78
 v4f1:7.1.3:ex-166	166	65	M23	23	false	175	false			provisional	pf1a:7.1.3:ex-166 sources/registry.tsv:fasc1a.ps.gz p.65 + 0; answer p.97 + 78
@@ -215,5 +215,5 @@ v4f1:7.1.3:ex-213	213	70	HM26	26	true	186	false			provisional	pf1a:7.1.3:ex-213 
 v4f1:7.1.3:ex-214	214	70	HM28	28	true	186	false			provisional	pf1a:7.1.3:ex-214 sources/registry.tsv:fasc1a.ps.gz p.70 + 0; answer p.108 + 78
 v4f1:7.1.3:ex-215	215	70	21	21	true	186	false			provisional	pf1a:7.1.3:ex-215 sources/registry.tsv:fasc1a.ps.gz p.70 + 0; answer p.108 + 78
 v4f1:7.1.3:ex-216	216	70	M26	26	true	186	false			provisional	pf1a:7.1.3:ex-216 sources/registry.tsv:fasc1a.ps.gz p.70 + 0; answer p.108 + 78; answer err4f1.textxt:87 p.186
-v4f1:7.1.3:ex-217	217	70	40	40	false	186	true			provisional	pf1a:7.1.3:ex-217 sources/registry.tsv:fasc1a.ps.gz p.70 + 0; answer p.108 + 78
+v4f1:7.1.3:ex-217	217	70	40	40	false	186	project			provisional	pf1a:7.1.3:ex-217 sources/registry.tsv:fasc1a.ps.gz p.70 + 0; answer p.108 + 78
 v4f1:7.1.3:ex-218	218	70	unknown	unknown	unknown	unknown	unknown			observed	sources/registry.tsv:err4f1.textxt (err4f1.textxt:31: new exercise keyed to p.70; added after the first printing, no draft counterpart)

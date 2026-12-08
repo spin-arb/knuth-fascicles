@@ -13,8 +13,8 @@ pf2a:7.2.1.1:ex-11	11	28	M22	22	false	41	false		observed	sources/registry.tsv:fa
 pf2a:7.2.1.1:ex-12	12	28	25	25	true	41	false		observed	sources/registry.tsv:fasc2a.ps.gz p.28; answer p.41
 pf2a:7.2.1.1:ex-13	13	29	21	21	false	41	false		observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.41
 pf2a:7.2.1.1:ex-14	14	29	20	20	false	42	false		observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.42
-pf2a:7.2.1.1:ex-15	15	29	25	25	true	42	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.42
-pf2a:7.2.1.1:ex-16	16	29	23	23	false	42	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.42
+pf2a:7.2.1.1:ex-15	15	29	25	25	true	42	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.42
+pf2a:7.2.1.1:ex-16	16	29	23	23	false	42	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.42
 pf2a:7.2.1.1:ex-17	17	29	20	20	false	42	false		observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.42
 pf2a:7.2.1.1:ex-18	18	29	20	20	true	42	false		observed	sources/registry.tsv:fasc2a.ps.gz p.29; answer p.42
 pf2a:7.2.1.1:ex-19	19	30	21	21	false	42	false		observed	sources/registry.tsv:fasc2a.ps.gz p.30; answer p.42
@@ -29,66 +29,66 @@ pf2a:7.2.1.1:ex-27	27	31	20	20	true	44	false		observed	sources/registry.tsv:fasc
 pf2a:7.2.1.1:ex-28	28	31	M27	27	false	44	false		observed	sources/registry.tsv:fasc2a.ps.gz p.31; answer p.44
 pf2a:7.2.1.1:ex-29	29	31	M24	24	false	44	false		observed	sources/registry.tsv:fasc2a.ps.gz p.31; answer p.44
 pf2a:7.2.1.1:ex-30	30	31	M27	27	true	45	false		observed	sources/registry.tsv:fasc2a.ps.gz p.31; answer p.45
-pf2a:7.2.1.1:ex-31	31	31	HM35	35	false	45	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.31; answer p.45
+pf2a:7.2.1.1:ex-31	31	31	HM35	35	false	45	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.31; answer p.45
 pf2a:7.2.1.1:ex-32	32	32	M20	20	false	45	false		observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.45
 pf2a:7.2.1.1:ex-33	33	32	M20	20	true	45	false		observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.45
 pf2a:7.2.1.1:ex-34	34	32	M21	21	false	45	false		observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.45
 pf2a:7.2.1.1:ex-35	35	32	HM23	23	false	46	false		observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.46
 pf2a:7.2.1.1:ex-36	36	32	21	21	false	46	false		observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.46
-pf2a:7.2.1.1:ex-37	37	32	HM23	23	false	46	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.46
-pf2a:7.2.1.1:ex-38	38	32	M25	25	true	46	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.46
+pf2a:7.2.1.1:ex-37	37	32	HM23	23	false	46	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.46
+pf2a:7.2.1.1:ex-38	38	32	M25	25	true	46	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.46
 pf2a:7.2.1.1:ex-39	39	32	HM30	30	true	46	false		observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.46
 pf2a:7.2.1.1:ex-40	40	32	21	21	true	47	false		observed	sources/registry.tsv:fasc2a.ps.gz p.32; answer p.47
 pf2a:7.2.1.1:ex-41	41	33	25	25	false	47	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.47
 pf2a:7.2.1.1:ex-42	42	33	35	35	false	47	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.47
-pf2a:7.2.1.1:ex-43	43	33	47	47	false	48	true	research-level	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.48
+pf2a:7.2.1.1:ex-43	43	33	47	47	false	48	true	research-problem	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.48
 pf2a:7.2.1.1:ex-44	44	33	M37	37	false	48	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.48
 pf2a:7.2.1.1:ex-45	45	33	M25	25	false	48	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.48
-pf2a:7.2.1.1:ex-46	46	33	HM48	48	false	48	true	research-level	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.48
-pf2a:7.2.1.1:ex-47	47	33	M46	46	false	unknown	true	research-level	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.unknown
+pf2a:7.2.1.1:ex-46	46	33	HM48	48	false	48	true	research-problem	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.48
+pf2a:7.2.1.1:ex-47	47	33	M46	46	false	unknown	true	research-problem	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.unknown
 pf2a:7.2.1.1:ex-48	48	33	36	36	false	48	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.48
 pf2a:7.2.1.1:ex-49	49	33	20	20	false	49	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
 pf2a:7.2.1.1:ex-50	50	33	21	21	true	49	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
 pf2a:7.2.1.1:ex-51	51	33	M24	24	false	49	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
 pf2a:7.2.1.1:ex-52	52	33	M20	20	false	49	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
-pf2a:7.2.1.1:ex-53	53	33	M46	46	false	49	true	research-level	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
+pf2a:7.2.1.1:ex-53	53	33	M46	46	false	49	true	research-problem	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
 pf2a:7.2.1.1:ex-54	54	33	M20	20	false	49	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
-pf2a:7.2.1.1:ex-55	55	33	47	47	false	unknown	true	research-level	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.unknown
+pf2a:7.2.1.1:ex-55	55	33	47	47	false	unknown	true	research-problem	observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.unknown
 pf2a:7.2.1.1:ex-56	56	33	M30	30	false	49	false		observed	sources/registry.tsv:fasc2a.ps.gz p.33; answer p.49
 pf2a:7.2.1.1:ex-57	57	34	32	32	false	49	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.49
 pf2a:7.2.1.1:ex-58	58	34	21	21	true	50	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.50
 pf2a:7.2.1.1:ex-59	59	34	22	22	false	50	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.50
 pf2a:7.2.1.1:ex-60	60	34	20	20	false	50	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.50
 pf2a:7.2.1.1:ex-61	61	34	M30	30	false	50	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.50
-pf2a:7.2.1.1:ex-62	62	34	46	46	false	unknown	true	research-level	observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.unknown
+pf2a:7.2.1.1:ex-62	62	34	46	46	false	unknown	true	research-problem	observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.unknown
 pf2a:7.2.1.1:ex-63	63	34	30	30	false	50	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.50
 pf2a:7.2.1.1:ex-64	64	34	HM35	35	true	51	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.51
 pf2a:7.2.1.1:ex-65	65	34	30	30	false	51	false		observed	sources/registry.tsv:fasc2a.ps.gz p.34; answer p.51
-pf2a:7.2.1.1:ex-66	66	35	40	40	false	51	false	research-topic	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.51
+pf2a:7.2.1.1:ex-66	66	35	40	40	false	51	project	research-topic	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.51
 pf2a:7.2.1.1:ex-67	67	35	20	20	false	52	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
 pf2a:7.2.1.1:ex-68	68	35	21	21	false	52	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
-pf2a:7.2.1.1:ex-69	69	35	M25	25	true	52	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
+pf2a:7.2.1.1:ex-69	69	35	M25	25	true	52	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
 pf2a:7.2.1.1:ex-70	70	35	21	21	false	52	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
 pf2a:7.2.1.1:ex-71	71	35	M22	22	false	52	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
 pf2a:7.2.1.1:ex-72	72	35	20	20	false	52	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
-pf2a:7.2.1.1:ex-73	73	35	32	32	true	52	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
+pf2a:7.2.1.1:ex-73	73	35	32	32	true	52	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.52
 pf2a:7.2.1.1:ex-74	74	35	M25	25	false	53	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.53
 pf2a:7.2.1.1:ex-75	75	35	32	32	false	54	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.54
-pf2a:7.2.1.1:ex-76	76	35	M25	25	false	54	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.54
+pf2a:7.2.1.1:ex-76	76	35	M25	25	false	54	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.54
 pf2a:7.2.1.1:ex-77	77	35	21	21	false	54	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.54
 pf2a:7.2.1.1:ex-78	78	35	M26	26	false	54	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.54
 pf2a:7.2.1.1:ex-79	79	35	M22	22	true	55	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.55
 pf2a:7.2.1.1:ex-80	80	35	M20	20	false	55	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.55
 pf2a:7.2.1.1:ex-81	81	35	M21	21	false	55	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.55
 pf2a:7.2.1.1:ex-82	82	35	M25	25	true	55	false		observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.55
-pf2a:7.2.1.1:ex-83	83	35	41	41	false	55	false	research-topic	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.55
+pf2a:7.2.1.1:ex-83	83	35	41	41	false	55	project	research-topic	observed	sources/registry.tsv:fasc2a.ps.gz p.35; answer p.55
 pf2a:7.2.1.1:ex-84	84	36	25	25	true	55	false		observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.55
 pf2a:7.2.1.1:ex-85	85	36	M25	25	true	56	false		observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.56
-pf2a:7.2.1.1:ex-86	86	36	26	26	true	56	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.56
-pf2a:7.2.1.1:ex-87	87	36	27	27	false	57	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
+pf2a:7.2.1.1:ex-86	86	36	26	26	true	56	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.56
+pf2a:7.2.1.1:ex-87	87	36	27	27	false	57	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
 pf2a:7.2.1.1:ex-88	88	36	25	25	true	57	false		observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
-pf2a:7.2.1.1:ex-89	89	36	25	25	true	57	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
-pf2a:7.2.1.1:ex-90	90	36	26	26	false	57	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
+pf2a:7.2.1.1:ex-89	89	36	25	25	true	57	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
+pf2a:7.2.1.1:ex-90	90	36	26	26	false	57	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
 pf2a:7.2.1.1:ex-91	91	36	34	34	true	57	false		observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.57
 pf2a:7.2.1.1:ex-92	92	36	M30	30	false	58	false		observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.58
 pf2a:7.2.1.1:ex-93	93	36	M28	28	true	58	false		observed	sources/registry.tsv:fasc2a.ps.gz p.36; answer p.58
@@ -98,7 +98,7 @@ pf2a:7.2.1.1:ex-96	96	37	M23	23	true	59	false		observed	sources/registry.tsv:fas
 pf2a:7.2.1.1:ex-97	97	37	M29	29	false	59	false		observed	sources/registry.tsv:fasc2a.ps.gz p.37; answer p.59
 pf2a:7.2.1.1:ex-98	98	37	M34	34	false	60	false		observed	sources/registry.tsv:fasc2a.ps.gz p.37; answer p.60
 pf2a:7.2.1.1:ex-99	99	37	M23	23	true	60	false		observed	sources/registry.tsv:fasc2a.ps.gz p.37; answer p.60
-pf2a:7.2.1.1:ex-100	100	37	40	40	false	61	false		observed	sources/registry.tsv:fasc2a.ps.gz p.37; answer p.61
+pf2a:7.2.1.1:ex-100	100	37	40	40	false	61	project		observed	sources/registry.tsv:fasc2a.ps.gz p.37; answer p.61
 pf2a:7.2.1.1:ex-101	101	37	M30	30	true	61	false		observed	sources/registry.tsv:fasc2a.ps.gz p.37; answer p.61
 pf2a:7.2.1.1:ex-102	102	38	HM28	28	false	61	false		observed	sources/registry.tsv:fasc2a.ps.gz p.38; answer p.61
 pf2a:7.2.1.1:ex-103	103	38	M20	20	false	61	false		observed	sources/registry.tsv:fasc2a.ps.gz p.38; answer p.61
@@ -107,7 +107,7 @@ pf2a:7.2.1.1:ex-105	105	38	M31	31	false	61	false		observed	sources/registry.tsv:
 pf2a:7.2.1.1:ex-106	106	38	M30	30	true	62	false		observed	sources/registry.tsv:fasc2a.ps.gz p.38; answer p.62
 pf2a:7.2.1.1:ex-107	107	38	HM30	30	false	62	false		observed	sources/registry.tsv:fasc2a.ps.gz p.38; answer p.62
 pf2a:7.2.1.1:ex-108	108	38	M35	35	false	62	false		observed	sources/registry.tsv:fasc2a.ps.gz p.38; answer p.62
-pf2a:7.2.1.1:ex-109	109	38	M22	22	false	63	false	credit-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.38; answer p.63
+pf2a:7.2.1.1:ex-109	109	38	M22	22	false	63	false	attribution-wanted	observed	sources/registry.tsv:fasc2a.ps.gz p.38; answer p.63
 pf2a:7.2.1.1:ex-110	110	39	M25	25	false	63	false		observed	sources/registry.tsv:fasc2a.ps.gz p.39; answer p.63
 pf2a:7.2.1.1:ex-111	111	39	20	20	false	64	false		observed	sources/registry.tsv:fasc2a.ps.gz p.39; answer p.64
 pf2a:7.2.1.1:ex-112	112	39	25	25	true	64	false		observed	sources/registry.tsv:fasc2a.ps.gz p.39; answer p.64
