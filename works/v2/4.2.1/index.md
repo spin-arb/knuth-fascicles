@@ -34,6 +34,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:49`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-49) Page 214 lines 20 and 21 (28 Jun 2020) | amendment | 2020-06-28 | v2:p214 | math | An example of large and small numbers is updated to the 2019 exact SI values of Avogadro's number and Planck's constant; bare lines on the shared start page p.214. | (provisional) |
+| [`all2-pre.ps.gz:50`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-50) Page 214 new values in (3) (28 Jun 2020) | amendment | 2020-06-28 | v2:4.2.1:eq-3 | math | Display (3), the floating-point representations of Avogadro's number and Planck's constant, gets the 2019 values; the equation is 4.2.1's floating-point notation, which decides the shared page. | (observed) |
+| [`all2-pre.ps.gz:127`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-127) Page 611 replacement for answer 1 (28 Jun 2020) | amendment | 2020-06-28 | v2:4.2.1:ans-1 | answer | Answer 1 is replaced with the 2019 values of Avogadro's number and Planck's constant in base-100 floating point. | (provisional) |
 | [`err2.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-38) 2.226 line 17 (23.11.15) | bug | 2023-11-15 | v2:p226:l17 | bibliography | A publisher's place is corrected from Reading, Mass. to Cambridge, Mass. | (observed) |
 
 ← [§4.2 Floating Point Arithmetic](@works/v2/4.2/) · [v2 contents](@works/v2/#contents) · [§4.2.2 Accuracy of Floating Point Arithmetic](@works/v2/4.2.2/) →

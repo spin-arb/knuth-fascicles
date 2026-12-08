@@ -46,6 +46,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:96`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-96) Page 424 line 18 (30 Jan 2022) | amendment | 2022-01-30 | v2:p424:l18 | history | Pedro Nunez is introduced as the Portuguese mathematician. | (observed) |
+| [`all2-pre.ps.gz:97`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-97) Page 424 line -15 (30 Jan 2022) | amendment | 2022-01-30 | v2:p424:l-15 | history | Simon Stevin is introduced as the Flemish mathematician. | (observed) |
+| [`all2-pre.ps.gz:98`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-98) Page 435 lines 6 and 7 (09 Mar 2013) | amendment | 2013-03-09 | v2:p435 | history | A determinant identity is credited to F. Chio (1853) and rediscovered by Dodgson, rather than derived by Dodgson from Jacobi. | (observed) |
+| [`all2-pre.ps.gz:99`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-99) Page 435 line 8 (03 Mar 2021) | amendment | 2021-03-03 | v2:p435:l8 | bibliography | A citation of an electronic journal paper gains its page range. | (observed) |
 | [`err2.textxt:60`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-60) 2.423 line 3 of Lemma H (24.08.17) | bug | 2024-08-17 | v2:4.6.1:lemma-H | math | In Lemma H the polynomial u is written u(x). | (observed) |
 | [`err2.textxt:61`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-61) 2.431 in Table 1 (22.11.21) | bug | 2022-11-21 | v2:4.6.1:table-1 | math | Two exponents in rows C1, C0 and D0 of Table 1 are corrected (d_2^3 in C1 and C0; e_1 in D0). | (observed) |
 | [`err2.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-62) 2.432 three lines before {\eq(23)} (22.12.08) | bug | 2022-12-08 | v2:4.6.1:eq-23 | math | A subscript in a coefficient C is corrected from n_2+n_j-1 to n_2-n_j-1. | (observed) |

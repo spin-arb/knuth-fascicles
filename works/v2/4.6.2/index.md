@@ -36,6 +36,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:100`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-100) Page 453 replacement for line 5 (22 Apr 2012) | bug | 2012-04-22 | v2:p453 | math | Line 5 of p.453 is replaced by a corrected degree bound involving the sets D_j. | (observed) |
+| [`all2-pre.ps.gz:101`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-101) Page 453 line 24 (22 Jan 2015) | amendment | 2015-01-22 | v2:p453:l24 | new-text | A sentence adds Mark van Hoeij's 2002 method for applying LLL when the heuristics fail, with running time depending on r rather than n. | (observed) |
+| [`all2-pre.ps.gz:157`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-157) Page 683 line 10 (30 May 2015) | amendment | 2015-05-30 | v2:p683:l10 | bibliography | Graeffe's name and the title Die Auflosung are corrected. | (provisional) |
 | [`err2.textxt:101`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-101) 2.679 in last paragraph of answer 2 (24.08.17) | improvement | 2024-08-17 | v2:4.6.2:ans-2 | math | In the last paragraph of answer 2 the power r moves from w(x) to v(x), and the final v(x) becomes w(x). | (observed) |
 
 ← [§4.6.1 Division of Polynomials](@works/v2/4.6.1/) · [v2 contents](@works/v2/#contents) · [§4.6.3 Evaluation of Powers](@works/v2/4.6.3/) →

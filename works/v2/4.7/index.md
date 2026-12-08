@@ -36,6 +36,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:111`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-111) Page 537 a new quotation to append here (03 Dec 2012) | amendment | 2012-12-03 | v2:p537 | history | A Maupertuis quotation (1730) calling series a game for the English is appended on p.537; the page lies in Section 4.7's span but may be the answers' opening page. | (provisional) |
+| [`all2-pre.ps.gz:112`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-112) Page 537 another new quotation to append here (23 Oct 2012) | amendment | 2012-10-23 | v2:p537 | history | A Chesterton quotation about infinite series (1907) is appended on p.537, with the same placement doubt. | (provisional) |
 | [`err2.textxt:74`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-74) 2.537 new exercise (24.04.01) | amendment | 2024-04-01 | v2:4.7:ex-29 | new-exercise | New exercise 29 (Gessel): row/column operations on bivariate generating functions preserve the determinant; evaluate det A_n for a given function. | (observed) |
 | [`err2.textxt:111`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-111) 7.725 new answer (24.04.01) | amendment | 2024-04-01 | v2:4.7:ans-29 | answer | New answer 29: row operations leave the determinant unchanged, and a substitution turns the given function into 1/(1-wz) so the determinant is 1. | (provisional) |
 

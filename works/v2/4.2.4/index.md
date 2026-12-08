@@ -26,6 +26,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:58`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-58) Page 255 line 6 (09 Apr 2015) | improvement | 2015-04-09 | v2:p255:l6 | bibliography | An abbreviation in a citation gains its period (Dept. of). | (observed) |
 | [`err2.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-42) 2.263 line $-4$ of exercise 12 (24.06.18) | amendment | 2024-06-18 | v2:4.2.4:ex-12 | notation | In exercise 12 "max" becomes "sup". | (observed) |
 
 ← [§4.2.3 Double-Precision Calculations](@works/v2/4.2.3/) · [v2 contents](@works/v2/#contents) · [§4.3 Multiple-Precision Arithmetic](@works/v2/4.3/) →

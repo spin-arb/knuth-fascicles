@@ -31,6 +31,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:10`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-10) Page 7 lines 14 and 15 (28 Apr 2017) | improvement | 2017-04-28 | v2:3.1:ex-1 | wording | Exercise 1 of Section 3.1 (ways to get a random digit without a computer) changes one option's wording from the digit a friend names to that digit; the head is printed out of page order, between pages xi and xiii. | (observed) |
+| [`all2-pre.ps.gz:12`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-12) Page 3 lines -15 and -14 (16 Jul 2020) | amendment | 2020-07-16 | v2:p3 | wording | The tail of a quoted remark about randomness on p.3 (ending with rap music and noise) is cut short. | (observed) |
 | [`err2.textxt:5`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-5) 2.3 line 12 (24.09.23) | bug | 2024-09-23 | v2:p3:l12 | bibliography | The comma before "and" is dropped from the title of a book on games, gods and gambling. | (observed) |
 | [`err2.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-6) 2.3 line $-8$ (24.09.23) | amendment | 2024-09-23 | v2:p3:l-8 | wording | The middle-square illustration now says the squared number is a 20-digit product. | (observed) |
 

@@ -61,6 +61,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:35`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-35) Page 151 line -11 (17 Sep 2017) | bug | 2017-09-17 | v2:p151:l-11 | cross-ref | A cross-reference on p.151 points to exercise 4 instead of exercise 5. | (observed) |
+| [`all2-pre.ps.gz:36`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-36) Page 153 line 1 (21 Apr 2019) | amendment | 2019-04-21 | v2:p153:l1 | math | The sequences discussed at the top of p.153 are called 2^j-ary sequences rather than integer sequences. | (observed) |
+| [`all2-pre.ps.gz:37`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-37) Page 176 line -10 (29 Jun 2017) | amendment | 2017-06-29 | v2:p176:l-10 | wording | A claim is softened to say there is no usable factoring algorithm. | (observed) |
+| [`all2-pre.ps.gz:38`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-38) Page 183 rating of exercise 39 (08 Sep 2016) | amendment | 2016-09-08 | v2:3.5:ex-39 | exercise | Exercise 39 of Section 3.5 is rerated HM42 (was HM45). | (observed) |
 | [`err2.textxt:17`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-17) 2.149 lines 20 and 21 (24.06.30) | amendment | 2024-06-30 | v2:p149:l20 | bibliography | A citation of a probability textbook is replaced by the original German title of von Mises's book (Vienna: Springer, 1928). | (provisional) |
 | [`err2.textxt:18`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-18) 2.155 lines 8 and 9 (24.06.30) | amendment | 2024-06-30 | v2:p155:l8 | math | The index pairs in the statement about a deficient region are shifted by one (U_2n,U_2n+1 then U_2n+1,U_2n+2). | (observed) |
 | [`err2.textxt:19`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-19) 2.162 line $-16$ (25.10.05) | bug | 2025-10-05 | v2:p162:l-16 | math | A bound on n is tightened from n>=k-1 to n>=k. | (observed) |

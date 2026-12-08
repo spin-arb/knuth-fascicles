@@ -20,6 +20,8 @@ Same section number in other works: v1 [§app-b Index to Notations](https://spin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:165`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-165) Page 730 through page 734 (07 Apr 2012) | amendment | 2012-04-07 | v2:p730 | notation | Fourteen entries of the index to notations write the conditional as (R? x: y). | (observed) |
+| [`all2-pre.ps.gz:166`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-166) Page 731 Bernoulli number entry (21 Mar 2021) | amendment | 2021-03-21 | v2:p731 | notation | The Bernoulli-number entry of the index to notations uses 1 - e^(-z). | (observed) |
 | [`err2.textxt:112`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-112) 2.730 and continuing through page 734 (25.09.07) | amendment | 2025-09-07 | v2:p730 | index | Cross-references in the "Where defined" column are all now marked with the section sign. | (observed) |
 | [`err2.textxt:113`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-113) 2.734 new entry {(after $x\approx y$)} (24.11.05) | amendment | 2024-11-05 | v2:p734 | index | A new notation entry for round(x) is added, referring to 4.2.2 and 4.5.1. | (observed) |
 

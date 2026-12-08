@@ -30,4 +30,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Theorem K](https://spin-arb.github.io/knuth-fascicles/works/v2/3.3.3/#thm-K) | – | 89 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Theorem P](https://spin-arb.github.io/knuth-fascicles/works/v2/3.3.3/#thm-P) | – | 80–81 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:121`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-121) Page 569 top half of page (22 Mar 2021) | amendment | 2021-03-22 | v2:p569 | math | Three formulas on the top half of p.569 change for the new sign convention of B_1. | (provisional) |
+
 ← [§3.3.2 Empirical Tests](@works/v2/3.3.2/) · [v2 contents](@works/v2/#contents) · [§3.3.4 The Spectral Test](@works/v2/3.3.4/) →

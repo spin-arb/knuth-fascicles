@@ -20,6 +20,8 @@ Same section number in other works: v1 [§app-c Index to Algorithms and Theorems
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:167`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-167) Page 735 and 736 new entries for Appendix C (17 Apr 2011) | amendment | 2011-04-17 | v2:p735 | index | Appendix C gains entries for Programs 4.3.1A', 4.3.1B and 4.5.2A' with their pages. | (observed) |
+| [`all2-pre.ps.gz:168`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-168) Page 735 in Appendix C (17 Apr 2011) | bug | 2011-04-17 | v2:p735 | index | Six Appendix C entries get corrected page lists (3.3.4S, 4.2.3D, 4.3.1D, 4.5.4F, 4.6.4C, 4.6.4W). | (observed) |
 | [`err2.textxt:114`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-114) 2.735 the page number for Theorem 4.3.1B (26.05.14) | amendment | 2026-05-14 | v2:p735 | index | The listed page for Theorem 4.3.1B changes from 272 to 271. | (observed) |
 
 ← [§app-b Index to Notations](@works/v2/app-b/) · [v2 contents](@works/v2/#contents) · [§index Index and Glossary](@works/v2/index/) →

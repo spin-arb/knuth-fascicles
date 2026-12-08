@@ -23,4 +23,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Program D](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.3/#prog-D) | – | 250–252 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Program M](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.3/#prog-M) | – | 249–250 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:133`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-133) Page 618 first line of answer 5 (24 Nov 2012) | bug | 2012-11-24 | v2:4.2.3:ans-5 | cross-ref | Answer 5 refers to line 23 instead of line 22. | (provisional) |
+| [`all2-pre.ps.gz:134`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-134) Page 618 line 4 of answer 7 (24 Nov 2012) | bug | 2012-11-24 | v2:4.2.3:ans-7 | typo | A decimal constant in answer 7 is printed with its leading point. | (provisional) |
+| [`all2-pre.ps.gz:135`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-135) Page 619 line -2 of answer 8 (24 Nov 2012) | bug | 2012-11-24 | v2:4.2.3:ans-8 | typo | "better then" becomes "better than" in answer 8. | (provisional) |
+
 ← [§4.2.2 Accuracy of Floating Point Arithmetic](@works/v2/4.2.2/) · [v2 contents](@works/v2/#contents) · [§4.2.4 Distribution of Floating Point Numbers](@works/v2/4.2.4/) →

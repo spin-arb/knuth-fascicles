@@ -43,6 +43,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:29`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-29) Page 135 line 12 (01 May 2017) | amendment | 2017-05-01 | v2:p135:l12 | wording | Beta variate becomes beta deviate in a heading. | (observed) |
+| [`all2-pre.ps.gz:30`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-30) Page 135 line 13 (23 Apr 2017) | amendment | 2017-04-23 | v2:p135:l13 | wording | The t-distribution heading names it Student's t-distribution. | (observed) |
+| [`all2-pre.ps.gz:31`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-31) Page 135 line -12 (29 Apr 2014) | amendment | 2014-04-29 | v2:p135:l-12 | math | The heading for a random point on an n-sphere now says a random point on the surface of an n-dimensional ball. | (observed) |
+| [`all2-pre.ps.gz:32`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-32) Page 136 line 1 (29 Apr 2014) | amendment | 2014-04-29 | v2:p136:l1 | math | n-sphere becomes n-ball on line 1 of p.136. | (observed) |
+| [`all2-pre.ps.gz:33`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-33) Page 136 line -10 (01 May 2017) | amendment | 2017-05-01 | v2:p136:l-10 | wording | Beta variate becomes beta deviate on p.136. | (observed) |
 | [`err2.textxt:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-16) 2.140 line 2 of exercise 25 (24.08.17) | amendment | 2024-08-17 | v2:3.4.1:ex-25 | exercise | Exercise 25 is extended to consider the bitwise OR and AND operations. | (observed) |
 
 ← [§3.4 Other Types of Random Quantities](@works/v2/3.4/) · [v2 contents](@works/v2/#contents) · [§3.4.2 Random Sampling and Shuffling](@works/v2/3.4.2/) →

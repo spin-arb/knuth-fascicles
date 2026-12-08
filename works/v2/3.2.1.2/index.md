@@ -27,4 +27,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Lemma Q](https://spin-arb.github.io/knuth-fascicles/works/v2/3.2.1.2/#lemma-Q) | – | 18 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 | [Lemma R](https://spin-arb.github.io/knuth-fascicles/works/v2/3.2.1.2/#lemma-R) | – | 19 | (observed) | [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:14`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-14) Page 17 after the statement of Theorem A (13 Mar 2014) | improvement | 2014-03-13 | v2:3.2.1.2:thm-A | wording | The argument after Theorem A (maximum period of a linear congruential sequence) is now headed Proof. | (observed) |
+| [`all2-pre.ps.gz:15`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-15) Page 20 lines 8 and 14 (13 May 2016) | amendment | 2016-05-13 | v2:p20 | math | The period-related integer lambda is now defined as the smallest positive integer with the property, in two places. | (observed) |
+| [`all2-pre.ps.gz:16`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-16) Page 20 new sentence at the beginning of Theorem C (13 May 2016) | improvement | 2016-05-13 | v2:3.2.1.2:thm-C | math | Theorem C gains an opening hypothesis that p is a prime. | (observed) |
+| [`all2-pre.ps.gz:115`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-115) Page 548 line 6 of answer 11 (01 Nov 2018) | amendment | 2018-11-01 | v2:3.2.1.2:ans-11 | wording | Answer 11 says maximum order rather than maximum period. | (provisional) |
+
 ← [§3.2.1.1 Choice of modulus](@works/v2/3.2.1.1/) · [v2 contents](@works/v2/#contents) · [§3.2.1.3 Potency](@works/v2/3.2.1.3/) →

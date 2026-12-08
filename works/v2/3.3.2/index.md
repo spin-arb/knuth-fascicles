@@ -38,6 +38,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-pre.ps.gz:27`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-27) Page 68 line 4 after (14) (20 Apr 2019) | improvement | 2019-04-20 | v2:p68 | wording | Four lines after (14), "consists of" becomes "amounts to". | (observed) |
 | [`err2.textxt:13`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-13) 2.61 line 7 (22.12.14) | amendment | 2022-12-14 | v2:p61:l7 | wording | The number of kinds of empirical test described is raised from eleven to twelve. | (provisional) |
 | [`err2.textxt:14`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-14) 2.61 lines 19 and 26 (24.06.18) | improvement | 2024-06-18 | v2:p61:l19 | notation | Two ranges are stated precisely as half-open intervals [0,1) and [0,d) instead of in words. | (provisional) |
 | [`err2.textxt:15`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-15) 2.61 lines $-11$ and $-10$ (24.09.24) | improvement | 2024-09-24 | v2:p61:l-11 | wording | A remark that d will probably differ between tests is rephrased to say it generally takes different values depending on the test. | (provisional) |
