@@ -1,0 +1,14 @@
+id = "classification-crosswalk--pf0b-pf9b-facets-second-reader"
+holder = "claude-code"
+instance = "a1cfb5091fb42faf"
+session = "1a72468d4e01"
+claimed_at = "2026-12-08T00:55:46+00:00"
+expires = "2026-12-08T04:55:46+00:00"
+owned_paths = ["research/crosswalk/pf0b-pf9b-facets-second-reader/", "inventory/concepts/algorithm-7-1-1e.toml", "inventory/concepts/corollary-7-1-1f.toml", "inventory/concepts/corollary-7-1-1q.toml", "inventory/concepts/lemma-7-1-1m.toml", "inventory/concepts/multilinear-representation.toml", "inventory/concepts/prime-implicant.toml", "inventory/concepts/subcube.toml", "inventory/concepts/theorem-7-1-1g.toml", "inventory/concepts/theorem-7-1-1q.toml", "inventory/concepts/algorithm-7-2-2-8p.toml", "inventory/concepts/delta-tree.toml", "inventory/concepts/fullswap.toml", "inventory/concepts/rookwise-connectivity.toml", "inventory/concepts/union-find.toml"]
+mechanisms = ["facets:second-reading:pf0b", "facets:second-reading:pf9b"]
+programmes = ["classification-crosswalk"]
+question = "Do the 37 provisional facets on the 14 pre-fascicle 0b (7.1.1) and 9b (7.2.2.8) concept records that no live hold covers hold up when a second participant checks each code in its pinned authority file or saved answer and reads the pinned draft pages, so that what checks out moves from provisional to observed?"
+draws_on = ["research/crosswalk/pf0c-facets-second-reader@0bcbb1726cbdc26fdb03ad912079d685cf08dc44"]
+checkpoint = "claude/project-thread-lt18ng"
+base = "0bcbb1726cbdc26fdb03ad912079d685cf08dc44"
+released = false
