@@ -3,7 +3,7 @@ label = "Submartingale and supermartingale"
 aliases = ["supermartingale"]
 type = "mathematical-object"
 summary = """E(Z(n+1) | Z0, ..., Zn) >= Zn (sub) or <= Zn (super); a martingale is both. Convex functions of martingales are submartingales, which makes them common."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A submartingale satisfies E(Z(n+1) | Z0, ..., Zn) >= Zn, a supermartingale the reverse; expectations increase (respectively decrease) with n. The names are the reverse of what one might expect.", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Martingale (probability theory)", match = "relatedMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q534112 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q534112 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.8: as for the Wikidata facet: martingale is the narrower notion; match corrected from broadMatch to relatedMatch, so a further reader is needed (match strength is a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Commafree codes"
 aliases = ["comma-free code", "self-synchronizing block code"]
 type = "mathematical-object"
 summary = """A set of n-letter codewords such that in any concatenation of codewords no codeword occurs out of phase: equivalently, for codewords x1x2x3x4 and x5x6x7x8 none of the overlapping windows x2..x5, x3..x6, x4..x7 is a codeword. Section 7.2.2 uses the four-letter case as its main vehicle for lookahead, dynamic ordering, sequential lists and reversible memory."""
-defined_in = ["pf5b:7.2.2"]
+defined_in = ["pf5b:7.2.2", "v4f5:7.2.2", "v4b:7.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Block length n = 4 over an m-letter alphabet: the code is commafree iff for any codewords x1x2x3x4 and x5x6x7x8, the words x2x3x4x5, x3x4x5x6, x4x5x6x7 are not codewords; equivalently any 7 consecutive letters of a coded message contain exactly one codeword among their four 4-letter windows.", at = "pf5b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.9" },
@@ -29,3 +29,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Stopping rule"
 aliases = []
 type = "mathematical-object"
 summary = """A sequence of 0-1 functions Nn(x0, ..., x(n-1)), with N0 = 1, that once 0 stays 0; the stopping time N is the sum of the Nn evaluated on the observed sequence. Applying it to a martingale freezes the martingale once play stops."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Each Nn(x0, ..., x(n-1)) is 0 or 1, and Nn = 0 implies N(n+1) = 0; N0 = 1. The number of steps before stopping is N = N1(X0) + N2(X0, X1) + N3(X0, X1, X2) + ...; Nn really records 'still going'.", at = "pf5a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.7" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Stopping time", match = "closeMatch", standing = "observed", evidence = "article title confirmed as the enwiki sitelink of Q1288707 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q1288707 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.7: stopping rules as 0-1 functions Nn of the past; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

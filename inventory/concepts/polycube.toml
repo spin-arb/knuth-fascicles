@@ -3,7 +3,7 @@ label = "Polycubes (and the Soma cube)"
 aliases = ["monocube", "dicube", "tricube", "tetracube", "pentacube", "Soma cube", "Soma pieces"]
 type = "mathematical-object"
 summary = """Solids of unit cubes joined face to face; packing them (Soma cube, bricks in boxes) is 3D exact cover with 24 rotations per piece, and the showcase for factoring."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A polycube is a solid formed by one or more 1 x 1 x 1 cubies joined face to face (monocubes, dicubes, tricubes, tetracubes, pentacubes; not 'n-cubes'). From four cubies on a piece can be chiral (different from its mirror image), and placements use only the 24 rotations (exercise 324).", at = "pf5c:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.18" },
@@ -28,3 +28,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:piet-hein
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

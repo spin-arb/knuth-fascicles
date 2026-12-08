@@ -3,7 +3,7 @@ label = "Disjunctive and conjunctive normal forms"
 aliases = ["DNF", "CNF", "full disjunctive normal form", "disjunctive prime form", "conjunctive prime form", "minterm", "minclause", "implicant"]
 type = "mathematical-object"
 summary = """ORs of ANDs of literals (DNF) and ANDs of ORs (CNF); every function has a unique full DNF of minterms and full CNF of minclauses, and a unique disjunctive prime form (all prime implicants), while a shortest DNF may use fewer prime implicants and is NP-hard to find in general."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "formula", text = "Boole's law of development (20): f(x1..xn) = (g AND NOT xn) OR (h AND xn) with g = f(..., 0), h = f(..., 1); iterating it with the distributive law yields the disjunction of minterms (conjunctions in which every variable or its complement occurs), one per 1 in the truth table.", at = "pf0b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.6" },
@@ -33,3 +33,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Blake_canonical_form", match = "narrowMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q16843005 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's disjunctive prime form (the OR of all prime implicants) is the item's Blake canonical form; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Blake_canonical_form re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.7, pf0b p.78, pf0b p.8 (data/probe.txt); match corrected from relatedMatch to narrowMatch: the item is the disjunctive prime form (OR of all prime implicants), one form the record contains (pf0b p.8; Blake named p.78); narrowMatch; one reader for the correction, so still provisional; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

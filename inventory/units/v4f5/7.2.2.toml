@@ -52,8 +52,8 @@ tables = [
   { id = "v4f5:7.2.2:table-666", page = "59", standing = "observed", evidence = "draft pf5b:7.2.2:table-666 p.33; errata err4f5.textxt:38" },
 ]
 exercises = { count = "unknown", ranges = ["1-79"], sidecar = "inventory/units/v4f5/7.2.2.exercises.tsv", note = "draft has 79; err4f5 names exercises up to 77 and answers up to 73, every one at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
-defines = ["algorithm-7-2-2b", "backtracking"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
-uses = []
+defines = ["algorithm-7-2-2b", "backtracking", "algorithm-7-2-2c", "algorithm-7-2-2e", "algorithm-7-2-2l", "algorithm-7-2-2w", "backtrack-cost-estimation", "backtrack-tree", "commafree-code", "dynamic-variable-ordering", "n-queens-problem", "reversible-memory-stack", "theorem-7-2-2e", "word-rectangle"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
+uses = ["langford-pairs"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "provisional"
 evidence = ["sources/registry.tsv:err4f5.textxt", "sources/registry.tsv:fasc5b.ps.gz", "research/inventory/v4f5-printed-units/data/page-zones.tsv", "research/inventory/v4f5-printed-units/data/item-alignment.tsv"]

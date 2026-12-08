@@ -3,7 +3,7 @@ label = "Corollary S (graph connectedness functions are sweet)"
 aliases = []
 type = "theorem"
 summary = """The connectedness function of any graph (true iff the chosen edges connect all vertices) is sweet: its BDD is also the ZDD of its prime implicants, the spanning trees."""
-defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4:cor-S", "v4a:7.1.4:cor-S"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "The connectedness function of any graph is sweet.", at = "pf1b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.54" },
@@ -23,3 +23,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

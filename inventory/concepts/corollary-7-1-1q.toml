@@ -3,7 +3,7 @@ label = "Corollary Q (recognising a monotone prime form)"
 aliases = []
 type = "theorem"
 summary = """A DNF is the disjunctive prime form of a monotone function iff it has no complemented literals and no implicant contains another."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1:cor-Q"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "A DNF is the disjunctive prime form of a monotone function iff it uses no complemented literal and none of its implicants is contained in another.", at = "pf0b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.9" }
@@ -17,3 +17,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Blake_canonical_form", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q16843005 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the corollary's subject, the disjunctive prime form, is the item's Blake canonical form; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Blake_canonical_form re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.9 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

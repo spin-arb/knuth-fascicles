@@ -3,7 +3,7 @@ label = "Algorithm 7B (Bipartiteness testing)"
 aliases = ["Algorithm B (Section 7)", "two-colouring by graph traversal"]
 type = "algorithm"
 summary = """Given a graph in SGB format, either 2-colours its vertices or stops when no 2-colouring exists, in O(m + n) time: it scans vertices from the top, seeds each uncoloured one with colour 0 and propagates opposite colours through a stack of coloured vertices whose neighbours remain to be examined, a variant of depth-first search."""
-defined_in = ["pf0a:7:alg-B"]
+defined_in = ["pf0a:7:alg-B", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:ex-70", "pf0a:7:ex-71", "pf0a:7:ex-72"]
 content = [
   { kind = "contract", text = "Input: a graph in SGB format with vertex nodes v0+k, 0 <= k < n. Output: COLOR(v) in {0,1} with adjacent vertices differently coloured, or unsuccessful termination if impossible. Uses utility fields COLOR and LINK (a stack link).", at = "pf0a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.22-23" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "msc2020", code = "68R10", match = "relatedMatch", standing = "observed", evidence = "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.22, p.23: works on the SGB computer representation of a graph (ARCS, TIP, NEXT, utility fields COLOR and LINK); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Resolution (inference rule on clauses)"
 aliases = ["resolvent", "variable elimination by resolution", "hyperresolution"]
 type = "technique"
 summary = """From (x OR A') and (~x OR A'') infer the resolvent (A' OR A''); the single rule behind refutation proofs, variable elimination and clause learning."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Given clauses x OR A' and ~x OR A'' (axioms or already derived), the resolvent is A = A' OR A'', written (x OR A') <> (~x OR A'').", at = "pf6a:p54", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.54" },
@@ -29,3 +29,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Resolution_(logic)", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is resolution as a rule of inference, the record's concept; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Resolution (logic)' is an article, not a redirect, with wikibase_item=Q1051925 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

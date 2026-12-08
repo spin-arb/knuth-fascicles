@@ -15,7 +15,7 @@ theorems = []
 figures = []
 tables = []
 exercises = { count = "unknown", ranges = [] }
-defines = []
+defines = ["algorithm-7-1-2l", "binary-decoder", "boolean-chain", "boolean-complexity-lower-bounds", "cost-seven-s-box", "footprint-heuristic", "full-adder", "functional-decomposition", "minimum-memory-computation", "partial-boolean-function", "theorem-7-1-2l", "theorem-7-1-2s", "tic-tac-toe-boolean-player", "top-down-bottom-up-chain-search"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = ["pf0c:7.1.2"]
 standing = "provisional"

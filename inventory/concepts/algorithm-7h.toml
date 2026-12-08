@@ -3,7 +3,7 @@ label = "Algorithm 7H (Graph generator for specified degrees)"
 aliases = ["Algorithm H (Section 7)", "Havel's algorithm", "Havel-Hakimi construction"]
 type = "algorithm"
 summary = """Given d1 >= ... >= dn, builds a graph on {1..n} with those degrees, or stops if the sequence is not graphical, by repeatedly joining the last vertex to the highest-degree vertices; column counts of the degree tableau let each edge be chosen in constant time."""
-defined_in = ["pf0a:7:alg-H"]
+defined_in = ["pf0a:7:alg-H", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:ex-103", "pf0a:7:ex-104"]
 content = [
   { kind = "contract", text = "Input d1 >= ... >= dn >= d_{n+1} = 0. Output: edges giving vertex k exactly dk neighbours, or unsuccessful termination exactly when the sequence is not graphical (Corollary H). Auxiliary array c1 ... c_{d1}.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "msc2020", code = "05C85", match = "relatedMatch", standing = "observed", evidence = "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: a graph-generating algorithm (steps H1-H4) whose running time is about proportional to the number of edges generated; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

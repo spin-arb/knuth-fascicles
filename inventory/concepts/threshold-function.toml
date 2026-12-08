@@ -3,7 +3,7 @@ label = "Threshold functions"
 aliases = ["linearly separable Boolean function", "majority function with weights", "pure majority function", "Chow parameters", "positive threshold function"]
 type = "mathematical-object"
 summary = """Functions [w1x1 + ... + wnxn >= t] with integer weights; with nonnegative weights they are majorities of a multiset of variables and constants, every one is determined by its Chow parameters, and they are counted for n <= 6 in Table 3."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "f(x) = [w1x1 + ... + wnxn >= t] with integer weights and threshold (75); AND, OR, the medians of odd multisets (76)-(78), NOT x = [-x >= 0] (79) and lexicographic comparison [(x1...xn)_2 >= (t1...tn)_2] with weights 2^(n-1)..1 (80) are examples; knapsack feasibility and McCulloch-Pitts neurons are others.", at = "pf0b:p29", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.29" },
@@ -33,3 +33,4 @@ facets = [
   { scheme = "oeis", code = "A001529", match = "relatedMatch", standing = "observed", evidence = "entry name 'Number of NPN-equivalence classes of threshold functions of n or fewer variables.' (offset 0,2) read in the OEIS JSON fetched 2026-12-08T05:18:04Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 5 counts of threshold functions up to complementation and permutation, n = 0..6 (pf0b p.33), are A001529(0..6), 'NPN-equivalence classes of threshold functions of n or fewer variables'; counts instances of the concept; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): entry A001529 re-fetched 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/oeis/A001529.json, digest in data/pins.sha256) and its terms compared with the record's values by this reader's tools/check.py (data/check-a.tsv); pages read: pf0b p.33 (data/probe.txt); match judged agree (agree: this reader's fetch and own comparison match the terms printed in pf0b p.33 (Tables 3-5)); match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

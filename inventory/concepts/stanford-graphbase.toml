@@ -3,7 +3,7 @@ label = "Stanford GraphBase (SGB) representation and generators"
 aliases = ["SGB", "SGB format", "vertex node / arc node", "ARCS, NEXT, TIP", "utility fields"]
 type = "data-structure"
 summary = """Knuth's library of graph data and generators and its linked representation of digraphs: a sequential array of vertex nodes, each pointing to a singly linked list of arc nodes (TIP, NEXT), with standard and utility fields; undirected edges are pairs of mate arcs. The algorithms of Volume 4 are written against this representation."""
-defined_in = ["pf0a:7"]
+defined_in = ["pf0a:7", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:alg-B", "pf0a:7:fig-4", "pf0a:7:fig-5"]
 content = [
   { kind = "definition", text = "Vertex node: standard fields NAME and ARCS (head of the list of d+(v) outgoing arcs); arc node: TIP (target vertex) and NEXT (next arc from the same vertex); a graph node holds M, N, VERTICES and ID; other fields are utility fields reused by algorithms.", at = "pf0a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.21-22" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "68R10", match = "relatedMatch", standing = "observed", evidence = "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.9, p.23: a library of graph data and generators prepared for experiments with combinatorial (graph) algorithms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

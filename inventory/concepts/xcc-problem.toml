@@ -3,7 +3,7 @@ label = "Exact covering with colors (XCC)"
 aliases = ["XCC", "exact cover with colors", "color-controlled covering"]
 type = "problem"
 summary = """Exact covering with colors: an exact cover problem whose secondary items carry colours in each option, so several chosen options may share a secondary item provided they agree on its colour. It contains ordinary exact cover and every constraint satisfaction problem."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = ["pf9c:7.2.2.9"]
 content = [
   { kind = "definition", text = "N1 primary and N - N1 secondary items; M options, each with at least one primary item; a colour is assigned to the secondary items of each option ('x:c'; no colon means a colour unique to that option). Find all option sets in which every primary item occurs exactly once and every secondary item is assigned at most one colour.", at = "pf5c:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.24" },
@@ -29,3 +29,4 @@ facets = [
 merged_into = ""
 # targets not (yet) recorded as concepts: constraint-satisfaction-problem
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

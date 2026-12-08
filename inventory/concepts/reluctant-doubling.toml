@@ -3,7 +3,7 @@ label = "Reluctant doubling (Luby-Sinclair-Zuckerman restart sequence)"
 aliases = ["Luby sequence", "reluctant doubling sequence"]
 type = "sequence"
 summary = """The sequence 1,1,2,1,1,2,4,... of powers of 2 used as a universal restart schedule for randomized algorithms with unknown best cutoff."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "S1, S2, ... = 1, 1, 2, 1, 1, 2, 4, 1, 1, 2, 1, 1, 2, 4, 8, 1, ... (eq. (130)); every term is a power of 2.", at = "pf6a:p80", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.80" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "oeis", code = "A182105", match = "exactMatch", standing = "provisional", evidence = "OEIS A182105 read 2026-12-08 (research/inventory/concepts-satisfiability-monte-carlo/data/oeis-A182105.json): data 1,1,2,1,1,2,4,1,1,2,1,1,2,4,8,...; its references cite TAOCP 7.2.2.2 eq. (130) (Fascicle 6 p.80; Volume 4B p.264) and Luby, Sinclair and Zuckerman (1993); the same terms as eq. (130) on pf6a p.80. Note: its reference to Pre-Fascicle 6A gives eq. (97), not (130) as printed in the pinned draft" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

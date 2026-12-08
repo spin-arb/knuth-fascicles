@@ -3,7 +3,7 @@ label = "Exploiting local equivalence (bipairs)"
 aliases = ["bipair", "bipairs", "local equivalence", "strong exact covering"]
 type = "technique"
 summary = """When two pairs of disjoint options cover the same items (a bipair), every solution using one pair has a twin using the other; forbidding one half of each bipair, chosen consistently, removes redundant search without losing solvability."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "example", text = "Y-pentomino tiling of a 15 x 15 square (Fig. 73): each 'H' of two tiles can be reflected, so the pictured solution stands for 2^4 = 16 solutions.", at = "pf5c:p42", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.42" },
@@ -22,3 +22,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

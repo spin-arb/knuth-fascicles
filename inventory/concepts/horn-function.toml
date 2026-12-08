@@ -3,7 +3,7 @@ label = "Horn clauses and Horn functions"
 aliases = ["Horn clause", "definite Horn clause", "definite Horn function", "core of a definite Horn function"]
 type = "mathematical-object"
 summary = """A Horn clause has at most one unnegated literal; a function is a conjunction of Horn clauses iff its set of true points is closed under bitwise AND; definite Horn functions have a least solution (the core), computable in linear time."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A Horn clause is an OR of literals with at most one unbarred literal, so it reads u1 AND ... AND uk => v (or => false); parameterised Horn clauses underlie Prolog.", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11" },
@@ -31,3 +31,4 @@ facets = [
   { scheme = "oeis", code = "A193675", match = "relatedMatch", standing = "observed", evidence = "entry name 'Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions, under permutation of variables.' (offset 0,1) read in the OEIS JSON fetched 2026-12-08T05:18:04Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 4 counts of Horn functions up to permutation of variables, n = 0..6 (pf0b p.33), are A193675(0..6), whose name says 'inequivalent Horn functions, under permutation of variables'; counts instances of the concept; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): entry A193675 re-fetched 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/oeis/A193675.json, digest in data/pins.sha256) and its terms compared with the record's values by this reader's tools/check.py (data/check-a.tsv); pages read: pf0b p.33 (data/probe.txt); match judged agree (agree: this reader's fetch and own comparison match the terms printed in pf0b p.33 (Tables 3-5)); match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

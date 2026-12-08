@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1
 aliases = ["Theorem R (7.2.2.2)"]
 type = "theorem"
 summary = """The clauses asserting a partial order on {1..m} without a maximal element need exponentially large refutation trees, although a cubic refutation dag exists."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:thm-R", "v4b:7.2.2.2:thm-R"]
 occurs_in = []
 content = [
   { kind = "construction", text = "On m^2 variables x_jk ('j < k'): (~x_jj) irreflexive (99); (~x_ij OR ~x_jk OR x_ik) transitive (100); (x_j1 OR ... OR x_jm) every j has a successor (101). Together: a partial ordering of {1..m} with no maximal element, which is impossible.", at = "pf6a:p56", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.56" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Resolution_(logic)", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation requires:resolution-rule; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Resolution (logic)' is an article, not a redirect, with wikibase_item=Q1051925 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

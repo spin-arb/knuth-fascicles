@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2.1P (preprocessing for exact covering)"
 aliases = ["Algorithm P"]
 type = "algorithm"
 summary = """Algorithm P: preprocess an XCC problem by repeatedly deleting options that block a primary item and items that a primary item forces, preserving the number of solutions."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1:alg-P", "v4b:7.2.2.1:alg-P"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: any item/option list acceptable to Algorithm X or C. Output: a problem with the same number of solutions, free of blocking and forcing; its solutions convert back to the original's. If a primary item has no options the problem collapses to an unsolvable one (P9).", at = "pf5c:p46", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.46" },
@@ -26,3 +26,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none. Knuth's program DLX-PRE ('A preprocessor for DLX data', March 2017) (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv) is plausibly its implementation; the programs page does not say so, so no relation is recorded.
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

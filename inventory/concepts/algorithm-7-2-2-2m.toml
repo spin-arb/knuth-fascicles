@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2.2M (Local resampling)"
 aliases = ["Algorithm M (7.2.2.2)", "Moser-Tardos algorithm", "algorithmic Local Lemma"]
 type = "algorithm"
 summary = """Moser and Tardos's constructive Local Lemma: while some bad event holds, resample the variables it depends on."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:alg-M", "v4b:7.2.2.2:alg-M"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: events A1...Am, each a function of the variables {xk : k in Xi_j} for a given subset Xi_j of {1,...,n}, and probabilities pi_k. Output: x1...xn making no event true; it may loop forever.", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
@@ -29,3 +29,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Algorithmic Lovász local lemma", match = "exactMatch", standing = "provisional", evidence = "enwiki sitelink of Q4724359 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the Moser-Tardos resampling algorithm, credited on p.82" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

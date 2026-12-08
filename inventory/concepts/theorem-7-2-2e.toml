@@ -3,7 +3,7 @@ label = "Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a bac
 aliases = ["Theorem E (Section 7.2.2)", "Corollary E (Section 7.2.2)", "Knuth's tree-size estimator"]
 type = "theorem"
 summary = """The expected value of c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))), along a path chosen by picking a uniformly random child at each node (Dk the branching degrees met), equals the total cost of the backtrack tree; with every cost 1 it is the number of nodes, E(1 + D1 + D1D2 + ...)."""
-defined_in = ["pf5b:7.2.2:thm-E", "pf5b:7.2.2:cor-E"]
+defined_in = ["pf5b:7.2.2:thm-E", "pf5b:7.2.2:cor-E", "v4f5:7.2.2:thm-E", "v4b:7.2.2:thm-E", "v4f5:7.2.2:cor-E", "v4b:7.2.2:cor-E"]
 occurs_in = ["pf9c:7.2.2.9"]
 content = [
   { kind = "definition", text = "Nodes are prefixes x1...xl; c(x1...xl) is the cost at that node; C(x1...xl) is the subtree cost, with the recurrence C(x1..xl) = c(x1..xl) + sum over the d legal children y of C(x1..xl y). C() is the total cost.", at = "pf5b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.19-20" },
@@ -27,3 +27,4 @@ facets = [
 merged_into = ""
 # targets not (yet) recorded as concepts: none
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

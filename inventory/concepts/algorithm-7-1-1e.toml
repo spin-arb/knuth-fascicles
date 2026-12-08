@@ -3,7 +3,7 @@ label = "Algorithm E (Find maximal subcubes)"
 aliases = ["iterated consensus"]
 type = "algorithm"
 summary = """Given subcubes whose union is V, outputs the maximal subcubes of V (the prime implicants of the function true on V) by taking consensuses of j-cubes for increasing j, never listing V's points."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1:alg-E"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: a family C of subcubes of the n-cube. Output: the maximal subcubes of V, the union of C, without computing V (exercise 31).", at = "pf0b:p37", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.37" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Consensus_theorem", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q948116 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the algorithm iterates consensus of subcubes, the operation of the consensus theorem; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Consensus_theorem re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.37 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

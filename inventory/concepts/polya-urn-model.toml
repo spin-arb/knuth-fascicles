@@ -3,7 +3,7 @@ label = "Pólya's urn model"
 aliases = ["Eggenberger-Pólya urn", "Friedman's urn"]
 type = "mathematical-object"
 summary = """An urn starting with one red and one black ball; each step draws a ball at random and returns it with another of the same colour. All n+1 compositions at level n are equally likely, yet early imbalances persist; the red fraction is a martingale. Friedman's urn adds the opposite colour instead."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "construction", text = "Start with (r, b) = (1, 1); repeatedly draw a random ball, replace it, and add a ball of the same colour. Fig. P (p.7) shows the levels with branch probabilities r/(r+b) and b/(r+b).", at = "pf5a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.6" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikidata", code = "Q36938", match = "broadMatch", standing = "observed", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Urn problem' is about Q36938 ('urn problem') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: urn problems in general; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: item Q36938 returned as urn problem (enwiki 'Urn problem'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json) in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.6: the Eggenberger-Polya urn whose red fraction is a martingale; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

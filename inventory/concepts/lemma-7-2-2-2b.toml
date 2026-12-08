@@ -3,7 +3,7 @@ label = "Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)
 aliases = ["Lemma B (7.2.2.2)", "size-width tradeoff"]
 type = "theorem"
 summary = """Refutation length is at least exponential in the square of (refutation width - 1) over 8n, when the axioms are narrow."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:lemma-B", "v4b:7.2.2.2:lemma-B"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "||alpha0 |- eps|| >= e^((w(alpha0 |- eps) - 1)^2 / (8n)) - 2 for clauses in n >= w(alpha0)^2 variables; so refutation length grows exponentially when w(alpha0) = O(1) and w(alpha0 |- eps) = Omega(n).", at = "pf6a:p58", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.58" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Resolution_(logic)", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a bound on resolution refutations; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Resolution (logic)' is an article, not a redirect, with wikibase_item=Q1051925 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

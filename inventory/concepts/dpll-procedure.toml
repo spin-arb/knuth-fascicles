@@ -3,7 +3,7 @@ label = "DPLL algorithm (SAT by partial assignment and backtracking)"
 aliases = ["DPLL", "Davis-Putnam-Logemann-Loveland procedure"]
 type = "technique"
 summary = """Solve SAT by extending a partial assignment one literal at a time, setting forced literals before any two-way branch, and backtracking when a clause is falsified."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "'DPLL algorithm' now names SAT solving by partial assignment and backtracking in general, after Davis, Putnam, Logemann and Loveland.", at = "pf6a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.32" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:DPLL_algorithm", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q2030088 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is the DPLL algorithm, the record's concept; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'DPLL algorithm' is an article, not a redirect, with wikibase_item=Q2030088 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Median graphs"
 aliases = ["median labels", "partial cube", "hypercube retract", "convex set in a median graph"]
 type = "mathematical-object"
 summary = """Graphs in which any three vertices have exactly one vertex on shortest paths between each pair; they are exactly the graphs of finite median algebras, their vertices carry unique bit-vector labels (Hamming distance = graph distance), and they are the retracts of hypercubes."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "From a median algebra: u - v iff u != v and <xuv> is u or v for all x (61), i.e. [u..v] = {u, v}. From a graph: [u..v] is the set of points on shortest u-v paths; a finite graph is a median graph if [x..y], [x..z], [y..z] meet in exactly one vertex, taken as <xyz> (exercise 75 shows the axioms hold).", at = "pf0b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.20-21" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Partial_cube", match = "broadMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q7140363 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: median graphs are partial cubes; the record names partial cubes; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Partial_cube re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.44, pf0b p.65 (data/probe.txt); match corrected from relatedMatch to broadMatch: every median graph is a partial cube but not conversely: pf0b exercise 76 (p.44) treats median graphs as partial cubes (margin 'partial cube'), and answer 80(b) (p.65) shows the cycle C2m is a partial cube whose vertices lack a median for m > 2; so the item is a superclass the record names, and broadMatch holds where relatedMatch was written; one reader for the correction, so still provisional; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

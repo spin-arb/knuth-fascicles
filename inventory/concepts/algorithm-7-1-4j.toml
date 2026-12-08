@@ -3,7 +3,7 @@ label = "Algorithm J (Sifting a variable)"
 aliases = ["sifting", "Rudell sifting", "autosifting"]
 type = "algorithm"
 summary = """Rudell's sifting step: move one variable through every position of the current order by adjacent swaps, remember the smallest BDD-base size seen, and return the variable there; applied once per variable it is the standard dynamic reordering heuristic."""
-defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4:alg-J", "v4a:7.1.4:alg-J"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Moves xk to an optimum position relative to the fixed order of the other variables, by repeated adjacent swaps xj-1 <-> xj (exercise 147); S is the current size of the base.", at = "pf1b:p41", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.41" },
@@ -27,3 +27,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

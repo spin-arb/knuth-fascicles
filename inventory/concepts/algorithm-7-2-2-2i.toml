@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)
 aliases = ["Method I", "Method IA"]
 type = "algorithm"
 summary = """Extend a partial assignment literal by literal; when both values of the newest literal falsify clauses, learn their resolvent and back up to where it bites."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:alg-I", "v4b:7.2.2.2:alg-I"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: m nonempty clauses on x1...xn. Output: either a proof of unsatisfiability (the empty clause is derived) or strictly distinct literals l1...ln satisfying all clauses; resolvents are appended as new clauses C(m+1), ... along the way.", at = "pf6a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.61" },
@@ -28,3 +28,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Resolution_(logic)", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation implements:resolution-rule; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Resolution (logic)' is an article, not a redirect, with wikibase_item=Q1051925 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

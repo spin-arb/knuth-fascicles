@@ -1,0 +1,295 @@
+check	concept	locator	verdict	detail
+a	algorithm-7-2-2-1n	v4f5:7.2.2.1:alg-N	agree	printed label 'Algorithm N' p.126; concept label 'Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)'; draft item page [64] vs concept pf5c pages [63, 64, 128]
+a	algorithm-7-2-2-1n	v4b:7.2.2.1:alg-N	agree	printed label 'Algorithm N' p.128; concept label 'Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)'; draft item page [64] vs concept pf5c pages [63, 64, 128]
+a	algorithm-7-2-2-1p	v4f5:7.2.2.1:alg-P	agree	printed label 'Algorithm P (Preprocessing for exact covering)' p.108; concept label 'Algorithm 7.2.2.1P (preprocessing for exact covering)'; draft item page [46] vs concept pf5c pages [45, 46, 47]
+a	algorithm-7-2-2-1p	v4b:7.2.2.1:alg-P	agree	printed label 'Algorithm P (Preprocessing for exact covering)' p.110; concept label 'Algorithm 7.2.2.1P (preprocessing for exact covering)'; draft item page [46] vs concept pf5c pages [45, 46, 47]
+a	algorithm-7-2-2-1x-dollar	v4f5:7.2.2.1:alg-X$	agree	printed label 'Algorithm X$' p.110; concept label 'Algorithm 7.2.2.1X$ (min-cost exact cover)'; draft item page [48] vs concept pf5c pages [48, 49]
+a	algorithm-7-2-2-1x-dollar	v4b:7.2.2.1:alg-X$	agree	printed label 'Algorithm X$' p.112; concept label 'Algorithm 7.2.2.1X$ (min-cost exact cover)'; draft item page [48] vs concept pf5c pages [48, 49]
+a	algorithm-7-2-2-2i	v4f6:7.2.2.2:alg-I	agree	printed label 'Algorithm I (Satisﬁability by clause learning)' p.61; concept label 'Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)'; draft item page [61] vs concept pf6a pages [61, 62]
+a	algorithm-7-2-2-2i	v4b:7.2.2.2:alg-I	agree	printed label 'Algorithm I (Satisﬁability by clause learning)' p.245; concept label 'Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)'; draft item page [61] vs concept pf6a pages [61, 62]
+a	algorithm-7-2-2-2m	v4f6:7.2.2.2:alg-M	agree	printed label 'Algorithm M (Local resampling)' p.82-83; concept label 'Algorithm 7.2.2.2M (Local resampling)'; draft item page [82, 83] vs concept pf6a pages [82, 83, 88, 89]
+a	algorithm-7-2-2-2m	v4b:7.2.2.2:alg-M	agree	printed label 'Algorithm M (Local resampling)' p.266-267; concept label 'Algorithm 7.2.2.2M (Local resampling)'; draft item page [82, 83] vs concept pf6a pages [82, 83, 88, 89]
+a	algorithm-7-2-2-2p	v4f6:7.2.2.2:alg-P	agree	printed label 'Algorithm P (Satisﬁability by random walk)' p.77; concept label 'Algorithm 7.2.2.2P (Satisfiability by random walk)'; draft item page [77] vs concept pf6a pages [77, 79, 80]
+a	algorithm-7-2-2-2p	v4b:7.2.2.2:alg-P	agree	printed label 'Algorithm P (Satisﬁability by random walk)' p.261; concept label 'Algorithm 7.2.2.2P (Satisfiability by random walk)'; draft item page [77] vs concept pf6a pages [77, 79, 80]
+a	algorithm-7-2-2-2x	v4f6:7.2.2.2:alg-X	agree	printed label 'Algorithm X (Lookahead for Algorithm L)' p.44-45; concept label 'Algorithm 7.2.2.2X (Lookahead for Algorithm L)'; draft item page [44, 45] vs concept pf6a pages [40, 41, 42, 43, 44]
+a	algorithm-7-2-2-2x	v4b:7.2.2.2:alg-X	agree	printed label 'Algorithm X (Lookahead for Algorithm L)' p.228-229; concept label 'Algorithm 7.2.2.2X (Lookahead for Algorithm L)'; draft item page [44, 45] vs concept pf6a pages [40, 41, 42, 43, 44]
+a	algorithm-7-2-2-2y	v4f6:7.2.2.2:alg-Y	agree	printed label 'Algorithm Y (Double lookahead for Algorithm X)' p.46; concept label 'Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)'; draft item page [46] vs concept pf6a pages [45, 46]
+a	algorithm-7-2-2-2y	v4b:7.2.2.2:alg-Y	agree	printed label 'Algorithm Y (Double lookahead for Algorithm X)' p.230; concept label 'Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)'; draft item page [46] vs concept pf6a pages [45, 46]
+a	algorithm-7-2-2c	v4f5:7.2.2:alg-C	agree	printed label 'Algorithm C (Four-letter commafree codes)' p.43-44; concept label 'Algorithm 7.2.2C (Four-letter commafree codes)'; draft item page [17, 18] vs concept pf5b pages [13, 16, 17, 18]
+a	algorithm-7-2-2c	v4b:7.2.2:alg-C	agree	printed label 'Algorithm C (Four-letter commafree codes)' p.45-46; concept label 'Algorithm 7.2.2C (Four-letter commafree codes)'; draft item page [17, 18] vs concept pf5b pages [13, 16, 17, 18]
+a	algorithm-7-2-2e	v4f5:7.2.2:alg-E	agree	printed label 'Algorithm E (Estimated cost of backtrack)' p.47; concept label 'Algorithm 7.2.2E (Estimated cost of backtrack)'; draft item page [21] vs concept pf5b pages [19, 20, 21, 22]
+a	algorithm-7-2-2e	v4b:7.2.2:alg-E	agree	printed label 'Algorithm E (Estimated cost of backtrack)' p.49; concept label 'Algorithm 7.2.2E (Estimated cost of backtrack)'; draft item page [21] vs concept pf5b pages [19, 20, 21, 22]
+a	algorithm-7-2-2l	v4f5:7.2.2:alg-L	agree	printed label 'Algorithm L (Langford pairs)' p.33; concept label 'Algorithm 7.2.2L (Langford pairs)'; draft item page [7] vs concept pf5b pages [6, 7]
+a	algorithm-7-2-2l	v4b:7.2.2:alg-L	agree	printed label 'Algorithm L (Langford pairs)' p.35; concept label 'Algorithm 7.2.2L (Langford pairs)'; draft item page [7] vs concept pf5b pages [6, 7]
+a	algorithm-7-2-2w	v4f5:7.2.2:alg-W	agree	printed label 'Algorithm W (Walker’s backtrack)' p.31; concept label 'Algorithm 7.2.2W (Walker's backtrack)'; draft item page [5] vs concept pf5b pages [5, 6]
+a	algorithm-7-2-2w	v4b:7.2.2:alg-W	agree	printed label 'Algorithm W (Walker’s backtrack)' p.33; concept label 'Algorithm 7.2.2W (Walker's backtrack)'; draft item page [5] vs concept pf5b pages [5, 6]
+a	corollary-7-2-2-2w	v4f6:7.2.2.2:cor-W	agree	printed label 'Corollary W' p.79; concept label 'Corollary 7.2.2.2W (repeated random walks on 3SAT)'; draft item page [79] vs concept pf6a pages [79]
+a	corollary-7-2-2-2w	v4b:7.2.2.2:cor-W	agree	printed label 'Corollary W' p.263; concept label 'Corollary 7.2.2.2W (repeated random walks on 3SAT)'; draft item page [79] vs concept pf6a pages [79]
+a	lemma-7-2-2-1d	v4f5:7.2.2.1:lemma-D	agree	printed label 'Lemma D' p.103; concept label 'Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)'; draft item page [41] vs concept pf5c pages [40, 41, 42]
+a	lemma-7-2-2-1d	v4b:7.2.2.1:lemma-D	agree	printed label 'Lemma D' p.105; concept label 'Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)'; draft item page [41] vs concept pf5c pages [40, 41, 42]
+a	lemma-7-2-2-2b	v4f6:7.2.2.2:lemma-B	agree	printed label 'Lemma B' p.58; concept label 'Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)'; draft item page [58] vs concept pf6a pages [57, 58]
+a	lemma-7-2-2-2b	v4b:7.2.2.2:lemma-B	agree	printed label 'Lemma B' p.242; concept label 'Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)'; draft item page [58] vs concept pf6a pages [57, 58]
+a	lemma-7-2-2-2l	v4f6:7.2.2.2:lemma-L	agree	printed label 'Lemma L' p.82; concept label 'Lemma 7.2.2.2L (the Local Lemma)'; draft item page [82] vs concept pf6a pages [81, 82, 87, 88]
+a	lemma-7-2-2-2l	v4b:7.2.2.2:lemma-L	agree	printed label 'Lemma L' p.266; concept label 'Lemma 7.2.2.2L (the Local Lemma)'; draft item page [82] vs concept pf6a pages [81, 82, 87, 88]
+a	theorem-7-2-2-1e	v4f5:7.2.2.1:thm-E	agree	printed label 'Theorem E' p.98; concept label 'Theorem 7.2.2.1E (search-tree size of Algorithm X)'; draft item page [36] vs concept pf5c pages [34, 35, 36, 83, 172]
+a	theorem-7-2-2-1e	v4b:7.2.2.1:thm-E	agree	printed label 'Theorem E' p.100; concept label 'Theorem 7.2.2.1E (search-tree size of Algorithm X)'; draft item page [36] vs concept pf5c pages [34, 35, 36, 83, 172]
+a	theorem-7-2-2-1s	v4f5:7.2.2.1:thm-S	agree	printed label 'Theorem S' p.106; concept label 'Theorem 7.2.2.1S (strong solutions exist)'; draft item page [44] vs concept pf5c pages [43, 44]
+a	theorem-7-2-2-1s	v4b:7.2.2.1:thm-S	agree	printed label 'Theorem S' p.108; concept label 'Theorem 7.2.2.1S (strong solutions exist)'; draft item page [44] vs concept pf5c pages [43, 44]
+a	theorem-7-2-2-2b	v4f6:7.2.2.2:thm-B	agree	printed label 'Theorem B' p.59; concept label 'Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)'; draft item page [59] vs concept pf6a pages [58, 59]
+a	theorem-7-2-2-2b	v4b:7.2.2.2:thm-B	agree	printed label 'Theorem B' p.243; concept label 'Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)'; draft item page [59] vs concept pf6a pages [58, 59]
+a	theorem-7-2-2-2c	v4f6:7.2.2.2:thm-C	agree	printed label 'Theorem C' p.52; concept label 'Theorem 7.2.2.2C (the 2SAT threshold is 1)'; draft item page [52] vs concept pf6a pages [52, 53, 54]
+a	theorem-7-2-2-2c	v4b:7.2.2.2:thm-C	agree	printed label 'Theorem C' p.236; concept label 'Theorem 7.2.2.2C (the 2SAT threshold is 1)'; draft item page [52] vs concept pf6a pages [52, 53, 54]
+a	theorem-7-2-2-2f	v4f6:7.2.2.2:thm-F	agree	printed label 'Theorem F' p.86; concept label 'Theorem 7.2.2.2F (Cartier-Foata: the sum of all traces is 1/M_G)'; draft item page [86] vs concept pf6a pages [86, 87]
+a	theorem-7-2-2-2f	v4b:7.2.2.2:thm-F	agree	printed label 'Theorem F' p.270; concept label 'Theorem 7.2.2.2F (Cartier-Foata: the sum of all traces is 1/M_G)'; draft item page [86] vs concept pf6a pages [86, 87]
+a	theorem-7-2-2-2g	v4f6:7.2.2.2:thm-G	agree	printed label 'Theorem G' p.70; concept label 'Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)'; draft item page [70] vs concept pf6a pages [70, 71]
+a	theorem-7-2-2-2g	v4b:7.2.2.2:thm-G	agree	printed label 'Theorem G' p.254; concept label 'Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)'; draft item page [70] vs concept pf6a pages [70, 71]
+a	theorem-7-2-2-2j	v4f6:7.2.2.2:thm-J	agree	printed label 'Theorem J' p.82; concept label 'Theorem 7.2.2.2J (Shearer's degree bound for the Local Lemma)'; draft item page [82] vs concept pf6a pages [82]
+a	theorem-7-2-2-2j	v4b:7.2.2.2:thm-J	agree	printed label 'Theorem J' p.266; concept label 'Theorem 7.2.2.2J (Shearer's degree bound for the Local Lemma)'; draft item page [82] vs concept pf6a pages [82]
+a	theorem-7-2-2-2k	v4f6:7.2.2.2:thm-K	agree	printed label 'Theorem K' p.90; concept label 'Theorem 7.2.2.2K (Kolipaka-Szegedy bound for local resampling)'; draft item page [90] vs concept pf6a pages [90]
+a	theorem-7-2-2-2k	v4b:7.2.2.2:thm-K	agree	printed label 'Theorem K' p.274; concept label 'Theorem 7.2.2.2K (Kolipaka-Szegedy bound for local resampling)'; draft item page [90] vs concept pf6a pages [90]
+a	theorem-7-2-2-2l	v4f6:7.2.2.2:thm-L	agree	printed label 'Theorem L' p.82; concept label 'Theorem 7.2.2.2L (Lovasz's local condition)'; draft item page [82] vs concept pf6a pages [82]
+a	theorem-7-2-2-2l	v4b:7.2.2.2:thm-L	agree	printed label 'Theorem L' p.266; concept label 'Theorem 7.2.2.2L (Lovasz's local condition)'; draft item page [82] vs concept pf6a pages [82]
+a	theorem-7-2-2-2m	v4f6:7.2.2.2:thm-M	agree	printed label 'Theorem M' p.83; concept label 'Theorem 7.2.2.2M (Moser-Tardos bound)'; draft item page [83] vs concept pf6a pages [83]
+a	theorem-7-2-2-2m	v4b:7.2.2.2:thm-M	agree	printed label 'Theorem M' p.267; concept label 'Theorem 7.2.2.2M (Moser-Tardos bound)'; draft item page [83] vs concept pf6a pages [83]
+a	theorem-7-2-2-2r	v4f6:7.2.2.2:thm-R	agree	printed label 'Theorem R' p.56; concept label 'Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)'; draft item page [56] vs concept pf6a pages [56]
+a	theorem-7-2-2-2r	v4b:7.2.2.2:thm-R	agree	printed label 'Theorem R' p.240; concept label 'Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)'; draft item page [56] vs concept pf6a pages [56]
+a	theorem-7-2-2-2s	v4f6:7.2.2.2:thm-S	agree	printed label 'Theorem S' p.87; concept label 'Theorem 7.2.2.2S (Shearer's exact region for the Local Lemma)'; draft item page [87] vs concept pf6a pages [82, 87]
+a	theorem-7-2-2-2s	v4b:7.2.2.2:thm-S	agree	printed label 'Theorem S' p.271; concept label 'Theorem 7.2.2.2S (Shearer's exact region for the Local Lemma)'; draft item page [87] vs concept pf6a pages [82, 87]
+a	theorem-7-2-2-2u	v4f6:7.2.2.2:thm-U	agree	printed label 'Theorem U' p.78; concept label 'Theorem 7.2.2.2U (random walk on satisfiable 3SAT)'; draft item page [78] vs concept pf6a pages [78, 79]
+a	theorem-7-2-2-2u	v4b:7.2.2.2:thm-U	agree	printed label 'Theorem U' p.262; concept label 'Theorem 7.2.2.2U (random walk on satisfiable 3SAT)'; draft item page [78] vs concept pf6a pages [78, 79]
+a	theorem-7-2-2e	v4f5:7.2.2:thm-E	agree	printed label 'Theorem E' p.46; concept label 'Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)'; draft item page [20] vs concept pf5b pages [20, 21, 26]
+a	theorem-7-2-2e	v4b:7.2.2:thm-E	agree	printed label 'Theorem E' p.48; concept label 'Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)'; draft item page [20] vs concept pf5b pages [20, 21, 26]
+a	theorem-7-2-2e	v4f5:7.2.2:cor-E	agree	printed label 'Corollary E' p.46; concept label 'Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)'; draft item page [20] vs concept pf5b pages [20, 21, 26]
+a	theorem-7-2-2e	v4b:7.2.2:cor-E	agree	printed label 'Corollary E' p.48; concept label 'Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)'; draft item page [20] vs concept pf5b pages [20, 21, 26]
+b	60 carried pages	pf5a	v4b - fascicle = 0	ace-now@8, ace-now@19, almost-surely@11, chebyshevs-inequality@4, chebyshevs-inequality@9, combinatorial-nullstellensatz@23 ...
+b	2 carried pages	pf5a	v4b - fascicle = 188	cantelli-inequality@34, nontransitive-dice@27
+b	37 carried pages	pf5b	v4b - fascicle = 2	backtrack-cost-estimation@19, backtrack-cost-estimation@20, backtrack-cost-estimation@21, backtrack-cost-estimation@22, backtrack-cost-estimation@26, backtrack-cost-estimation@30 ...
+b	56 carried pages	pf5c	v4b - fascicle = 2	factoring-an-exact-cover-problem@19, factoring-an-exact-cover-problem@20, factoring-an-exact-cover-problem@21, factoring-an-exact-cover-problem@60, local-equivalence@42, local-equivalence@43 ...
+b	1 carried pages	pf5c	v4b - fascicle = 192	mrv-heuristic@167
+b	68 carried pages	pf6a	v4b - fascicle = 184	autarky@44, clause-learning@63, clause-learning@64, clause-learning@65, clause-purging@71, clause-purging@72 ...
+c	ace-now	v4f5:mpr	2 keys, 0 deletion-worded	
+c	ace-now	v4b:mpr	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-1n	v4f5:7.2.2.1:alg-N	1 keys, 0 deletion-worded	
+c	algorithm-7-2-2-1n	v4b:7.2.2.1:alg-N	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-1p	v4f5:7.2.2.1:alg-P	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-1p	v4b:7.2.2.1:alg-P	2 keys, 0 deletion-worded	
+c	algorithm-7-2-2-1x-dollar	v4f5:7.2.2.1:alg-X$	1 keys, 0 deletion-worded	
+c	algorithm-7-2-2-1x-dollar	v4b:7.2.2.1:alg-X$	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2i	v4f6:7.2.2.2:alg-I	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2i	v4b:7.2.2.2:alg-I	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2m	v4f6:7.2.2.2:alg-M	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2m	v4b:7.2.2.2:alg-M	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2p	v4f6:7.2.2.2:alg-P	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2p	v4b:7.2.2.2:alg-P	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2x	v4f6:7.2.2.2:alg-X	3 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2x	v4b:7.2.2.2:alg-X	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2y	v4f6:7.2.2.2:alg-Y	3 keys, 0 deletion-worded	
+c	algorithm-7-2-2-2y	v4b:7.2.2.2:alg-Y	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2c	v4f5:7.2.2:alg-C	2 keys, 0 deletion-worded	
+c	algorithm-7-2-2c	v4b:7.2.2:alg-C	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2e	v4f5:7.2.2:alg-E	1 keys, 0 deletion-worded	
+c	algorithm-7-2-2e	v4b:7.2.2:alg-E	2 keys, 0 deletion-worded	
+c	algorithm-7-2-2l	v4f5:7.2.2:alg-L	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2l	v4b:7.2.2:alg-L	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2w	v4f5:7.2.2:alg-W	0 keys, 0 deletion-worded	
+c	algorithm-7-2-2w	v4b:7.2.2:alg-W	1 keys, 0 deletion-worded	
+c	almost-surely	v4f5:mpr	1 keys, 0 deletion-worded	
+c	almost-surely	v4b:mpr	0 keys, 0 deletion-worded	
+c	autarky	v4f6:7.2.2.2	3 keys, 0 deletion-worded	
+c	autarky	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	backtrack-cost-estimation	v4f5:7.2.2	5 keys, 0 deletion-worded	
+c	backtrack-cost-estimation	v4b:7.2.2	5 keys, 0 deletion-worded	
+c	backtrack-tree	v4f5:7.2.2	2 keys, 0 deletion-worded	
+c	backtrack-tree	v4b:7.2.2	3 keys, 0 deletion-worded	
+c	cantelli-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	cantelli-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	chebyshevs-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	chebyshevs-inequality	v4b:mpr	1 keys, 0 deletion-worded	
+c	clause-learning	v4f6:7.2.2.2	1 keys, 0 deletion-worded	
+c	clause-learning	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	clause-purging	v4f6:7.2.2.2	1 keys, 0 deletion-worded	
+c	clause-purging	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	combinatorial-nullstellensatz	v4f5:mpr	1 keys, 0 deletion-worded	
+c	combinatorial-nullstellensatz	v4b:mpr	0 keys, 0 deletion-worded	
+c	commafree-code	v4f5:7.2.2	3 keys, 0 deletion-worded	
+c	commafree-code	v4b:7.2.2	2 keys, 0 deletion-worded	
+c	conditional-expectation	v4f5:mpr	0 keys, 0 deletion-worded	
+c	conditional-expectation	v4b:mpr	1 keys, 0 deletion-worded	
+c	conditional-expectation-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	conditional-expectation-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	conditional-probability	v4f5:mpr	1 keys, 0 deletion-worded	
+c	conditional-probability	v4b:mpr	1 keys, 0 deletion-worded	
+c	conflict-driven-clause-learning	v4f6:7.2.2.2	1 keys, 0 deletion-worded	
+c	conflict-driven-clause-learning	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	corollary-7-2-2-2w	v4f6:7.2.2.2:cor-W	0 keys, 0 deletion-worded	
+c	corollary-7-2-2-2w	v4b:7.2.2.2:cor-W	0 keys, 0 deletion-worded	
+c	coupling-of-random-variables	v4f5:mpr	0 keys, 0 deletion-worded	
+c	coupling-of-random-variables	v4b:mpr	0 keys, 0 deletion-worded	
+c	doob-martingale	v4f5:mpr	0 keys, 0 deletion-worded	
+c	doob-martingale	v4b:mpr	0 keys, 0 deletion-worded	
+c	dpll-procedure	v4f6:7.2.2.2	1 keys, 0 deletion-worded	
+c	dpll-procedure	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4f5:7.2.2	1 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4b:7.2.2	1 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4f7:7.2.2.3	1 keys, 0 deletion-worded	
+c	factoring-an-exact-cover-problem	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	factoring-an-exact-cover-problem	v4b:7.2.2.1	0 keys, 0 deletion-worded	
+c	fair-sequence	v4f5:mpr	0 keys, 0 deletion-worded	
+c	fair-sequence	v4b:mpr	0 keys, 0 deletion-worded	
+c	first-moment-principle	v4f5:mpr	0 keys, 0 deletion-worded	
+c	first-moment-principle	v4b:mpr	1 keys, 0 deletion-worded	
+c	fkg-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	fkg-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	four-functions-theorem	v4f5:mpr	0 keys, 0 deletion-worded	
+c	four-functions-theorem	v4b:mpr	0 keys, 0 deletion-worded	
+c	hoeffding-azuma-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	hoeffding-azuma-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	implication-digraph	v4f6:7.2.2.2	1 keys, 0 deletion-worded	
+c	implication-digraph	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	importance-sampling	v4f5:mpr	0 keys, 0 deletion-worded	
+c	importance-sampling	v4b:mpr	1 keys, 0 deletion-worded	
+c	jensens-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	jensens-inequality	v4b:mpr	1 keys, 0 deletion-worded	
+c	k-wise-independence	v4f5:mpr	0 keys, 0 deletion-worded	
+c	k-wise-independence	v4b:mpr	1 keys, 0 deletion-worded	
+c	kolmogorovs-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	kolmogorovs-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	langford-pairs	v4f5:7.2.2	2 keys, 0 deletion-worded	
+c	langford-pairs	v4b:7.2.2	2 keys, 0 deletion-worded	
+c	lemma-7-2-2-1d	v4f5:7.2.2.1:lemma-D	0 keys, 0 deletion-worded	
+c	lemma-7-2-2-1d	v4b:7.2.2.1:lemma-D	0 keys, 0 deletion-worded	
+c	lemma-7-2-2-2b	v4f6:7.2.2.2:lemma-B	0 keys, 0 deletion-worded	
+c	lemma-7-2-2-2b	v4b:7.2.2.2:lemma-B	0 keys, 0 deletion-worded	
+c	lemma-7-2-2-2l	v4f6:7.2.2.2:lemma-L	0 keys, 0 deletion-worded	
+c	lemma-7-2-2-2l	v4b:7.2.2.2:lemma-L	0 keys, 0 deletion-worded	
+c	literal-block-distance	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	literal-block-distance	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	local-equivalence	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	local-equivalence	v4b:7.2.2.1	0 keys, 0 deletion-worded	
+c	lookahead-sat-solving	v4f6:7.2.2.2	3 keys, 0 deletion-worded	
+c	lookahead-sat-solving	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	markovs-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	markovs-inequality	v4b:mpr	1 keys, 0 deletion-worded	
+c	martingale	v4f5:mpr	2 keys, 0 deletion-worded	
+c	martingale	v4b:mpr	0 keys, 0 deletion-worded	
+c	maximal-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	maximal-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	mcc-problem	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	mcc-problem	v4b:7.2.2.1	1 keys, 0 deletion-worded	
+c	method-of-bounded-differences	v4f5:mpr	1 keys, 0 deletion-worded	
+c	method-of-bounded-differences	v4b:mpr	0 keys, 0 deletion-worded	
+c	min-cost-exact-cover	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	min-cost-exact-cover	v4b:7.2.2.1	1 keys, 0 deletion-worded	
+c	minwise-independent-permutations	v4f5:mpr	1 keys, 0 deletion-worded	
+c	minwise-independent-permutations	v4b:mpr	0 keys, 0 deletion-worded	
+c	mobius-polynomial-of-graph	v4f6:7.2.2.2	2 keys, 0 deletion-worded	
+c	mobius-polynomial-of-graph	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	mrv-heuristic	v4f5:7.2.2.1	1 keys, 0 deletion-worded	
+c	mrv-heuristic	v4b:7.2.2.1	2 keys, 0 deletion-worded	
+c	n-queens-problem	v4f5:7.2.2	1 keys, 0 deletion-worded	
+c	n-queens-problem	v4b:7.2.2	3 keys, 0 deletion-worded	
+c	nontransitive-dice	v4f5:mpr	0 keys, 0 deletion-worded	
+c	nontransitive-dice	v4b:mpr	2 keys, 0 deletion-worded	
+c	option-preprocessing	v4f5:7.2.2.1	2 keys, 0 deletion-worded	
+c	option-preprocessing	v4b:7.2.2.1	3 keys, 0 deletion-worded	
+c	optional-stopping-principle	v4f5:mpr	0 keys, 0 deletion-worded	
+c	optional-stopping-principle	v4b:mpr	0 keys, 0 deletion-worded	
+c	paley-zygmund-inequality	v4f5:mpr	1 keys, 0 deletion-worded	
+c	paley-zygmund-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	pentomino	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	pentomino	v4b:7.2.2.1	2 keys, 0 deletion-worded	
+c	polya-urn-model	v4f5:mpr	2 keys, 0 deletion-worded	
+c	polya-urn-model	v4b:mpr	0 keys, 0 deletion-worded	
+c	polycube	v4f5:7.2.2.1	2 keys, 0 deletion-worded	
+c	polycube	v4b:7.2.2.1	0 keys, 0 deletion-worded	
+c	polyomino	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	polyomino	v4b:7.2.2.1	0 keys, 0 deletion-worded	
+c	primary-and-secondary-items	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	primary-and-secondary-items	v4b:7.2.2.1	1 keys, 0 deletion-worded	
+c	probabilistic-method	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	probabilistic-method	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	probability-space	v4f5:mpr	0 keys, 0 deletion-worded	
+c	probability-space	v4b:mpr	1 keys, 0 deletion-worded	
+c	progress-report	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	progress-report	v4b:7.2.2.1	0 keys, 0 deletion-worded	
+c	pure-literal	v4f6:7.2.2.2	3 keys, 0 deletion-worded	
+c	pure-literal	v4b:7.2.2.2	1 keys, 0 deletion-worded	
+c	quite-surely	v4f5:mpr	0 keys, 0 deletion-worded	
+c	quite-surely	v4b:mpr	0 keys, 0 deletion-worded	
+c	random-k-sat	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	random-k-sat	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	random-variable	v4f5:mpr	0 keys, 0 deletion-worded	
+c	random-variable	v4b:mpr	1 keys, 0 deletion-worded	
+c	relative-entropy	v4f5:mpr	1 keys, 0 deletion-worded	
+c	relative-entropy	v4b:mpr	0 keys, 0 deletion-worded	
+c	reluctant-doubling	v4f6:7.2.2.2	2 keys, 0 deletion-worded	
+c	reluctant-doubling	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	resolution-refutation	v4f6:7.2.2.2	1 keys, 0 deletion-worded	
+c	resolution-refutation	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	resolution-rule	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	resolution-rule	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	reversible-memory-stack	v4f5:7.2.2	1 keys, 0 deletion-worded	
+c	reversible-memory-stack	v4b:7.2.2	2 keys, 0 deletion-worded	
+c	rup-certificate	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	rup-certificate	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	sat-restarts	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	sat-restarts	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	sat-threshold	v4f6:7.2.2.2	2 keys, 0 deletion-worded	
+c	sat-threshold	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	second-moment-principle	v4f5:mpr	0 keys, 0 deletion-worded	
+c	second-moment-principle	v4b:mpr	1 keys, 0 deletion-worded	
+c	stopping-rule	v4f5:mpr	0 keys, 0 deletion-worded	
+c	stopping-rule	v4b:mpr	0 keys, 0 deletion-worded	
+c	submartingale	v4f5:mpr	0 keys, 0 deletion-worded	
+c	submartingale	v4b:mpr	0 keys, 0 deletion-worded	
+c	sudoku	v4f5:7.2.2.1	1 keys, 0 deletion-worded	
+c	sudoku	v4b:7.2.2.1	2 keys, 0 deletion-worded	
+c	survey-propagation	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	survey-propagation	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-1e	v4f5:7.2.2.1:thm-E	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-1e	v4b:7.2.2.1:thm-E	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-1s	v4f5:7.2.2.1:thm-S	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-1s	v4b:7.2.2.1:thm-S	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2b	v4f6:7.2.2.2:thm-B	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2b	v4b:7.2.2.2:thm-B	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2c	v4f6:7.2.2.2:thm-C	1 keys, 0 deletion-worded	
+c	theorem-7-2-2-2c	v4b:7.2.2.2:thm-C	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2f	v4f6:7.2.2.2:thm-F	2 keys, 0 deletion-worded	
+c	theorem-7-2-2-2f	v4b:7.2.2.2:thm-F	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2g	v4f6:7.2.2.2:thm-G	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2g	v4b:7.2.2.2:thm-G	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2j	v4f6:7.2.2.2:thm-J	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2j	v4b:7.2.2.2:thm-J	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2k	v4f6:7.2.2.2:thm-K	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2k	v4b:7.2.2.2:thm-K	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2l	v4f6:7.2.2.2:thm-L	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2l	v4b:7.2.2.2:thm-L	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2m	v4f6:7.2.2.2:thm-M	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2m	v4b:7.2.2.2:thm-M	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2r	v4f6:7.2.2.2:thm-R	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2r	v4b:7.2.2.2:thm-R	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2s	v4f6:7.2.2.2:thm-S	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2s	v4b:7.2.2.2:thm-S	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2u	v4f6:7.2.2.2:thm-U	0 keys, 0 deletion-worded	
+c	theorem-7-2-2-2u	v4b:7.2.2.2:thm-U	0 keys, 0 deletion-worded	
+c	theorem-7-2-2e	v4f5:7.2.2:thm-E	0 keys, 0 deletion-worded	
+c	theorem-7-2-2e	v4b:7.2.2:thm-E	0 keys, 0 deletion-worded	
+c	theorem-7-2-2e	v4f5:7.2.2:cor-E	0 keys, 0 deletion-worded	
+c	theorem-7-2-2e	v4b:7.2.2:cor-E	0 keys, 0 deletion-worded	
+c	trace-monoid	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	trace-monoid	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	two-sat	v4f6:7.2.2.2	3 keys, 0 deletion-worded	
+c	two-sat	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	union-inequality	v4f5:mpr	2 keys, 0 deletion-worded	
+c	union-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	unit-propagation	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	unit-propagation	v4b:7.2.2.2	1 keys, 0 deletion-worded	
+c	wald-equation	v4f5:mpr	1 keys, 0 deletion-worded	
+c	wald-equation	v4b:mpr	0 keys, 0 deletion-worded	
+c	watched-literals	v4f6:7.2.2.2	2 keys, 0 deletion-worded	
+c	watched-literals	v4b:7.2.2.2	3 keys, 0 deletion-worded	
+c	word-rectangle	v4f5:7.2.2	1 keys, 0 deletion-worded	
+c	word-rectangle	v4b:7.2.2	1 keys, 0 deletion-worded	
+c	xcc-problem	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	xcc-problem	v4b:7.2.2.1	2 keys, 0 deletion-worded	
+d	resolution-refutation	v4f6:7.2.2.2	agree	err4f6.textxt:1606 'extended resolution' [60, 71, 133, 153, 154, 168, 215] vs carried [54, 55, 57, 59, 60]

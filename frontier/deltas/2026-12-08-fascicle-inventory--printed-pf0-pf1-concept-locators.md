@@ -1,0 +1,12 @@
+claim: fascicle-inventory--printed-pf0-pf1-concept-locators
+by: claude-code
+outcome: done
+evidence: research/inventory/printed-pf0-pf1-concept-locators/; inventory/concepts/ (167 records); inventory/units/v4a, v4f0, v4f1 (9 records' defines/uses)
+
+Mechanism `concept-locators:pf0-pf1-printed` of the idea claim printed-concept-locators-remaining. The 167 concept records that named only the drafts of Section 7 and 7.1.1-7.1.4 (pre-fascicles 0a, 0b, 0c, 1a, 1b) now name the printed books: every one names Volume 4A (168 locators, 52 at item level through the 4A units' draft-item alignment), and Fascicle 0 or 1 (59 Fascicle 0 section locators added; of the 108 Fascicle 1 locators an earlier backfill had mirrored, 33 now point to the printed algorithm or theorem). The rule was frozen and pushed before any record changed: an aligned item takes the printed item; otherwise the record's own draft pages, when inside the draft unit's span, carry the section through the observed 4A segment offsets or the fascicles' zone offsets, provisional because the printed text is not read. An integrated errata row naming the record at that printed unit raises the locator to observed (68 locators). Sixteen draft locators cite no page of their draft and carry nothing; each of those records is located through another draft. None is found absent from print.
+
+Checks: 85/85 item locators agree on kind, letter and draft folio. Of 157 integrated errata rows (err4f0, err4f1, err4a, all4a-pre) naming a range record, 149 name a unit it now locates, 4 name a range unit its draft lists do not reach and 4 sit outside the range; none contradicts. The 5 deletion-worded errata rows on carried pages remove punctuation or reword, never a record's subject. Validator 0 problems; unit defines/uses derived by the backfill tool.
+
+Handoffs: the stop test's second reading of 20 sampled locators (`data/second-reader-sample.tsv`, mechanism `verify:second-reader:fascicle-inventory--printed-pf0-pf1-concept-locators`); `two-sat`, `langford-pairs` and `implication-digraph` (held by the pf5-pf6 mechanism when this ran) still lack their pf0 printed counterparts, and the tool runs on them unchanged; four errata rows could add occurs_in locators to symmetric-boolean-function and boolean-function-classification. With pf7a done, only the pf5-pf6 mechanism of the idea claim remains.
+
+Utility: 3 | 167 records of the Boolean and bitwise chapters are now findable from the hardcover and fascicle pages readers hold, 52+33 of them at the printed algorithm or theorem.

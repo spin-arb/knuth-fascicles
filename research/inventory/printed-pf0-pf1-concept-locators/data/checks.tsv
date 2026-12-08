@@ -1,0 +1,248 @@
+check	concept	subject	comparison	result
+a	theorem-7-1-4w	v4f1:7.1.4:thm-W	label 'Theorem W (optimal orderings of read-once functions keep subformulas contiguous)' vs 'Theorem W'; record pf1b pages [44, 45] vs item folio [44] (printed p.114)	agree
+a	theorem-7-1-4w	v4a:7.1.4:thm-W	label 'Theorem W (optimal orderings of read-once functions keep subformulas contiguous)' vs 'Theorem W'; record pf1b pages [44, 45] vs item folio [44] (printed p.246)	agree
+a	theorem-7-1-3p-prime	v4f1:7.1.3:thm-P-prime	label 'Theorem 7.1.3P′ (bit reversal on a basic RAM)' vs 'Theorem P′'; record pf1a pages [27] vs item folio [27] (printed p.27)	agree
+a	theorem-7-1-3p-prime	v4a:7.1.3:thm-P-prime	label 'Theorem 7.1.3P′ (bit reversal on a basic RAM)' vs 'Theorem P′'; record pf1a pages [27] vs item folio [27] (printed p.159)	agree
+a	theorem-7-1-4x	v4f1:7.1.4:thm-X	label 'Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)' vs 'Theorem X'; record pf1b pages [45, 46, 47] vs item folio [45] (printed p.115)	agree
+a	theorem-7-1-4x	v4a:7.1.4:thm-X	label 'Theorem X (Woelfel: the middle bit of multiplication needs exponential BDDs)' vs 'Theorem X'; record pf1b pages [45, 46, 47] vs item folio [45] (printed p.247)	agree
+a	theorem-7-1-1g	v4a:7.1.1:thm-G	label 'Theorem G (median algebras are connected median graphs)' vs 'Theorem G'; record pf0b pages [20] vs item folio [20] (printed p.66)	agree
+a	algorithm-7-1-1e	v4a:7.1.1:alg-E	label 'Algorithm E (Find maximal subcubes)' vs 'Algorithm E (Find maximal subcubes)'; record pf0b pages [37, 56] vs item folio [37] (printed p.83)	agree
+a	algorithm-7-1-3r	v4f1:7.1.3:alg-R	label 'Algorithm 7.1.3R (Reachability via bit sets)' vs 'Algorithm R (Reachability)'; record pf1a pages [27, 28] vs item folio [27] (printed p.27)	agree
+a	algorithm-7-1-3r	v4a:7.1.3:alg-R	label 'Algorithm 7.1.3R (Reachability via bit sets)' vs 'Algorithm R (Reachability)'; record pf1a pages [27, 28] vs item folio [27] (printed p.159)	agree
+a	theorem-7-1-4u	v4f1:7.1.4:thm-U	label 'Theorem U (worst-case BDD size)' vs 'Theorem U'; record pf1b pages [31, 32] vs item folio [32] (printed p.102)	agree
+a	theorem-7-1-4u	v4a:7.1.4:thm-U	label 'Theorem U (worst-case BDD size)' vs 'Theorem U'; record pf1b pages [31, 32] vs item folio [32] (printed p.234)	agree
+a	corollary-7-1-4s	v4f1:7.1.4:cor-S	label 'Corollary S (graph connectedness functions are sweet)' vs 'Corollary S'; record pf1b pages [54] vs item folio [54] (printed p.124)	agree
+a	corollary-7-1-4s	v4a:7.1.4:cor-S	label 'Corollary S (graph connectedness functions are sweet)' vs 'Corollary S'; record pf1b pages [54] vs item folio [54] (printed p.256)	agree
+a	lemma-7-1-3b	v4f1:7.1.3:lemma-B	label 'Lemma 7.1.3B (few output patterns when input windows are zero)' vs 'Lemma B'; record pf1a pages [25] vs item folio [25] (printed p.25)	agree
+a	lemma-7-1-3b	v4a:7.1.3:lemma-B	label 'Lemma 7.1.3B (few output patterns when input windows are zero)' vs 'Lemma B'; record pf1a pages [25] vs item folio [25] (printed p.157)	agree
+a	theorem-7-1-4s	v4f1:7.1.4:thm-S	label 'Theorem S (characterisation of sweet functions)' vs 'Theorem S'; record pf1b pages [54] vs item folio [54] (printed p.124)	agree
+a	theorem-7-1-4s	v4a:7.1.4:thm-S	label 'Theorem S (characterisation of sweet functions)' vs 'Theorem S'; record pf1b pages [54] vs item folio [54] (printed p.256)	agree
+a	theorem-7-1-1t	v4a:7.1.1:thm-T	label 'Theorem T (Chow: threshold functions are determined by N and Sigma)' vs 'Theorem T'; record pf0b pages [30, 31] vs item folio [31] (printed p.77)	agree
+a	theorem-7-1-4a	v4f1:7.1.4:thm-A	label 'Theorem A (Amano-Maruoka upper bound for the middle bit)' vs 'Theorem A'; record pf1b pages [46] vs item folio [46] (printed p.116)	agree
+a	theorem-7-1-4a	v4a:7.1.4:thm-A	label 'Theorem A (Amano-Maruoka upper bound for the middle bit)' vs 'Theorem A'; record pf1b pages [46] vs item folio [46] (printed p.248)	agree
+a	algorithm-7-1-3v	v4f1:7.1.3:alg-V	label 'Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)' vs 'Algorithm V (Nearest common ancestors)'; record pf1a pages [33, 34] vs item folio [34, 35] (printed p.34-35)	agree
+a	algorithm-7-1-3v	v4a:7.1.3:alg-V	label 'Algorithm 7.1.3V (Nearest common ancestors, Schieber-Vishkin)' vs 'Algorithm V (Nearest common ancestors)'; record pf1a pages [33, 34] vs item folio [34, 35] (printed p.166-167)	agree
+a	theorem-7-1-1s	v4a:7.1.1:thm-S	label 'Theorem S (Schaefer: 2CNF functions are median-closed)' vs 'Theorem S'; record pf0b pages [26] vs item folio [26] (printed p.72)	agree
+a	algorithm-7-1-4s	v4f1:7.1.4:alg-S	label 'Algorithm S (Breadth-first synthesis of BDDs)' vs 'Algorithm S (Breadth-first synthesis of BDDs)'; record pf1b pages [18, 19, 20, 22, 43] vs item folio [20, 21] (printed p.90-91)	agree
+a	algorithm-7-1-4s	v4a:7.1.4:alg-S	label 'Algorithm S (Breadth-first synthesis of BDDs)' vs 'Algorithm S (Breadth-first synthesis of BDDs)'; record pf1b pages [18, 19, 20, 22, 43] vs item folio [20, 21] (printed p.222-223)	agree
+a	theorem-7-1-1f	v4a:7.1.1:thm-F	label 'Theorem F (median labels are retracts by comparator-inverter networks)' vs 'Theorem F'; record pf0b pages [26, 27, 28] vs item folio [27] (printed p.73)	agree
+a	corollary-7-1-1c	v4a:7.1.1:cor-C	label 'Corollary C (convex hulls from labels)' vs 'Corollary C'; record pf0b pages [23] vs item folio [23] (printed p.69)	agree
+a	algorithm-7-1-4u	v4f1:7.1.4:alg-U	label 'Algorithm U (Unique table lookup)' vs 'Algorithm U (Unique table lookup)'; record pf1b pages [25] vs item folio [25] (printed p.95)	agree
+a	algorithm-7-1-4u	v4a:7.1.4:alg-U	label 'Algorithm U (Unique table lookup)' vs 'Algorithm U (Unique table lookup)'; record pf1b pages [25] vs item folio [25] (printed p.227)	agree
+a	algorithm-7-1-3b	v4f1:7.1.3:alg-B	label 'Algorithm 7.1.3B (Binary logarithm, Brodal)' vs 'Algorithm B (Binary logarithm)'; record pf1a pages [20, 22] vs item folio [22] (printed p.22)	agree
+a	algorithm-7-1-3b	v4a:7.1.3:alg-B	label 'Algorithm 7.1.3B (Binary logarithm, Brodal)' vs 'Algorithm B (Binary logarithm)'; record pf1a pages [20, 22] vs item folio [22] (printed p.154)	agree
+a	algorithm-7-1-2l	v4a:7.1.2:alg-L	label 'Algorithm L (Find normal lengths)' vs 'Algorithm L (Find normal lengths)'; record pf0c pages [4] vs item folio [4] (printed p.100)	agree
+a	corollary-7-1-3l	v4f1:7.1.3:cor-L	label 'Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)' vs 'Corollary L'; record pf1a pages [25] vs item folio [25] (printed p.25)	agree
+a	corollary-7-1-3l	v4a:7.1.3:cor-L	label 'Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)' vs 'Corollary L'; record pf1a pages [25] vs item folio [25] (printed p.157)	agree
+a	corollary-7-1-3w	v4f1:7.1.3:cor-W	label 'Corollary 7.1.3W (shift-free broadword chains)' vs 'Corollary W'; record pf1a pages [24] vs item folio [24] (printed p.24)	agree
+a	corollary-7-1-3w	v4a:7.1.3:cor-W	label 'Corollary 7.1.3W (shift-free broadword chains)' vs 'Corollary W'; record pf1a pages [24] vs item folio [24] (printed p.156)	agree
+a	lemma-7-1-3a	v4f1:7.1.3:lemma-A	label 'Lemma 7.1.3A (bit dependence through shifts)' vs 'Lemma A'; record pf1a pages [24] vs item folio [24] (printed p.24)	agree
+a	lemma-7-1-3a	v4a:7.1.3:lemma-A	label 'Lemma 7.1.3A (bit dependence through shifts)' vs 'Lemma A'; record pf1a pages [24] vs item folio [24] (printed p.156)	agree
+a	algorithm-7-1-1h	v4a:7.1.1:alg-H	label 'Algorithm H (Median labels)' vs 'Algorithm H (Median labels)'; record pf0b pages [23, 24] vs item folio [23, 24] (printed p.69-70)	agree
+a	corollary-7-1-3m	v4f1:7.1.3:cor-M	label 'Corollary 7.1.3M (multiplication by constants needs Omega(log n) steps)' vs 'Corollary M'; record pf1a pages [26] vs item folio [26] (printed p.26)	agree
+a	corollary-7-1-3m	v4a:7.1.3:cor-M	label 'Corollary 7.1.3M (multiplication by constants needs Omega(log n) steps)' vs 'Corollary M'; record pf1a pages [26] vs item folio [26] (printed p.158)	agree
+a	algorithm-7-1-3t	v4f1:7.1.3:alg-T	label 'Algorithm 7.1.3T (Three-register algorithm for conics)' vs 'Algorithm T (Three-register algorithm for conics)'; record pf1a pages [45, 46] vs item folio [46, 47] (printed p.46-47)	agree
+a	algorithm-7-1-3t	v4a:7.1.3:alg-T	label 'Algorithm 7.1.3T (Three-register algorithm for conics)' vs 'Algorithm T (Three-register algorithm for conics)'; record pf1a pages [45, 46] vs item folio [46, 47] (printed p.178-179)	agree
+a	theorem-7-1-2l	v4a:7.1.2:thm-L	label 'Theorem L (Shannon-Lupanov: C(n) ~ 2^n/n)' vs 'Theorem L'; record pf0c pages [14, 15, 46, 47] vs item folio [15] (printed p.111)	agree
+a	theorem-7-1-1h	v4a:7.1.1:thm-H	label 'Theorem H (Horn functions are the AND-closed functions)' vs 'Theorem H'; record pf0b pages [11] vs item folio [11] (printed p.57)	agree
+a	theorem-7-1-4b	v4f1:7.1.4:thm-B	label 'Theorem B (Bryant: hidden weighted bit needs exponential BDDs)' vs 'Theorem B'; record pf1b pages [33, 35] vs item folio [35] (printed p.105)	agree
+a	theorem-7-1-4b	v4a:7.1.4:thm-B	label 'Theorem B (Bryant: hidden weighted bit needs exponential BDDs)' vs 'Theorem B'; record pf1b pages [33, 35] vs item folio [35] (printed p.237)	agree
+a	theorem-7-1-1c	v4a:7.1.1:thm-C	label 'Theorem C (convex hulls in a median graph)' vs 'Theorem C'; record pf0b pages [22] vs item folio [22] (printed p.68)	agree
+a	corollary-7-1-3i	v4f1:7.1.3:cor-I	label 'Corollary 7.1.3I (functions no 2-adic chain computes)' vs 'Corollary I'; record pf1a pages [24] vs item folio [24] (printed p.24)	agree
+a	corollary-7-1-3i	v4a:7.1.3:cor-I	label 'Corollary 7.1.3I (functions no 2-adic chain computes)' vs 'Corollary I'; record pf1a pages [24] vs item folio [24] (printed p.156)	agree
+a	theorem-7-1-3r	v4f1:7.1.3:thm-R	label 'Theorem 7.1.3R (ruler function needs Omega(log log n) steps)' vs 'Theorem R'; record pf1a pages [25, 27] vs item folio [25] (printed p.25)	agree
+a	theorem-7-1-3r	v4a:7.1.3:thm-R	label 'Theorem 7.1.3R (ruler function needs Omega(log log n) steps)' vs 'Theorem R'; record pf1a pages [25, 27] vs item folio [25] (printed p.157)	agree
+a	theorem-7-1-2s	v4a:7.1.2:thm-S	label 'Theorem S (almost every Boolean function costs more than 2^n/n)' vs 'Theorem S'; record pf0c pages [13, 33, 47] vs item folio [13] (printed p.109)	agree
+a	theorem-7-1-1p	v4a:7.1.1:thm-P	label 'Theorem P (Post: monotone self-dual functions are median compositions)' vs 'Theorem P'; record pf0b pages [17, 18] vs item folio [17] (printed p.63)	agree
+a	algorithm-7-1-4b	v4f1:7.1.4:alg-B	label 'Algorithm B (Solutions of maximum weight)' vs 'Algorithm B (Solutions of maximum weight)'; record pf1b pages [4, 7, 11] vs item folio [7] (printed p.77)	agree
+a	algorithm-7-1-4b	v4a:7.1.4:alg-B	label 'Algorithm B (Solutions of maximum weight)' vs 'Algorithm B (Solutions of maximum weight)'; record pf1b pages [4, 7, 11] vs item folio [7] (printed p.209)	agree
+a	theorem-7-1-4j-plus	v4f1:7.1.4:thm-J-plus	label 'Theorem J+ (jump-up at most doubles a BDD base)' vs 'Theorem J+'; record pf1b pages [40, 41] vs item folio [40] (printed p.110)	agree
+a	theorem-7-1-4j-plus	v4a:7.1.4:thm-J-plus	label 'Theorem J+ (jump-up at most doubles a BDD base)' vs 'Theorem J+'; record pf1b pages [40, 41] vs item folio [40] (printed p.242)	agree
+a	algorithm-7-1-1c	v4a:7.1.1:alg-C	label 'Algorithm C (Core computation for definite Horn clauses)' vs 'Algorithm C (Core computation for definite Horn clauses)'; record pf0b pages [13, 14] vs item folio [13, 14] (printed p.59-60)	agree
+a	theorem-7-1-4j-minus	v4f1:7.1.4:thm-J-minus	label 'Theorem J- (jump-down can square a BDD base)' vs 'Theorem J-'; record pf1b pages [40, 41] vs item folio [40] (printed p.110)	agree
+a	theorem-7-1-4j-minus	v4a:7.1.4:thm-J-minus	label 'Theorem J- (jump-down can square a BDD base)' vs 'Theorem J-'; record pf1b pages [40, 41] vs item folio [40] (printed p.242)	agree
+a	theorem-7-1-4m	v4f1:7.1.4:thm-M	label 'Theorem M (BDD size of a linear network of modules)' vs 'Theorem M'; record pf1b pages [12, 13] vs item folio [12] (printed p.82)	agree
+a	theorem-7-1-4m	v4a:7.1.4:thm-M	label 'Theorem M (BDD size of a linear network of modules)' vs 'Theorem M'; record pf1b pages [12, 13] vs item folio [12] (printed p.214)	agree
+a	corollary-7-1-1f	v4a:7.1.1:cor-F	label 'Corollary F (comparators suffice for AND/OR-closed labels)' vs 'Corollary F'; record pf0b pages [28] vs item folio [28] (printed p.74)	agree
+a	lemma-7-1-1m	v4a:7.1.1:lemma-M	label 'Lemma M (intervals of a median algebra)' vs 'Lemma M'; record pf0b pages [19] vs item folio [19] (printed p.65)	agree
+a	theorem-7-1-1k	v4a:7.1.1:thm-K	label 'Theorem K (2SAT via strong components)' vs 'Theorem K'; record pf0b pages [14, 15, 16] vs item folio [16] (printed p.62)	agree
+a	corollary-7-1-4y	v4f1:7.1.4:cor-Y	label 'Corollary Y (BDD base of all product bits)' vs 'Corollary Y'; record pf1b pages [47] vs item folio [47] (printed p.117)	agree
+a	corollary-7-1-4y	v4a:7.1.4:cor-Y	label 'Corollary Y (BDD base of all product bits)' vs 'Corollary Y'; record pf1b pages [47] vs item folio [47] (printed p.249)	agree
+a	corollary-7-1-1q	v4a:7.1.1:cor-Q	label 'Corollary Q (recognising a monotone prime form)' vs 'Corollary Q'; record pf0b pages [9] vs item folio [9] (printed p.55)	agree
+a	algorithm-7-1-4r	v4f1:7.1.4:alg-R	label 'Algorithm R (Reduction to a BDD)' vs 'Algorithm R (Reduction to a BDD)'; record pf1b pages [14, 15, 16] vs item folio [14, 15] (printed p.84-85)	agree
+a	algorithm-7-1-4r	v4a:7.1.4:alg-R	label 'Algorithm R (Reduction to a BDD)' vs 'Algorithm R (Reduction to a BDD)'; record pf1b pages [14, 15, 16] vs item folio [14, 15] (printed p.216-217)	agree
+a	theorem-7-1-1q	v4a:7.1.1:thm-Q	label 'Theorem Q (shortest DNF of a monotone function)' vs 'Theorem Q'; record pf0b pages [9] vs item folio [9] (printed p.55)	agree
+a	algorithm-7-1-4j	v4f1:7.1.4:alg-J	label 'Algorithm J (Sifting a variable)' vs 'Algorithm J (Sifting a variable)'; record pf1b pages [41, 42, 43] vs item folio [41, 42] (printed p.111-112)	agree
+a	algorithm-7-1-4j	v4a:7.1.4:alg-J	label 'Algorithm J (Sifting a variable)' vs 'Algorithm J (Sifting a variable)'; record pf1b pages [41, 42, 43] vs item folio [41, 42] (printed p.243-244)	agree
+a	theorem-7-1-4y	v4f1:7.1.4:thm-Y	label 'Theorem Y (any product bit with one constant operand has small BDDs)' vs 'Theorem Y'; record pf1b pages [46] vs item folio [46] (printed p.116)	agree
+a	theorem-7-1-4y	v4a:7.1.4:thm-Y	label 'Theorem Y (any product bit with one constant operand has small BDDs)' vs 'Theorem Y'; record pf1b pages [46] vs item folio [46] (printed p.248)	agree
+a	algorithm-7-1-4c	v4f1:7.1.4:alg-C	label 'Algorithm C (Count solutions)' vs 'Algorithm C (Count solutions)'; record pf1b pages [4, 5, 6, 9] vs item folio [5] (printed p.75)	agree
+a	algorithm-7-1-4c	v4a:7.1.4:alg-C	label 'Algorithm C (Count solutions)' vs 'Algorithm C (Count solutions)'; record pf1b pages [4, 5, 6, 9] vs item folio [5] (printed p.207)	agree
+a	theorem-7-1-4k	v4f1:7.1.4:thm-K	label 'Theorem K (permutation-matrix function needs large BDDs)' vs 'Theorem K'; record pf1b pages [36] vs item folio [36] (printed p.106)	agree
+a	theorem-7-1-4k	v4a:7.1.4:thm-K	label 'Theorem K (permutation-matrix function needs large BDDs)' vs 'Theorem K'; record pf1b pages [36] vs item folio [36] (printed p.238)	agree
+a	theorem-7-1-3p	v4f1:7.1.3:thm-P	label 'Theorem 7.1.3P (bit reversal needs Omega(log n) steps)' vs 'Theorem P'; record pf1a pages [25] vs item folio [25] (printed p.25)	agree
+a	theorem-7-1-3p	v4a:7.1.3:thm-P	label 'Theorem 7.1.3P (bit reversal needs Omega(log n) steps)' vs 'Theorem P'; record pf1a pages [25] vs item folio [25] (printed p.157)	agree
+a	theorem-7-1-3r-prime	v4f1:7.1.3:thm-R-prime	label 'Theorem 7.1.3R′ (ruler function on a basic RAM)' vs 'Theorem R′'; record pf1a pages [26] vs item folio [26] (printed p.26)	agree
+a	theorem-7-1-3r-prime	v4a:7.1.3:thm-R-prime	label 'Theorem 7.1.3R′ (ruler function on a basic RAM)' vs 'Theorem R′'; record pf1a pages [26] vs item folio [26] (printed p.158)	agree
+b	prime-implicant	err4f0.textxt:63	p.166 unit v4f0:7.1.1 (observed): Answer 68 is replaced: a new 15-stone example with 59 black stones, and the list of optimum counts for n=1..15 (2 to 59), noting ZDDs repres	agree
+b	median-graph	err4f0.textxt:64	p.168 unit v4f0:7.1.1 (observed): Subgraph becomes induced subgraph in answer 81.	agree
+b	median-graph	err4f0.textxt:65	p.169 unit v4f0:7.1.1 (observed): Answer 83 is replaced by a new construction of an optimum recursive function that is self-dual and monotone, so Theorem P applies to median 	agree
+b	self-dual-boolean-function	err4f0.textxt:65	p.169 unit v4f0:7.1.1 (observed): Answer 83 is replaced by a new construction of an optimum recursive function that is self-dual and monotone, so Theorem P applies to median 	agree
+b	footprint-heuristic	err4f0.textxt:74	p.182 unit v4f0:7.1.2 (observed): Appropriate bit vector of weight 1 becomes the function's unique footprint vector.	agree
+b	footprint-heuristic	err4f0.textxt:75	p.182 unit v4f0:7.1.2 (observed): Step U6 of Algorithm U is replaced, now treating a missing, larger or equal footprint value separately.	agree
+b	footprint-heuristic	err4f0.textxt:77	p.184 unit v4f0:7.1.2 (observed): Adds an addendum: a vacuum-tube variant of the footprint method shows the hardest 4-variable function has cost at most 18, with a printed ci	agree
+b	boolean-chain	err4f0.textxt:77	p.184 unit v4f0:7.1.2 (observed): Adds an addendum: a vacuum-tube variant of the footprint method shows the hardest 4-variable function has cost at most 18, with a printed ci	agree
+b	footprint-heuristic	err4f0.textxt:88	p.191 unit v4f0:7.1.2 (observed): First six lines replaced by a greedy-footprint chain of length 14 printed in full.	agree
+b	boolean-chain	err4f0.textxt:88	p.191 unit v4f0:7.1.2 (observed): First six lines replaced by a greedy-footprint chain of length 14 printed in full.	agree
+b	boolean-chain	err4f0.textxt:90	p.191 unit v4f0:7.1.2 (observed): Adds Stevenson's alternative 13-step chain with its truth tables, and an open question about 16 distinct outputs; the file says this change 	agree
+b	boolean-chain	err4f0.textxt:91	p.192 unit v4f0:7.1.2 (observed): Lines 2-6 of answer 59 replaced by a new printed chain.	agree
+b	full-adder	err4f0.textxt:92	p.192 unit v4f0:7.1.2 (observed): New solution to exercise 61: a 17-gate circuit (Stevenson) generalising to 8m+1 gates for addition mod 2^m+1, plus Lee's alternative.	agree
+b	tic-tac-toe-boolean-player	err4f0.textxt:93	p.193 unit v4f0:7.1.2 (observed): A printed board position is corrected (to either of two given variants).	agree
+b	tic-tac-toe-boolean-player	err4f0.textxt:94	p.194 unit v4f0:7.1.2 (observed): First paragraph replaced: best known solution is Stevenson's 818-gate circuit (2010), with the online source and an outline of how its speci	agree
+b	boolean-complexity-lower-bounds	err4f0.textxt:95	p.194 unit v4f0:7.1.2 (observed): A stated cost is corrected from 2^n times a polynomial to Omega(n 2^n).	agree
+b	boolean-function-classification	err4f0.textxt:31	p.49 unit v4f0:7.1.1 (observed): Heading of Table 1 (the sixteen two-variable operations) now announces new and old notations.	agree
+b	boolean-function-classification	err4f0.textxt:32	p.49 unit v4f0:7.1.1 (observed): Table 1 gains the names first dictator and second dictator for the left and right projection rows.	agree
+b	multilinear-representation	err4f0.textxt:33	p.52 unit v4f0:7.1.1 (observed): The multilinear representation is also named the exclusive normal form.	agree
+b	boolean-normal-forms	err4f0.textxt:34	"p.55 unit v4f0:7.1.1 (observed): Best disjunctive normal form becomes ""shortest""."	agree
+b	boolean-normal-forms	err4f0.textxt:35	p.55 unit v4f0:7.1.1 (observed): A complexity claim is softened from NP-complete to NP-hard.	agree
+b	horn-function	err4f0.textxt:37	p.60 unit v4f0:7.1.1 (observed): A single vague journal reference on linear-time Horn satisfiability is replaced by two named papers (Dowling and Gallier 1984; Scutella 1990	agree
+b	algorithm-7-1-1c	err4f0.textxt:37	p.60 unit v4f0:7.1.1 (observed): A single vague journal reference on linear-time Horn satisfiability is replaced by two named papers (Dowling and Gallier 1984; Scutella 1990	agree
+b	median-algebra	err4f0.textxt:40	p.62 unit v4f0:7.1.1 (observed): New bracketed note explaining the pun on co-medians that the index records as resisted on this page.	agree
+b	median-algebra	err4f0.textxt:41	"p.63 unit v4f0:7.1.1 (observed): Rephrases a conditional clause (""if that was our preference"" becomes ""if we wanted to"")."	agree
+b	threshold-function	err4f0.textxt:42	p.75 unit v4f0:7.1.1 (observed): Spelling of McCulloch (of the McCulloch-Pitts threshold model) corrected.	agree
+b	median-graph	err4f0.textxt:43	p.90 unit v4f0:7.1.1 (observed): The subgraph in the definition becomes an induced subgraph.	agree
+b	median-graph	err4f0.textxt:44	p.90 unit v4f0:7.1.1 (observed): The requested subgraph becomes an induced subgraph.	agree
+b	median-graph	err4f0.textxt:45	p.91 unit v4f0:7.1.1 (observed): Difficulty rating of exercise 83 raised from 28 to 38.	agree
+b	boolean-chain	err4f0.textxt:49	p.113 unit v4f0:7.1.2 (observed): Replaces formula (43) and the line before it: the seven-segment-style chain of 22 steps is now said to improve to 21 steps when one variable	agree
+b	tic-tac-toe-boolean-player	err4f0.textxt:53	p.130 unit v4f0:7.1.2 (observed): The goal of the player is restated: legal and minimising the opponent's worst-case outcome.	agree
+b	sideways-addition	err4f1.textxt:70	p.157 unit v4f1:7.1.3 (observed): Replaces four lines by a faster MMIX solution of J. Dallos that uses the built-in sideways-addition instruction.	agree
+b	permutation-network	err4f1.textxt:72	p.159 unit v4f1:7.1.3 (observed): Fixes two glyphs and adds a remark on the Sylow 2-subgroup T of permutations realisable by whole-block switching, which includes bit reversa	agree
+b	permutation-network	err4f1.textxt:73	p.160 unit v4f1:7.1.3 (observed): Adds the answer to the new part (f) of exercise 58.	agree
+b	sheep-and-goats-operation	err4f1.textxt:74	p.161 unit v4f1:7.1.3 (observed): Replaces the end of answer 70: when the mask computation stops, minimal masks, and historical notes on compress (Hacker's Delight, a US pate	agree
+b	bit-extraction-by-delta-shifts	err4f1.textxt:74	p.161 unit v4f1:7.1.3 (observed): Replaces the end of answer 70: when the mask computation stops, minimal masks, and historical notes on compress (Hacker's Delight, a US pate	agree
+b	sheep-and-goats-operation	err4f1.textxt:75	p.161 unit v4f1:7.1.3 (observed): Replaces answers 72 and 73 for the rewritten exercises: gather-flip as a cyclic shift of a bitonic permutation, mask computation, and the ra	agree
+b	permutation-network	err4f1.textxt:75	p.161 unit v4f1:7.1.3 (observed): Replaces answers 72 and 73 for the rewritten exercises: gather-flip as a cyclic shift of a bitonic permutation, mask computation, and the ra	agree
+b	swar	err4f1.textxt:77	p.164 unit v4f1:7.1.3 (observed): Changes the last instructions of the MMIX alpha-blend routine; the total for eight blends becomes 66 oops.	agree
+b	broadword-computing	err4f1.textxt:89	p.186 unit v4f1:7.1.3 (observed): Adds the answer to new exercise 218 (it is printed on page 244 for now): a table-driven algorithm computing a*x^y mod 2^d and a note on the 	agree
+b	two-adic-integers	err4f1.textxt:89	p.186 unit v4f1:7.1.3 (observed): Adds the answer to new exercise 218 (it is printed on page 244 for now): a table-driven algorithm computing a*x^y mod 2^d and a note on the 	agree
+b	algorithm-7-1-4c	err4f1.textxt:90	p.188 unit v4f1:7.1.4 (observed): Replaces 'all paths' by the number of settings of the remaining variables that lead to the sink.	agree
+b	symmetric-boolean-function	err4f1.textxt:91	p.192 unit v4f1:7.1.4 (observed): Writes the symmetric function S_n in the new typeface in two places.	not reached
+b	bdd-profile	err4f1.textxt:94	p.204 unit v4f1:7.1.4 (observed): Reverses a correspondence between branches and subtables and changes q_k to q'_k, matching the repaired z-profile inequalities.	agree
+b	hidden-weighted-bit-function	err4f1.textxt:100	p.214 unit v4f1:7.1.4 (observed): Adds results on sifting for the hundred-variable case (node counts before and after) and a record ordering found by F. Stappers in 2010.	agree
+b	broadword-computing	err4f1.textxt:31	p.70 unit v4f1:7.1.3 (provisional): Adds exercise 218 (credit H. P. Selasky, 2009): compute a*x^y mod 2^d for odd x with O(d) bitwise operations and additions and a single mult	agree
+b	algorithm-7-1-4c	err4f1.textxt:33	p.76 unit v4f1:7.1.4 (observed): Redefines the count c_k used by the solution-counting algorithm: not a number of paths but the number of ways to assign the remaining variab	agree
+b	boolean-quantification	err4f1.textxt:36	p.99 unit v4f1:7.1.4 (observed): Supplants the old text from (67) to the top of page 100 by simpler copy: defines IND and KER, the adjacency of kernels through a count of ch	agree
+b	theorem-7-1-4k	err4f1.textxt:38	p.106 unit v4f1:7.1.4 (observed): Corrects the function named in a proof step for Theorem K: the condition concerns the permutation-function P_m^pi rather than a generic f.	agree
+b	theorem-7-1-4k	err4f1.textxt:39	p.106 unit v4f1:7.1.4 (observed): Rewrites (99) as equality of two pairs of index sets.	agree
+b	bdd-level-swap	err4f1.textxt:40	p.108 unit v4f1:7.1.4 (observed): Says transmogrified nodes are turned into (circled) 2-nodes.	agree
+b	bdd-level-swap	err4f1.textxt:41	p.108 unit v4f1:7.1.4 (observed): Makes the position of a node precise ('above t_2 at the right').	agree
+b	algorithm-7-1-4j	err4f1.textxt:43	p.110 unit v4f1:7.1.4 (observed): Rephrases the claim that each bead of level j-1 of f spawns at most two half-size beads.	agree
+b	algorithm-7-1-4j	err4f1.textxt:44	p.112 unit v4f1:7.1.4 (observed): Corrects which index a variable has after the move: the original x_k is currently x_{j-1} or x_j.	agree
+b	bdd-profile	err4f1.textxt:47	p.118 unit v4f1:7.1.4 (observed): Replaces (123)-(125) and adds (126): redefines the z-profile inequalities with q' counting only nonzero subtables, giving mutual bounds betw	agree
+b	sweet-boolean-function	err4f1.textxt:49	p.124 unit v4f1:7.1.4 (observed): Names the function f in the definition of a sweet function.	agree
+b	symmetric-boolean-function	err4f1.textxt:54	p.129 unit v4f1:7.1.4 (observed): Writes the symmetric function S_n in a different typeface (Sigma-italic).	not reached
+b	theorem-7-1-4u	err4f1.textxt:55	p.134 unit v4f1:7.1.4 (observed): States the worst-case property as B(f_n) = U_n instead of f_n = U_n.	agree
+b	rightmost-bit-operations	err4f1.textxt:9	p.10 unit v4f1:7.1.3 (observed): Replaces the credit after the de Bruijn lookup method of (52)-(53): the draft's Lauter/Leiserson-Prokop-Randall/Seal attribution gives way t	agree
+b	permutation-network	err4f1.textxt:10	p.14 unit v4f1:7.1.3 (observed): Adds the base case of the recursive crossbar construction (P(2) is a single crossbar) and reinforces the claim that every setting of the cro	agree
+b	sheep-and-goats-operation	err4f1.textxt:11	p.17 unit v4f1:7.1.3 (observed): Softens 'the necessary masks' to 'suitable masks' just before (81).	agree
+b	sheep-and-goats-operation	err4f1.textxt:12	p.17 unit v4f1:7.1.3 (observed): Rewrites the paragraph around (81): presents the sheep-and-goats (grouping) operation, introduces the gather-flip variant (81') as easier to	agree
+b	permutation-network	err4f1.textxt:12	p.17 unit v4f1:7.1.3 (observed): Rewrites the paragraph around (81): presents the sheep-and-goats (grouping) operation, introduces the gather-flip variant (81') as easier to	agree
+b	swar	err4f1.textxt:13	p.19 unit v4f1:7.1.3 (observed): Adds a closing citation to R. B. Lee's 1996 IEEE Micro article on subword parallelism.	agree
+b	broadword-computing	err4f1.textxt:14	p.22 unit v4f1:7.1.3 (observed): Narrows the stated use of the technique before (97) from storage allocation in general to finding r contiguous free blocks.	agree
+b	reachability-problem	err4f1.textxt:15	p.27 unit v4f1:7.1.3 (observed): Corrects the last page of a citation in the discussion of reachability (a Lecture Notes in Computer Science volume of 1996).	agree
+b	nearest-common-ancestor-problem	err4f1.textxt:16	p.33 unit v4f1:7.1.3 (observed): Adds a remark that descendants of a node in the sideways-heap tree include the node itself.	agree
+b	sideways-heap	err4f1.textxt:16	p.33 unit v4f1:7.1.3 (observed): Adds a remark that descendants of a node in the sideways-heap tree include the node itself.	agree
+b	nearest-common-ancestor-problem	err4f1.textxt:17	p.33 unit v4f1:7.1.3 (observed): Makes the definition of 'ancestor' explicitly inclusive.	agree
+b	sideways-heap	err4f1.textxt:17	p.33 unit v4f1:7.1.3 (observed): Makes the definition of 'ancestor' explicitly inclusive.	agree
+b	nearest-common-ancestor-problem	err4f1.textxt:18	p.33 unit v4f1:7.1.3 (observed): States that ancestor means inclusive ancestor in the following sentence.	agree
+b	sideways-heap	err4f1.textxt:18	p.33 unit v4f1:7.1.3 (observed): States that ancestor means inclusive ancestor in the following sentence.	agree
+b	guo-hall-thinning	err4f1.textxt:19	p.41 unit v4f1:7.1.3 (observed): Swaps the Chinese character used in the thinning example for a more fitting one.	agree
+b	algorithm-7-1-3t	err4f1.textxt:21	p.47 unit v4f1:7.1.3 (observed): Corrects the first coordinate in the worked example of the three-register conic algorithm's path ((5,9),(5,10) becomes (6,9),(6,10)).	agree
+b	algorithm-7-1-3t	err4f1.textxt:22	p.47 unit v4f1:7.1.3 (observed): Replaces the lines on carrying out moves in steps T8 and T10: the H vector is updated by XOR with shifted bit masks, and a new display (172)	agree
+b	cyclic-redundancy-check	err4f1.textxt:23	p.51 unit v4f1:7.1.3 (observed): Corrects the exponents and summation range in the displayed byte-at-a-time CRC reduction modulo p(x).	agree
+b	nim	err4f1.textxt:24	p.52 unit v4f1:7.1.3 (observed): Adds a hint to exercise 9 (Nim): use exercise 8.	agree
+b	permutation-network	err4f1.textxt:26	p.56 unit v4f1:7.1.3 (observed): Gives 'inverse butterfly' as a second name for the Omega router.	agree
+b	permutation-network	err4f1.textxt:27	p.57 unit v4f1:7.1.3 (observed): Adds part (f) to exercise 58: a permutation is Omega-routable iff Batcher's bitonic sorting network sorts it.	agree
+b	sheep-and-goats-operation	err4f1.textxt:28	p.57 unit v4f1:7.1.3 (observed): Replaces exercise 72: now asks to show gather-flip is Omega-routable, crediting Hilewitz and Lee.	agree
+b	permutation-network	err4f1.textxt:28	p.57 unit v4f1:7.1.3 (observed): Replaces exercise 72: now asks to show gather-flip is Omega-routable, crediting Hilewitz and Lee.	agree
+b	sheep-and-goats-operation	err4f1.textxt:29	p.58 unit v4f1:7.1.3 (observed): Replaces exercise 73: d well-chosen sheep-and-goats or gather-flip steps implement any 2^d-bit permutation.	agree
+b	permutation-network	err4f1.textxt:29	p.58 unit v4f1:7.1.3 (observed): Replaces exercise 73: d well-chosen sheep-and-goats or gather-flip steps implement any 2^d-bit permutation.	agree
+b	footprint-heuristic	err4a.textxt:57	p.562 unit v4a:7.1.2 (observed): First part of answer 11 replaced: the subtle point is that j must decrease in step U3 so all cost r-1 cases are found before list r-1 is exa	agree
+b	boolean-chain	err4a.textxt:59	p.571 unit v4a:7.1.2 (observed): Opening lines of answer 54 replaced: Runge's hungry search gives a 13-step chain, listed, in place of the earlier greedy-footprint discussio	agree
+b	footprint-heuristic	err4a.textxt:59	p.571 unit v4a:7.1.2 (observed): Opening lines of answer 54 replaced: Runge's hungry search gives a 13-step chain, listed, in place of the earlier greedy-footprint discussio	agree
+b	boolean-chain	err4a.textxt:61	p.572 unit v4a:7.1.2 (observed): First lines of answer 59 replaced: greedy footprints give a 17-step chain and Runge's hungry search gives 15 steps, with the chain listed.	agree
+b	footprint-heuristic	err4a.textxt:61	p.572 unit v4a:7.1.2 (observed): First lines of answer 59 replaced: greedy footprints give a 17-step chain and Runge's hungry search gives 15 steps, with the chain listed.	agree
+b	two-adic-integers	err4a.textxt:63	p.586 unit v4a:7.1.3 (observed): New answer 23 spanning pages 586-587: closed forms for alternating-bit and block patterns, and a 2-adic-constant solution for part (b).	agree
+b	levialdi-shrinking	err4a.textxt:64	p.610 unit v4a:7.1.3 (observed): The illustration in answer 172 is replaced by a redrawn figure.	agree
+b	levialdi-shrinking	err4a.textxt:65	p.610 unit v4a:7.1.3 (observed): Line 3 of answer 172 gains a note that the light-coloured pixels were originally black.	agree
+b	theorem-7-1-4m	err4a.textxt:67	p.627 unit v4a:7.1.4 (observed): First lines of answer 45 replaced: module M_1 gets only three inputs and three outputs, M_(n-1) lacks a z input and u output, and M_n is sim	agree
+b	sideways-addition	err4a.textxt:7	p.x unit v4a:preface (observed): The worked example of the nu, lambda, rho notation changes its argument from 10 to 18, giving nu=2, lambda=4, rho=1 (lambda was 3).	elsewhere
+b	algorithm-7-1-1c	err4a.textxt:14	p.60 unit v4a:7.1.1 (observed): Bug in the setup step of Algorithm C: the start index of each clause's hypothesis list must be recorded (START(c) set to l) before l advance	agree
+b	algorithm-7-1-1c	err4a.textxt:15	p.60 unit v4a:7.1.1 (observed): Supplies new steps C3 and C5: C3 skips to the next clause when the conclusion is already true and otherwise restores the clause's start inde	agree
+b	boolean-chain	err4a.textxt:18	p.113 unit v4a:7.1.2 (observed): Replaces the end of the discussion of formula (43): a 22-step chain is superseded by Oliver Runge's 19-step chain found by a footprint-based	agree
+b	footprint-heuristic	err4a.textxt:18	p.113 unit v4a:7.1.2 (observed): Replaces the end of the discussion of formula (43): a 22-step chain is superseded by Oliver Runge's 19-step chain found by a footprint-based	agree
+b	theorem-7-1-4m	err4a.textxt:28	p.262 unit v4a:7.1.4 (observed): Exercise 45 is replaced by a new rated [25] version asking for precise Boolean module specifications for the three-in-a-row function of (33)	agree
+b	multilinear-representation	all4a-pre.ps.gz:261	p.536 unit v4a:7.1.1 (observed): A sentence on page 536 is rewritten to describe the latter expansion, with k stars, as a k-variable form.	agree
+b	prime-implicant	all4a-pre.ps.gz:263	p.539 unit v4a:7.1.1 (observed): Answer 31 credits Archie Blake's 1937 Chicago dissertation (page 25) with the first definition, under the name syllogistic result.	agree
+b	prime-implicant	all4a-pre.ps.gz:264	p.540 unit v4a:7.1.1 (observed): Lines 2-3 of page 540 replace an iff condition with a statement that this subcube is the only possible generalized consensus.	agree
+b	median-graph	all4a-pre.ps.gz:274	p.548 unit v4a:7.1.1 (observed): Lines 16-18 of answer 77 are replaced by a corrected rank argument for the vertex x = <svw>.	agree
+b	self-dual-boolean-function	all4a-pre.ps.gz:278	p.555 unit v4a:7.1.1 (observed): Near the end of answer 111 the justification becomes that f_k is self-dual.	agree
+b	multilinear-representation	all4a-pre.ps.gz:280	p.556 unit v4a:7.1.1 (observed): Lines 4-6 of page 556 are replaced by an explicit example function whose Walsh-type coefficients are all zero but one, with the leading term	agree
+b	boolean-chain	all4a-pre.ps.gz:284	p.561 unit v4a:7.1.2 (observed): Lines 3-10 of answer 4 are replaced by a proof of the new exercise 4's depth bound via a recurrence related to Perrin numbers, with referenc	agree
+b	minimum-memory-computation	all4a-pre.ps.gz:285	p.562 unit v4a:7.1.2 (observed): Lines 2-8 of answer 15 are replaced by minimum-memory evaluation sequences for the four parts of the new exercise 15.	agree
+b	boolean-chain	all4a-pre.ps.gz:289	p.564 unit v4a:7.1.2 (observed): Lines 3-6 of answer 21 are replaced: the cost of the hardest function (20) is still unknown, but David Stevenson showed V(f) <= 17 with an e	agree
+b	symmetric-boolean-function	all4a-pre.ps.gz:290	p.565 unit v4a:7.1.2 (observed): In answer 23, S_1 is corrected to S_5.	not reached
+b	boolean-chain	all4a-pre.ps.gz:296	p.572 unit v4a:7.1.2 (observed): Answer 57 is replaced, giving truth tables for the seven-segment chain and Corey Plover's 12-step chain with a non-greedy step in which nond	agree
+b	boolean-function-classification	all4a-pre.ps.gz:307	p.581 unit v4a:7.1.2 (observed): Counts of function classes with cost 6 and 7 near the top of page 581 are corrected (353 to 354 and 99 to 98, with their sizes), crediting E	not reached
+b	mor-mxor-instructions	all4a-pre.ps.gz:312	p.589 unit v4a:7.1.3 (observed): Answer 38 adds J. Dallos's 5-instruction MMIX solution using MOR, SRU and ANDN, and a 2-instruction way to extract leading bits per byte.	agree
+b	mor-mxor-instructions	all4a-pre.ps.gz:319	p.597 unit v4a:7.1.3 (observed): Answer 87 adds J. Dallos's MMIX solution saving one instruction.	agree
+b	bytewise-comparison	all4a-pre.ps.gz:320	p.598 unit v4a:7.1.3 (observed): A new answer 96 justifies the bytewise less-than test via complements and derives a companion formula, with N. Juffa's observation about rou	agree
+b	bytewise-comparison	all4a-pre.ps.gz:321	p.598 unit v4a:7.1.3 (observed): A new answer 98 gives a 13-step bytewise min/max swap using (93), and a 3-instruction MMIX alternative with BDIF.	agree
+b	pixel-algebra	all4a-pre.ps.gz:332	p.611 unit v4a:7.1.3 (observed): Answer 173 adds a reference to J. Serra, Image Analysis and Mathematical Morphology (1982).	agree
+b	surroundedness-tree	all4a-pre.ps.gz:334	p.612 unit v4a:7.1.3 (observed): Lines 12-14 of page 612 are replaced by explicit pointer updates using CHILD, SIB and PARENT depending on whether P equals P'.	agree
+b	surroundedness-tree	all4a-pre.ps.gz:335	p.612 unit v4a:7.1.3 (observed): Line 4 of a step I4 on page 612 drops an assignment, leaving R set to SIB(R).	agree
+b	mor-mxor-instructions	all4a-pre.ps.gz:341	p.619 unit v4a:7.1.3 (observed): In answer 203 the constant b changes from 0f0f... to 0804020108040201, matching the MOR-based revision of exercise 203.	agree
+b	mor-mxor-instructions	all4a-pre.ps.gz:342	p.620 unit v4a:7.1.3 (observed): Answer 214 is replaced by Adam P. Goucher's solution: a 28-instruction MMIX sequence based on an addition chain inverts a nonsingular 8x8 bi	agree
+b	rightmost-bit-operations	all4a-pre.ps.gz:345	p.621 unit v4a:7.1.3 (observed): New answer 219 (for the new exercise 219): the loop sorts the bits, turning x into 2^{nu x} - 1.	agree
+b	read-once-function	all4a-pre.ps.gz:354	p.653 unit v4a:7.1.4 (observed): Answer 171 adds the hypothesis that g and h are read-once and regular.	agree
+b	sideways-addition	all4a-pre.ps.gz:455	p.825 unit v4a:appendix-b (observed): A new entry for the sideways sum nu n, defined as a sum of bits of n, follows the ruler function in the index to notations.	elsewhere
+b	family-algebra	all4a-pre.ps.gz:458	p.826 unit v4a:appendix-b (observed): A new entry for the universal family (all subsets of a given universe) follows the elementary family.	elsewhere
+b	family-algebra	all4a-pre.ps.gz:459	p.826 unit v4a:appendix-b (observed): The arrow symbol in the minimal-elements entry of the index to notations is corrected.	elsewhere
+b	hamiltonian-cycle-problem	all4a-pre.ps.gz:26	p.15 unit v4a:7 (observed): The terms spanning path and spanning cycle are given their symbols P_n and C_n.	agree
+b	hamiltonian-cycle-problem	all4a-pre.ps.gz:28	p.15 unit v4a:7 (observed): A phrase calling something the combinatorial problem of all is changed to call it a problem of graph theory.	agree
+b	hamiltonian-cycle-problem	all4a-pre.ps.gz:29	p.15 unit v4a:7 (observed): A forward reference to Section 7.3.3 is retargeted to Section 7.2.2.4 (Hamiltonian paths and cycles).	agree
+b	boolean-normal-forms	all4a-pre.ps.gz:60	p.49 unit v4a:7.1.1 (observed): Three entries in Table 1 of Boolean functions replace a negated-relation notation with the corresponding notation using a vertical bar.	agree
+b	boolean-normal-forms	all4a-pre.ps.gz:61	p.49 unit v4a:7.1.1 (observed): In Table 1, the English name for truth table 0010 adds and not alongside but not.	agree
+b	boolean-normal-forms	all4a-pre.ps.gz:62	p.52 unit v4a:7.1.1 (observed): A definition is completed by saying the constants come together with the variables x_1 to x_n.	agree
+b	algorithm-7-1-1c	all4a-pre.ps.gz:66	p.59 unit v4a:7.1.1 (observed): The description of the data structures for Algorithm C (core computation for Horn clauses) and the algorithm itself are rewritten, with fiel	agree
+b	horn-function	all4a-pre.ps.gz:66	p.59 unit v4a:7.1.1 (observed): The description of the data structures for Algorithm C (core computation for Horn clauses) and the algorithm itself are rewritten, with fiel	agree
+b	theorem-7-1-1f	all4a-pre.ps.gz:72	p.73 unit v4a:7.1.1 (observed): Theorem F names the bit vector: for all bit vectors x = x_1...x_t.	agree
+b	threshold-function	all4a-pre.ps.gz:79	p.93 unit v4a:7.1.1 (observed): Part (d) of exercise 110 is replaced: for a pure majority (threshold) function, ordered signature values imply ordered weights.	agree
+b	boolean-chain	all4a-pre.ps.gz:82	p.100 unit v4a:7.1.2 (observed): A definition is extended to chains in which each step x_i is normal.	agree
+b	boolean-chain	all4a-pre.ps.gz:83	p.103 unit v4a:7.1.2 (observed): The phrase cannot obviously be shortened is reworded as cannot be shortened in an obvious way.	agree
+b	boolean-chain	all4a-pre.ps.gz:84	p.108 unit v4a:7.1.2 (observed): After (28), needed to compute becomes that will compute.	agree
+b	boolean-chain	all4a-pre.ps.gz:85	p.109 unit v4a:7.1.2 (observed): A three-term formula for S on page 109 has its complements moved to the correct operands.	agree
+b	boolean-chain	all4a-pre.ps.gz:88	p.114 unit v4a:7.1.2 (observed): Display (45) and the line above are replaced by an 11-step chain with fewer than 1.6 operations per output, found by Corey Plover in 2011, w	agree
+b	minimum-memory-computation	all4a-pre.ps.gz:88	p.114 unit v4a:7.1.2 (observed): Display (45) and the line above are replaced by an 11-step chain with fewer than 1.6 operations per output, found by Corey Plover in 2011, w	agree
+b	boolean-chain	all4a-pre.ps.gz:93	p.125 unit v4a:7.1.2 (observed): Exercise 4 is replaced by an [M28] exercise bounding minimum depth against formula length via the constant 1/lg of the plastic constant, abo	agree
+b	minimum-memory-computation	all4a-pre.ps.gz:94	p.126 unit v4a:7.1.2 (observed): Exercise 15 is replaced by a [28] exercise asking for short minimum-memory evaluations of four specific symmetric Boolean functions and the 	agree
+b	broadword-computing	all4a-pre.ps.gz:104	p.134 unit v4a:7.1.3 (observed): The opening of Section 7.1.3 calls the technique a mature trick.	agree
+b	rightmost-bit-operations	all4a-pre.ps.gz:105	p.140 unit v4a:7.1.3 (observed): In formulas (36), (39), (42) and (43), the word remove is changed to replace by zero.	agree
+b	ruler-function	all4a-pre.ps.gz:106	p.140 unit v4a:7.1.3 (observed): Line -3 of page 140 is replaced by formula (44) defining the ruler function recursively on even and odd arguments.	agree
+b	bytewise-comparison	all4a-pre.ps.gz:107	p.153 unit v4a:7.1.3 (observed): Lines 7-11 of page 153 are replaced by a new 6-step broadword formula (93) comparing bytes even when c exceeds 128, credited to Norbert Juff	agree
+b	broadword-computing	all4a-pre.ps.gz:107	p.153 unit v4a:7.1.3 (observed): Lines 7-11 of page 153 are replaced by a new 6-step broadword formula (93) comparing bytes even when c exceeds 128, credited to Norbert Juff	agree
+b	theorem-7-1-3r	all4a-pre.ps.gz:108	p.157 unit v4a:7.1.3 (observed): A display in the proof of Theorem R is corrected (a set of powers of 2 that misses a vector set V).	agree
+b	broadword-computing	all4a-pre.ps.gz:115	p.194 unit v4a:7.1.3 (observed): Misspelling boardword corrected to broadword in exercise 127.	agree
+b	pixel-algebra	all4a-pre.ps.gz:116	p.197 unit v4a:7.1.3 (observed): Line 6 of exercise 173 is replaced by definitions of two closure-type operators on a set X, via the closed supersets and the open subsets.	agree
+b	mor-mxor-instructions	all4a-pre.ps.gz:122	p.201 unit v4a:7.1.3 (observed): Exercise 203 credits Jozsef Dallos (2018) and replaces a two-instruction XOR/AND sequence by a single MOR instruction.	agree
+b	rightmost-bit-operations	all4a-pre.ps.gz:123	p.202 unit v4a:7.1.3 (observed): A new [20] exercise 219 asks what a short loop does that repeatedly subtracts a shifted value while x AND (x+1) is nonzero.	agree
+b	algorithm-7-1-4b	all4a-pre.ps.gz:127	p.209 unit v4a:7.1.4 (observed): Step B3 of Algorithm B is reworded to introduce its computation with do the following.	agree
+b	theorem-7-1-4m	all4a-pre.ps.gz:128	p.214 unit v4a:7.1.4 (observed): A sentence crediting Kenneth McMillan with an upper bound for computations in this general setup is appended before Theorem M.	agree
+b	theorem-7-1-4s	all4a-pre.ps.gz:138	p.256 unit v4a:7.1.4 (observed): In Theorem S, x_1 is corrected to e_1 in a set-union formula.	agree
+b	quasi-bdd	all4a-pre.ps.gz:149	p.272 unit v4a:7.1.4 (observed): Exercise 187 gains a hint: as a BDD comes from a QDD by removing nodes with HI = LO, a ZDD comes by removing nodes whose HI is the bottom si	agree
+b	prime-implicant	all4a-pre.ps.gz:151	p.278 unit v4a:7.1.4 (observed): In exercise 253, PI(f2) is corrected to PI(f1).	agree
+c	family-algebra	err4f1.textxt:48	p.121: Removes a stray period after the reference to (131).	read
+c	rightmost-bit-operations	all4a-pre.ps.gz:105	p.140: In formulas (36), (39), (42) and (43), the word remove is changed to replace by zero.	read
+c	ruler-function	all4a-pre.ps.gz:105	p.140: In formulas (36), (39), (42) and (43), the word remove is changed to replace by zero.	read
+c	family-algebra	all4a-pre.ps.gz:137	p.253: The caption of Fig. 28 says omitted from this ZDD diagram.	read
+c	family-algebra	all4a-pre.ps.gz:149	p.272: Exercise 187 gains a hint: as a BDD comes from a QDD by removing nodes with HI = LO, a ZDD comes by removing nodes whose HI is the bottom sink.	read

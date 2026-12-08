@@ -3,7 +3,7 @@ label = "Theorem S (Schaefer: 2CNF functions are median-closed)"
 aliases = ["Schaefer's characterisation of 2SAT"]
 type = "theorem"
 summary = """A Boolean function is a conjunction of Krom clauses iff its true points are closed under componentwise median."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1:thm-S"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "f is a conjunction of Krom clauses iff f(x) = f(y) = f(z) = 1 implies f(<x1y1z1>, ..., <xnynzn>) = 1 (68).", at = "pf0b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Schaefer's_dichotomy_theorem", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q7430892 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record attributes the characterisation to Schaefer; the item is Schaefer's dichotomy theorem, which builds on it; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Schaefer's_dichotomy_theorem re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.26, pf0b p.83 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv
