@@ -11,7 +11,8 @@ content = [
   { kind = "data", text = "B(mu6) = 103,924 nodes (about 4.8 million mems with Algorithm S) characterising the 7,828,354 monotone functions of six variables; B(mu7) = 155,207,320 (6.7 billion mems) for 2,414,682,040,998; B(mu8) = 69,258,301,585,604 is out of reach (exercise 77).", at = "pf1b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.22; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'solutions of mu_3 (monotone functions)')" }
 ]
 relations = [
-  { rel = "exemplifies", to = "algorithm-7-1-4s", standing = "observed", evidence = "pf1b p.21 (sources/registry.tsv:fasc1b.ps.gz)" }
+  { rel = "exemplifies", to = "algorithm-7-1-4s", standing = "observed", evidence = "pf1b p.21 (sources/registry.tsv:fasc1b.ps.gz)" },
+  { rel = "requires", to = "monotone-boolean-function", standing = "provisional", evidence = "derived from this record's observed definition at pf1b p.21 eq. (48) (sources/registry.tsv:fasc1b.ps.gz), not re-read here: mu_n is true exactly when its 2^n arguments form the truth table of a monotone Boolean function of n variables (this record's located definition); its solution count is the Dedekind number both records' OEIS A000372 facets name" }
 ]
 facets = [
   { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "observed", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed" },
