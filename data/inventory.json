@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "7f71387ec082937646113b2aa517ee382554ce84",
+ "generated_from": "2002929519ec9dfaa1a5171997e95db0bbed2ba9",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -271256,6 +271256,36 @@
     "research/verify/pf2a-debruijn-computed/tools/rd.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/pf2a-debruijn-computed/"
+  },
+  {
+   "path": "research/verify/pf5-pf6-concept-locators-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--pf5-pf6-concept-locators-second-reader",
+   "log": "research/verify/pf5-pf6-concept-locators-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "A second reader agrees with all 20 sampled printed Fascicle 5, Fascicle 6 and Volume 4B locators of fascicle-inventory--printed-pf5-pf6-concept-locators (2 item, 18 section): each item heading stands on its aligned draft page and each section subject on at least one listed draft page, meeting the stop test (>= 18 of 20) for concept-locators:pf5-pf6-printed.",
+     "evidence": "research/verify/pf5-pf6-concept-locators-second-reader/data/verdicts.tsv; data/results.tsv; tools/check.py",
+     "assumptions": "drafts fasc5a/5b/5c/6a.ps.gz (registry digests) read through a ghostscript/pdftotext rendering; printed text not read"
+    },
+    {
+     "kind": "observation",
+     "statement": "err4f5, err4f6 and err4b old texts alone re-derive all seven draft-to-print offsets in the sample (v4f5 MPR +0, 7.2.2 +26, 7.2.2.1 +62; v4b MPR +0, 7.2.2.1 +64, 7.2.2.2 +184; pf6a = v4f6): of 53 row-key comparisons within one page of a sampled span, 32 find the old text on the predicted draft page, none only on a neighbour, 21 are uninformative.",
+     "evidence": "research/verify/pf5-pf6-concept-locators-second-reader/data/results.tsv (test B)",
+     "assumptions": "short old texts check against drift, not the exact line; ten rows have no local key"
+    },
+    {
+     "kind": "method",
+     "statement": "Unlike fasc7a, the fasc5a/5b/5c/6a renderings (gs + pdftotext -layout) carry a folio on every head line except two pf6a pages; the folio is the leading or trailing integer of the first non-blank line, at form-feed shifts 5, 4, 5, 7.",
+     "evidence": "research/verify/pf5-pf6-concept-locators-second-reader/data/folios.tsv",
+     "assumptions": "this rendering toolchain"
+    }
+   ],
+   "tools": [
+    "research/verify/pf5-pf6-concept-locators-second-reader/tools/check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/pf5-pf6-concept-locators-second-reader/"
   },
   {
    "path": "research/verify/pf7a-concept-locators-second-reader/",

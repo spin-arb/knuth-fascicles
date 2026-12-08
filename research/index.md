@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 160 investigations: their recorded findings (703), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 161 investigations: their recorded findings (706), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 160
-- **Recorded findings**: 703
-- **Tool files**: 436
+- **Investigations**: 161
+- **Recorded findings**: 706
+- **Tool files**: 437
 - **Cited by concept records**: 61
 
 ## classification-crosswalk
@@ -189,6 +189,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
 | [pf1b-bdd-optima-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1b-bdd-optima-second-reader/) | 4 observation, 1 operation, 1 next | 6 | – |
 | [pf2a-debruijn-computed](https://spin-arb.github.io/knuth-fascicles/research/verify/pf2a-debruijn-computed/) | 4 observation | 6 | 7 |
+| [pf5-pf6-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf5-pf6-concept-locators-second-reader/) | 2 observation, 1 method | 1 | – |
 | [pf7a-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf7a-concept-locators-second-reader/) | 2 observation, 1 method | 2 | – |
 | [v2-arithmetic-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-arithmetic-second-reader/) | 4 observation | 5 | – |
 | [v2-lagged-generators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/) | 2 observation | 4 | 3 |
