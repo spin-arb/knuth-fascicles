@@ -18,7 +18,7 @@ relations = [
   { rel = "requires", to = "stanford-graphbase", standing = "observed", evidence = "pf0a:7 pp.22-23 (sources/registry.tsv:fasc0a.ps.gz)" },
 ]
 facets = [
-  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Graph algorithms (graph-theoretic aspects)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
-  { scheme = "msc2020", code = "68R10", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "observed", evidence = "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.22, p.23: a step-by-step graph procedure (steps B1-B8) that 2-colours a graph or reports that none exists, in O(m + n) time; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
+  { scheme = "msc2020", code = "68R10", match = "relatedMatch", standing = "observed", evidence = "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.22, p.23: works on the SGB computer representation of a graph (ARCS, TIP, NEXT, utility fields COLOR and LINK); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
