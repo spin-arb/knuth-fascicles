@@ -15,7 +15,7 @@ theorems = []
 figures = []
 tables = []
 exercises = { count = "unknown", ranges = [] }
-defines = []
+defines = ["algorithm-7-1-1c", "algorithm-7-1-1e", "algorithm-7-1-1h", "boolean-function-classification", "boolean-normal-forms", "corollary-7-1-1c", "corollary-7-1-1f", "corollary-7-1-1q", "horn-function", "krom-function", "lemma-7-1-1m", "median-algebra", "median-graph", "multilinear-representation", "prime-implicant", "self-dual-boolean-function", "subcube", "symmetric-boolean-function", "theorem-7-1-1c", "theorem-7-1-1f", "theorem-7-1-1g", "theorem-7-1-1h", "theorem-7-1-1k", "theorem-7-1-1p", "theorem-7-1-1q", "theorem-7-1-1s", "theorem-7-1-1t", "threshold-function"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = ["pf0b:7.1.1"]
 standing = "provisional"

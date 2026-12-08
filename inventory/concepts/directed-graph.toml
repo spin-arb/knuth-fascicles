@@ -3,7 +3,7 @@ label = "Directed graph (digraph)"
 aliases = ["digraph", "D = (V, A)", "multidigraph", "walk in a digraph", "adjacency matrix"]
 type = "mathematical-object"
 summary = """A set of vertices with a multiset of ordered pairs (arcs), loops and parallel arcs allowed; simple if the arcs form a set. Section 7 defines in- and out-degree, sources and sinks, the transitive tournament, oriented path and cycle, the complete digraph J_n, walks and directed distance, and the adjacency matrix whose k-th power counts walks of length k."""
-defined_in = ["pf0a:7"]
+defined_in = ["pf0a:7", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:fig-3"]
 content = [
   { kind = "definition", text = "D = (V, A): A is a multiset of ordered pairs (u,v), u -> v; tip = final vertex; out-degree d+(v), in-degree d-(v); in-degree 0 is a source, out-degree 0 a sink; the out-degrees and in-degrees each sum to the number of arcs.", at = "pf0a:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.18" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "msc2020", code = "05C50", match = "relatedMatch", standing = "observed", evidence = "code and label 'Graphs and linear algebra (matrices, eigenvalues, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.19, p.20: represented by adjacency matrices whose powers count walks of each length; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Corollary F (comparators suffice for AND/OR-closed labels)"
 aliases = []
 type = "theorem"
 summary = """If the median labels are closed under bitwise AND and OR, then after permuting coordinates a network of comparators alone realises the retraction."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1:cor-F"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If X is closed under bitwise AND and OR, there is a permutation of coordinates under which a comparator-only network represents X.", at = "pf0b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.28" },
@@ -16,3 +16,4 @@ facets = [
   { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "observed", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.28: Corollary F: with AND/OR-closed median labels the retraction is realised by a network of comparator modules only, after permuting coordinates; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Footprint heuristic (upper bounds U(f) and footprints phi(f))"
 aliases = ["footprint", "greedy-footprint method", "Algorithm U (answer 11)"]
 type = "technique"
 summary = """Extends Algorithm L to chains: each function carries an upper bound U(f) on its cost and a footprint, the bit vector of first steps that begin some chain of cost U(f); shared first steps let two subchains overlap, lowering the bound. For n = 4 it finds C(f) for every function; greedily fixing popular first steps synthesizes multi-output chains."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "phi(f) is a bit vector of length 5 C(n,2), one bit per possible first step x_j op x_k of a normal chain; each 1 bit marks a first step of some chain computing f in U(f) steps.", at = "pf0c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.5" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "observed", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.16, p.17: applied to the seven-segment display logic, one 22-step chain for segments a..g; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

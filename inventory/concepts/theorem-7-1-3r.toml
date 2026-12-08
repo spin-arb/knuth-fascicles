@@ -3,7 +3,7 @@ label = "Theorem 7.1.3R (ruler function needs Omega(log log n) steps)"
 aliases = ["Theorem R (7.1.3)"]
 type = "theorem"
 summary = """Computing the ruler function with n-bit broadword chains, n = d 2^d, needs more than lg d steps that are not shifts."""
-defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3:thm-R", "v4a:7.1.3:thm-R"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Statement (pf1a p.25): if n = d 2^d, every n-bit broadword chain that computes rho x for 0 < x < 2^n has more than lg d steps that are not shifts. Hence Omega(log log n).", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" },
@@ -21,3 +21,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

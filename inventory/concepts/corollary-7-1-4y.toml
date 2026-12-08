@@ -3,7 +3,7 @@ label = "Corollary Y (BDD base of all product bits)"
 aliases = []
 type = "theorem"
 summary = """For m <= n, the BDD base of all m + n bits of an m-bit by n-bit product has fewer than 3(m + n) 2^(m + (n+1)/2) nodes, far below the 2^(m+n)-order size typical of m + n random functions of m + n variables."""
-defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4:cor-Y", "v4a:7.1.4:cor-Y"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If m <= n, B(Z^(1)_{m,n}, ..., Z^(m+n)_{m,n}) < 3(m + n) 2^(m + (n+1)/2).", at = "pf1b:p47", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.47" },
@@ -20,3 +20,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

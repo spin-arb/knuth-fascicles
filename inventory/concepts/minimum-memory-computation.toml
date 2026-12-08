@@ -3,7 +3,7 @@ label = "Minimum-memory evaluation Cm(f)"
 aliases = ["evaluation in n registers", "backward-computation principle"]
 type = "technique"
 summary = """Evaluating f by in-place register updates x_j <- x_j op x_k with no extra storage; the backward-computation principle builds all functions of minimum-memory cost r from those of cost r - 1 by substituting x_j op x_k for x_j in their truth tables."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Operations x_j(i) <- x_j(i) op_i x_k(i), 1 <= j(i), k(i) <= n, with the result left in some register (eq. (12)); Cm(f) is the length of a shortest such computation. Example (13): four steps leave the median <x1x2x3> in x3.", at = "pf0c:p5", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.5; register contents of (13) executed by research/inventory/pf0c-boolean-evaluation/tools/checks_text.py" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "observed", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.6: backward computation on truth tables of Boolean functions; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

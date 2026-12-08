@@ -3,7 +3,7 @@ label = "Exact minimum cost via top-down, bottom-up and special chains"
 aliases = ["special chains", "top-down construction", "bottom-up construction"]
 type = "technique"
 summary = """Every optimum chain is top-down (last step joins two disjoint subchains), bottom-up (first step used only once, so f is g with x_j op x_k substituted) or special; enumerating the few special chains with all operator assignments settles C(f) exactly."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Every optimum chain satisfies (i) x(n+r) = x_j op x_k with no shared intermediate results (top-down: f = g op h, C(g) + C(h) = r - 1), or (ii) its first step is used only once later (bottom-up: f = g(x1, ..., x_j op x_k, ..., xn), C(g) = r - 1), or (iii) neither, even after renumbering (\"special\"). Pure top-down recursion gives L(f), pure bottom-up gives Cm(f). No special chains exist when r < n + 2 (exercise 19).", at = "pf0c:p7", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.7; answer 19 p.40" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.7: exhaustive listing of special chains (25 for n = 4, r = 6) and 5^r operator assignments, a combinatorial search; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

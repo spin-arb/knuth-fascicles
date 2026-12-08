@@ -3,7 +3,7 @@ label = "Algorithm L (Find normal lengths)"
 aliases = ["shortest formula lengths of all n-variable functions"]
 type = "algorithm"
 summary = """Computes the minimum formula length L(f) of every normal n-variable truth table by building, for r = 0, 1, 2, ..., the list of functions of length r from all pairs g, h with L(g) + L(h) = r - 1 and the five normal operators."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2:alg-L"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: n. Output: L(f) for every normal truth table 0 <= f < 2^(2^n - 1), with lists of the nonzero normal functions of each length r.", at = "pf0c:p4", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.4" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "observed", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.4: its objects are normal Boolean functions of n variables represented by truth tables; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

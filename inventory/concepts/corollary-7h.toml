@@ -3,7 +3,7 @@ label = "Corollary 7H (Algorithm H succeeds on every graphical sequence)"
 aliases = ["Corollary H (Section 7)"]
 type = "theorem"
 summary = """Algorithm 7H never fails on a graphical sequence: the reduced sequence it leaves is majorized by the reduced sequence of any graph realising the input, so Lemma 7M keeps it graphical and induction on n finishes."""
-defined_in = ["pf0a:7:cor-H"]
+defined_in = ["pf0a:7:cor-H", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:alg-H"]
 content = [
   { kind = "theorem", text = "Algorithm H succeeds whenever d1...dn is graphical.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
@@ -17,3 +17,4 @@ facets = [
   { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "observed", evidence = "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: states that Algorithm H succeeds on every graphical degree sequence, proved by majorization of reduced sequences; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

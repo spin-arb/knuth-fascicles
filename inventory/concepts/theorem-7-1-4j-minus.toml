@@ -3,7 +3,7 @@ label = "Theorem J- (jump-down can square a BDD base)"
 aliases = []
 type = "theorem"
 summary = """Moving the top variable down k - 1 levels leaves fewer than B^2 nodes, and nearly quadratic growth does occur; consequently a jump-up can shrink a base to about its square root while a jump-down cannot shrink it below about half."""
-defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4:thm-J-minus", "v4a:7.1.4:thm-J-minus"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "After a jump-down, B(f1^pi, ..., fm^pi) < B(f1, ..., fm)^2.", at = "pf1b:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.40" },
@@ -23,3 +23,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Multilinear representation (Zhegalkin polynomial)"
 aliases = ["algebraic normal form", "Reed-Muller expansion", "Zhegalkin polynomial"]
 type = "mathematical-object"
 summary = """Every Boolean function is uniquely a sum modulo 2 of some of the 2^n monomials x_{i1}...x_{ik}, obtained by repeatedly splitting f = g XOR (h AND xn) with g = f(...,0) and h = f(...,0) XOR f(...,1)."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "formula", text = "(16)-(17), after Zhegalkin (1928): f(x1..xn) = g(x1..x(n-1)) XOR (h(x1..x(n-1)) AND xn) with g = f(..., 0) and h = f(..., 0) XOR f(..., 1), where AND binds tighter than XOR.", at = "pf0b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.5" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Reed–Muller_expansion", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q7306612 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias names the Reed-Muller expansion; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Reed–Muller_expansion re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.5 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

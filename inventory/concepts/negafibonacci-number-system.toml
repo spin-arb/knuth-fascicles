@@ -3,7 +3,7 @@ label = "NegaFibonacci number system"
 aliases = ["negaFibonacci codes", "NegaFibonacci representation"]
 type = "notation"
 summary = """Every integer is uniquely a sum of non-consecutive negaFibonacci numbers F_{-k} = (-1)^(k-1) F_k; the resulting binary codes have 2-adic successor and predecessor formulas."""
-defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3", "v4a:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "NegaFibonacci numbers F_{-n} = (-1)^(n-1) F_n: F_{-1} = 1, F_{-2} = -1, F_{-3} = 2, F_{-4} = -3, ... (pf1a p.36, eq. (145)). Every integer, positive, negative or zero, has a unique representation as a sum of distinct negaFibonacci numbers F_{-k} (k >= 1) with no two consecutive indices (eq. (147); e.g. 4 = F_{-5} + F_{-2}); compare the Zeckendorf (Fibonacci) system for nonnegative integers (eq. (146), exercise 1.2.8-34).", at = "pf1a:p36", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.36" },
@@ -24,3 +24,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

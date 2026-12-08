@@ -3,7 +3,7 @@ label = "Master profile chart"
 aliases = ["Bmin", "Bmax", "optimal variable ordering"]
 type = "mathematical-object"
 summary = """The n-cube on subsets of the variables, each edge X -> X+{x} weighted by the number of subfunctions (over all settings of X) that depend on x; every root-to-top path is a variable ordering and its weight plus 2 is that ordering's BDD size, so a least-weight path gives Bmin(f)."""
-defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4", "v4a:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Bmin(f) and Bmax(f) are the least and greatest B(f^pi) over orderings pi. The chart has 2^n vertices (subsets of variables) and n 2^(n-1) edges; the weight from X to X + {x} counts distinct subfunctions, with X set to constants in all 2^|X| ways, that depend on x.", at = "pf1b:p37", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.37" },
@@ -30,3 +30,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

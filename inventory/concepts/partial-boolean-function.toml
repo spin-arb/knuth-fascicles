@@ -3,7 +3,7 @@ label = "Partial Boolean function (don't-cares)"
 aliases = ["don't-care", "incompletely specified function"]
 type = "mathematical-object"
 summary = """A truth table with asterisks where the output does not matter; its cost is the least cost over all completions. For n = 4 the full table of costs by number of don't-cares (Table 3) shows large but bounded savings."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "data", text = "Table 3: numbers of 4-variable truth tables with d don't-cares and cost c, d = 0..16, c = 0..7; e.g. d = 3 has C(16,3) 2^13 = 4587520 tables, 69% of cost <= 4 against 21% without don't-cares; every table with >= 14 don't-cares costs 0 (a constant or a variable or its complement, exercise 56).", at = "pf0c:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.18-19; all 17 rows recomputed by research/inventory/pf0c-boolean-evaluation/tools/table3.c from the exact costs (equal entry for entry)" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Don't-care_term", match = "closeMatch", standing = "observed", evidence = "article title is the enwiki sitelink of Q849185 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.18: 'Asterisks in truth tables are generally known as don't-cares'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

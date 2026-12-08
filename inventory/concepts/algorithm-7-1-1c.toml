@@ -3,7 +3,7 @@ label = "Algorithm C (Core computation for definite Horn clauses)"
 aliases = ["Horn core", "forward chaining", "unit propagation for definite Horn clauses"]
 type = "algorithm"
 summary = """Computes the core of a set of definite Horn clauses by counting the unasserted hypotheses of each clause and propagating newly true propositions from a stack through per-proposition lists of hypothesis occurrences."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1:alg-C"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: propositions P and clauses u1 AND ... AND uk => v with k >= 0 (36). Output: the set Q of propositions true whenever all clauses are true (the core).", at = "pf0b:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.13" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Horn-satisfiability", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1239194 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's text names Horn satisfiability (Dowling and Gallier); computing the core of definite Horn clauses decides it; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Horn-satisfiability re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.13, pf0b p.14 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

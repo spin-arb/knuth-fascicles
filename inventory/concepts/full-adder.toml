@@ -3,7 +3,7 @@ label = "Full adder, half adder and sideways addition chains"
 aliases = ["binary addition circuit", "sideways adder", "carry bits"]
 type = "mathematical-object"
 summary = """The two-bit sum of three bits costs 5 jointly (versus 4 + 2 separately); chained full adders add n-bit numbers in 5n - 3 steps, which Red'kin proved optimal, and a tree of full adders computes the sideways sum of n bits in s(n) < 5n steps."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Multiple outputs: C(f1...fm) is the least length of one chain containing every nontrivial f_j or its complement; C(f1...fm) <= C(f1) + ... + C(fm) (p.11).", at = "pf0c:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.11" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Adder_(electronics)", match = "closeMatch", standing = "observed", evidence = "article title is the enwiki sitelink of Q376953 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.11, p.12: full and half adders and their chaining into n-bit binary addition; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

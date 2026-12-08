@@ -3,7 +3,7 @@ label = "Functional (Ashenhurst-Curtis) decomposition"
 aliases = ["disjoint decomposition", "Shen-McKellar-Weiner test"]
 type = "technique"
 summary = """Writing f(x) = g(y, h(z)) for a partition (Y, Z) of the variables; it exists iff the 2^|Y| x 2^|Z| truth-table array has at most two distinct columns, and random probes yielding Horn-clause implications find candidate partitions in about O(n^2) steps."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Ashenhurst (1952; Annals Comp. Lab. Harvard 29 (1957)): f = g(x1..xk, h(x(k+1)..xn)) iff the columns of the 2^k x 2^(n-k) array have at most two distinct values; once a nontrivial decomposition is found f may be reduced at once. Curtis (JACM 1961): f = g(y, h1(z), ..., hr(z)) iff at most 2^r distinct columns.", at = "pf0c:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.21,24" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Functional_decomposition", match = "relatedMatch", standing = "observed", evidence = "article title is the enwiki sitelink of Q5215396 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.21, p.22: the general notion of expressing a function through simpler functions; the record is its Boolean disjoint (Ashenhurst) form; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

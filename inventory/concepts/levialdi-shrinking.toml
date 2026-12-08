@@ -3,7 +3,7 @@ label = "Levialdi shrinking transformation"
 aliases = ["Levialdi's algorithm", "Beyer-Levialdi shrinking"]
 type = "algorithm"
 summary = """A 2x2-rule cellular automaton that shrinks every component of a picture without merging components, erasing an M x N picture in at most M+N-1 steps."""
-defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3", "v4a:7.1.3"]
 occurs_in = []
 content = [
   { kind = "method", text = "Rule (S. Levialdi 1972; earlier with colours reversed in T. Beyer's 1969 thesis): f = (x AND (x_W OR x_SW OR x_S)) OR (x_W AND x_S) applied at each step (pf1a p.42, eq. (161)); a 2x2 rule, though a 3x3 window is needed to notice one-pixel components vanishing.", at = "pf1a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.42" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

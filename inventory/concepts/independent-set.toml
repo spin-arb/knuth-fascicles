@@ -3,7 +3,7 @@ label = "Independent sets, vertex covers and cliques"
 aliases = ["stable set", "vertex cover", "independence number alpha(H)", "stability number", "clique number omega(G)", "clique cover", "minimal vs minimum"]
 type = "mathematical-object"
 summary = """In a graph or hypergraph, a cover meets every edge and an independent set contains no edge; the two are complements of each other (Berge). Section 7 defines minimal versus minimum and maximal versus maximum, the independence number alpha, the chromatic number chi and the clique number omega with omega(G) = alpha of the complement, and sets up exact covers."""
-defined_in = ["pf0a:7"]
+defined_in = ["pf0a:7", "v4f0:7", "v4a:7"]
 occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "definition", text = "U covers H if every edge meets U; W is independent (stable) if no edge lies inside W; U covers iff V \\ U is independent (Berge 1957). In the incidence matrix a cover is a set of rows whose sum is nonzero in every column; in a graph an independent set is a set of mutually orthogonal rows.", at = "pf0a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.34" },
@@ -21,3 +21,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv
