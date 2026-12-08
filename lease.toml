@@ -11,4 +11,4 @@ question = "Which of the 101 Section 7.1 (7.1.1-7.1.4: Boolean basics, evaluatio
 draws_on = ["7de54b406af94ca0e36d0c6ebf91520661b79750:research/crosswalk/wikidata-oeis-7-2-2-backtracking"]
 checkpoint = "claude/project-thread-xpmpll"
 base = "7de54b406af94ca0e36d0c6ebf91520661b79750"
-released = false
+released = true
