@@ -11,4 +11,4 @@ question = "Which concepts does Volume 1 Fascicle 1 (MMIX, free 2004 draft) defi
 draws_on = ["research/inventory/v1f1-mmix-draft@f95f7b82dfee3d0a0642febdf4423677da58a7f9"]
 checkpoint = "claude/project-thread-dmc9j0"
 base = "f95f7b82dfee3d0a0642febdf4423677da58a7f9"
-released = false
+released = true
