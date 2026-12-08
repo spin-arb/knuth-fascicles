@@ -1,0 +1,54 @@
+# Bonferroni inequalities
+
+> Partial sums of the inclusion-exclusion formula alternately overestimate and underestimate: stopping after an odd term gives at most the true count, after an even term at least it.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/concepts/bonferroni-inequalities/
+
+Concept `bonferroni-inequalities`, type theorem.
+
+# Bonferroni inequalities
+
+Partial sums of the inclusion-exclusion formula alternately overestimate and underestimate: stopping after an odd term gives at most the true count, after an even term at least it.
+
+- **Record**: `bonferroni-inequalities` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/bonferroni-inequalities.toml))
+- **Type**: theorem
+- **Aliases**: bracketing property of inclusion-exclusion
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/exercises/), p. 57 (draft pagination); observed): Answer 37: an object with q properties is counted sum_{j\<=r} (-1)^j C(q,j) = (-1)^r C(q-1,r) times by the partial sum ending at term r, at most \[q = 0\] for odd r and at least for even r; the generalised principle of exercise 1.3.3-26 brackets likewise.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/sources/#src-fasc3b-ps-gz) p.57
+
+### History
+
+- **history** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/exercises/), p. 57 (draft pagination); observed): C. Bonferroni, Pubblicazioni del R. Istituto Superiore di Scienze Economiche e Commerciali di Firenze 8 (1936).
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/sources/#src-fasc3b-ps-gz) p.57
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 37](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/exercises/#ex-37-about) | concerns | prove | (observed) |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/classifications/msc2020/) | [`60E15`](https://zbmath.org/classification/?q=cc%3A60E15) Inequalities; stochastic orderings | broader external class | (provisional) | code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: probabilistic inequalities |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/classifications/msc2020/) | [`05A20`](https://zbmath.org/classification/?q=cc%3A05A20) Combinatorial inequalities | related | (provisional) | code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: combinatorial inequalities |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

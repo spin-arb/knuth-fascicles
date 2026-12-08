@@ -1,0 +1,54 @@
+# Tree traversal order (preorder of a binary tree)
+
+> Visiting the nodes of a binary tree in a fixed order (preorder, inorder, postorder) as in Section 2.3.1; in 7.2.1.4 two binary trees contain all partitions, and preorder of the second gives lexicographic order.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/concepts/binary-tree-traversal/
+
+Concept `binary-tree-traversal`, type technique.
+
+# Tree traversal order (preorder of a binary tree)
+
+Visiting the nodes of a binary tree in a fixed order (preorder, inorder, postorder) as in Section 2.3.1; in 7.2.1.4 two binary trees contain all partitions, and preorder of the second gives lexicographic order.
+
+- **Record**: `binary-tree-traversal` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/binary-tree-traversal.toml))
+- **Type**: technique
+- **Aliases**: preorder, tree traversal
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### How it works
+
+- **construction** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/) [§7.2.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/), p. 18 (draft pagination); observed): Exercise 10: (a) a binary tree containing every partition of every integer and (b) one containing all partitions of a given n.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/sources/#src-fasc3b-ps-gz) p.18
+
+### Results
+
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/exercises/), p. 52 (draft pagination); observed): Answer 10: in (b) the partitions into m parts sit on level n - m in lexicographic order, and preorder of the whole tree gives lexicographic order.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/sources/#src-fasc3b-ps-gz) p.52
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 10](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/works/pf3b/7.2.1.4/exercises/#ex-10-about) | concerns | characterise | (provisional) |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/classifications/msc2020/) | [`05C05`](https://zbmath.org/classification/?q=cc%3A05C05) Trees | broader external class | (provisional) | code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: trees |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-179/classifications/msc2020/) | [`68P05`](https://zbmath.org/classification/?q=cc%3A68P05) Data structures | related | (provisional) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: tree structures |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
