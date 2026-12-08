@@ -11,4 +11,4 @@ question = "Do the 24 provisional pf1a (7.1.3 broadword) content items, each res
 draws_on = ["research/inventory/broadword-operative-readback@2e90db28414205ac372cd984073774c6fd1d373b", "research/inventory/swar-byte-comparison@2e90db28414205ac372cd984073774c6fd1d373b", "research/inventory/nim-field-operative@2e90db28414205ac372cd984073774c6fd1d373b", "research/inventory/benes-operative-readback@2e90db28414205ac372cd984073774c6fd1d373b"]
 checkpoint = "claude/project-thread-d2k3ge"
 base = "2e90db28414205ac372cd984073774c6fd1d373b"
-released = false
+released = true
