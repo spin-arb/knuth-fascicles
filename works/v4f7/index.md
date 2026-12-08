@@ -12,7 +12,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4f7/
 - **Body pages**: 1-112 (7.2.2.3 text), exercises 113-157
 - **Answer pages**: 158-261
 - **Index pages**: 262 (algorithms and theorems), 264-281
-- **Incorporated into**: unknown
+- **Incorporated into**: pending — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): Volume 4C 'is currently represented by Volume 4 Fascicle 7' and is not published; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 
 xiv+281 pp. (taocp.html); the start of the future Volume 4C. Breaking News (283-289) exists only in Knuth's master copy as recorded by the errata.
 

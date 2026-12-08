@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.6, pp.
 - **Pages**: pp. 184–193
 - **Edition**: Volume 2, third edition, 2002 ninth-printing generator revision; historical author code mirrored by TestU01
 - **Parent**: v2 [§3 Random Numbers](https://spin-arb.github.io/knuth-fascicles/works/v2/3/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (provisional)
 - **Evidence**: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 404-412,443,588-596,626; [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 28-85; [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

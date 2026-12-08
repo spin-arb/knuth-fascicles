@@ -9,7 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4A, §preface
 - **Record**: `v4a:preface` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v4a/preface.toml))
 - **Pages**: pp. v–x
 - **Edition**: Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents
-- **Incorporated into**: unknown
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (provisional)
 - **Evidence**: [err4a.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4a-textxt); [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz); [`research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf)
 

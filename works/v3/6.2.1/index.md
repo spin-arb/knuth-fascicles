@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §6.2.1, p
 - **Pages**: pp. 409–426
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
 - **Parent**: v3 [§6.2 Searching by Comparison of Keys](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz); [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 

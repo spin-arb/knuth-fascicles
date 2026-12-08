@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.3.1, p
 - **Pages**: pp. 180–197
 - **Edition**: v3 2nd ed. (1998), pagination as in the scanned contents
 - **Parent**: v3 [§5.3 Optimum Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 

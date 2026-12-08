@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4B, §7.2.2.2
 - **Answers**: pp. 549–655
 - **Edition**: Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents
 - **Parent**: v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/)
-- **Incorporated into**: unknown
+- **Incorporated into**: none (a hardcover volume)
 - **Drafted in**: v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4b.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4b-textxt); [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz); [`research/errata/err4b-resolution/data/sections.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4b-resolution/data/sections.tsv); [`research/inventory/v4b-printed-units/data/segments.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/segments.tsv); [`research/inventory/v4b-printed-units/data/items.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/items.tsv)

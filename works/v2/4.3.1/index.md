@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.3.1, p
 - **Pages**: pp. 265–284
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
 - **Parent**: v2 [§4.3 Multiple-Precision Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt) (2.271–272 replacements, 26.05.14); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

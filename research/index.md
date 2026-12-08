@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 185 investigations: their recorded findings (802), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 186 investigations: their recorded findings (808), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 185
-- **Recorded findings**: 802
-- **Tool files**: 522
+- **Investigations**: 186
+- **Recorded findings**: 808
+- **Tool files**: 524
 - **Cited by concept records**: 67
 
 ## classification-crosswalk
@@ -182,6 +182,7 @@ The canonical records cite the investigations that established them. Each invest
 | [exercise-preface-lists](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-preface-lists/) | 4 observation, 1 schema | 3 | – |
 | [exercise-semantics](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/) | 2 observation, 1 schema, 1 operation | 2 | – |
 | [person-identifiers (ontology-design)](https://spin-arb.github.io/knuth-fascicles/research/ontology/person-identifiers/) | 2 observation, 1 schema | 3 | – |
+| [unit-lineage: how a draft, a printed fascicle and a hardcover section are linked](https://spin-arb.github.io/knuth-fascicles/research/ontology/unit-lineage/) | 3 observation, 1 counterexample, 1 operation, 1 gap | 2 | – |
 
 ## open-questions
 

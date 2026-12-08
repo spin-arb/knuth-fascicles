@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.5.4, p
 - **Pages**: pp. 379–418
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
 - **Parent**: v2 [§4.5 Rational Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

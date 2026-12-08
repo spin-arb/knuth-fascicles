@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 1b (dra
 - **Answers**: pp. 79–135 (draft pagination)
 - **Edition**: pf1b pre-fascicle 1b, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2008)
 - **Parent**: `pf1b:7.1` (no unit record yet)
-- **Incorporated into**: v4a [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/) — provisional; basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; Volume 4A and Fascicle 1 pagination not established
+- **Incorporated into**: v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) — provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f1:7.1.4 keys every subsection to this draft (draft = pf1b:7.1.4) and v4a:7.1.4 names v4f1:7.1.4 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; was v4a:7.1.4 before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz); [`research/inventory/pf1b-bdd/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/LOG.md)
 

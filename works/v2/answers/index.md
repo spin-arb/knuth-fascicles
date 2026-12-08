@@ -9,6 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §answers,
 - **Record**: `v2:answers` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/answers.toml))
 - **Pages**: pp. 538–725
 - **Edition**: v2 3rd ed. (1997), pagination as in the scanned contents
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

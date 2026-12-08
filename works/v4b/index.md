@@ -12,7 +12,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4b/
 - **Body pages**: 1-369 (MPR 1-29, 7.2.2 30-64, 7.2.2.1 65-184, 7.2.2.2 185-369; contents)
 - **Answer pages**: 370-655 (MPR 370-397, 7.2.2 398-415, 7.2.2.1 416-548, 7.2.2.2 549-655; 412-418 and 654-655 provisional)
 - **Index pages**: 656-673 appendices, 674-714 index and glossary (contents)
-- **Incorporated into**: unknown
+- **Incorporated into**: none
 
 Volume 4B keeps each draft section's page breaks and resets only its start: one offset per section and region carries every err4b anchor with a draft counterpart (MPR text +0, 7.2.2 +28, 7.2.2.1 +64, 7.2.2.2 +184; answers MPR +343 with one anchor at +344, 7.2.2 +362, 7.2.2.1 +296, 7.2.2.2 +364). Against the printed fascicles the hardcover pages are v4f5 +2 in 7.2.2 and 7.2.2.1 text, v4f5 +0 in MPR text, v4f6 +184 in 7.2.2.2 text, and +188/+192/+192/+364 in the four answer regions. Fascicles 5 and 6 are incorporated into 4B (taocp.html; their _work records).
 

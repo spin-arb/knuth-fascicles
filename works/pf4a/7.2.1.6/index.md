@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 4a (dra
 - **Answers**: pp. 46–75 (draft pagination)
 - **Edition**: pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)
 - **Parent**: `pf4a:7.2.1` (no unit record yet); same section number recorded in [pf2a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), [v4a §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/), [v4f2 §7.2.1](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/)
-- **Incorporated into**: v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/) — provisional; basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; Volume 4A pagination not established
+- **Incorporated into**: v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) — provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f4:7.2.1.6 names this draft as draft_predecessor and v4a:7.2.1.6 names v4f4:7.2.1.6 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; was v4a:7.2.1.6 before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz); rendering and extraction method: [`research/inventory/pf4a-trees/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/LOG.md)
 

@@ -9,6 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §app-b, p
 - **Record**: `v3:app-b` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/app-b.toml))
 - **Pages**: pp. 752–756
 - **Edition**: v3 2nd ed. (1998), pagination as in the scanned contents
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 

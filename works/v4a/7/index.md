@@ -10,7 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4A, §7, pp. 
 - **Pages**: pp. 1–46
 - **Answers**: pp. 514–534
 - **Edition**: Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents
-- **Incorporated into**: unknown
+- **Incorporated into**: none (a hardcover volume)
 - **Drafted in**: v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4a.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4a-textxt); [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz); [`research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf); [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz); [`research/inventory/v4a-printed-units/data/section7-pages.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4a-printed-units/data/section7-pages.tsv)

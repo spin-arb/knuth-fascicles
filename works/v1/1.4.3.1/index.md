@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.4.3.1,
 - **Pages**: pp. 202–212
 - **Edition**: unknown
 - **Parent**: v1 [§1.4.3 Interpretive Routines](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (provisional)
 - **Evidence**: [`research/errata/err1/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1/README.md); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 

@@ -9,6 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §index. I
 - **Record**: `v1:index` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/index.toml))
 - **Pages**: unknown
 - **Edition**: unknown
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (provisional)
 - **Evidence**: [`research/errata/err1/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1/README.md); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 

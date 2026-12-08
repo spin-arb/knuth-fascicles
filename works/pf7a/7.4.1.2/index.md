@@ -10,7 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 7a (dra
 - **Pages**: pp. vi–ix (draft pagination)
 - **Edition**: pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)
 - **Parent**: `pf7a:7.4.1` (no unit record yet); same section number recorded in [pf12a §7.4.1](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/)
-- **Incorporated into**: unknown — a foretaste printed in the preface of a draft of 7.2.2.3
+- **Incorporated into**: v4f7 [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.4.1.2/) — provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f7:7.4.1.2 is aligned to this draft page for page (aligned_from; draft_item keys); earlier basis: a foretaste printed in the preface of a draft of 7.2.2.3; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Title note**: planned title; p.vi-vii: 'Section 7.4.1.2 (“Depth-first search”), according to present plans'
 - **Standing**: (observed)
 - **Evidence**: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)

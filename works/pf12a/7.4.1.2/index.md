@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 12a (dr
 - **Answers**: pp. 25–41 (draft pagination)
 - **Edition**: pf12a zeroth printing (revision -76), 18 Sep 2026
 - **Parent**: pf12a [§7.4.1 Components and traversal](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/)
-- **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
+- **Incorporated into**: pending (announced, not yet published) — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.4.1.2 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; its excerpt v4f7:7.4.1.2 is printed but the section is not; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc12a-ps-gz); [`research/inventory/prefascicles-8b-9c-12a-14a/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-8b-9c-12a-14a/LOG.md)
 

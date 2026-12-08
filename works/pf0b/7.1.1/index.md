@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 0b (dra
 - **Answers**: pp. 51–77 (draft pagination)
 - **Edition**: pf0b pre-fascicle 0b, zeroth printing (revision 14), 30 January 2008 (copyright page); preface dated 05 September 2005
 - **Parent**: `pf0b:7.1` (no unit record yet)
-- **Incorporated into**: v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/) — provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established
+- **Incorporated into**: v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) — provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f0:7.1.1 maps its printed zone from this draft (cross_refs, notes) and v4a:7.1.1 names v4f0:7.1.1 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; was v4a:7.1.1 before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz); [`research/inventory/pf0b-boolean-basics/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/LOG.md)
 

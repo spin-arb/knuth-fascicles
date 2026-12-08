@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "c90ab1abeb883475fd4ebbf0ed3a3c8fa32d8658",
+ "generated_from": "2d8ab6b975924fd34fe17b587eb59fb2b91e9410",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -108,7 +108,7 @@
      "sources/registry.tsv:all1f1.ps.gz"
     ],
     "pagination_vs_2005_printing": "agree on every tested locator (38 of 38 err1f1 heads naming an exercise, answer, step or program line; research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv); untested pages unknown",
-    "incorporated_into": "unknown",
+    "incorporated_into": "pending",
     "standing": "observed",
     "evidence": [
      "sources/registry.tsv:fasc1.ps.gz",
@@ -284,7 +284,7 @@
      "sources/registry.tsv:all4a-pre.ps.gz",
      "sources/registry.tsv:err4a.ps.gz"
     ],
-    "incorporated_into": "unknown",
+    "incorporated_into": "none",
     "standing": "provisional",
     "evidence": [
      "sources/registry.tsv:err4a.textxt",
@@ -353,7 +353,7 @@
      "sources/registry.tsv:err4b.textxt",
      "sources/registry.tsv:err4b.ps.gz"
     ],
-    "incorporated_into": "unknown",
+    "incorporated_into": "none",
     "standing": "provisional",
     "evidence": [
      "sources/registry.tsv:err4b.textxt",
@@ -714,7 +714,7 @@
      "sources/registry.tsv:err4f7.textxt",
      "sources/registry.tsv:err4f7.ps.gz"
     ],
-    "incorporated_into": "unknown",
+    "incorporated_into": "pending",
     "standing": "provisional",
     "evidence": [
      "sources/registry.tsv:taocp.html",
@@ -1021,7 +1021,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1051,7 +1051,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1080,7 +1080,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1110,7 +1110,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1140,7 +1140,7 @@
    "editions": [
     "v1 3rd ed. (1997), as corrected through all1-prepre.ps.gz (1997-2011) and all1-pre.ps.gz (27th printing of 2011 to the 49th of 2022)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -1175,7 +1175,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1205,7 +1205,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1234,7 +1234,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:1.1:alg-E",
@@ -1279,7 +1279,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1308,7 +1308,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:1.2.1:alg-E",
@@ -1353,7 +1353,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:1.2.2:alg-E",
@@ -1398,7 +1398,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1428,7 +1428,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -1494,7 +1494,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1524,7 +1524,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1554,7 +1554,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -1592,7 +1592,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -1630,7 +1630,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1660,7 +1660,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:1.2.10:alg-M",
@@ -1706,7 +1706,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1735,7 +1735,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1765,7 +1765,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1795,7 +1795,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -1833,7 +1833,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1862,7 +1862,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -1892,7 +1892,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:1.3.2:alg-E",
@@ -1959,7 +1959,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:1.3.3:alg-A",
@@ -2047,7 +2047,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2076,7 +2076,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2105,7 +2105,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2134,7 +2134,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2163,7 +2163,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2193,7 +2193,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2222,7 +2222,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:1.4.4:alg-A",
@@ -2317,7 +2317,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2347,7 +2347,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2376,7 +2376,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.1:alg-A",
@@ -2435,7 +2435,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2464,7 +2464,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2494,7 +2494,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.2.2:alg-A",
@@ -2546,7 +2546,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.2.3:alg-A",
@@ -2634,7 +2634,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.2.4:alg-A",
@@ -2694,7 +2694,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [
     {
@@ -2767,7 +2767,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.2.6:alg-G",
@@ -2820,7 +2820,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -2850,7 +2850,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.3.1:alg-A",
@@ -3002,7 +3002,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.3.2:alg-D",
@@ -3048,7 +3048,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.3.3:alg-A",
@@ -3128,7 +3128,7 @@
    "editions": [
     "v1 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -3157,7 +3157,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -3202,7 +3202,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.3.4.2:alg-C",
@@ -3269,7 +3269,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -3307,7 +3307,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.3.4.4:alg-D",
@@ -3353,7 +3353,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.3.4.5:alg-H",
@@ -3391,7 +3391,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -3421,7 +3421,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.3.5:alg-A",
@@ -3537,7 +3537,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.4:alg-A",
@@ -3610,7 +3610,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v1:2.5:alg-A",
@@ -3754,7 +3754,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -3860,7 +3860,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "Bits and bytes",
@@ -4003,7 +4003,7 @@
    "notes": "The description of the MMIX machine: data units, registers and memory, then the instruction set by family, interrupts, the full opcode table (Table 1, which the text says is also repeated in the endpapers) and special-register table (Table 2), timing conventions. Subsection heads are Knuth's bold run-in heads, located from the font switches of the pinned PostScript; starred heads mark material Knuth flags as skippable on first reading. The draft prints no answer heads for exercises 45 and 58 (45 checked on the rendered page).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft"
    },
    "exercise_rows": [
@@ -4717,7 +4717,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "Language summary",
@@ -4872,7 +4872,7 @@
    "notes": "MMIXAL, the assembly language, introduced through three example programs (M, H, P), with Algorithm P and its flow chart, a language summary, and the primitive input/output conventions (TRAP calls to the simple operating system). Two sets of exercises with continuous numbering: 1-16 from p.43, 17-35 from p.45. Exercise 30 contains an unlabelled four-step method with steps H1-H4 (p.49); exercise 32 states Algorithm E for the date of Easter. Figures 16-19 belong to exercises (18 and 19 to exercise 35). The draft prints no answer heads for exercises 16, 28 and 35 (by the text extractor; not checked on the page images).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft"
    },
    "exercise_rows": [
@@ -5308,7 +5308,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -5330,7 +5330,7 @@
    "notes": "A placeholder only in this draft, and absent from its contents page: a short note on p.51 says the MIX programs of the former Section 1.3.3 (and of Chapters 2-6) will be converted to MMIX, inviting readers to join the MMIXmasters. No algorithms, programs or exercises.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.3-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft",
     "exercises": "the draft prints no exercises for this section",
     "defines": "a heading or placeholder in this draft: no concept is defined here (research/inventory/v1f1-concepts)"
@@ -5346,7 +5346,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -5370,7 +5370,7 @@
    "notes": "Section heading with a short introduction on p.2; Section 1.3.1´ begins on the same page. Pages are those of the 2004 draft; err1f1 locators (2005 printing and later) agree with the draft's pagination wherever they could be tested (research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft",
     "exercises": "the draft prints no exercises for this section"
    }
@@ -5387,7 +5387,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "Using a memory stack",
@@ -5462,7 +5462,7 @@
    "notes": "Subroutine linkage on MMIX: GO-type linkage (illustrated with a main program and subroutines A, B, C on p.57 to show why recursion breaks it), then memory-stack and register-stack (PUSHJ/POP) linkage, MMIXAL features for subroutines (PREFIX), and an iterative procedure for developing a program and its subroutines (bold heads Step 0 to Step 4, pp.63-64). Program displays here are unlabelled.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.1-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft"
    },
    "exercise_rows": [
@@ -5672,7 +5672,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [
@@ -5734,7 +5734,7 @@
    "notes": "Coroutine linkage on MMIX with a complete example program (lines 01-72) built from two coroutines and a subroutine, then multipass algorithms and their relation to coroutines (Fig. 22). Figure numbers 20 and 21 do not occur anywhere in the draft; the numbering goes from 19 to 22. The draft prints no answer head for exercise 7 (by the text extractor).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.2-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
@@ -5837,7 +5837,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "*An MMIX simulator (starred)",
@@ -5918,7 +5918,7 @@
    "notes": "Interpreters and why they are used, then a starred subsection building a simplified MMIX simulator written in MMIX: listing lines 001-309 (pp.77-87) and 500-594 (pp.89-90), driven by the master information table of p.88 (numbered Table 1 within this section). Errata locators naming program lines (062, 068, 142, 158, 227, 254, 505, 580) fall on the same pages in the draft.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
@@ -6199,7 +6199,7 @@
    "editions": [
     "v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -6221,7 +6221,7 @@
    "notes": "Section heading only; Section 1.4.1´ begins immediately on p.52.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4-prime/",
    "_comments": {
-    "incorporated_into": "see _work.toml",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "no Theorem, Lemma or Corollary head in this section of the draft",
     "exercises": "the draft prints no exercises for this section",
     "defines": "a heading or placeholder in this draft: no concept is defined here (research/inventory/v1f1-concepts)"
@@ -6237,7 +6237,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6266,7 +6266,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6295,7 +6295,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6324,7 +6324,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6353,7 +6353,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6382,7 +6382,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6411,7 +6411,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.1:alg-K",
@@ -6449,7 +6449,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6478,7 +6478,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6507,7 +6507,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6536,7 +6536,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -6616,7 +6616,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6645,7 +6645,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.2.2:alg-A",
@@ -6726,7 +6726,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6755,7 +6755,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -6785,7 +6785,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.3.2:alg-C",
@@ -6851,7 +6851,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.3.3:alg-D",
@@ -6918,7 +6918,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.3.4:alg-S",
@@ -6978,7 +6978,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -7007,7 +7007,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.4.1:alg-A",
@@ -7108,7 +7108,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.4.2:alg-P",
@@ -7160,7 +7160,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:3.5:alg-L",
@@ -7416,7 +7416,7 @@
    "editions": [
     "Volume 2, third edition, 2002 ninth-printing generator revision; historical author code mirrored by TestU01"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [
     {
@@ -7466,7 +7466,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -7495,7 +7495,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.1:alg-H",
@@ -7540,7 +7540,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -7569,7 +7569,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.2.1:alg-A",
@@ -7636,7 +7636,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -7706,7 +7706,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [
     {
@@ -7758,7 +7758,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -7803,7 +7803,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -7832,7 +7832,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.3.1:alg-A",
@@ -7976,7 +7976,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -8021,7 +8021,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.3.3:alg-R",
@@ -8081,7 +8081,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.4:alg-A",
@@ -8119,7 +8119,7 @@
    "editions": [
     "unknown"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -8149,7 +8149,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -8178,7 +8178,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.5.2:alg-A",
@@ -8292,7 +8292,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.5.3:alg-L",
@@ -8366,7 +8366,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.5.4:alg-A",
@@ -8490,7 +8490,7 @@
    "editions": [
     "v2 3rd ed. (1997), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -8519,7 +8519,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.6.1:alg-C",
@@ -8607,7 +8607,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.6.2:alg-B",
@@ -8673,7 +8673,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.6.3:alg-A",
@@ -8811,7 +8811,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.6.4:alg-C",
@@ -8934,7 +8934,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v2:4.7:alg-G",
@@ -8993,7 +8993,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9022,7 +9022,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9051,7 +9051,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9080,7 +9080,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9109,7 +9109,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9138,7 +9138,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9167,7 +9167,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9196,7 +9196,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.1.1:alg-C",
@@ -9234,7 +9234,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -9286,7 +9286,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -9315,7 +9315,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.1.4:alg-D",
@@ -9445,7 +9445,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.2:alg-B",
@@ -9547,7 +9547,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.2.1:alg-D",
@@ -9678,7 +9678,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.2.2:alg-B",
@@ -9788,7 +9788,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.2.3:alg-H",
@@ -9898,7 +9898,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.2.4:alg-L",
@@ -9972,7 +9972,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.2.5:alg-H",
@@ -10033,7 +10033,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -10062,7 +10062,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -10091,7 +10091,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.3.2:alg-H",
@@ -10144,7 +10144,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.3.3:alg-A",
@@ -10197,7 +10197,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.3.4:alg-T",
@@ -10257,7 +10257,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -10286,7 +10286,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.4.1:alg-N",
@@ -10339,7 +10339,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.4.2:alg-A",
@@ -10391,7 +10391,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.4.3:alg-C",
@@ -10429,7 +10429,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.4.4:alg-P",
@@ -10467,7 +10467,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.4.5:alg-B",
@@ -10512,7 +10512,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.4.6:alg-F",
@@ -10558,7 +10558,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -10587,7 +10587,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:5.4.8:alg-K",
@@ -10633,7 +10633,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [
@@ -10706,7 +10706,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -10735,7 +10735,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -10764,7 +10764,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:6.1:alg-Q",
@@ -10853,7 +10853,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -10882,7 +10882,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:6.2.1:alg-B",
@@ -10971,7 +10971,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:6.2.2:alg-D",
@@ -11102,7 +11102,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:6.2.3:alg-A",
@@ -11177,7 +11177,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -11206,7 +11206,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:6.3:alg-D",
@@ -11281,7 +11281,7 @@
    "editions": [
     "unknown (the sheet is undated; registry Last-Modified 2011-01-07)"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [
     {
      "id": "v3:6.4:alg-A",
@@ -11405,7 +11405,7 @@
    "editions": [
     "v3 2nd ed. (1998), pagination as in the scanned contents"
    ],
-   "incorporated_into": "",
+   "incorporated_into": "none",
    "algorithms": [],
    "programs": [],
    "theorems": [],
@@ -11434,7 +11434,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11470,7 +11470,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11506,7 +11506,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11542,7 +11542,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11578,7 +11578,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11614,7 +11614,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11650,7 +11650,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11686,7 +11686,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -11722,7 +11722,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "answer_pages": "514-534",
    "aligned_from": "pf0a:7",
    "fascicle_predecessor": "v4f0:7",
@@ -11787,7 +11787,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf0b:7.1.1",
    "fascicle_predecessor": "v4f0:7.1.1",
    "subsections": [
@@ -13684,7 +13684,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf0c:7.1.2",
    "fascicle_predecessor": "v4f0:7.1.2",
    "subsections": [
@@ -14940,7 +14940,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf1a:7.1.3",
    "fascicle_predecessor": "v4f1:7.1.3",
    "subsections": [
@@ -17911,7 +17911,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf1b:7.1.4",
    "fascicle_predecessor": "v4f1:7.1.4",
    "subsections": [
@@ -21407,7 +21407,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf2a:7.2",
    "fascicle_predecessor": "v4f2:7.2",
    "subsections": [],
@@ -21447,7 +21447,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf2a:7.2.1",
    "fascicle_predecessor": "v4f2:7.2.1",
    "subsections": [],
@@ -21489,7 +21489,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf2a:7.2.1.1",
    "fascicle_predecessor": "v4f2:7.2.1.1",
    "subsections": [
@@ -23055,7 +23055,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf2b:7.2.1.2",
    "fascicle_predecessor": "v4f2:7.2.1.2",
    "subsections": [
@@ -24603,7 +24603,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf3a:7.2.1.3",
    "fascicle_predecessor": "v4f3:7.2.1.3",
    "subsections": [
@@ -26124,7 +26124,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf3b:7.2.1.4",
    "fascicle_predecessor": "v4f3:7.2.1.4",
    "subsections": [
@@ -27218,7 +27218,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf3b:7.2.1.5",
    "fascicle_predecessor": "v4f3:7.2.1.5",
    "subsections": [
@@ -28282,7 +28282,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf4a:7.2.1.6",
    "fascicle_predecessor": "v4f4:7.2.1.6",
    "subsections": [
@@ -30115,7 +30115,7 @@
    "editions": [
     "Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf4b:7.2.1.7",
    "fascicle_predecessor": "v4f4:7.2.1.7",
    "subsections": [
@@ -30690,7 +30690,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -30726,7 +30726,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -30762,7 +30762,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -30798,7 +30798,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -30834,7 +30834,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -30870,7 +30870,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -30906,7 +30906,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -30944,7 +30944,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf5a:mpr",
    "fascicle_predecessor": "v4f5:mpr",
    "subsections": [
@@ -32563,7 +32563,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -32599,7 +32599,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -32637,7 +32637,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf5b:7.2.2",
    "fascicle_predecessor": "v4f5:7.2.2",
    "subsections": [
@@ -33825,7 +33825,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf5c:7.2.2.1",
    "fascicle_predecessor": "v4f5:7.2.2.1",
    "subsections": [
@@ -39205,7 +39205,7 @@
    "editions": [
     "Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "none",
    "aligned_from": "pf6a:7.2.2.2",
    "fascicle_predecessor": "v4f6:7.2.2.2",
    "subsections": [
@@ -54510,7 +54510,7 @@
    "editions": [
     "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4a:7.2",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -54531,7 +54531,9 @@
    ],
    "notes": "pf2a:7.2 heads draft folio 1; offset 0 observed for the 7.2.1.1 zone; no erratum names this unit. 0 err4f2 rows locate here. Unit exists so errata rows can locate in it.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2/",
-   "_comments": {}
+   "_comments": {
+    "incorporated_into": "provisional; basis: v4a:7.2 names this unit as fascicle_predecessor; Fascicles 0-4 became Volume 4A (2011); was unknown before 2026-12-08 (research/ontology/unit-lineage)"
+   }
   },
   {
    "id": "v4f2:7.2.1",
@@ -54543,7 +54545,7 @@
    "editions": [
     "v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4a:7.2.1",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -54564,7 +54566,9 @@
    ],
    "notes": "pf2a:7.2.1 heads draft folio 1; offset 0 observed for the 7.2.1.1 zone; no erratum names this unit. 0 err4f2 rows locate here. Unit exists so errata rows can locate in it.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/",
-   "_comments": {}
+   "_comments": {
+    "incorporated_into": "provisional; basis: v4a:7.2.1 names this unit as fascicle_predecessor; Fascicles 0-4 became Volume 4A (2011); was unknown before 2026-12-08 (research/ontology/unit-lineage)"
+   }
   },
   {
    "id": "v4f2:7.2.1.1",
@@ -77114,7 +77118,7 @@
    "editions": [
     "v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "aligned_from": "pf7a:7.2.2.3",
    "subsections": [
     {
@@ -77944,7 +77948,7 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/",
    "_comments": {
     "pages": "printed pages = pf7a draft pages: 240 err4f7 keys naming an item of the three pf7a units agree (213 same page, 26 continuation lines, 1 adjacent paragraph), none differ",
-    "incorporated_into": "Volume 4C is not published; taocp.html: 4C 'is currently represented by' Fascicle 7",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): Volume 4C 'is currently represented by Volume 4 Fascicle 7'; 7.2.2.3 is in the outline of 'the remaining subvolumes, currently in preparation'; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "aligned_from": "the draft unit this printed unit is aligned to, page for page",
     "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
@@ -83795,7 +83799,7 @@
    "editions": [
     "v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "aligned_from": "pf7a:7.4.1.2",
    "algorithms": [
     {
@@ -83856,7 +83860,7 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.4.1.2/",
    "_comments": {
     "pages": "roman preface pages as in the draft; err4f7 keys vi, viii, ix (and x, xi for 7.5.1) name these items or lines",
-    "incorporated_into": "an excerpt printed ahead of its section; the section itself is planned for a later volume",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): an excerpt printed ahead of its section; 7.4.1.2 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed volume contains the section; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "aligned_from": "the draft unit this printed unit is aligned to, page for page",
     "cross_refs": "as printed in the draft; the printed fascicle's own list is not read"
    }
@@ -83871,7 +83875,7 @@
    "editions": [
     "v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "aligned_from": "pf7a:7.5.1",
    "algorithms": [
     {
@@ -83924,7 +83928,7 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/",
    "_comments": {
     "pages": "roman preface pages as in the draft; err4f7 keys vi, viii, ix (and x, xi for 7.5.1) name these items or lines",
-    "incorporated_into": "an excerpt printed ahead of its section; the section itself is planned for a later volume",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): an excerpt printed ahead of its section; 7.5.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed volume contains the section; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "aligned_from": "the draft unit this printed unit is aligned to, page for page",
     "cross_refs": "as printed in the draft; the printed fascicle's own list is not read"
    }
@@ -86278,7 +86282,7 @@
    "editions": [
     "pf0b pre-fascicle 0b, zeroth printing (revision 14), 30 January 2008 (copyright page); preface dated 05 September 2005"
    ],
-   "incorporated_into": "v4a:7.1.1",
+   "incorporated_into": "v4f0:7.1.1",
    "subsections": [
     {
      "title": "7.1. Zeros and ones (opening of Section 7.1, with its epigraphs)",
@@ -86675,7 +86679,7 @@
    "notes": "Pre-fascicle 0b (2008 draft) of Section 7.1.1, with the opening of Section 7.1 on p.1: the sixteen binary operations and their history, basic identities, the multilinear (Zhegalkin) representation and Boole's law of development, full and general DNF/CNF, implicants and prime implicants as maximal subcubes, satisfiability and 3SAT, Horn clauses (Theorem H, Algorithm C) and Krom clauses (2SAT, Theorem K), the median operation, monotone self-dual functions (Theorem P), median algebras and median graphs (Lemma M, Theorems G and C, Algorithm H), median sets and 2CNF (Theorem S), comparator-inverter networks and retracts (Theorem F), threshold functions and Chow parameters (Theorem T), symmetric functions, canalizing functions, and counts of functions of each kind (Tables 3-5). Seven algorithms in all: C and H in the text, X and E in exercise statements, B, P and K in answers. Equation (95) is the list of the 14 classes of three-variable functions.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
    "_comments": {
-    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f0:7.1.1 maps its printed zone from this draft (cross_refs, notes) and v4a:7.1.1 names v4f0:7.1.1 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; was v4a:7.1.1 before 2026-12-08 (research/ontology/unit-lineage)",
     "programs": "no MMIX or other program in this draft"
    },
    "exercise_rows": [
@@ -88555,7 +88559,7 @@
    "editions": [
     "pf0c pre-fascicle 0c, zeroth printing (revision 8), 30 January 2008 (copyright page; copyright 2006)"
    ],
-   "incorporated_into": "v4a:7.1.2",
+   "incorporated_into": "v4f0:7.1.2",
    "subsections": [
     {
      "title": "Section heading 7.1.2, epigraphs (Curtis 1962, Thoreau 1854) and Boolean chains",
@@ -88815,7 +88819,7 @@
    "notes": "Pre-fascicle 0c (2008 draft) of Section 7.1.2: Boolean chains and their cost, length and depth; normal chains and Algorithm L; footprints; minimum-memory evaluation and the backward principle; exact costs of all 4- and 5-variable functions (Tables 1-2, Figs. 9-10) via top-down, bottom-up and special chains; multiple outputs (adders, sideways sums, decoders, multiplexers); Theorems S and L (Shannon-Lupanov); greedy-footprint synthesis (seven-segment display), partial functions (Table 3), tic-tac-toe, functional decomposition, local improvement, lower bounds (Red'kin, Blum, Stockmeyer-Meyer, Razborov). Page 0 holds the section heading; the 2008 pages differ from the printed Fascicle 0 and from Volume 4A, so err4f0 entries are aligned only where a concept record says so.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
    "_comments": {
-    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; Fascicle 0 (2008) and Volume 4A (2011) pagination not established",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f0:7.1.2 maps its printed zone from this draft (cross_refs, notes) and v4a:7.1.2 names v4f0:7.1.2 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; was v4a:7.1.2 before 2026-12-08 (research/ontology/unit-lineage)",
     "programs": "no MMIX program in the section"
    },
    "exercise_rows": [
@@ -90065,7 +90069,7 @@
    "editions": [
     "pf1a pre-fascicle 1a, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2006)"
    ],
-   "incorporated_into": "v4a:7.1.3",
+   "incorporated_into": "v4f1:7.1.3",
    "subsections": [
     {
      "title": "Enriched arithmetic",
@@ -90599,7 +90603,7 @@
    "notes": "Located from the freely available pre-fascicle 1a on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 5 for pages 1-108), not Volume 4A's. Lemma B, Theorems R, P, R′, P′ and their corollaries are credited in the text (p.27) to Brodnik, Miltersen and Munro. Algorithms stated in answers carry region and the answer number that states them; their labels are Knuth's step letters, with no printed title. Exercises 61 and 129 are research problems without printed answers.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
    "_comments": {
-    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; Volume 4A pagination not established",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f1:7.1.3 keys every subsection to this draft (draft = pf1a:7.1.3) and v4a:7.1.3 names v4f1:7.1.3 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; was v4a:7.1.3 before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
@@ -93656,7 +93660,7 @@
    "editions": [
     "pf1b pre-fascicle 1b, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2008)"
    ],
-   "incorporated_into": "v4a:7.1.4",
+   "incorporated_into": "v4f1:7.1.4",
    "subsections": [
     {
      "title": "Section heading 7.1.4 and opening epigraph",
@@ -94192,7 +94196,7 @@
    "notes": "Pre-fascicle 1b (2008 draft) of Section 7.1.4: BDDs as canonical reduced ordered decision dags (beads), bottom-up counting, optimisation and the semiring view, reduction (Algorithm R), breadth-first synthesis (Algorithm S), BDD bases with unique tables and memo caches (Algorithm U), ternary operations, quantifiers and composition, worst and average sizes and quasi-BDDs, size theorems for hidden weighted bit, permutation matrices and multiplication, variable ordering (master profile charts, level swaps, jump theorems, sifting), read-once functions, ZDDs (exact cover, dictionaries, simple paths, prime implicants), history. Page 0 holds the section heading and the start of the text; the 2008 pages differ from Volume 4A (2011).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
    "_comments": {
-    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; Volume 4A and Fascicle 1 pagination not established",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f1:7.1.4 keys every subsection to this draft (draft = pf1b:7.1.4) and v4a:7.1.4 names v4f1:7.1.4 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; was v4a:7.1.4 before 2026-12-08 (research/ontology/unit-lineage)",
     "programs": "no MMIX program in the section; Knuth's BDD14/BDD15 CWEB programs are not cited by name in the main text"
    },
    "exercise_rows": [
@@ -97904,7 +97908,7 @@
    "editions": [
     "pf2a zeroth printing (revision 14), 10 Dec 2004"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f2:7.2",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -97926,7 +97930,7 @@
    "notes": "Heading for Section 7.2 (printed in capitals) with its epigraphs; 7.2.1 and 7.2.1.1 begin on the same page. No exercises at this level.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f2:7.2 maps its page from this draft (notes) and v4a:7.2 names v4f2:7.2 as fascicle_predecessor, pf2a:7.2 as aligned_from; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "exercises": "none printed at this level",
     "defines": "concept records for this draft not yet written (see the investigation findings)"
    }
@@ -97941,7 +97945,7 @@
    "editions": [
     "pf2a zeroth printing (revision 14), 10 Dec 2004"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f2:7.2.1",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -97963,7 +97967,7 @@
    "notes": "Introductory paragraphs for Section 7.2.1 (what generating all possibilities means, as distinct from enumerating them) before 7.2.1.1 on p.1.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f2:7.2.1 maps its page from this draft (notes) and v4a:7.2.1 names v4f2:7.2.1 as fascicle_predecessor, pf2a:7.2.1 as aligned_from; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "exercises": "none printed at this level",
     "defines": "concept records for this draft not yet written (see the investigation findings)"
    }
@@ -97980,7 +97984,7 @@
    "editions": [
     "pf2a zeroth printing (revision 14), 10 Dec 2004"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f2:7.2.1.1",
    "subsections": [
     {
      "title": "Gray binary code",
@@ -98241,7 +98245,7 @@
    "notes": "Mixed-radix generation, Gray binary code and loopless Gray generation, other binary and nonbinary Gray codes, Gray paths, subforest generation, shift register sequences and de Bruijn cycles, and prime/preprime strings: ten algorithms (M, G, L, H, K, S, A, R, D, F). Table 1 on p.23; Figs. 10-17. Exercises 47, 55 and 62 (all rated 46 or higher) have no answer head. Pages are this 2004 draft's; they coincide with the printed Fascicle 2 (2005) for 7.2.1.1's text and exercises (research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv), whose page 11 has an Algorithm W with steps W1-W2 that this draft lacks.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f2:7.2.1.1 names this draft as draft_predecessor (research/inventory/v4f2-printed-units/data/item-alignment.tsv); was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records from errata-resolution--err4f2; the rest of this section's concepts (Algorithms S and A, ruler function, Chinese rings, Gray streams, ...) are not yet recorded"
    },
    "exercise_rows": [
@@ -99715,7 +99719,7 @@
    "editions": [
     "pf2b zeroth printing (revision 12), 10 Dec 2004"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f2:7.2.1.2",
    "subsections": [
     {
      "title": "Adjacent interchanges",
@@ -99954,7 +99958,7 @@
    "notes": "Lexicographic generation, plain changes and their transitions, alphametics, a general framework of permutation generators, restricted-prefix lexicographic generation, dual methods, cyclic shifts, Ehrlich swaps, faster methods and topological sorts: nine algorithms (L, P, T, G, X, H, C, E, V); bold sub-steps G2.0-G2.2 (p.13) extend Algorithm G for bypassing unwanted blocks. Figs. 18-25. Pages are this 2004 draft's; the printed Fascicle 2 (2005) carries the same text and exercises 38 pages later and the answers 63 pages later (research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f2:7.2.1.2 names this draft as draft_predecessor (research/inventory/v4f2-printed-units/data/item-alignment.tsv); was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records from errata-resolution--err4f2; Langdon's method, topswops, weak orders and others are not yet recorded"
    },
    "exercise_rows": [
@@ -101428,7 +101432,7 @@
    "editions": [
     "pf3a zeroth printing (revision 11), 31 Mar 2005"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f3:7.2.1.3",
    "subsections": [
     {
      "title": "Lexicographic generation",
@@ -101661,7 +101665,7 @@
    "notes": "Lexicographic generation of combinations (Algorithms L and T, both titled lexicographic combinations), filling a rucksack (Algorithm F), binomial trees, revolving-door Gray codes (Algorithm R), near-perfect and perfect schemes with Chase's sequence (Algorithm C), multiset combinations and shadows. Tables 1-3; Figs. 26-27. Every exercise has an answer head. Pages are this 2005 draft's; they coincide with the printed Fascicle 3 (2005) for 7.2.1.3's text and exercises and are 51 pages earlier for its answers (research/inventory/prefascicles-3a-3b/data/errata-align-4f3.tsv).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f3:7.2.1.3 names this draft as draft_predecessor (research/inventory/v4f3-printed-units); was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records: fascicle-inventory--concepts-combinations-partitions",
     "uses": "uses: multiset permutations and Algorithm 7.2.1.2L (p.4), Gray binary code (p.8)"
    },
@@ -103110,7 +103114,7 @@
    "editions": [
     "pf3b zeroth printing (revision 15), 31 Mar 2005"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f3:7.2.1.4",
    "subsections": [
     {
      "title": "Generating all partitions of an integer",
@@ -103338,7 +103342,7 @@
    "notes": "Integer partitions: generation in reverse lexicographic order (Algorithm P) and into a fixed number of parts (Algorithm H), other representations, counting partitions and parts, analysis of the algorithms, and a Gray code for partitions. Tables 1-3; Figs. 28-31, and Fig. 32 inside the exercises. No answer head for exercises 51, 61 and 63. Pages are this draft's; the printed Fascicle 3 carries the text and exercises 36 pages later and the answers 59 pages later (data/errata-align-4f3.tsv).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f3:7.2.1.4 names this draft as draft_predecessor (research/inventory/v4f3-printed-units); was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records: fascicle-inventory--concepts-combinations-partitions",
     "uses": "uses: (n,n)-combinations and multiset permutations with n inversions for the rim representation (p.5)"
    },
@@ -105159,7 +105163,7 @@
    "editions": [
     "pf3b zeroth printing (revision 15), 31 Mar 2005"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f3:7.2.1.5",
    "subsections": [
     {
      "title": "Gray codes for set partitions",
@@ -105282,7 +105286,7 @@
    "notes": "Set partitions as restricted growth strings (Algorithm H, lexicographic order), Gray codes for them, the number of set partitions with starred asymptotic estimates, random set partitions, and partitions of a multiset (Algorithm M, multipartitions in decreasing lexicographic order). Table 1 (radix sorting and multipartitions, numbered within this section); Figs. 33-35. No answer head for exercises 74 and 77. Same page offsets to the printed Fascicle 3 as 7.2.1.4 (+36 text, +59 answers).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f3:7.2.1.5 names this draft as draft_predecessor (research/inventory/v4f3-printed-units); was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records: fascicle-inventory--concepts-combinations-partitions",
     "uses": "uses: integer partitions as block-size profiles (p.36) and as the multiset extreme case (p.38); p(n) in Kramp's method (p.29)"
    },
@@ -106368,7 +106372,7 @@
    "editions": [
     "pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)"
    ],
-   "incorporated_into": "v4a:7.2.1.6",
+   "incorporated_into": "v4f4:7.2.1.6",
    "subsections": [
     {
      "title": "7.2.1.6. Generating all trees",
@@ -106823,7 +106827,7 @@
    "notes": "Located from the freely available pre-fascicle 4a on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 6 for pages 0-81), not Volume 4A's. The section opens on p.0 after the chapter's running head. Answer 101 (rated 46) has no printed answer. Algorithms G, A and I in the answers are located but not condensed into concept records.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/",
    "_comments": {
-    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; Volume 4A pagination not established",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f4:7.2.1.6 names this draft as draft_predecessor and v4a:7.2.1.6 names v4f4:7.2.1.6 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; was v4a:7.2.1.6 before 2026-12-08 (research/ontology/unit-lineage)",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
@@ -108578,7 +108582,7 @@
    "editions": [
     "pf4b pre-fascicle 4b, zeroth printing (revision 7), 28 October 2005 (title verso; copyright 2004; preface dated 12 October 2004)"
    ],
-   "incorporated_into": "v4a:7.2.1.7",
+   "incorporated_into": "v4f4:7.2.1.7",
    "subsections": [
     {
      "title": "7.2.1.7. History and further references",
@@ -108828,7 +108832,7 @@
    "notes": "Located from the freely available pre-fascicle 4b on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 5 for pages 0-37), not Volume 4A's or Fascicle 4's. The title page calls the draft 'History of combinatorial generation'; the section heading and running heads read 'History and further references'. A historical survey: it names no algorithm of its own in the text (the one lettered algorithm, N, is in answer 16), and its run-in paragraphs trace n-tuples, permutations, combinations, set and integer partitions and trees from early sources to after 1950. Figures are numbered 44-47 (no Fig. 43 appears in this draft); the unnumbered displays of hexagram and meter lists are counted only where equation-numbered. defines lists the fourteen concept records of research/inventory/pf4b-history-concepts (the historical lists, rules and puzzles the section itself introduces, Algorithm N of answer 16 and the indecomposable partitions of answer 26); uses lists recorded concepts whose history the text discusses (pages in research/inventory/pf4b-history/LOG.md). Three bold run-in heads (pp.3, 12, 22) missed by the first glyph-width pass were added from the page images.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/",
    "_comments": {
-    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); Volume 4A pagination not established",
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f4:7.2.1.7 names this draft as draft_predecessor and v4a:7.2.1.7 names v4f4:7.2.1.7 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); was v4a:7.2.1.7 before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records: research/inventory/pf4b-history-concepts"
    },
    "exercise_rows": [
@@ -135413,7 +135417,7 @@
    "editions": [
     "pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f7:7.4.1.2",
    "algorithms": [
     {
      "id": "pf7a:7.4.1.2:alg-T",
@@ -135467,7 +135471,7 @@
    "_comments": {
     "title": "planned title; p.vi-vii: 'Section 7.4.1.2 (“Depth-first search”), according to present plans'",
     "pages": "preface pages of pf7a",
-    "incorporated_into": "a foretaste printed in the preface of a draft of 7.2.2.3"
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f7:7.4.1.2 is aligned to this draft page for page (aligned_from; draft_item keys); earlier basis: a foretaste printed in the preface of a draft of 7.2.2.3; was unknown before 2026-12-08 (research/ontology/unit-lineage)"
    }
   },
   {
@@ -135480,7 +135484,7 @@
    "editions": [
     "pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "v4f7:7.5.1",
    "algorithms": [
     {
      "id": "pf7a:7.5.1:alg-H",
@@ -135527,7 +135531,7 @@
    "_comments": {
     "title": "planned title; p.ix: 'Section 7.5.1 (“Bipartite matching”), according to present plans'",
     "pages": "preface pages of pf7a",
-    "incorporated_into": "a foretaste printed in the preface of a draft of 7.2.2.3"
+    "incorporated_into": "provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f7:7.5.1 is aligned to this draft page for page (aligned_from); earlier basis: a foretaste printed in the preface of a draft of 7.2.2.3; was unknown before 2026-12-08 (research/ontology/unit-lineage)"
    }
   },
   {
@@ -135542,7 +135546,7 @@
    "editions": [
     "pf8a zeroth printing (revision -48), 08 May 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "Hamiltonian paths in antiquity",
@@ -135848,7 +135852,7 @@
    "notes": "Located from the freely available pre-fascicle (alpha-test) PostScript on Knuth's site, printed pages of this printing only. Exercise numbers 1-375 have 160 numbers absent from the printing (not yet written; listed in the sidecar's complement), which is how this draft is printed, not an extraction loss. Margin notes are Knuth's index hints and are kept only in the investigation data. The preface's research, unsolved and attribution lists end with \". . .\" and are partial by Knuth's own statement.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes Volume 4C; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.2.2.4 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; Pre-Fascicle 8a is offered 'for alpha-testing'; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "none with a printed 'Theorem' header found by the extractor",
     "defines": "concept records whose defined_in cites this unit or its items",
     "uses": "concept records whose occurs_in cites it",
@@ -138893,7 +138897,7 @@
    "editions": [
     "pf8b zeroth printing (revision -98), 26 Mar 2020"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -138925,7 +138929,7 @@
    "notes": "A stub in this draft (its own description: a ridiculously preliminary draft): one page of placeholder text that defines the pi graph (an infinite graph on the nonnegative integers built from the binary digits of pi) and its order-n restrictions, then one real exercise (50) and Knuth's two temporary dummy exercises 99 and 999, which are not counted.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf8b/7.2.2.5/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.2.2.5 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records for this draft not yet written (see the investigation findings)"
    },
    "exercise_rows": [
@@ -138956,7 +138960,7 @@
    "editions": [
     "pf9b draft of 05 November 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "The Enigma",
@@ -139091,7 +139095,7 @@
    "notes": "Located from the freely available pre-fascicle (alpha-test) PostScript on Knuth's site, printed pages of this printing only. Exercise numbers 1-96 have 26 numbers absent from the printing (not yet written; listed in the sidecar's complement), which is how this draft is printed, not an extraction loss. Margin notes are Knuth's index hints and are kept only in the investigation data. The preface's research, unsolved and attribution lists end with \". . .\" and are partial by Knuth's own statement.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes Volume 4C; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.2.2.8 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; Pre-Fascicle 9b is offered 'for alpha-testing'; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "theorems": "none with a printed 'Theorem' header found by the extractor",
     "defines": "concept records whose defined_in cites this unit or its items",
     "uses": "concept records whose occurs_in cites it"
@@ -140105,7 +140109,7 @@
    "editions": [
     "pf9c zeroth printing (revision -88), 31 Oct 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "Stratified trees",
@@ -140243,7 +140247,7 @@
    "notes": "Estimating the size and cost of a backtrack tree by random sampling: path sampling (Algorithm P) and Chen's stratified subset sampling (Algorithm C), stratified trees, then a starred theoretical part with Theorem V and its corollary. Figures 400-406 (403 is also cited in the exercises). The preface's lists of research problems, unsolved questions and wanted credits are empty placeholders in this printing. Dummy exercises 99 and 999 are not counted.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.2.2.9 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "research/inventory/concepts-backtrack-estimation-9c"
    },
    "exercise_rows": [
@@ -140636,7 +140640,7 @@
    "editions": [
     "pf12a zeroth printing (revision -76), 18 Sep 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -140660,7 +140664,7 @@
    "notes": "Chapter-level heading for Section 7.4 (printed in capitals); 7.4.1 and 7.4.1.1 begin on the same page. No exercises at this level.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.4 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "exercises": "none printed at this level",
     "defines": "concept records: research/inventory/concepts-graph-traversal-matching; heading only: nothing defined at this level",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
@@ -140676,7 +140680,7 @@
    "editions": [
     "pf12a zeroth printing (revision -76), 18 Sep 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -140698,7 +140702,7 @@
    "notes": "Heading for Section 7.4.1, followed at once by 7.4.1.1 on p.1. The preface describes 7.4.1 as having two parts so far, 7.4.1.1 (barely started) and 7.4.1.2.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.4.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "exercises": "none printed at this level",
     "defines": "concept records: research/inventory/concepts-graph-traversal-matching; heading only: nothing defined at this level"
    }
@@ -140715,7 +140719,7 @@
    "editions": [
     "pf12a zeroth printing (revision -76), 18 Sep 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -140753,7 +140757,7 @@
    "notes": "Barely started in this draft (the preface says so): a short opening and one exercise, with Knuth's dummy exercises 99 and 999 (not counted).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.1/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.4.1.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records: research/inventory/concepts-graph-traversal-matching; union-find is the section's announced subject, not yet written; Algorithm 2.3.3E is relied on"
    },
    "exercise_rows": [
@@ -140784,7 +140788,7 @@
    "editions": [
     "pf12a zeroth printing (revision -76), 18 Sep 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "Strong components",
@@ -140952,7 +140956,7 @@
    "notes": "Searching digraphs: a quick digraph search (Algorithm Q), depth-first search (Algorithm D), strong components (Algorithm T), weak components (Algorithm W), then biconnected components and historical notes. Knuth's text also cites an Algorithm 7.4.1.2B (for bicomponents), which has no head in this draft. The preface names two CWEB programs as experimental implementations of Algorithms 7.4.1.2T and 7.4.1.2W (which program implements which is not stated separately). Exercise numbers 1-104 have 26 numbers absent (not yet written). Dummy exercise 999 not counted.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.4.1.2 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; its excerpt v4f7:7.4.1.2 is printed but the section is not; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records: research/inventory/concepts-graph-traversal-matching; biconnected-component is named (planned Algorithm 7.4.1.2B) but not defined; see its occurs_in",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
@@ -141983,7 +141987,7 @@
    "editions": [
     "pf14a zeroth printing (revision -88), 18 Sep 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [],
    "algorithms": [],
    "programs": [],
@@ -142005,7 +142009,7 @@
    "notes": "Chapter-level heading for Section 7.5 (printed in capitals) on the page numbered 0; 7.5.1 begins on the same page.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.5 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "exercises": "none printed at this level",
     "defines": "concept records: research/inventory/concepts-graph-traversal-matching; heading only: nothing defined at this level"
    }
@@ -142022,7 +142026,7 @@
    "editions": [
     "pf14a zeroth printing (revision -88), 18 Sep 2026"
    ],
-   "incorporated_into": "unknown",
+   "incorporated_into": "pending",
    "subsections": [
     {
      "title": "Historical remarks",
@@ -142102,7 +142106,7 @@
    "notes": "Maximum bipartite matching, built around Algorithm H (17 steps: steps H2-H10 build a layered dag, H11-H17 find paths in it and augment), Theorem H and Corollary K on its result and running time, and historical remarks. The historical remarks also name Theorems 7.5.1H, 7.5.1E and 7.5.1L as labels for classical results (no separate heads); how that 7.5.1H relates to the Theorem H head on p.5 is not settled here. Exercise 6 (p.8) refers to it as Hopcroft and Karp's Algorithm H. Knuth's programs page lists a CWEB program HOPCROFT-KARP for maximum-cardinality bipartite matching; this draft does not cite it, so no implements relation is recorded. Dummy exercises 99 and 999 not counted.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/",
    "_comments": {
-    "incorporated_into": "a pre-fascicle precedes its hardcover volume; not yet incorporated",
+    "incorporated_into": "observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.5.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; its excerpt v4f7:7.5.1 is printed but the section is not; was unknown before 2026-12-08 (research/ontology/unit-lineage)",
     "defines": "concept records: research/inventory/concepts-graph-traversal-matching; the marriage theorem is announced in a placeholder paragraph (p.6), not yet stated as an item; see halls-marriage-theorem's occurs_in",
     "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
@@ -319320,6 +319324,49 @@
     "research/ontology/person-identifiers/tools/sparql.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/ontology/person-identifiers/"
+  },
+  {
+   "path": "research/ontology/unit-lineage/",
+   "programme": "ontology-design",
+   "title": "unit-lineage: how a draft, a printed fascicle and a hardcover section are linked",
+   "log": "research/ontology/unit-lineage/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "incorporated_into on 285 unit records mixed four meanings: next stage, eventual stage (6 drafts skipped their printed fascicle), '' and 'unknown' for terminal hardcovers, and 'unknown' for both announced-but-unpublished and undetermined successors",
+     "evidence": "data/census-before.tsv; data/problems-before.tsv"
+    },
+    {
+     "kind": "counterexample",
+     "finding": "pf2a (7.2, 7.2.1, 7.2.1.1), pf2b, pf3a, pf3b (7.2.1.4, 7.2.1.5) said 'a pre-fascicle precedes its hardcover volume; not yet incorporated' while v4f2/v4f3 name them as draft_predecessor and v4a as aligned_from",
+     "evidence": "inventory/units/v4f2/7.2.1.1.toml draft_predecessor; inventory/units/v4a/7.2.1.1.toml aligned_from (origin/master at claim)"
+    },
+    {
+     "kind": "observation",
+     "finding": "9 backward fields (draft_predecessor, fascicle_predecessor) named a unit whose incorporated_into did not name them back",
+     "evidence": "data/problems-before.tsv R3 rows"
+    },
+    {
+     "kind": "operation",
+     "finding": "225 records migrated by tools/migrate.py: 185 to none, 17 to a locator, 23 to pending; tools/check.py 0 problems; validate.py 0 problems with the new lineage rule; site builds",
+     "evidence": "data/migration.tsv; data/problems-after.tsv"
+    },
+    {
+     "kind": "observation",
+     "finding": "taocp.html (pinned sha256 bf8700b1, re-fetched 2026-12-08 identical) lists 7.2.2.3-7.2.2.9, 7.4-7.4.1.2 and 7.5-7.5.1 among the remaining subvolumes in preparation and says MMIX will replace MIX in subsequent editions of Volumes 1-3",
+     "evidence": "sources/registry.tsv:taocp.html"
+    },
+    {
+     "kind": "gap",
+     "finding": "v4f0, v4f1, v4f6, v4f7 printed units carry no draft_predecessor, so the validator cannot itself detect a draft skipping those fascicles",
+     "evidence": "tools/check.py does; LOG.md Next"
+    }
+   ],
+   "tools": [
+    "research/ontology/unit-lineage/tools/check.py",
+    "research/ontology/unit-lineage/tools/migrate.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/ontology/unit-lineage/"
   },
   {
    "path": "research/open-questions/pf14a-ex16-tchoukaillon-graphs/",

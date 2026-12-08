@@ -16,7 +16,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v1f1/
 - **Index pages**: 127-134
 - **Exercises (total)**: 138
 - **Draft vs printed pagination**: agree on every tested locator (38 of 38 err1f1 heads naming an exercise, answer, step or program line; [`research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv)); untested pages unknown
-- **Incorporated into**: unknown — the preface describes MMIX as the replacement for MIX in the series; no destination volume and printing is stated in this draft
+- **Incorporated into**: pending — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 
 Section numbers carry a prime (1.3´, 1.4´) because they replace the MIX-based Sections 1.3 and 1.4 of Volume 1. The draft's contents page lists 1.3´, 1.3.1´, 1.3.2´, 1.4´, 1.4.1´-1.4.3´; Section 1.3.3´ appears in the text only as a one-paragraph placeholder. Whether the 2005 printing differs beyond the errata is unknown from free sources.
 

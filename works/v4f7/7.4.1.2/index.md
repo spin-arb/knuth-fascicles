@@ -10,7 +10,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 7
 - **Pages**: pp. vi–ix
 - **Edition**: v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)
 - **Parent**: v4f7 [§preface Preface](https://spin-arb.github.io/knuth-fascicles/works/v4f7/preface/)
-- **Incorporated into**: unknown — an excerpt printed ahead of its section; the section itself is planned for a later volume
+- **Incorporated into**: pending (announced, not yet published) — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): an excerpt printed ahead of its section; 7.4.1.2 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed volume contains the section; was unknown before 2026-12-08 (research/ontology/unit-lineage)
+- **Drafted in**: pf7a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.4.1.2/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f7.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f7-textxt); [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz); [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv)
 

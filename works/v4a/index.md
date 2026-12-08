@@ -12,7 +12,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4a/
 - **Body pages**: 1-513 (7 1-46; 7.1.1 47-96, 7.1.2 96-133, 7.1.3 133-202, 7.1.4 202-280, 7.2.1.1 281-319, 7.2.1.2 319-355, 7.2.1.3 355-389, 7.2.1.4 390-415, 7.2.1.5 415-440, 7.2.1.6 440-485, 7.2.1.7 486-513; contents)
 - **Answer pages**: 514-817 (7.1.1 534-561, 7.1.2 561-581, 7.1.3 582-621, 7.1.4 621-678, 7.2.1.1 678-702, 7.2.1.2 703-722, 7.2.1.3 724-746, 7.2.1.4 747-761, 7.2.1.5 761-780, 7.2.1.6 781-810, 7.2.1.7 811-816; provisional)
 - **Index pages**: 818-833 appendices, 834- index and glossary (contents)
-- **Incorporated into**: unknown
+- **Incorporated into**: none
 
 Volume 4A keeps each draft section's text page breaks and resets only its start: one offset per section carries every text anchor with a draft counterpart (7.1.1 +46, 7.1.2 +96, 7.1.3 +132, 7.1.4 +202, 7.2.1.1 +280, 7.2.1.2 +318, 7.2.1.3 +354, 7.2.1.4 +390, 7.2.1.5 +390, 7.2.1.6 +440, 7.2.1.7 +486), except one anchor in 7.2.1.6 at +441 (draft folio 16). Answer regions drift by one page in alternation (for example 7.1.1 +483/+484), so unnamed answers between two such segments carry a two-page range. Chapter 7's introduction is pf0a page for page on printed pp.2-16. Fascicles 0-4 are incorporated into 4A (taocp.html; their _work records).
 
@@ -47,17 +47,11 @@ Volume 4A keeps each draft section's text page breaks and resets only its start:
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporates (from draft) | [pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) records `incorporated_into = v4a:7.1.1` | (provisional) |
 | incorporates (from draft) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) records `incorporated_into = v4a:7.1.1` | (provisional) |
-| incorporates (from draft) | [pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) records `incorporated_into = v4a:7.1.2` | (provisional) |
-| incorporates (from draft) | [pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) records `incorporated_into = v4a:7.1.3` | (provisional) |
 | incorporates (from draft) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) records `incorporated_into = v4a:7.1.3` | (provisional) |
-| incorporates (from draft) | [pf1b](https://spin-arb.github.io/knuth-fascicles/works/pf1b/) | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) records `incorporated_into = v4a:7.1.4` | (provisional) |
-| incorporates (from draft) | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) records `incorporated_into = v4a:7.2.1.6` | (provisional) |
-| incorporates (from draft) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) records `incorporated_into = v4a:7.2.1.6` | (provisional) |
-| incorporates (from draft) | [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) records `incorporated_into = v4a:7.2.1.7` | (provisional) |
 | incorporates (from draft) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) records `incorporated_into = v4a:7.2.1.1` | (provisional) |
 | incorporates (from draft) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) records `incorporated_into = v4a:7.2.1.3` | (provisional) |
+| incorporates (from draft) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/) records `incorporated_into = v4a:7.2.1.6` | (provisional) |
 | incorporates | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | incorporates | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | incorporates | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |

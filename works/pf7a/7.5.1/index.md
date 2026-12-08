@@ -10,7 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 7a (dra
 - **Pages**: pp. ix–xi (draft pagination)
 - **Edition**: pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)
 - **Parent**: `pf7a:7.5` (no unit record yet); same section number recorded in [pf14a §7.5](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5/)
-- **Incorporated into**: unknown — a foretaste printed in the preface of a draft of 7.2.2.3
+- **Incorporated into**: v4f7 [§7.5.1 Bipartite matching](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/) — provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f7:7.5.1 is aligned to this draft page for page (aligned_from); earlier basis: a foretaste printed in the preface of a draft of 7.2.2.3; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Title note**: planned title; p.ix: 'Section 7.5.1 (“Bipartite matching”), according to present plans'
 - **Standing**: (observed)
 - **Evidence**: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz); rendering and extraction method: [`research/inventory/prefascicles-5-7/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-5-7/LOG.md)

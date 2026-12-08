@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 9b (dra
 - **Answers**: pp. 29–42 (draft pagination)
 - **Edition**: pf9b draft of 05 November 2026
 - **Parent**: `pf9b:7.2.2` (no unit record yet); same section number recorded in [pf5b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), [v4b §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/), [v4f5 §7.2.2](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/)
-- **Incorporated into**: unknown — a pre-fascicle precedes Volume 4C; not yet incorporated
+- **Incorporated into**: pending (announced, not yet published) — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.2.2.8 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; Pre-Fascicle 9b is offered 'for alpha-testing'; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz); sources/cache rendering checked by [`research/inventory/initial-research-surface/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/initial-research-surface/LOG.md)
 

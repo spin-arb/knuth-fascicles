@@ -12,6 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 1
 - **Answers**: pp. 149–186
 - **Edition**: v4f1 printed fascicle 2009 (err4f1 page keys; errata to 2010-11)
 - **Incorporated into**: v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/) — provisional; section-number match and err4f1's note on Volume 4A
+- **Drafted in**: pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f1.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f1-textxt); [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz); [`research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f1-printed-units/data/errata-align-4f1.tsv); [`research/inventory/v4f1-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f1-printed-units/data/page-zones.tsv)
 

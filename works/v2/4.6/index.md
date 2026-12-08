@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.6, pp.
 - **Pages**: pp. 418–525
 - **Edition**: v2 3rd ed. (1997), pagination as in the scanned contents
 - **Parent**: v2 [§4 Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

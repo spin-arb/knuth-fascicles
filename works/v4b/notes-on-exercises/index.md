@@ -9,7 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4B, §notes-o
 - **Record**: `v4b:notes-on-exercises` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v4b/notes-on-exercises.toml))
 - **Pages**: pp. xi–xviii (end provisional: the contents list nothing between the Notes and p.1)
 - **Edition**: Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents
-- **Incorporated into**: unknown
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (provisional)
 - **Evidence**: [err4b.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4b-textxt); [`research/errata/err4b-resolution/data/sections.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4b-resolution/data/sections.tsv); [`research/errata/err4b-resolution/data/sources.tsv:informit-v4b-9780201038064.html`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4b-resolution/data/sources.tsv:informit-v4b-9780201038064.html)
 

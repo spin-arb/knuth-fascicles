@@ -31,6 +31,8 @@ Four draft zones (pf4a +2/+30, pf4b +48/+78), shifted by their offsets, tile the
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/)) | (provisional) |
+| incorporates (from draft) | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) records `incorporated_into = v4f4:7.2.1.6` | (provisional) |
+| incorporates (from draft) | [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) records `incorporated_into = v4f4:7.2.1.7` | (provisional) |
 | incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
 | draft material in | [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f4/): 14 of 23 printed errata locators found exactly in the drafts | (provisional) |
 

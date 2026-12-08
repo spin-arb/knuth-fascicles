@@ -9,6 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §app-c, p
 - **Record**: `v2:app-c` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/app-c.toml))
 - **Pages**: pp. 735–736
 - **Edition**: v2 3rd ed. (1997), pagination as in the scanned contents
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

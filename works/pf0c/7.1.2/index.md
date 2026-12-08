@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 0c (dra
 - **Answers**: pp. 38–57 (draft pagination)
 - **Edition**: pf0c pre-fascicle 0c, zeroth printing (revision 8), 30 January 2008 (copyright page; copyright 2006)
 - **Parent**: `pf0c:7.1` (no unit record yet)
-- **Incorporated into**: v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/) — provisional; basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; Fascicle 0 (2008) and Volume 4A (2011) pagination not established
+- **Incorporated into**: v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) — provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f0:7.1.2 maps its printed zone from this draft (cross_refs, notes) and v4a:7.1.2 names v4f0:7.1.2 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; was v4a:7.1.2 before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz); [`research/inventory/pf0c-boolean-evaluation/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/LOG.md)
 

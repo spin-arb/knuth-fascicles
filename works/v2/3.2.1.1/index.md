@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.2.1.1,
 - **Pages**: pp. 12–16
 - **Edition**: v2 3rd ed. (1997), pagination as in the scanned contents
 - **Parent**: v2 [§3.2.1 The Linear Congruential Method](https://spin-arb.github.io/knuth-fascicles/works/v2/3.2.1/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

@@ -10,7 +10,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 2
 - **Pages**: p. 1
 - **Edition**: v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)
 - **Parent**: v4f2 [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2/)
-- **Incorporated into**: unknown
+- **Incorporated into**: v4a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/) — provisional; basis: v4a:7.2.1 names this unit as fascicle_predecessor; Fascicles 0-4 became Volume 4A (2011); was unknown before 2026-12-08 (research/ontology/unit-lineage)
+- **Drafted in**: pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f2-textxt); [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz)
 

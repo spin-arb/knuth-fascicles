@@ -9,6 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §front-ma
 - **Record**: `v1:front-matter` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/front-matter.toml))
 - **Pages**: pp. unknown (roman pages; all1–pre heads name 0, v, x, xi, xiv and xvi; all1–prepre heads iv, vii, xi, xii and xv–xix)
 - **Edition**: v1 3rd ed. (1997), as corrected through all1-prepre.ps.gz (1997-2011) and all1-pre.ps.gz (27th printing of 2011 to the 49th of 2022)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (provisional)
 - **Evidence**: [all1-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all1-pre-ps-gz); [all1-prepre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all1-prepre-ps-gz); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan); [`research/errata/locator-repairs/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/locator-repairs/README.md)
 

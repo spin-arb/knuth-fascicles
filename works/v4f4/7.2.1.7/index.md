@@ -12,6 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 4
 - **Answers**: pp. 106–111
 - **Edition**: v4f4 printed fascicle 2006 (err4f4 page keys; errata to 2010)
 - **Incorporated into**: v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/) — provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'
+- **Drafted in**: pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f4.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f4-textxt); [fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz); [`research/inventory/v4f4-printed-units/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f4-printed-units/data/page-zones.tsv); [`research/inventory/v4f4-printed-units/data/item-alignment.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f4-printed-units/data/item-alignment.tsv)
 

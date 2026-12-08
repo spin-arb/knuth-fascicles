@@ -11,7 +11,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4B, §mpr, pp
 - **Exercises**: pp. 12–29
 - **Answers**: pp. 370–397
 - **Edition**: Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents
-- **Incorporated into**: unknown
+- **Incorporated into**: none (a hardcover volume)
 - **Drafted in**: v4f5 [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4b.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4b-textxt); [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz); [`research/errata/err4b-resolution/data/sections.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4b-resolution/data/sections.tsv); [`research/inventory/v4b-printed-units/data/segments.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/segments.tsv); [`research/inventory/v4b-printed-units/data/items.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4b-printed-units/data/items.tsv)

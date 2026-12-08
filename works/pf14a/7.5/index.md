@@ -9,7 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 14a (dr
 - **Record**: `pf14a:7.5` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/pf14a/7.5.toml))
 - **Pages**: p. 0 (draft pagination)
 - **Edition**: pf14a zeroth printing (revision -88), 18 Sep 2026
-- **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
+- **Incorporated into**: pending (announced, not yet published) — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.5 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz); [`research/inventory/prefascicles-8b-9c-12a-14a/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-8b-9c-12a-14a/LOG.md)
 

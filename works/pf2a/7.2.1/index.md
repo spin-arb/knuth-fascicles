@@ -10,7 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 2a (dra
 - **Pages**: p. 1 (draft pagination)
 - **Edition**: pf2a zeroth printing (revision 14), 10 Dec 2004
 - **Parent**: pf2a [§7.2 Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2/)
-- **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
+- **Incorporated into**: v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/) — provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f2:7.2.1 maps its page from this draft (notes) and v4a:7.2.1 names v4f2:7.2.1 as fascicle_predecessor, pf2a:7.2.1 as aligned_from; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); [`research/inventory/prefascicles-2a-2b/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/LOG.md)
 

@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 14a (dr
 - **Answers**: pp. 11–14 (draft pagination)
 - **Edition**: pf14a zeroth printing (revision -88), 18 Sep 2026
 - **Parent**: pf14a [§7.5 Graphs and optimization](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5/)
-- **Incorporated into**: unknown — a pre-fascicle precedes its hardcover volume; not yet incorporated
+- **Incorporated into**: pending (announced, not yet published) — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.5.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; its excerpt v4f7:7.5.1 is printed but the section is not; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc14a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc14a-ps-gz); [`research/inventory/prefascicles-8b-9c-12a-14a/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-8b-9c-12a-14a/LOG.md)
 

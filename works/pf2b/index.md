@@ -20,6 +20,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf2b/
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
+| incorporated into | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | unit records' `incorporated_into` (e.g. v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/)) | (provisional) |
 | draft of material printed in | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4f2/): 93 of 102 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.

@@ -9,6 +9,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1, pp. 1
 - **Record**: `v1:1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/1.toml))
 - **Pages**: pp. 1–231
 - **Edition**: v1 3rd ed. (1997), pagination as in the scanned contents
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 

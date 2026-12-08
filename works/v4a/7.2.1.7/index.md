@@ -12,8 +12,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4A, §7.2.1.7
 - **Answers**: pp. 811–816
 - **Edition**: Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents
 - **Parent**: v4a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/)
-- **Incorporated into**: unknown
-- **Drafted in**: pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) (provisional); v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) (provisional)
+- **Incorporated into**: none (a hardcover volume)
+- **Drafted in**: v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4a.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4a-textxt); [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all4a-pre-ps-gz); [fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz); [`research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf); [`research/inventory/v4a-printed-units/data/segments.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4a-printed-units/data/segments.tsv); [`research/inventory/v4a-printed-units/data/items.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4a-printed-units/data/items.tsv)
 

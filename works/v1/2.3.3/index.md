@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.3.3, p
 - **Pages**: pp. 348–362
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
 - **Parent**: v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 

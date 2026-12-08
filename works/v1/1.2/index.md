@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.2, pp.
 - **Pages**: pp. 10–124
 - **Edition**: v1 3rd ed. (1997), pagination as in the scanned contents
 - **Parent**: v1 [§1 Basic Concepts](https://spin-arb.github.io/knuth-fascicles/works/v1/1/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 

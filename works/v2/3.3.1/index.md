@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.3.1, p
 - **Pages**: pp. 42–61
 - **Edition**: unknown
 - **Parent**: v2 [§3.3 Statistical Tests](https://spin-arb.github.io/knuth-fascicles/works/v2/3.3/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (unknown)
 - **Evidence**: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

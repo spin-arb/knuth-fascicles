@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.2, pp.
 - **Pages**: pp. 238–308
 - **Edition**: v1 3rd ed. (1997), pagination as in the scanned contents
 - **Parent**: v1 [§2 Information Structures](https://spin-arb.github.io/knuth-fascicles/works/v1/2/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 

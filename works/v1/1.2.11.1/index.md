@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.2.11.1
 - **Pages**: pp. 107–111
 - **Edition**: unknown
 - **Parent**: v1 [§1.2.11 Asymptotic Representations](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (provisional)
 - **Evidence**: [`research/errata/err1/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1/README.md); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 

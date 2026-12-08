@@ -20,7 +20,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf4a/
 
 | Relation | Work | Basis | Standing |
 |---|---|---|---|
-| incorporated into | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | unit records' `incorporated_into` (e.g. v4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/)) | (provisional) |
+| incorporated into | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | unit records' `incorporated_into` (e.g. v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/)) | (provisional) |
 | draft of material printed in | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/lineage/v4a/): 26 of 38 printed errata locators found exactly in the drafts | (provisional) |
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.

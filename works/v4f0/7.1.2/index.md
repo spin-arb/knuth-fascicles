@@ -12,6 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 - **Answers**: pp. 181–200
 - **Edition**: v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)
 - **Incorporated into**: v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/) — provisional; section-number match
+- **Drafted in**: pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f0.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f0-textxt); [`research/inventory/v4f0-published-unit-records/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f0-published-unit-records/data/page-zones.tsv)
 

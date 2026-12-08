@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.3, pp.
 - **Pages**: pp. 41–119
 - **Edition**: v2 3rd ed. (1997), pagination as in the scanned contents
 - **Parent**: v2 [§3 Random Numbers](https://spin-arb.github.io/knuth-fascicles/works/v2/3/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

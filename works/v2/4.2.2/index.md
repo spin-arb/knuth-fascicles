@@ -10,6 +10,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.2.2, p
 - **Pages**: pp. 229–246
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
 - **Parent**: v2 [§4.2 Floating Point Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2/)
+- **Incorporated into**: none (a hardcover volume)
 - **Standing**: (observed)
 - **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt) (2.232 and 2.234); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 

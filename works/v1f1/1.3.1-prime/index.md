@@ -12,7 +12,7 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, Fascicle 1
 - **Answers**: pp. 94–98 (draft pagination)
 - **Edition**: v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)
 - **Parent**: v1f1 [§1.3´ MMIX](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3-prime/)
-- **Incorporated into**: unknown — see _work.toml
+- **Incorporated into**: pending (announced, not yet published) — observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 - **Standing**: (observed)
 - **Evidence**: [fasc1.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1-ps-gz); [`research/inventory/v1f1-mmix-draft/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v1f1-mmix-draft/LOG.md)
 
