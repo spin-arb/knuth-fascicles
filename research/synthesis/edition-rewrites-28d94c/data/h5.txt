@@ -1,0 +1,4 @@
+cutoffs {'1': '1994-04-20', '2': '1994-07-31', '3': '1995-02-24'}
+recent amendments 581, older 255
+H5-recent	bug_early~recent|bug_old	rho=0.007	p_pos=0.2912	p_neg=0.7089	v1=-0.172 v2=0.036 v3=0.320
+H5-older	bug_early~older|bug_old	rho=-0.019	p_pos=0.7240	p_neg=0.2761	v1=-0.205 v2=0.165 v3=-0.151

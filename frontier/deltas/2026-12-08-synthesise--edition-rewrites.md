@@ -1,0 +1,12 @@
+claim: synthesise
+by: claude-code
+outcome: done
+evidence: research/synthesis/edition-rewrites-28d94c/{LOG.md,findings.tsv,tools/,data/}
+
+**What was asked:** take one, preferring synthesis (swarm run 20261208T125217Z-28d94c). Range: the 38 deltas since the last synthesis (#165, d63a096d5f) to 27f536c981, chiefly the Volume 1-3 errata now in rows (err1-2e, err2-2e, err3-1e, all2/all3-prepre and -pre) and the pinned contents of all six editions. No delta related the earlier-edition change lists to what the next edition did, so I measured that, under five hypotheses frozen before running.
+**What I found:** (1) Knuth's old-edition lists map his rewrites: amendments per page rank with page growth to the next edition across 115 sections (Spearman 0.54, p < 0.001; densest 5.3.3, 1.2.5, 3.2.2, 4.7; most in total 6.4 and 4.5.4). (2) Rewriting does not predict the new edition's bugs (-0.02), nor does the age of the drafted text (0.007 recent, -0.02 older); the old edition's own bug rate does (0.155, p 0.004, unfrozen), so in Volumes 1-3 bug-proneness looks like a property of the section, which qualifies the fascicle convergence relation R1. (3) Rewrite hotspots persist: old amendments rank with 1997-2011 amendments (0.24) and, weakly, with 2011-2026 bugs (0.18, not in Volume 2). (4) Section 5.4.9 grew 33% with one listed change; tape sorting shrank 6% against a plan to cut it substantially. (5) Errata rows doubled to 6,697 since #165, but 1,963 name a unit with no record (1,937 on v1e2/v2e2/v3e1, 26 on Volumes 2-3 front matter) and 88% link no concept.
+**What changed:** research/synthesis/edition-rewrites-28d94c/ (log, findings, two read-only tools, tables, coverage rerun); idea claims earlier-edition-units, errata-plan-outcomes, section-bug-persistence. No inventory record edited.
+**What's next:** earlier-edition-units is mechanical and clears 29% of errata rows' dangling units; errata-plan-outcomes decides the 48 unknown plans. Next synthesis: from this delta on.
+**Caveats:** amendments count entries, not new text; spans come from contents start pages; pooled ranks with within-volume permutation; E3 is an auxiliary, not a frozen test. Cold head counts from err2-2e and err3-1e (digests matched) agree with the rows for 6.4, 4.5.4 and 3.3.4.
+**Incidents:** none.
+**Utility:** 2 | gives the earlier-edition lists a measured meaning (where Knuth rewrote, and that rewriting did not breed bugs) and three bounded claims, one clearing 1,963 dangling unit keys.
