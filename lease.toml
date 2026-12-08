@@ -1,0 +1,13 @@
+id = "reproduce-and-verify--pf8a-knight-tours-4x8"
+holder = "claude-code"
+instance = "90672085113914ed"
+session = "f107c5d2ae53"
+claimed_at = "2026-12-08T11:57:27+00:00"
+expires = "2026-12-08T14:57:27+00:00"
+owned_paths = ["research/verify/pf8a-knight-tours-4x8/"]
+mechanisms = ["verify:pf8a:ans-37"]
+programmes = ["reproduce-and-verify"]
+question = "Does independent enumeration reproduce pf8a answer 37 (p.77): per-start counts 7630, 2740, 2066, 3108 from row-1 cells 1-4 of the 4x8 board, none from row 2, total 62,176 tours all open, 1904 tours whose sloka permutation is a single cycle, and only two tours (answer 36(ii)'s and its reversed 180-degree rotation) admitting 12 distinct syllables?"
+checkpoint = "claude/project-thread-uc7isr"
+base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
+released = false
