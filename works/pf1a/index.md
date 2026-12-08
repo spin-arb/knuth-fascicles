@@ -61,6 +61,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Łukasiewicz three-valued logic (bitwise encoding)](https://spin-arb.github.io/knuth-fascicles/concepts/lukasiewicz-three-valued-logic/)
 - [Magic masks mu_k](https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/)
 - [Minimal excludant mex](https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/)
+- [MMIX (Knuth's 64-bit RISC computer)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/)
 - [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/)
 - [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/)
 - [Navigation pile](https://spin-arb.github.io/knuth-fascicles/concepts/navigation-pile/)

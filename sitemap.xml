@@ -40,6 +40,12 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/ace-now/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1c/</loc>
       </url>
       <url>
@@ -583,6 +589,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7h/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/</loc>
       </url>
       <url>
@@ -778,6 +787,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/</loc>
       </url>
       <url>
@@ -899,6 +911,24 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/</loc>
@@ -1223,6 +1253,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/submask-enumeration/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/</loc>
@@ -1597,6 +1630,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-draft-lines/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-locator-repair/</loc>
       </url>
       <url>
@@ -1747,6 +1783,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/swar-byte-comparison/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/v1f1-concepts/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/v1f1-mmix-draft/</loc>
       </url>
       <url>
@@ -1832,6 +1871,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/research/verify/optimum-bst-second-reader/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/</loc>

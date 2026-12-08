@@ -39,6 +39,12 @@ Coroutine linkage on MMIX with a complete example program (lines 01-72) built fr
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.2-prime/exercises/).
 
+## Concepts
+
+- **Defines**: [Coroutine](https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/)
+- **Uses**: [Subroutine (and subroutine linkage)](https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/), [MMIX register stack (PUSHJ/POP linkage, local register ring)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/), [MMIXAL (the MMIX assembly language)](https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/)
+- **Concept records locating it here**: [MMIX (Knuth's 64-bit RISC computer)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/), [MMIX running-time model (mems and oops)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/)
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

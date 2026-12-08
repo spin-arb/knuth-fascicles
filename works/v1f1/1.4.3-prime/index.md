@@ -48,6 +48,12 @@ Interpreters and why they are used, then a starred subsection building a simplif
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/exercises/).
 
+## Concepts
+
+- **Defines**: [Interpretive routine (interpreter)](https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/), [The MMIX simulator written in MMIX (Section 1.4.3´)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/)
+- **Uses**: [MMIX (Knuth's 64-bit RISC computer)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/), [MMIX register stack (PUSHJ/POP linkage, local register ring)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/), [MMIX trips and traps (interrupts)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/), [MMIX running-time model (mems and oops)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/), [Subroutine (and subroutine linkage)](https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/), [MMIXAL (the MMIX assembly language)](https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/)
+- **Concept records locating it here**: [Algorithm 1.3.2´P (Print table of 500 primes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/), [Coroutine](https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/)
+
 ## Knuth's cross-references
 
 | Reference as printed | Inventoried candidates (by edition) |

@@ -184,6 +184,231 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-1-3-2e",
+   "skos:prefLabel": "Algorithm 1.3.2´E (Date of Easter)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm E (exercise 1.3.2´-32)",
+    "Gregorian computus",
+    "Lilius-Clavius Easter rule"
+   ],
+   "skos:scopeNote": "The Gregorian Easter rule of Lilius and Clavius as eight integer steps (golden number, century, solar and lunar corrections, Sunday reference, epact, calendar full moon, next Sunday, month), stated in exercise 1.3.2´-32 for years after 1582.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.3.2´:alg-E"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.3.2´:ex-32",
+    "v1f1:1.3.2´:ex-33"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "01A40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'History of mathematics in the 15th and 16th centuries, Renaissance'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:label": "Recreational mathematics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "G = (Y mod 19) + 1; C = floor(Y/100) + 1; X = floor(3C/4) - 12; Z = floor((8C+5)/25) - 5; D = floor(5Y/4) - X - 10; E = (11G + 20 + Z - X) mod 30, raised by 1 if E = 25 and G > 11 or if E = 24; N = 44 - E, plus 30 if N < 21; N = N + 7 - ((D + N) mod 7); the date is N March if N <= 31, else N - 31 April.",
+     "kf:at": "v1f1:p49",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.49 (exercise 32)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "E5 needs a nonnegative remainder. On a machine whose remainder takes the dividend's sign the rule can fail when 11G + 20 + Z - X < 0 (in year 14250, G = 1, X = 95, Z = 40, giving -24 instead of 6 and the date '42 April'); MMIX's floor-based mod avoids this.",
+     "kf:at": "v1f1:p49",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.49-50 (exercise 33); values recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Answer 33: the first year in which the signed-remainder error changes the date is 10317; it nearly does so in 10108 + 19k for 0 <= k <= 10, where the negative quantity is -6 and the corrected epact is 24 (raised to 25), whereas in 10317 it is -7 with epact 23. Recomputed exactly.",
+     "kf:at": "v1f1:p111",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.111 (answer 33); research/inventory/v1f1-concepts/data/checks-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/#data-2",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "O'Beirne: the Easter date repeats with period 5,700,000 years; Hill: over a period April 19 is most common (220,400 times), March 22 the earliest and rarest (27,550), April 25 the latest and next rarest (42,000), and every date's count is a multiple of 25. All recomputed exactly from the algorithm over one period starting in 1583.",
+     "kf:at": "v1f1:p111",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.111 (answer 33); research/inventory/v1f1-concepts/data/checks-run.txt"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Due to Aloysius Lilius and Christopher Clavius (late 16th century); the first systematic Easter algorithm was the canon paschalis of Victorius of Aquitania (A.D. 457), and Easter reckoning was perhaps medieval Europe's only nontrivial application of arithmetic. The draft's answer 32 is a placeholder asking MMIXmasters for an optimised program.",
+     "kf:at": "v1f1:p111",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.49, p.111"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:aloysius-lilius/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.2´ p.49 (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "attributed-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/person:christopher-clavius/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.2´ p.49 (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-1-3-2p",
+   "skos:prefLabel": "Algorithm 1.3.2´P (Print table of 500 primes)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm P (Section 1.3.2´)",
+    "Program P",
+    "table of primes by trial division"
+   ],
+   "skos:scopeNote": "Builds a table of the first 500 primes by trial division of odd candidates by the primes already found, stopping a candidate's trials once the quotient does not exceed the divisor, then prints them in 10 columns of 50; Program P is its MMIXAL realisation.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.3.2´:alg-P"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.3.2´:prog-P",
+    "v1f1:1.3.2´:fig-14",
+    "v1f1:1.3.2´:fig-15",
+    "v1f1:1.4.3´"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11Y11",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Primality'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A41",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Primes'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Output: a title line and 50 lines holding PRIME[m], PRIME[50+m], ..., PRIME[450+m] as four-digit decimals; the table runs from 0002 to 3571 (the 500th prime), with 0229 heading the last row of the first column.",
+     "kf:at": "v1f1:p32",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.32; recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Steps P1-P8 fill the table: start with 2 and candidate 3; for each odd candidate n divide by PRIME[2], PRIME[3], ... until a remainder is zero (not prime) or the quotient is at most the divisor (prime, recorded); P9-P11 print.",
+     "kf:at": "v1f1:p32",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.32"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "When no prime p = PRIME[k] so far divides n and the quotient q <= p, then n = pq + r < p^2 + p < (p+1)^2, so any prime divisor would exceed sqrt(n): n is prime. The table never runs short because Bertrand's postulate puts the next prime below p_k^2 + p_k.",
+     "kf:at": "v1f1:p100",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.100 (answer 11)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Program P counts registers toward zero (jj is negative and reaches 0 at the 500th prime), stores the table as wydes in the data segment, and converts to decimal by repeated division by 10 into a buffer preloaded with ' 0000'.",
+     "kf:at": "v1f1:p33",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.33-37"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "DIV in line 27 executes 9538 times; steps P1-P8 cost 641543 oops and P9-P11 124559 oops (excluding operating-system time), both recomputed exactly; the printed mems (10036 and 2804) recompute as 10037 and 2803 under Table 1's one mem per load or store, with the same total 12840.",
+     "kf:at": "v1f1:p37",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.37; research/inventory/v1f1-concepts/data/checks-run.txt"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.2´ pp.32-37 (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.2´ p.37 reports its cost in mems and oops (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1c/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -21204,6 +21429,99 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "coroutine",
+   "skos:prefLabel": "Coroutine",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "coroutine linkage",
+    "one-pass versus multipass algorithm",
+    "pipe",
+    "filter"
+   ],
+   "skos:scopeNote": "Program components that call each other symmetrically, each resuming where it last stopped; subroutines are the special case that always restart at their beginning. On MMIX, two global registers and GO give linkage costing 3 upsilon each way, and n coroutines can replace an n-pass algorithm.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.2-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.4.2´"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.4.3´"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N19",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N15",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Coroutines A and B are activated by 'GO a,b,0' in A and 'GO b,a,0' in B, with a and b global registers; whichever is activated continues from the point after its last transfer.",
+     "kf:at": "v1f1:p66",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.66-67"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "A code translator: input characters (whitespace <= #20 ignored) where a digit n means n+1 copies of the next character, terminated by a period, output in groups of three. 'a2b5e3426fg0zyw3210pq89r.' becomes 'abb bee eee e44 446 66f gzy w22 220 0pq 999 999 999 r.', and '1.' gives '.'. Coroutine In produces characters (calling subroutine NextChar), Out groups them; the program has 72 lines.",
+     "kf:at": "v1f1:p67",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.67-70; example recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "PUSHJ/POP suit subroutines but not coroutines: the register stack can become hopelessly entangled if two coroutines both use it (exercise 6); the example uses it only when In calls NextChar.",
+     "kf:at": "v1f1:p70",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.70, p.73"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Correspondence with multipass algorithms: an n-pass process with intermediate files can often be run as n coroutines in one pass (a Unix pipe of filters), and conversely; the multipass form is easier to design and divide among people and needs only one pass in memory at a time, the one-pass form avoids packing, writing, reading and unpacking intermediate data (Fig. 22).",
+     "kf:at": "v1f1:p70",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.70-72"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.2´ p.66 (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -28721,6 +29039,108 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "interpretive-routine",
+   "skos:prefLabel": "Interpretive routine (interpreter)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "interpreter",
+    "virtual machine",
+    "simulator",
+    "emulator",
+    "trace routine"
+   ],
+   "skos:scopeNote": "A program that carries out the instructions of another program written in a machine-like language (operation codes, addresses); used either to encode many similar special cases compactly or to let an earlier pass tell a later pass what to do. A simulator interprets another computer's machine language.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.4.3´"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N20",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Theory of compilers and interpreters'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "An interpretive routine performs the instructions of a program in a machine-like language; Knuth notes the boundary is deliberately imprecise. When that language is another computer's machine language, the interpreter is a simulator (or emulator).",
+     "kf:at": "v1f1:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.73, p.75"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Type (a): a compact ad hoc language for a mass of similar special cases, e.g. a table of 100 one-word programs for adding any pair of ten classes of quantity in a compiler (later examples: the recursive interpreter of Chapter 8, the Parsing Machine of Chapter 10). Type (b): communication between passes, the later pass being an interpreter and the earlier a compiler, 'telling the later pass what to do' (Knuth's 1963 computer-drawn flowcharts; ALGOL 60 implementations; TeX to DVI to PostScript, three interpretive passes).",
+     "kf:at": "v1f1:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.73-75"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Advantages: compact representation, machine independence (only the interpreter is rewritten), easy diagnostics; an interpretive program can equally be seen as a packed sequence of subroutine calls.",
+     "kf:at": "v1f1:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.73, 75"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Knuth judges that far too much effort goes into simulators for running old programs on new machines (a reprogramming he took part in ran five times faster and fixed a long-standing error); simulating a new machine before it is built is the sound exception. Computer simulators are distinct from the discrete system simulators of Section 2.2.5.",
+     "kf:at": "v1f1:p75",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.75-76"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "A trace routine differs from a simulator by letting the traced program occupy its normal locations and run at full speed, modifying the instruction stream only enough to keep control; a jump trace records the pairs (x_i, y_i) of transfers of control, from which execution frequencies can be reconstructed (exercise 22).",
+     "kf:at": "v1f1:p93",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.93 (exercise 22)"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.3´ p.75 (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "v1f1:1.4.3´ pp.73-74 relates type (b) interpreters to multipass processes, whose one-pass form is coroutines (v1f1:1.4.2´ p.70); our reading (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -33227,6 +33647,704 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mmix-computer",
+   "skos:prefLabel": "MMIX (Knuth's 64-bit RISC computer)",
+   "kf:type": "machine",
+   "skos:altLabel": [
+    "MMIX",
+    "the 2009",
+    "MMIX architecture"
+   ],
+   "skos:scopeNote": "The mythical 64-bit RISC machine that replaces MIX in TAOCP: 2^64 bytes of virtual memory, 256 general-purpose and 32 special registers, and 256 opcodes in a few uniform OP X Y Z formats, each instruction either moving data between memory and a register or working only on registers.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3-prime/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.3´",
+    "v1f1:1.3.1´"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.3.2´",
+    "v1f1:1.4.1´",
+    "v1f1:1.4.2´",
+    "v1f1:1.4.3´",
+    "pf1a:7.1.3"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:label": "Mathematical problems of computer architecture",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Mathematical problems of computer architecture'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M01",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'General theory of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Its identifying number 2009 is the equal-weight average of the numbers of 14 real machines on which MMIX could be simulated (their sum is 28126; 28126/14 = 2009), and is also MMIX read as a Roman numeral.",
+     "kf:at": "v1f1:p2",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.2, eq. (1); 28126/14 = 2009 recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Data units: byte (8 bits), wyde (2 bytes), tetrabyte or tetra (4 bytes), octabyte or octa (8 bytes); unsigned and two's complement signed ranges for each (a signed octa covers -2^63 .. 2^63-1). Hexadecimal constants are marked with #; ASCII, Latin-1 and Unicode (UCS-2) character codes are introduced alongside.",
+     "kf:at": "v1f1:p4",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.3-4"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#definition-3",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Memory M[0..2^64-1] of bytes; M2[x], M4[x], M8[x] name the aligned wyde, tetra and octa containing byte M[x] (the low lg t bits of x are ignored), and addresses are taken mod 2^64. Registers $0..$255 hold octabytes; 32 special registers rA..rZ, rBB, rTT, rWW, rXX, rYY, rZZ (Fig. 13; Table 2 gives their code numbers, which are saved by SAVE and which may be PUT).",
+     "kf:at": "v1f1:p4",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.4-5 (Fig. 13), p.21 (Table 2)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#definition-4",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "An instruction is a tetrabyte OP X Y Z; with two operands the second is the 16-bit YZ, and a few take the 24-bit XYZ. Each mnemonic like ADD names a register-operand opcode and its immediate twin (ADDI), and JMP/JMPB etc. distinguish forward and backward relative addresses, so the 256 opcodes have unique names (Table 1).",
+     "kf:at": "v1f1:p5",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.5, 19-20 (Table 1)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Instruction families described in turn: loads and stores of each size (signed, unsigned, high-tetra, address), integer and floating arithmetic with rD/rH/rR for wide dividends, products and remainders, conditional sets and zero-or-sets, bitwise and bytewise operations (including MOR and MXOR, the 8x8 bit-matrix products), immediate wyde constants, jumps and (probable) branches, register-stack calls, system hints (PRELD, PREGO, SYNCID, CSWAP etc.), trips and traps, GET/PUT for special registers, and the no-op SWYM.",
+     "kf:at": "v1f1:p6",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.6-21"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Probable-branch opcodes (PB...) let the programmer predict a branch taken more than half the time; the cost model charges 1 oop for a correctly predicted branch and 3 for a mispredicted one.",
+     "kf:at": "v1f1:p16",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.16, p.22"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "MMIX versus reality: unlike commercial machines of 2000 it ignores low-order address bits on M8 accesses, gives true floor quotients and remainders for negative operands and a 128-bit dividend, has efficient FINT/FREM, MOR/MXOR, 256 registers and a more flexible register stack; each advantage has a cost, the design goal being simplicity, cleanness and consistency without much loss of speed or realism.",
+     "kf:at": "v1f1:p23",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.23"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Software for running MMIX programs, including the assembler, a simple simulator and a pipeline meta-simulator, is published in the book MMIXware (Lecture Notes in Computer Science 1750, 1999), cited throughout as 'the MMIXware document'.",
+     "kf:at": "v1f1:p2",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.2, p.22"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.1´ pp.21-23 and Table 1 attach a running time to every opcode (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mmix-interrupts",
+   "skos:prefLabel": "MMIX trips and traps (interrupts)",
+   "kf:type": "machine",
+   "skos:altLabel": [
+    "trip",
+    "trap",
+    "TRIP",
+    "TRAP",
+    "RESUME",
+    "trip handler",
+    "trap handler"
+   ],
+   "skos:scopeNote": "MMIX's two kinds of program interruption: a trip transfers control to a handler in the user's own program (chiefly for enabled arithmetic exceptions), a trap to the operating system; special registers record the interrupted state and RESUME returns.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.3.1´"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.3.2´",
+    "v1f1:1.4.3´"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:label": "Mathematical problems of computer architecture",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Mathematical problems of computer architecture'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N25",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Theory of operating systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Eight arithmetic exceptions in the order DVWIOUZX (integer divide check, integer overflow, float-to-fix overflow, invalid, floating overflow, underflow, division by zero, inexact). The low byte of rA holds their event bits, the next byte their enable bits, then two bits of rounding mode; the other 46 bits are zero.",
+     "kf:at": "v1f1:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "An exception whose enable bit is 0 just sets its event bit; an enabled one trips to location #10 for D, #20 for V, ..., #80 for X (the leftmost of several enabled exceptions wins); TRIP forces a trip to #00. On a trip rB gets $255, $255 gets rJ, rW the next address, rX has its sign bit set over the tripping instruction, and rY, rZ the operands (for a store, the address and the value).",
+     "kf:at": "v1f1:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "TRAP is the analogue for the operating system, using rBB, rWW, rXX, rYY, rZZ and the handler address in rT; dynamic traps from external interrupts (rK AND rQ nonzero) go to rTT. TRAP 0 (the all-zero tetrabyte) is the normal way to end a program, and other TRAP codes give the simulator's primitive input/output (Fopen, Fclose, Fread, Fgets, Fgetws, Fwrite, Fputs, Fputws, Fseek, Ftell).",
+     "kf:at": "v1f1:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.18-19, 40-43"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/#method-3",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "RESUME 0: if rX is negative, continue at rW; if rX's leading byte is zero, execute the instruction in rX's lower half as though it stood at rW - 4 (usable even without an interrupt); other leading bytes ('ropcodes') are system actions. Exercise 1.4.3´-14 specifies ropcodes 1 (perform the inserted instruction with rY and rZ as operands) and 2 (set $X to rZ and raise a chosen set of exceptions).",
+     "kf:at": "v1f1:p19",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.19, p.92 (exercise 1.4.3´-14)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "IEEE floating point asymmetry: an underflow is reported only if the underflow trip is enabled or the result is also inexact; the simulator of Section 1.4.3´ enables its own underflow trip to record exact denormal results.",
+     "kf:at": "v1f1:p89",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.89"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.1´ p.18 (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mmix-register-stack",
+   "skos:prefLabel": "MMIX register stack (PUSHJ/POP linkage, local register ring)",
+   "kf:type": "data-structure",
+   "skos:altLabel": [
+    "register stack",
+    "PUSHJ",
+    "POP",
+    "SAVE",
+    "UNSAVE",
+    "local register ring",
+    "rL",
+    "rG",
+    "rO",
+    "rS"
+   ],
+   "skos:scopeNote": "MMIX keeps subroutine locals in a stack of octabytes whose top L entries are the local registers $0..$(L-1); PUSHJ hides a prefix of them by renumbering, POP restores them and returns results, and hardware realises it as a ring of internal registers spilled to the stack segment only when needed.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.1-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.4.1´"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.3.1´",
+    "v1f1:1.3.2´",
+    "v1f1:1.4.2´",
+    "v1f1:1.4.3´"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:label": "Mathematical problems of computer architecture",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Mathematical problems of computer architecture'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:label": "Data structures",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Data structures'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Registers $k are local if k < rL, global if k >= rG (32 <= rG <= 255, $255 always global) and marginal otherwise; a marginal register reads as zero, and writing one makes it and all smaller marginal registers local (raising rL). The stack is S[0], S[1], ... up to its current size; the topmost L items are $0..$(L-1), the rest pushed down and inaccessible. Initially L = 2 with $0, $1 the command line.",
+     "kf:at": "v1f1:p58",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.16, p.58"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "PUSHJ $X,Sub (X local) sets rJ to the following address, makes $(X+1).. become $0.. and hides X+1 entries; with X global it pushes all L locals and a new entry, so the callee starts with none. POP X,YZ returns to rJ + 4YZ (so YZ allows multiple exits): with X results, the main result $(X-1) lands in the caller's $X position and auxiliaries $0..$(X-2) follow it, leaving the rest of the stack unchanged; with X > L zero is returned and the stack is kept.",
+     "kf:at": "v1f1:p59",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.59-60"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "A non-leaf subroutine saves rJ in a local register (GET at entry, PUT before POP), avoiding the memory traffic of a frame-pointer/stack-pointer memory stack; scalar locals live on the register stack while local arrays still need a memory stack, and both can be combined.",
+     "kf:at": "v1f1:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.58, 61"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Implementation by a local register ring l[0..rho-1], rho a power of 2 and at least 256: local $k lives in l[(alpha + k) mod rho]; PUSH adds to alpha and POP subtracts, so no data moves. Pointers alpha, beta, gamma split the ring into current locals l[alpha..beta-1], unused l[beta..gamma-1] and pushed-down items l[gamma..alpha-1]; gamma advances by storing l[gamma] to memory and retreats by loading it, with alpha = (rO/8) mod rho, beta = (alpha + rL) mod rho, gamma = (rS/8) mod rho.",
+     "kf:at": "v1f1:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.79 eqs. (2)-(3), Greek letters read on the rendered page"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "SAVE pushes all locals down and stores the whole register stack, then $G..$255, then rB, rD, rE, rH, rJ, rM, rR, rP, rW, rX, rY, rZ in that order, then the octabyte 2^56 rG + rA, at the top of the stack segment (#6000...); UNSAVE restores, and SAVE sets rL to 0. If a POP would leave rL > rG, entries are popped until rL = rG.",
+     "kf:at": "v1f1:p92",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.16, p.36, p.92 (notes to exercises 1.4.3´-10, -11)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Pushing and popping are asymmetric, so two coroutines cannot both use the register stack freely; coroutine linkage uses GO instead.",
+     "kf:at": "v1f1:p70",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.70"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.1´ pp.58-60 (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.1´ p.16 (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mmix-simulator",
+   "skos:prefLabel": "The MMIX simulator written in MMIX (Section 1.4.3´)",
+   "kf:type": "program",
+   "skos:altLabel": [
+    "MMIX-in-MMIX simulator",
+    "MemFind",
+    "local register ring simulator"
+   ],
+   "skos:scopeNote": "A one-instruction-at-a-time simulator of user-level MMIX written in MMIXAL, the longest program in the book: simulated memory as a self-organizing list of 4096-byte chunks, simulated registers in arrays, a master info table per opcode, the register stack as a ring, and trip handling, with several parts left as exercises.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.4.3´"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Theory of compilers and interpreters'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M07",
+     "kf:label": "Mathematical problems of computer architecture",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Mathematical problems of computer architecture'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Input: a binary file of groups (lambda, x0, ..., x_{l-1}, 0) meaning M8[lambda + 8k] = x_k with each x_k nonzero; it then mimics MMIX from Main (or from #90 if an instruction is loaded there, for library initialisation), simulating only user instructions; privileged ones like LDVTS are errors and traps only perform the primitive I/O of Section 1.3.2´. It ignores pipelining, caches and virtual translation (the MMIXware meta-simulator covers those).",
+     "kf:at": "v1f1:p76",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.76, p.91, pp.92-93 (exercise 20)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Simulated memory: MemFind maps an address to its chunk by the leading 52 bits, chunks of 2^12 bytes held in nodes (KEY, LINK, 4096 DATA bytes, 8 zero pad bytes) kept in most-recently-used order so repeated references find their chunk near the head (a self-organizing search, Section 6.1); unseen locations read as zero. Data segment holds 256 simulated globals g[0..255] (the first 32 are the special registers) and a local register ring of 256 octabytes.",
+     "kf:at": "v1f1:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.76-77"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Each cycle: Fetch the instruction at inst_ptr (or the one inserted by RESUME), load packed flags f from the master table Info (Table 1, p.88: immediate Z, sources, destination, relative address, timing), gather operands, dispatch, store the result if X is a destination, merge new arithmetic exceptions into rA (suppressing exact underflow unless enabled) and trip if enabled, then Update the clocks.",
+     "kf:at": "v1f1:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.81-82, 89-90"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "The simulated clock rC advances 2^32 per mem and 1 per oop, so after simulating Program 1.3.2´P it holds #0000 3228 000b b091, i.e. 12840 mems + 766097 oops; rU counts instructions and rI counts down.",
+     "kf:at": "v1f1:p76",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.76, pp.89-90; hex split recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Incomplete by design: GET, PUT, POP, SAVE, UNSAVE, trip interrupts, RESUME and the file traps are exercises 8-17; it stops at Error on any problem; it records only running time and instruction count. Exercise 21 asks whether it can simulate itself.",
+     "kf:at": "v1f1:p91",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.91-93"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.3´ p.75 (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.3´ pp.78-79 (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.3´ pp.89-90 (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.3´ p.76 (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mmix-timing-model",
+   "skos:prefLabel": "MMIX running-time model (mems and oops)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "mems and oops",
+    "upsilon and mu",
+    "Table 1 timing"
+   ],
+   "skos:scopeNote": "TAOCP's fixed-cost estimate of MMIX running time: every opcode costs an integer number of oops (upsilon, a pipelined clock cycle) plus mu for each memory reference (mem), so a run is reported as a mu + b upsilon.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.3.1´"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.3.2´",
+    "v1f1:1.4.1´",
+    "v1f1:1.4.2´",
+    "v1f1:1.4.3´"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:label": "Analysis of algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68M20",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Performance evaluation, queueing, and scheduling in the context of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Upsilon ('oops') is the clock cycle of a pipelined implementation; mu is the average cost of a memory reference; a mem is one load or store. Times are written like 35mu + 1000upsilon, and the two units are kept separate because their ratio keeps changing with technology.",
+     "kf:at": "v1f1:p22",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.22 (symbols checked on the rendered page)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Table 1 defaults: most instructions 1 upsilon; loads and stores mu + upsilon; branches 1 if predicted correctly and 3 if not; floating operations mostly 4, FDIV and FSQRT 40; integer MUL 10, DIV 60; GO, PUSHGO and POP 3; TRAP and TRIP 5; RESUME 5; SAVE/UNSAVE 20 plus.",
+     "kf:at": "v1f1:p22",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.20, 22"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Real times depend on instruction ordering, caching and fetch grouping (a DIV may cost one cycle if 60 other things can be done meanwhile; several LDBs may need one memory access), so mu is not constant; only the MMIXware meta-simulator, configured with cache, pipeline and prediction parameters, gives reliable behaviour, at the price of infinitely many configurations.",
+     "kf:at": "v1f1:p22",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.22-23"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Applied to Program P: steps P1-P8 cost 641543 upsilon and steps P9-P11 124559 upsilon as printed, both recomputed exactly from line counts and Table 1. Total mems recompute to 12840 = 10037 + 2803; the draft prints the split as 10036mu and 2804mu (sum 12840), and Section 1.4.3´ reports the simulated rC as 12840mu + 766097upsilon, which is the two oops figures less the 5 of the final TRAP Halt.",
+     "kf:at": "v1f1:p37",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.37, p.76; research/inventory/v1f1-concepts/data/checks-run.txt"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mmixal",
+   "skos:prefLabel": "MMIXAL (the MMIX assembly language)",
+   "kf:type": "notation",
+   "skos:altLabel": [
+    "MMIX Assembly Language",
+    "MMIX symbolic language",
+    ".mms / .mmo files"
+   ],
+   "skos:scopeNote": "The symbolic language in which TAOCP writes MMIX programs: lines with LABEL, OP and EXPR fields, symbols equivalent to pure octabytes or register numbers, pseudo-operations (IS, LOC, GREG, BYTE, WYDE, TETRA, OCTA, PREFIX, LOCAL, BSPEC/ESPEC), local symbols nH/nB/nF, and octabyte expressions.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.3.2´"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.4.1´",
+    "v1f1:1.4.2´",
+    "v1f1:1.4.3´"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Introduced through Program M (maximum of X[1..n], Algorithm 1.2.10M, with a Times column giving the profile and a cost of n mu + (5n + 4A + 5) upsilon), Program H ('Hello, world' via TRAP Fputs) and Program P (500 primes).",
+     "kf:at": "v1f1:p28",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.28-34"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Pseudo-operations give information to the assembler rather than instructions: IS sets a symbol's equivalent, LOC the current location @, GREG allocates global registers downward from $254 (a nonzero value makes it a constant usable as a base address, so 'LDA t,BUF+4' assembles relative to it), BYTE/WYDE/TETRA/OCTA assemble data.",
+     "kf:at": "v1f1:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.30-35"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Local symbols: a digit d with H in the label field defines dH repeatedly; dB in an expression means the nearest preceding dH and dF the nearest following one, never the current line; ten such symbols d = 0..9. Attributed to M. E. Conway's 1958 UNIVAC I assembler.",
+     "kf:at": "v1f1:p35",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.35"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/#definition-3",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Expressions over unsigned octabytes: unary + - ~ $ (registerization); strong binary * / // (fractional division, floor(2^64 x/y) when x < y) % << >> &; weak binary + - | ^; equal-strength operators associate to the left. Future references (like 2F) cannot be combined with anything.",
+     "kf:at": "v1f1:p38",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.38"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Run-time environment: user space #0..#7fff... is split into text, data (#2000...), pool (#4000..., command-line arguments) and stack (#6000..., the register stack) segments of 2^61 bytes, kernel space above; the text segment is treated as read-only; text and data start zero and doubly assembled bytes are XORed. A program starts at Main with $0 = argc and $1 = argv.",
+     "kf:at": "v1f1:p36",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.31, 36"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "PREFIX makes structured private symbols: every symbol not beginning with ':' gets the current prefix (initially ':'), so PREFIX Foo: then PREFIX Bar: makes y mean :Foo:Bar:y; LOCAL $n warns if GREG allocations would make $n global; BSPEC...ESPEC pass linkage information to the object file.",
+     "kf:at": "v1f1:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.61-62"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Primitive input/output by 'SET $255,arg; TRAP 0,function,handle': ten functions (Fopen with modes TextRead, TextWrite, BinaryRead, BinaryWrite, BinaryReadWrite; Fclose; Fread; Fgets; Fgetws; Fwrite; Fputs; Fputws; Fseek; Ftell) on one-byte handles, with StdIn, StdOut, StdErr = 0, 1, 2 preopened; a negative result in $255 signals an error.",
+     "kf:at": "v1f1:p40",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.40-43"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.3.2´ p.28 (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -36005,7 +37123,7 @@
      "kf:text": "Let x1 < ... < xn be distinct keys with nonnegative frequencies w1,...,wn. A search compares with the root and continues into the ordered left or right subtree until equality. With the root at depth zero, C(T)=sum_i wi*(depth_T(xi)+1); minimizing C minimizes the total number of comparisons for the specified successful searches.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); the explicit depth expression is the equivalent cost model derived from the recurrence"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); the explicit depth expression is the equivalent cost model derived from the recurrence; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: A1 (cost = sum w_i(depth_i+1) equals the recurrence on every interval); Erickson p.117 (input, frequencies) and p.118 (OptCost recurrence) read; depth form is our derivation (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/#assumption-1",
@@ -36014,7 +37132,7 @@
      "kf:text": "The tree and frequencies are static, and each visited key costs one comparison. Weights need not sum to one. If W=sum_i wi > 0, average successful-search cost is C/W; with W=0 every tree has cost zero and an average conditioned on a successful search is undefined.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); normalization and the zero-weight boundary are direct derivations"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); normalization and the zero-weight boundary are direct derivations; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: C5 (W=0: every tree costs 0); Erickson pp.117-118 read; normalisation is our derivation (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/#limitation-1",
@@ -36023,7 +37141,7 @@
      "kf:text": "This slice does not include unsuccessful searches. Nonzero gap probabilities change the objective and empty-subtree boundary values; the successful-only recurrence cannot be used unchanged for that problem.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) (input contains only key frequencies); model-domain distinction"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) (input contains only key frequencies); model-domain distinction; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: Erickson pp.117-120 read: input is key frequencies only, no gap weights (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/#example-1",
@@ -36032,7 +37150,7 @@
      "kf:text": "For ordered key frequencies (4,3,4), the optimum has the middle key at the root and cost 3+2*4+2*4=19. A most-frequent-root rule must choose an endpoint; even its best continuation costs 21. Thus choosing a heaviest key as root is not an exact algorithm.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); direct enumeration of the five three-key trees"
+     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); direct enumeration of the five three-key trees; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: C1 (19, unique root 2; best endpoint-rooted 21; 5 trees) (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/#theorem-1",
@@ -36050,7 +37168,7 @@
      "kf:text": "Conditional on the chain theorem, maximum cost obeys M(i,j)=sum_{k=i}^j wk + max(M(i+1,j), M(i,j-1)), with M(i,i-1)=0: a chain’s root must be one of the interval’s endpoints. This gives an O(n^2) reference computation, not the O(n log n) method cited by Knuth.",
      "kf:at": "v3:p711",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); own derivation from the preceding observed theorem"
+     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); own derivation from the preceding observed theorem; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: A5 (n=0..6, w in {0,1,2}), B5 (200 random rational vectors n=7..8): brute-force maximum = endpoint recurrence; err3.textxt lines 573-582 re-read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/#limitation-2",
@@ -36059,7 +37177,7 @@
      "kf:text": "The free erratum identifies answer 29 and page 711 but does not identify its section, state the original weights, or supply Hamilton’s proof or the exercise 6.1-14 algorithm. No exact optimum-tree textbook page, Algorithm K identity, theorem letter or exercise correspondence is inferred.",
      "kf:at": "v3:p711",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/knuth/errata/err3.textxt p.711; inventory/units/v3/6.2.2.toml only establishes the index-sheet item list"
+     "kf:evidence": "sources/knuth/errata/err3.textxt p.711; inventory/units/v3/6.2.2.toml only establishes the index-sheet item list; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: err3.textxt lines 573-582 re-read (no section, weights, proof or algorithm); inventory/units/v3/6.2.2.toml read (index-sheet items only) (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     }
    ]
   },
@@ -36108,7 +37226,7 @@
      "kf:text": "Input: sorted distinct keys x1,...,xn and nonnegative successful-search weights wi. Output: the minimum weighted comparison count and an ordered binary tree attaining it. Costs use the root-at-depth-zero convention of weighted binary search tree optimization.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24)"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: Erickson pp.117-118 read; A1 (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#formula-1",
@@ -36117,7 +37235,7 @@
      "kf:text": "Let E(i,j) be optimum cost for keys i through j, with E(i,i-1)=0. Let W(i,j)=sum_{k=i}^j wk. For i<=j, E(i,j)=W(i,j)+min_{i<=r<=j}(E(i,r-1)+E(r+1,j)). Record a minimizing r as R(i,j). In particular E(i,i)=wi and R(i,i)=i.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) p.118"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) p.118; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: Erickson p.118 recurrence read (F[i,k] + min over i<=r<=k, 0 if i>k); A1; recording R(i,j) is not in Erickson (who computes cost only), as the item's wording allows (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#proof-1",
@@ -36126,7 +37244,7 @@
      "kf:text": "Fix a root r. Every search makes one comparison at r, contributing W(i,j); the remaining comparisons occur in its two disjoint key intervals. Replacing a nonoptimal subtree by an optimal one improves the whole tree. Conversely any root and two feasible subtrees form a feasible ordered tree, so minimizing over roots is exact.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) recurrence p.118; direct optimal-substructure argument"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) recurrence p.118; direct optimal-substructure argument; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: A1 (minimum over roots = minimum over all trees, every interval); own optimal-substructure argument (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#method-1",
@@ -36135,7 +37253,7 @@
      "kf:text": "Fill empty intervals first, then process increasing interval length. Equivalently process rows from bottom to top and columns left to right, or columns left to right and rows bottom to top. Precompute interval weights using W(i,j)=W(i,j-1)+wj, or obtain them from prefix-sum differences.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) pp.118-120; prefix-sum form is an equivalent representation"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) pp.118-120; prefix-sum form is an equivalent representation; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: Erickson p.119 (diagonal order) and p.120 (row bottom-up, column left-to-right orders) read; p.118 InitF W(i,k)=W(i,k-1)+f[k] read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#invariant-1",
@@ -36144,7 +37262,7 @@
      "kf:text": "Before E(i,j) is filled, every candidate subtree cost E(i,r-1) and E(r+1,j) has already been computed exactly. Stored roots point to strictly shorter intervals, including the two possibly empty intervals.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) dependency diagram and evaluation orders p.119"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) dependency diagram and evaluation orders p.119; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: Erickson p.119 dependency statement and diagram read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#construction-1",
@@ -36153,7 +37271,7 @@
      "kf:text": "Reconstruct recursively: an empty interval produces no node; otherwise create xr for r=R(i,j), attach the trees for [i,r-1] and [r+1,j], and return that node. Exactly n key nodes are created. Keeping the root table avoids repeating the optimization.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) minimizing-root recurrence; explicit reconstruction is a direct derivation"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) minimizing-root recurrence; explicit reconstruction is a direct derivation; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: C4 (500 random, n<=12: exactly n nodes, cost E(1,n)) (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#cost-1",
@@ -36162,7 +37280,7 @@
      "kf:text": "There are n(n+1)/2 nonempty states. The unrestricted root scans perform sum_{l=1}^n l*(n-l+1)=n(n+1)(n+2)/6 candidate evaluations. Stored costs and roots use O(n^2) cells. The bound counts unit-cost exact arithmetic; it is not a bit-complexity claim.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) O(n^3) time/O(n^2) space p.120; exact candidate sum is a direct derivation"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24) O(n^3) time/O(n^2) space p.120; exact candidate sum is a direct derivation; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: C3 (identity for n=0..199); Erickson p.120 O(n^2) space, O(n^3) time read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#method-2",
@@ -36171,7 +37289,7 @@
      "kf:text": "With consistently chosen monotone roots, initialize the singleton roots and, for length at least two, scan only r=R(i,j-1),...,R(i+1,j). Scan upward and replace the best root on equal cost to retain the largest minimizer. The bounds and cost accounting are in the linked monotone-root record.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness; largest-minimizer convention and successful-search specialization checked by research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation)"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness; largest-minimizer convention and successful-search specialization checked by research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: A3, B4 (restricted upward scan with replace-on-tie = cubic DP cost and largest root); cp-knuth-optimization.md Algorithm and code (`mn >=` keeps the largest k) read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/#limitation-1",
@@ -36180,7 +37298,7 @@
      "kf:text": "These sources support the mathematical algorithm, but no byte-pinned source consulted here identifies it with TAOCP Algorithm 6.2.2K or gives its printed pages. defined_in and occurs_in therefore remain empty; this is a provisional prerequisite record.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); sources/registry.tsv:3-appc.ps.gz gives only an unidentified Algorithm K locator"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); sources/registry.tsv:3-appc.ps.gz gives only an unidentified Algorithm K locator; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: 3-appc.ps.gz (fetched afresh, sha256 c61b47da... checked) gives 'Algorithm 6.2.2K, 439' with no title; Erickson names no TAOCP item (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     }
    ],
    "kf:relation": [
@@ -36191,7 +37309,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24)"
+     "kf:evidence": "sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed pp.117-120 (PDF pp.21-24); second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: solves -> optimum-binary-search-tree: Erickson 3.9 pp.117-120 read; A1 (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@type": "kf:Relation",
@@ -36200,7 +37318,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: uses -> optimum-bst-monotone-roots: cp Algorithm read; A3 (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     }
    ]
   },
@@ -36249,7 +37367,7 @@
      "kf:text": "For optimum binary search tree interval costs with nonnegative key weights, choose R(i,j) consistently as the largest minimizing root. Then R(i,j-1)<=R(i,j)<=R(i+1,j) for i<j. This is a secondary-source assertion, with independent finite checks; the consulted textbook item sheet does not establish its TAOCP theorem number.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Conditions defines the largest minimizer; On practice explicitly names the optimum-BST application; research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation)"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Conditions defines the largest minimizer; On practice explicitly names the optimum-BST application; research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: A2, B3; cp-knuth-optimization.md Conditions (opt = maximum minimizing k) and On practice (optimal BST named, inequality 'can still' be proved, no proof given) read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#cost-1",
@@ -36258,7 +37376,7 @@
      "kf:text": "For fixed length l>=2, put m=n-l+1. The number of candidates is sum_{i=1}^m (R(i+1,i+l-1)-R(i,i+l-2)+1) = R(m+1,n)-R(1,l-1)+m = O(n). Interior terms cancel because both root terms lie on the previous interval-length diagonal. Summing the n length layers gives O(n^2) arithmetic operations.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Complexity; the displayed per-diagonal indexing is a direct derivation"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Complexity; the displayed per-diagonal indexing is a direct derivation; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: A4 (per-length candidate count equals R(m+1,n)-R(1,l-1)+m exactly, every vector of A); cp Complexity read (its sum omits the +1 per state; the item's form includes it) (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#assumption-1",
@@ -36267,7 +37385,7 @@
      "kf:text": "The speedup needs the root inequalities, not merely an interval recurrence. In the general split recurrence D(i,j)=min_{i<=k<j}(D(i,k)+D(k+1,j)+C(i,j)), sufficient conditions are D(i,i)=0, C(b,c)<=C(a,d), and C(a,c)+C(b,d)<=C(a,d)+C(b,c) for a<=b<=c<=d.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Conditions and Proof of correctness (base-cost assumption stated in the proof)"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Conditions and Proof of correctness (base-cost assumption stated in the proof); second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: cp-knuth-optimization.md Conditions (monotonicity and QI of C) and Proof (dp(i,i)=0 assumed) read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#proof-1",
@@ -36276,7 +37394,7 @@
      "kf:text": "For that general split recurrence, induction on interval span passes the quadrangle inequality from C to D. Applying it to two candidate splits p<=q shows that if q is at least as good as p on [i,j-1], extending the right endpoint cannot make p strictly better. Choosing the largest minimizer yields the lower root bound; the symmetric argument yields the upper bound.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Proof of correctness; this paragraph concerns the general split recurrence"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness Proof of correctness; this paragraph concerns the general split recurrence; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: cp-knuth-optimization.md Proof of correctness read (Lemma from Yao by induction on d-a; p<=q extension argument; symmetric upper bound) (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#proof-2",
@@ -36285,7 +37403,7 @@
      "kf:text": "For the successful-search recurrence, E(a,c)+E(b,d)<=E(a,d)+E(b,c) when a<=b<=c+1<=d+1. At an empty overlap, pruning an optimum tree to the two key intervals cannot increase cost. Otherwise induct on the outer interval, choosing roots of the outer and inner intervals; the four relative-root cases reduce to shorter quadrangle inequalities and interval-weight monotonicity or cancellation.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v3-optimum-bst/monotonicity-proof.md, Quadrangle inequality; independent derivation, not Knuth’s printed proof"
+     "kf:evidence": "research/inventory/v3-optimum-bst/monotonicity-proof.md, Quadrangle inequality; independent derivation, not Knuth’s printed proof; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: B1 (all a<=b<=c+1<=d+1 incl. empty, 22384 weight vectors to n=14); A7 (restriction never raises a depth); own check of the four-case induction after my result (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#proof-3",
@@ -36294,7 +37412,7 @@
      "kf:text": "Let B_r(i,j)=E(i,r-1)+E(r+1,j). The quadrangle inequality makes B_p-B_q nondecreasing when the right endpoint is extended for p<q, yielding the lower root bound. Extending left gives the symmetric comparison; for p greater than the largest old optimum q, the old cost difference is strictly positive, excluding p and yielding the upper bound. Hence the largest-root convention handles zero-weight ties as well.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v3-optimum-bst/monotonicity-proof.md, Largest roots are monotone; independent derivation"
+     "kf:evidence": "research/inventory/v3-optimum-bst/monotonicity-proof.md, Largest roots are monotone; independent derivation; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: B2 (right extension nondecreasing, left extension nonincreasing for p<q); own derivation of both bounds written before reading the first reading's proof, same argument (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#limitation-1",
@@ -36303,7 +37421,7 @@
      "kf:text": "The general split recurrence retains both sides of a split, whereas a binary-search-tree recurrence removes its root key. Their indices and base cases are not interchangeable. The source names optimum BSTs as an application but does not supply the full specialization proof; the two preceding statements provide an independently derived specialization, without identifying it with the printed TAOCP proof.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness On practice; research/inventory/v3-optimum-bst/monotonicity-proof.md"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness On practice; research/inventory/v3-optimum-bst/monotonicity-proof.md; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: cp On practice read (names optimal BST, no specialisation proof); split recurrence min over i<=k<j vs BST min over i<=r<=j with root removed, read in cp and Erickson (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#example-1",
@@ -36312,7 +37430,7 @@
      "kf:text": "When all weights vanish, every root minimizes the cost. Unrelated tie choices can break monotonicity: on three keys, choosing R(1,2)=2 and R(1,3)=1 violates the lower bound. A fixed largest-root rule gives R(i,j)=j and avoids this ambiguity.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); direct zero-cost counterexample to arbitrary tie selection"
+     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); direct zero-cost counterexample to arbitrary tie selection; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: C2 (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/#limitation-2",
@@ -36321,7 +37439,7 @@
      "kf:text": "The executable oracle checked all 1,093 weight vectors with n=0..6 and wi in {0,1,2}: 107,725 complete-tree scores and 19,956 interval roots. Cubic and restricted dynamic programs agreed everywhere. This finite check does not prove the theorem for arbitrary real weights or arbitrary n.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation)"
+     "kf:evidence": "research/inventory/v3-optimum-bst/check.py and check-results.json (independent finite computation); second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: A1-A6: 1093 vectors, 107725 complete-tree scores, 19956 interval roots reproduced exactly (INFO lines); my A1 also scores every sub-interval (241257) (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     }
    ],
    "kf:relation": [
@@ -36332,7 +37450,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: analyses -> optimum-bst-dynamic-programming: cp Complexity read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     },
     {
      "@type": "kf:Relation",
@@ -36341,7 +37459,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness"
+     "kf:evidence": "sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexity / On practice / Proof of correctness; second reading 2026-12-08 (reproduce-and-verify--optimum-bst-second-reader, independent brute-force and DP code sharing nothing with the first reading; sources fetched afresh, sha256 checked): agrees: applied-to -> optimum-binary-search-tree: cp On practice read (research/verify/optimum-bst-second-reader/tools/check.py, data/check-output.txt, data/verdicts.tsv)"
     }
    ]
   },
@@ -45758,6 +46876,129 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1a p.18 (successor is y + 1 inside a scattered accumulator) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "subroutine",
+   "skos:prefLabel": "Subroutine (and subroutine linkage)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "subroutine linkage",
+    "calling sequence",
+    "GO linkage",
+    "PUSHJ/POP linkage",
+    "procedure"
+   ],
+   "skos:scopeNote": "Code placed once and entered from several places, with linkage that returns control to the caller; on MMIX either GO-type linkage through a register holding the return address, with a memory stack for recursion, or PUSHJ/POP linkage on the register stack.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.1-prime/"
+   ],
+   "kf:definedInRecord": [
+    "v1f1:1.4.1´"
+   ],
+   "kf:occursInRecord": [
+    "v1f1:1.3.2´",
+    "v1f1:1.4.2´",
+    "v1f1:1.4.3´"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N15",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68N01",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "MSC2020 'General topics in the theory of software'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Transfer of control between a subroutine and a main program is subroutine linkage; parameters govern a subroutine's action, arguments are their values at a call, and the caller's code that starts it is the calling sequence. Subroutines save space, not time, and give a logical segmentation of a program.",
+     "kf:at": "v1f1:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.52, 54"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Replacing m copies of k tetrabytes by one subroutine with a one-instruction call at each site and a one-instruction return takes m + k + 1 tetrabytes, saving (m-1)(k-1) - 2: nothing if k = 1 or m = 1, and for k = 2 only when m > 3.",
+     "kf:at": "v1f1:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.53 eq. (3)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Under Table 1 the linkage costs 4 upsilon per call with PUSHJ (1) and POP (3), and 6 upsilon with two GOs (3 each).",
+     "kf:at": "v1f1:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz p.54; Table 1 costs on p.20"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "GO linkage: 'GO $0,Sub' puts the return address in $0 and 'GO kk,$0,0' returns; arguments can follow in the instruction stream (return with offset) or, faster, in registers; multiple entrances and exits are handled by offsets. Recursive (non-leaf) GO subroutines need a memory stack with frame pointer fp and stack pointer sp, local k living at fp + 8k + 8.",
+     "kf:at": "v1f1:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.53-58 (displays (2), (4)-(6), (15))"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "An iterative way to write a large program: step 0 a vague plan; step 1 a top-down sketch that names subroutines when tasks recur (after Dijkstra 1972 and Wirth 1971); step 2 bottom-up coding of the lowest subroutines first with documentation of each calling sequence; step 3 re-examination of every call site; step 4 debugging.",
+     "kf:at": "v1f1:p63",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.63-64"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Strategy: in a few special-purpose subroutines use GREG generously for constants; in large libraries avoid allocating globals per subroutine and rely on local registers; PREFIX keeps a subroutine's symbols private.",
+     "kf:at": "v1f1:p62",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1.ps.gz pp.61-62"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.2´ p.66: subroutines are special cases of coroutines (sources/registry.tsv:fasc1.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "v1f1:1.4.1´ pp.58-61 (sources/registry.tsv:fasc1.ps.gz)"
     }
    ]
   },

@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 113 investigations: their recorded findings (525), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 116 investigations: their recorded findings (540), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 113
-- **Recorded findings**: 525
-- **Tool files**: 298
-- **Cited by concept records**: 41
+- **Investigations**: 116
+- **Recorded findings**: 540
+- **Tool files**: 308
+- **Cited by concept records**: 43
 
 ## classification-crosswalk
 
@@ -47,6 +47,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err3: every entry of Knuth's Volume 3 errata](https://spin-arb.github.io/knuth-fascicles/research/errata/err3/) | 4 observation | 2 | – |
 | [err4a: every entry of Knuth's Volume 4A errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/) | – | 2 | – |
 | [err4a-draft-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/err4a-draft-upgrade/) | 3 observation | 3 | – |
+| [err4b-draft-lines](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-draft-lines/) | 4 observation, 1 obstruction, 1 idea | 3 | – |
 | [err4b-locator-repair](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-locator-repair/) | – | – | – |
 | [err4b-resolution: every entry of Knuth's Volume 4B errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-resolution/) | 5 observation, 1 obstruction | 2 | – |
 | [err4f0: every entry of Knuth's Volume 4 Fascicle 0 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0/) | 2 observation, 1 operation, 1 counterexample | 2 | – |
@@ -102,6 +103,7 @@ The canonical records cite the investigations that established them. Each invest
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |
 | [prefascicles-8b-9c-12a-14a](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-8b-9c-12a-14a/) | 4 observation, 2 operation, 2 counterexample, 1 conjecture | 3 | – |
 | [swar-byte-comparison](https://spin-arb.github.io/knuth-fascicles/research/inventory/swar-byte-comparison/) | 1 counterexample, 1 theorem, 1 errata-candidate, 1 observation, 1 derivation, 1 next | 1 | 2 |
+| [v1f1-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/v1f1-concepts/) | 5 observation, 2 lead | 6 | 6 |
 | [v1f1-mmix-draft](https://spin-arb.github.io/knuth-fascicles/research/inventory/v1f1-mmix-draft/) | 7 observation, 2 operation, 2 counterexample, 2 conjecture, 1 obstruction | 4 | – |
 | [Volume 2 quotient estimates](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-division-estimates/) | 1 observation, 1 counterexample, 1 operation | – | 4 |
 | [Investigation log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-gcd-condensation/) | 2 observation, 1 operation, 1 obstruction | 2 | 2 |
@@ -146,6 +148,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
 | [ibwt-pointer-jumping-census](https://spin-arb.github.io/knuth-fascicles/research/verify/ibwt-pointer-jumping-census/) | 4 observation, 2 operation, 1 unknown | 2 | – |
 | [oeis-named-sequences-second-reader: second reading of the OEIS facets of #87](https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/) | 3 observation | 3 | – |
+| [optimum-bst-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/optimum-bst-second-reader/) | 2 observation | 1 | 3 |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | 3 observation | 5 | 15 |
 | [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
 | [v2-lagged-generators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/) | 2 observation | 4 | 3 |

@@ -33,6 +33,21 @@ Section numbers carry a prime (1.3´, 1.4´) because they replace the MIX-based 
 | [§1.4.3´](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/) | [Interpretive Routines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/) | 73-93 | – | – | 22 | (observed) |
 | [§1.4´](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4-prime/) | [Some Fundamental Programming Techniques](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4-prime/) | 52 | – | – | 0 | (observed) |
 
+## Concepts recorded here
+
+- [Algorithm 1.3.2´E (Date of Easter)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2e/)
+- [Algorithm 1.3.2´P (Print table of 500 primes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-1-3-2p/)
+- [Coroutine](https://spin-arb.github.io/knuth-fascicles/concepts/coroutine/)
+- [Interpretive routine (interpreter)](https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/)
+- [MMIX (Knuth's 64-bit RISC computer)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/)
+- [MMIX trips and traps (interrupts)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/)
+- [MMIX register stack (PUSHJ/POP linkage, local register ring)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-register-stack/)
+- [The MMIX simulator written in MMIX (Section 1.4.3´)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/)
+- [MMIX running-time model (mems and oops)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-timing-model/)
+- [MMIXAL (the MMIX assembly language)](https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/)
+- [MMIX MOR and MXOR (8x8 Boolean matrix multiplication)](https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/)
+- [Subroutine (and subroutine linkage)](https://spin-arb.github.io/knuth-fascicles/concepts/subroutine/)
+
 ## Errata
 
 | Source | Title | Entries (heads counted) |
@@ -51,8 +66,8 @@ No structured errata rows yet: Knuth's corrections to this work are not yet loca
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses pending); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested
+- **Inventoried**: 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses filled from 11 concept records with located content, relations and MSC2020 facets: fascicle-inventory--v1f1-concepts); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested
 - **Errata resolved**: 100% of err1f1.textxt (110 of 110 entries; the 4 page-0.666 worked examples excluded): each located in a v1f1 unit and item or page (99 observed, 11 provisional); incorporation unknown
-- **State**: provisional record set (fascicle-inventory--v1f1-mmix-draft)
+- **State**: provisional record set (fascicle-inventory--v1f1-mmix-draft; concepts: fascicle-inventory--v1f1-concepts)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

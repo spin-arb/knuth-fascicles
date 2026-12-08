@@ -22,7 +22,7 @@ Same section number in other works: v4a [§front-matter Front matter (title, cop
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err4b.textxt:7`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-7) 4b.xiv running head (23.04.09) | improvement | 2023-04-09 | v4b:pxiv | typo | Layout: page xiv should carry no running head, with its folio centred at the bottom. | (provisional) |
-| [`err4b.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-8) 4b.xiv in the quote by Digges (24.04.27) | bug | 2024-04-27 | v4b:pxiv | typo | Restores two period spellings in the quotation from Digges ('aduise' and the punctuation after 'thorow'). | (provisional) |
+| [`err4b.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-8) 4b.xiv in the quote by Digges (24.04.27) | bug | 2024-04-27 | v4b:pxiv | typo | Restores two period spellings in the quotation from Digges ('aduise' and the punctuation after 'thorow'). | (observed) |
 | [`err4b.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-9) 4b.xv replacement for lines 11--13 (22.11.26) | amendment | 2022-11-26 | v4b:pxv:l11 | cross-ref | Replaces three lines of the table of contents with a Chapter 7 / 7.2 / 7.2.1 hierarchy that points back to the pages where they begin in Volume 4A (4A.1 and 4A.281). | (observed) |
 
 ← [§appendix-e Appendix E: Answers to Puzzles in the Answers](@works/v4b/appendix-e/) · [v4b contents](@works/v4b/#contents) · [§index Index and Glossary](@works/v4b/index/) →

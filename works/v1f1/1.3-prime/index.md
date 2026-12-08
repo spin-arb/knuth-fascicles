@@ -15,4 +15,8 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, Fascicle 1
 
 Section heading with a short introduction on p.2; Section 1.3.1´ begins on the same page. Pages are those of the 2004 draft; err1f1 locators (2005 printing and later) agree with the draft's pagination wherever they could be tested (research/inventory/v1f1-mmix-draft/data/errata-pagecheck.tsv).
 
+## Concepts
+
+- **Defines**: [MMIX (Knuth's 64-bit RISC computer)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-computer/)
+
 ← [§1.3.3´ Applications to Permutations](@works/v1f1/1.3.3-prime/) · [v1f1 contents](@works/v1f1/#contents) · [§1.4.1´ Subroutines](@works/v1f1/1.4.1-prime/) →
