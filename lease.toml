@@ -11,4 +11,4 @@ question = "Do the 20 sampled printed Fascicle 7 locators of fascicle-inventory-
 draws_on = ["research/inventory/printed-pf7a-concept-locators@e668a14d8a304a590877a8f5ff6f1533685dff79", "inventory/units/v4f7/7.2.2.3.toml@e668a14d8a304a590877a8f5ff6f1533685dff79"]
 checkpoint = "claude/project-thread-07j0aw"
 base = "e668a14d8a304a590877a8f5ff6f1533685dff79"
-released = false
+released = true
