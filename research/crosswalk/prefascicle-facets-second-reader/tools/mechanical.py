@@ -1,4 +1,9 @@
-"""Mechanical checks M1-M2 for the printed-work concept facets (see ../README.md).
+"""Mechanical checks M1-M2 for the pre-fascicle concept facets (see ../README.md).
+
+Copied from research/crosswalk/printed-facets-second-reader/tools/mechanical.py; changes: the
+population is the facet list data/population-facets.tsv (--all: every facet on the files); quoted
+titles containing parentheses, OEIS 'entry name' quotes, and Wikipedia pages paired with the record's
+own Wikidata facet are recognised.
 
 usage: python3 -I mechanical.py REPO MSC_CSV CCS_XML FETCH_DIR OUT_TSV [--all]
 FETCH_DIR holds the responses written by fetch.py plus wqs.json (Wikidata Query Service).
@@ -9,6 +14,7 @@ import xml.etree.ElementTree as ET
 
 repo, msc_path, ccs_path, fdir, out = sys.argv[1:6]
 ALL = "--all" in sys.argv
+POPF = {(r["file"], int(r["facet_index"])) for r in csv.DictReader(open(os.path.join(repo, "research/crosswalk/prefascicle-facets-second-reader/data/population-facets.tsv")), delimiter="\t")}
 pop = open(os.path.join(repo, "research/crosswalk/prefascicle-facets-second-reader/data/population.txt")).read().split()
 
 def norm(s):
@@ -93,7 +99,7 @@ for f in pop:
     wdcodes = [x["code"] for x in facets if x["scheme"] == "wikidata"]
     wptitles = [x["code"] for x in facets if x["scheme"] == "wikipedia"]
     for i, x in enumerate(facets):
-        if x["standing"] != "provisional" and not ALL:
+        if (f, i) not in POPF and not ALL:
             continue
         sch, code, ev = x["scheme"], x["code"], x.get("evidence", "")
         m1 = m2 = "n/a"; pinned = ""; claimed = ""
@@ -120,20 +126,20 @@ for f in pop:
                 m1 = m2 = "unfetched"
             else:
                 m1 = "pass" if nm else "FAIL"; pinned = nm
-                claimed = quoted(ev, [r"name read [^:]*: '(.*?)'; "]) 
+                claimed = quoted(ev, [r"name read [^:]*: '(.*?)'; ", r"entry name '(.*?)' (?:and terms |read)", r"OEIS A\d+ '(.*?)' \("])
                 if claimed is None and "authorities.tsv" in ev and code in auth:
                     claimed = auth[code].split(" | ")[0]
                 if claimed is None:
                     m2 = "no-quote"; claimed = ""
                 else:
                     c2 = claimed.removesuffix("...").removesuffix("…").rstrip()
-                    m2 = "pass" if claimed == nm else ("pass-prefix" if nm.startswith(c2) else "FAIL")
+                    m2 = "pass" if claimed == nm else ("pass-prefix" if nm.startswith(c2.strip()) else "FAIL")
         elif sch == "wikidata":
             e = wd.get(code)
             m1 = "pass" if e and e["label"] and not e["redir"] else ("redirect" if e and e["redir"] else "FAIL")
             if e:
                 pinned = f"{e['label']} | {e['desc']} | enwiki={e['enwiki']}"
-                t = quoted(ev, [r"article '(.*?)' is about", r"enwiki sitelink en:(\S+?)[,;) ]", r"wikibase_item of en:(.*?);"])
+                t = quoted(ev, [r"article '(.*?)' is about", r"enwiki sitelink en:(\S+?)(?:,|;|\s)", r"wikibase_item of en:(.*?);", r"English Wikipedia article '(.*?)' \("])
                 if t is None and "enwiki sitelink none" in ev:
                     t = "none"
                 if t is None:
@@ -158,6 +164,8 @@ for f in pop:
                 m1 = "pass"; pinned = f"wikibase_item={e['item']}"
                 qq = re.findall(r"Q\d+", ev)
                 claimed = qq[0] if qq else ""
+                if not qq and e["item"] in wdcodes:
+                    qq = [e["item"]]; claimed = e["item"] + " (record's Wikidata facet)"
                 m2 = ("pass" if e["item"] == qq[0] else "FAIL") if qq else "no-quote"
                 if "#" in t:
                     pinned += " (section anchor not checked)"

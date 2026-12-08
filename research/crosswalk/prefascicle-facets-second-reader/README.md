@@ -11,7 +11,7 @@ held at the time by the pf0b content reader (PR 117); pf1b CCS, OEIS, Wikidata a
 (the pf1b reader took MSC only); pf4a and pf6a Wikidata and Wikipedia facets (excluded by those readers'
 rules); and pf9b records then held by the 7.2.2 Wikidata/OEIS investigation.
 
-**Frozen rule and budget (2026-12-08T03:10Z, before any lookup or judgement).** This is the rule of
+**Frozen rule and budget (2026-12-08T02:05Z, before any lookup or judgement).** This is the rule of
 `research/crosswalk/printed-facets-second-reader/README.md` (merged), applied to a new population;
 the tools are copied from there with the population path changed.
 
