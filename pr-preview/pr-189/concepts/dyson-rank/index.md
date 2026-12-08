@@ -1,0 +1,53 @@
+# Dyson's rank of a partition
+
+> The largest part minus the number of parts; Dyson conjectured that it splits the partitions of 5n+4 (and 7n+5) into five (seven) equal classes, explaining Ramanujan's congruences combinatorially, as Atkin and Swinnerton-Dyer proved.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/concepts/dyson-rank/
+
+Concept `dyson-rank`, type mathematical-object.
+
+# Dyson's rank of a partition
+
+The largest part minus the number of parts; Dyson conjectured that it splits the partitions of 5n+4 (and 7n+5) into five (seven) equal classes, explaining Ramanujan's congruences combinatorially, as Atkin and Swinnerton-Dyer proved.
+
+- **Record**: `dyson-rank` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/dyson-rank.toml))
+- **Type**: mathematical-object
+- **Aliases**: rank of a partition
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/works/pf3b/7.2.1.4/exercises/), p. 55 (draft pagination); observed): Answer 24: Atkin and Swinnerton-Dyer (1953) showed that the partitions of 5n+4 (7n+5) fall into equal classes by (largest part - number of parts) mod 5 (mod 7), as conjectured by F. Dyson; a slightly more complicated statistic gives p(n) mod 11 = 0 when n mod 11 = 6 (Garvan 1988).
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/sources/#src-fasc3b-ps-gz) p.55
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Ramanujan's congruences for p(n)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/concepts/ramanujan-congruences/) | (observed) | pf3b:7.2.1.4 p.55 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/sources/#src-fasc3b-ps-gz)): it explains them |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 24](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/works/pf3b/7.2.1.4/exercises/#ex-24-about) | concerns | prove | (provisional) |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/classifications/msc2020/) | [`11P83`](https://zbmath.org/classification/?q=cc%3A11P83) Partitions; congruences and congruential restrictions | broader external class | (observed) | code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: partition congruences; second reading 2026-12-08, [`research/crosswalk/mcr-msc-second-reader:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mcr-msc-second-reader:) code and label 'Partitions; congruences and congruential restrictions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/sources/#src-fasc3b-ps-gz) p.55 (sha256 27406c17…, fetched afresh, digest checked): answer 24: Dyson's statistic (largest part minus number of parts) splits the partitions of 5n+4 and 7n+5 into equal classes; match judged agree (match strength remains a classification judgement) |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) Combinatorial aspects of partitions of integers | related | (observed) | code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: a statistic on partitions; second reading 2026-12-08, [`research/crosswalk/mcr-msc-second-reader:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mcr-msc-second-reader:) code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-189/sources/#src-fasc3b-ps-gz) p.55 (sha256 27406c17…, fetched afresh, digest checked): a combinatorial statistic on partitions; match judged agree (match strength remains a classification judgement) |
