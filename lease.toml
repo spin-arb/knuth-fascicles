@@ -1,11 +1,10 @@
 id = "unit-concept-backfill"
 holder = "claude-code"
 instance = "af8b6492615b9306"
-session = "d765ba464f9a"
-claimed_at = "2026-12-08T06:44:46+00:00"
-expires = "2026-12-08T07:44:46+00:00"
+session = "2add1037e3c5"
+claimed_at = "2026-12-08T06:51:25+00:00"
+expires = "2026-12-08T10:51:25+00:00"
 owned_paths = []
-mechanisms = []
-base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
-released = true
-purpose = "consolidation"
+mechanisms = ["backfill:unit-defines-uses"]
+base = "c3f5662492a0e67a76e0986a2a5eca6d8fd839fa"
+released = false
