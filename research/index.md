@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 125 investigations: their recorded findings (576), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 126 investigations: their recorded findings (580), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 125
-- **Recorded findings**: 576
-- **Tool files**: 336
+- **Investigations**: 126
+- **Recorded findings**: 580
+- **Tool files**: 341
 - **Cited by concept records**: 47
 
 ## classification-crosswalk
@@ -159,6 +159,7 @@ The canonical records cite the investigations that established them. Each invest
 | [optimum-bst-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/optimum-bst-second-reader/) | 2 observation | 1 | 3 |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | 3 observation | 5 | 15 |
 | [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
+| [v2-arithmetic-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-arithmetic-second-reader/) | 4 observation | 5 | – |
 | [v2-lagged-generators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/) | 2 observation | 4 | 3 |
 | [v2-stable-statistics-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-stable-statistics-second-reader/) | 3 observation | 1 | 2 |
 | [v4a-printed-units-second-reader: second reading of the Volume 4A printed unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4a-printed-units-second-reader/) | 3 observation, 1 correction | 3 | – |

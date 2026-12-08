@@ -15960,7 +15960,7 @@
      "kf:text": "For w=32 or 64 and signed w-bit inputs p,q, return gcd(|p|,|q|) as a nonnegative signed w-bit integer, including zero for (0,0); raise overflow if the mathematical answer is 2^(w-1).",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64, 111-141; implementation statement, not a located reading of Knuth"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64, 111-141; implementation statement, not a located reading of Knuth; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): overflow occurs for exactly the three listed pairs, (0,0) alone returns 0"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#method-1",
@@ -15969,7 +15969,7 @@
      "kf:text": "For positive magnitudes x,y, extract s=min(v2(x),v2(y)) and remove all powers of two from each operand; v2(z) is the exponent of 2 dividing nonzero z. While the resulting odd operands differ, replace the larger by the odd part of their positive difference. At equality return 2^s times either operand. Handle zero inputs before computing v2.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 66-110; implementation statement, not a located reading of Knuth"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 66-110; implementation statement, not a located reading of Knuth; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): replacement of the larger magnitude by the odd part of the difference matches the Java trace step by step"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#invariant-1",
@@ -15978,7 +15978,7 @@
      "kf:text": "In the odd-operand loop, a,b are strictly negative odd integers and 2^s*gcd(-a,-b)=gcd(|p|,|q|). The exponent s is constant. The mathematical answer may be held as its negative even when its positive form is unrepresentable.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 66-109; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 66-109; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): a,b negative odd and 2^s*gcd(-a,-b)=gcd(|p|,|q|) at every iteration"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#construction-1",
@@ -15987,7 +15987,7 @@
      "kf:text": "Use a=-|p| and b=-|q|. For nonzero a,b, compute s=min(ctz(a),ctz(b)) and arithmetic-shift each by its own trailing-zero count. In two’s-complement representation ctz(-z)=v2(z) for z>0, including z=2^(w-1).",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 68-84; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 68-84; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): ctz(-z)=v2(z) for every 0<z<=2^(w-1)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#method-2",
@@ -15996,7 +15996,7 @@
      "kf:text": "For unequal negative odd a,b, let d=a-b. Simultaneously replace (a,b) by (-|d|,max(a,b)), then divide a by its largest power-of-two factor using arithmetic right shift. This is the negative-magnitude representation of odd subtraction; it uses no general division or remainder.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-101, 170-191; implementation statement, not a located reading of Knuth"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-101, 170-191; implementation statement, not a located reading of Knuth; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry) (lines 93-95, 177-178); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#proof-1",
@@ -16005,7 +16005,7 @@
      "kf:text": "The gcd identities preserve the invariant. Equality implies gcd(-a,-b)=-a; restoring 2^s therefore gives the original gcd. A zero difference is handled before any trailing-zero shift, so zero never enters the odd-operand loop.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-109, 170-199; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-109, 170-199; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): no zero reaches a trailing-zero shift; restoring 2^s gives the gcd"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#proof-2",
@@ -16014,7 +16014,7 @@
      "kf:text": "For positive unequal odd magnitudes x>y, the replaced operand z=(x-y)/2^v2(x-y) satisfies 0<z<x/2. Thus the product of the two positive operands decreases by more than a factor of two per iteration and cannot decrease indefinitely.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-101; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-101; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): 0<z<x/2 and the operand product more than halves at every iteration"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#cost-1",
@@ -16023,7 +16023,7 @@
      "kf:text": "For nonzero inputs with magnitudes of at most n bits (n>=1), there are fewer than 2n odd-subtraction iterations: the initial positive product is below 2^(2n), and each iteration more than halves it. With linear-time n-bit subtraction, comparison and shifts, this gives O(n^2) bit operations and O(n) bits of state; fixed-word instruction costs are a different model.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): iterations < 2n for n-bit magnitudes (observed maximum w-2 for w-bit inputs, so the bound holds with room)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#limitation-1",
@@ -16032,7 +16032,7 @@
      "kf:text": "Taking the positive absolute value first can overflow on -2^(w-1). Keeping all magnitudes negative avoids that problem. Two negative odd loop operands lie between -2^(w-1)+1 and -1, so their difference and its negation fit signed w-bit arithmetic.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 68-71, 86-98; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 68-71, 86-98; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): delta and -delta stay in signed w-bit range in every iteration"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#limitation-2",
@@ -16041,7 +16041,7 @@
      "kf:text": "Let L=2^(w-1). A nonnegative result is unrepresentable exactly for input pairs (-L,0),(0,-L),(-L,-L). The test concerns the final gcd, not merely the presence of an input equal to -L; gcd(-L,2^(w-2))=2^(w-2) is representable.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 45-54, 105-109, 120-139, 187-191; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 45-54, 105-109, 120-139, 187-191; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry) (javadoc lines 45-51, 120-125; checks 104-107, 187-190); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt); gcd(-2^(w-1),2^(w-2))=2^(w-2) for w=32,64 (data/gcd-examples.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#example-1",
@@ -16050,7 +16050,7 @@
      "kf:text": "For magnitudes 1764 and 868, s=2 gives odd pair (441,217). Successive unordered pairs may be (7,217),(105,7),(49,7),(21,7),(7,7), yielding 4*7=28.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; arithmetic example independently calculated; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; arithmetic example independently calculated; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): recomputed trace (441,217),(7,217),(105,7),(49,7),(21,7),(7,7) and 4*7=28 (data/gcd-examples.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-gcd-algorithm/#limitation-3",
@@ -16059,7 +16059,7 @@
      "kf:text": "The integer and long overloads use different equality tests: int tests a!=b at the loop head; long tests a-b==0 inside the loop. The source attributes this to benchmark behavior. It supplies no machine-independent speed ranking or constant-time security guarantee.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 92, 166-181; implementation statement, not a located reading of Knuth"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 92, 166-181; implementation statement, not a located reading of Knuth; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry) (line 92; lines 166-175 including the benchmark comment at 170-173); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt): both loop shapes return identical results"
     }
    ],
    "kf:relation": [
@@ -16070,7 +16070,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c lines 39-64 and 78-104"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c lines 39-64 and 78-104; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry) (identifies the algorithm with Knuth 4.5.2 Algorithm B at lines 39-42, 113-116); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt)"
     }
    ]
   },
@@ -28849,7 +28849,7 @@
      "kf:text": "For integers p,q not both zero, gcd(p,q) is the largest positive integer dividing both; signs do not matter. The programming extension is gcd(0,0)=0.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64; implementation statement, not a located reading of Knuth"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 39-64; implementation statement, not a located reading of Knuth; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry) (lines 39-40, 55-56)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#formula-1",
@@ -28858,7 +28858,7 @@
      "kf:text": "gcd(p,0)=gcd(0,p)=gcd(p,p)=|p|. Coprime means gcd(p,q)=1.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 51-59; implementation statement, not a located reading of Knuth"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 51-59; implementation statement, not a located reading of Knuth; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry) (lines 52-54, 59); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#theorem-1",
@@ -28867,7 +28867,7 @@
      "kf:text": "For positive x,y and nonnegative i,j with x,y odd, gcd(2^i*x,2^j*y)=2^min(i,j)*gcd(x,y). More generally, removing a factor 2 from one operand preserves gcd when the other operand is odd.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt) (invariant 2^s*gcd of odd parts)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#proof-1",
@@ -28876,7 +28876,7 @@
      "kf:text": "Every common divisor of odd x,y is odd. After extracting 2^min(i,j), any remaining power of 2 in just one operand cannot divide the odd operand; the common odd divisors remain unchanged.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 78-104; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#theorem-2",
@@ -28885,7 +28885,7 @@
      "kf:text": "For integers x,y, gcd(x,y)=gcd(x-y,y)=gcd(x,y-x). For unequal positive odd x,y, gcd(x,y)=gcd(|x-y|/2^k,min(x,y)), where k is the exponent of 2 dividing |x-y|.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt) (each odd-subtraction step preserves the gcd)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#proof-2",
@@ -28894,7 +28894,7 @@
      "kf:text": "A divisor divides x and y exactly when it divides x-y and y. Their odd common divisors also divide the odd part of x-y; exchanging operands preserves the set of divisors.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 85-100; independent derivation from the cited implementation, checked in research/inventory/v2-gcd-condensation/tools/check_math.py; not asserted as Knuth text; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/greatest-common-divisor/#formula-2",
@@ -28903,7 +28903,7 @@
      "kf:text": "For nonzero integers p,q, lcm(p,q)=|(p/gcd(p,q))*q|; if either input is zero the implementation returns zero. Divide before multiplying to reduce intermediate overflow, but the final nonnegative result may still be unrepresentable.",
      "kf:at": "unknown",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 194-259; implementation statement, not a located reading of Knuth"
+     "kf:evidence": "sources/registry.tsv:apache-arithmetic-utils-509c72c ArithmeticUtils.java lines 194-259; implementation statement, not a located reading of Knuth; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): Apache file re-read at the cited lines (bytes and SHA-256 match the registry) (lines 197, 216-219, 249-252); own exhaustive model of the Java for all signed w-bit pairs, w=4..14 (data/gcdw-output.txt) for nonzero pairs; lcm(2^16+1,2^16-1) and lcm(2^32+1,2^32-1) exceed the int and long ranges with gcd 1 (data/gcd-examples.txt)"
     }
    ]
   },
@@ -31343,7 +31343,7 @@
      "kf:text": "The estimate never undershoots: q<=h. This requires only a>0, not normalization.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): q<=h in every case, normalized or not; errata 2.271 replacement proof of Theorem A assumes only v_(n-1)>0, but the statement of Theorem A is not in the freely available text"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#proof-1",
@@ -31352,7 +31352,7 @@
      "kf:text": "Put B=b^(n-1). Since a*B<=v, dividing u by a*B cannot produce a smaller integer quotient than dividing u by v. The nested floor identity floor(floor(u/B)/a)=floor(u/(a*B)) identifies this quotient with h.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): h=floor(u/(a*b^(n-1))) in every case"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#cost-1",
@@ -31361,7 +31361,7 @@
      "kf:text": "Under normalization h-q<=3, so the directly derived subtract-and-correct loop requires at most three decrements; when b is even the bound is two. These are correction counts, not a whole-division running-time claim.",
      "kf:at": "v2:p272",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): at most three corrections, two for even b"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#method-1",
@@ -31379,7 +31379,7 @@
      "kf:text": "The exceptional D3 replacement is exact: if h=b+2, h<=q+3 and q<=b-1 force q=b-1.",
      "kf:at": "v2:p272",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): h=b+2 occurs only with b odd and q=b-1"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/#limitation-1",
@@ -31388,7 +31388,7 @@
      "kf:text": "Without normalization the constant error bound fails. In radix 10, u=189 and v=19 give q=9 but h=floor(18/1)=18, an overestimate of nine.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): recomputed q=9, h=18 (data/qhat-examples.txt); own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): maximum unnormalized overestimate 15 in this range"
     }
    ],
    "kf:relation": [
@@ -31399,7 +31399,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): errata 2.271-2.272 cluster re-read in sources/knuth/errata/err2.textxt (2.272 step D3 uses q-hat; the algorithm's subject is not stated in the freely available text, so not raised)"
     },
     {
      "@type": "kf:Relation",
@@ -36964,7 +36964,7 @@
      "kf:text": "Let b>=2 and n>=2 be integers. Write v=sum(v_i*b^i,i=0..n-1), with 0<=v_i<b and v_{n-1}>0; write u=sum(u_i*b^i,i=0..n), with radix-b digits. Require 0<=u<b*v. The exact quotient digit q=floor(u/v) lies in 0..b-1, and the remainder r=u-q*v satisfies 0<=r<v.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): 0<=q<=b-1 and 0<=r<v in every case"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#assumption-1",
@@ -36982,7 +36982,7 @@
      "kf:text": "Given an upper estimate h>=q, cap it at b-1 and form R=u-h*v. While R<0, decrease h by one and increase R by v. On termination h=q and R=r. This is a directly derived correction scheme, not the complete published Algorithm D.",
      "kf:at": "v2:p272",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): the capped subtract-and-correct loop ends at q and r in every case"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#invariant-1",
@@ -36991,7 +36991,7 @@
      "kf:text": "The correction loop maintains u=h*v+R and h>=q. Its exit condition R>=0 forces h=q: a larger h would make R<0. The initial overestimate bound therefore bounds the number of corrections.",
      "kf:at": "v2:p272",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/#limitation-1",
@@ -37011,7 +37011,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/leading-digit-quotient-estimate/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): errata 2.271-2.272 cluster re-read in sources/knuth/errata/err2.textxt (2.272 step D3 uses q-hat; that Algorithm D is the multiple-precision division algorithm is not stated in the freely available text, so not raised)"
     },
     {
      "@type": "kf:Relation",
@@ -37020,7 +37020,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): errata 2.271-2.272 cluster re-read in sources/knuth/errata/err2.textxt; the errata give (3) but do not apply it to Algorithm D, so not raised"
     }
    ]
   },
@@ -50389,7 +50389,7 @@
      "kf:text": "If b is even then h<=q+2. More generally, equality h=q+3 can occur only when b is odd, q=b-1, and the leading divisor digit a=(b-1)/2. The source prints v_1 in the last condition; the leading-digit interpretation is a provisional repair.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): errata 2.271-2.272 cluster re-read in sources/knuth/errata/err2.textxt (statement and proof print v_1, the proof's (v_1+1)b^(n-1) and v_1 b^(n-1) fit only the leading digit); own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): no even-b case exceeds q+2; every h=q+3 case has b odd, q=b-1 and v_(n-1)=(b-1)/2, while 639752 of 947364 such cases have the literal v_1 different from (b-1)/2; also h=q+3 never occurs for n=2 (needs b^(n-1)>=b+1)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#proof-1",
@@ -50398,7 +50398,7 @@
      "kf:text": "Let B=b^(n-1). Since u<(q+1)*v and v<(a+1)*B, h<=u/(a*B)<q+1+(q+1)/a. With q+1<=b and a>=floor(b/2), the right side is <=q+4, hence the integer h is <=q+3. For even b, or for odd b with q<b-1 or a>floor(b/2), it is <=q+3, giving h<=q+2.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): h<q+1+(q+1)/a in every case"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#example-1",
@@ -50407,7 +50407,7 @@
      "kf:text": "The bound three is attained: b=3, n=3, u=45=(1200)_3 and v=16=(121)_3 yield q=2, remainder 13 and h=floor(5/1)=5=q+3. The leading digit is v_2=1 while v_1=2; thus the source condition literally naming v_1 is false for this example.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): recomputed q=2, r=13, h=5, v_2=1, v_1=2 (data/qhat-examples.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-4-3-1b/#limitation-1",
@@ -56759,7 +56759,7 @@
      "kf:text": "Let C=b^(n-2) and d=floor(v/C). Then d*C<=v<(d+1)*C and H=floor(u/(d*C)), giving q<=H<q+1+(q+1)/d. Since d>=b*floor(b/2)>=b and q+1<=b, H<q+2; therefore H<=q+1.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): H=floor(u/(d*C)) and d>=b in every normalized case"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#method-1",
@@ -56768,7 +56768,7 @@
      "kf:text": "Compute R=u-H*v. If R<0, replace (H,R) by (H-1,R+v); otherwise keep it. At most one correction yields the exact quotient and remainder under the stated hypotheses.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): one correction always suffices"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#example-1",
@@ -56777,7 +56777,7 @@
      "kf:text": "For the radix-3 example u=45 and v=16, H=floor(15/5)=3, while q=2. Thus the error-one bound is attained; one correction changes remainder -3 to 13.",
      "kf:at": "v2:p271",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py"
+     "kf:evidence": "research/inventory/v2-division-estimates/LOG.md, derivations; research/inventory/v2-division-estimates/check.py; second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): recomputed H=3, q=2, remainder -3 -> 13 (data/qhat-examples.txt)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/#limitation-1",
@@ -56806,7 +56806,7 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiple-precision-division/"
      },
      "kf:standing": "provisional",
-     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)"
+     "kf:evidence": "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14); second reading 2026-12-08 agrees (research/verify/v2-arithmetic-second-reader): errata 2.271-2.272 cluster re-read in sources/knuth/errata/err2.textxt; the errata give (3) but do not apply it to Algorithm D, so not raised"
     }
    ]
   },

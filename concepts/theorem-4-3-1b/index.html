@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=8f8b6a975302">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=567dba683b5b">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -1419,6 +1419,8 @@
       
         
           
+        
+      
         
       
         
@@ -28626,6 +28628,8 @@
       
         
       
+        
+      
     
     
     
@@ -31897,6 +31901,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../research/verify/v2-arithmetic-second-reader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  v2-arithmetic-second-reader
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../research/verify/v2-lagged-generators-second-reader/" class="md-nav__link">
         
   
@@ -32436,10 +32467,10 @@
 <p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
 
 <h3 id="content-results">Results<a class="headerlink" href="#content-results" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Assume <i class="kf-v">b</i>≥2, <i class="kf-v">n</i>≥2, 0≤<i class="kf-v">u</i>&lt;<i class="kf-v">b</i>*<i class="kf-v">v</i>, <i class="kf-v">q</i>=floor(<i class="kf-v">u</i>/<i class="kf-v">v</i>), a=<span class="arithmatex" data-src="v_{n-1}">\(v_{n-1}\)</span>≥floor(<i class="kf-v">b</i>/2), and <i class="kf-v">h</i>=floor(<i class="kf-v">u</i>/(a*<span class="arithmatex" data-src="b^(n-1)">\(b^{(n-1)}\)</span>)). Then <i class="kf-v">h</i>≤<i class="kf-v">q</i>+3.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-err2-textxt">err2.textxt</a>, 2.271 replacement cluster (26.05.14)</span></p></div><div class="kf-stmt kf-stmt--theorem" id="theorem-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-2" title="Link to this statement">theorem</a> If <i class="kf-v">b</i> is even then <i class="kf-v">h</i>≤<i class="kf-v">q</i>+2. More generally, equality <i class="kf-v">h</i>=<i class="kf-v">q</i>+3 can occur only when <i class="kf-v">b</i> is odd, <i class="kf-v">q</i>=<i class="kf-v">b</i>−1, and the leading divisor digit a=(<i class="kf-v">b</i>−1)/2. The source prints <span class="arithmatex" data-src="v_1">\(v_{1}\)</span> in the last condition; the leading-digit interpretation is a provisional repair.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-err2-textxt">err2.textxt</a>, 2.271 replacement cluster (26.05.14); <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md" rel="noopener"><code>research/inventory/v2-division-estimates/LOG.md</code></a>, derivations; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py" rel="noopener"><code>research/inventory/v2-division-estimates/check.py</code></a></span></p></div><div class="kf-stmt kf-stmt--proof" id="proof-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#proof-1" title="Link to this statement">proof</a> Let B=<span class="arithmatex" data-src="b^(n-1)">\(b^{(n-1)}\)</span>. Since <i class="kf-v">u</i>&lt;(<i class="kf-v">q</i>+1)*<i class="kf-v">v</i> and <i class="kf-v">v</i>&lt;(a+1)*B, <i class="kf-v">h</i>≤<i class="kf-v">u</i>/(a*B)&lt;<i class="kf-v">q</i>+1+(<i class="kf-v">q</i>+1)/a. With <i class="kf-v">q</i>+1≤<i class="kf-v">b</i> and a≥floor(<i class="kf-v">b</i>/2), the right side is ≤<i class="kf-v">q</i>+4, hence the integer <i class="kf-v">h</i> is ≤<i class="kf-v">q</i>+3. For even <i class="kf-v">b</i>, or for odd <i class="kf-v">b</i> with <i class="kf-v">q</i>&lt;<i class="kf-v">b</i>−1 or a&gt;floor(<i class="kf-v">b</i>/2), it is ≤<i class="kf-v">q</i>+3, giving <i class="kf-v">h</i>≤<i class="kf-v">q</i>+2.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-err2-textxt">err2.textxt</a>, 2.271 replacement cluster (26.05.14); <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md" rel="noopener"><code>research/inventory/v2-division-estimates/LOG.md</code></a>, derivations; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py" rel="noopener"><code>research/inventory/v2-division-estimates/check.py</code></a></span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Assume <i class="kf-v">b</i>≥2, <i class="kf-v">n</i>≥2, 0≤<i class="kf-v">u</i>&lt;<i class="kf-v">b</i>*<i class="kf-v">v</i>, <i class="kf-v">q</i>=floor(<i class="kf-v">u</i>/<i class="kf-v">v</i>), a=<span class="arithmatex" data-src="v_{n-1}">\(v_{n-1}\)</span>≥floor(<i class="kf-v">b</i>/2), and <i class="kf-v">h</i>=floor(<i class="kf-v">u</i>/(a*<span class="arithmatex" data-src="b^(n-1)">\(b^{(n-1)}\)</span>)). Then <i class="kf-v">h</i>≤<i class="kf-v">q</i>+3.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-err2-textxt">err2.textxt</a>, 2.271 replacement cluster (26.05.14)</span></p></div><div class="kf-stmt kf-stmt--theorem" id="theorem-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-2" title="Link to this statement">theorem</a> If <i class="kf-v">b</i> is even then <i class="kf-v">h</i>≤<i class="kf-v">q</i>+2. More generally, equality <i class="kf-v">h</i>=<i class="kf-v">q</i>+3 can occur only when <i class="kf-v">b</i> is odd, <i class="kf-v">q</i>=<i class="kf-v">b</i>−1, and the leading divisor digit a=(<i class="kf-v">b</i>−1)/2. The source prints <span class="arithmatex" data-src="v_1">\(v_{1}\)</span> in the last condition; the leading-digit interpretation is a provisional repair.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-err2-textxt">err2.textxt</a>, 2.271 replacement cluster (26.05.14); <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md" rel="noopener"><code>research/inventory/v2-division-estimates/LOG.md</code></a>, derivations; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py" rel="noopener"><code>research/inventory/v2-division-estimates/check.py</code></a>; second reading 2026-12-08 agrees (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-arithmetic-second-reader" rel="noopener"><code>research/verify/v2-arithmetic-second-reader</code></a>): errata 2.271-2.272 cluster re-read in sources/knuth/errata/err2.textxt (statement and proof print v_1, the proof&#x27;s (v_1+1)b^(n-1) and v_1 b^(n-1) fit only the leading digit); own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): no even-b case exceeds q+2; every h=q+3 case has b odd, q=b-1 and v_(n-1)=(b-1)/2, while 639752 of 947364 such cases have the literal v_1 different from (b-1)/2; also h=q+3 never occurs for n=2 (needs b^(n-1)&gt;=b+1)</span></p></div><div class="kf-stmt kf-stmt--proof" id="proof-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#proof-1" title="Link to this statement">proof</a> Let B=<span class="arithmatex" data-src="b^(n-1)">\(b^{(n-1)}\)</span>. Since <i class="kf-v">u</i>&lt;(<i class="kf-v">q</i>+1)*<i class="kf-v">v</i> and <i class="kf-v">v</i>&lt;(a+1)*B, <i class="kf-v">h</i>≤<i class="kf-v">u</i>/(a*B)&lt;<i class="kf-v">q</i>+1+(<i class="kf-v">q</i>+1)/a. With <i class="kf-v">q</i>+1≤<i class="kf-v">b</i> and a≥floor(<i class="kf-v">b</i>/2), the right side is ≤<i class="kf-v">q</i>+4, hence the integer <i class="kf-v">h</i> is ≤<i class="kf-v">q</i>+3. For even <i class="kf-v">b</i>, or for odd <i class="kf-v">b</i> with <i class="kf-v">q</i>&lt;<i class="kf-v">b</i>−1 or a&gt;floor(<i class="kf-v">b</i>/2), it is ≤<i class="kf-v">q</i>+3, giving <i class="kf-v">h</i>≤<i class="kf-v">q</i>+2.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-err2-textxt">err2.textxt</a>, 2.271 replacement cluster (26.05.14); <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md" rel="noopener"><code>research/inventory/v2-division-estimates/LOG.md</code></a>, derivations; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py" rel="noopener"><code>research/inventory/v2-division-estimates/check.py</code></a>; second reading 2026-12-08 agrees (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-arithmetic-second-reader" rel="noopener"><code>research/verify/v2-arithmetic-second-reader</code></a>): own exhaustive search, b=2..15 with n=2,3 and n up to 13 for small b, 486379564 (u,v) cases (data/qhat-output-n3.txt): h&lt;q+1+(q+1)/a in every case</span></p></div></div>
 
 <h3 id="content-examples">Examples<a class="headerlink" href="#content-examples" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> The bound three is attained: <i class="kf-v">b</i>=3, <i class="kf-v">n</i>=3, <i class="kf-v">u</i>=45=(1200)<span class="arithmatex" data-src="_3">\({}_{3}\)</span> and <i class="kf-v">v</i>=16=(121)<span class="arithmatex" data-src="_3">\({}_{3}\)</span> yield <i class="kf-v">q</i>=2, remainder 13 and <i class="kf-v">h</i>=floor(5/1)=5=<i class="kf-v">q</i>+3. The leading digit is <span class="arithmatex" data-src="v_2">\(v_{2}\)</span>=1 while <span class="arithmatex" data-src="v_1">\(v_{1}\)</span>=2; thus the source condition literally naming <span class="arithmatex" data-src="v_1">\(v_{1}\)</span> is false for this example.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md" rel="noopener"><code>research/inventory/v2-division-estimates/LOG.md</code></a>, derivations; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py" rel="noopener"><code>research/inventory/v2-division-estimates/check.py</code></a></span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> The bound three is attained: <i class="kf-v">b</i>=3, <i class="kf-v">n</i>=3, <i class="kf-v">u</i>=45=(1200)<span class="arithmatex" data-src="_3">\({}_{3}\)</span> and <i class="kf-v">v</i>=16=(121)<span class="arithmatex" data-src="_3">\({}_{3}\)</span> yield <i class="kf-v">q</i>=2, remainder 13 and <i class="kf-v">h</i>=floor(5/1)=5=<i class="kf-v">q</i>+3. The leading digit is <span class="arithmatex" data-src="v_2">\(v_{2}\)</span>=1 while <span class="arithmatex" data-src="v_1">\(v_{1}\)</span>=2; thus the source condition literally naming <span class="arithmatex" data-src="v_1">\(v_{1}\)</span> is false for this example.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md" rel="noopener"><code>research/inventory/v2-division-estimates/LOG.md</code></a>, derivations; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py" rel="noopener"><code>research/inventory/v2-division-estimates/check.py</code></a>; second reading 2026-12-08 agrees (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-arithmetic-second-reader" rel="noopener"><code>research/verify/v2-arithmetic-second-reader</code></a>): recomputed q=2, r=13, h=5, v_2=1, v_1=2 (data/qhat-examples.txt)</span></p></div></div>
 
 <h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> The errata theorem and parts of its proof alternate between <span class="arithmatex" data-src="v_{n-1}">\(v_{n-1}\)</span> and <span class="arithmatex" data-src="v_1">\(v_{1}\)</span>. They agree for two-digit divisors but not in general. This record does not silently promote the repaired subscript to an observed source assertion.</p><p class="kf-stmt__src"><a href="../../works/v2/"><span class="kf-wid kf-fam-v2">v2</span></a> <a href="../../works/v2/4/">§4</a>, p. 271 · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-err2-textxt">err2.textxt</a>, 2.271 replacement cluster (26.05.14)</span></p></div></div>
@@ -32599,13 +32630,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=8f8b6a975302"></script>
+        <script src="../../assets/javascripts/find-core.js?v=567dba683b5b"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=8f8b6a975302"></script>
+        <script src="../../assets/javascripts/kf.js?v=567dba683b5b"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=8f8b6a975302"></script>
+        <script src="../../assets/javascripts/katex.js?v=567dba683b5b"></script>
       
     
   </body>
