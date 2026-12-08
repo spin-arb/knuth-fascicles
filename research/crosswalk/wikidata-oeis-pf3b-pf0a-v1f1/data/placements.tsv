@@ -1,0 +1,135 @@
+concept	qid	match	basis	cue	note
+algorithm-1-3-2e	Q56318457	broadMatch	new	Date of Easter	computus, the calculation of the date of Easter, of which Algorithm E is one realisation
+algorithm-1-3-2p	Q1333681	broadMatch	new	trial division	the record's table of primes is built by trial division
+algorithm-7-2-1-1s	Q746165	relatedMatch	new	shift register	the algorithm generates sequences by a shift register
+algorithm-7-2-1-2c	Q161519	relatedMatch	new	Permutation generation	the algorithm generates all permutations
+algorithm-7-2-1-2e	Q161519	relatedMatch	new	permutation	the algorithm generates all permutations
+algorithm-7-2-1-2h	Q161519	relatedMatch	new	permutation	the algorithm generates all permutations
+algorithm-7-2-1-2l	Q161519	relatedMatch	new	Lexicographic permutation generation	the algorithm generates permutations in lexicographic order; the record's Wikipedia facet is on a section of the same article
+algorithm-7-2-1-3c	Q202805	relatedMatch	new	combination	the algorithm generates combinations
+algorithm-7-2-1-3l	Q202805	relatedMatch	new	Lexicographic combinations	the algorithm generates combinations
+algorithm-7-2-1-3r	Q202805	relatedMatch	new	Revolving-door combinations	the algorithm generates combinations
+algorithm-7-2-1-3t	Q202805	relatedMatch	new	Lexicographic combinations	the algorithm generates combinations
+algorithm-7-2-1-5m	Q864377	relatedMatch	new	multiset	the algorithm generates the partitions of a multiset
+algorithm-7b	Q174733	relatedMatch	new	Bipartiteness	the algorithm tests whether a graph is bipartite
+algorithm-7h	Q18207665	closeMatch	new	Havel-Hakimi construction	the record names Havel's method and the Havel-Hakimi construction; Knuth's version adds the tableau bookkeeping
+bipartite-graph	Q174733	exactMatch	new	Bipartite graph	same concept
+bipartite-graph	Q913598	narrowMatch	new	complete bipartite graph	a special case named in the record's scope
+bipartite-graph	Q1718082	relatedMatch	new	complete k-partite graph	the record extends to k-partite graphs, of which the item is the general notion
+bipartite-graph	Q2589168	narrowMatch	new	star graph	a special case named in the record's scope
+corollary-7h	Q18207665	relatedMatch	new	Algorithm H	the corollary justifies Algorithm 7H, Havel's method
+coroutine	Q1339231	exactMatch	new	Coroutine	same concept
+coroutine	Q2165493	relatedMatch	new	pipe	the record treats pipes and filters as coroutine applications
+directed-graph	Q1137726	exactMatch	new	Directed graph	same concept
+directed-graph	Q727035	relatedMatch	new	adjacency matrix	the record's alias list names the adjacency matrix
+durfee-square	Q5316364	exactMatch	new	Durfee square	same concept
+durfee-rectangle	Q5316364	relatedMatch	new	Durfee square	the record defines the rectangle as an analogue of the Durfee square
+graph-algebra	Q1028355	closeMatch	new	complements, line graphs, sums, joins and products	the record is Section 7's catalogue of graph operations
+graph-algebra	Q902252	narrowMatch	new	complement of a graph	one of the operations the record defines
+graph-algebra	Q1378376	narrowMatch	new	line graph	one of the operations the record defines
+graph-algebra	Q3406706	narrowMatch	new	Cartesian product	one of the operations the record defines
+graph-algebra	Q15994781	narrowMatch	new	direct product	one of the operations the record defines (the direct or tensor product)
+graph-algebra	Q7624582	narrowMatch	new	strong product	one of the operations the record defines
+graph-algebra	Q6537715	narrowMatch	new	lexicographic product	one of the operations the record defines
+graph-algebra	Q136480145	narrowMatch	new	join of graphs	one of the operations the record defines
+graph-algebra	Q958394	relatedMatch	new	k-cube	the k-cube is built in the record by products
+graph-coloring	Q504843	exactMatch	new	Graph coloring	same concept
+graph-coloring	Q184410	relatedMatch	new	Four Color Theorem	named in the record
+graph-coloring	Q1050972	relatedMatch	new	k-edge-colorable	the record names edge colorability
+graph	Q141488	closeMatch	new	simple undirected graph	the record fixes simple undirected graphs; the item covers graphs generally
+graphical-degree-sequence	Q13368642	closeMatch	new	degree sequence	the record's graphical sequences are exactly the degree sequences of simple graphs
+graphical-degree-sequence	Q5385323	relatedMatch	new	Erdos-Gallai	the record checks Algorithm H against the Erdos-Gallai inequalities
+graphical-degree-sequence	Q18207665	relatedMatch	new	Havel's method	the record's construction is Havel's method
+hypergraph	Q840247	exactMatch	new	Hypergraph	same concept
+hypergraph	Q739925	relatedMatch	new	family of sets	the record's alias; a hypergraph is a family of sets with a vertex set
+hypergraph	Q939272	relatedMatch	new	incidence matrix	the record names the incidence matrix
+independent-set	Q1060343	narrowMatch	new	stable set	the record covers independent (stable) sets with vertex covers and cliques
+independent-set	Q11515519	narrowMatch	new	vertex cover	one of the three notions the record covers
+independent-set	Q761631	narrowMatch	new	clique number	one of the three notions the record covers (cliques)
+independent-set	Q1096734	relatedMatch	new	clique cover	the record names clique covers; the item is the problem of finding one
+integer-composition	Q3302331	exactMatch	new	Composition of an integer	same concept
+interpretive-routine	Q183065	closeMatch	new	interpreter	the record's alias; Knuth's interpretive routines include simulators and trace routines
+interpretive-routine	Q202871	relatedMatch	new	emulator	named in the record's aliases
+interpretive-routine	Q192726	relatedMatch	new	virtual machine	named in the record's aliases
+lemma-7m	Q1994695	relatedMatch	new	majorized	the lemma is stated with majorization
+limit-shape	Q20202373	relatedMatch	new	Ferrers diagram	the limit shape is that of the Ferrers diagram
+mmix-interrupts	Q220764	broadMatch	new	interrupts	trips and traps are MMIX's interrupts
+mmix-interrupts	Q3447554	narrowMatch	new	trap	traps are one of the two kinds the record covers
+mmix-interrupts	Q1322057	relatedMatch	new	MMIX	a feature of MMIX
+mmix-register-stack	Q1322057	relatedMatch	new	MMIX	a feature of MMIX
+mmix-register-stack	Q759899	relatedMatch	new	register stack	the register stack holds subroutine frames as a call stack does
+mmix-simulator	Q1322057	relatedMatch	new	MMIX	a simulator of MMIX
+mmix-timing-model	Q1322057	relatedMatch	new	MMIX	MMIX's running-time model
+mmixal	Q1322057	relatedMatch	new	MMIX	MMIX's assembly language
+mmixal	Q165436	broadMatch	new	MMIX Assembly Language	an assembly language
+multiple-precision-division	Q527381	broadMatch	new	Multiple-precision	a step of multiple-precision arithmetic
+multiple-precision-division	Q3526714	broadMatch	new	division	a division algorithm
+multiset-partition	Q864377	relatedMatch	new	multiset	partitions of a multiset
+multiset-partition	Q1082910	narrowMatch	new	integer and set partitions	integer partitions are an extreme case named in the record
+multiset-permutation	Q161519	broadMatch	new	Permutation of a multiset	a permutation of a multiset
+multiset-permutation	Q864377	relatedMatch	new	multiset	permutations of a multiset
+near-perfect-combination-scheme	Q202805	relatedMatch	new	combinations	schemes for listing combinations
+near-perfect-combination-scheme	Q332772	relatedMatch	new	Gray code	the schemes are Gray-code conditions
+optimally-balanced-partition	Q1082910	broadMatch	new	partition of n into m parts	an integer partition
+optimally-balanced-partition	Q1994695	relatedMatch	new	majorization	the record places it in the majorization order
+orthogonal-latin-squares	Q615342	exactMatch	new	Graeco-Latin square	same concept
+orthogonal-latin-squares	Q679367	relatedMatch	new	latin square	named in the record
+partition-gray-code	Q332772	relatedMatch	new	Gray codes	Gray codes for partitions
+partition-gray-code	Q1082910	relatedMatch	new	partitions of n	the objects listed
+rim-representation	Q20202373	relatedMatch	new	Ferrers diagram	the rim of the Ferrers diagram
+sgb-word-graph	Q965866	relatedMatch	new	word ladder graph	Lewis Carroll's Doublets, the word-ladder game, is the graph's origin
+subroutine	Q190686	exactMatch	new	Subroutine	same concept
+subroutine	Q759895	relatedMatch	new	calling sequence	the record's calling sequences are what the item calls calling conventions
+theorem-7-2-1-4e	Q1096862	relatedMatch	new	double-exponential distribution	the limit law is a Gumbel-type double-exponential distribution
+theorem-7-2-1-4e	Q1082910	relatedMatch	new	partitions	a theorem about integer partitions
+theorem-7b	Q174733	relatedMatch	new	bipartite	the theorem characterises bipartite graphs
+twelvefold-way	Q7857666	exactMatch	new	The Twelvefold Way	same concept
+basic-hypergeometric-series	Q1062958	exactMatch	new	Basic hypergeometric series	same concept
+binary-gcd-algorithm	Q622328	exactMatch	new	Binary gcd algorithm	same concept
+binary-partition	Q1082910	broadMatch	new	A partition of n	an integer partition
+binary-tree-traversal	Q1210082	broadMatch	new	tree traversal	preorder is one tree traversal
+binary-tree-traversal	Q380172	relatedMatch	new	binary tree	traversal of a binary tree
+bonferroni-inequalities	Q114043610	exactMatch	new	Bonferroni inequalities	same concept
+bonferroni-inequalities	Q849335	relatedMatch	new	inclusion-exclusion	the record's bracketing property of inclusion-exclusion
+bulgarian-solitaire	Q4996296	exactMatch	new	Bulgarian solitaire	same concept
+dilogarithm	Q1290753	exactMatch	new	Dilogarithm	same concept
+distinct-part-partition	Q1082910	broadMatch	new	specialises:integer-partition	an integer partition
+doubly-linked-list	Q5300179	exactMatch	new	Doubly linked list	same concept
+dyson-rank	Q7293214	closeMatch	new	rank of a partition	the item's article covers Dyson's rank among other definitions
+euler-distinct-odd-partition-theorem	Q1082910	relatedMatch	new	partitions of n into distinct parts	a theorem about integer partitions
+euler-summation-formula	Q282023	exactMatch	new	Euler-Maclaurin summation formula	same concept
+finite-abelian-group	Q181296	broadMatch	new	abelian group	a finite abelian group is an abelian group
+finite-abelian-group	Q1057968	broadMatch	new	Finite abelian group	a finite abelian group is a finite group
+fisher-tippett-distribution	Q1096862	exactMatch	new	Gumbel distribution	same concept
+gale-ryser-theorem	Q17015268	exactMatch	new	Gale-Ryser theorem	same concept
+gaussian-binomial-coefficient	Q5527834	exactMatch	new	Gaussian binomial	same concept
+generating-function	Q860609	exactMatch	new	Generating function	same concept
+hardy-ramanujan-rademacher-formula	Q15846551	relatedMatch	new	series for p(n)	a formula for the partition function p(n)
+hook	Q20202373	relatedMatch	new	Ferrers diagram	hooks are sets of cells of a Ferrers diagram
+jacobi-cube-identity	Q507393	relatedMatch	new	triple product identity	derived from the triple product identity
+jacobi-symbol	Q241015	exactMatch	new	Jacobi symbol	same concept
+jacobi-triple-product	Q507393	exactMatch	new	Jacobi's triple product identity	same concept
+joint-partition	Q1082910	relatedMatch	new	distinct-parts partition	a pair of integer partitions
+landau-tournament-theorem	Q1320634	relatedMatch	new	tournament	score vectors of tournaments
+landau-tournament-theorem	Q1994695	relatedMatch	new	majorization	stated with majorization
+major-index	Q6738350	exactMatch	new	major index	same concept
+mellin-transform	Q606934	exactMatch	new	Mellin transform	same concept
+mixed-radix-number-system	Q6884002	exactMatch	new	mixed radix number system	same concept
+muirhead-inequality	Q930173	exactMatch	new	Muirhead's inequality	same concept
+optimum-binary-search-tree	Q17154715	exactMatch	new	optimum binary search tree	same concept
+optimum-binary-search-tree	Q623818	broadMatch	new	binary search tree	an optimum binary search tree is a binary search tree
+partition-bijection	Q592286	broadMatch	new	Bijective proof	a bijective proof applied to partition identities
+perfect-partition	Q112977092	exactMatch	new	Perfect partition	same concept
+poisson-summation-formula	Q387743	exactMatch	new	Poisson summation formula	same concept
+quasi-polynomial	Q4218420	exactMatch	new	Quasi-polynomial	same concept
+ramanujan-congruences	Q7288989	exactMatch	new	Ramanujan's congruences	same concept
+restricted-partition	Q1082910	broadMatch	new	specialises:integer-partition	an integer partition
+restricted-partition	Q3406279	relatedMatch	new	making change	the record's change-making count
+self-conjugate-partition	Q1082910	broadMatch	new	A partition equal to its conjugate	an integer partition
+stirling-approximation	Q470877	exactMatch	new	Stirling's approximation	same concept
+sum-of-divisors-function	Q915474	broadMatch	new	divisor sum	sigma(n) is the divisor function sigma_1
+z-nomial-theorem	Q5527834	relatedMatch	new	q-binomial theorem	the theorem expands with Gaussian binomial coefficients (enwiki's 'Q-binomial theorem' redirects to the item's article)
+theorem-7-2-1-4s	Q332772	relatedMatch	new	Gray paths	Savage's Gray paths for partitions
+theorem-7-2-1-4s	Q1082910	relatedMatch	new	partitions	Gray paths through integer partitions
+theorem-7-2-1-3n	Q202805	relatedMatch	new	(s,t)-combinations	a theorem about listings of combinations
+theorem-7-2-1-3p	Q202805	relatedMatch	new	(s,t)-combinations	a theorem about listings of combinations

@@ -1,0 +1,11 @@
+OK  distinct-part-partition A000009 n=0..30 31 terms compared
+OK  euler-distinct-odd-partition-theorem A000009 n=0..30 31 terms compared
+OK  self-conjugate-partition A000700 n=0..30 31 terms compared
+OK  binary-partition A018819 n=0..30 31 terms compared
+OK  perfect-partition A002033 n=0..30 31 terms compared
+OK  jacobi-cube-identity A010816 n=0..30 31 terms compared
+OK  sum-of-divisors-function A000203 n=1..30 30 terms compared
+OK  graphical-degree-sequence A004251 n=0..9 10 terms compared
+OK  landau-tournament-theorem A000571 n=0..10 11 terms compared
+OK  sum-product-equation A033179 n=1..8 8 terms compared
+disagreements: 0

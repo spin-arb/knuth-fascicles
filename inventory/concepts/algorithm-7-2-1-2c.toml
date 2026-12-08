@@ -8,7 +8,9 @@ occurs_in = ["v4f2:7.2.1.2:eq-45", "v4f2:7.2.1.2:eq-46"]
 relations = [
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
+  { scheme = "wikidata", code = "Q161519", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'permutation' (change of ordering in a (mathematical) set), enwiki sitelink en:Permutation, fetched from Special:EntityData rev 2573815137 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates all permutations" },
+  { scheme = "wikipedia", code = "en:Permutation", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q161519 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates all permutations" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: langdon-cyclic-shift-method

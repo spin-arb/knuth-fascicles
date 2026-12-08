@@ -1,0 +1,1049 @@
+{
+ "by_title": {},
+ "endpoints": [
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T13:16:53Z",
+ "items": {
+  "Q1028355": {
+   "aliases": [],
+   "description": "operation producing new graphs from old ones",
+   "enwiki": "Graph operations",
+   "id": "Q1028355",
+   "label": "graph operation",
+   "lastrevid": 2348273912,
+   "modified": "2025-05-13T20:49:03Z"
+  },
+  "Q1050972": {
+   "aliases": [],
+   "description": "an assignment of colors to the edges of a graph so that no two edges that share an endpoint have the same color as each other",
+   "enwiki": "Edge coloring",
+   "id": "Q1050972",
+   "label": "edge coloring",
+   "lastrevid": 2355281459,
+   "modified": "2025-05-31T18:41:17Z"
+  },
+  "Q1057968": {
+   "aliases": [],
+   "description": "mathematical group based upon a finite number of elements",
+   "enwiki": "Finite group",
+   "id": "Q1057968",
+   "label": "finite group",
+   "lastrevid": 2559609149,
+   "modified": "2026-10-21T23:49:16Z"
+  },
+  "Q1060343": {
+   "aliases": [
+    "stable set",
+    "coclique",
+    "anticlique",
+    "independent vertex set"
+   ],
+   "description": "set of vertices in a graph, no two of which are adjacent",
+   "enwiki": "Independent set (graph theory)",
+   "id": "Q1060343",
+   "label": "independent set",
+   "lastrevid": 2413256233,
+   "modified": "2025-10-06T12:17:08Z"
+  },
+  "Q1062958": {
+   "aliases": [
+    "Q-hypergeometric series"
+   ],
+   "description": "q-analog of hypergeometric series",
+   "enwiki": "Basic hypergeometric series",
+   "id": "Q1062958",
+   "label": "basic hypergeometric series",
+   "lastrevid": 2541643444,
+   "modified": "2026-09-07T10:48:32Z"
+  },
+  "Q1082910": {
+   "aliases": [
+    "partition (number theory)",
+    "partition"
+   ],
+   "description": "decomposition of an integer as a sum of positive integers",
+   "enwiki": "Integer partition",
+   "id": "Q1082910",
+   "label": "integer partition",
+   "lastrevid": 2552845175,
+   "modified": "2026-10-04T01:52:37Z"
+  },
+  "Q1096734": {
+   "aliases": [],
+   "description": "problem of finding a minimal clique cover of a given graph",
+   "enwiki": "Clique cover",
+   "id": "Q1096734",
+   "label": "clique cover problem",
+   "lastrevid": 2267194832,
+   "modified": "2024-10-29T20:04:40Z"
+  },
+  "Q1096862": {
+   "aliases": [
+    "type I extreme value distribution"
+   ],
+   "description": "probability distribution",
+   "enwiki": "Gumbel distribution",
+   "id": "Q1096862",
+   "label": "Gumbel distribution",
+   "lastrevid": 2541697085,
+   "modified": "2026-09-07T13:26:24Z"
+  },
+  "Q112977092": {
+   "aliases": [],
+   "description": "a partition of n, whose elements uniquely generate 1,2,...n",
+   "enwiki": "",
+   "id": "Q112977092",
+   "label": "perfect partition",
+   "lastrevid": 2307006690,
+   "modified": "2025-02-04T21:55:01Z"
+  },
+  "Q1137726": {
+   "aliases": [
+    "digraph"
+   ],
+   "description": "graph with oriented edges",
+   "enwiki": "Directed graph",
+   "id": "Q1137726",
+   "label": "directed graph",
+   "lastrevid": 2574067398,
+   "modified": "2026-11-23T14:56:56Z"
+  },
+  "Q114043610": {
+   "aliases": [],
+   "description": "generalization of the union bound",
+   "enwiki": "Bonferroni inequalities",
+   "id": "Q114043610",
+   "label": "Bonferroni inequalities",
+   "lastrevid": 2398122304,
+   "modified": "2025-08-29T15:30:54Z"
+  },
+  "Q11515519": {
+   "aliases": [
+    "node cover"
+   ],
+   "description": "a set of vertices that includes at least one endpoint of every edge in a graph",
+   "enwiki": "Vertex cover",
+   "id": "Q11515519",
+   "label": "vertex cover",
+   "lastrevid": 2551355123,
+   "modified": "2026-09-30T14:56:15Z"
+  },
+  "Q1210082": {
+   "aliases": [
+    "tree search"
+   ],
+   "description": "class of algorithms",
+   "enwiki": "Tree traversal",
+   "id": "Q1210082",
+   "label": "tree traversal",
+   "lastrevid": 2334850842,
+   "modified": "2025-04-05T17:41:36Z"
+  },
+  "Q1290753": {
+   "aliases": [
+    "dilogarithm"
+   ],
+   "description": "special function",
+   "enwiki": "Dilogarithm",
+   "id": "Q1290753",
+   "label": "Spence's function",
+   "lastrevid": 2421384049,
+   "modified": "2025-10-24T18:10:49Z"
+  },
+  "Q1320634": {
+   "aliases": [
+    "T-graphs",
+    "T-graph"
+   ],
+   "description": "directed graph in which each pair of vertices are the endpoints of one edge",
+   "enwiki": "Tournament (graph theory)",
+   "id": "Q1320634",
+   "label": "tournament",
+   "lastrevid": 2504980373,
+   "modified": "2026-06-12T08:29:33Z"
+  },
+  "Q1322057": {
+   "aliases": [],
+   "description": "hypothetical RISC architecture designed by Donald Knuth",
+   "enwiki": "MMIX",
+   "id": "Q1322057",
+   "label": "MMIX",
+   "lastrevid": 2498131275,
+   "modified": "2026-05-27T04:09:40Z"
+  },
+  "Q1333681": {
+   "aliases": [],
+   "description": "primality test",
+   "enwiki": "Trial division",
+   "id": "Q1333681",
+   "label": "Trial division",
+   "lastrevid": 2306483585,
+   "modified": "2025-02-03T21:43:58Z"
+  },
+  "Q13368642": {
+   "aliases": [],
+   "description": "nonincreasing sequence of vertex degrees",
+   "enwiki": "Degree sequence",
+   "id": "Q13368642",
+   "label": "degree sequence",
+   "lastrevid": 2575098423,
+   "modified": "2026-11-26T09:31:42Z"
+  },
+  "Q1339231": {
+   "aliases": [
+    "Coroutines"
+   ],
+   "description": "computer software component",
+   "enwiki": "Coroutine",
+   "id": "Q1339231",
+   "label": "coroutine",
+   "lastrevid": 2577082536,
+   "modified": "2026-12-02T20:26:02Z"
+  },
+  "Q136480145": {
+   "aliases": [
+    "join (graph theory)"
+   ],
+   "description": "operation that combines two graphs",
+   "enwiki": "Join (graph theory)",
+   "id": "Q136480145",
+   "label": "graph join",
+   "lastrevid": 2510753622,
+   "modified": "2026-06-26T15:33:28Z"
+  },
+  "Q1378376": {
+   "aliases": [
+    "derivative",
+    "L(G)",
+    "covering graph",
+    "edge-to-vertex dual",
+    "conjugate graph",
+    "representative graph",
+    "θ-obrazom",
+    "edge graph",
+    "interchange graph",
+    "adjoint graph",
+    "derived graph"
+   ],
+   "description": "concept in graph theory",
+   "enwiki": "Line graph",
+   "id": "Q1378376",
+   "label": "line graph",
+   "lastrevid": 2537241851,
+   "modified": "2026-08-28T01:15:26Z"
+  },
+  "Q141488": {
+   "aliases": [
+    "network",
+    "graphs",
+    "graph (graph theory)",
+    "graph (network)",
+    "points and lines",
+    "simple undirected graph",
+    "undirected simple graph",
+    "2-hypergraph"
+   ],
+   "description": "mathematical structure made of vertices connected in pairs by edges",
+   "enwiki": "Graph (discrete mathematics)",
+   "id": "Q141488",
+   "label": "graph",
+   "lastrevid": 2577803182,
+   "modified": "2026-12-04T17:29:16Z"
+  },
+  "Q15846551": {
+   "aliases": [],
+   "description": "number of partitions of an integer, often used in number theory",
+   "enwiki": "Partition function (number theory)",
+   "id": "Q15846551",
+   "label": "partition function",
+   "lastrevid": 2446794219,
+   "modified": "2025-12-25T00:24:06Z"
+  },
+  "Q15994781": {
+   "aliases": [
+    "categorical product of graphs",
+    "graph categorical product",
+    "graph tensor product",
+    "direct product of graphs",
+    "Kronecker product of graphs",
+    "cardinal product of graphs",
+    "relational product of graphs"
+   ],
+   "description": "mathematical operation in graph theory",
+   "enwiki": "Tensor product of graphs",
+   "id": "Q15994781",
+   "label": "tensor product of graphs",
+   "lastrevid": 2440918227,
+   "modified": "2025-12-11T15:32:57Z"
+  },
+  "Q161519": {
+   "aliases": [
+    "arrangement",
+    "rearrangement",
+    "shuffle"
+   ],
+   "description": "change of ordering in a (mathematical) set",
+   "enwiki": "Permutation",
+   "id": "Q161519",
+   "label": "permutation",
+   "lastrevid": 2573815137,
+   "modified": "2026-11-22T18:39:59Z"
+  },
+  "Q165436": {
+   "aliases": [
+    "asm",
+    "assembly",
+    "assembly code",
+    "assembler language"
+   ],
+   "description": "any low-level programming language in which there is a very strong correspondence between the instructions in the language and the architecture's machine code instructions",
+   "enwiki": "Assembly language",
+   "id": "Q165436",
+   "label": "assembly language",
+   "lastrevid": 2567652699,
+   "modified": "2026-11-10T18:39:16Z"
+  },
+  "Q17015268": {
+   "aliases": [],
+   "description": "Theorem in graph theory",
+   "enwiki": "Gale–Ryser theorem",
+   "id": "Q17015268",
+   "label": "Gale–Ryser theorem",
+   "lastrevid": 2437189959,
+   "modified": "2025-12-02T12:47:20Z"
+  },
+  "Q17154715": {
+   "aliases": [],
+   "description": "computer science concept",
+   "enwiki": "Optimal binary search tree",
+   "id": "Q17154715",
+   "label": "Optimal binary search tree",
+   "lastrevid": 2571966869,
+   "modified": "2026-11-19T10:09:16Z"
+  },
+  "Q1718082": {
+   "aliases": [
+    "k-partite graph"
+   ],
+   "description": "graph whose vertices are or can be partitioned into multiple different independent sets",
+   "enwiki": "Multipartite graph",
+   "id": "Q1718082",
+   "label": "multipartite graph",
+   "lastrevid": 2445771564,
+   "modified": "2025-12-23T00:15:24Z"
+  },
+  "Q174733": {
+   "aliases": [
+    "bigraph",
+    "bipartite network",
+    "odd-cycle-free graph",
+    "bicolorable graph",
+    "bi-partite"
+   ],
+   "description": "graph whose vertices can be divided into two disjoint and independent sets",
+   "enwiki": "Bipartite graph",
+   "id": "Q174733",
+   "label": "bipartite graph",
+   "lastrevid": 2549957289,
+   "modified": "2026-09-27T09:40:58Z"
+  },
+  "Q181296": {
+   "aliases": [
+    "commutative group"
+   ],
+   "description": "group whose group operation is commutative",
+   "enwiki": "Abelian group",
+   "id": "Q181296",
+   "label": "abelian group",
+   "lastrevid": 2567635608,
+   "modified": "2026-11-10T17:41:21Z"
+  },
+  "Q18207665": {
+   "aliases": [],
+   "description": "algorithm in graph theory",
+   "enwiki": "Havel–Hakimi algorithm",
+   "id": "Q18207665",
+   "label": "Havel–Hakimi algorithm",
+   "lastrevid": 2387189702,
+   "modified": "2025-08-02T13:51:31Z"
+  },
+  "Q183065": {
+   "aliases": [
+    "Interpreter",
+    "interpretive routine"
+   ],
+   "description": "program that executes source code without a separate compilation step",
+   "enwiki": "Interpreter (computing)",
+   "id": "Q183065",
+   "label": "interpreter",
+   "lastrevid": 2574790190,
+   "modified": "2026-11-25T10:27:27Z"
+  },
+  "Q184410": {
+   "aliases": [
+    "four color map theorem",
+    "4CT"
+   ],
+   "description": "statement in mathematics",
+   "enwiki": "Four color theorem",
+   "id": "Q184410",
+   "label": "four color theorem",
+   "lastrevid": 2545842140,
+   "modified": "2026-09-14T22:10:52Z"
+  },
+  "Q190686": {
+   "aliases": [
+    "routine",
+    "subprogram",
+    "callable unit",
+    "procedure",
+    "function",
+    "method",
+    "functions",
+    "subroutines",
+    "computing function",
+    "computer function",
+    "programming function"
+   ],
+   "description": "sequence of instructions that can be called from other points in a computer program",
+   "enwiki": "Function (computer programming)",
+   "id": "Q190686",
+   "label": "subroutine",
+   "lastrevid": 2575566388,
+   "modified": "2026-11-27T19:34:44Z"
+  },
+  "Q192726": {
+   "aliases": [
+    "वीएम"
+   ],
+   "description": "software that emulates an entire computer, often used to provide a different operating system or hardware architecture than the host system",
+   "enwiki": "Virtual machine",
+   "id": "Q192726",
+   "label": "virtual machine",
+   "lastrevid": 2576150910,
+   "modified": "2026-11-29T19:06:19Z"
+  },
+  "Q1994695": {
+   "aliases": [],
+   "description": "preorder on vectors of real numbers",
+   "enwiki": "Majorization",
+   "id": "Q1994695",
+   "label": "majorization",
+   "lastrevid": 2451538485,
+   "modified": "2026-01-05T06:05:48Z"
+  },
+  "Q20202373": {
+   "aliases": [],
+   "description": "mathematical representation",
+   "enwiki": "Ferrers diagram",
+   "id": "Q20202373",
+   "label": "Ferrers diagram",
+   "lastrevid": 2421232178,
+   "modified": "2025-10-24T11:27:13Z"
+  },
+  "Q202805": {
+   "aliases": [
+    "choose"
+   ],
+   "description": "way of selecting things out of a group where order does not matter",
+   "enwiki": "Combination",
+   "id": "Q202805",
+   "label": "combination",
+   "lastrevid": 2565253508,
+   "modified": "2026-11-06T06:47:33Z"
+  },
+  "Q202871": {
+   "aliases": [
+    "emulators",
+    "emulation of",
+    "emulation software",
+    "emulator software",
+    "emulator program",
+    "emulation program"
+   ],
+   "description": "software that enables one computer system (called the host) to behave like another computer system (called the guest)",
+   "enwiki": "Emulator",
+   "id": "Q202871",
+   "label": "emulator",
+   "lastrevid": 2553457099,
+   "modified": "2026-10-05T13:13:08Z"
+  },
+  "Q2165493": {
+   "aliases": [
+    "pipes and filters design pattern",
+    "pipeline"
+   ],
+   "description": "chain of processing software elements",
+   "enwiki": "Pipeline (software)",
+   "id": "Q2165493",
+   "label": "software pipeline",
+   "lastrevid": 2545537668,
+   "modified": "2026-09-14T10:10:08Z"
+  },
+  "Q220764": {
+   "aliases": [],
+   "description": "signal to the processor emitted by hardware or software indicating an event that needs immediate attention",
+   "enwiki": "Interrupt",
+   "id": "Q220764",
+   "label": "interrupt",
+   "lastrevid": 2497043814,
+   "modified": "2026-05-25T01:11:44Z"
+  },
+  "Q241015": {
+   "aliases": [],
+   "description": "generalization of the Legendre symbol",
+   "enwiki": "Jacobi symbol",
+   "id": "Q241015",
+   "label": "Jacobi symbol",
+   "lastrevid": 2542395280,
+   "modified": "2026-09-08T18:10:05Z"
+  },
+  "Q2589168": {
+   "aliases": [
+    "star",
+    "star in graph theory"
+   ],
+   "description": "node-link graph in which one central node is the only neighbor of all the other nodes",
+   "enwiki": "Star (graph theory)",
+   "id": "Q2589168",
+   "label": "star graph",
+   "lastrevid": 2457044462,
+   "modified": "2026-01-23T05:13:11Z"
+  },
+  "Q282023": {
+   "aliases": [],
+   "description": "theorem",
+   "enwiki": "Euler–Maclaurin formula",
+   "id": "Q282023",
+   "label": "Euler–Maclaurin formula",
+   "lastrevid": 2517410754,
+   "modified": "2026-07-14T14:04:34Z"
+  },
+  "Q3302331": {
+   "aliases": [],
+   "description": "mathematical concept",
+   "enwiki": "Composition (combinatorics)",
+   "id": "Q3302331",
+   "label": "composition",
+   "lastrevid": 2489321935,
+   "modified": "2026-05-09T22:23:08Z"
+  },
+  "Q332772": {
+   "aliases": [
+    "reflected binary code",
+    "reflected binary",
+    "RB",
+    "RBC"
+   ],
+   "description": "ordering of binary strings such that subsequent strings differ only in one bit",
+   "enwiki": "Gray code",
+   "id": "Q332772",
+   "label": "Gray code",
+   "lastrevid": 2559539307,
+   "modified": "2026-10-21T16:49:49Z"
+  },
+  "Q3406279": {
+   "aliases": [],
+   "description": "the computational problem of choosing as few coins as possible that add up to a given amount of money",
+   "enwiki": "Change-making problem",
+   "id": "Q3406279",
+   "label": "change-making problem",
+   "lastrevid": 2551041700,
+   "modified": "2026-09-29T22:57:51Z"
+  },
+  "Q3406706": {
+   "aliases": [
+    "graph cartesian product",
+    "cartesian graph product",
+    "graph box product"
+   ],
+   "description": "operation in graph theory",
+   "enwiki": "Cartesian product of graphs",
+   "id": "Q3406706",
+   "label": "Cartesian product of graphs",
+   "lastrevid": 2426472092,
+   "modified": "2025-11-06T10:09:08Z"
+  },
+  "Q3447554": {
+   "aliases": [
+    "exception",
+    "fault",
+    "hardware trap",
+    "hardware exception",
+    "hardware fault"
+   ],
+   "description": "program interrupt caused by an exceptional condition",
+   "enwiki": "Trap (computing)",
+   "id": "Q3447554",
+   "label": "trap",
+   "lastrevid": 1968816255,
+   "modified": "2023-09-05T23:27:16Z"
+  },
+  "Q3526714": {
+   "aliases": [],
+   "description": "algorithm for quotient and remainder of integer division",
+   "enwiki": "Division algorithm",
+   "id": "Q3526714",
+   "label": "division algorithm",
+   "lastrevid": 2513916164,
+   "modified": "2026-07-04T20:42:17Z"
+  },
+  "Q380172": {
+   "aliases": [
+    "rooted binary tree",
+    "bifurcating arborescence"
+   ],
+   "description": "tree data structure in which each node has at most two children",
+   "enwiki": "Binary tree",
+   "id": "Q380172",
+   "label": "binary tree",
+   "lastrevid": 2575794906,
+   "modified": "2026-11-28T14:15:43Z"
+  },
+  "Q387743": {
+   "aliases": [
+    "Poisson’s summation formula"
+   ],
+   "description": "an equation that relates the Fourier series coefficients of the periodic summation of a function to values of the function's continuous Fourier transform",
+   "enwiki": "Poisson summation formula",
+   "id": "Q387743",
+   "label": "Poisson summation formula",
+   "lastrevid": 2541582396,
+   "modified": "2026-09-07T08:05:09Z"
+  },
+  "Q4218420": {
+   "aliases": [],
+   "description": "generalization of polynomials",
+   "enwiki": "Quasi-polynomial",
+   "id": "Q4218420",
+   "label": "Quasi-polynomial",
+   "lastrevid": 2573643851,
+   "modified": "2026-11-22T10:33:41Z"
+  },
+  "Q470877": {
+   "aliases": [
+    "Stirling's formula"
+   ],
+   "description": "approximation for factorials",
+   "enwiki": "Stirling's approximation",
+   "id": "Q470877",
+   "label": "Stirling's approximation",
+   "lastrevid": 2574035714,
+   "modified": "2026-11-23T12:52:02Z"
+  },
+  "Q4996296": {
+   "aliases": [],
+   "description": "card game",
+   "enwiki": "Bulgarian solitaire",
+   "id": "Q4996296",
+   "label": "Bulgarian solitaire",
+   "lastrevid": 2571942456,
+   "modified": "2026-11-19T09:17:44Z"
+  },
+  "Q504843": {
+   "aliases": [
+    "graph coloring problem",
+    "graph colouring"
+   ],
+   "description": "assignment of colors to elements of a graph subject to certain constraints",
+   "enwiki": "Graph coloring",
+   "id": "Q504843",
+   "label": "graph coloring",
+   "lastrevid": 2547633277,
+   "modified": "2026-09-19T02:35:11Z"
+  },
+  "Q507393": {
+   "aliases": [],
+   "description": "mathematical identity found by Jacobi in 1829",
+   "enwiki": "Jacobi triple product",
+   "id": "Q507393",
+   "label": "Jacobi triple product",
+   "lastrevid": 2306475166,
+   "modified": "2025-02-03T21:20:53Z"
+  },
+  "Q527381": {
+   "aliases": [
+    "bignum arithmetic",
+    "multiple precision arithmetic",
+    "infinite-precision arithmetic"
+   ],
+   "description": "calculations where numbers' precision is only limited by computer memory",
+   "enwiki": "Arbitrary-precision arithmetic",
+   "id": "Q527381",
+   "label": "arbitrary-precision arithmetic",
+   "lastrevid": 2557854728,
+   "modified": "2026-10-17T04:11:02Z"
+  },
+  "Q5300179": {
+   "aliases": [],
+   "description": "linked list in which each node references both its successor and its predecessor",
+   "enwiki": "Doubly linked list",
+   "id": "Q5300179",
+   "label": "doubly linked list",
+   "lastrevid": 2474833409,
+   "modified": "2026-03-23T15:03:13Z"
+  },
+  "Q5316364": {
+   "aliases": [],
+   "description": "in number theory, the largest square contained within an integer partition’s Ferrers diagram",
+   "enwiki": "Durfee square",
+   "id": "Q5316364",
+   "label": "Durfee square",
+   "lastrevid": 2573645542,
+   "modified": "2026-11-22T10:37:17Z"
+  },
+  "Q5385323": {
+   "aliases": [],
+   "description": "result in graph theory solving the graph realization problem",
+   "enwiki": "Erdős–Gallai theorem",
+   "id": "Q5385323",
+   "label": "Erdős–Gallai theorem",
+   "lastrevid": 2439622218,
+   "modified": "2025-12-08T14:45:55Z"
+  },
+  "Q5527834": {
+   "aliases": [
+    "Q-binomial theorem"
+   ],
+   "description": "family of polynomials",
+   "enwiki": "Gaussian binomial coefficient",
+   "id": "Q5527834",
+   "label": "Gaussian binomial coefficient",
+   "lastrevid": 2541722380,
+   "modified": "2026-09-07T14:26:19Z"
+  },
+  "Q56318457": {
+   "aliases": [
+    "Easter algorithm"
+   ],
+   "description": "calculation of the date of Easter",
+   "enwiki": "Date of Easter",
+   "id": "Q56318457",
+   "label": "computus",
+   "lastrevid": 2572640902,
+   "modified": "2026-11-20T13:42:52Z"
+  },
+  "Q592286": {
+   "aliases": [],
+   "description": "proof technique in combinatorics that finds a bijection between the things to be counted and some easily countable things",
+   "enwiki": "Bijective proof",
+   "id": "Q592286",
+   "label": "bijective proof",
+   "lastrevid": 2367051232,
+   "modified": "2025-06-24T14:44:44Z"
+  },
+  "Q606934": {
+   "aliases": [],
+   "description": "mathematical operation",
+   "enwiki": "Mellin transform",
+   "id": "Q606934",
+   "label": "Mellin transform",
+   "lastrevid": 2574540493,
+   "modified": "2026-11-24T19:39:58Z"
+  },
+  "Q615342": {
+   "aliases": [
+    "Euler square",
+    "pair of orthogonal Latin squares",
+    "orthogonal Latin squares",
+    "Graeco-Roman square",
+    "Greco-Latin square"
+   ],
+   "description": "pair of orthogonal Latin squares of the same order such that no two cells contain the same ordered pair",
+   "enwiki": "Mutually orthogonal Latin squares",
+   "id": "Q615342",
+   "label": "Graeco-Latin square",
+   "lastrevid": 2524096746,
+   "modified": "2026-07-28T22:20:42Z"
+  },
+  "Q622328": {
+   "aliases": [
+    "Stein's algorithm",
+    "binary Euclidean algorithm"
+   ],
+   "description": "algorithm that computes the greatest common divisor of two integers using only arithmetic shifts, comparisons, and subtraction",
+   "enwiki": "Binary GCD algorithm",
+   "id": "Q622328",
+   "label": "binary GCD algorithm",
+   "lastrevid": 2569292373,
+   "modified": "2026-11-14T17:43:53Z"
+  },
+  "Q623818": {
+   "aliases": [
+    "BST",
+    "ordered binary tree",
+    "sorted binary tree"
+   ],
+   "description": "data structure in tree form with 0, 1, or 2 children per node, sorted for fast lookup",
+   "enwiki": "Binary search tree",
+   "id": "Q623818",
+   "label": "binary search tree",
+   "lastrevid": 2571897522,
+   "modified": "2026-11-19T07:26:37Z"
+  },
+  "Q6537715": {
+   "aliases": [],
+   "description": "graph in graph theory",
+   "enwiki": "Lexicographic product of graphs",
+   "id": "Q6537715",
+   "label": "lexicographic product of graphs",
+   "lastrevid": 2423990024,
+   "modified": "2025-10-31T12:43:16Z"
+  },
+  "Q6738350": {
+   "aliases": [],
+   "description": "mathematical measure of a permutation, in combinatorics",
+   "enwiki": "Major index",
+   "id": "Q6738350",
+   "label": "major index",
+   "lastrevid": 2478659626,
+   "modified": "2026-04-05T21:40:35Z"
+  },
+  "Q679367": {
+   "aliases": [],
+   "description": "square array with symbols that each occur once per row and column",
+   "enwiki": "Latin square",
+   "id": "Q679367",
+   "label": "Latin square",
+   "lastrevid": 2524004522,
+   "modified": "2026-07-28T16:45:42Z"
+  },
+  "Q6884002": {
+   "aliases": [
+    "mixed radix"
+   ],
+   "description": "positional numeral system in which positions have different numerical bases",
+   "enwiki": "Mixed radix",
+   "id": "Q6884002",
+   "label": "mixed radix numerical system",
+   "lastrevid": 1842308225,
+   "modified": "2023-02-27T05:43:48Z"
+  },
+  "Q727035": {
+   "aliases": [],
+   "description": "square matrix used to represent a graph or network",
+   "enwiki": "Adjacency matrix",
+   "id": "Q727035",
+   "label": "adjacency matrix",
+   "lastrevid": 2543250214,
+   "modified": "2026-09-10T11:44:23Z"
+  },
+  "Q7288989": {
+   "aliases": [],
+   "description": "some remarkable congruences for the partition function",
+   "enwiki": "Ramanujan's congruences",
+   "id": "Q7288989",
+   "label": "Ramanujan's congruences",
+   "lastrevid": 2532770989,
+   "modified": "2026-08-18T14:22:40Z"
+  },
+  "Q7293214": {
+   "aliases": [],
+   "description": "at least two definitions in number theory",
+   "enwiki": "Rank of a partition",
+   "id": "Q7293214",
+   "label": "Rank of a partition",
+   "lastrevid": 2573936981,
+   "modified": "2026-11-23T05:13:11Z"
+  },
+  "Q739925": {
+   "aliases": [
+    "system of sets",
+    "set system",
+    "set family",
+    "set of sets",
+    "set collection",
+    "collection of sets"
+   ],
+   "description": "collection of some of the subsets of a set; collection of any sets whatsoever",
+   "enwiki": "Family of sets",
+   "id": "Q739925",
+   "label": "family of sets",
+   "lastrevid": 2577728869,
+   "modified": "2026-12-04T13:30:46Z"
+  },
+  "Q746165": {
+   "aliases": [],
+   "description": "cascade of flip-flops sharing the same clock, in which the output of each flip-flop is connected to the input of the next flip-flop in the chain, resulting in a circuit that shifts by one position the bit array stored in it",
+   "enwiki": "Shift register",
+   "id": "Q746165",
+   "label": "shift register",
+   "lastrevid": 2548861619,
+   "modified": "2026-09-23T16:39:22Z"
+  },
+  "Q759895": {
+   "aliases": [
+    "calling sequence"
+   ],
+   "description": "low-level scheme specifying how functions receive parameters and return values in a programming language implementation",
+   "enwiki": "Calling convention",
+   "id": "Q759895",
+   "label": "calling convention",
+   "lastrevid": 2525906069,
+   "modified": "2026-08-01T23:24:24Z"
+  },
+  "Q759899": {
+   "aliases": [
+    "runtime stack",
+    "execution stack",
+    "program stack",
+    "control stack",
+    "machine stack",
+    "the stack",
+    "run-time stack"
+   ],
+   "description": "stack data structure that stores information about the active subroutines of a computer program",
+   "enwiki": "Call stack",
+   "id": "Q759899",
+   "label": "call stack",
+   "lastrevid": 2570285771,
+   "modified": "2026-11-16T10:16:31Z"
+  },
+  "Q761631": {
+   "aliases": [
+    "complete set"
+   ],
+   "description": "subset of the vertices of a node-link graph that are all adjacent to each other",
+   "enwiki": "Clique (graph theory)",
+   "id": "Q761631",
+   "label": "clique",
+   "lastrevid": 2575559681,
+   "modified": "2026-11-27T18:49:56Z"
+  },
+  "Q7624582": {
+   "aliases": [
+    "graph strong product"
+   ],
+   "description": "binary operation in graph theory",
+   "enwiki": "Strong product of graphs",
+   "id": "Q7624582",
+   "label": "strong product of graphs",
+   "lastrevid": 2423990030,
+   "modified": "2025-10-31T12:43:16Z"
+  },
+  "Q7857666": {
+   "aliases": [],
+   "description": "systematic classification of 12 related enumerative problems concerning two finite sets",
+   "enwiki": "Twelvefold way",
+   "id": "Q7857666",
+   "label": "Twelvefold way",
+   "lastrevid": 2549514336,
+   "modified": "2026-09-26T04:43:17Z"
+  },
+  "Q840247": {
+   "aliases": [
+    "set system",
+    "hypergraphs"
+   ],
+   "description": "generalized undirected graph in which generalized edges connect one, two, or more nodes",
+   "enwiki": "Hypergraph",
+   "id": "Q840247",
+   "label": "hypergraph",
+   "lastrevid": 2577870483,
+   "modified": "2026-12-04T21:31:16Z"
+  },
+  "Q849335": {
+   "aliases": [
+    "inclusion-exclusion principle"
+   ],
+   "description": "counting technique in combinatorics",
+   "enwiki": "Inclusion–exclusion principle",
+   "id": "Q849335",
+   "label": "inclusion–exclusion principle",
+   "lastrevid": 2555323134,
+   "modified": "2026-10-09T12:34:23Z"
+  },
+  "Q860609": {
+   "aliases": [],
+   "description": "formal power series with coefficients that encode information about a sequence",
+   "enwiki": "Generating function",
+   "id": "Q860609",
+   "label": "generating function",
+   "lastrevid": 2559212546,
+   "modified": "2026-10-20T12:19:39Z"
+  },
+  "Q864377": {
+   "aliases": [
+    "bag",
+    "mset"
+   ],
+   "description": "set (in mathematics) with repetitions allowed",
+   "enwiki": "Multiset",
+   "id": "Q864377",
+   "label": "multiset",
+   "lastrevid": 2556376707,
+   "modified": "2026-10-12T23:10:52Z"
+  },
+  "Q902252": {
+   "aliases": [
+    "graph complement",
+    "complementary graph",
+    "inverse graph"
+   ],
+   "description": "graph with same nodes but exactly those edges which are missing in the original graph",
+   "enwiki": "Complement graph",
+   "id": "Q902252",
+   "label": "complement graph",
+   "lastrevid": 2546594425,
+   "modified": "2026-09-16T09:22:19Z"
+  },
+  "Q913598": {
+   "aliases": [
+    "biclique"
+   ],
+   "description": "every vertex of first set attached to every vertex of second set",
+   "enwiki": "Complete bipartite graph",
+   "id": "Q913598",
+   "label": "complete bipartite graph",
+   "lastrevid": 2446565293,
+   "modified": "2025-12-24T13:56:08Z"
+  },
+  "Q915474": {
+   "aliases": [],
+   "description": "arithmetic function related to the divisors of an integer",
+   "enwiki": "Divisor function",
+   "id": "Q915474",
+   "label": "divisor function",
+   "lastrevid": 2548026771,
+   "modified": "2026-09-20T20:41:09Z"
+  },
+  "Q930173": {
+   "aliases": [],
+   "description": "theorem",
+   "enwiki": "Muirhead's inequality",
+   "id": "Q930173",
+   "label": "Muirhead's inequality",
+   "lastrevid": 2523564672,
+   "modified": "2026-07-27T18:42:01Z"
+  },
+  "Q939272": {
+   "aliases": [],
+   "description": "matrix that shows the relationship between two classes of objects",
+   "enwiki": "Incidence matrix",
+   "id": "Q939272",
+   "label": "incidence matrix",
+   "lastrevid": 2463622868,
+   "modified": "2026-02-15T10:22:34Z"
+  },
+  "Q958394": {
+   "aliases": [],
+   "description": "graphs formed by a hypercube's edges and vertices",
+   "enwiki": "Hypercube graph",
+   "id": "Q958394",
+   "label": "hypercube graph",
+   "lastrevid": 2453756862,
+   "modified": "2026-01-10T21:43:59Z"
+  },
+  "Q965866": {
+   "aliases": [],
+   "description": "word game",
+   "enwiki": "Word ladder",
+   "id": "Q965866",
+   "label": "Word ladder",
+   "lastrevid": 2558332822,
+   "modified": "2026-10-18T09:23:26Z"
+  }
+ }
+}

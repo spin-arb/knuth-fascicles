@@ -1,0 +1,81 @@
+{
+ "fetched": "2026-12-08T13:04:20Z",
+ "endpoint": "https://query.wikidata.org/sparql",
+ "labels": [
+  "Stanford GraphBase",
+  "strict partition",
+  "perfect partition",
+  "binary partition",
+  "partition into distinct parts",
+  "self-conjugate partition",
+  "Landau's theorem",
+  "pentagonal number theorem",
+  "Pentagonal number theorem",
+  "Ehrlich's swap method",
+  "Chase's sequence",
+  "MMIXAL",
+  "Shannon–Lupanov theorem",
+  "Lupanov's theorem",
+  "multiset permutation",
+  "permutation of a multiset",
+  "rank of a partition",
+  "crank of a partition",
+  "Temperley's curve",
+  "limit shape",
+  "Durfee rectangle",
+  "joint partition",
+  "P-partition",
+  "Bonferroni inequalities",
+  "Bonferroni inequality",
+  "Erdős–Lehner theorem",
+  "MacMahon's master theorem",
+  "vector partition",
+  "multipartition",
+  "Wang–Wang theorem",
+  "orthogonal Latin squares",
+  "mutually orthogonal Latin squares",
+  "Ramanujan's 1ψ1 summation",
+  "Ramanujan's psi sum",
+  "partition Gray code",
+  "revolving door algorithm",
+  "q-binomial theorem",
+  "graphical sequence",
+  "degree sequence"
+ ],
+ "rows": [
+  {
+   "item": "Q282649",
+   "enwiki": "Pentagonal number theorem",
+   "desc": "theorem",
+   "label": "pentagonal number theorem",
+   "s": "pentagonal number theorem"
+  },
+  {
+   "item": "Q615342",
+   "enwiki": "Mutually orthogonal Latin squares",
+   "desc": "pair of orthogonal Latin squares of the same order such that no two cells contain the same ordered pair",
+   "label": "Graeco-Latin square",
+   "s": "orthogonal Latin squares"
+  },
+  {
+   "item": "Q13368642",
+   "enwiki": "Degree sequence",
+   "desc": "nonincreasing sequence of vertex degrees",
+   "label": "degree sequence",
+   "s": "degree sequence"
+  },
+  {
+   "item": "Q114043610",
+   "enwiki": "Bonferroni inequalities",
+   "desc": "generalization of the union bound",
+   "label": "Bonferroni inequalities",
+   "s": "Bonferroni inequalities"
+  },
+  {
+   "item": "Q112977092",
+   "desc": "a partition of n, whose elements uniquely generate 1,2,...n",
+   "label": "perfect partition",
+   "s": "perfect partition"
+  }
+ ]
+}

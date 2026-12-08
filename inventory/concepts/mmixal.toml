@@ -19,6 +19,10 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "68N15", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "wikidata", code = "Q1322057", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: MMIX's assembly language" },
+  { scheme = "wikipedia", code = "en:MMIX", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: MMIX's assembly language" },
+  { scheme = "wikidata", code = "Q165436", match = "broadMatch", standing = "provisional", evidence = "Wikidata item 'assembly language' (any low-level programming language in which there is a very strong correspondence between the instructions in the language and the architecture's machine code instructions), enwiki sitelink en:Assembly_language, fetched from Special:EntityData rev 2567652699 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an assembly language" },
+  { scheme = "wikipedia", code = "en:Assembly_language", match = "broadMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q165436 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an assembly language" }
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

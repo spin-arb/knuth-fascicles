@@ -19,5 +19,7 @@ relations = [
 facets = [
   { scheme = "msc2020", code = "11Y11", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Primality'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
   { scheme = "msc2020", code = "11A41", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Primes'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "wikidata", code = "Q1333681", match = "broadMatch", standing = "provisional", evidence = "Wikidata item 'Trial division' (primality test), enwiki sitelink en:Trial_division, fetched from Special:EntityData rev 2306483585 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's table of primes is built by trial division" },
+  { scheme = "wikipedia", code = "en:Trial_division", match = "broadMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1333681 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's table of primes is built by trial division" }
 ]
 merged_into = ""

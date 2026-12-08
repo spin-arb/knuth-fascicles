@@ -1,0 +1,11 @@
+concept	A	match	source	note
+distinct-part-partition	A000009	relatedMatch	terms	counts the record's partitions into distinct parts, q(n), whose generating function prod (1+z^k) the record states
+euler-distinct-odd-partition-theorem	A000009	relatedMatch	terms	the common count of the theorem's two classes (distinct parts, odd parts); both computed from the record's generating functions and equal to the entry
+self-conjugate-partition	A000700	relatedMatch	terms	counts self-conjugate partitions by the generating function (1+z)(1+z^3)(1+z^5)... stated in the record (answer 15)
+binary-partition	A018819	relatedMatch	terms	counts partitions of n into powers of 2, the record's definition
+perfect-partition	A002033	relatedMatch	terms	counts perfect partitions of n, computed as ordered factorizations of n+1 per the record's answer 67; the record's n = 5 example (3 perfect partitions) agrees
+jacobi-cube-identity	A010816	relatedMatch	terms	the coefficient sequence of prod (1-z^k)^3, the left side of the record's identity
+sum-of-divisors-function	A000203	exactMatch	terms	the concept is the arithmetic function sigma(n) itself
+graphical-degree-sequence	A004251	relatedMatch	terms	counts graphical nonincreasing sequences of length n (Erdos-Gallai); its terms for n = 1..9, less the 9 all-zero sequences, sum to the record's 6,058 graphical out of 33,089
+landau-tournament-theorem	A000571	relatedMatch	terms	counts the score vectors that the record's majorization criterion admits, computed by Landau's condition for m <= 10
+sum-product-equation	A033179	relatedMatch	record	the record's answer-69 list 2, 3, 4, 6, 24, 114, 174, 444 of n < 10^9 with only the trivial solution

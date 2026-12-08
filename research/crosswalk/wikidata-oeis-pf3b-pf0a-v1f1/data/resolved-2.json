@@ -1,0 +1,266 @@
+{
+ "endpoints": [
+  "https://query.wikidata.org/sparql",
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T13:02:07Z",
+ "items": {
+  "Q1082910": {
+   "desc": "decomposition of an integer as a sum of positive integers",
+   "enwiki": "Integer partition",
+   "label": "integer partition",
+   "p31": []
+  },
+  "Q1096862": {
+   "desc": "probability distribution",
+   "enwiki": "Gumbel distribution",
+   "label": "Gumbel distribution",
+   "p31": []
+  },
+  "Q1256780": {
+   "desc": "door, typically consists of three or four doors that hang on a central shaft and rotate around a vertical axis within a cylindrical enclosure",
+   "enwiki": "Revolving door",
+   "label": "revolving door",
+   "p31": []
+  },
+  "Q140744": {
+   "desc": "any function whose domain is the positive integers and whose range is a subset of the complex numbers",
+   "enwiki": "Arithmetic function",
+   "label": "arithmetic function",
+   "p31": []
+  },
+  "Q1541162": {
+   "desc": "computing function triggered by an interrupt",
+   "enwiki": "Interrupt handler",
+   "label": "interrupt handler",
+   "p31": []
+  },
+  "Q166507": {
+   "desc": "Wikimedia glossary list article",
+   "enwiki": "Glossary of graph theory",
+   "label": "glossary of graph theory terms",
+   "p31": [
+    "Q63254493"
+   ]
+  },
+  "Q175263": {
+   "desc": "particular way of storing and organizing data in a computer",
+   "enwiki": "Data structure",
+   "label": "data structure",
+   "p31": []
+  },
+  "Q177929": {
+   "desc": "abstract data type",
+   "enwiki": "Stack (abstract data type)",
+   "label": "stack",
+   "p31": [
+    "Q827335"
+   ]
+  },
+  "Q1854385": {
+   "desc": "standard division algorithm",
+   "enwiki": "Long division",
+   "label": "long division",
+   "p31": [
+    "Q3526714"
+   ]
+  },
+  "Q1994695": {
+   "desc": "preorder on vectors of real numbers",
+   "enwiki": "Majorization",
+   "label": "majorization",
+   "p31": []
+  },
+  "Q20202373": {
+   "desc": "mathematical representation",
+   "enwiki": "Ferrers diagram",
+   "label": "Ferrers diagram",
+   "p31": [
+    "Q976981"
+   ]
+  },
+  "Q212130": {
+   "desc": "type of (mathematical) permutation with no fixed element",
+   "enwiki": "Cyclic permutation",
+   "label": "cyclic permutation",
+   "p31": []
+  },
+  "Q3447554": {
+   "desc": "program interrupt caused by an exceptional condition",
+   "enwiki": "Trap (computing)",
+   "label": "trap",
+   "p31": []
+  },
+  "Q3527170": {
+   "desc": "Wikimedia disambiguation page",
+   "enwiki": "Sylvester's theorem",
+   "label": "Sylvester's theorem",
+   "p31": [
+    "Q4167410"
+   ]
+  },
+  "Q4925248": {
+   "desc": "an algorithm that generates all permutations of a finite set",
+   "enwiki": "Steinhaus–Johnson–Trotter algorithm",
+   "label": "Steinhaus–Johnson–Trotter algorithm",
+   "p31": [
+    "Q24034552",
+    "Q41883552"
+   ]
+  },
+  "Q518706": {
+   "desc": "q-analog of the Pochhammer symbol",
+   "enwiki": "Q-Pochhammer symbol",
+   "label": "q-Pochhammer symbol",
+   "p31": [
+    "Q11348",
+    "Q3491352",
+    "Q3737844"
+   ]
+  },
+  "Q622506": {
+   "desc": "graph that consists of a single cycle",
+   "enwiki": "Cycle graph",
+   "label": "cycle graph",
+   "lastrevid": 2455809865,
+   "p31": []
+  },
+  "Q6575256": {
+   "desc": "A number equal to the product of the sum and product of its digits",
+   "enwiki": "Sum-product number",
+   "label": "sum-product number",
+   "p31": []
+  },
+  "Q7003418": {
+   "desc": "data structure which is a linear collection of data elements, called nodes, each pointing to the next node by means of a pointer",
+   "enwiki": "Linked list",
+   "label": "linked list",
+   "p31": [
+    "Q6554356"
+   ]
+  }
+ },
+ "titles": {
+  "Arithmetic function": {
+   "item": "Q140744",
+   "via": "sitelink"
+  },
+  "Cyclic permutation": {
+   "item": "Q212130",
+   "via": "sitelink"
+  },
+  "Data structure": {
+   "item": "Q175263",
+   "via": "sitelink"
+  },
+  "Euler's pentagonal number theorem": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Ferrers diagram": {
+   "item": "Q20202373",
+   "via": "sitelink"
+  },
+  "Frobenius coordinates": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Glossary of graph theory": {
+   "item": "Q166507",
+   "via": "sitelink"
+  },
+  "Gray code#Combinatorial Gray codes": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Gumbel distribution": {
+   "item": "Q1096862",
+   "via": "sitelink"
+  },
+  "Hook (combinatorics)": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Integer partition": {
+   "item": "Q1082910",
+   "via": "sitelink"
+  },
+  "Interrupt handler": {
+   "item": "Q1541162",
+   "via": "sitelink"
+  },
+  "Landau's theorem on tournaments": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Lexicographic permutation": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Linked list": {
+   "item": "Q7003418",
+   "via": "sitelink"
+  },
+  "Long division": {
+   "item": "Q1854385",
+   "via": "sitelink"
+  },
+  "Majorization": {
+   "item": "Q1994695",
+   "via": "sitelink"
+  },
+  "Odd cycle": {
+   "item": "Q622506",
+   "via": "ItemByTitle"
+  },
+  "Q-Pochhammer symbol": {
+   "item": "Q518706",
+   "via": "sitelink"
+  },
+  "Restricted partition": {
+   "item": "Q1082910",
+   "via": "ItemByTitle"
+  },
+  "Revolving door": {
+   "item": "Q1256780",
+   "via": "sitelink"
+  },
+  "Score sequence": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Shannon's counting argument": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Stack (abstract data type)": {
+   "item": "Q177929",
+   "via": "sitelink"
+  },
+  "Stanford GraphBase (software)": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Steinhaus–Johnson–Trotter algorithm": {
+   "item": "Q4925248",
+   "via": "sitelink"
+  },
+  "Strict integer partition": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Sum-product number": {
+   "item": "Q6575256",
+   "via": "sitelink"
+  },
+  "Sylvester's theorem": {
+   "item": "Q3527170",
+   "via": "sitelink"
+  },
+  "Trap (computing)": {
+   "item": "Q3447554",
+   "via": "sitelink"
+  }
+ }
+}
