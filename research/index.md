@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 126 investigations: their recorded findings (580), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 128 investigations: their recorded findings (586), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 126
-- **Recorded findings**: 580
-- **Tool files**: 341
+- **Investigations**: 128
+- **Recorded findings**: 586
+- **Tool files**: 347
 - **Cited by concept records**: 47
 
 ## classification-crosswalk
@@ -18,6 +18,7 @@ The canonical records cite the investigations that established them. Each invest
 | [Correction: cycle-cover's Wikidata and Wikipedia match strength](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/cycle-cover-match-correction/) | – | – | – |
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | – | 1 | 25 |
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
+| [Regenerated MSC2020 codes extract (after the pf7a tractable-CSP records)](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-pf7a-tractable/) | – | – | – |
 | [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
 | [pf0a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0a-facets-second-reader/) | 2 observation | 3 | 1 |
@@ -143,6 +144,7 @@ The canonical records cite the investigations that established them. Each invest
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [pf8a-ex225-sb-m3](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf8a-ex225-sb-m3/) | 3 observation, 1 oracle, 1 operation, 1 conjecture | 6 | – |
 | [pf9b-ex40-pdi-counts](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf9b-ex40-pdi-counts/) | 4 observation, 1 operation, 1 oracle | 2 | – |
 
 ## reproduce-and-verify

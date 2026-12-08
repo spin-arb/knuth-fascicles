@@ -217,6 +217,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "01A40",
+     "kf:label": "History of mathematics in the 15th and 16th centuries, Renaissance",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'History of mathematics in the 15th and 16th centuries, Renaissance'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -331,6 +332,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "11Y11",
+     "kf:label": "Primality",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Primality'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -339,6 +341,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "11A41",
+     "kf:label": "Primes",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Primes'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -12901,6 +12904,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C07",
+     "kf:label": "Vertex degrees",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.29, p.30: builds a graph with a prescribed degree sequence or reports that the sequence is not graphical (Havel's method); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
@@ -16373,6 +16377,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C15",
+     "kf:label": "Coloring of graphs and hypergraphs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: a bipartite graph ('bigraph') is defined as a 2-partite, that is 2-colourable, graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
@@ -19718,6 +19723,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.95-96: clones and relational clones in CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.95-96: Pol(Gamma) is always a clone and closed sets of relations are relational clones, used for CSP tractability (pp.95-96): a secondary, computer-science placement; match judged agree (match strength remains a classification judgement)"
@@ -22011,6 +22017,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C07",
+     "kf:label": "Vertex degrees",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: states that Algorithm H succeeds on every graphical degree sequence, proved by majorization of reduced sequences; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
@@ -22087,6 +22094,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N19",
+     "kf:label": "Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -22095,6 +22103,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N15",
+     "kf:label": "Theory of programming languages",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -22502,6 +22511,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.87-90: computing polymorphisms and gadgets of constraint languages; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.87-90: the indicator problem I_k(Gamma) is a CSP whose solutions are the k-ary polymorphisms of Gamma and which yields gadgets (pp.87-88): universal algebra applied to computing; match judged agree (match strength remains a classification judgement)"
@@ -22842,6 +22852,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.86-88: operations preserving relations, the universal-algebra tool for CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.86-88: operations preserving the relations of a CSP, which 'give us a key to understanding why CSPs can sometimes be solved efficiently' (p.86); match judged agree (match strength remains a classification judgement)"
@@ -23020,6 +23031,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C15",
+     "kf:label": "Coloring of graphs and hypergraphs",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.41-42: CSP with constraints u != v is 'precisely the problem of coloring a graph with d colors'; the encodings are compared on 3-colouring Sierpinski gasket graphs; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
@@ -27592,6 +27604,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "06A15",
+     "kf:label": "Galois correspondences, closure operators (in relation to ordered sets)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.92-93: polarities, closures and the Galois correspondence of closed sets; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Galois correspondences, closure operators (in relation to ordered sets)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.92-93: polarities between subsets of A and B induced by a relation, closures, and the order-reversing correspondence 'called a Galois connection' (p.93); the class also covers closure operators, so it is broader; match judged agree (match strength remains a classification judgement)"
@@ -27600,6 +27613,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.95: the Pol-Inv correspondence used for CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.95: the Pol-Inv polarity ('relation x is preserved by operation y') pairs closed sets of relations with clones in the CSP theory; match judged agree (match strength remains a classification judgement)"
@@ -28074,6 +28088,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C15",
+     "kf:label": "Coloring of graphs and hypergraphs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17, p.35: k-colourable (k-partite) graphs defined on p.17; chromatic number defined on p.35 for hypergraphs and graphs; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
@@ -28441,6 +28456,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C07",
+     "kf:label": "Vertex degrees",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.29: a sequence is graphical when some graph on 1..n has those vertex degrees; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
@@ -29629,6 +29645,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C65",
+     "kf:label": "Hypergraphs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.32, p.33: hypergraphs defined as vertex sets with arbitrary subsets as edges, with incidence matrices, bipartite incidence graphs and duals; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
@@ -30275,6 +30292,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N20",
+     "kf:label": "Theory of compilers and interpreters",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Theory of compilers and interpreters'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -31954,6 +31972,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.104: generating Maltsev-closed relations from forkings; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.104: if R has a Maltsev polymorphism, any subset with the same forkings is a seed of R; used for the compact Maltsev stubs of CSP solving (pp.104-105); match judged agree (match strength remains a classification judgement)"
@@ -32031,6 +32050,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-101: generating relations from small seeds under a polymorphism; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.99-101: if R has a k-ary NU polymorphism, any subset with the same (k-1)-wise projections is a seed (p.99); basis of stubs and Algorithm N (pp.100-102); match judged agree (match strength remains a classification judgement)"
@@ -32331,6 +32351,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C07",
+     "kf:label": "Vertex degrees",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30: a lemma that graphical degree sequences stay graphical under majorization; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
@@ -33404,6 +33425,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08B05",
+     "kf:label": "Equational logic, Mal'tsev conditions",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.103: Mal'tsev identities; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Equational logic, Mal'tsev conditions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.103: a ternary operation with f(x,x,y) = y = f(y,x,x) (198): the Mal'tsev identities that name this class; match judged agree (match strength remains a classification judgement)"
@@ -33412,6 +33434,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.103-105: Maltsev polymorphisms in CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.103-105: Maltsev polymorphisms give compact stubs and Algorithm M for CSPs; match judged agree (match strength remains a classification judgement)"
@@ -34027,6 +34050,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "06A12",
+     "kf:label": "Semilattices",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Semilattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.83: the generalisation to semilattice-closed relations; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Semilattices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.83: the generalisation from total order to a partial order with least upper bounds, 'called a semilattice' (p.83; semilattice-closed CSPs p.84): secondary; match judged agree (match strength remains a classification judgement)"
@@ -35510,6 +35534,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68M01",
+     "kf:label": "General theory of computer systems",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'General theory of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -35644,6 +35669,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N25",
+     "kf:label": "Theory of operating systems",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Theory of operating systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -35866,6 +35892,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N20",
+     "kf:label": "Theory of compilers and interpreters",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Theory of compilers and interpreters'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -36007,6 +36034,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68M20",
+     "kf:label": "Performance evaluation, queueing, and scheduling in the context of computer systems",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Performance evaluation, queueing, and scheduling in the context of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -36082,6 +36110,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N15",
+     "kf:label": "Theory of programming languages",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -37711,6 +37740,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08B05",
+     "kf:label": "Equational logic, Mal'tsev conditions",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.97-98: near-unanimity, Taylor and Maroti identities as Mal'tsev-type conditions; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Equational logic, Mal'tsev conditions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.97-98: NU, WNU and lax WNU operators are defined by identities (182), (183), alongside lax Taylor terms and lax Maroti pairs (p.98): Mal'tsev-type conditions; match judged agree (match strength remains a classification judgement)"
@@ -37719,6 +37749,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: polymorphism conditions for CSP tractability; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: LWNU polymorphisms are the tractability criterion of Theorem D; match judged agree (match strength remains a classification judgement)"
@@ -42120,6 +42151,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.90: universal-algebraic criterion for hardness; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.90: defined through polymorphisms and indicator problems: a universal-algebraic criterion for hardness; match judged agree (match strength remains a classification judgement)"
@@ -49203,6 +49235,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N15",
+     "kf:label": "Theory of programming languages",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -49211,6 +49244,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68N01",
+     "kf:label": "General topics in the theory of software",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "MSC2020 'General topics in the theory of software'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
@@ -54837,6 +54871,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "08A70",
+     "kf:label": "Applications of universal algebra in computer science",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: universal-algebraic characterisation of tractability; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: the NP-complete half 'follows from advanced theories of universal algebra'; match judged agree (match strength remains a classification judgement)"
@@ -55216,6 +55251,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "06A15",
+     "kf:label": "Galois correspondences, closure operators (in relation to ordered sets)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.93: the correspondence theorem for Galois connections; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Galois correspondences, closure operators (in relation to ordered sets)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.93: one-to-one inclusion-reversing correspondence between closed subsets of A and of B, 'called a Galois connection'; match judged agree (match strength remains a classification judgement)"
@@ -55865,6 +55901,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C15",
+     "kf:label": "Coloring of graphs and hypergraphs",
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: Theorem B: a graph is bipartite (2-colourable) if and only if it has no odd cycle; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
