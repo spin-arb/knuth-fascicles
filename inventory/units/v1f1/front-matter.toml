@@ -1,0 +1,21 @@
+id = "v1f1:front-matter"
+work = "v1f1"
+section = "front-matter"
+title = "Front matter (title, copyright and preface pages i-v, and the contents page 1)"
+parent = "v1f1"
+pages = "i-v, 1"
+editions = ["v1f1 printed fascicle (Addison-Wesley 2005 and later printings), page keys from err1f1 heads; span from the 2004 draft (fasc1.ps.gz)"]
+incorporated_into = "unknown"  # see _work.toml
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err1f1.textxt", "sources/registry.tsv:fasc1.ps.gz", "inventory/units/v1f1/_work.toml", "research/errata/locator-repairs/README.md"]
+notes = """Span from _work.toml (front matter i-v with the preface at iii-v; contents on p.1, before Section 1.3´ begins on p.2), observed in the 2004 draft; that the printed fascicle keeps it is provisional (err1f1 keys ii to v here agree with it). 7 err1f1 rows locate here: err1f1.textxt:5-10 on pages ii-v, and err1f1.textxt:11, keyed at p.1, whose change (the 2017 printing's page numbers set on the wrong sides) runs from p.1 through all following pages."""

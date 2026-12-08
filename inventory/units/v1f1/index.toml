@@ -1,0 +1,21 @@
+id = "v1f1:index"
+work = "v1f1"
+section = "index"
+title = "Index"
+parent = "v1f1"
+pages = "127-134"
+editions = ["v1f1 printed fascicle (Addison-Wesley 2005 and later printings), page key from err1f1 heads; span from the 2004 draft (fasc1.ps.gz)"]
+incorporated_into = "unknown"  # see _work.toml
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:err1f1.textxt", "sources/registry.tsv:fasc1.ps.gz", "inventory/units/v1f1/_work.toml", "research/errata/locator-repairs/README.md"]
+notes = """Span from _work.toml (index pages 127-134 in the 2004 draft); that the printed fascicle keeps it is provisional. 1 err1f1 row locates here: err1f1.textxt:114, a collected list of index changes keyed at p.127 and following."""
