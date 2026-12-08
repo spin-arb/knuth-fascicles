@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "27f536c9814102a6274e9020b956974073e4e192",
+ "generated_from": "6f4bedf43aed5dc6ceb8eb88ecc89c9b8322e846",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -197891,7 +197891,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 8 adds why the construction cannot make all later digits 9.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -197925,7 +197925,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 11 says a power of ten begins with 1.99999... rather than equals it.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -197942,7 +197942,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Step E1 of the algorithm in answer 28 is restated to initialise x, y and k with the largest value of x and the nearest approximation y0.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -197976,7 +197976,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 26 is replaced by the closed form of the product with its justification.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -197993,7 +197993,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 31 gains a consequence, Chebyshev's monotonic inequality, with its 1882 reference.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198010,7 +198010,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 3-5 of answer 43 give a new derivation via exercise 40 at x = 1 and exercise 33.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198027,7 +198027,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 4 is replaced by a two-line proof using parts (e) and (f).",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198146,7 +198146,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 2 of answer 64 moves the base case from n = 1 to n = 0.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198163,7 +198163,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 2 of answer 66 changes a strict inequality y > n-1 to y >= n-1.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198180,7 +198180,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 67 adds a sharper but less memorable lower bound for a binomial coefficient.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198197,7 +198197,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 16 is replaced by a short closed form in harmonic numbers.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198231,7 +198231,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 34 points to exercises 4.5.3-52 and 5.4.2-10 and Section 7.1.3 for generalisations.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198248,7 +198248,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A reference in answer 21 is to the second edition (Blackie, 1951) rather than a 1956 Dover printing.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198265,7 +198265,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A volume number in answer 23 changes from 27 to 17 (1965).",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198282,7 +198282,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line -2 of answer 6 rewrites a generating function with 1/(1-e^(-t)).",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198469,7 +198469,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A MIX instruction in answer 3 loads INFO through rI3 rather than rI1.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -198486,7 +198486,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 49th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The closing remark of answer 9 is put in the past tense, about automatic programming systems of old.",
    "_file": "inventory/errata/all1-pre.ps.gz/p465-618.tsv"
   },
@@ -205400,12 +205400,12 @@
    "work": "v1",
    "page": "469",
    "location": "line 4 of answer 15(e)",
-   "unit": "v1:1.2.2",
-   "item": "v1:1.2.2:ans-15",
+   "unit": "v1:1.2.1",
+   "item": "v1:1.2.1:ans-15",
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 15(e) gets the correct order relation between two n-tuples.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205422,7 +205422,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The first line of answer 25 adds the condition that the quantity defined is positive.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205439,7 +205439,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A wrong variable in line 3 of answer 28 is corrected.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205507,7 +205507,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A difference in answer 19 is multiplied by an Iverson bracket for the condition m <= n.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205524,7 +205524,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 7-8 of answer 33 are replaced: the argument now uses a polynomial of degree n-2 with symmetric coefficients, citing exercise 1.2.9-10, and finishes over r = 0..n-1.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205541,7 +205541,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Two lines of an answer on p.473 are replaced by a complete-homogeneous-sum identity with a reference to Eq. 1.2.9-(33) and to Sylvester (1857).",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205558,7 +205558,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 40 begins with a citation of de Moivre's Doctrine of Chances (1738).",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205592,7 +205592,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 45 adds Cauchy's Oeuvres reference, later replaced by the original 1841 Exercices citation from the 24th printing.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205609,7 +205609,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The index range of a multiple sum in answer 46 is corrected.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205643,7 +205643,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 7 adds the equivalent condition in terms of the fractional parts of x and y.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205660,7 +205660,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A dropped letter (i for is) in answer 34 is fixed.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205677,7 +205677,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A summation range in answer 37 is corrected to exclude k = 0.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205694,7 +205694,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A missing factor i is restored in an exponential at the bottom of p.478.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -205711,7 +205711,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A typographic fix to the displayed formula in answer 42.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206000,7 +206000,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The Lovasz reference in answer 66 gets its year (1993).",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206017,7 +206017,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A generating function name in answer 12 is corrected from F to G.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206034,7 +206034,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The Fibonacci identity in answer 14 is restated in a simpler closed form.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206051,7 +206051,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 19 corrects the value of sin 72 degrees and adds another interesting angle with its sine and cosine.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206068,7 +206068,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 4 on p.494 is replaced by a corrected closed form with denominator 2x+1.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206085,7 +206085,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 34 notes that Section 7.2.1.7 shows the representation was implicitly known in 14th-century India.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206102,7 +206102,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 34 adds a pointer to Section 7.1.3.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206119,7 +206119,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An inequality in line 7 of answer 35 is corrected.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206136,7 +206136,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sum of binomials in line 8 of answer 35 gets its missing middle term.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206153,7 +206153,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Jean Bernoulli is named John Bernoulli in answer 36.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206170,7 +206170,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A missing divisor k! is restored in answer 5.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206204,7 +206204,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A function value on p.498 line 3 is written as a limit as x tends to 1.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206221,7 +206221,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 8 of p.498 is replaced by a corrected computation of a sum of roots of unity ending in a cotangent.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206238,7 +206238,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The variable of E_1 in answer 21 is z, not x.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206255,7 +206255,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 23 labels its first case as part (a).",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206272,7 +206272,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 2 of answer 6 is replaced by the corrected cumulant expansion of ln(q + pe^t).",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206289,7 +206289,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The argument of H' in answer 6 is t, not z.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206306,7 +206306,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A fraction in answer 8 is simplified to its correct form.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206323,7 +206323,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A stray closing bracket at the end of answer 13 is removed.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206340,7 +206340,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The characteristic-function identity in line 1 of answer 14 is rewritten correctly.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -206357,7 +206357,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A fraction in answer 15 is parenthesized as t^2/(2np).",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207615,7 +207615,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The range of a sum in answer 10 is corrected.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207632,7 +207632,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A new answer 11 gives the expected number counted as before, a simpler form, and the generating function, noting no simpler answer is apparent.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207649,7 +207649,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A square-root expression in line 1 of answer 14 is corrected (m and n interchanged).",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207666,7 +207666,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A power expression in line 5 of answer 14 is corrected.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207683,7 +207683,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A divisor n becomes n^2 on p.543 line -2.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207717,7 +207717,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"less\" becomes \"more\" in answer 17.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207904,7 +207904,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A term in line 4 of answer 21 gets a missing correction term.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207921,7 +207921,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Too much space before a word in answer 6 is reduced.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207955,7 +207955,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 1 of p.562 explains descendant of X as a proper ancestor or descendant.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -207972,7 +207972,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A new answer 13 lists the Dewey prefixes of a node.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -208023,7 +208023,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A punctuation fix after \"level order\" in answer 5.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -208040,7 +208040,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An asymptotic expression in line 9 of answer 11 is corrected.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -208057,7 +208057,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 12 names the steps correctly: between steps T2 and T3, and in step T5.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -208074,7 +208074,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"Visit\" is set without quotation marks in answer 13.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -208091,7 +208091,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 13's revised algorithm is called T' to distinguish it from Algorithm T of the text.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -208975,7 +208975,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 6 sets ROVER to LINK(Q) only if that is not null, otherwise to the head of the available list.",
    "_file": "inventory/errata/all1-prepre.ps.gz/p465-618.tsv"
   },
@@ -211214,7 +211214,7 @@
    "work": "v2",
    "page": "564",
    "location": "line 4",
-   "unit": "v2:answers",
+   "unit": "v2:3.3.2",
    "item": "v2:p564:l4",
    "nature": "cross-ref",
    "concepts": "none",
@@ -211231,12 +211231,12 @@
    "work": "v2",
    "page": "569",
    "location": "top half of page",
-   "unit": "v2:3.3.3",
+   "unit": "v2:3.3.2",
    "item": "v2:p569",
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Three formulas on the top half of p.569 change for the new sign convention of B_1.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211253,7 +211253,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A journal volume of an 1848 citation changes from 5 to 13.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211304,7 +211304,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A ratio in answer 8 is written with explicit parentheses, ((N-j-k)/(N-j)).",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211372,7 +211372,7 @@
    "nature": "math",
    "concepts": "floating-point-rounding",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 3-4 of answer 15 restate the claim about numbers v with (v rounded-times v) rounded-divided-by v differing from v.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211491,7 +211491,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 008 of the MIX code in answer 25 uses TEMP, and a related expression gains its subscript.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211508,7 +211508,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 110-111 of the MIX code in answer 26 use DEC1, j-1 and J1NN.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211695,7 +211695,7 @@
    "nature": "math",
    "concepts": "binary-gcd-algorithm",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 39 (after Penk) adds the assumption that u and v are positive.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211712,7 +211712,7 @@
    "nature": "bibliography",
    "concepts": "binary-gcd-algorithm",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A citation in answer 39 gives the journal's full title and page range.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211729,7 +211729,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 40 credits Eisenstein, in an 1850 letter to Stern, with the sequence later developed by Stern.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211848,7 +211848,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Graeffe's name and the title Die Auflosung are corrected.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211865,7 +211865,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 2 writes L and K with the plain notations lambda n = floor(lg n) and nu n instead of lambda(n) and nu(n).",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211916,7 +211916,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 60 credits Sedoglavic and Smirnov instead of Makarov.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211933,7 +211933,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 2-4 of answer 64 replace a polynomial identity for a fast bilinear algorithm.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -211950,7 +211950,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 26th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last paragraph of answer 67 is replaced: refinements give omega < 2.3729, with citations to 1990, 2015 and 2021 papers.",
    "_file": "inventory/errata/all2-pre.ps.gz/p538-725.tsv"
   },
@@ -218138,7 +218138,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The Whitworth citation is shortened to refer to problem 667 of Choice and Chance.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218155,7 +218155,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An exponent is regrouped from -ic^3 t^3 to -i c3 t on p.569.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218172,7 +218172,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A range is corrected from j >= 8 to j >= 3 on p.569.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218189,7 +218189,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A year is corrected from 1093 to 1953 on p.570.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218206,7 +218206,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 32 gives an explicit example: X and Y taking values -n and m with given probabilities, and an explanation in terms of golf.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218240,7 +218240,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A journal abbreviation is capitalized in answer 9.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218257,7 +218257,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last three lines of answer 3 are replaced by cases m = 9 and m = 9q with their multipliers and spectral values.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218495,7 +218495,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A name is corrected to David Seneschal in answer 29.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218512,7 +218512,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A preprint is replaced by Lecture Notes in Comp. Sci. 1470 (1998) at the end of answer 31.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218546,7 +218546,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 8 sets n to n - 1 and N to N - X - 1 instead of decreasing both by 1.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218563,7 +218563,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A factor (x+1) is corrected to (x-1) in answer 13.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -218580,7 +218580,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "New answer 18 to the naive shuffle exercise: (a) merging oriented trees, (b) collections of 1- and 2-cycles, (c) binary search trees, with counts, citing Robbins-Bolker (1981) and Goldstein-Moews (2003).",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219090,7 +219090,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 14 a bound b^{2-p} is corrected to (1 + b^{-p}) b^{2-p}.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219294,7 +219294,7 @@
    "nature": "program",
    "concepts": "multiple-precision-division",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 1-5 of answer 25 are replaced by a MIX normalization sequence that handles v_{n-1} = b-1 and v_{n-1} = 0, with later lines renumbered.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219311,7 +219311,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"convex function\" is corrected to \"concave function\".",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219328,7 +219328,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 40's references become Schonhage and Vetter (1994) and Krandick and Jebelean (1996).",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219345,7 +219345,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 41 adds a 2-adic Newton iteration for the inverse w when b is a power of 2.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219362,7 +219362,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"signed-magnitude\" loses its hyphen in answer 41.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219379,7 +219379,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 43 xy/255 is corrected to uv/255 twice.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219634,7 +219634,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 39 step Y6 tests t1 <= 0 and the invariant gains 0 < u3 <= u, 0 < v3 <= v.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219651,7 +219651,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Two references in answer 39 are corrected from step Y2 to step Y1.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219668,7 +219668,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 7 F_k F_{n-k} is corrected to F_k F_{n+1-k}.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219685,7 +219685,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Hurwitz's method for multiplication by an arbitrary positive integer (Zurich, 1896) is cited.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219702,7 +219702,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 15 ends with a reference to J. Vuillemin (1988).",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219719,7 +219719,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A spurious n! is removed from an expression in 2F0.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219736,7 +219736,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A summation is corrected on line -3 of p.650.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219753,7 +219753,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 29 is replaced, using Euler summation and the von Mangoldt function to obtain the estimate.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219770,7 +219770,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 32 notes that Morse code was really invented by F. C. Gerke in 1848.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219787,7 +219787,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 5 and 6 of answer 34 add the Mobius factor and fix a sum.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219804,7 +219804,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A title is capitalized: Its Applications, in answer 35.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219821,7 +219821,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A clause about fractions with denominator < 287 is deleted from answer 39.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219838,7 +219838,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A citation's volume and year are corrected to 3 (1861).",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219855,7 +219855,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sentence adds that the Jacobi symbol equals 1 - 2d_n, before the remark on the dragon curve.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219872,7 +219872,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 45 refers to Corollary L rather than Theorem L.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219923,7 +219923,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 8's sieve uses X[M-1] and strict bounds k < M, j < M.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -219940,7 +219940,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 8 initializes k as well as j.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220416,7 +220416,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 4-5 of answer 20 are replaced, identifying u_j via an elementary symmetric function and bounding |u_j|.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220433,7 +220433,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An exponent is corrected in answer 21(e).",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220450,7 +220450,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A product c l(v) is written with an explicit dot.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220467,7 +220467,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A citation date is corrected to 1863, and T. Schonemann's independent discovery of Hensel's lemma with uniqueness (Crelle 32, 1846) is added.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220484,7 +220484,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 26 writes bitwise or as | and the shift as << rather than special symbols.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220518,7 +220518,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 10-11 of answer 32 are replaced: zeta is a root of g(x^p), so f(x) divides g(x^p), and by (5) f divides g(x)^p.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220535,7 +220535,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A value 09 is corrected to 08 in answer 2.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220875,7 +220875,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 60 names the index triple [k,i,j] and works with an (mn+sm) x (ns+mn) x (sm+ns) tensor.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220892,7 +220892,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A typographical change to z_{k3} in answer 64.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220909,7 +220909,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 66 \"sufficiently large N\" is corrected to \"sufficiently large n\".",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220943,7 +220943,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A derivative in answer 16 is corrected from R_{k+1}/V^n to R_k/V^{n+1}.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220960,7 +220960,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 19 names the coefficients partial Bell polynomials, citing Annals of Math. (2) 35 (1934).",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220977,7 +220977,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An imprint in answer 20 is rewritten as 224 (Paris, 1947).",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -220994,7 +220994,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list runs from the first printing of 1997 to January 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A forthcoming citation in answer 26 is completed as J. Symbolic Computation 26 (1998), 339-341.",
    "_file": "inventory/errata/all2-prepre.ps.gz/p538-725.tsv"
   },
@@ -222728,7 +222728,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The first lines of the page are rewritten to list the six vectors, divided by root 2, that stand for adjacent interchanges of the pairs 21, 31, 32, 41, 42, 43, whose sum gives the difference.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222745,7 +222745,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 23 a subscript is corrected: 1+2k_2 becomes 1+2k_4.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222762,7 +222762,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 28 names the quantity as total displacement.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222779,7 +222779,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 10 says some smallest k>1 rather than some k>1.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222796,7 +222796,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 18 says each of the n_j elements rather than all elements.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222830,7 +222830,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The first sentence of answer 3 is replaced by a generating-function derivation of the alternating sum of Eulerian numbers, giving a closed form in a Bernoulli number.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222847,7 +222847,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 3 corrects the sign and form of its Bernoulli-number expression.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222864,7 +222864,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 23 adds an 1879 Comptes Rendus citation before the journal it already cited.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222881,7 +222881,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A line is added to answer 23 explaining that row n counts up-down permutations by their last element.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222898,7 +222898,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A citation in answer 30 adds page and section numbers to a paper number.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -222983,7 +222983,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Two remarks after the program in answer 10 are reworded: the time saved is usually insignificant, only O(log N), unless a condition holds.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -223017,7 +223017,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A line of the program in answer 12 jumps to 8B instead of 4B.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -223204,7 +223204,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 13 says alternately rather than alternatively.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -223442,7 +223442,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A subscript in an inequality between q values in answer 30 is corrected (j-k-1 becomes j-k+1).",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -223459,7 +223459,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the 27th printing of 2011 to the 45th of 2022)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A numerical value 1-e^-1-e^-2 is stated as approximately, not exactly, 0.4968.",
    "_file": "inventory/errata/all3-pre.ps.gz/p584-747.tsv"
   },
@@ -229239,7 +229239,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 11's condition is restated with the product of sigmas and the order of the p(i).",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229256,7 +229256,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 14 writes two multisets with braces instead of parentheses.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229273,7 +229273,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 15 cites Theorem 2.3.4.2D and Lemma 2.3.4.2E.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229290,7 +229290,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 2 becomes q = n - m and q = n - m + 1.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229307,7 +229307,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The sum in line 1 of answer 11 ranges over t_1, ..., t_(k-1) >= 1.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229324,7 +229324,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 6, 7 and 9 of answer 11 are replaced by corrected formulas for E_k(n) and their generating function E(z,x).",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229511,7 +229511,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 23 says \"row k from the bottom\" and a sum starts at n >= 0.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229681,7 +229681,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sign in answer 41 changes to n - (length.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229698,7 +229698,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A Lecture Notes citation on p.614 is replaced by Algorithmica 13 (1995).",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229732,7 +229732,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sentence giving the variance of the stated sum is added at the end of answer 7.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229749,7 +229749,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Local symbols throughout answer 10's program are renamed.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229766,7 +229766,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A spacing fix in NT - S - C.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229783,7 +229783,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "g_(n-1) becomes g_(n-1)(z) in answer 15.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229800,7 +229800,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 7-8 of answer 29 are replaced by Ciura's experiments: increments 229 96 41 19 10 4 1 minimize the 7-pass B_ave and 737 176 69 27 10 4 1 the total time.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229817,7 +229817,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The T in the frequency column of answer 31 should be centered.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229834,7 +229834,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"is the\" becomes \"is\" in answer 31.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229936,7 +229936,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 41 gets a part label (a) and three corrected formulas.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -229987,7 +229987,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A citation becomes Philosophical Mag. (3) 34.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -230004,7 +230004,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A value 05 becomes 06 in answer 12.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -230191,7 +230191,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"Uber\" is lowercase in a German title in answer 54.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -230208,7 +230208,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "R_(i+1) becomes R_(l+1) in answer 55.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -231398,7 +231398,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A logarithm base in answer 9 is typeset correctly.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -231415,7 +231415,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A closing bracket is added at the end of answer 11.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -231704,7 +231704,7 @@
    "nature": "wording",
    "concepts": "sperners-theorem",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"Sperner's Lemma\" becomes \"Sperner's Theorem\" in answer 1.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -231721,7 +231721,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"And If\" becomes \"And if\" in answer 4.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -231738,7 +231738,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 10 adds that Kirkman wrote in response to Woolhouse's more general problem in the Lady's and Gentleman's Diary (1844-1847), still unsolved.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -231755,7 +231755,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 18(e) has 32 x 16 = 512.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -231772,7 +231772,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings; the list covers the first printing of 1998 to the 27th printing of 2011)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"yields on\" becomes \"yields an\" in answer 18.",
    "_file": "inventory/errata/all3-prepre.ps.gz/p584-747.tsv"
   },
@@ -250421,7 +250421,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A new paragraph on empty sums with reversed bounds and the additivity of ranges is appended to answer 1.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250438,7 +250438,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 25 says each index variable is bound to a particular summation sign.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250472,7 +250472,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 35 a sup becomes max.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250489,7 +250489,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 44 gains a pointer to Grinberg's alternative proof and the identity it uses.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250506,7 +250506,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "This formula would becomes the value of this sum of ceilings would.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250523,7 +250523,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A stray page-number prefix in a citation is removed.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250693,7 +250693,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 9 is replaced by a conditional expression that is 0 for n = 0 and -1/n otherwise.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250710,7 +250710,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 20 is shortened to end at 239, dropping the text that ran on to 321.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250744,7 +250744,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 31 is added: use exercise 11.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250761,7 +250761,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A journal issue number is added to the citation.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250778,7 +250778,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 37 is replaced by a citation of Schwenk in Fibonacci Quarterly.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250795,7 +250795,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A book title is corrected to Invention Nouvelle en l'Algebre.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250812,7 +250812,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In the last two sums the index condition becomes k at least 0.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250829,7 +250829,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The reference at the end of answer 21 is replaced by a citation of Knopp, section 66.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250846,7 +250846,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The reference to equation 1.2.6-(45) adds that both sides are multiplied by n factorial.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250863,7 +250863,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 3 of answer 10 is replaced by a corrected displayed formula involving harmonic and Bernoulli numbers.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -250880,7 +250880,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Term becomes factor in answer 11.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -251203,7 +251203,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later v1 printings (file note: most already made)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 12 gets a new beginning with a binomial-sum average computation, running onto page 543.",
    "_file": "inventory/errata/err1.textxt/p465-616.tsv"
   },
@@ -251232,7 +251232,7 @@
    "work": "v1",
    "page": "562",
    "location": "bottom line",
-   "unit": "v1:answers",
+   "unit": "v1:2.3",
    "item": "v1:p562",
    "nature": "wording",
    "concepts": "none",
@@ -267178,8 +267178,8 @@
    "work": "v2",
    "page": "628",
    "location": "line 9 of answer 39",
-   "unit": "v2:answers",
-   "item": "v2:p628",
+   "unit": "v2:4.3.1",
+   "item": "v2:4.3.1:ans-39",
    "nature": "history",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
@@ -267195,7 +267195,7 @@
    "work": "v2",
    "page": "629",
    "location": "bottom line",
-   "unit": "v2:answers",
+   "unit": "v2:4.3.1",
    "item": "v2:p629:l-1",
    "nature": "math",
    "concepts": "none",
@@ -267234,7 +267234,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The claim is narrowed to multiplying many, but not all, regular continued fractions.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267251,7 +267251,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Names the function 2F0 as a hypergeometric function.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267268,7 +267268,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An issue number is dropped from a volume-20 journal citation.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267382,8 +267382,8 @@
    "work": "v2",
    "page": "686",
    "location": "line 1 of answer 26",
-   "unit": "v2:answers",
-   "item": "v2:p686",
+   "unit": "v2:4.6.2",
+   "item": "v2:4.6.2:ans-26",
    "nature": "notation",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
@@ -267404,7 +267404,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Diplomarbeit in Mathematics becomes \"Diplomarbeit in Mathematik\".",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267421,7 +267421,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "States that the argument holds for any multiset and corrects a page range 2-3 to 2-4.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267455,7 +267455,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An answer is stated for odd numbers n_1..n_m.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267472,7 +267472,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Adds Clift's website on addition chains.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267489,7 +267489,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An arXiv preprint citation is replaced by its journal version, Linear Algebra and Its Applications 438 (2013).",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267506,7 +267506,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Adds a modern reference proving border rank 10 for T(2,2,3) and 14 for T(2,3,3).",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267523,7 +267523,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The border-rank remark is updated: rank of T(2,2,2) is 7 and that of T(3,3,3) is at least 17.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -267540,7 +267540,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "unknown (file note: most already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "New answer 29: row operations leave the determinant unchanged, and a substitution turns the given function into 1/(1-wz) so the determinant is 1.",
    "_file": "inventory/errata/err2.textxt/p537-737.tsv"
   },
@@ -280115,8 +280115,8 @@
    "work": "v3",
    "page": "594",
    "location": "amplify line 10 of answer 16",
-   "unit": "v3:answers",
-   "item": "v3:p594:ans-16",
+   "unit": "v3:5.1.1",
+   "item": "v3:5.1.1:ans-16",
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "recent printings (file note)",
@@ -280132,8 +280132,8 @@
    "work": "v3",
    "page": "594",
    "location": "line 2 of answer 20",
-   "unit": "v3:answers",
-   "item": "v3:p594:ans-20",
+   "unit": "v3:5.1.1",
+   "item": "v3:5.1.1:ans-20",
    "nature": "typo",
    "concepts": "none",
    "incorporated": "unknown",
@@ -280149,7 +280149,7 @@
    "work": "v3",
    "page": "595",
    "location": "and top of page 596",
-   "unit": "v3:answers",
+   "unit": "v3:5.1.1",
    "item": "v3:p595",
    "nature": "answer",
    "concepts": "none",
@@ -280166,8 +280166,8 @@
    "work": "v3",
    "page": "610",
    "location": "first two lines of answer 22",
-   "unit": "v3:answers",
-   "item": "v3:p610:ans-22",
+   "unit": "v3:5.1.4",
+   "item": "v3:5.1.4:ans-22",
    "nature": "answer",
    "concepts": "none",
    "incorporated": "recent printings (file note)",
@@ -280184,11 +280184,11 @@
    "page": "612",
    "location": "line $-5$ of answer 33",
    "unit": "v3:5.1.4",
-   "item": "v3:p612:ans-33",
+   "item": "v3:5.1.4:ans-33",
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "recent printings (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A cited page range start changes (40-70 to 49-70); the page also holds 5.1.4's Algorithm H answer, so the unit is the page-matched section.",
    "_file": "inventory/errata/err3.textxt/p584-700.tsv"
   },
@@ -280200,8 +280200,8 @@
    "work": "v3",
    "page": "615",
    "location": "line $-2$ of answer 45",
-   "unit": "v3:5.2",
-   "item": "v3:p615:ans-45",
+   "unit": "v3:5.1.4",
+   "item": "v3:5.1.4:ans-45",
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "recent printings (file note)",
@@ -280472,8 +280472,8 @@
    "work": "v3",
    "page": "727",
    "location": "in lines 3--8 of answer 34",
-   "unit": "v3:answers",
-   "item": "v3:p727:ans-34",
+   "unit": "v3:6.3",
+   "item": "v3:6.3:ans-34",
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
@@ -280489,8 +280489,8 @@
    "work": "v3",
    "page": "736",
    "location": "line 2 of answer 43",
-   "unit": "v3:answers",
-   "item": "v3:p736:ans-43",
+   "unit": "v3:6.4",
+   "item": "v3:6.4:ans-43",
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
@@ -312362,6 +312362,36 @@
     "research/errata/locator-repairs/tools/apply.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/locator-repairs/"
+  },
+  {
+   "path": "research/errata/v1-v3-answer-numbering/",
+   "programme": "errata-resolution",
+   "title": "LOG: errata-resolution--v1-v3-answer-numbering",
+   "log": "research/errata/v1-v3-answer-numbering/LOG.md",
+   "findings": [
+    {
+     "kind": "operation",
+     "statement": "Pooling the observed answer rows and anchors of all three current-edition errata lists of a volume, plus within-section answer order (rule N), iterated to a fixed point, decides 217 answer-page rows of Volumes 1-3 to one section (205 raised to observed, 12 placed or corrected), with order and numbering pre-checks at 0 violations.",
+     "evidence": "research/errata/v1-v3-answer-numbering/tools/place.py; data/decisions.tsv; data/precheck.tsv",
+     "assumptions": "answers follow contents order and, within a section, exercise order; the three lists of an edition share pagination (corroborated by 0 violations)"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "err3.textxt:40 (p.615, answer 45) is 5.1.4's new answer 45, not 5.2's: a page anchor on a shared page placed it wrongly; the anchor table's row \"615 5.2 A3 err3.textxt:40\" rests on that placement.",
+     "evidence": "research/errata/v1-v3-answer-numbering/README.md; inventory/errata/all3-pre.ps.gz/p584-747.tsv (all3-pre:103-105)",
+     "assumptions": "none beyond rule N"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "Appendix C names a program by its algorithm's section, so an answer-page \"Program 2.3.1C, 572-573\" can sit in a later section's answers; all1-prepre:551 (p.572, answer 12) contradicts the 2.3.1 anchor otherwise. Anchors from Appendix C programs should not decide answer sections alone.",
+     "evidence": "research/errata/v1-v3-answer-numbering/LOG.md (14:25Z, 14:40Z); sources/registry.tsv:1-appc.ps.gz",
+     "assumptions": "the head's page and answer number are right as printed"
+    }
+   ],
+   "tools": [
+    "research/errata/v1-v3-answer-numbering/tools/place.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/v1-v3-answer-numbering/"
   },
   {
    "path": "research/errata/v1-v3-contents-units/",
