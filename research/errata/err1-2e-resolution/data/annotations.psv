@@ -1,0 +1,507 @@
+4|@p|new-text|none|Plan: the preface to be revised extensively for the third edition to reflect the actual scope of the books.
+5|@p|notation|none|Abbreviations for frequently cited journals and conferences are added (SICOMP, FOCS, SODA, STOC, Crelle).
+6|@p|new-text|none|The explanation of exercise ratings gains a remark: the rating modulo 5 measures the amount of detailed work, so a lower-rated exercise can take longer while a higher one needs more creativity.
+7|@p|exercise|none|The Notes on the Exercises' sample exercise 4 is rerated from a research problem to a higher-mathematics rating below the research level.
+8|@p|new-text|none|A new epigraph for the foot of the page, from Hercule Poirot (1934).
+9|@p|cross-ref|none|In the contents, the star marking section 2.3.4.2 is removed.
+10|p|typo|none|A name is put in the correct order (Augusta Ada).
+11|p|history|none|The etymology of algorithm is rewritten: al-Khwarizmi's full name, the Khwarizm region, his algebra book, with Zemanek's notes on his life.
+12|alg-E|algorithm|none|The last step of Algorithm E, also in Fig. 1, is renamed from Interchange to Reduce.
+13|p|wording|none|A word (rigmarole) is added to a list.
+14|p|new-text|none|A reactive process, interacting continually with its environment, is added as an example of a nonterminating computational method; a word is corrected to incommensurable.
+15|p|wording|none|A clause is extended: or dynamically as the algorithm runs.
+16|p|notation|none|Plan: equation numbers to be set in oldstyle digits throughout the books.
+17|eq-2|math|none|The formal definition (2) of a computational method for Euclid's algorithm is corrected.
+18|p|bibliography|none|Markov's theory of algorithms is cited as his 1954 book, revised by Nagorny (1984, English 1988).
+19|ex-3|wording|none|Exercise 3 says rename the values instead of interchange.
+20|p|math|none|A definition is extended to C2 simulates C1.
+21|p|bibliography|none|A new paragraph introduces Concrete Mathematics (2nd ed., 1994), to be cited as CMath.
+22|p|typo|none|A plural becomes singular.
+23|p|typo|none|A plural becomes singular.
+24|p|history|none|Weakest preconditions (Dijkstra, 1975-1976) are described as the backwards counterpart of Floyd's assertions.
+25|p|history|none|Turing's 1949 comments on program verification are cited, with Morris and Jones's commentary.
+26|p|new-text|none|A Turing quotation (1950) on assertions and proof is inserted before the exercises.
+27|p|math|none|A running-time bound is restated in terms of n.
+28|p|new-text|none|A new paragraph introduces complex numbers, real and imaginary parts and absolute value.
+29|eq-7|math|none|The numerical values in (7) are corrected.
+30|p|notation|none|Plan: adopt Ramshaw and Hoare's interval notation, as in Concrete Mathematics.
+31|ex-11|math|none|An equality in exercise 11 becomes an approximation.
+32|p|history|none|The idea is traced to Henry Briggs's logarithm tables (1624).
+33|p|notation|none|Plan: use sums with limits above and below as well as relational subscripts.
+34|p|history|none|The notation for sums with definite limits is credited to Fourier (1820), not Lagrange.
+35|p|wording|none|A clause is made more precise.
+36|p|math|none|A range gains a lower bound.
+37|ex-30|exercise|none|Exercise 30 is replaced by Binet's 1812 identity, with the Cauchy-Schwarz inequality as a special case.
+38|ex-47|new-exercise|none|New exercise 47 (Krattenthaler): a determinant evaluation and its generalization.
+39|p|notation|none|Plan: adopt the perpendicular sign for relatively prime numbers.
+40|ex-19|notation|none|A congruence in exercise 19 is written with the modulo notation.
+41|ex-28|notation|none|A congruence in exercise 28 is written with the modulo notation.
+42|p|math|none|A summation range is corrected.
+43|ex-38|exercise|none|Exercise 38 is replaced by Busche's 1909 floor-sum identity, with Hermite's identity as a special case.
+44|ex-49|new-exercise|none|New exercise 49: functions satisfying two laws are the floor or the ceiling on the rationals.
+45|p|new-text|none|A footnote reports Pratt's suggestion to call permutations perms.
+46|p|cross-ref|none|A pointer to exercise 24 for a simple proof of a weaker result is added.
+47|p|wording|none|A phrase is changed to less common.
+48|eq-15|math|none|The limit formula (15) for the Gamma function is restated.
+49|eq-16|new-text|none|A new paragraph on complex factorials and the reflection formula (16).
+50|eq-17|new-text|none|A new paragraph: 1/Gamma is entire, and Hankel's contour integral (17).
+51|p|bibliography|none|Dutka's 1984 history of the Gamma function is cited.
+52|p|math|none|Any integer becomes any positive integer.
+53|ex-18|history|none|A year in exercise 18 is corrected (1655).
+54|ex-21|history|none|Exercise 21's formula is credited to Arbogast (1800).
+55|ex-23|new-exercise|none|New exercise 23: prove the reflection formula from the sine product.
+56|ex-24|new-exercise|stirling-approximation|New exercise 24: simple bounds on n! between powers of n over e.
+57|p|typo|none|Manner becomes matter.
+58|p|typo|none|A Chinese name is respelt.
+59|p|history|none|The early history of binomial coefficients: Pingala's Chandah-sutra is named, with a reference.
+60|eq-18|math|none|A term in equation (18) is corrected.
+61|p|math|none|Plan: state these identities in more general form, as in Concrete Mathematics, so that (22) applies at a later step.
+62|p|wording|none|A condition is restated as n a nonnegative integer.
+63|p|notation|none|Plan: introduce Iverson's bracket notation (in Section 1.2.3) and use it as in Concrete Mathematics, keeping the Kronecker delta.
+64|p|new-text|none|New material: closed forms for some sums with negative upper index, and the Gosper-Zeilberger algorithm for deciding closed forms (CMath 5.8).
+65|eq-20|math|none|Equation (20) is identified as a trinomial coefficient on both sides.
+66|p|new-text|stirling-subset-number|Plan: introduce hypergeometric functions, rename Stirling numbers as cycle and subset numbers with Karamata's 1935 notation, and trim the expansion formulas.
+67|p|bibliography|none|The caption of a table cites Barton, David and Merrington (1960, 1963).
+68|p|notation|none|The Beta function's B is set in roman type in 14 places.
+69|ex-53|math|none|A line of exercise 53 is replaced by corrected binomial values at one half.
+70|ex-56|wording|none|Exercise 56 says combinatorial number system.
+71|ex-58|exercise|none|Exercise 58 is rerated and asks also for q-nomial generalizations of identities (17) and (21).
+72|ex-59|math|none|A recurrence in exercise 59 is corrected.
+73|ex-63|exercise|none|Exercise 63 is replaced by a double-sum binomial identity.
+74|ex-65|new-exercise|none|New exercises 65-66: a binomial inequality for real arguments, and the bound n choose k at most (ne/k)^k.
+75|ex-67|new-exercise|none|New exercise 67 (De Moivre): the mean absolute deviation of the binomial distribution in closed form.
+76|p|bibliography|none|Lines are replaced by a pointer to CMath 6.5 for Euler's results.
+77|ex-13|exercise|none|Exercise 13 is rerated from M22 to HM22.
+78|p|history|none|Fibonacci's book is said to have been published, and its title spelt Liber Abaci.
+79|p|history|none|A new paragraph: the Fibonacci numbers were known earlier to Indian scholars of rhythm (Gopala, Hemachandra).
+80|p|history|none|Kepler's 1611 remark on the numbers is cited from The Six-Cornered Snowflake.
+81|p|history|none|Simon Jacob (died 1564) knew that the ratio of successive Fibonacci numbers approaches the golden ratio.
+82|p|bibliography|none|A reference's publisher is corrected (Carnegie Institution, 1919).
+83|p|history|none|Cassini's identity is said to have been mentioned by Kepler in 1608 before Cassini published it.
+84|ex-29|notation|none|Exercise 29 introduces Lucas's Fibonomial coefficients with binomial-like notation and recurrence; the same notation change applies to exercise 30 and the answers on page 492.
+85|p|bibliography|none|A citation adds T. Motzkin.
+86|ex-35|exercise|none|Exercise 35 is rerated and restricted to nonnegative numbers, asking about representations of integers.
+87|ex-40|new-exercise|none|New exercises 40-42: a min-max recurrence, Matiyasevich's formula for shifting Fibonacci representations, and Klarner's simultaneous representation.
+88|p|math|none|A modulus sign is added.
+89|p|wording|none|Sequence becomes series.
+90|p|math|none|A summation range is corrected.
+91|p|cross-ref|none|A pointer to (17) and (18) is added.
+92|eq-25|math|none|Equation (25) is generalized with an extra parameter m.
+93|p|bibliography|none|Generalizations including sums of harmonic numbers are cited (Zave 1976; Spiess 1990).
+94|p|new-text|none|Plan: more on convolution polynomials, pointing to new exercises in Section 4.7.
+95|p|notation|none|Plan: introduce the coefficient-extraction notation [z^n] G(z), citing Knuth's 1994 paper on its use.
+96|eq-35|math|none|A passage is replaced by a recurrence (35) for the h's obtained by differentiating (34).
+97|p|bibliography|none|Pointers to CMath Chapter 7 and Wilf's generatingfunctionology are added.
+98|p|new-text|none|A quotation from Wilf (1989) on generating functions as clotheslines precedes the exercises.
+99|ex-11|exercise|none|Exercise 11 is replaced: express the S's in terms of the h's and find the coefficients.
+100|ex-20|new-exercise|none|New exercise 20: coefficients expressing a power-sum generating function.
+101|ex-21|exercise|none|The former exercise 11 becomes exercise 21.
+102|ex-22|new-exercise|none|New exercise 22 (Carlitz): multiple binomial sums with closed forms via polynomials f_m and g_m.
+103|ex-23|new-exercise|none|New exercises 23-26: generating-function identities with the coefficient notation, and an open exploration of extending it.
+104|alg-M|algorithm|none|Algorithm M (finding the maximum) is restated with the largest index rule and new step texts.
+105|p|math|none|Clarifications: the probabilities P_nk are named and their recurrence stated.
+106|fig-10|figure|none|A value in Fig. 10's caption is corrected.
+107|p|math|none|The rth moment is said to be that of A+1, with its formula.
+108|p|new-text|none|A sentence on reasoning about probabilities with more complicated algorithms is added.
+109|p|cross-ref|none|An equation number is freed for reuse.
+110|eq-21|math|none|The derivation of the statistics of the uniform distribution is simplified via Taylor's theorem (new (21)).
+111|p|new-text|none|A new paragraph defines expected value, variance, probability generating functions as expectations, and probability via Iverson brackets.
+112|p|math|none|A remark that the bound improves on Chebyshev's inequality is added.
+113|eq-24|new-text|none|New material: the tail inequalities (24)-(25) with proofs, and Kolmogorov's general principle.
+114|ex-6|exercise|none|Exercise 6 is replaced: the third semi-invariant of three distributions.
+115|ex-12|exercise|none|Exercises 11 and 12 swap; the new 12 relates moments and cumulants via Arbogast's formula.
+116|ex-13|exercise|none|Exercise 13 is restated with probability generating functions and a corrected limit and reference.
+117|ex-19|new-exercise|none|New exercises 19-20: left-to-right maxima and inverse permutations, and fast computation of a maximum difference.
+118|ex-21|new-exercise|none|New exercise 21: mixtures of distributions.
+119|ex-22|new-exercise|none|New exercises 22-24 applying the tail inequalities (binomial, Poisson trials, negative binomial).
+120|p|history|none|A year is corrected (1892 to 1894).
+121|eq-14|new-text|none|A new paragraph: asymptotic series for factorial powers (14)-(15) valid although divergent, with Knuth's 1992 reference; the old (14) is renumbered (16).
+122|p|notation|none|Plan: introduce Omega and Theta notations here and in the index to notations.
+123|ex-11|cross-ref|none|An equation reference in exercise 11 is renumbered.
+124|ex-12|new-exercise|none|New exercise 12 (B. F. Logan): an exact series for rising and falling powers of complex numbers.
+125|p|bibliography|none|A Latin academy name is completed.
+126|p|history|none|Bernoulli numbers are credited to Jacques Bernoulli's posthumous Ars Conjectandi.
+127|p|math|none|The hypothesis for the remainder estimate after (13) is corrected.
+128|eq-16|math|none|The asymptotic formula for harmonic numbers is restated, with a new (16).
+129|p|math|none|A sign factor is added to a formula.
+130|ex-3|exercise|none|Exercise 3 is reworded: the Euler summation remainder is no larger than the last term when the derivative has constant sign.
+131|ex-8|new-exercise|stirling-approximation|New exercise 8: the central binomial coefficient asymptotically, in two ways.
+132|p|math|none|An analysis is called crude and two error terms are corrected.
+133|p|wording|none|Three becomes two.
+134|p|math|none|A variable is corrected.
+135|p|cross-ref|none|A pointer to exercise 20 for a simpler asymptotic derivation of Q(n) is added.
+136|p|bibliography|none|A reference is completed and Temme's papers are cited.
+137|p|typo|none|A hyphen is added to North-Holland.
+138|ex-5|math|none|An error term in exercise 5 is corrected.
+139|ex-8|exercise|none|The first line of exercise 8 is replaced with a corrected hypothesis.
+140|ex-13|exercise|none|Exercise 13 is rerated from HM46 to HM42.
+141|ex-18|new-exercise|none|New exercise 18: two sums expressed with the Q function.
+142|ex-19|new-exercise|none|New exercises 19-20: Watson's lemma, and an asymptotic series for Q(n) from it.
+143|p|new-text|none|Plan: MIX to be replaced by the 64-bit RISC machine MMIX; the third edition will be MIX's last.
+144|p|program|none|An instruction operand is completed (believed to affect only the Indian student edition).
+145|p|wording|none|Record becomes block in three places.
+146|p|math|none|MUL, NUM and CHAR are all said to have the stated timing.
+147|table-1|table|none|Table 1 is to be replaced by the new table from Volume 2's endpapers, with listed changes to codes and timings.
+148|p|new-text|none|A literal constant is added as a further kind of address part.
+149|p|cross-ref|none|A reference is made to the OP field as in Table 1.3.1-1.
+150|p|typo|none|Facilate becomes facilitate.
+151|ex-19|exercise|none|Plan: the crossword-puzzle exercise 19 will generate PostScript output.
+152|p|notation|none|A notation for the identity permutation is introduced.
+153|p|table|none|The position of a marker in a table line is corrected.
+154|p|program|none|Program lines 57-58 are replaced.
+155|p|new-text|none|The definition of an inverse permutation is rewritten.
+156|alg-I|algorithm|none|A new Algorithm I and Program I (Huang's inverse in place, 1981) with a worked table and timing replace earlier material.
+157|p|algorithm|none|The comparison of running times is restated: Algorithm J about n ln n, Algorithm I linear.
+158|p|cross-ref|none|A list of algorithms drops I.
+159|p|typo|none|A quotation mark is moved.
+160|ex-32|new-exercise|none|New exercise 32: every permutation is near a cycle via products of adjacent transpositions.
+161|ex-33|new-exercise|none|New exercise 33: orthogonal sequences of permutations of five elements.
+162|ex-34|new-exercise|none|New exercises 34-36: transposing blocks of data by cycle structure, a three-block generalization, and a MIX subroutine compared with reversals.
+163|p|new-text|none|A Turing quotation (1945) on bugs precedes the exercises.
+164|p|wording|none|Clarifications on the input format of an example program.
+165|p|bibliography|none|A reference to chapters of another book is corrected.
+166|p|bibliography|none|A sentence is shortened to a reference.
+167|prog-21|program|none|An instruction in program line 21 is corrected (ENTA).
+168|p|new-text|none|Plan: an apology for the anachronistic MIX and its punched cards, to be improved by MMIX.
+169|p|wording|none|A remark on special timing constraints of devices (exercise 19) is added.
+170|p|math|none|A value is corrected.
+171|ex-19|exercise|none|Exercise 19 is replaced: buffering for short blocks on a rotating disk, with parameter cases.
+172|p|bibliography|none|A reference for the Harvard Mark I is added.
+173|p|history|none|A date is made more precise (1946 and 1947).
+174|p|history|none|Wheeler's subroutine linkage is dated to 1945 with a reference.
+175|p|wording|none|Before becomes before or after.
+176|p|bibliography|none|An open question is answered by Rosenstiehl and Tarjan (1984).
+177|ex-14|new-exercise|none|New exercise 14: implement a queue with two stacks.
+178|p|math|none|A comparison becomes non-strict.
+179|p|algorithm|none|An improved overlap condition for stack reallocation.
+180|p|bibliography|none|Further study of Algorithm G (Wise and Watson) and Fraenkel's paired stacks are cited.
+181|p|math|none|Three addresses are shifted by one.
+182|ex-13|exercise|none|Exercise 13 is rerated from M47 to HM42.
+183|p|wording|none|A clause is extended (two lists growing independently).
+184|p|wording|none|A sentence is reworded: the simplest linked list is a stack.
+185|p|cross-ref|none|A pointer to exercise 30 is added.
+186|p|program|none|A program comment's step reference is corrected.
+187|p|cross-ref|none|A pointer to a better topological sort in Section 7.4.1.
+188|p|history|none|A theorem is said to have been proved for infinite sets as well.
+189|p|cross-ref|none|A pointer to an exercise in Chapter 5 for handling the case with few passes.
+190|ex-30|new-exercise|none|New exercise 30: queue procedures when an empty queue has an undefined rear pointer.
+191|p|typo|none|A misprint in certain printings is corrected.
+192|prog-A|program|none|Corrections to Program A: labels and several lines replaced and renumbered.
+193|p|math|none|Coefficients in a timing formula are corrected.
+194|ex-10|math|none|Two bounds in exercise 10 are reduced by one.
+195|table-1|table|none|In Table 1 a misplaced line is moved and a label corrected.
+196|fig-12|figure|none|Fig. 12's shading, lost in the third column of nodes in the 2nd edition, is to be restored.
+197|p|program|none|A program line is replaced by two defining the storage pool after literals.
+198|p|bibliography|none|A new paragraph notes better sparse-matrix methods (Gustavson, 1978) and Chapter 7's graph algorithms.
+199|ex-20|notation|none|Array notation in exercise 20 uses brackets.
+200|ex-21|new-exercise|none|New exercise 21: a storage allocation function for n by n matrices of variable n.
+201|ex-22|new-exercise|none|New exercise 22 (Chowla, 1961): a polynomial enumerating k-dimensional index vectors by sum.
+202|ex-23|new-exercise|none|New exercise 23: allocation for an extendible matrix that never moves elements.
+203|ex-24|new-exercise|none|New exercise 24: the sparse array trick for implicitly zeroed arrays.
+204|p|wording|none|Plan: parent-child-sibling terminology to replace father-son-brother in the next edition.
+205|p|history|none|A name in a family tree is corrected (Charlotte).
+206|ex-20|wording|none|Exercise 20 says 0-2 tree instead of b-tree, five times.
+207|ex-22|exercise|none|Exercise 22 is replaced: binary trees and triangulations of a convex polygon.
+208|ex-23|new-exercise|none|New exercise 23 (Conway and Coxeter): frieze patterns correspond to binary trees.
+209|ex-24|new-exercise|none|New exercise 24: a representation of binary trees by halving A-series paper sheets.
+210|p|math|none|A condition adds that the link is nonnull.
+211|p|cross-ref|none|An equation number (9) is to be placed beside a tree diagram.
+212|prog-S|program|none|Small improvements to Program S (registers, labels, a timing count).
+213|p|algorithm|none|A step says the new node becomes the right child.
+214|p|cross-ref|none|A chapter reference is corrected (10 for 11).
+215|p|wording|none|A sentence about temporary storage in tree nodes is replaced.
+216|p|new-text|none|A quotation from Swainson (1835) on binary systems is inserted before Section 2.3.2.
+217|p|notation|none|Two symbols are corrected.
+218|ex-18|exercise|none|Exercise 18 is replaced: build a preorder doubly linked list from parent links, with an example.
+219|p|cross-ref|none|An equation reference is corrected ((3) for (5)).
+220|ex-2|cross-ref|none|A page range in exercise 2 is corrected.
+221|ex-19|exercise|none|Plan: exercise 19 to be replaced by exercises on the Tamari lattice (Pallo, 1986).
+222|p|bibliography|none|Kirchhoff's second law is given a reference (1845).
+223|p|bibliography|none|Applications of Theorem K to program profiling (Ball and Larus, 1994) are cited.
+224|p|cross-ref|none|The star is removed from the heading of Section 2.3.4.2.
+225|ex-18|history|none|An attribution in exercise 18 is deleted.
+226|ex-19|history|matrix-tree-theorem|Exercise 19's attribution is replaced by the name matrix tree theorem.
+227|ex-27|new-exercise|spanning-tree|New exercise 27: oriented subtree sums give a steady state of a random process (Markov chain tree theorem).
+228|ex-28|new-exercise|none|New exercise 28: a determinant whose expansion terms all have coefficient +1, characterized by oriented trees.
+229|p|history|none|Wang's tiling problems introduce tetrad types; domino becomes tetrad throughout the discussion, exercises and answers.
+230|eq-16|figure|none|The tree (16) and its canonical representation are replaced.
+231|eq-28|new-text|none|A new paragraph names the tree function T(y) (28) and cites Corless, Gonnet, Hare, Jeffrey and Knuth (1996).
+232|p|history|none|Joyal's theory of species (1981) and Bergeron, Labelle and Leroux's book (1997) are described.
+233|ex-18|math|none|A sequence in exercise 18 is corrected to match the new example.
+234|ex-26|math|none|Values in exercise 26 are corrected.
+235|ex-28|exercise|none|Exercise 28 is titled bipartite trees.
+236|ex-29|math|none|A hypothesis in exercise 29 is clarified (fixed t).
+237|p|typo|none|With becomes than.
+238|p|bibliography|none|Huffman's paper (1952 Proc. IRE) is cited.
+239|p|algorithm|none|Huffman's construction with two queues for sorted weights, and minimum-variance tie-breaking (Schwartz, Markowsky), replaces lines.
+240|ex-10|math|none|Exercise 10 assumes nonnegative weights.
+241|ex-12|exercise|none|Exercise 12 gets a rating.
+242|ex-13|new-exercise|none|New exercises 13-17 on Huffman's algorithm: linear-time construction with negative weights, Hu-Tucker forest optimality, minimax variants, Hwang's majorization result, and Glassey-Karp concavity.
+243|p|bibliography|none|An English translation of a cited paper is added.
+244|p|bibliography|none|Page numbers are corrected.
+245|p|bibliography|none|Dates and pages of a reference are corrected.
+246|p|history|catalan-number|An-T'u Ming's encounter with Catalan numbers before 1750 is noted.
+247|p|history|none|A formula is credited to Sylvester (1857) instead of Borchardt.
+248|p|typo|none|Types becomes tuples.
+249|p|typo|none|A misprint (partic lar) is corrected.
+250|p|algorithm|none|Steps B4 and C4 need not stack items about to be removed.
+251|p|new-text|none|A new paragraph on copying garbage collection between two semispaces when live data is small.
+252|p|bibliography|none|Deutsch and Bobrow's deferred reference counting (1976) is cited.
+253|p|bibliography|none|Wiseman and Hiles (1968) is cited.
+254|p|history|none|Friedman and Wise's reference counting for self-referential Lists (1979) is noted.
+255|p|bibliography|none|Cohen's 1981 survey of garbage collection is cited.
+256|p|wording|none|A note that heap is used only in the priority-queue sense, not for the free storage pool.
+257|p|wording|none|A sentence is revised with a pointer to a contrary example in exercise 7.
+258|eq-3|figure|none|The shading in illustration (3) is too dark.
+259|p|wording|none|An assumption is reworded: each block equally likely to be deleted next.
+260|eq-15|math|none|The derivation of the fifty-percent rule is replaced with stationary-distribution reasoning.
+261|p|typo|none|Two words are corrected: "audition" to "condition", and a sentence break after "emergencies".
+262|p|wording|none|The phrase "areas" is qualified as areas of the same size.
+263|p|bibliography|none|References by Campbell, Shore and Nielsen are added.
+264|p|new-text|none|A new paragraph describes allocating sequentially within one half of memory and compacting into the other half.
+265|p|new-text|none|A new subsection on the distributed-fit method of Coffman and Leighton, with its overflow analysis via linear probing; the overflow subsection is relettered.
+266|p|cross-ref|none|A pointer is added to new exercises 42-43 on the bad worst case of best-fit compared with first-fit.
+267|p|bibliography|none|A new "For further reading" paragraph cites the survey of dynamic storage allocation by Wilson, Johnstone, Neely and Boles.
+268|ex-6|exercise|none|Exercise 6 is labelled with the name "Next fit".
+269|ex-28|exercise|none|Exercise 28 is corrected in two lines, adding that the sign of rA is unaffected and the execution time.
+270|ex-39|exercise|none|In exercise 39 N(n,m) is replaced by N(n,m)/n.
+271|p|math|none|"divisible by 2" is corrected to "not divisible by 2".
+272|p|new-exercise|none|New exercises 42 and 43 (Robson) on the worst-case memory needs of best-fit and first-fit.
+273|p|new-exercise|none|New exercise 44 asks for the slot sizes in the distributed-fit method for a continuous size distribution.
+274|p|history|none|A reference to Konrad Zuse's 1945 work with dynamically varying lists is added.
+275|p|history|none|The history of stacks is rewritten to credit Turing's Reversion Storage of the mid-1940s.
+276|p|history|none|Sutherland's doubly linked lists within larger nodes in Sketchpad (1963) are credited.
+277|p|history|none|The description of the A-1 three-address code is reworded as early machine languages and an extended three-address code.
+278|p|wording|none|A sentence beginning "In recent years" is deleted.
+279|p|bibliography|none|The van Wijngaarden reference is completed and Ritchie's history of C is added.
+280|p|history|none|Two words are corrected and a new paragraph describes Kolmogorov's graph machines (1952-53) and their relation to linking automata.
+281|ans-4|bibliography|none|Answer 4 of the notes on the exercises cites LeVeque, Ribenboim and Wiles's proof of Fermat's Last Theorem.
+282|ans-3|answer|none|A better answer to exercise 1.1-3: the remainder step is simplified and two steps are deleted.
+283|ans-9|answer|none|Lines of answer 9 are replaced with a corrected simulation of computational method C1 by C2.
+284|ans-9|bibliography|none|Answer 9 cites Floyd and Beigel's The Language of Machines for another approach to simulation.
+285|p|cross-ref|none|A note that the extended algorithm computes the regular continued fraction of its inputs, with a pointer to Section 4.5.3.
+286|p|math|none|The assertions are corrected to carry a bound on T with constants for A3-A6.
+287|ans-3|answer|none|A better answer to exercise 1.2.2-3 notes that the text has not defined the quantity.
+288|ans-11|answer|none|Answer 11 is qualified by the condition that the digits of x agree with log10 2.
+289|ans-25|answer|none|New answer 25 on the precision quantity in the logarithm algorithm.
+290|ans-28|answer|none|Answer 28 is replaced by an algorithm E for computing b to the power x with the auxiliary table.
+291|p|math|none|The error analysis of the exponential algorithm is rewritten and the table entry ln(2^k/(2^k-1)) is expanded as a series.
+292|p|bibliography|none|References to Linskii and to METAFONT: The Program are added.
+293|ans-3|answer|none|Answer 3 is corrected on which values of n squared occur.
+294|ans-10|answer|none|Answer 10 is replaced: rule (d) assumes n is nonnegative, so the derivation fails for n=-1.
+295|ans-30|answer|none|New answer 30 relates a double-sum identity to the case m=2 of exercise 46.
+296|p|history|none|Notes credit Euler (letter to Goldbach, 1762) and Waring with anticipating Dr. Matrix's discovery.
+297|ans-33|bibliography|none|Answer 33 cites Sylvester (1857).
+298|ans-44|math|none|A subscript in line 2 of answer 44 is corrected.
+299|p|math|none|Two further index conditions are added.
+300|p|history|none|The Binet and Cauchy references are given, noting they presented their papers on the same day in 1812.
+301|ans-47|answer|none|New answer 47 evaluates a determinant generalizing Cauchy's, via Vandermonde reduction.
+302|ans-7|answer|none|Answer 7 is replaced by a direct floor-function derivation.
+303|ans-38|answer|none|Answer 38 is replaced by a proof with references to Crelle and to Hermite.
+304|p|bibliography|none|A reference "to appear" is completed with volume and pages.
+305|ans-41|math|none|A fraction in answer 41 is corrected to appear twice.
+306|ans-41|answer|none|Answer 41 lists other correct closed forms.
+307|ans-49|answer|none|New answer 49 characterizes functions satisfying the floor-like conditions on rationals, with Hamel's counterexample on the reals.
+308|ans-18|bibliography|none|Answer 18 cites Struik's source book for Wallis's heuristic proof.
+309|p|cross-ref|none|A sentence pointing to a table is deleted.
+310|p|history|none|The credit in an answer is corrected: the argument is attributed to H. S. Wall and the McEliece attribution is removed.
+311|p|history|none|The answer is rewritten to give Arbogast's original proof of the chain-rule formula and Faa di Bruno's rediscovery as a determinant.
+312|ans-23|answer|none|New answer 23: a product formula for the gamma function.
+313|ans-24|answer|none|New answer 24: product bounds for n^n/n! and n!/n^n.
+314|ans-11|bibliography|none|Answer 11 cites Knuth and Wilf on q-nomial and Fibonomial coefficients.
+315|ans-17|math|none|Lines of answer 17 are replaced by a corrected generating-function derivation of Vandermonde's convolution.
+316|ans-25|cross-ref|none|The closing lines of answer 25 point to the more general formulas in exercises 2.3.4.4-33 and 4.7-22.
+317|ans-31|history|none|Answer 31 credits the closed form of the sum to J. F. Pfaff (1797).
+318|p|notation|none|The beta function B is set in roman, not italics, in several answers.
+319|ans-42|answer|none|New answer 42 extends binomial coefficients to complex arguments by a double limit and states which identities survive (Ramshaw).
+320|ans-52|math|none|A constant in line 1 of answer 52 is corrected.
+321|ans-53|answer|none|New answer 53 derives part (b) from part (a).
+322|ans-56|answer|combinatorial-number-system|Answer 56 adds the greedy method for finding the representation and a pointer to Section 7.2.1.
+323|ans-58|math|none|An exponent in line 3 of answer 58 is corrected.
+324|ans-58|answer|gaussian-binomial-coefficient,basic-hypergeometric-series|Answer 58 is extended with q-nomial coefficient facts, Gauss's introduction of them, the q-nomial theorem and the Cauchy-Heine formula.
+325|ans-59|answer|none|A new answer to exercise 59 is given.
+326|ans-62|history|none|Answer 62 notes that L. J. Rogers had already published a more general formula (1895).
+327|ans-62|bibliography|none|A year in answer 62 is corrected from 1906 to 1907.
+328|ans-63|answer|none|New answer 63 points to Concrete Mathematics exercises 5.83 and 5.106.
+329|ans-65|answer|none|New answers 65 (Lovasz's binomial inequality) and 66 (sharper bounds on binomial coefficients).
+330|ans-67|answer|none|New answer 67 evaluates the mean deviation of the binomial distribution, with its history from De Moivre and Poincare.
+331|ans-11|answer|none|Answer 11 is replaced by a formula in harmonic numbers.
+332|ans-13|answer|none|New answer 13: differentiate and evaluate at x=1.
+333|ans-14|math|none|A harmonic-number index in answer 14 is corrected.
+334|ans-23|math|none|A harmonic-number index in line 2 of answer 23 is corrected.
+335|p|math|none|A note that the infinite product converges for all complex x.
+336|ans-19|answer|none|Answer 19 is completed with the derivation of v and the values of sin 36 and sin 72 degrees.
+337|ans-29|bibliography|none|Answer 29 cites E. Lucas (1878).
+338|p|bibliography|none|A reference to Jarden's Recurring Sequences is added before Riordan.
+339|ans-35|answer|none|Answer 35 adds how to represent reals in the golden-ratio number system and all-integer recursive rules for integers.
+340|ans-36|history|none|Answer 36 adds a formula for the kth letter and the history of the sequence (Bernoulli III, Markov, Stolarsky).
+341|ans-37|math|none|A subscript in line 3 of answer 37 is corrected.
+342|ans-40|answer|none|New answers 40-42: Fibonacci trees minimize a cost, Fibonacci shifting, and joint Fibonacci representations.
+343|ans-10|answer|none|Answer 10 corrects an equation reference and names Newton's identities with their source.
+344|ans-11|answer|none|Answer 11 is replaced by the coefficient formula for power sums and Girard's 1629 statement.
+345|ans-15|answer|none|Answer 15 adds a Kronecker-delta term and the special value of G_n at -1/4.
+346|ans-20|answer|stirling-subset-number|New answer 20 expresses the coefficient by Stirling subset numbers, Eq. 1.2.6-(41).
+347|ans-21|answer|none|The former answer 11 becomes answer 21.
+348|ans-22|answer|none|New answer 22: Carlitz's generalization of the binomial theorem via continuant polynomials, with his characteristic polynomial of right-justified binomial coefficients and Fibonomial coefficients.
+349|ans-23|answer|generating-function|New answers 23-26: an infinite-product generating function, binomial-sum identities proved by coefficient extraction (with Egorychev's book), and a pointer to Knuth in A Classical Mind.
+350|ans-6|answer|none|New answer 6 computes the third cumulant for the distributions (18) and (20).
+351|p|answer|none|Lines of an answer are reordered, exercise numbers corrected, and a sentence on central moments added.
+352|ans-13|answer|none|Answer 13's limit is rewritten via characteristic functions, with the Flajolet-Soria exponential-tail extension.
+353|ans-5|math|none|Answer 5's polynomial and its inequality conditions are corrected.
+354|ans-19|answer|none|New answers 19 and 20 relate left-to-right maxima of a permutation and right-to-left minima of its inverse.
+355|ans-21|answer|none|New answer 21: mean and variance of a mixture of distributions.
+356|ans-22|answer|none|New answers 22-24: Chernoff-type tail inequalities for the binomial distribution.
+357|ans-12|answer|none|New answer 12 for Section 1.2.11.1 cites AMM 99 (1992).
+358|ans-3|answer|none|New answer to exercise 1.2.11.2-3 bounds the Euler-Maclaurin remainder, with Bernoulli-polynomial notes and Steffensen.
+359|ans-7|answer|none|Answer 7 is rewritten to name Glaisher's constant with its source and closed form.
+360|ans-8|answer|none|New answer 8 for Section 1.2.11.2 gives the asymptotic series for the central binomial coefficient by two methods.
+361|ans-5|answer|none|Answer 5 is replaced by a bound on the remainder.
+362|ans-6|typo|none|A missing closing parenthesis in answer 6 is supplied.
+363|ans-7|cross-ref|none|A pointer "(cf. next exercise)" in answer 7 is deleted.
+364|ans-8|answer|none|Answer 8 is replaced by a solution of Simonovits using the mean value theorem.
+365|ans-9|cross-ref|none|Answer 9 points to answer 11 for another solution.
+366|ans-11|answer|none|Answer 11 is replaced by generalized Q and R functions with series expansions in Stirling numbers and second-order Eulerian numbers.
+367|ans-13|answer|none|New answer 13 cites Flajolet, Grabner, Kirschenhofer and Prodinger (1995).
+368|ans-18|answer|none|New answer 18 evaluates an Abel-type sum, a formula due to Cauchy (1826).
+369|ans-19|answer|none|New answers 19 and 20: an O(1/n) bound for Laplace-type integrals (Barnes, Watson) and Rousseau's derivation via Watson's lemma.
+370|ans-14|program|none|An instruction in lines 4-5 of answer 14 is deleted.
+371|ans-17|program|none|A conditional jump in answer 17(b) is corrected and the remark on a faster program is replaced by a 993-STZ example.
+372|ans-18|answer|none|Answer 18 adds the exception that the program itself lies in locations 0000-0015.
+373|ans-19|math|none|Two timing values in answer 19 are corrected.
+374|p|program|none|A bound is corrected and a table of constants with space and time is given.
+375|ans-25|wording|none|Answer 25 adds jumps on register parity and binary shifts and changes a reference from Chapter 7 to Section 7.1.
+376|ans-6|math|none|A symbol in line 3 of answer 6 is corrected.
+377|p|answer|none|The description of the last lines of the output is corrected.
+378|ans-10|answer|none|Answer 10 adds that a matrix with distinct elements needs only O(m+n) probes (Bienstock et al.).
+379|ans-14|program|none|Answer 14's Easter-date program is revised, partly due to J. Petolino, with a rewritten middle section and a driver routine.
+380|ans-15|answer|none|New answer 15: the first failing year of the Easter rule and Hill's 5,700,000-year period with the frequencies of dates.
+381|p|math|none|A digit of a numerical constant is corrected.
+382|p|answer|none|A remark is added that Rn(1/m) may be computed directly when m is small.
+383|p|history|none|Historical notes credit Haros (1802), Farey (1816) and Cauchy's proof for Farey series.
+384|p|program|none|Alphabetic constants in a program listing are shifted one space to the right.
+385|p|math|none|Two constants in an expression are corrected.
+386|p|bibliography|none|The answer adds that the method performs any permutation in situ and cites Cate-Twigg and Fich-Munro-Poblete.
+387|ans-22|answer|none|A better answer to exercise 22(d) drops an independence argument.
+388|p|math|none|A condition n at least 2m is added to an estimate.
+389|ans-23|answer|none|A better answer to exercise 23 corrects the integral and constant and notes Dickman's earlier computation of the same constant (1930).
+390|ans-23|answer|none|Answer 23 reports Gourdon's asymptotic series for the expected length of the longest cycle.
+391|ans-31|answer|none|New answers 31 and 32: a pointer to Concrete Mathematics 3.3, and Alpern's result on choosing exponents to merge cycles.
+392|ans-34|answer|none|New answers 34 and 35: in-place rotation and block interchange by following gcd cycles (Mohammed and Subi).
+393|ans-6|program|none|Lines 7 and 8 of answer 6 are replaced by a corrected instruction sequence.
+394|ans-33|answer|none|New answer 33: Barrington's construction representing Boolean functions by products of permutations of five elements.
+395|ans-1|program|none|Instructions in answer 1 are changed and a constant line added.
+396|p|program|none|An instruction is corrected to load I1REG.
+397|p|answer|none|The failure mode is corrected: the algorithm breaks down, possibly referring to the buffer during I/O.
+398|ans-18|wording|none|"active" and "idle" are interchanged in answer 18.
+399|ans-19|answer|none|New answer 19 gives the minimum number of buffers for steady input-compute-output, with the stated examples (cf. Itai and Raz).
+400|p|history|ballot-number|The answer credits De Moivre (1708-1711) with resolving the ballot problem, with his formula.
+401|ans-5|answer|none|Answer 5 adds Ramanan's characterization with m auxiliary storage locations besides a stack.
+402|ans-9|wording|none|Answer 9 is corrected: backwards gives the reverse of the inverse of the reverse.
+403|p|math|none|A factor x is inserted in a generating-function expression.
+404|ans-12|answer|none|Answer 12 is replaced by asymptotic series for the coefficients of a product of square roots, applied to bn.
+405|ans-14|answer|none|New answer 14: Melville's queue implemented with two stacks.
+406|ans-4|program|none|A field specification in answer 4(ii) is added.
+407|ans-11|math|none|The last line of answer 11 is replaced by a corrected generating function.
+408|ans-13|answer|none|New answer 13 cites Yao's asymptotic for two stacks sharing memory.
+409|ans-13|answer|none|New answer 13 gives the Shor-Kleitman upper bound with the lower bound and their conjecture.
+410|ans-23|answer|none|A better answer to exercises 23 and 24 revises the program steps.
+411|ans-30|answer|none|New answer 30: insertion and deletion for a queue with a front pointer.
+412|ans-5|history|none|The credit "Solution by B. Young" in answer 5 is replaced by a pointer to exercise 2.2.3-7.
+413|ans-9|answer|none|Answer 9 notes the anomalous failure when a coefficient is zero.
+414|ans-16|answer|none|Constants in answer 16 are corrected and a pointer to a faster algorithm in exercise 5.2.3-29 is added.
+415|p|wording|none|The answer explains exclusive or and other invertible operations on pointer fields, and two adjacent list heads.
+416|ans-1|program|none|A step setting Y from INFO(P) is added at the end of answer 1.
+417|ans-2|answer|none|Answer 2 is reworded and points to exercise 2.2.4-18 for two links in one field, making general deques possible.
+418|ans-3|math|none|A number in line 6 of answer 3 is corrected from 1398 to 1378.
+419|p|program|none|COL(P) is corrected to COL(P0).
+420|p|typo|none|A bracket in program comments is corrected.
+421|p|program|none|A comparison in a program comment is corrected.
+422|p|program|none|An operand field in line 55 of the program is corrected from COL to ROW.
+423|p|program|none|A program comment is corrected from COL to ROW with a strict inequality.
+424|p|program|none|A label in line 92 of the program is corrected.
+425|ans-17|answer|none|New answer 17: sparse matrix multiplication row by row, maintaining COL links (Schoor).
+426|ans-20|notation|none|Array notation in answer 20 is changed from parentheses to brackets.
+427|ans-21|answer|none|New answer 21: an allocation formula for growing square arrays, with Rosenberg and Strong's k-dimensional generalization.
+428|ans-22|answer|combinatorial-number-system|New answer 22 allocates tetrahedral arrays via the binomial number system.
+429|ans-23|answer|none|New answer 23: Otoo and Merrett's allocation function for arrays that grow in both dimensions.
+430|ans-24|answer|none|New answer 24: the verification-array trick for using an uninitialized array (Aho, Hopcroft and Ullman).
+431|ans-20|notation|none|"b-tree" in answer 20 is changed to "0-2 tree" five times.
+432|ans-22|answer|none|New answer 22: the correspondence between triangulated polygons and binary trees.
+433|ans-23|answer|none|New answer 23: the one-to-one correspondence between triangulated polygons and frieze patterns via 2x2 matrices L and R, with notes on continuants and Broline-Crowe-Isaacs.
+434|ans-24|answer|none|New answer 24: recursive half-size rotated drawings of binary trees, including H-trees (Brent and Kung).
+435|ans-5|answer|none|Answer 5 adds that reading Dewey labels as binary numbers gives level order.
+436|ans-11|answer|none|Answer 11 adds the interpretation as forest height and cites Flajolet-Odlyzko and Flajolet-Gao-Odlyzko-Richmond on tree heights.
+437|ans-13|answer|binary-tree-traversal|A better answer to exercise 13 (Araujo) gives postorder traversal with a last-visited pointer.
+438|ans-21|answer|binary-tree-traversal,prepostorder|Answer 21 is replaced by Morris's stackless traversal, Robson's method and Lindstrom-Dwyer triple-order traversal, with a pointer to prepostorder.
+439|ans-22|program|binary-tree-traversal|Answer 22 is replaced by a MIX program for Morris's traversal with its running time.
+440|ans-12|program|none|An operand in line 2 of answer 12 is corrected.
+441|p|program|none|The missing MIX program lines are supplied.
+442|p|program|none|A field specification RLINKT is added to program line 86.
+443|p|program|none|Program lines 93 to 100 are improved.
+444|ans-14|program|none|The execution counts and total time in answer 14 are corrected.
+445|ans-18|answer|none|New answer 18: converting a FATHER table into circular preorder lists, with a proof that preorder results.
+446|ex-18|exercise|none|"preorder" is corrected to "postorder" in line 5 of exercise 18.
+447|ans-7|figure|none|Two arrowheads in the Case 1 diagrams of answer 7 are reversed, and a page range is corrected.
+448|ans-12|answer|none|Indices in line 5 of answer 12 are corrected, with a note that c(i,j) means c(j,i) when j<i.
+449|ans-12|cross-ref|none|A planned pointer at the end of answer 12 to Section 7.5.4 on minimum spanning trees.
+450|ans-14|math|none|An edge label in the last line of answer 14 is corrected.
+451|ans-19|answer|matrix-tree-theorem|Answer 19 corrects a matrix entry and replaces deleted lines by a worked example of the determinant splitting.
+452|ans-19|history|matrix-tree-theorem|Answer 19's notes generalize to oriented forests and credit the matrix tree theorem to Tutte and Borchardt rather than Kirchhoff, with Sylvester's earlier work.
+453|p|bibliography|none|A reference to Dawson and Good (1957) is added.
+454|p|table|none|Row and column labels in the biggest matrix are corrected from 10 to 20.
+455|p|math|none|An index in the second-biggest matrix is corrected.
+456|ans-21|bibliography|none|Answer 21 cites Orlin's combinatorial proof.
+457|ans-23|history|none|Answer 23 credits the case m=2 to Flye Sainte-Marie (1894).
+458|p|math|none|A term f j+h is corrected to f j+d.
+459|ans-27|answer|none|New answer 27, placed before the answers for Section 2.3.4.3, proves a stationary-distribution identity for oriented trees.
+460|ans-28|answer|matrix-tree-theorem|New answer 28 counts oriented trees in a bipartite determinant, with Sylvester's 1857 conjecture and its misattribution to Cayley.
+461|ans-28|bibliography|none|An addendum to answer 28 connects the matrices to Property A in iterative methods (Hageman and Young).
+462|ans-3|wording|none|"upper half plane" is corrected to "right half plane" in answer 3.
+463|p|history|none|The tiling answer is reworded and Penrose's two aperiodic tiles (1974) are added with references.
+464|p|wording|none|A note that Kruskal proved a stronger result with a weaker form of embedding.
+465|p|bibliography|none|Dershowitz's application of the tree theorem to termination of algorithms is cited.
+466|ans-5|answer|series-parallel-graph|Answer 5 gives the number of series-parallel networks with n edges as 2cn (MacMahon).
+467|ans-6|answer|none|Answer 6 gives a simpler functional relation F(z^2)=2z+F(z)^2 (Wedderburn).
+468|ans-10|wording|none|"height" is corrected to "weight" three times in answer 10.
+469|ans-10|answer|none|Answer 10 adds that all s(X,Y) can be computed in O(n) steps to find centroids, citing Goldman.
+470|p|history|none|The formula is credited to L. Katz (1955).
+471|ans-29|cross-ref|none|A pointer after answer 29 to exercise 4.7-22 for more general results.
+472|ans-31|math|none|The generating function in line 2 of answer 31 is corrected and its series given.
+473|ans-31|bibliography|none|A journal title in answer 31 is completed.
+474|ans-31|history|none|Answer 31 notes that Hipparchus apparently computed the coefficient 103049, citing Stanley.
+475|p|history|none|The argument is credited to C. S. Peirce for binary trees and to Dvoretzky and Motzkin for t-ary trees.
+476|p|answer|none|Bergman's inductive proof is added.
+477|ans-4|math|none|An inequality in line 1 of answer 4 is made non-strict.
+478|ans-10|answer|none|Answer 10 places a ternary-tree figure and adds Hwang's generalization to any multiset of degrees.
+479|ans-12|answer|none|Answer 12 is replaced: internal path length divided by n, plus 1.
+480|ans-13|answer|none|New answers 13-17 on Huffman-type algorithms: a two-queue linear-time Huffman algorithm, generalized combining functions (Golumbic; Hu, Kleitman and Tamaki; Parker), an exchange proof and a concave recurrence.
+481|ans-5|wording|none|Answer 5 specifies an algorithm in a one-level memory.
+482|ans-9|cross-ref|none|Answer 9 adds a pointer to exercise 2.5-33.
+483|p|bibliography|none|Lines are replaced with List-moving and List-copying algorithms under weaker assumptions (Clark; Robson).
+484|p|bibliography|none|Further references on garbage collection are added (Steele, Wadler, Dijkstra et al., Baker).
+485|p|typo|none|"miniscule" is corrected to "minuscule".
+486|ans-6|answer|none|Answer 6 adds when small blocks at the beginning are useful, with trees to reduce search time (exercise 6.2.3-30).
+487|ans-8|answer|none|Answer 8 adds an initialization of M and corrects a test.
+488|ans-19|algorithm|none|Lines of answer 19 are replaced by a new step A2.5 that merges adjacent free blocks.
+489|ans-19|bibliography|none|A pointer after answer 19 to TeX: The Program for refinements.
+490|ans-26|answer|none|Answer 26 adds that blocks are in decreasing order of size and corrects a bound.
+491|ans-31|answer|none|New answer 31 cites Russell (1977).
+492|p|algorithm|none|A condition LINK(Q) nonnull is added in step G8.
+493|p|history|none|The compaction method is named the LISP 2 garbage collector and pointer-threading alternatives and other methods are cited.
+494|p|math|none|A constant 1.22 ln n is corrected to 1.1825 ln n.
+495|p|math|none|A fraction over 32768 is corrected.
+496|ans-42|answer|none|New answers 42 and 43: Robson's attack on best-fit and a defensive bound for first-fit.
+497|ans-44|answer|none|New answer 44 gives the distributed-fit slot sizes via the inverse distribution function.
+498|p|notation|none|The Kronecker-delta line in the index to notations is replaced by lines for Iverson brackets, Kronecker delta, coefficient extraction and relative primality.
+499|p|notation|none|Notation entries for rising and falling powers, factorial and set size are revised.
+500|p|notation|none|The definitions of the Beta function and the partition function are deleted from the notations.
+501|p|notation|none|The gamma and incomplete gamma function entries are given formulas.
+502|p|cross-ref|none|A missing section reference for a notation is supplied (1.2.5, 4.2.2).
+503|p|notation|none|Entries for probability and expected value are added to the notations.
+504|p|math|none|A digit in the value of one degree of arc is corrected.
+505|p|history|none|The note on the 40-digit constants is replaced, crediting John W. Wrench, Jr.
+506|p|table|none|Rows 26-30 are added to Table 3.
+507|p|math|none|Values of H for fractional arguments 1/5 to 4/5 are corrected.
+508|p|index|none|Changes to the index of Volume 1, with new and amended entries.
+509|p|bibliography|none|A sentence on additional definitions with a 1966 reference is deleted.
+510|@p|table|none|The endpaper tables are to be replaced by the new table from the endpapers of Volume 2.

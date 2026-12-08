@@ -40,3 +40,34 @@ re-derived independently from `data/anchors.tsv`; 20 rows by `random.Random(2026
 at least 18 agreeing on location and kind; validator passes; anchor order check.
 
 **Budget.** This session (lease to about 13:20Z). Unfinished range handed off with its next ordinal.
+
+## 08:24Z zones, anchors, plans (recorded before rows were built)
+
+All 507 entry bodies read in the layout rendering and annotated (`data/annotations.psv`).
+
+**Zones.** The heads' own printed width changes exactly twice (`pwidth` 7.8 -> 7.2 at ord 281, back
+to 7.8 at ord 498), agreeing with the bodies: front matter ords 4-9 (pages v-xxi); text ords 10-280
+(pp.1-463); answers ords 281-497 (pp.465-606, starting with answer 4 of the Notes on the Exercises);
+appendices and index ords 498-510 (pp.608-637: index to notations, tables, the index (ord 508 names
+the index of Volume 1 as its subject), ord 510 the endpapers). Printed pages are not monotone in the
+answers (ords 393-394: 522 then 521; 434-435: 566 then 559), so list order is ordinal order.
+
+**Anchors** (`data/anchors.tsv`), 7: text 216 (2.3.2, A1: a quotation inserted just before Section
+2.3.2) and 224 (2.3.4.2, A1: its heading's star removed); answers 282 (1.1, A3), 287 (1.2.2, A3),
+357 (1.2.11.1, A3), 358 and 360 (1.2.11.2, A3). Not anchors: ords 459 and 460 ("new answer before
+Section 2.3.4.3") name the following section, not their own (their answers are 27 and 28 of
+2.3.4.2 by number, but number and topic are not anchors under the rule); ord 9 (the contents star
+of 2.3.4.2) is front matter; ord 502 names a section reference inside the notation index. Order
+check: text 2.3.2 < 2.3.4.2; answers 1.1 < 1.2.2 < 1.2.11.1 < 1.2.11.2 = 1.2.11.2; no violator.
+
+**Plans.** 17 entries are plans (ords 4, 16, 30, 33, 39, 61, 63, 66, 94, 95, 122, 143, 151, 168,
+204, 221, 449). None plans a section, so the 3rd-edition contents settle none: all `unknown`.
+
+## 08:24Z rows built and checked
+
+`tools/build_rows.py` (the err3-1e builder with work, zones, incorporated and ordinal list order
+changed) wrote 507 rows: pv-xxi 6, p1-463 271, p465-606 217, p608-637 13. `tools/check.py`
+(independent re-derivation; also checks incorporated by kind): 507 rows, 0 problems. Validator: 0
+problems. Re-read sample (seed 20261208): ords 20 64 89 123 166 190 233 265 269 274 278 310 311 319
+334 339 348 349 432 445; kind 20/20 and location 20/20 against the rendering; one summary (349)
+tightened on re-reading.
