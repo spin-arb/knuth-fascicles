@@ -28,7 +28,7 @@ figures = [
 tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-144"], sidecar = "inventory/units/v4b/mpr.exercises.tsv", note = "draft pf5a has 131; err4b names exercises/answers up to 144; every one with a draft counterpart lies on the page the draft numbering predicts (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read; answers 133-144 (on 394-397) and exercise 135 (new, p.27) have no pf5a counterpart, so the printed MPR has at least 144 exercises" }  # range: draft numbering extended by err4b-named numbers; provisional
-defines = []  # concepts are recorded against the draft unit pf5a:mpr; not restated here
+defines = ["ace-now", "almost-surely", "cantelli-inequality", "chebyshevs-inequality", "combinatorial-nullstellensatz", "conditional-expectation", "conditional-expectation-inequality", "conditional-probability", "coupling-of-random-variables", "doob-martingale", "fair-sequence", "first-moment-principle", "fkg-inequality", "four-functions-theorem", "hoeffding-azuma-inequality", "importance-sampling", "jensens-inequality", "k-wise-independence", "kolmogorovs-inequality", "markovs-inequality", "martingale", "maximal-inequality", "method-of-bounded-differences", "minwise-independent-permutations", "nontransitive-dice", "optional-stopping-principle", "paley-zygmund-inequality", "polya-urn-model", "probability-space", "quite-surely", "random-variable", "relative-entropy", "second-moment-principle", "stopping-rule", "submartingale", "union-inequality", "wald-equation"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

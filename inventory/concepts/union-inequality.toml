@@ -3,7 +3,7 @@ label = "Union inequality"
 aliases = []
 type = "theorem"
 summary = """Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An); exercise 22 derives it from the basic identities, and the main text uses it to combine almost-sure events."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An).", at = "pf5a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.14 (exercise 22 [M20])" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "msc2020", code = "60A05", match = "relatedMatch", standing = "observed", evidence = "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: follows from the axioms (MPR exercise 22); second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: code and label 'Axioms; other general questions in probability' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.14: exercise 22 'union inequality' Pr(A1 or ... or An) <= sum Pr(Aj); match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

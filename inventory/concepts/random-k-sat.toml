@@ -3,7 +3,7 @@ label = "Random k-SAT"
 aliases = ["random satisfiability", "rand(k,m,n,seed)"]
 type = "mathematical-object"
 summary = """The probability model of m random k-clauses on n variables, studied through the chance of satisfiability, the number of solutions, and the stopping time at which satisfiability is lost."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "There are N = 2^k C(n,k) clauses of k distinct variables. q_m = Q_m / C(N,m) is the probability that m distinct random clauses are satisfiable, Q_m counting the m-sets of clauses satisfied by at least one vector x1...xn.", at = "pf6a:p47", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.47" },
@@ -30,3 +30,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Boolean_satisfiability_problem", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q875276 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: random instances of satisfiability; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Boolean satisfiability problem' is an article, not a redirect, with wikibase_item=Q875276 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

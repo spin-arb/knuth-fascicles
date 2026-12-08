@@ -3,7 +3,7 @@ label = "Primary and secondary items"
 aliases = ["required and elective items", "primary items", "secondary items"]
 type = "technique"
 summary = """Splitting the items of an exact cover problem into primary (covered exactly once) and secondary (covered at most once) items; replaces slack options and is the hook for colours, symmetry breaking and many encodings."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Primary items must be covered exactly once, secondary items at most once; implemented by putting only primary items in the active list in step X1 (answer to exercise 8), so the solver never branches on a secondary item while choices still hide every option sharing any item.", at = "pf5c:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.7" },
@@ -24,3 +24,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: n-queens-problem (held by fascicle-inventory--concepts-backtracking)
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Conditional probability"
 aliases = ["chain rule for conditional probability"]
 type = "mathematical-object"
 summary = """Pr(A | B) = Pr(A and B)/Pr(B), taken to be Pr(A) when Pr(B) = 0; it gives the probabilities in the world where B is true, and is what lets an analysis follow an algorithm into states with different probabilities."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "definition", text = "Pr(A | B) = Pr(A intersect B)/Pr(B) when Pr(B) > 0, otherwise Pr(A).", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1 (definition begins p.1 and ends p.2)" },
@@ -21,3 +21,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

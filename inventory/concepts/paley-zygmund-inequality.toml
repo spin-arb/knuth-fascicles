@@ -3,7 +3,7 @@ label = "Paley-Zygmund inequality"
 aliases = []
 type = "theorem"
 summary = """Pr(X >= x) >= (E X - x)^2/E X^2 for 0 <= x <= E X, a consequence of the second moment principle; answer 118 sharpens it and doubts the attribution."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Pr(X >= x) >= (E X - x)^2/E(X^2) when 0 <= x <= E X.", at = "pf5a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 118 [M20])" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Paley–Zygmund inequality", match = "exactMatch", standing = "observed", evidence = "article title confirmed as the enwiki sitelink of Q2718608 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q2718608 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.24: exercise 118 proves the Paley-Zygmund inequality from the second moment principle; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

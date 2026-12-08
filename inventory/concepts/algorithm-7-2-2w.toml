@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2W (Walker's backtrack)"
 aliases = ["Algorithm W", "Walker's method"]
 type = "algorithm"
 summary = """R. J. Walker's organisation of backtracking: on entering a node at level l it computes, all at once, the whole set Sl of values x in Dl for which Pl(x1,...,xl-1,x) holds, then repeatedly takes and removes the smallest element of Sl, instead of testing the elements of Dl one at a time."""
-defined_in = ["pf5b:7.2.2:alg-W"]
+defined_in = ["pf5b:7.2.2:alg-W", "v4f5:7.2.2:alg-W", "v4b:7.2.2:alg-W"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Same input and output as Algorithm 7.2.2B: visits every x1...xn with Pn(x1..xn) true, for domains Dk and monotone cutoffs Pl.", at = "pf5b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.5" },
@@ -27,3 +27,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:robert-j-walker (persons are not yet modelled as records)
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

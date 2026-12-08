@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2C (Four-letter commafree codes)"
 aliases = ["Algorithm C (Section 7.2.2)"]
 type = "algorithm"
 summary = """A backtrack that finds every commafree code of g four-letter words over an m-letter alphabet containing 0001 or 0010, branching on cyclic classes in dynamic order, colouring every word green (chosen), red (excluded) or blue (undecided), maintaining seven sequential prefix/suffix/class lists per word with inverse lists, a 'poison list' lookahead, and all state changes recorded on an UNDO stack with stamping."""
-defined_in = ["pf5b:7.2.2:alg-C"]
+defined_in = ["pf5b:7.2.2:alg-C", "v4f5:7.2.2:alg-C", "v4b:7.2.2:alg-C"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: alphabet size m <= 7 and goal g with L - m(m-1) <= g <= L, L = (m^4 - m^2)/4 (the number of aperiodic cyclic classes). Output: all commafree sets of g four-letter words that include 0001 or 0010 (the other two members of class [0001] are covered by left-right reflection).", at = "pf5b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.14, 17" },
@@ -32,3 +32,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

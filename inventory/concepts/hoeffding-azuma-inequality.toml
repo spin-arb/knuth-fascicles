@@ -3,7 +3,7 @@ label = "Hoeffding-Azuma inequality"
 aliases = []
 type = "theorem"
 summary = """If a fair sequence has each term confined to an interval [an, bn] given the past, then Pr(Y1 + ... + Yn >= x) <= exp(-2x^2 / sum (bk - ak)^2), and twice that for the absolute value; the exponential tail bound for martingales with bounded increments."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If Yn is fair with an <= Yn <= bn given Y0..Y(n-1), then Pr(Y1 + ... + Yn >= x) <= exp(-2x^2/((b1 - a1)^2 + ... + (bn - an)^2)); the same bound holds for <= -x, so Pr(|Y1 + ... + Yn| >= x) <= 2 exp(-2x^2/sum (bk - ak)^2). The an and bn may depend on Y0..Y(n-1).", at = "pf5a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.9" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikidata", code = "Q5158328", match = "broadMatch", standing = "observed", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Concentration inequality' is about Q5158328 ('concentration inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: concentration inequalities in general; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: item Q5158328 returned as concentration inequality (enwiki 'Concentration inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json) in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.9: the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2L (Langford pairs)"
 aliases = ["Algorithm L"]
 type = "algorithm"
 summary = """A backtrack that visits all Langford pairings of order n in lexicographic order, keeping the still-unused values in a singly linked list p0 p1 ... pn and removing a value k by pj <- pk; on retreat the single assignment pj <- k restores it, because pk was untouched meanwhile. Knuth calls this the germ of dancing links."""
-defined_in = ["pf5b:7.2.2:alg-L"]
+defined_in = ["pf5b:7.2.2:alg-L", "v4f5:7.2.2:alg-L", "v4b:7.2.2:alg-L"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Visits, in lexicographic order, all sequences x1...x2n that are permutations of {1..n} union {-1..-n} with xj = k implying xj+k+1 = -k (Langford pairings of order n, with the second copy of k marked negative).", at = "pf5b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.6-7" },
@@ -30,3 +30,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: algorithm-7-2-1-2x
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Pentominoes"
 aliases = ["the twelve pentominoes", "Conway's pentomino names O-Z", "Golomb's pentomino names F I L N P T U V W X Y Z"]
 type = "puzzle"
 summary = """The twelve pentominoes, Knuth's running benchmark for exact cover: named O..Z in Conway's scheme, packed into 6 x 10, 5 x 12, 4 x 15 and 3 x 20 boxes."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Names: T U V W X Y Z in both systems; Golomb's F I L P N ('Filipino') versus Conway's O P Q R S, giving twelve consecutive letters O..Z, used by Knuth because it suits programs.", at = "pf5c:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.16" },
@@ -25,3 +25,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:solomon-w-golomb
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

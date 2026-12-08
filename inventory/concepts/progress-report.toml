@@ -3,7 +3,7 @@ label = "Progress reports and the completion estimate of a backtrack search"
 aliases = ["progress report", "completion ratio", "ratio of completion"]
 type = "technique"
 summary = """Periodic reports during a long backtrack search, with a one-number estimate of the fraction of the search tree already explored computed from the branch positions on the current path."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "method", text = "At each node entry (step X2), if elapsed mems T >= Theta (initially Delta), print a report and set Theta <- Theta + Delta; Delta = infinity gives none, Delta = 0 one per node; Knuth uses Delta = 10 G-mems.", at = "pf5c:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.9" },
@@ -21,3 +21,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

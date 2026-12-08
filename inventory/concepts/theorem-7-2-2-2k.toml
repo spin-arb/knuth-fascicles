@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.2K (Kolipaka-Szegedy bound for local resampling)"
 aliases = ["Theorem K (7.2.2.2)", "Kolipaka-Szegedy theorem"]
 type = "theorem"
 summary = """Whenever p is in R(G), Algorithm M resamples each event a bounded expected number of times given by ratios of Mobius polynomials, at most m/slack in total."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:thm-K", "v4b:7.2.2.2:thm-K"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If p is in R(G), Algorithm M resamples Xi_j at most E_j = p_j M_{G\\N[j]}(p1,...,pm)/M_G(p1,...,pm) times on average (eq. (152)); the expected total number of M3 steps is at most E1 + ... + Em <= m/delta, delta the slack of p.", at = "pf6a:p90", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.90" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003648.10003671", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Coupling"
 aliases = ["coupling from the past"]
 type = "technique"
 summary = """Redefining random variables from different probability spaces on one common space without changing their individual distributions, so they can be compared directly; the product space always works, but cleverer couplings use fewer events, make X <= Y whenever X is stochastically smaller, or maximise Pr(X = Y)."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "definition", text = "X on Omega' and Y on Omega'' are coupled on Omega when Pr(X = x) = Pr'(X = x) and Pr(Y = y) = Pr''(Y = y) for all x, y; the product Omega' x Omega'' with product probabilities always works.", at = "pf5a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 107)" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Coupling from the past", match = "narrowMatch", standing = "observed", evidence = "article title confirmed as the enwiki sitelink of Q5178037 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q5178037 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.42: coupling from the past is named in answer 101; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

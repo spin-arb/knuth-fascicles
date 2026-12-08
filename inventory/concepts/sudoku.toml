@@ -3,7 +3,7 @@ label = "Sudoku (as exact cover)"
 aliases = ["sudoku square", "Number Place", "Su Doku", "jigsaw sudoku (variant)", "gerechte design (prehistory)"]
 type = "puzzle"
 summary = """Sudoku as an exact cover problem: 729 options over 324 items (cell, row-digit, column-digit, box-digit); Algorithm X with MRV performs the human 'naked single' and 'hidden single' deductions automatically."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A sudoku square is a 9 x 9 array, divided into 3 x 3 boxes, filled with 1..9 so that every row, column and box contains each digit exactly once (equivalently at least once, or at most once); a puzzle asks to complete a partial square.", at = "pf5c:p10", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.10" },
@@ -31,3 +31,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:howard-garns
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

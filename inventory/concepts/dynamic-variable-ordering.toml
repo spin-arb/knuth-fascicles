@@ -3,8 +3,8 @@ label = "Dynamic ordering of choices"
 aliases = ["dynamic ordering", "search rearrangement", "fewest remaining choices", "variable ordering heuristics"]
 type = "technique"
 summary = """Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first."""
-defined_in = ["pf5b:7.2.2"]
-occurs_in = ["pf7a:7.2.2.3", "pf5c:7.2.2.1"]
+defined_in = ["pf5b:7.2.2", "v4f5:7.2.2", "v4b:7.2.2"]
+occurs_in = ["pf7a:7.2.2.3", "pf5c:7.2.2.1", "v4f7:7.2.2.3"]
 content = [
   { kind = "definition", text = "Each node keeps a frame recording the variable it branches on and the value chosen, together a 'move'. Variables are named by what they represent (for commafree codes, one variable per cyclic class, x0001 ... x1222 when m = 3) rather than by position.", at = "pf5b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.10-11" },
   { kind = "method", text = "Branch on forced variables first, then on the variable with fewest remaining choices: in the m = 3 commafree example, after x0001 = 0001 and x0011 = 0011 five moves are forced, and branching on x0012 (two choices left) beats x0122 (three).", at = "pf5b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.11" },
@@ -31,3 +31,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

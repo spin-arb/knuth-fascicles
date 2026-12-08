@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2E (Estimated cost of backtrack)"
 aliases = ["Algorithm E", "Knuth's estimator (algorithmic form)"]
 type = "algorithm"
 summary = """A single random root-to-leaf probe of a backtrack tree that returns S, an unbiased estimate of the tree's total cost: at each level it lists the d legal children, multiplies the running weight D by d, picks one child uniformly, and adds D times the next node's cost. It never backtracks."""
-defined_in = ["pf5b:7.2.2:alg-E"]
+defined_in = ["pf5b:7.2.2:alg-E", "v4f5:7.2.2:alg-E", "v4b:7.2.2:alg-E"]
 occurs_in = ["pf9c:7.2.2.9"]
 content = [
   { kind = "contract", text = "Input: domains Dk and cutoffs Pl as for Algorithm 7.2.2B, node costs c(x1...xl), and a source of uniform random integers. Output: a random S with E[S] = C(), the sum of c over all nodes of the backtrack tree.", at = "pf5b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.21" },
@@ -31,3 +31,4 @@ facets = [
 merged_into = ""
 # targets not (yet) recorded as concepts: person:donald-e-knuth (persons are not yet modelled as records)
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

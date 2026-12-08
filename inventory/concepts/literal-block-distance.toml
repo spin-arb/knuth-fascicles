@@ -3,7 +3,7 @@ label = "Literal block distance (signature of a learned clause)"
 aliases = ["LBD", "glue level", "signature (p,q)"]
 type = "mathematical-object"
 summary = """The number of trail levels a clause's literals occupy, split into levels with a true literal (p) and levels with only false ones (q); small values predict useful learned clauses."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "If every literal of C = l1 OR ... OR lr is assigned on the trail, group them by level: p levels contain at least one true l_j, q levels contain only false ones. (p,q) is C's signature and p + q its literal block distance.", at = "pf6a:p72", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.72" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "observed", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p72, match agreed" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv
