@@ -8,7 +8,7 @@ occurs_in = []
 content = [
   { kind = "theorem", text = "If l(vj) = vj1...vjt, the hull of {v1..vm} is the set of x whose label has xj = cj wherever v1j = ... = vmj = cj.", at = "pf0b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.23" },
   { kind = "example", text = "In the tree of (63) the hull of {c, g, h} is {c, d, e, g, h}, the vertices matching the label pattern of the coordinates on which c, g, h agree.", at = "pf0b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.23" },
-  { kind = "example", text = "Checked: the label pattern and the closure under shortest paths both give {c, d, e, g, h}.", at = "pf0b:p23", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+  { kind = "example", text = "Checked: the label pattern and the closure under shortest paths both give {c, d, e, g, h}.", at = "pf0b:p23", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: pattern 10**0** and geodesic closure both give {c, d, e, g, h}, read on p.23 (research/verify/pf0b-readbacks-second-reader/data/median-output.txt)" }
 ]
 relations = [
   { rel = "specialises", to = "theorem-7-1-1c", standing = "observed", evidence = "pf0b p.23 (sources/registry.tsv:fasc0b.ps.gz)" }
