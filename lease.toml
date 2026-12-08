@@ -1,0 +1,14 @@
+id = "fascicle-inventory--pf5a-mpr-concepts"
+holder = "claude-code"
+instance = "a453a1ceaa9ba1ce"
+session = "852dc86f1210"
+claimed_at = "2026-12-08T00:45:48+00:00"
+expires = "2026-12-08T08:45:48+00:00"
+owned_paths = ["research/inventory/pf5a-mpr-concepts/", "inventory/units/pf5a/mpr.toml", "inventory/concepts/probability-space.toml", "inventory/concepts/random-variable.toml", "inventory/concepts/k-wise-independence.toml", "inventory/concepts/conditional-probability.toml", "inventory/concepts/conditional-expectation.toml", "inventory/concepts/markovs-inequality.toml", "inventory/concepts/chebyshevs-inequality.toml", "inventory/concepts/jensens-inequality.toml", "inventory/concepts/first-moment-principle.toml", "inventory/concepts/second-moment-principle.toml", "inventory/concepts/conditional-expectation-inequality.toml", "inventory/concepts/fkg-inequality.toml", "inventory/concepts/four-functions-theorem.toml", "inventory/concepts/martingale.toml", "inventory/concepts/polya-urn-model.toml", "inventory/concepts/fair-sequence.toml", "inventory/concepts/stopping-rule.toml", "inventory/concepts/optional-stopping-principle.toml", "inventory/concepts/ace-now.toml", "inventory/concepts/submartingale.toml", "inventory/concepts/maximal-inequality.toml", "inventory/concepts/kolmogorovs-inequality.toml", "inventory/concepts/hoeffding-azuma-inequality.toml", "inventory/concepts/doob-martingale.toml", "inventory/concepts/method-of-bounded-differences.toml", "inventory/concepts/almost-surely.toml", "inventory/concepts/quite-surely.toml", "inventory/concepts/nontransitive-dice.toml", "inventory/concepts/wald-equation.toml", "inventory/concepts/paley-zygmund-inequality.toml", "inventory/concepts/relative-entropy.toml", "inventory/concepts/importance-sampling.toml", "inventory/concepts/coupling-of-random-variables.toml", "inventory/concepts/minwise-independent-permutations.toml", "inventory/concepts/combinatorial-nullstellensatz.toml", "inventory/concepts/cantelli-inequality.toml", "inventory/concepts/union-inequality.toml"]
+mechanisms = ["concepts:pf5a:mpr"]
+programmes = ["fascicle-inventory"]
+question = "Which concepts does pre-fascicle 5a (Mathematical Preliminaries Redux) define in its text and named exercises, and where, so that each gets a located, evidenced concept record and the pf5a:mpr unit lists what it defines?"
+draws_on = ["inventory/units/pf5a/mpr.toml@346d0f6a7aae00cbc883e674afff6720327bb8f9"]
+checkpoint = "claude/project-thread-r3yzlm"
+base = "346d0f6a7aae00cbc883e674afff6720327bb8f9"
+released = false
