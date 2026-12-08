@@ -76,7 +76,8 @@ def statement_anchors(content: list[dict]) -> list[str]:
     return out
 
 
-ERRATA_CHUNK = 200  # rows per errata table on the errata page (search-index section cap)
+EXERCISE_CHUNK = 150  # rows per table on an exercises page (search-index section cap)
+ERRATA_CHUNK = 100  # rows per errata table on the errata page (search-index section cap, which shrinks as the index grows: 64 KiB past about 8,200 items)
 
 
 def erratum_anchor(eid: str) -> str:
@@ -823,7 +824,16 @@ class Site:
                 row.insert(1, f"[{', '.join(TASK_LABEL.get(t, t) for t in split_list(sem.get('task'))) or 'unknown'}](#{it.anchor}-about)" if sem else "–")
             hdr.insert(1, "Asks")
             cc.insert(1, "")
-        p.table(hdr, rows, cls="kf-table kf-ex", ids=ids, col_cls=cc, row_attrs=attrs)
+        # The search index caps one section's text (64 KiB once the site passes 8,192 search
+        # items), so a long exercise list is split under headings of at most EXERCISE_CHUNK rows.
+        if len(rows) <= EXERCISE_CHUNK:
+            p.table(hdr, rows, cls="kf-table kf-ex", ids=ids, col_cls=cc, row_attrs=attrs)
+        else:
+            exs = [i for i in u.items if i.kind == "exercise"]
+            for k in range(0, len(rows), EXERCISE_CHUNK):
+                a, b = exs[k].data.get("n"), exs[min(k + EXERCISE_CHUNK, len(rows)) - 1].data.get("n")
+                p.h(2, f"Exercises {a}–{b}", anchor=f"exercises-{k // EXERCISE_CHUNK + 1}")
+                p.table(hdr, rows[k:k + EXERCISE_CHUNK], cls="kf-table kf-ex", ids=ids[k:k + EXERCISE_CHUNK], col_cls=cc, row_attrs=attrs[k:k + EXERCISE_CHUNK])
         p.p(f"Sidecar record: [`{u.get('exercises', {}).get('sidecar', '')}`]({GITHUB_BLOB}{u.get('exercises', {}).get('sidecar', '')}).", cls="kf-aside")
         self.exercise_semantics(p, u)
 
