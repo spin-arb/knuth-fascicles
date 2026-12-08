@@ -1,0 +1,14 @@
+id = "errata-resolution--all1-prepre-chapter2-appendices"
+holder = "claude-code"
+instance = "91004df44cfba747"
+session = "6ca29a2a64d6"
+claimed_at = "2026-12-08T06:44:50+00:00"
+expires = "2026-12-08T11:44:50+00:00"
+owned_paths = ["research/errata/all1-prepre-chapter2-appendices/", "inventory/errata/all1-prepre.ps.gz/p232-464.tsv", "inventory/errata/all1-prepre.ps.gz/p619-630.tsv"]
+mechanisms = ["errata:all1-prepre.ps.gz:p232-464", "errata:all1-prepre.ps.gz:p619-630"]
+programmes = ["errata-resolution"]
+question = "Resolve the remaining 165 entries of all1-prepre.ps.gz (ords 222-379, Chapter 2 text pages pp.232-464; ords 605-611, appendices and index) into inventory rows, by the all1-prepre-chapter1 builder with its zone widened."
+draws_on = ["research/errata/all1-prepre-chapter1@44dc47e4476578c2d2fb887d2180803e8e4cd492"]
+checkpoint = "claude/project-thread-5mkipt"
+base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
+released = false
