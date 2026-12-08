@@ -1,0 +1,14 @@
+id = "errata-resolution--archival-edition-changes"
+holder = "claude-code"
+instance = "e3be0a14935421a8"
+session = "e1d777087afa"
+claimed_at = "2026-12-08T06:36:00+00:00"
+expires = "2026-12-08T10:36:00+00:00"
+owned_paths = ["research/errata/archival-edition-changes/"]
+mechanisms = ["errata:archival-edition-changes"]
+programmes = ["errata-resolution"]
+question = "Are the archival files err1-2e, err2-2e and err3-1e errata to a printed edition (in scope for row sets) or descriptions of the next edition? Decide from each file's own text and record the decision with its consequence for the inventory."
+draws_on = ["frontier/claims/errata-v2-v3-earlier-changes.toml@44dc47e4476578c2d2fb887d2180803e8e4cd492"]
+checkpoint = "claude/project-thread-46x65q"
+base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
+released = false
