@@ -11,4 +11,4 @@ question = "Do the six new pf0 printed locators of fascicle-inventory--printed-p
 draws_on = ["research/inventory/printed-pf0-handoff-locators/@686c575e255f55943001d35224029568b26a7738"]
 checkpoint = "claude/project-thread-x7xmev"
 base = "686c575e255f55943001d35224029568b26a7738"
-released = false
+released = true
