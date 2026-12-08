@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
   "blocked": null,
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T09:57:08Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "batch complete, 3 started (launch window closes 08:00Z); native archives=0; verified terminal retirements=0; outstanding custody=3",
   "requested": 3,
-  "started": null,
+  "started": 3,
   "started_at": "2026-12-08T07:57:08Z",
-  "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-08T07:57:08Z"
+  "state": "active",
+  "unarchived": 3,
+  "updated_at": "2026-12-08T07:57:42Z"
 }
