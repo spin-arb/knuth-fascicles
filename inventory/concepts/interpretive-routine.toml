@@ -1,0 +1,22 @@
+id = "interpretive-routine"
+label = "Interpretive routine (interpreter)"
+aliases = ["interpreter", "virtual machine", "simulator", "emulator", "trace routine"]
+type = "technique"
+summary = """A program that carries out the instructions of another program written in a machine-like language (operation codes, addresses); used either to encode many similar special cases compactly or to let an earlier pass tell a later pass what to do. A simulator interprets another computer's machine language."""
+defined_in = ["v1f1:1.4.3´"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "An interpretive routine performs the instructions of a program in a machine-like language; Knuth notes the boundary is deliberately imprecise. When that language is another computer's machine language, the interpreter is a simulator (or emulator).", at = "v1f1:p73", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.73, p.75" },
+  { kind = "method", text = "Type (a): a compact ad hoc language for a mass of similar special cases, e.g. a table of 100 one-word programs for adding any pair of ten classes of quantity in a compiler (later examples: the recursive interpreter of Chapter 8, the Parsing Machine of Chapter 10). Type (b): communication between passes, the later pass being an interpreter and the earlier a compiler, 'telling the later pass what to do' (Knuth's 1963 computer-drawn flowcharts; ALGOL 60 implementations; TeX to DVI to PostScript, three interpretive passes).", at = "v1f1:p73", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.73-75" },
+  { kind = "assumption", text = "Advantages: compact representation, machine independence (only the interpreter is rewritten), easy diagnostics; an interpretive program can equally be seen as a packed sequence of subroutine calls.", at = "v1f1:p73", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.73, 75" },
+  { kind = "limitation", text = "Knuth judges that far too much effort goes into simulators for running old programs on new machines (a reprogramming he took part in ran five times faster and fixed a long-standing error); simulating a new machine before it is built is the sound exception. Computer simulators are distinct from the discrete system simulators of Section 2.2.5.", at = "v1f1:p75", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.75-76" },
+  { kind = "definition", text = "A trace routine differs from a simulator by letting the traced program occupy its normal locations and run at full speed, modifying the instruction stream only enough to keep control; a jump trace records the pairs (x_i, y_i) of transfers of control, from which execution frequencies can be reconstructed (exercise 22).", at = "v1f1:p93", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.93 (exercise 22)" },
+]
+relations = [
+  { rel = "requires", to = "subroutine", standing = "observed", evidence = "v1f1:1.4.3´ p.75 (sources/registry.tsv:fasc1.ps.gz)" },
+  { rel = "applied-to", to = "coroutine", standing = "provisional", evidence = "v1f1:1.4.3´ pp.73-74 relates type (b) interpreters to multipass processes, whose one-pass form is coroutines (v1f1:1.4.2´ p.70); our reading (sources/registry.tsv:fasc1.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68N20", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Theory of compilers and interpreters'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

@@ -21,8 +21,8 @@ theorems = []  # no Theorem, Lemma or Corollary head in this section of the draf
 figures = []
 tables = []
 exercises = { count = 16, ranges = ["1-16"], numbering_gaps = 0, recommended = 6, sets = [{ set = 1, page = "65", first = 1 }], sidecar = "inventory/units/v1f1/1.4.1´.exercises.tsv" }
-defines = []  # concept records not yet written for this work (see the investigation findings)
-uses = []
+defines = ["subroutine", "mmix-register-stack"]
+uses = ["mmix-computer", "mmixal", "mmix-timing-model"]
 cross_refs = ["algorithm 1.2.10M", "chapter 1", "chapter 11", "chapter 8", "exercise 1.3.2´-3", "program 1.3.2´H", "section 1.3.1´", "section 1.3.2´", "section 1.4.3´", "section 2.2.1", "section 2.3", "table 1.3.1´-1"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]
