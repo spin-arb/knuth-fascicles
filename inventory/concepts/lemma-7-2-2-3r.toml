@@ -3,7 +3,7 @@ label = "Lemma 7.2.2.3R (row convex path consistent binary CSPs extend greedily)
 aliases = ["Lemma R (Section 7.2.2.3)"]
 type = "theorem"
 summary = """A binary CSP with nonempty domains and path consistent relations among all pairs of variables, each given by a row convex matrix with no all-zero row, has a solution found in O(n^2) steps by extending any locally consistent partial assignment one variable at a time."""
-defined_in = ["pf7a:7.2.2.3:lemma-R"]
+defined_in = ["pf7a:7.2.2.3:lemma-R", "v4f7:7.2.2.3:lemma-R"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Given n variables with domains of sizes d_1..d_n >= 1 and path consistent relations R_ij for all i < j, given by d_i x d_j matrices that are row convex and have no all-zero rows, a global solution exists and is found in O(n^2) steps.", at = "pf7a:p84", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.84" },
@@ -17,3 +17,4 @@ facets = [
   { scheme = "msc2020", code = "68Q25", match = "broadMatch", standing = "observed", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a polynomial-time solvability lemma for a CSP class; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.84: path consistent row convex binary CSPs have a global solution 'found in O(n^2) steps'; match judged agree (match strength remains a classification judgement)" },
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

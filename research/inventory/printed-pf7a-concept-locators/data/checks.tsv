@@ -1,0 +1,72 @@
+check	concept	printed_item	concept_label	printed_label	printed_item_pages	concept_pages	verdict
+a	algorithm-7-2-2-3c	v4f7:7.2.2.3:alg-C	Algorithm C (Exact covering with colors, dancing cells)	Algorithm C (Exact covering with colors)	63-64	63,64,65,66,67	agree
+a	algorithm-7-2-2-3d	v4f7:7.2.2.3:alg-D	Algorithm D (Domain filtering)	Algorithm D (Domain ﬁltering)	52-53	52,53	agree
+a	algorithm-7-2-2-3n	v4f7:7.2.2.3:alg-N	Algorithm 7.2.2.3N (near unanimity CSP solver)	Algorithm N (Near unanimity CSP solver)	102	99,102,103	agree
+a	algorithm-7-2-2-3s	v4f7:7.2.2.3:alg-S	Algorithm S (XCC with supports)	Algorithm S (XCC with supports)	72-73	56,72,73,74,76	agree
+a	algorithm-7-2-2-3v	v4f7:7.2.2.3:alg-V	Algorithm 7.2.2.3V (visiting every solution to a CSP)	Algorithm V (Visiting every solution to a CSP)	106	106	agree
+a	definition-7-2-2-3v	v4f7:7.2.2.3:def-V	Definition V (viable and weakly viable bindings; forward and domain consistency)	Definition V	50	50,51,54	agree
+a	lemma-7-2-2-3m	v4f7:7.2.2.3:lemma-M	Lemma 7.2.2.3M (Maltsev seeds: equal forkings suffice)	Lemma M	104	104,105	agree
+a	lemma-7-2-2-3n	v4f7:7.2.2.3:lemma-N	Lemma 7.2.2.3N (NU seeds: equal (k-1)-wise projections suffice)	Lemma N	99	99,100,101	agree
+a	lemma-7-2-2-3r	v4f7:7.2.2.3:lemma-R	Lemma 7.2.2.3R (row convex path consistent binary CSPs extend greedily)	Lemma R	84	84	agree
+a	theorem-7-2-2-3d	v4f7:7.2.2.3:thm-D	Theorem 7.2.2.3D (the CSP dichotomy theorem)	Theorem D	97	97,98	agree
+a	theorem-7-2-2-3f	v4f7:7.2.2.3:thm-F	Theorem 7.2.2.3F (one indicator problem decides potency)	Theorem F	91	91,92	agree
+a	theorem-7-2-2-3i	v4f7:7.2.2.3:thm-I	Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)	Theorem I	80	80,81,82	agree
+a	theorem-7-2-2-3p	v4f7:7.2.2.3:thm-P	Theorem 7.2.2.3P (closed sets of a polarity correspond)	Theorem P	93	93	agree
+a	theorem-7-2-2-3r	v4f7:7.2.2.3:thm-R	Theorem 7.2.2.3R (path consistency makes CRC CSPs backtrack-free)	Theorem R	85	85	agree
+b	domain-filtering	err4f7.textxt:2371	Active variables and bindings	50,138		48,49,52,53	no common page
+b	algorithm-7-2-2-3d	err4f7.textxt:2371	Active variables and bindings	50,138		52,53	no common page
+b	maltsev-operation	err4f7.textxt:2389	Compact Maltsev stubs	104,111,154,155		103,104,105	agree 104
+b	near-unanimity-operation	err4f7.textxt:2390	Compact stub for an NU polymorphism	101,102,103,111,154		97,98,100,103,106	agree 103
+b	algorithm-7-2-2-3n	err4f7.textxt:2390	Compact stub for an NU polymorphism	101,102,103,111,154		99,102,103	agree 102,103
+b	domain-filtering	err4f7.textxt:2398	Domain consistency	51,52,53,54,55,56,74,75,76,138,140		48,49,52,53	agree 52,53
+b	generalized-arc-consistency	err4f7.textxt:2398	Domain consistency	51,52,53,54,55,56,74,75,76,138,140		51,54,55,56,74	agree 51,54,55,56,74
+b	dom-wdeg-heuristic	err4f7.textxt:2402	``Fail early'' strategy	68,157		67,68	agree 68
+b	domain-filtering	err4f7.textxt:2406	Forward consistency	51,52,53,54,55,56,74,75,76,138,140		48,49,52,53	agree 52,53
+b	generalized-arc-consistency	err4f7.textxt:2406	Forward consistency	51,52,53,54,55,56,74,75,76,138,140		51,54,55,56,74	agree 51,54,55,56,74
+b	implicational-constraint	err4f7.textxt:2418	Horn, Alfred	49,148,216		80,85,86	no common page
+b	csp-polymorphism	err4f7.textxt:2419	Idempotent operators	97,98,148,246,247,253,254,255		86,87,88,99	no common page
+b	clone-of-operations	err4f7.textxt:2419	Idempotent operators	97,98,148,246,247,253,254,255		94,95,96	no common page
+b	path-consistency	err4f7.textxt:2572	Montanari	107,155,213		84,107	agree 107
+b	csp-sat-translation	err4f7.textxt:2573	Multivalued encoding	40,41,42,44,207,208,209,210,211,212		40,41,42,43,44,45	agree 40,41,42,44
+b	galois-connection	err4f7.textxt:2580	Ore	93		92,93,95	agree 93
+b	csp-sat-translation	err4f7.textxt:2588	Prefix encoding	40,41,45,135,136,207,208,209,210,211		40,41,42,43,44,45	agree 40,41,45
+b	clone-of-operations	err4f7.textxt:2603	Unary operations	94		94,95,96	agree 94
+b	constraint-satisfaction-problem	err4f7.textxt:2604	Unary relations	2,154		38,49,50,54,56,57,58	no common page
+c	algorithm-7-2-2-3c			1 err4f7 keys at carried pages		63,64,65,66,67	no deletion-worded keys
+c	algorithm-7-2-2-3d			0 err4f7 keys at carried pages		52,53	no deletion-worded keys
+c	algorithm-7-2-2-3n			0 err4f7 keys at carried pages		99,102,103	no deletion-worded keys
+c	algorithm-7-2-2-3s			5 err4f7 keys at carried pages		56,72,73,74,76	no deletion-worded keys
+c	algorithm-7-2-2-3v			0 err4f7 keys at carried pages		106	no deletion-worded keys
+c	clone-of-operations			0 err4f7 keys at carried pages		94,95,96	no deletion-worded keys
+c	connected-row-convex-constraint			3 err4f7 keys at carried pages		84,85	deletion-worded keys: err4f7.textxt:481
+c	constraint-satisfaction-problem			4 err4f7 keys at carried pages		38,49,50,54,56,57,58	no deletion-worded keys
+c	csp-direct-encoding			1 err4f7 keys at carried pages		39,46,47,48	no deletion-worded keys
+c	csp-indicator-problem			1 err4f7 keys at carried pages		87,88,89,90,96	no deletion-worded keys
+c	csp-log-encoding			4 err4f7 keys at carried pages		39,41,42,45,46,48	no deletion-worded keys
+c	csp-order-encoding			2 err4f7 keys at carried pages		41,45,46	no deletion-worded keys
+c	csp-polymorphism			1 err4f7 keys at carried pages		86,87,88,99	no deletion-worded keys
+c	csp-sat-translation			5 err4f7 keys at carried pages		40,41,42,43,44,45	no deletion-worded keys
+c	csp-support-encoding			1 err4f7 keys at carried pages		47,48,49	no deletion-worded keys
+c	dancing-cells			0 err4f7 keys at carried pages		61,62,64	no deletion-worded keys
+c	definition-7-2-2-3v			3 err4f7 keys at carried pages		50,51,54	no deletion-worded keys
+c	dom-wdeg-heuristic			1 err4f7 keys at carried pages		67,68	no deletion-worded keys
+c	domain-filtering			1 err4f7 keys at carried pages		48,49,52,53	no deletion-worded keys
+c	galois-connection			1 err4f7 keys at carried pages		92,93,95	no deletion-worded keys
+c	generalized-arc-consistency			6 err4f7 keys at carried pages		51,54,55,56,74	no deletion-worded keys
+c	implicational-constraint			3 err4f7 keys at carried pages		80,85,86	deletion-worded keys: err4f7.textxt:481
+c	lemma-7-2-2-3m			3 err4f7 keys at carried pages		104,105	no deletion-worded keys
+c	lemma-7-2-2-3n			1 err4f7 keys at carried pages		99,100,101	no deletion-worded keys
+c	lemma-7-2-2-3r			1 err4f7 keys at carried pages		84	no deletion-worded keys
+c	maltsev-operation			3 err4f7 keys at carried pages		103,104,105	no deletion-worded keys
+c	max-closed-constraint			4 err4f7 keys at carried pages		82,83,85,99	deletion-worded keys: err4f7.textxt:481
+c	mcc-sparse-set-method			2 err4f7 keys at carried pages		77,78,79	no deletion-worded keys
+c	near-unanimity-operation			1 err4f7 keys at carried pages		97,98,100,103,106	no deletion-worded keys
+c	path-consistency			1 err4f7 keys at carried pages		84,107	no deletion-worded keys
+c	potent-relation-set			1 err4f7 keys at carried pages		90,91	no deletion-worded keys
+c	sparse-set			0 err4f7 keys at carried pages		59,60	no deletion-worded keys
+c	theorem-7-2-2-3d			0 err4f7 keys at carried pages		97,98	no deletion-worded keys
+c	theorem-7-2-2-3f			2 err4f7 keys at carried pages		91,92	no deletion-worded keys
+c	theorem-7-2-2-3i			2 err4f7 keys at carried pages		80,81,82	no deletion-worded keys
+c	theorem-7-2-2-3p			0 err4f7 keys at carried pages		93	no deletion-worded keys
+c	theorem-7-2-2-3r			2 err4f7 keys at carried pages		85	deletion-worded keys: err4f7.textxt:481
+c	xcc-supports			1 err4f7 keys at carried pages		70,71,72	no deletion-worded keys

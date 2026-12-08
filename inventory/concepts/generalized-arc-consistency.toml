@@ -3,7 +3,7 @@ label = "Domain consistency (DC)"
 aliases = ["domain consistency", "DC", "maintaining domain consistency"]
 type = "technique"
 summary = """Keep every active binding viable (Definition V) during a CSP search, by filtering domains after each branch; Knuth's measurements show when this look-ahead repays its cost over forward consistency. (The record id follows the constraint-programming name, generalised arc consistency; that identification is our judgement and is not made on these pages.)"""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "DC holds when every value in every active domain has a supporting tuple in every constraint on that variable (Definition V).", at = "pf7a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.51" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10010147.10010178.10010205.10010207", match = "relatedMatch", standing = "observed", evidence = "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.54: a look-ahead that shrinks the search tree, traded against time per node; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

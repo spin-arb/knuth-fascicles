@@ -3,7 +3,7 @@ label = "Direct encoding (CSP to SAT)"
 aliases = ["direct encoding"]
 type = "technique"
 summary = """Encode each CSP variable v by one Boolean v_a = [v = a] per domain value, with at-least-one and at-most-one clauses, and each constraint by one preclusion clause per forbidden tuple."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "For a ternary variable v: Boolean v_j = [v = j]; one clause v0 OR v1 OR v2 (at least one value, eq. (66)) and three binary clauses forbidding two values (at most one, eq. (67)).", at = "pf7a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.39" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "broadMatch", standing = "observed", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.39: the clauses are input to a SAT solver; CCS's only SAT-solving concept sits under Hardware validation, but its label names SAT solving (as judged in research/crosswalk/pf6a-msc-ccs-second-reading); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

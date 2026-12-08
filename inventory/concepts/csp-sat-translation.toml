@@ -3,7 +3,7 @@ label = "Translating CSP to SAT (domain encodings)"
 aliases = ["CSP to SAT", "SAT encodings of CSPs"]
 type = "technique"
 summary = """Represent multivalued CSP variables by Boolean variables and constraints by clauses so that a SAT solver can decide the CSP; Knuth compares nine encodings of ternary nonequality and measures them on graph-colouring benchmarks."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Table 2 gives nine clause encodings of the constraint u != v for ternary u and v: direct, multivalued, log, binary, support, weakened, reduced, prefix and order; each has clauses for u alone, for v alone, and for u and v together.", at = "pf7a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.40" },
@@ -33,3 +33,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003639", match = "relatedMatch", standing = "observed", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph coloring' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.41-42: graph colouring is the benchmark CSP for the nine encodings; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

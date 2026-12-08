@@ -3,7 +3,7 @@ label = "Near-unanimity (NU) operation and its weakenings"
 aliases = ["NU operation", "near unanimity polymorphism", "majority operation", "weak near-unanimity (WNU)", "lax weak near-unanimity (LWNU)", "Taylor term", "Maroti pair", "idempotent operation", "core"]
 type = "mathematical-object"
 summary = """A k-ary operation (k > 2) returning x whenever all but one argument equal x; weak versions (WNU, lax WNU) only require the k one-off values to agree. NU polymorphisms give decomposable relations with small stubs (Lemma 7.2.2.3N, Algorithm 7.2.2.3N); LWNU polymorphisms are the tractability criterion of Theorem 7.2.2.3D."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "f is idempotent if f(x,...,x) = x; near unanimity (NU) if k > 2 and f(y,x,..,x) = f(x,y,x,..,x) = ... = f(x,..,x,y) = x; weak NU (WNU) if idempotent and those k values merely agree; lax WNU (LWNU) if they agree without idempotence. For k = 2, WNU and LWNU reduce to commutativity. Ternary NU operations are the majority operations.", at = "pf7a:p97", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.97" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "08A70", match = "relatedMatch", standing = "observed", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: polymorphism conditions for CSP tractability; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: LWNU polymorphisms are the tractability criterion of Theorem D; match judged agree (match strength remains a classification judgement)" },
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

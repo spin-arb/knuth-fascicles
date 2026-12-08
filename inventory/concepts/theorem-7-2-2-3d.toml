@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.3D (the CSP dichotomy theorem)"
 aliases = ["Theorem D (Section 7.2.2.3)", "CSP dichotomy theorem", "Bulatov-Zhuk dichotomy theorem", "Feder-Vardi dichotomy conjecture"]
 type = "theorem"
 summary = """For a finite set of relations Gamma on a finite domain, CSPs over Gamma are solvable by a known polynomial-time algorithm if Gamma has a lax weak near-unanimity (LWNU) polymorphism, and NP-complete otherwise."""
-defined_in = ["pf7a:7.2.2.3:thm-D"]
+defined_in = ["pf7a:7.2.2.3:thm-D", "v4f7:7.2.2.3:thm-D"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If Gamma (finite, on a finite domain) has an LWNU polymorphism, every CSP over Gamma is decidable by a known polynomial-time algorithm; otherwise the family is NP-complete. The proof is beyond the book: hardness from universal algebra, tractability from the 2017 algorithms of Andrei A. Bulatov and of Dmitriy N. Zhuk.", at = "pf7a:p97", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.97" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "relatedMatch", standing = "observed", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.97: complexity classification of constraint languages; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: a complexity classification of constraint languages; relatedMatch, since the theorem's subject is complexity rather than constraint programming as such; match judged agree (match strength remains a classification judgement)" },
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

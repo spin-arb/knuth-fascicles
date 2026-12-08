@@ -3,7 +3,7 @@ label = "Definition V (viable and weakly viable bindings; forward and domain con
 aliases = ["Definition 7.2.2.3V", "viable binding", "forward consistency", "FC"]
 type = "mathematical-object"
 summary = """Knuth's Definition V: a binding (v, a) is viable at a search node when every constraint on v has a tuple with v = a whose other values all lie in current domains, and weakly viable when this holds for the constraints in which v is the only active variable; forward consistency and domain consistency require every active binding to be weakly viable, respectively viable."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3:def-V"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Definition V: (v, a) is viable in subproblem alpha when every constraint involving v contains a tuple with v = a and every other variable's value in its current domain; weakly viable when this holds for the constraints in which v is the only active variable. A non-viable value can be deleted from D_v without losing solutions.", at = "pf7a:p50", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.50" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "observed", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.50-51: a definition of constraint consistency (FC, DC) used by CSP solvers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

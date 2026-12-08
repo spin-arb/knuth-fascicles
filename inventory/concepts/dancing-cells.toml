@@ -3,7 +3,7 @@ label = "Dancing cells"
 aliases = ["Solnon's dancing cells"]
 type = "technique"
 summary = """Knuth's sparse-set replacement for dancing links in exact-cover solvers."""
-defined_in = ["pf7a:7.2.2.3"]
+defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
 occurs_in = []
 content = [
   { kind = "history", text = "Christine Solnon asked the author in 2020 whether sparse sets could compete with the dancing links at the core of Algorithm 7.2.2.1C; the answer was yes, she proposed the name 'dancing cells', and Algorithm 7.2.2.3C includes many of her ideas.", at = "pf7a:p61", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.61" },
@@ -28,3 +28,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Dancing links", match = "relatedMatch", standing = "observed", evidence = "article title is the enwiki sitelink of Q2393251 (research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.61: article on the named predecessor technique; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader); the same placement was agreed earlier by research/verify/facetless-placements-second-reader/data/verdicts.tsv" }
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv

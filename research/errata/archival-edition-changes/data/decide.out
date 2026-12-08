@@ -1,0 +1,16 @@
+== err1-2e: 510 heads by extractor, 503 layout lines starting x?Page, 510 layout lines ending in a date; 507 entries after the 3 worked examples
+   kinds {'amendment': 379, 'bug': 111, 'plan': 17}; dates 1975-03-03 .. 1997-04-20; 0 heads with no parsed date
+   answer-keyed heads 161 (pages 465-606); text-exercise-keyed heads 88 (pages 9-573); highest page 636
+   D2b internal: text-exercise heads past the first answer head: 2
+   D2b against the next edition (v1, Answers from p.466, index p.630): answer-keyed heads before p.466: 1 of 161
+== err2-2e: 728 heads by extractor, 716 layout lines starting x?Page, 727 layout lines ending in a date; 725 entries after the 3 worked examples
+   kinds {'amendment': 492, 'bug': 215, 'plan': 18}; dates 1976-05-14 .. 1997-07-31; 0 heads with no parsed date
+   answer-keyed heads 200 (pages 517-658); text-exercise-keyed heads 125 (pages 7-515); highest page 693
+   D2b internal: text-exercise heads past the first answer head: 0
+   D2b against the next edition (v2, Answers from p.538, index p.737): answer-keyed heads before p.538: 32 of 200
+   D2a against the second edition's contents (Answers p.516-658): answer-keyed heads inside: 200 of 200; text-exercise heads before p.516: 125 of 125; highest page 693 vs 2e index p.668 and 3e index p.737
+== err3-1e: 708 heads by extractor, 697 layout lines starting x?Page, 707 layout lines ending in a date; 705 entries after the 3 worked examples
+   kinds {'amendment': 515, 'bug': 171, 'plan': 19}; dates 1975-02-07 .. 1998-02-24; 1 heads with no parsed date
+   answer-keyed heads 216 (pages 575-700); text-exercise-keyed heads 134 (pages 18-570); highest page 726
+   D2b internal: text-exercise heads past the first answer head: 0
+   D2b against the next edition (v3, Answers from p.584, index p.759): answer-keyed heads before p.584: 20 of 216

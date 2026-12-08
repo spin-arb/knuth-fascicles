@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)"
 aliases = ["Theorem I (Section 7.2.2.3)"]
 type = "theorem"
 summary = """Every CSP whose constraints are all implicational can be solved or proved unsatisfiable in time linear in the length of its specification, by domain refinement, an implication digraph on bindings, Tarjan's strong components and a reverse topological assignment."""
-defined_in = ["pf7a:7.2.2.3:thm-I"]
+defined_in = ["pf7a:7.2.2.3:thm-I", "v4f7:7.2.2.3:thm-I"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Every CSP whose constraints are all implicational can be solved, or shown unsatisfiable, in linear time.", at = "pf7a:p80", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.80" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "observed", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: solving a class of constraint problems; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.80-81: solving implicational CSPs by domain refinement, an implication digraph and Tarjan's strong components; match judged agree (match strength remains a classification judgement)" },
 ]
 merged_into = ""
+# printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv
