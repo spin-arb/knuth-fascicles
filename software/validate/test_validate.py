@@ -120,6 +120,7 @@ BREAKS = [
     ("vocabulary", "errata", "\tmath\t", "\tmaths\t"),
     ("date", "errata", "2026-01-31", "26.01.31"),
     ("locator", "concept", 'defined_in = ["v4f5:7.2.2.1"]', 'defined_in = ["Section 7.2.2.1"]'),
+    ("locator", "errata", "\tv4f7\t23\t", "\tv4f6\t23\t"),
     ("unit-ref", "concept", 'defined_in = ["v4f5:7.2.2.1"]', 'defined_in = ["v4f5:7.2.2.9"]'),
     ("concept-ref", "concept", 'to = "exact-cover-problem"', 'to = "exact-covering"'),
     ("concept-ref", "errata", "\tdancing-links\t", "\tdancing-linkage\t"),

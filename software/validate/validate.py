@@ -24,7 +24,8 @@ duplicate-id  two records, or two rows, carry the same id
 vocabulary    a closed-vocabulary value is unknown: concept type, relation, SKOS match, content
               kind, standing, errata kind or nature
 date          an errata date is not an ISO yyyy-mm-dd date
-locator       a unit, item or page locator is not of the schema's form
+locator       a unit, item or page locator is not of the schema's form, or an erratum's work
+              is not its unit's work
 unit-ref      a concept's defined_in/occurs_in or an erratum's unit names a section of an
               inventoried work (one with a units/<work>/ directory) that has no record
 concept-ref   a relation target, unit defines/uses, merged_into or errata concepts entry names a
@@ -378,6 +379,8 @@ class Inventory:
             if not RE_WORK.match(row["work"]):
                 rep.add(path, "locator", f"{where} work '{row['work']}' is not a work id")
             check_locator(path, row["unit"], f"{where} unit", rep, ("work", "unit"))
+            if locator_kind(row["unit"]) in ("work", "unit") and row["unit"].split(":")[0] != row["work"]:
+                rep.add(path, "locator", f"{where} work '{row['work']}' disagrees with unit '{row['unit']}'")
             check_locator(path, row["item"], f"{where} item", rep, ("item", "page"))
             self.errata_rows.append((path, n, row))
 

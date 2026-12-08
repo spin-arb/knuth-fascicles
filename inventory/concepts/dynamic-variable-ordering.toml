@@ -1,6 +1,6 @@
 id = "dynamic-variable-ordering"
-label = "Dynamic ordering of choices (minimum remaining values)"
-aliases = ["dynamic ordering", "search rearrangement", "minimum remaining values", "MRV", "fewest remaining choices", "variable ordering heuristics", "FRB", "failure rate based heuristic"]
+label = "Dynamic ordering of choices"
+aliases = ["dynamic ordering", "search rearrangement", "fewest remaining choices", "variable ordering heuristics"]
 type = "technique"
 summary = """Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first."""
 defined_in = ["pf5b:7.2.2"]
