@@ -22,6 +22,7 @@ err2-2e incorporation 8 December (research/errata/v2e2-v3e1-incorporation: 704 b
 all3-pre resolved 8 December (research/errata/all3-pre-resolution: 136 of 136 rows, 104 observed, 32 provisional; 47 Volume 3 answer anchors). Remaining: all2-prepre, all3-prepre.
 all2-prepre resolved 8 December (research/errata/all2-prepre-resolution: 541 of 541 rows, 408 observed, 133 provisional; Volume 2 answer anchors 54 to 69). Remaining: all3-prepre.
 all3-prepre resolved 8 December (research/errata/all3-prepre-resolution: 491 of 491 rows, 386 observed, 105 provisional; 52 Volume 3 answer anchors, 11 exercise-answer pairs). All four current-edition lists and the three archival files are now resolved.
+err3-1e placed by section 8 December (research/errata/v3e1-contents-units): a free 1st-edition contents scan (HeBIS, registry v3e1-contents-scan) places 611 of 705 rows in named sections (550 observed, 61 provisional), from 6; 63 answers left in v3e1:answers.
 """
 why = """
 Volumes 2 and 3 have only their post-2021 errata resolved, so fifteen years of changes to two whole volumes are invisible to the inventory.

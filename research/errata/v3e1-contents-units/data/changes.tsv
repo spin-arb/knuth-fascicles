@@ -1,0 +1,437 @@
+id	page	old_unit	old_item	old_standing	unit	item	standing	rule
+err3-1e.ps.gz:8	5	v3e1	v3e1:p5:l21	observed	v3e1:5	v3e1:p5:l21	observed	R1
+err3-1e.ps.gz:9	6	v3e1	v3e1:p6	observed	v3e1:5	v3e1:p6	observed	R1
+err3-1e.ps.gz:10	8	v3e1	v3e1:p8:l3	observed	v3e1:5	v3e1:p8:l3	observed	R1
+err3-1e.ps.gz:11	8	v3e1	v3e1:p8	observed	v3e1:5	v3e1:p8	observed	R1
+err3-1e.ps.gz:12	10	v3e1	v3e1:p10:l2	observed	v3e1:5	v3e1:p10:l2	observed	R1
+err3-1e.ps.gz:13	15	v3e1	v3e1:p15	observed	v3e1:5.1.1	v3e1:p15	observed	R1
+err3-1e.ps.gz:14	17	v3e1	v3e1:p17	observed	v3e1:5.1.1	v3e1:p17	observed	R1
+err3-1e.ps.gz:15	18	v3e1	v3e1:p18	observed	v3e1:5.1.1	v3e1:p18	observed	R1
+err3-1e.ps.gz:16	19	v3e1	v3e1:p19	observed	v3e1:5.1.1	v3e1:5.1.1:ex-9	observed	R1
+err3-1e.ps.gz:17	21	v3e1	v3e1:p21	observed	v3e1:5.1.1	v3e1:5.1.1:ex-19	observed	R1
+err3-1e.ps.gz:18	21	v3e1	v3e1:p21	observed	v3e1:5.1.1	v3e1:5.1.1:ex-20	observed	R1
+err3-1e.ps.gz:19	22	v3e1	v3e1:p22	observed	v3e1:5.1.1	v3e1:5.1.1:ex-21	observed	R2 exercise
+err3-1e.ps.gz:20	22	v3e1	v3e1:p22	observed	v3e1:5.1.1	v3e1:5.1.1:ex-22	observed	R2 exercise
+err3-1e.ps.gz:21	22	v3e1	v3e1:p22	observed	v3e1:5.1.1	v3e1:5.1.1:ex-23	observed	R2 exercise
+err3-1e.ps.gz:22	22	v3e1	v3e1:p22	observed	v3e1:5.1.1	v3e1:5.1.1:ex-24	observed	R2 exercise
+err3-1e.ps.gz:23	22	v3e1	v3e1:p22	observed	v3e1:5.1.1	v3e1:5.1.1:ex-26	observed	R2 exercise
+err3-1e.ps.gz:24	22	v3e1	v3e1:p22	observed	v3e1:5.1.1	v3e1:5.1.1:ex-27	observed	R2 exercise
+err3-1e.ps.gz:25	22	v3e1	v3e1:p22	observed	v3e1:5.1.2	v3e1:p22	provisional	R2P
+err3-1e.ps.gz:26	23	v3e1	v3e1:p23	observed	v3e1:5.1.2	v3e1:p23	observed	R1
+err3-1e.ps.gz:27	23	v3e1	v3e1:p23	observed	v3e1:5.1.2	v3e1:p23	observed	R1
+err3-1e.ps.gz:28	23	v3e1	v3e1:p23:l-9	observed	v3e1:5.1.2	v3e1:p23:l-9	observed	R1
+err3-1e.ps.gz:29	24	v3e1	v3e1:p24	observed	v3e1:5.1.2	v3e1:p24	observed	R1
+err3-1e.ps.gz:30	24	v3e1	v3e1:p24:l13	observed	v3e1:5.1.2	v3e1:p24:l13	observed	R1
+err3-1e.ps.gz:31	27	v3e1	v3e1:p27	observed	v3e1:5.1.2	v3e1:p27	observed	R1
+err3-1e.ps.gz:32	32	v3e1	v3e1:p32	observed	v3e1:5.1.2	v3e1:5.1.2:ex-15	observed	R1
+err3-1e.ps.gz:33	34	v3e1	v3e1:p34	observed	v3e1:5.1.2	v3e1:p34	provisional	R2P
+err3-1e.ps.gz:34	34	v3e1	v3e1:p34	observed	v3e1:5.1.2	v3e1:5.1.2:ex-21	observed	R2 exercise
+err3-1e.ps.gz:35	34	v3e1	v3e1:p34	observed	v3e1:5.1.2	v3e1:5.1.2:ex-24	observed	R2 exercise
+err3-1e.ps.gz:36	35	v3e1	v3e1:p35	observed	v3e1:5.1.3	v3e1:p35	observed	R1
+err3-1e.ps.gz:37	36	v3e1	v3e1:p36	observed	v3e1:5.1.3	v3e1:5.1.3:eq-8	observed	R1
+err3-1e.ps.gz:38	36	v3e1	v3e1:p36	observed	v3e1:5.1.3	v3e1:p36	observed	R1
+err3-1e.ps.gz:39	36	v3e1	v3e1:p36	observed	v3e1:5.1.3	v3e1:5.1.3:eq-11	observed	R1
+err3-1e.ps.gz:40	36	v3e1	v3e1:p36	observed	v3e1:5.1.3	v3e1:p36	observed	R1
+err3-1e.ps.gz:41	37	v3e1	v3e1:p37	observed	v3e1:5.1.3	v3e1:5.1.3:eq-13	observed	R1
+err3-1e.ps.gz:42	37	v3e1	v3e1:p37	observed	v3e1:5.1.3	v3e1:5.1.3:eq-14	observed	R1
+err3-1e.ps.gz:43	37	v3e1	v3e1:p37	observed	v3e1:5.1.3	v3e1:5.1.3:table-1	observed	R1
+err3-1e.ps.gz:44	38	v3e1	v3e1:p38	observed	v3e1:5.1.3	v3e1:p38	observed	R1
+err3-1e.ps.gz:45	39	v3e1	v3e1:p39	observed	v3e1:5.1.3	v3e1:5.1.3:eq-23	observed	R1
+err3-1e.ps.gz:46	40	v3e1	v3e1:p40	observed	v3e1:5.1.3	v3e1:5.1.3:eq-24	observed	R1
+err3-1e.ps.gz:47	45	v3e1	v3e1:p45	observed	v3e1:5.1.3	v3e1:5.1.3:ex-2	observed	R1
+err3-1e.ps.gz:48	45	v3e1	v3e1:p45	observed	v3e1:5.1.3	v3e1:5.1.3:ex-6	observed	R1
+err3-1e.ps.gz:49	46	v3e1	v3e1:p46	observed	v3e1:5.1.3	v3e1:5.1.3:ex-11	observed	R1
+err3-1e.ps.gz:50	46	v3e1	v3e1:p46	observed	v3e1:5.1.3	v3e1:5.1.3:ex-18	observed	R1
+err3-1e.ps.gz:51	48	v3e1	v3e1:p48:l4	observed	v3e1:5.1.3	v3e1:p48:l4	provisional	R2P
+err3-1e.ps.gz:52	48	v3e1	v3e1:p48	observed	v3e1:5.1.3	v3e1:5.1.3:ex-26	observed	R2 exercise
+err3-1e.ps.gz:53	48	v3e1	v3e1:p48	observed	v3e1:5.1.3	v3e1:5.1.3:ex-27	observed	R2 exercise
+err3-1e.ps.gz:54	48	v3e1	v3e1:p48	observed	v3e1:5.1.4	v3e1:p48	provisional	R2P
+err3-1e.ps.gz:55	50	v3e1	v3e1:p50	observed	v3e1:5.1.4	v3e1:p50	observed	R1
+err3-1e.ps.gz:56	58	v3e1	v3e1:p58:l4	observed	v3e1:5.1.4	v3e1:p58:l4	observed	R1
+err3-1e.ps.gz:57	63	v3e1	v3e1:p63	observed	v3e1:5.1.4	v3e1:p63	observed	R1
+err3-1e.ps.gz:58	63	v3e1	v3e1:p63	observed	v3e1:5.1.4	v3e1:p63	observed	R1
+err3-1e.ps.gz:59	63	v3e1	v3e1:p63	observed	v3e1:5.1.4	v3e1:p63	observed	R1
+err3-1e.ps.gz:60	63	v3e1	v3e1:p63:l-4	observed	v3e1:5.1.4	v3e1:p63:l-4	observed	R1
+err3-1e.ps.gz:61	64	v3e1	v3e1:p64	observed	v3e1:5.1.4	v3e1:p64	observed	R1
+err3-1e.ps.gz:62	65	v3e1	v3e1:p65	observed	v3e1:5.1.4	v3e1:p65	observed	R1
+err3-1e.ps.gz:63	65	v3e1	v3e1:p65	observed	v3e1:5.1.4	v3e1:5.1.4:eq-41	observed	R1
+err3-1e.ps.gz:64	65	v3e1	v3e1:p65:l-9	observed	v3e1:5.1.4	v3e1:p65:l-9	observed	R1
+err3-1e.ps.gz:65	67	v3e1	v3e1:p67	observed	v3e1:5.1.4	v3e1:p67	observed	R1
+err3-1e.ps.gz:66	67	v3e1	v3e1:p67	observed	v3e1:5.1.4	v3e1:p67	observed	R1
+err3-1e.ps.gz:67	67	v3e1	v3e1:p67	observed	v3e1:5.1.4	v3e1:p67	observed	R1
+err3-1e.ps.gz:68	70	v3e1	v3e1:p70	observed	v3e1:5.1.4	v3e1:5.1.4:ex-20	observed	R1
+err3-1e.ps.gz:69	72	v3e1	v3e1:p72	observed	v3e1:5.1.4	v3e1:5.1.4:ex-28	observed	R1
+err3-1e.ps.gz:70	72	v3e1	v3e1:p72	observed	v3e1:5.1.4	v3e1:5.1.4:ex-32	observed	R1
+err3-1e.ps.gz:71	72	v3e1	v3e1:p72	observed	v3e1:5.1.4	v3e1:5.1.4:ex-34	observed	R1
+err3-1e.ps.gz:72	72	v3e1	v3e1:p72	observed	v3e1:5.1.4	v3e1:5.1.4:ex-35	observed	R1
+err3-1e.ps.gz:73	72	v3e1	v3e1:p72	observed	v3e1:5.1.4	v3e1:5.1.4:ex-38	observed	R1
+err3-1e.ps.gz:74	72	v3e1	v3e1:p72	observed	v3e1:5.1.4	v3e1:5.1.4:ex-39	observed	R1
+err3-1e.ps.gz:75	72	v3e1	v3e1:p72	observed	v3e1:5.1.4	v3e1:5.1.4:ex-40	observed	R1
+err3-1e.ps.gz:77	76	v3e1:5	v3e1:p76:l-7	observed	v3e1:5.2	v3e1:p76:l-7	observed	R1
+err3-1e.ps.gz:78	79	v3e1:5	v3e1:p79	observed	v3e1:5.2	v3e1:p79	observed	R1
+err3-1e.ps.gz:79	84	v3e1:5	v3e1:p84	observed	v3e1:5.2.1	v3e1:p84	observed	R1
+err3-1e.ps.gz:80	85	v3e1:5	v3e1:p85	observed	v3e1:5.2.1	v3e1:p85	observed	R1
+err3-1e.ps.gz:81	86	v3e1:5	v3e1:p86	observed	v3e1:5.2.1	v3e1:p86	observed	R1
+err3-1e.ps.gz:82	89	v3e1:5	v3e1:p89	observed	v3e1:5.2.1	v3e1:p89	observed	R1
+err3-1e.ps.gz:83	90	v3e1:5	v3e1:p90	observed	v3e1:5.2.1	v3e1:p90	observed	R1
+err3-1e.ps.gz:84	91	v3e1:5	v3e1:p91	observed	v3e1:5.2.1	v3e1:p91	observed	R1
+err3-1e.ps.gz:85	91	v3e1:5	v3e1:p91	observed	v3e1:5.2.1	v3e1:p91	observed	R1
+err3-1e.ps.gz:86	92	v3e1:5	v3e1:p92	observed	v3e1:5.2.1	v3e1:p92	observed	R1
+err3-1e.ps.gz:87	92	v3e1:5	v3e1:p92	observed	v3e1:5.2.1	v3e1:p92	observed	R1
+err3-1e.ps.gz:88	93	v3e1:5	v3e1:p93	observed	v3e1:5.2.1	v3e1:p93	observed	R1
+err3-1e.ps.gz:89	93	v3e1:5	v3e1:p93	observed	v3e1:5.2.1	v3e1:p93	observed	R1
+err3-1e.ps.gz:90	93	v3e1:5	v3e1:p93	observed	v3e1:5.2.1	v3e1:5.2.1:table-6	observed	R1
+err3-1e.ps.gz:91	96	v3e1:5	v3e1:p96	observed	v3e1:5.2.1	v3e1:p96	observed	R1
+err3-1e.ps.gz:92	99	v3e1:5	v3e1:p99:l21	observed	v3e1:5.2.1	v3e1:p99:l21	observed	R1
+err3-1e.ps.gz:93	102	v3e1:5	v3e1:p102:l4	observed	v3e1:5.2.1	v3e1:p102:l4	observed	R1
+err3-1e.ps.gz:94	103	v3e1:5	v3e1:p103	observed	v3e1:5.2.1	v3e1:p103	observed	R1
+err3-1e.ps.gz:95	104	v3e1:5	v3e1:p104	observed	v3e1:5.2.1	v3e1:5.2.1:ex-20	observed	R1
+err3-1e.ps.gz:96	104	v3e1:5	v3e1:p104	observed	v3e1:5.2.1	v3e1:5.2.1:ex-21	observed	R1
+err3-1e.ps.gz:97	104	v3e1:5	v3e1:p104	observed	v3e1:5.2.1	v3e1:5.2.1:ex-27	observed	R1
+err3-1e.ps.gz:98	104	v3e1:5	v3e1:p104	observed	v3e1:5.2.1	v3e1:5.2.1:ex-29	observed	R1
+err3-1e.ps.gz:99	104	v3e1:5	v3e1:p104:l-2	observed	v3e1:5.2.1	v3e1:p104:l-2	observed	R1
+err3-1e.ps.gz:101	105	v3e1:5	v3e1:p105	observed	v3e1:5.2.1	v3e1:5.2.1:ex-40	observed	R2 exercise
+err3-1e.ps.gz:102	107	v3e1:5	v3e1:p107	observed	v3e1:5.2.2	v3e1:p107	observed	R1
+err3-1e.ps.gz:103	108	v3e1:5	v3e1:p108:l-14	observed	v3e1:5.2.2	v3e1:p108:l-14	observed	R1
+err3-1e.ps.gz:104	117	v3e1:5	v3e1:p117	observed	v3e1:5.2.2	v3e1:p117	observed	R1
+err3-1e.ps.gz:105	118	v3e1:5	v3e1:p118	observed	v3e1:5.2.2	v3e1:5.2.2:prog-05	observed	R1
+err3-1e.ps.gz:106	118	v3e1:5	v3e1:p118	observed	v3e1:5.2.2	v3e1:p118	observed	R1
+err3-1e.ps.gz:107	120	v3e1:5	v3e1:p120:l9	observed	v3e1:5.2.2	v3e1:p120:l9	observed	R1
+err3-1e.ps.gz:108	121	v3e1:5	v3e1:p121:l-2	observed	v3e1:5.2.2	v3e1:p121:l-2	observed	R1
+err3-1e.ps.gz:109	122	v3e1:5	v3e1:p122:l-6	observed	v3e1:5.2.2	v3e1:p122:l-6	observed	R1
+err3-1e.ps.gz:110	123	v3e1:5	v3e1:p123	observed	v3e1:5.2.2	v3e1:p123	observed	R1
+err3-1e.ps.gz:111	127	v3e1:5	v3e1:p127	observed	v3e1:5.2.2	v3e1:p127	observed	R1
+err3-1e.ps.gz:112	128	v3e1:5	v3e1:p128:l-3	observed	v3e1:5.2.2	v3e1:p128:l-3	observed	R1
+err3-1e.ps.gz:113	131	v3e1:5	v3e1:p131	observed	v3e1:5.2.2	v3e1:5.2.2:eq-37	observed	R1
+err3-1e.ps.gz:114	132	v3e1:5	v3e1:p132	observed	v3e1:5.2.2	v3e1:p132	observed	R1
+err3-1e.ps.gz:115	132	v3e1:5	v3e1:p132	observed	v3e1:5.2.2	v3e1:p132	observed	R1
+err3-1e.ps.gz:116	133	v3e1:5	v3e1:p133	observed	v3e1:5.2.2	v3e1:p133	observed	R1
+err3-1e.ps.gz:117	134	v3e1:5	v3e1:p134	observed	v3e1:5.2.2	v3e1:5.2.2:eq-46	observed	R1
+err3-1e.ps.gz:118	134	v3e1:5	v3e1:p134	observed	v3e1:5.2.2	v3e1:p134	observed	R1
+err3-1e.ps.gz:119	134	v3e1:5	v3e1:p134	observed	v3e1:5.2.2	v3e1:p134	observed	R1
+err3-1e.ps.gz:120	135	v3e1:5	v3e1:p135	observed	v3e1:5.2.2	v3e1:5.2.2:ex-16	observed	R1
+err3-1e.ps.gz:121	137	v3e1:5	v3e1:p137	observed	v3e1:5.2.2	v3e1:p137	observed	R1
+err3-1e.ps.gz:122	138	v3e1:5	v3e1:p138	observed	v3e1:5.2.2	v3e1:5.2.2:ex-46	observed	R1
+err3-1e.ps.gz:123	138	v3e1:5	v3e1:p138	observed	v3e1:5.2.2	v3e1:5.2.2:ex-51	observed	R1
+err3-1e.ps.gz:124	138	v3e1:5	v3e1:p138	observed	v3e1:5.2.2	v3e1:5.2.2:ex-52	observed	R1
+err3-1e.ps.gz:125	139	v3e1:5	v3e1:p139	observed	v3e1:5.2.2	v3e1:5.2.2:ex-58	observed	R2 exercise
+err3-1e.ps.gz:126	139	v3e1:5	v3e1:p139:l-3	observed	v3e1:5.2.3	v3e1:p139:l-3	provisional	R2P
+err3-1e.ps.gz:127	148	v3e1:5	v3e1:p148:l3	observed	v3e1:5.2.3	v3e1:p148:l3	observed	R1
+err3-1e.ps.gz:128	149	v3e1:5	v3e1:p149	observed	v3e1:5.2.3	v3e1:p149	observed	R1
+err3-1e.ps.gz:129	153	v3e1:5	v3e1:p153	observed	v3e1:5.2.3	v3e1:p153	observed	R1
+err3-1e.ps.gz:130	153	v3e1:5	v3e1:p153	observed	v3e1:5.2.3	v3e1:p153	observed	R1
+err3-1e.ps.gz:131	156	v3e1:5	v3e1:p156	observed	v3e1:5.2.3	v3e1:p156	observed	R1
+err3-1e.ps.gz:132	157	v3e1:5	v3e1:p157	observed	v3e1:5.2.3	v3e1:p157	observed	R1
+err3-1e.ps.gz:133	157	v3e1:5	v3e1:p157	observed	v3e1:5.2.3	v3e1:5.2.3:ex-6	observed	R1
+err3-1e.ps.gz:134	157	v3e1:5	v3e1:p157	observed	v3e1:5.2.3	v3e1:5.2.3:ex-7	observed	R1
+err3-1e.ps.gz:135	158	v3e1:5	v3e1:p158:l-5	observed	v3e1:5.2.3	v3e1:p158:l-5	observed	R1
+err3-1e.ps.gz:136	158	v3e1:5	v3e1:p158	observed	v3e1:5.2.3	v3e1:5.2.3:ex-30	observed	R1
+err3-1e.ps.gz:137	159	v3e1:5	v3e1:p159	observed	v3e1:5.2.3	v3e1:5.2.3:ex-34	observed	R2 exercise
+err3-1e.ps.gz:138	159	v3e1:5	v3e1:p159	observed	v3e1:5.2.3	v3e1:5.2.3:ex-35	observed	R2 exercise
+err3-1e.ps.gz:139	159	v3e1:5	v3e1:p159	observed	v3e1:5.2.3	v3e1:5.2.3:ex-38	observed	R2 exercise
+err3-1e.ps.gz:140	159	v3e1:5	v3e1:p159	observed	v3e1:5.2.3	v3e1:5.2.3:ex-39	observed	R2 exercise
+err3-1e.ps.gz:141	165	v3e1:5	v3e1:p165	observed	v3e1:5.2.4	v3e1:5.2.4:table-2	observed	R1
+err3-1e.ps.gz:142	167	v3e1:5	v3e1:p167	observed	v3e1:5.2.4	v3e1:5.2.4:prog-21	observed	R1
+err3-1e.ps.gz:143	176	v3e1:5	v3e1:p176:l-12	observed	v3e1:5.2.5	v3e1:p176:l-12	observed	R1
+err3-1e.ps.gz:144	177	v3e1:5	v3e1:p177	observed	v3e1:5.2.5	v3e1:p177	observed	R1
+err3-1e.ps.gz:145	177	v3e1:5	v3e1:p177	observed	v3e1:5.2.5	v3e1:p177	observed	R1
+err3-1e.ps.gz:146	178	v3e1:5	v3e1:p178:l6	observed	v3e1:5.2.5	v3e1:p178:l6	observed	R1
+err3-1e.ps.gz:147	180	v3e1:5	v3e1:p180	observed	v3e1:5.2.5	v3e1:5.2.5:ex-16	observed	R1
+err3-1e.ps.gz:148	186	v3e1:5	v3e1:p186	observed	v3e1:5.3.1	v3e1:p186	observed	R1
+err3-1e.ps.gz:149	188	v3e1:5	v3e1:p188:l10	observed	v3e1:5.3.1	v3e1:p188:l10	observed	R1
+err3-1e.ps.gz:150	188	v3e1:5	v3e1:p188:l12	observed	v3e1:5.3.1	v3e1:p188:l12	observed	R1
+err3-1e.ps.gz:151	188	v3e1:5	v3e1:p188	observed	v3e1:5.3.1	v3e1:p188	observed	R1
+err3-1e.ps.gz:152	192	v3e1:5	v3e1:p192:l-2	observed	v3e1:5.3.1	v3e1:p192:l-2	observed	R1
+err3-1e.ps.gz:153	193	v3e1:5	v3e1:p193	observed	v3e1:5.3.1	v3e1:5.3.1:fig-36	observed	R1
+err3-1e.ps.gz:154	193	v3e1:5	v3e1:p193	observed	v3e1:5.3.1	v3e1:p193	observed	R1
+err3-1e.ps.gz:155	193	v3e1:5	v3e1:p193:l-7	observed	v3e1:5.3.1	v3e1:p193:l-7	observed	R1
+err3-1e.ps.gz:156	194	v3e1:5	v3e1:p194:l-6	observed	v3e1:5.3.1	v3e1:p194:l-6	observed	R1
+err3-1e.ps.gz:157	198	v3e1:5	v3e1:p198	observed	v3e1:5.3.1	v3e1:5.3.1:ex-35	observed	R2 exercise
+err3-1e.ps.gz:158	199	v3e1:5	v3e1:p199	observed	v3e1:5.3.2	v3e1:5.3.2:eq-4	observed	R1
+err3-1e.ps.gz:159	200	v3e1:5	v3e1:p200	observed	v3e1:5.3.2	v3e1:p200	observed	R1
+err3-1e.ps.gz:160	200	v3e1:5	v3e1:p200	observed	v3e1:5.3.2	v3e1:p200	observed	R1
+err3-1e.ps.gz:161	201	v3e1:5	v3e1:p201	observed	v3e1:5.3.2	v3e1:p201	observed	R1
+err3-1e.ps.gz:162	202	v3e1:5	v3e1:p202	observed	v3e1:5.3.2	v3e1:p202	observed	R1
+err3-1e.ps.gz:163	203	v3e1:5	v3e1:p203	observed	v3e1:5.3.2	v3e1:5.3.2:table-1	observed	R1
+err3-1e.ps.gz:164	204	v3e1:5	v3e1:p204	observed	v3e1:5.3.2	v3e1:p204	observed	R1
+err3-1e.ps.gz:165	204	v3e1:5	v3e1:p204	observed	v3e1:5.3.2	v3e1:p204	observed	R1
+err3-1e.ps.gz:166	206	v3e1:5	v3e1:p206	observed	v3e1:5.3.2	v3e1:p206	observed	R1
+err3-1e.ps.gz:167	207	v3e1:5	v3e1:p207	observed	v3e1:5.3.2	v3e1:5.3.2:ex-4	observed	R1
+err3-1e.ps.gz:168	207	v3e1:5	v3e1:p207	observed	v3e1:5.3.2	v3e1:5.3.2:ex-10	observed	R1
+err3-1e.ps.gz:169	207	v3e1:5	v3e1:p207	observed	v3e1:5.3.2	v3e1:5.3.2:ex-11	observed	R1
+err3-1e.ps.gz:170	208	v3e1:5	v3e1:p208	observed	v3e1:5.3.2	v3e1:5.3.2:ex-14	observed	R1
+err3-1e.ps.gz:171	209	v3e1:5	v3e1:p209	observed	v3e1:5.3.2	v3e1:5.3.2:ex-22	observed	R2 exercise
+err3-1e.ps.gz:172	209	v3e1:5	v3e1:p209	observed	v3e1:5.3.2	v3e1:5.3.2:ex-23	observed	R2 exercise
+err3-1e.ps.gz:173	209	v3e1:5	v3e1:p209	observed	v3e1:5.3.2	v3e1:5.3.2:ex-24	observed	R2 exercise
+err3-1e.ps.gz:174	211	v3e1:5	v3e1:p211:l21	observed	v3e1:5.3.3	v3e1:p211:l21	observed	R1
+err3-1e.ps.gz:175	211	v3e1:5	v3e1:p211:l-3	observed	v3e1:5.3.3	v3e1:p211:l-3	observed	R1
+err3-1e.ps.gz:176	212	v3e1:5	v3e1:p212	observed	v3e1:5.3.3	v3e1:p212	observed	R1
+err3-1e.ps.gz:177	215	v3e1:5	v3e1:p215	observed	v3e1:5.3.3	v3e1:p215	observed	R1
+err3-1e.ps.gz:178	215	v3e1:5	v3e1:p215	observed	v3e1:5.3.3	v3e1:5.3.3:table-1	observed	R1
+err3-1e.ps.gz:179	215	v3e1:5	v3e1:p215	observed	v3e1:5.3.3	v3e1:5.3.3:table-1	observed	R1
+err3-1e.ps.gz:180	217	v3e1:5	v3e1:p217	observed	v3e1:5.3.3	v3e1:p217	observed	R1
+err3-1e.ps.gz:181	217	v3e1:5	v3e1:p217:l27	observed	v3e1:5.3.3	v3e1:p217:l27	observed	R1
+err3-1e.ps.gz:182	217	v3e1:5	v3e1:p217	observed	v3e1:5.3.3	v3e1:p217	observed	R1
+err3-1e.ps.gz:183	218	v3e1:5	v3e1:p218	observed	v3e1:5.3.3	v3e1:p218	observed	R1
+err3-1e.ps.gz:184	218	v3e1:5	v3e1:p218	observed	v3e1:5.3.3	v3e1:p218	observed	R1
+err3-1e.ps.gz:185	219	v3e1:5	v3e1:p219	observed	v3e1:5.3.3	v3e1:5.3.3:ex-3	observed	R1
+err3-1e.ps.gz:186	219	v3e1:5	v3e1:p219	observed	v3e1:5.3.3	v3e1:5.3.3:ex-14	observed	R1
+err3-1e.ps.gz:187	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.3	v3e1:p220	provisional	R2P
+err3-1e.ps.gz:188	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.3	v3e1:5.3.3:ex-21	observed	R2 exercise
+err3-1e.ps.gz:189	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.3	v3e1:5.3.3:ex-22	observed	R2 exercise
+err3-1e.ps.gz:190	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.3	v3e1:5.3.3:ex-24	observed	R2 exercise
+err3-1e.ps.gz:191	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.3	v3e1:5.3.3:ex-25	observed	R2 exercise
+err3-1e.ps.gz:192	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.3	v3e1:5.3.3:ex-26	observed	R2 exercise
+err3-1e.ps.gz:193	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.3	v3e1:5.3.3:ex-27	observed	R2 exercise
+err3-1e.ps.gz:194	220	v3e1:5	v3e1:p220	observed	v3e1:5.3.4	v3e1:p220	provisional	R2P
+err3-1e.ps.gz:195	225	v3e1:5	v3e1:p225:l1	observed	v3e1:5.3.4	v3e1:p225:l1	observed	R1
+err3-1e.ps.gz:196	227	v3e1:5	v3e1:p227	observed	v3e1:5.3.4	v3e1:5.3.4:eq-11	observed	R1
+err3-1e.ps.gz:197	228	v3e1:5	v3e1:p228:l8	observed	v3e1:5.3.4	v3e1:p228:l8	observed	R1
+err3-1e.ps.gz:198	228	v3e1:5	v3e1:p228	observed	v3e1:5.3.4	v3e1:p228	observed	R1
+err3-1e.ps.gz:199	228	v3e1:5	v3e1:p228	observed	v3e1:5.3.4	v3e1:5.3.4:fig-49	observed	R1
+err3-1e.ps.gz:200	229	v3e1:5	v3e1:p229:l16	observed	v3e1:5.3.4	v3e1:p229:l16	observed	R1
+err3-1e.ps.gz:201	229	v3e1:5	v3e1:p229	observed	v3e1:5.3.4	v3e1:p229	observed	R1
+err3-1e.ps.gz:202	230	v3e1:5	v3e1:p230	observed	v3e1:5.3.4	v3e1:p230	observed	R1
+err3-1e.ps.gz:203	231	v3e1:5	v3e1:p231	observed	v3e1:5.3.4	v3e1:p231	observed	R1
+err3-1e.ps.gz:204	233	v3e1:5	v3e1:p233	observed	v3e1:5.3.4	v3e1:p233	observed	R1
+err3-1e.ps.gz:205	235	v3e1:5	v3e1:p235	observed	v3e1:5.3.4	v3e1:p235	observed	R1
+err3-1e.ps.gz:206	237	v3e1:5	v3e1:p237:l-2	observed	v3e1:5.3.4	v3e1:p237:l-2	observed	R1
+err3-1e.ps.gz:207	243	v3e1:5	v3e1:p243	observed	v3e1:5.3.4	v3e1:5.3.4:ex-44	observed	R1
+err3-1e.ps.gz:208	243	v3e1:5	v3e1:p243	observed	v3e1:5.3.4	v3e1:5.3.4:ex-46	observed	R1
+err3-1e.ps.gz:209	243	v3e1:5	v3e1:p243	observed	v3e1:5.3.4	v3e1:5.3.4:ex-49	observed	R1
+err3-1e.ps.gz:210	243	v3e1:5	v3e1:p243	observed	v3e1:5.3.4	v3e1:5.3.4:ex-51	observed	R1
+err3-1e.ps.gz:211	246	v3e1:5	v3e1:p246	observed	v3e1:5.3.4	v3e1:5.3.4:ex-63	observed	R1
+err3-1e.ps.gz:212	246	v3e1:5	v3e1:p246	observed	v3e1:5.3.4	v3e1:5.3.4:ex-64	observed	R1
+err3-1e.ps.gz:213	246	v3e1:5	v3e1:p246	observed	v3e1:5.3.4	v3e1:5.3.4:ex-66	observed	R1
+err3-1e.ps.gz:214	246	v3e1:5	v3e1:p246	observed	v3e1:5.3.4	v3e1:5.3.4:ex-67	observed	R1
+err3-1e.ps.gz:215	259	v3e1:5	v3e1:p259	observed	v3e1:5.4.1	v3e1:p259	observed	R1
+err3-1e.ps.gz:216	259	v3e1:5	v3e1:p259:l19	observed	v3e1:5.4.1	v3e1:p259:l19	observed	R1
+err3-1e.ps.gz:217	260	v3e1:5	v3e1:p260	observed	v3e1:5.4.1	v3e1:5.4.1:table-2	observed	R1
+err3-1e.ps.gz:218	260	v3e1:5	v3e1:p260:l-7	observed	v3e1:5.4.1	v3e1:p260:l-7	observed	R1
+err3-1e.ps.gz:219	262	v3e1:5	v3e1:p262:l7	observed	v3e1:5.4.1	v3e1:p262:l7	observed	R1
+err3-1e.ps.gz:220	264	v3e1:5	v3e1:p264:l-7	observed	v3e1:5.4.1	v3e1:p264:l-7	observed	R1
+err3-1e.ps.gz:221	265	v3e1:5	v3e1:p265:l10	observed	v3e1:5.4.1	v3e1:p265:l10	observed	R1
+err3-1e.ps.gz:224	279	v3e1	v3e1:p279	observed	v3e1:5.4.2	v3e1:5.4.2:table-4	observed	R1
+err3-1e.ps.gz:225	284	v3e1	v3e1:p284	observed	v3e1:5.4.2	v3e1:p284	observed	R1
+err3-1e.ps.gz:226	289	v3e1	v3e1:p289	observed	v3e1:5.4.2	v3e1:5.4.2:ex-31	observed	R2 exercise
+err3-1e.ps.gz:227	293	v3e1	v3e1:p293:l-11	observed	v3e1:5.4.3	v3e1:p293:l-11	observed	R1
+err3-1e.ps.gz:228	294	v3e1	v3e1:p294:l15	observed	v3e1:5.4.3	v3e1:p294:l15	observed	R1
+err3-1e.ps.gz:229	294	v3e1	v3e1:p294	observed	v3e1:5.4.3	v3e1:p294	observed	R1
+err3-1e.ps.gz:230	312	v3e1	v3e1:p312	observed	v3e1:5.4.4	v3e1:5.4.4:ex-16	observed	R1
+err3-1e.ps.gz:231	317	v3e1	v3e1:p317	observed	v3e1:5.4.5	v3e1:p317	observed	R1
+err3-1e.ps.gz:232	318	v3e1	v3e1:p318:l-10	observed	v3e1:5.4.5	v3e1:p318:l-10	observed	R1
+err3-1e.ps.gz:233	319	v3e1	v3e1:p319	observed	v3e1:5.4.5	v3e1:p319	observed	R1
+err3-1e.ps.gz:234	326	v3e1	v3e1:p326:l-7	observed	v3e1:5.4.6	v3e1:p326:l-7	observed	R1
+err3-1e.ps.gz:235	336	v3e1	v3e1:p336:l-15	observed	v3e1:5.4.6	v3e1:p336:l-15	observed	R1
+err3-1e.ps.gz:236	341	v3e1	v3e1:p341	observed	v3e1:5.4.6	v3e1:p341	observed	R1
+err3-1e.ps.gz:237	342	v3e1	v3e1:p342	observed	v3e1:5.4.6	v3e1:p342	observed	R1
+err3-1e.ps.gz:238	345	v3e1	v3e1:p345	observed	v3e1:5.4.6	v3e1:p345	observed	R1
+err3-1e.ps.gz:239	348	v3e1	v3e1:p348	observed	v3e1:5.4.7	v3e1:p348	observed	R1
+err3-1e.ps.gz:240	351	v3e1	v3e1:p351:l-14	observed	v3e1:5.4.7	v3e1:p351:l-14	observed	R1
+err3-1e.ps.gz:241	352	v3e1	v3e1:p352	observed	v3e1:5.4.7	v3e1:5.4.7:ex-3	observed	R2 exercise
+err3-1e.ps.gz:244	354	v3e1	v3e1:p354	observed	v3e1:5.4.8	v3e1:5.4.8:eq-3	observed	R1
+err3-1e.ps.gz:245	356	v3e1	v3e1:p356:l-11	observed	v3e1:5.4.8	v3e1:p356:l-11	observed	R1
+err3-1e.ps.gz:246	358	v3e1	v3e1:p358:l-20	observed	v3e1:5.4.8	v3e1:p358:l-20	observed	R1
+err3-1e.ps.gz:247	370	v3e1	v3e1:p370	observed	v3e1:5.4.9	v3e1:p370	observed	R1
+err3-1e.ps.gz:248	370	v3e1	v3e1:p370	observed	v3e1:5.4.9	v3e1:5.4.9:eq-8	observed	R1
+err3-1e.ps.gz:249	372	v3e1	v3e1:p372:l5	observed	v3e1:5.4.9	v3e1:p372:l5	observed	R1
+err3-1e.ps.gz:250	376	v3e1	v3e1:p376	observed	v3e1:5.4.9	v3e1:5.4.9:ex-2	observed	R1
+err3-1e.ps.gz:251	378	v3e1	v3e1:p378	observed	v3e1:5.4.9	v3e1:5.4.9:ex-19	observed	R1
+err3-1e.ps.gz:252	381	v3e1	v3e1:p381	observed	v3e1:5.5	v3e1:5.5:table-1	observed	R1
+err3-1e.ps.gz:253	381	v3e1	v3e1:p381	observed	v3e1:5.5	v3e1:5.5:table-1	observed	R1
+err3-1e.ps.gz:254	381	v3e1	v3e1:p381	observed	v3e1:5.5	v3e1:5.5:table-1	observed	R1
+err3-1e.ps.gz:255	381	v3e1	v3e1:p381	observed	v3e1:5.5	v3e1:5.5:table-1	observed	R1
+err3-1e.ps.gz:256	381	v3e1	v3e1:p381	observed	v3e1:5.5	v3e1:5.5:table-1	observed	R1
+err3-1e.ps.gz:257	381	v3e1	v3e1:p381	observed	v3e1:5.5	v3e1:5.5:table-1	observed	R1
+err3-1e.ps.gz:258	384	v3e1	v3e1:p384:l11	observed	v3e1:5.5	v3e1:p384:l11	observed	R1
+err3-1e.ps.gz:259	384	v3e1	v3e1:p384:l15	observed	v3e1:5.5	v3e1:p384:l15	observed	R1
+err3-1e.ps.gz:260	384	v3e1	v3e1:p384	observed	v3e1:5.5	v3e1:p384	observed	R1
+err3-1e.ps.gz:261	386	v3e1	v3e1:p386:l-2	observed	v3e1:5.5	v3e1:p386:l-2	observed	R1
+err3-1e.ps.gz:262	387	v3e1	v3e1:p387:l2	observed	v3e1:5.5	v3e1:p387:l2	observed	R1
+err3-1e.ps.gz:263	388	v3e1	v3e1:p388:l12	observed	v3e1:5.5	v3e1:p388:l12	observed	R1
+err3-1e.ps.gz:264	391	v3e1	v3e1:p391:l-3	observed	v3e1:6	v3e1:p391:l-3	observed	R1
+err3-1e.ps.gz:265	392	v3e1	v3e1:p392	observed	v3e1:6	v3e1:p392	observed	R1
+err3-1e.ps.gz:266	392	v3e1	v3e1:p392	observed	v3e1:6	v3e1:p392	observed	R1
+err3-1e.ps.gz:267	394	v3e1	v3e1:p394	observed	v3e1:6.1	v3e1:6.1:fig-1	observed	R1
+err3-1e.ps.gz:268	394	v3e1	v3e1:p394	observed	v3e1:6.1	v3e1:6.1:fig-1	observed	R1
+err3-1e.ps.gz:269	397	v3e1	v3e1:p397	observed	v3e1:6.1	v3e1:6.1:eq-8	observed	R1
+err3-1e.ps.gz:270	397	v3e1	v3e1:p397:l-9	observed	v3e1:6.1	v3e1:p397:l-9	observed	R1
+err3-1e.ps.gz:271	398	v3e1	v3e1:p398	observed	v3e1:6.1	v3e1:p398	observed	R1
+err3-1e.ps.gz:272	398	v3e1	v3e1:p398	observed	v3e1:6.1	v3e1:6.1:eq-15	observed	R1
+err3-1e.ps.gz:273	399	v3e1	v3e1:p399	observed	v3e1:6.1	v3e1:p399	observed	R1
+err3-1e.ps.gz:274	399	v3e1	v3e1:p399	observed	v3e1:6.1	v3e1:p399	observed	R1
+err3-1e.ps.gz:275	399	v3e1	v3e1:p399	observed	v3e1:6.1	v3e1:p399	observed	R1
+err3-1e.ps.gz:276	400	v3e1	v3e1:p400	observed	v3e1:6.1	v3e1:p400	observed	R1
+err3-1e.ps.gz:277	402	v3e1	v3e1:p402	observed	v3e1:6.1	v3e1:6.1:table-1	observed	R1
+err3-1e.ps.gz:278	403	v3e1	v3e1:p403	observed	v3e1:6.1	v3e1:6.1:ex-9	observed	R1
+err3-1e.ps.gz:279	405	v3e1	v3e1:p405	observed	v3e1:6.1	v3e1:6.1:ex-19	observed	R1
+err3-1e.ps.gz:280	408	v3e1	v3e1:p408	observed	v3e1:6.2.1	v3e1:6.2.1:prog-B	observed	R1
+err3-1e.ps.gz:281	410	v3e1	v3e1:p410	observed	v3e1:6.2.1	v3e1:p410	observed	R1
+err3-1e.ps.gz:282	410	v3e1	v3e1:p410:l-7	observed	v3e1:6.2.1	v3e1:p410:l-7	observed	R1
+err3-1e.ps.gz:283	413	v3e1	v3e1:p413	observed	v3e1:6.2.1	v3e1:p413	observed	R1
+err3-1e.ps.gz:284	416	v3e1	v3e1:p416	observed	v3e1:6.2.1	v3e1:6.2.1:eq-9	observed	R1
+err3-1e.ps.gz:285	417	v3e1	v3e1:p417	observed	v3e1:6.2.1	v3e1:p417	observed	R1
+err3-1e.ps.gz:286	417	v3e1	v3e1:p417	observed	v3e1:6.2.1	v3e1:p417	observed	R1
+err3-1e.ps.gz:287	417	v3e1	v3e1:p417	observed	v3e1:6.2.1	v3e1:p417	observed	R1
+err3-1e.ps.gz:288	418	v3e1	v3e1:p418	observed	v3e1:6.2.1	v3e1:p418	observed	R1
+err3-1e.ps.gz:289	419	v3e1	v3e1:p419	observed	v3e1:6.2.1	v3e1:p419	observed	R1
+err3-1e.ps.gz:290	419	v3e1	v3e1:p419:l22	observed	v3e1:6.2.1	v3e1:p419:l22	observed	R1
+err3-1e.ps.gz:291	419	v3e1	v3e1:p419	observed	v3e1:6.2.1	v3e1:p419	observed	R1
+err3-1e.ps.gz:292	419	v3e1	v3e1:p419	observed	v3e1:6.2.1	v3e1:p419	observed	R1
+err3-1e.ps.gz:293	422	v3e1	v3e1:p422	observed	v3e1:6.2.1	v3e1:6.2.1:ex-22	observed	R2 exercise
+err3-1e.ps.gz:294	422	v3e1	v3e1:p422:l9	observed	v3e1:6.2.1	v3e1:p422:l9	provisional	R2P
+err3-1e.ps.gz:295	422	v3e1	v3e1:p422	observed	v3e1:6.2.1	v3e1:6.2.1:ex-27	observed	R2 exercise
+err3-1e.ps.gz:296	422	v3e1	v3e1:p422	observed	v3e1:6.2.1	v3e1:6.2.1:ex-28	observed	R2 exercise
+err3-1e.ps.gz:297	422	v3e1	v3e1:p422	observed	v3e1:6.2.1	v3e1:6.2.1:ex-29	observed	R2 exercise
+err3-1e.ps.gz:298	424	v3e1	v3e1:p424:l-8	observed	v3e1:6.2.2	v3e1:p424:l-8	observed	R1
+err3-1e.ps.gz:299	426	v3e1	v3e1:p426	observed	v3e1:6.2.2	v3e1:p426	observed	R1
+err3-1e.ps.gz:300	428	v3e1	v3e1:p428:l17	observed	v3e1:6.2.2	v3e1:p428:l17	observed	R1
+err3-1e.ps.gz:301	428	v3e1	v3e1:p428:l-14	observed	v3e1:6.2.2	v3e1:p428:l-14	observed	R1
+err3-1e.ps.gz:302	429	v3e1	v3e1:p429:l7	observed	v3e1:6.2.2	v3e1:p429:l7	observed	R1
+err3-1e.ps.gz:303	431	v3e1	v3e1:p431	observed	v3e1:6.2.2	v3e1:p431	observed	R1
+err3-1e.ps.gz:304	432	v3e1	v3e1:p432:l7	observed	v3e1:6.2.2	v3e1:p432:l7	observed	R1
+err3-1e.ps.gz:305	438	v3e1	v3e1:p438	observed	v3e1:6.2.2	v3e1:6.2.2:fig-16	observed	R1
+err3-1e.ps.gz:306	438	v3e1	v3e1:p438	observed	v3e1:6.2.2	v3e1:p438	observed	R1
+err3-1e.ps.gz:307	439	v3e1	v3e1:p439	observed	v3e1:6.2.2	v3e1:p439	observed	R1
+err3-1e.ps.gz:308	439	v3e1	v3e1:p439	observed	v3e1:6.2.2	v3e1:6.2.2:fig-17	observed	R1
+err3-1e.ps.gz:309	439	v3e1	v3e1:p439:l-7	observed	v3e1:6.2.2	v3e1:p439:l-7	observed	R1
+err3-1e.ps.gz:310	444	v3e1	v3e1:p444	observed	v3e1:6.2.2	v3e1:p444	observed	R1
+err3-1e.ps.gz:311	445	v3e1	v3e1:p445	observed	v3e1:6.2.2	v3e1:p445	observed	R1
+err3-1e.ps.gz:312	446	v3e1	v3e1:p446	observed	v3e1:6.2.2	v3e1:6.2.2:eq-26	observed	R1
+err3-1e.ps.gz:313	447	v3e1	v3e1:p447	observed	v3e1:6.2.2	v3e1:p447	observed	R1
+err3-1e.ps.gz:314	448	v3e1	v3e1:p448	observed	v3e1:6.2.2	v3e1:6.2.2:ex-6	observed	R1
+err3-1e.ps.gz:315	448	v3e1	v3e1:p448	observed	v3e1:6.2.2	v3e1:6.2.2:ex-7	observed	R1
+err3-1e.ps.gz:316	448	v3e1	v3e1:p448	observed	v3e1:6.2.2	v3e1:6.2.2:ex-10	observed	R1
+err3-1e.ps.gz:317	449	v3e1	v3e1:p449	observed	v3e1:6.2.2	v3e1:6.2.2:ex-23	observed	R1
+err3-1e.ps.gz:318	450	v3e1	v3e1:p450	observed	v3e1:6.2.2	v3e1:6.2.2:ex-30	observed	R1
+err3-1e.ps.gz:319	450	v3e1	v3e1:p450	observed	v3e1:6.2.2	v3e1:6.2.2:ex-33	observed	R1
+err3-1e.ps.gz:320	450	v3e1	v3e1:p450	observed	v3e1:6.2.2	v3e1:6.2.2:ex-36	observed	R1
+err3-1e.ps.gz:321	451	v3e1	v3e1:p451	observed	v3e1:6.2.2	v3e1:6.2.2:ex-40	observed	R2 exercise
+err3-1e.ps.gz:322	451	v3e1	v3e1:p451	observed	v3e1:6.2.2	v3e1:6.2.2:ex-42	observed	R2 exercise
+err3-1e.ps.gz:323	451	v3e1	v3e1:p451	observed	v3e1:6.2.2	v3e1:6.2.2:ex-44	observed	R2 exercise
+err3-1e.ps.gz:325	451	v3e1	v3e1:p451	observed	v3e1:6.2.2	v3e1:6.2.2:ex-41	observed	R2 exercise
+err3-1e.ps.gz:326	453	v3e1	v3e1:p453:l-8	observed	v3e1:6.2.3	v3e1:p453:l-8	observed	R1
+err3-1e.ps.gz:327	454	v3e1	v3e1:p454	observed	v3e1:6.2.3	v3e1:p454	observed	R1
+err3-1e.ps.gz:328	456	v3e1	v3e1:p456	observed	v3e1:6.2.3	v3e1:6.2.3:fig-22	observed	R1
+err3-1e.ps.gz:329	456	v3e1	v3e1:p456	observed	v3e1:6.2.3	v3e1:p456	observed	R1
+err3-1e.ps.gz:330	457	v3e1	v3e1:p457	observed	v3e1:6.2.3	v3e1:p457	observed	R1
+err3-1e.ps.gz:331	457	v3e1	v3e1:p457:l15	observed	v3e1:6.2.3	v3e1:p457:l15	observed	R1
+err3-1e.ps.gz:332	459	v3e1	v3e1:p459:l-3	observed	v3e1:6.2.3	v3e1:p459:l-3	observed	R1
+err3-1e.ps.gz:333	460	v3e1	v3e1:p460	observed	v3e1:6.2.3	v3e1:p460	observed	R1
+err3-1e.ps.gz:334	461	v3e1	v3e1:p461	observed	v3e1:6.2.3	v3e1:6.2.3:table-1	observed	R1
+err3-1e.ps.gz:335	461	v3e1	v3e1:p461	observed	v3e1:6.2.3	v3e1:6.2.3:table-1	observed	R1
+err3-1e.ps.gz:336	462	v3e1	v3e1:p462	observed	v3e1:6.2.3	v3e1:p462	observed	R1
+err3-1e.ps.gz:337	463	v3e1	v3e1:p463	observed	v3e1:6.2.3	v3e1:p463	observed	R1
+err3-1e.ps.gz:338	464	v3e1	v3e1:p464:l-9	observed	v3e1:6.2.3	v3e1:p464:l-9	observed	R1
+err3-1e.ps.gz:339	465	v3e1	v3e1:p465:l16	observed	v3e1:6.2.3	v3e1:p465:l16	observed	R1
+err3-1e.ps.gz:340	466	v3e1	v3e1:p466:l1	observed	v3e1:6.2.3	v3e1:p466:l1	observed	R1
+err3-1e.ps.gz:341	468	v3e1	v3e1:p468	observed	v3e1:6.2.3	v3e1:p468	observed	R1
+err3-1e.ps.gz:342	468	v3e1	v3e1:p468:l-4	observed	v3e1:6.2.3	v3e1:p468:l-4	observed	R1
+err3-1e.ps.gz:343	469	v3e1	v3e1:p469	observed	v3e1:6.2.3	v3e1:p469	observed	R1
+err3-1e.ps.gz:344	470	v3e1	v3e1:p470	observed	v3e1:6.2.3	v3e1:6.2.3:ex-8	observed	R1
+err3-1e.ps.gz:345	470	v3e1	v3e1:p470	observed	v3e1:6.2.3	v3e1:6.2.3:ex-9	observed	R1
+err3-1e.ps.gz:346	470	v3e1	v3e1:p470	observed	v3e1:6.2.3	v3e1:6.2.3:ex-10	observed	R1
+err3-1e.ps.gz:347	470	v3e1	v3e1:p470	observed	v3e1:6.2.3	v3e1:6.2.3:ex-11	observed	R1
+err3-1e.ps.gz:348	470	v3e1	v3e1:p470	observed	v3e1:6.2.3	v3e1:6.2.3:ex-16	observed	R1
+err3-1e.ps.gz:349	471	v3e1	v3e1:p471	observed	v3e1:6.2.3	v3e1:6.2.3:ex-30	observed	R2 exercise
+err3-1e.ps.gz:350	471	v3e1	v3e1:p471	observed	v3e1:6.2.3	v3e1:6.2.3:ex-31	observed	R2 exercise
+err3-1e.ps.gz:352	476	v3e1	v3e1:p476	observed	v3e1:6.2.4	v3e1:p476	observed	R1
+err3-1e.ps.gz:353	479	v3e1	v3e1:p479	observed	v3e1:6.2.4	v3e1:p479	observed	R1
+err3-1e.ps.gz:354	480	v3e1	v3e1:p480	observed	v3e1:6.2.4	v3e1:6.2.4:ex-5	observed	R1
+err3-1e.ps.gz:355	483	v3e1	v3e1:p483:l-11	observed	v3e1:6.3	v3e1:p483:l-11	observed	R1
+err3-1e.ps.gz:356	486	v3e1	v3e1:p486	observed	v3e1:6.3	v3e1:p486	observed	R1
+err3-1e.ps.gz:357	489	v3e1	v3e1:p489:l-7	observed	v3e1:6.3	v3e1:p489:l-7	observed	R1
+err3-1e.ps.gz:358	491	v3e1	v3e1:p491	observed	v3e1:6.3	v3e1:6.3:fig-33	observed	R1
+err3-1e.ps.gz:359	492	v3e1	v3e1:p492	observed	v3e1:6.3	v3e1:p492	observed	R1
+err3-1e.ps.gz:360	500	v3e1	v3e1:p500	observed	v3e1:6.3	v3e1:6.3:ex-4	observed	R1
+err3-1e.ps.gz:361	502	v3e1	v3e1:p502	observed	v3e1:6.3	v3e1:6.3:ex-29	observed	R1
+err3-1e.ps.gz:362	503	v3e1	v3e1:p503:l2	observed	v3e1:6.3	v3e1:p503:l2	observed	R1
+err3-1e.ps.gz:363	504	v3e1	v3e1:p504	observed	v3e1:6.3	v3e1:6.3:ex-39	observed	R1
+err3-1e.ps.gz:364	507	v3e1	v3e1:p507	observed	v3e1:6.4	v3e1:p507	observed	R1
+err3-1e.ps.gz:365	507	v3e1	v3e1:p507	observed	v3e1:6.4	v3e1:p507	observed	R1
+err3-1e.ps.gz:366	509	v3e1	v3e1:p509:l3	observed	v3e1:6.4	v3e1:p509:l3	observed	R1
+err3-1e.ps.gz:367	511	v3e1	v3e1:p511:l-5	observed	v3e1:6.4	v3e1:p511:l-5	observed	R1
+err3-1e.ps.gz:368	512	v3e1	v3e1:p512:l9	observed	v3e1:6.4	v3e1:p512:l9	observed	R1
+err3-1e.ps.gz:369	512	v3e1	v3e1:p512	observed	v3e1:6.4	v3e1:6.4:eq-9	observed	R1
+err3-1e.ps.gz:370	512	v3e1	v3e1:p512:l-9	observed	v3e1:6.4	v3e1:p512:l-9	observed	R1
+err3-1e.ps.gz:371	513	v3e1	v3e1:p513	observed	v3e1:6.4	v3e1:p513	observed	R1
+err3-1e.ps.gz:372	518	v3e1	v3e1:p518	observed	v3e1:6.4	v3e1:p518	observed	R1
+err3-1e.ps.gz:373	518	v3e1	v3e1:p518	observed	v3e1:6.4	v3e1:p518	observed	R1
+err3-1e.ps.gz:374	519	v3e1	v3e1:p519	observed	v3e1:6.4	v3e1:p519	observed	R1
+err3-1e.ps.gz:375	519	v3e1	v3e1:p519	observed	v3e1:6.4	v3e1:p519	observed	R1
+err3-1e.ps.gz:376	520	v3e1	v3e1:p520	observed	v3e1:6.4	v3e1:6.4:prog-13	observed	R1
+err3-1e.ps.gz:377	522	v3e1	v3e1:p522:l-1	observed	v3e1:6.4	v3e1:p522:l-1	observed	R1
+err3-1e.ps.gz:378	524	v3e1	v3e1:p524	observed	v3e1:6.4	v3e1:6.4:fig-42	observed	R1
+err3-1e.ps.gz:379	526	v3e1	v3e1:p526	observed	v3e1:6.4	v3e1:p526	observed	R1
+err3-1e.ps.gz:380	527	v3e1	v3e1:p527:l13	observed	v3e1:6.4	v3e1:p527:l13	observed	R1
+err3-1e.ps.gz:381	527	v3e1	v3e1:p527	observed	v3e1:6.4	v3e1:p527	observed	R1
+err3-1e.ps.gz:382	528	v3e1	v3e1:p528	observed	v3e1:6.4	v3e1:p528	observed	R1
+err3-1e.ps.gz:383	529	v3e1	v3e1:p529:l20	observed	v3e1:6.4	v3e1:p529:l20	observed	R1
+err3-1e.ps.gz:384	530	v3e1	v3e1:p530:l8	observed	v3e1:6.4	v3e1:p530:l8	observed	R1
+err3-1e.ps.gz:385	531	v3e1	v3e1:p531	observed	v3e1:6.4	v3e1:p531	observed	R1
+err3-1e.ps.gz:386	532	v3e1	v3e1:p532	observed	v3e1:6.4	v3e1:p532	observed	R1
+err3-1e.ps.gz:387	533	v3e1	v3e1:p533	observed	v3e1:6.4	v3e1:p533	observed	R1
+err3-1e.ps.gz:388	534	v3e1	v3e1:p534	observed	v3e1:6.4	v3e1:p534	observed	R1
+err3-1e.ps.gz:391	537	v3e1	v3e1:p537:l-8	observed	v3e1:6.4	v3e1:p537:l-8	observed	R1
+err3-1e.ps.gz:392	539	v3e1	v3e1:p539	observed	v3e1:6.4	v3e1:6.4:fig-44	observed	R1
+err3-1e.ps.gz:393	541	v3e1	v3e1:p541	observed	v3e1:6.4	v3e1:p541	observed	R1
+err3-1e.ps.gz:394	541	v3e1	v3e1:p541:l-2	observed	v3e1:6.4	v3e1:p541:l-2	observed	R1
+err3-1e.ps.gz:395	542	v3e1	v3e1:p542	observed	v3e1:6.4	v3e1:p542	observed	R1
+err3-1e.ps.gz:396	542	v3e1	v3e1:p542	observed	v3e1:6.4	v3e1:p542	observed	R1
+err3-1e.ps.gz:397	542	v3e1	v3e1:p542	observed	v3e1:6.4	v3e1:p542	observed	R1
+err3-1e.ps.gz:398	543	v3e1	v3e1:p543	observed	v3e1:6.4	v3e1:6.4:ex-10	observed	R1
+err3-1e.ps.gz:399	544	v3e1	v3e1:p544	observed	v3e1:6.4	v3e1:6.4:ex-14	observed	R1
+err3-1e.ps.gz:400	544	v3e1	v3e1:p544:l-10	observed	v3e1:6.4	v3e1:p544:l-10	observed	R1
+err3-1e.ps.gz:401	544	v3e1	v3e1:p544	observed	v3e1:6.4	v3e1:6.4:ex-23	observed	R1
+err3-1e.ps.gz:402	545	v3e1	v3e1:p545:l-7	observed	v3e1:6.4	v3e1:p545:l-7	observed	R1
+err3-1e.ps.gz:403	546	v3e1	v3e1:p546	observed	v3e1:6.4	v3e1:6.4:ex-34	observed	R1
+err3-1e.ps.gz:404	546	v3e1	v3e1:p546	observed	v3e1:6.4	v3e1:6.4:ex-37	observed	R1
+err3-1e.ps.gz:405	546	v3e1	v3e1:p546	observed	v3e1:6.4	v3e1:6.4:ex-38	observed	R1
+err3-1e.ps.gz:406	546	v3e1	v3e1:p546	observed	v3e1:6.4	v3e1:6.4:ex-39	observed	R1
+err3-1e.ps.gz:407	546	v3e1	v3e1:p546	observed	v3e1:6.4	v3e1:6.4:ex-40	observed	R1
+err3-1e.ps.gz:408	546	v3e1	v3e1:p546	observed	v3e1:6.4	v3e1:6.4:ex-43	observed	R1
+err3-1e.ps.gz:409	547	v3e1	v3e1:p547	observed	v3e1:6.4	v3e1:6.4:ex-45	observed	R1
+err3-1e.ps.gz:410	548	v3e1	v3e1:p548	observed	v3e1:6.4	v3e1:6.4:ex-49	observed	R1
+err3-1e.ps.gz:411	548	v3e1	v3e1:p548	observed	v3e1:6.4	v3e1:6.4:ex-56	observed	R1
+err3-1e.ps.gz:412	549	v3e1	v3e1:p549:l5	observed	v3e1:6.4	v3e1:p549:l5	observed	R1
+err3-1e.ps.gz:413	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-62	observed	R1
+err3-1e.ps.gz:414	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-63	observed	R1
+err3-1e.ps.gz:415	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-64	observed	R1
+err3-1e.ps.gz:416	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-66	observed	R1
+err3-1e.ps.gz:417	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-67	observed	R1
+err3-1e.ps.gz:418	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-69	observed	R1
+err3-1e.ps.gz:419	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-70	observed	R1
+err3-1e.ps.gz:420	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-71	observed	R1
+err3-1e.ps.gz:421	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:6.4:ex-76	observed	R1
+err3-1e.ps.gz:422	549	v3e1	v3e1:p549	observed	v3e1:6.4	v3e1:p549	observed	R1
+err3-1e.ps.gz:423	551	v3e1	v3e1:p551	observed	v3e1:6.5	v3e1:p551	observed	R1
+err3-1e.ps.gz:424	555	v3e1	v3e1:p555	observed	v3e1:6.5	v3e1:p555	observed	R1
+err3-1e.ps.gz:425	555	v3e1	v3e1:p555	observed	v3e1:6.5	v3e1:p555	observed	R1
+err3-1e.ps.gz:426	558	v3e1	v3e1:p558	observed	v3e1:6.5	v3e1:6.5:fig-46	observed	R1
+err3-1e.ps.gz:427	560	v3e1	v3e1:p560	observed	v3e1:6.5	v3e1:p560	observed	R1
+err3-1e.ps.gz:428	561	v3e1	v3e1:p561	observed	v3e1:6.5	v3e1:6.5:eq-5	observed	R1
+err3-1e.ps.gz:429	561	v3e1	v3e1:p561	observed	v3e1:6.5	v3e1:p561	observed	R1
+err3-1e.ps.gz:430	563	v3e1	v3e1:p563:l9	observed	v3e1:6.5	v3e1:p563:l9	observed	R1
+err3-1e.ps.gz:431	563	v3e1	v3e1:p563	observed	v3e1:6.5	v3e1:p563	observed	R1
+err3-1e.ps.gz:432	564	v3e1	v3e1:p564	observed	v3e1:6.5	v3e1:6.5:eq-7	observed	R1
+err3-1e.ps.gz:433	564	v3e1	v3e1:p564	observed	v3e1:6.5	v3e1:p564	observed	R1
+err3-1e.ps.gz:434	564	v3e1	v3e1:p564	observed	v3e1:6.5	v3e1:p564	observed	R1
+err3-1e.ps.gz:435	565	v3e1	v3e1:p565:l13	observed	v3e1:6.5	v3e1:p565:l13	observed	R1
+err3-1e.ps.gz:436	566	v3e1	v3e1:p566	observed	v3e1:6.5	v3e1:6.5:eq-11	observed	R1
+err3-1e.ps.gz:437	567	v3e1	v3e1:p567	observed	v3e1:6.5	v3e1:p567	observed	R1
+err3-1e.ps.gz:438	567	v3e1	v3e1:p567:l8	observed	v3e1:6.5	v3e1:p567:l8	observed	R1
+err3-1e.ps.gz:439	569	v3e1	v3e1:p569	observed	v3e1:6.5	v3e1:6.5:ex-8	observed	R1
+err3-1e.ps.gz:440	569	v3e1	v3e1:p569:l12	observed	v3e1:6.5	v3e1:p569:l12	observed	R1
+err3-1e.ps.gz:441	570	v3e1	v3e1:p570:l6	observed	v3e1:6.5	v3e1:p570:l6	observed	R1
+err3-1e.ps.gz:442	570	v3e1	v3e1:p570	observed	v3e1:6.5	v3e1:6.5:ex-11	observed	R1
+err3-1e.ps.gz:443	570	v3e1	v3e1:p570	observed	v3e1:6.5	v3e1:6.5:ex-16	observed	R1
+err3-1e.ps.gz:444	570	v3e1	v3e1:p570	observed	v3e1:6.5	v3e1:6.5:ex-17	observed	R1
+err3-1e.ps.gz:445	570	v3e1	v3e1:p570	observed	v3e1:6.5	v3e1:6.5:ex-18	observed	R1
+err3-1e.ps.gz:446	570	v3e1	v3e1:p570	observed	v3e1:6.5	v3e1:p570	observed	R1
+err3-1e.ps.gz:700	702	v3e1	v3e1:p702	observed	v3e1:app-a	v3e1:p702	observed	R3 back matter
+err3-1e.ps.gz:701	703	v3e1	v3e1:p703	observed	v3e1:app-a	v3e1:p703	observed	R3 back matter
+err3-1e.ps.gz:702	704	v3e1	v3e1:p704	observed	v3e1:app-a	v3e1:p704	observed	R3 back matter
+err3-1e.ps.gz:703	705	v3e1	v3e1:p705	observed	v3e1:app-b	v3e1:p705	observed	R3 back matter, R2 named
+err3-1e.ps.gz:704	707	v3e1	v3e1:p707:l-8	observed	v3e1:app-b	v3e1:p707:l-8	observed	R3 back matter
+err3-1e.ps.gz:705	709	v3e1	v3e1:p709	observed	v3e1:app-b	v3e1:p709	observed	R3 back matter
+err3-1e.ps.gz:707	723	v3e1	v3e1:p723	observed	v3e1:index	v3e1:p723	observed	R3 back matter
