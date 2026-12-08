@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory", "classification-crosswalk"]
 question = "Which concept records drafted in pf4a:7.2.1.6 and pf4b:7.2.1.7 can be located, with stated standing, in the printed v4f4 and v4a sections using only the pinned item alignments, page-zone and segment offsets and errata heads; and which MSC2020 codes used by concept records are missing from the codes extract?"
 checkpoint = "claude/project-thread-037bu0"
 base = "7de54b406af94ca0e36d0c6ebf91520661b79750"
-released = false
+released = true
