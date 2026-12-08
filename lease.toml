@@ -1,0 +1,13 @@
+id = "open-questions--pf5b-ex48-commafree-max"
+holder = "claude-code"
+instance = "9a9e0490492b1062"
+session = "045906c5ef26"
+claimed_at = "2026-12-08T12:58:08+00:00"
+expires = "2026-12-08T16:58:08+00:00"
+owned_paths = ["research/open-questions/pf5b-ex48-commafree-max/"]
+mechanisms = ["oq:pf5b:ex-48", "oq:pf5b:ex-46"]
+programmes = ["open-questions"]
+question = "pf5b exercises 46 and 48 and answer 48's ternary n=6 case: maximum commafree codes (binary n=12, m=5 n=4, m=3 n=6). What do free sources establish since the 2019 draft, and can independent SAT/search reproduce codes of the reported sizes (334, 139, 113) under a separately validated commafree checker?"
+checkpoint = "claude/project-thread-iqv3nn"
+base = "27f536c9814102a6274e9020b956974073e4e192"
+released = false
