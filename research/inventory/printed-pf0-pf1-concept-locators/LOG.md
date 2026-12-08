@@ -78,3 +78,62 @@ counterpart U of D:S:
 **Second reading.** Sample of 20 locators, `random.Random(20261208).sample` over the new or upgraded
 locator rows, written to `data/second-reader-sample.tsv`; a separate participant's work
 (`verify:second-reader:fascicle-inventory--printed-pf0-pf1-concept-locators`), agreement >= 18.
+
+## Attempt 1 (2026-12-08)
+
+Clarification while running, not a change of rule: v4f1 items carry the draft item in `draft`, v4a
+items in `draft_item`; both are read. A draft locator with no content page of its own draft (the
+record cites e.g. pf0b:7.1.1 but its content entries sit in pf1a) falls under "no carry" for that
+draft; such a record is still located through its other drafts.
+
+`locate.py --apply`: 352 (draft locator, printed unit) pairs over the 167 records.
+- Volume 4A: 168 locators added, 52 at item level (Algorithms, Theorems, Lemmas and Corollaries of
+  7.1.1-7.1.4 through the v4a units' `draft_item`); 29 observed through an integrated errata row
+  naming the record at that unit, 139 provisional. All 167 records now name Volume 4A.
+- Fascicle 0: 59 section locators added (v4f0:7, 7.1.1, 7.1.2; Fascicle 0 has no item records),
+  15 observed through err4f0 rows, 44 provisional.
+- Fascicle 1: the 108 locators mirrored by unit-concept-backfill were already present; 33 of them are
+  upgraded in place to the printed item (5 observed), 75 stay at section level (19 observed by err4f1
+  rows); 1 locator added (section).
+- 16 pairs carry nothing (no page of that draft in the record): sideways-addition (pf0b, pf0c,
+  pf1b), bitwise-boolean-operations (pf0b, pf0c, pf1b), multiplexer-function (pf0c),
+  sheep-and-goats-operation (pf1b), each into both printed counterparts. Every one of these records
+  is located through another draft.
+- No record ends without a printed locator; none is found absent from print.
+`backfill.py --write`: 0 mismatches before rewriting; 9 unit records' defines/uses derived
+(v4f1:7.1.4 needed no change). `software/validate/validate.py`: 0 problems.
+
+Check (a) (`data/checks.tsv`, rows `a`): 85/85 item locators agree on label (kind and letter, primes
+and J+/J- included) and on page (a record's own draft page within one folio of the item's draft folio).
+
+Check (b) (rows `b`): 157 integrated errata rows name range records. 149 name a unit the record now
+locates; 4 name a printed unit of the range the rule did not reach (symmetric-boolean-function at
+v4f1:7.1.4 pp.129, 192 and v4a:7.1.2 p.565; boolean-function-classification at v4a:7.1.2 p.581),
+both records being keyed only to pf0b; 4 name units outside the range (the v4a preface p.x and the
+index to notations pp.825-826). None contradicts: no row puts a record's subject on a page the rule
+marks as removed. The four not-reached rows are erratum-justified occurrences the stop test would
+admit; by the frozen rule they are listed, not added.
+
+Check (c) (rows `c`): 5 deletion-worded errata rows fall on carried printed pages. Read: err4f1:48
+(p.121) removes a stray period; all4a-pre:105 (p.140) changes the word "remove" to "replace by zero"
+in formulas (36)-(43); all4a-pre:137 (p.253) is a caption saying what a ZDD diagram omits;
+all4a-pre:149 (p.272) adds a hint about removing nodes. None removes a record's subject.
+
+Together 85 + 157 + 5 = 247 assertions re-checked; 239 agree or are read as harmless, 8 are
+uninformative (4 not reached, 4 elsewhere), 0 contradict. Standing kept as recorded.
+
+Second reading: 20 of the 261 added or upgraded locators sampled (seed 20261208) in
+`data/second-reader-sample.tsv`, handed off as
+`verify:second-reader:fascicle-inventory--printed-pf0-pf1-concept-locators`; the stop test is not met
+until that reading agrees in at least 18.
+
+## Not done (next steps)
+
+- The second reading above.
+- `two-sat`, `langford-pairs`, `implication-digraph`: their pf0a/pf0b locators still lack v4f0 and
+  v4a counterparts; the files were held by the pf5-pf6 mechanism at the time. By this rule they would
+  carry; `tools/locate.py` runs on them unchanged.
+- The four not-reached errata rows of check (b) could add occurs_in locators (v4f1:7.1.4, v4a:7.1.2)
+  to symmetric-boolean-function and boolean-function-classification.
+- Section-level locators into v4f0 and 75 of v4f1 stay provisional until the printed text is read;
+  Fascicle 0 has no item records, so its item-level locators wait on them.

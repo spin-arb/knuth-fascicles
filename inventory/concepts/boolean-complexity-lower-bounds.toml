@@ -3,7 +3,7 @@ label = "Lower bounds on combinational complexity"
 aliases = ["circuit lower bounds", "Stockmeyer-Meyer bound", "gate elimination"]
 type = "theorem"
 summary = """No explicit single-output family is known to need more than 3n + O(1) gates (Blum 1984), although almost all functions need 2^n/n; Red'kin's restriction method gives linear bounds, Stockmeyer and Meyer an astronomically large bound for a non-explicit logic function, and Razborov superpolynomial bounds for monotone chains."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "limitation", text = "No explicit family (truth table computable in 2^(cn) time) is known with combinational complexity above 3n + O(1) [N. Blum, Theor. Comp. Sci. 28 (1984)]; no bound as strong as n log log log n is proved.", at = "pf0c:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.26" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Circuit_complexity", match = "broadMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1055112 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: lower bounds on combinational (circuit) complexity are a topic of circuit complexity; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Circuit_complexity re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0c p.26 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

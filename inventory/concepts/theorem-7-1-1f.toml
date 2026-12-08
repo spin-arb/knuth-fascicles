@@ -3,7 +3,7 @@ label = "Theorem F (median labels are retracts by comparator-inverter networks)"
 aliases = ["CI-net", "comparator-inverter network", "Feder's retraction"]
 type = "theorem"
 summary = """For every set X of t-bit median labels there is a network of comparators and inverters on t lines that maps every t-bit input into X and fixes each element of X; it is built by enforcing the order relations between columns in a fixed topological sequence."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1:thm-F"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A comparator sends (x, y) to (x AND y, x OR y) on its upper and lower lines; an inverter complements one line. Every module changes exactly one output bit when one input bit changes, so a CI-net computes a homomorphism of the t-cube; the example network (69) maps 0010 to 0111 and acts on all 16 inputs as listed in (70).", at = "pf0b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26-27" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "observed", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Switching theory, applications of Boolean algebras to circuits and networks' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

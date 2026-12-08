@@ -3,7 +3,7 @@ label = "Krom clauses and Krom functions (2CNF)"
 aliases = ["Krom clause", "2CNF", "2SAT instance", "median set"]
 type = "mathematical-object"
 summary = """A Krom clause is an OR of exactly two literals; a function is a conjunction of Krom clauses iff its true points are closed under bitwise median, so median sets and 2SAT solution sets coincide."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A Krom clause is an OR of exactly two literals (x OR x = x allowed); conjunctions of Krom clauses are the 2SAT problem, decidable in linear time.", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:2-satisfiability", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q4596967 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record names 2SAT; Krom functions are the functions 2-satisfiability instances define; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:2-satisfiability re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.14 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Algorithm H (Median labels)"
 aliases = ["Jha-Slutzki labelling", "Hagauer-Imrich-Klavzar median graph recognition core"]
 type = "algorithm"
 summary = """Computes the 4-cycle equivalence classes of edges and the bit labels of all vertices of a median graph from a source vertex, by a recursive subroutine that peels off, for each edge r-s, the boundary of the s side with a breadth-first search and a union-find on edges."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1:alg-H"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: a median graph G and source a. Output: the edge classes induced by 4-cycles and labels l(v) of t bits (t = number of classes) with l(a) = 0..0.", at = "pf0b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.23" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Median_graph", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q3115592 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: labels the vertices of a median graph; the item is the graph class, not the algorithm; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Median_graph re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.22 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

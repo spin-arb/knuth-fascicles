@@ -3,7 +3,7 @@ label = "Counting Boolean functions by class (Tables 3-5)"
 aliases = ["NPN equivalence", "NP equivalence", "canalizing function", "forcing function", "Boolean function equivalence classes"]
 type = "mathematical-object"
 summary = """Counts of arbitrary, self-dual, monotone, monotone self-dual, Horn, Krom, threshold, symmetric and canalizing functions of n <= 6 variables, as functions, up to permutation of variables, and up to complementation and permutation; all printed values are reproducible exactly from the definitions."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Canalizing (forcing) functions: n = 0, or some variable xj whose value 0 or whose value 1 makes f constant; introduced by Stuart Kauffman (1972, 1974), important in chemistry and biology (exercises 125-129).", at = "pf0b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.32" },
@@ -32,3 +32,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Boolean_function", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q942353 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: counts Boolean functions by class; the item is the general notion; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Boolean_function re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.33 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

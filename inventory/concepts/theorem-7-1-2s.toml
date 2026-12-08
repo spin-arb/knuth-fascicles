@@ -3,7 +3,7 @@ label = "Theorem S (almost every Boolean function costs more than 2^n/n)"
 aliases = ["Shannon counting bound", "Riordan-Shannon bound"]
 type = "theorem"
 summary = """Counting permuted chains shows that the number c(n, r) of functions of cost <= r satisfies (r-1)! c(n, r) <= 2^(2r+1) (n+r-1)^(2r); with r = floor(2^n/n) almost all functions need more."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2:thm-S"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If c(n, r) functions of n variables have complexity <= r, then (r - 1)! c(n, r) <= 2^(2r+1) (n + r - 1)^(2r) (eq. (32)); hence the cost of almost every f exceeds 2^n/n.", at = "pf0c:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.13" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "observed", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.13, p.14: the bound is on Boolean chain cost, counted via permuted normal chains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

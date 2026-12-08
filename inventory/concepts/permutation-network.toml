@@ -3,7 +3,7 @@ label = "Permutation network P(2n) (Duguid-Le Corre / Benes)"
 aliases = ["Benes network", "rearrangeable network", "P(2n)"]
 type = "data-structure"
 summary = """The recursive Duguid-Le Corre/Benes network of crossbars that realises every permutation of 2n lines, routed by following the even cycles that pair inputs with outputs."""
-defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3", "v4a:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A network of 2-element crossbars (each passes or exchanges its two lines) that can realise every permutation of its inputs: P(2n) is a first column of n crossbars, two copies of P(n) fed by the upper and lower outputs, and a last column of n crossbars (pf1a p.14, Fig. 12 for n = 4). Discovered independently by A. M. Duguid and J. Le Corre in 1959 after D. Slepian; see Benes 1965, Sec. 3.3 (p.13).", at = "pf1a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.14, p.13" },
@@ -34,3 +34,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

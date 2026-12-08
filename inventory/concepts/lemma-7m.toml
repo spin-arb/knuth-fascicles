@@ -3,7 +3,7 @@ label = "Lemma 7M (majorized degree sequences stay graphical)"
 aliases = ["Lemma M (Section 7)"]
 type = "theorem"
 summary = """If a degree sequence is graphical, so is every partition of the same sum that it majorizes; proved by reducing to a single unit transfer between two entries and swapping one edge."""
-defined_in = ["pf0a:7:lemma-M"]
+defined_in = ["pf0a:7:lemma-M", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:cor-H"]
 content = [
   { kind = "theorem", text = "If d1...dn is graphical and majorizes d'1...d'n, then d'1...d'n is graphical.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
@@ -17,3 +17,4 @@ facets = [
   { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "observed", evidence = "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30: a lemma that graphical degree sequences stay graphical under majorization; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

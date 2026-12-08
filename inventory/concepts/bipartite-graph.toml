@@ -3,7 +3,7 @@ label = "Bipartite graph"
 aliases = ["bigraph", "2-colorable graph", "complete bipartite graph K_{m,n}", "complete k-partite graph", "star graph"]
 type = "mathematical-object"
 summary = """A graph whose vertices split into two parts with every edge crossing between them; by Theorem 7B exactly the graphs with no odd cycle, and testable in linear time by Algorithm 7B. Section 7 also defines the complete bipartite and complete k-partite graphs and the star."""
-defined_in = ["pf0a:7"]
+defined_in = ["pf0a:7", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:thm-B", "pf0a:7:alg-B"]
 content = [
   { kind = "definition", text = "Bipartite (bigraph) = 2-partite: each edge has one endpoint in each part.", at = "pf0a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.17" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "msc2020", code = "05C38", match = "relatedMatch", standing = "observed", evidence = "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: characterised by Theorem B as having no cycle of odd length; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

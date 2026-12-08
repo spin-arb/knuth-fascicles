@@ -3,7 +3,7 @@ label = "Boolean chain (straight-line Boolean computation)"
 aliases = ["straight-line computation", "Boolean circuit with fan-in 2", "combinational complexity C(f)", "cost of a Boolean function", "formula length L(f)", "depth D(f)"]
 type = "mathematical-object"
 summary = """A sequence of steps x_i = x_j(i) op_i x_k(i), each a binary Boolean operation on earlier steps; its length measures the cost C(f) of the last step, while shortest formulas (trees) give L(f) and least depth gives D(f). Section 7.1.2 computes all three exactly for every function of 4 and 5 variables."""
-defined_in = ["pf0c:7.1.2"]
+defined_in = ["pf0c:7.1.2", "v4f0:7.1.2", "v4a:7.1.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A Boolean chain for n variables is (x(n+1), ..., x(n+r)) with x_i = x_j(i) op_i x_k(i), 1 <= j(i), k(i) < i, op_i one of the 16 binary operators of Table 7.1.1-1 (eq. (1)). Gates have fan-in 2 and unlimited fan-out, all of equal cost; chains are drawn as binary trees with shared subtrees (eqs. (3)-(4)), any topological sort giving an equivalent chain.", at = "pf0c:p0", standing = "observed", evidence = "sources/registry.tsv:fasc0c.ps.gz p.0-1" },
@@ -29,3 +29,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Circuit_complexity", match = "relatedMatch", standing = "observed", evidence = "article title is the enwiki sitelink of Q1055112 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.1, p.5: the cost C(f) is called combinational complexity; Table 1 tabulates it for n = 4; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

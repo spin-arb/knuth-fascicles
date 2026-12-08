@@ -3,7 +3,7 @@ label = "Prime implicants as a ZDD family"
 aliases = ["PI(f)", "minimal solutions", "disjunctive prime form"]
 type = "mathematical-object"
 summary = """For a monotone Boolean function, the prime implicants are its minimal solutions; regarded as a family of sets they obey PI(f) = PI(f0) union (e1 join (PI(f1) minus PI(f0))), which defines their ZDD recursively and lets BDD and ZDD nodes share one store."""
-defined_in = ["pf0b:7.1.1", "pf1b:7.1.4", "v4f1:7.1.4"]
+defined_in = ["pf0b:7.1.1", "pf1b:7.1.4", "v4f1:7.1.4", "v4f0:7.1.1", "v4a:7.1.1", "v4a:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "By Theorem 7.1.1Q a monotone f has a unique shortest OR-of-ANDs, the disjunction of its prime implicants; x(i1) AND ... AND x(is) is a prime implicant iff e(i1) join ... join e(is) is a minimal solution (f(x') = 1 and x' <= x imply x' = x). A shorter implicant absorbs a longer one.", at = "pf1b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.53" },
@@ -26,3 +26,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

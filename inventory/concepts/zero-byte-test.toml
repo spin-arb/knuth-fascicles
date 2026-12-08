@@ -3,7 +3,7 @@ label = "Zero-byte test (Mycroft)"
 aliases = ["haszero", "Mycroft's trick", "find zero byte"]
 type = "technique"
 summary = """Mycroft's three-operation test h & (x - l) & ~x for a zero byte in a word, with a four-operation exact variant that flags every zero byte."""
-defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3", "v4a:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Decide whether any byte of a word is zero, e.g. to find the end of a 0-terminated string 8 bytes at a time (pf1a p.20). With h = #80...80 and l = #01...01: t = h & (x - l) & ~x is zero iff every byte is nonzero (eq. (90), Mycroft 1987, three operations): for x_j != 0, (x_j - 1) & ~x_j = 2^(rho x_j) - 1 < #80; for the rightmost zero byte the subtraction yields #ff there. rho t = 8j + 7 locates the rightmost zero byte, but t does not determine the leftmost (exercise 94).", at = "pf1a:p20", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.20" },
@@ -23,3 +23,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

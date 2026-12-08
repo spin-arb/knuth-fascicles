@@ -3,7 +3,7 @@ label = "Subcubes of the n-cube (wildcard strings)"
 aliases = ["k-cube", "consensus of subcubes", "maximal subcube"]
 type = "mathematical-object"
 summary = """Strings over {0, 1, *} naming the points that agree with the fixed positions; an implicant of f is a subcube inside f's set of true points and a prime implicant is a maximal one; two subcubes have a consensus exactly when they clash in one coordinate."""
-defined_in = ["pf0b:7.1.1"]
+defined_in = ["pf0b:7.1.1", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A subcube is a string with asterisks as wild cards (as in Section 6.5); each implicant corresponds to a subcube contained in the set of points where f = 1, and each prime implicant to a maximal subcube (maximal number of asterisks, minimal number of literals).", at = "pf0b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.8" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Hypercube_graph", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q958394 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: subcubes of the n-cube; the item is the hypercube graph; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Hypercube_graph re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.38, pf0b p.8 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv

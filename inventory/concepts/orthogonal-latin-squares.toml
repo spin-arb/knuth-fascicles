@@ -3,7 +3,7 @@ label = "Orthogonal latin squares"
 aliases = ["Graeco-Latin square", "Euler square", "latin square", "transversal of a latin square", "orthogonal mate"]
 type = "mathematical-object"
 summary = """Two n x n latin squares are orthogonal when superimposing them yields every ordered pair of symbols exactly once. Section 7 tells the story from Ozanam's card puzzle and Euler's 36 officers to Bose, Shrikhande and Parker, and uses Parker's transversal method to show how factoring a search into two exact-cover phases turns a product of costs into a sum."""
-defined_in = ["pf0a:7"]
+defined_in = ["pf0a:7", "v4f0:7", "v4a:7"]
 occurs_in = ["pf0a:7:fig-1", "pf0a:7:ex-17"]
 content = [
   { kind = "definition", text = "Latin square: an n x n array on n symbols with no symbol repeated in a row or a column; two are orthogonal if no (first, second) pair of symbols occurs in more than one cell when they are superimposed; orthogonality is symmetric.", at = "pf0a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.4-5" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "msc2020", code = "00A08", match = "relatedMatch", standing = "observed", evidence = "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.3: introduced through Ozanam's card puzzle and Euler's 36-officers puzzle; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-pf1-concept-locators/data/locators.tsv
