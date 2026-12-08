@@ -42,6 +42,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err3-1e.ps.gz:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-16) | v3e1 | p. 19, line 2 of exercise 9 | wording | Exercise 9 says involution, defined as a permutation that is its own inverse. | (observed) |
+| [`err3-1e.ps.gz:63`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-63) | v3e1 | p. 65, Eq. (41) | math | The summation in (41) is corrected (its upper limit and form). | (observed) |
+| [`err3-1e.ps.gz:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-64) | v3e1 | p. 65, line -9 | math | A claim that the sum has no closed form is softened: none, unless a Hermite polynomial value is regarded as simple. | (observed) |
+| [`err3-1e.ps.gz:297`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-297) | v3e1 | p. 422, new exercises | new-exercise | New exercises 29-30 (Feldman): searching keys sorted up to an involution fixing even positions, and involution coding to hide data in the arrangement of keys. | (observed) |
+| [`err3-1e.ps.gz:620`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-620) | v3e1 | p. 670, new answers | answer | New answers 29-30: binary search with keys sorted up to an involution, and involution coding (Fiat, Munro, Naor and others). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

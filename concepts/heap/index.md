@@ -40,6 +40,28 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err3-1e.ps.gz:129`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-129) | v3e1 | p. 153, line 4 below the tree | math | A condition becomes if and only if at least one. | (observed) |
+| [`err3-1e.ps.gz:130`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-130) | v3e1 | p. 153, to precede line -3 | bibliography | Plan: newer priority-queue methods to be discussed (binomial queues, pagodas, pairing, skew, Fibonacci and relaxed heaps, calendar queues, Fishspear), with references; leftist trees called obsolete. | (observed) |
+| [`err3-1e.ps.gz:131`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-131) | v3e1 | p. 156, replacement for bottom two lines | math | The asymptotic formulas for two heapsort statistics are replaced by sharper ones. | (observed) |
+| [`err3-1e.ps.gz:132`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-132) | v3e1 | p. 157, replacement for lines 1--4 | history | The heapsort constants are said to lack theoretical explanation except leading terms, established by Schaffer and Sedgewick, with Schaffer's min and max. | (observed) |
+| [`err3-1e.ps.gz:136`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-136) | v3e1 | p. 158, replacement for exercise 30 | exercise | Exercise 30 is replaced by Schaffer and Sedgewick's count of heaps with a given number of promotions, giving heapsort's average promotions. | (observed) |
+| [`err3-1e.ps.gz:137`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-137) | v3e1 | p. 159, exercise 34 | exercise | Exercise 34 is rerated and its open question replaced by terms of the sequence and an asymptotic form to be shown. | (observed) |
+| [`err3-1e.ps.gz:138`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-138) | v3e1 | p. 159, line 4 of exercise 35 | algorithm | A step in exercise 35 may swap left and right subtrees. | (observed) |
+| [`err3-1e.ps.gz:139`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-139) | v3e1 | p. 159, new exercise | new-exercise | New exercise 38: heapsort's promotions are at least half N lg N. | (observed) |
+| [`err3-1e.ps.gz:140`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-140) | v3e1 | p. 159, new exercise | new-exercise | New exercise 39: the expected distance of the kth-largest element from the root of a random heap. | (observed) |
+| [`err3-1e.ps.gz:257`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-257) | v3e1 | p. 381, table entries for Heapsort | table | The summary table's heapsort entries are corrected (average and maximum). | (observed) |
+| [`err3-1e.ps.gz:547`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-547) | v3e1 | p. 619, new answer | answer | New answer 30: the Schaffer-Sedgewick proof on heaps by number of promotions. | (observed) |
+| [`err3-1e.ps.gz:548`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-548) | v3e1 | p. 619, answer 31 | history | Answer 31 credits J. Edighoffer (1981) and defines the twin heap. | (observed) |
+| [`err3-1e.ps.gz:549`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-549) | v3e1 | p. 619, last line of answer 31 | history | Answer 31 notes van Leeuwen and Wood's interval heap. | (observed) |
+| [`err3-1e.ps.gz:551`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-551) | v3e1 | p. 620, new answer | answer | New answer 38: proof of the heapsort promotion lower bound, with references to near-extremal permutations. | (observed) |
+| [`err3-1e.ps.gz:552`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-552) | v3e1 | p. 620, new answer | answer | New answer 39: expected depth of the kth-largest element via digital search tree theory (Poblete). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

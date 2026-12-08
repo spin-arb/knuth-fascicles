@@ -46,6 +46,19 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err3-1e.ps.gz:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-32) | v3e1 | p. 32, line 3 of exercise 15 | typo | In exercise 15 a sum of multiplicities equals n, not m. | (observed) |
+| [`err3-1e.ps.gz:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-34) | v3e1 | p. 34, new exercises | new-exercise | New exercises 21-23 on multiset permutations: counting with bounded descents, a correspondence and weighted sums over two-line forms, and DNA strands recombined at random differ more often in an even number of places. | (observed) |
+| [`err3-1e.ps.gz:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-35) | v3e1 | p. 34, new exercise | new-exercise | New exercise 24: sorting two-line arrays with respect to a relation on pairs, generalizing the intercalation-product factorization (Theorem A). | (observed) |
+| [`err3-1e.ps.gz:472`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-472) | v3e1 | p. 583, last three lines of answer 16 | history | Answer 16's attribution is corrected to F. Franklin (1882), with MacMahon's multiset formula (1916). | (observed) |
+| [`err3-1e.ps.gz:476`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-476) | v3e1 | p. 584, new answers | answer | New answers 21-23: counts with bounded descents, the correspondence and weighted sums for multiset permutations, and the DNA parity result. | (observed) |
+| [`err3-1e.ps.gz:477`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-477) | v3e1 | p. 584, new answer | answer | New answer 24: sorting two-line arrays with respect to a relation (Guo-Niu Han). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

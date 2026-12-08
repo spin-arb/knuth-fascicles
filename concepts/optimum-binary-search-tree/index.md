@@ -65,6 +65,17 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err3-1e.ps.gz:305`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-305) | v3e1 | p. 438, Fig. 16 | figure | Fig. 16 gets part labels a) and b), and some circles become squares in the upper tree. | (observed) |
+| [`err3-1e.ps.gz:306`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-306) | v3e1 | p. 438, lines 10 and 11 from the bottom | math | Comparison counts in the text are corrected (4.75 to 4.15, and two others). | (observed) |
+| [`err3-1e.ps.gz:307`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-307) | v3e1 | p. 439, lines 3--6 | new-text | The weight-balancing root heuristic is described with its weakness, and Paul J. Bayer's theorem that it stays near optimal (exercise 36). | (observed) |
+| [`err3-1e.ps.gz:308`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-308) | v3e1 | p. 439, Fig. 17 | figure | The axis labels of Fig. 17 should run from 4.0 to 4.9. | (observed) |
+| [`err3-1e.ps.gz:309`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-309) | v3e1 | p. 439, line -7 | history | Fredman's O(n) construction of nearly optimum trees (1975) is cited, with Mehlhorn's book. | (observed) |
+| [`err3-1e.ps.gz:310`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-310) | v3e1 | p. 444, should be simplified | algorithm | Plan: simplify the Hu-Tucker presentation, perhaps switching to the Garsia-Wachs algorithm. | (observed) |
+| [`err3-1e.ps.gz:311`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-311) | v3e1 | p. 445, technical terms | new-text | Plan: mention entropy explicitly so that new exercise 36 is a natural generalization. | (observed) |
+| [`err3-1e.ps.gz:312`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-312) | v3e1 | p. 446, new paragraph before `history and bibliography' | new-text | New paragraph: Kleitman and Saks's sawtooth-order bound (26) on optimum weighted path length, improving Theorem G without knowing the weight order. | (observed) |
+| [`err3-1e.ps.gz:313`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-313) | v3e1 | p. 447, just before the exercises | bibliography | References to the Garsia-Wachs algorithm, Kingston's proof and Hu-Morgenthaler's linear-time cases are added. | (observed) |
+| [`err3-1e.ps.gz:318`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-318) | v3e1 | p. 450, new version of exercise 30 | exercise | Exercise 30 is replaced: the quadrangle inequality for optimum tree costs. | (observed) |
+| [`err3-1e.ps.gz:320`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-320) | v3e1 | p. 450, new version of exercise 36 | exercise | Exercise 36 is replaced: Bayer's entropy bounds for optimum binary search trees. | (observed) |
 | [`err3.textxt:53`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-53) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 711, replacement for answer 29 | answer | Replacement answer 29: the worst binary search tree is a degenerate one (22.907 comparisons); Hamilton's theorem says some degenerate tree is always worst, so pessimal trees can be found in O(n log n) steps. | (provisional) |
 
 ## Research
