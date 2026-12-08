@@ -82,3 +82,56 @@ read:
   of section S, but not where on P. A page anchor bounds entries on pages strictly before or after
   P; entries on P itself skip it and use the next anchors outward.
 The LCA rule is unchanged otherwise; the anchor order check covers A4/A5 anchors too.
+
+Timing correction: the amendment above is headed 08:25Z in error; it was committed at 08:03:43Z
+(commit 36acdc5425), after reading the bodies of ords 4-90.
+
+## 08:10Z zones and two settled plans (all 705 bodies read; before rows were built)
+
+**Zones, from the list's own order.** Front matter: ords 4-7 (pp.viii-x). Text: ords 8-446
+(pp.5-570; the last is the plan for a Section 6.6 after the final section's exercises). Answers:
+ords 447-699, beginning with the first entry whose body is an answer (ord 447, p.571 lines 9-12,
+answer 3 of the Notes on the Exercises, whose exercise ord 5 rerated); every later entry up to
+ord 699 changes a numbered answer or the text of one. Appendices and index: ords 700-708 (a table of
+constants, the notations index, the general index from p.710, and the endpapers). Ord 706 names
+the index of Volume 3 as its subject: unit `v3e1:index`; the other back-matter rows are
+work-level, since the appendices are not named.
+
+**Out-of-order pages.** Ords 389 and 390 print pages 585 and 586 but stand, in file order and by
+subject (Tables 3 and 4 of hashing statistics), between p.534 and p.537. The printed page is kept
+as printed; the LCA rule uses file order, which is what it relies on.
+
+**Settled plans.** Besides ord 7 (p.x, Sections 6.2.5 and 6.6), ord 343 (p.469: a new Section
+6.2.5 on randomized structures) and ord 446 (p.570: a new Section 6.6 on persistent structures)
+are plans the free 2nd-edition contents settle the same way: neither section exists there
+(Chapter 6 ends at 6.5). `incorporated` records that, for these three plans only.
+
+**Anchors found** (data/anchors.tsv): 8 in all: ord 75 (page anchor p.105, 5.2.1), 76 (5.1.4),
+100 (5.2.1), 223 (5.4), 351 (6.2.4), 503 (page anchor p.605, answers of 5.2.1), 518 (answer 39 of
+5.2.1), 611 (answer 5.5-3). Many entries name other sections, but as cross-references from changed
+text; by the frozen rule those are not anchors. Anchor order check (rule check 5): in file order
+the text anchors are 5.1.4 (p.72), 5.2.1 (p.105), 5.2.1 (ord 100, p.105), 5.4 (p.267), 6.2.4
+(p.471): non-decreasing; the answer anchors 5.2.1 (p.605), 5.2.1 (ord 518, p.605), 5.5 (p.665):
+non-decreasing. Pass; no anchor removed.
+
+## 08:11Z rows built and checked
+
+Rows built by `tools/build_rows.py` into `inventory/errata/err3-1e.ps.gz/` (pviii-x 4, p5-570 439,
+p571-700 253, p702-727 9): 171 bug, 515 amendment, 19 plan, as the archival decision's table. Units:
+work level `v3e1` 302 (text rows with an anchor on one side only, 290; back matter 8, the
+endpapers included; front matter 4), `v3e1:5` 145 (text rows between anchors of different
+Chapter 5 sections), named sections 6 (the entry anchors themselves; ord 75 and 503 are page
+anchors only), `v3e1:answers` 251,
+`v3e1:index` 1. All observed, by the frozen rule.
+
+Check 1, 2, 5 (`tools/check.py`, independent code): 705 rows, ids exactly 4..708, page, location,
+date, printed key and kind equal to the heads; every unit re-derived from the anchors by a
+differently stated rule; anchor order non-decreasing in both zones. 0 problems. Check 4: validator
+0 problems.
+
+Check 3, re-read of 20 rows drawn by `random.Random(20261208)` against the layout text of the
+rendered list: ords 36, 124, 175, 243, 274, 328, 377, 462, 527, 534, 544, 552, 617, 619, 635, 638,
+664, 674, 693, 695. Kind (x-mark / dotted leader / plain head) agrees 20 of 20; page and location
+agree 20 of 20, and each unit is what the anchors give for its position (ord 693's head reads
+`lineP1` in the layout, a poppler artefact; the extractor's `line 1` comes from the PDF glyphs).
+Pass (>= 18).
