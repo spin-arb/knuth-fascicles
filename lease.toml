@@ -11,4 +11,4 @@ question = "Do pf1b's computed BDD sizes for multiplication (p.47 Bmin(Z_n) row;
 draws_on = ["research/inventory/bdd-middle-bit-bmin@fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"]
 checkpoint = "claude/project-thread-j55288"
 base = "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"
-released = false
+released = true
