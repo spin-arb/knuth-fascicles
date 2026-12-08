@@ -52,7 +52,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | chapter 10 | not inventoried |
 | chapter 8 | not inventoried |
 | section 1.4.1´ | v1f1 [§1.4.1´ Subroutines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.1-prime/) |
-| section 2.2.5 | v1 [§2.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
+| section 2.2.5 | v1 [§2.2.5 Doubly Linked Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

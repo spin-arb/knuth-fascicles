@@ -170,12 +170,12 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | algorithm 7.2.2W | pf5b [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/#alg-W) in §7.2.2, v4b [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/#alg-W) in §7.2.2, v4f5 [Algorithm W](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/#alg-W) in §7.2.2 |
 | algorithm 7.4.1.2T | pf12a [Algorithm T](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/#alg-T) in §7.4.1.2, pf7a [Algorithm T](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.4.1.2/#alg-T) in §7.4.1.2, v4f7 [Algorithm T](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.4.1.2/#alg-T) in §7.4.1.2 |
 | algorithm 7.5.1H | pf14a [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/pf14a/7.5.1/#alg-H) in §7.5.1, pf7a [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.5.1/#alg-H) in §7.5.1, v4f7 [Algorithm H](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.5.1/#alg-H) in §7.5.1 |
-| section 2.2.5 | v1 [§2.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
-| section 2.3.2 | v1 [§2.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) |
-| section 4.7 | v2 [§4.7](https://spin-arb.github.io/knuth-fascicles/works/v2/4.7/) |
-| section 5.1.1 | v3 [§5.1.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
-| section 5.4.2 | v3 [§5.4.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.2/) |
-| section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
+| section 2.2.5 | v1 [§2.2.5 Doubly Linked Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
+| section 2.3.2 | v1 [§2.3.2 Binary Tree Representation of Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) |
+| section 4.7 | v2 [§4.7 Manipulation of Power Series](https://spin-arb.github.io/knuth-fascicles/works/v2/4.7/) |
+| section 5.1.1 | v3 [§5.1.1 Inversions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
+| section 5.4.2 | v3 [§5.4.2 The Polyphase Merge](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.2/) |
+| section 6.3 | v3 [§6.3 Digital Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
 | section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |

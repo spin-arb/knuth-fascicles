@@ -42,7 +42,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | How | Section |
 |---|---|
-| defined | v2 [§3.6](https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/) |
+| defined | v2 [§3.6 Summary](https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/) |
 
 ## Neighbourhood
 

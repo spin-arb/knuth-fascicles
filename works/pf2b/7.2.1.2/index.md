@@ -102,11 +102,11 @@ Basis of the list: concept records from errata-resolution--err4f2; Langdon's met
 | exercise 2.2.3-14 | not inventoried |
 | exercise 5.1.1-7 | not inventoried |
 | exercise 7.2.1.1-17 | pf2a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4a [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/exercises/#ex-17) in §7.2.1.1, v4f2 [Exercise 17](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/exercises/#ex-17) in §7.2.1.1 |
-| section 1.3.3 | v1 [§1.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) |
-| section 2.2.3 | v1 [§2.2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.3/) |
-| section 5.1.1 | v3 [§5.1.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
-| section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
-| section 5.2.1 | v3 [§5.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/) |
+| section 1.3.3 | v1 [§1.3.3 Applications to Permutations](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) |
+| section 2.2.3 | v1 [§2.2.3 Linked Allocation](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.3/) |
+| section 5.1.1 | v3 [§5.1.1 Inversions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
+| section 5.1.4 | v3 [§5.1.4 Tableaux and Involutions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
+| section 5.2.1 | v3 [§5.2.1 Sorting by Insertion](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 | section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
 | section 7.5.2 | not inventoried |

@@ -97,9 +97,9 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | exercise 5.1.1-20 | not inventoried |
 | exercise 5.1.2-16 | not inventoried |
 | exercise 5.2.2-44 | not inventoried |
-| section 1.2.11.2 | v1 [§1.2.11.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.2/) |
-| section 1.2.8 | v1 [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) |
-| section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
+| section 1.2.11.2 | v1 [§1.2.11.2 Euler's summation formula](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.2/) |
+| section 1.2.8 | v1 [§1.2.8 Fibonacci Numbers](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) |
+| section 5.1.4 | v3 [§5.1.4 Tableaux and Involutions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/), v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | section 7.2.1.5 | pf3b [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/), v4a [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/), v4f3 [§7.2.1.5 Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/) |
 

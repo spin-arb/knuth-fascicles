@@ -1,6 +1,6 @@
 # Volume 3: Sorting and searching, 2nd ed.
 
-> Volume 3 of The Art of Computer Programming (v3): Sorting and searching, 2nd ed.. 26 section records with their named items, exercises and sources.
+> Volume 3 of The Art of Computer Programming (v3): Sorting and searching, 2nd ed.. 43 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v3/
 
@@ -13,34 +13,49 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v3/
 
 | § | Title | Pages | Alg. | Thm. | Exercises | Standing |
 |---|---|---|---|---|---|---|
-| [§5.1.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) | title not recorded | unknown | 1 | – | unknown | (observed) |
-| [§5.1.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/) | title not recorded | unknown | – | 3 | unknown | (observed) |
-| [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) | title not recorded | unknown | 8 | 6 | unknown | (observed) |
-| [§5.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2/) | title not recorded | unknown | 6 | – | unknown | (observed) |
-| [§5.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/) | title not recorded | unknown | 4 | 6 | unknown | (observed) |
-| [§5.2.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.2/) | title not recorded | unknown | 5 | 1 | unknown | (observed) |
-| [§5.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) | title not recorded | unknown | 6 | 2 | unknown | (observed) |
-| [§5.2.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.4/) | title not recorded | unknown | 5 | – | unknown | (observed) |
-| [§5.2.5](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.5/) | title not recorded | unknown | 2 | 1 | unknown | (observed) |
-| [§5.3.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.2/) | title not recorded | unknown | 1 | 2 | unknown | (observed) |
-| [§5.3.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.3/) | title not recorded | unknown | 1 | 2 | unknown | (observed) |
-| [§5.3.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) | title not recorded | unknown | 1 | 3 | unknown | (observed) |
-| [§5.4.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.1/) | title not recorded | unknown | 2 | 1 | unknown | (observed) |
-| [§5.4.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.2/) | title not recorded | unknown | 3 | – | unknown | (observed) |
-| [§5.4.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.3/) | title not recorded | unknown | 1 | – | unknown | (observed) |
-| [§5.4.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.4/) | title not recorded | unknown | 1 | – | unknown | (observed) |
-| [§5.4.5](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.5/) | title not recorded | unknown | 2 | – | unknown | (observed) |
-| [§5.4.6](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.6/) | title not recorded | unknown | 1 | 1 | unknown | (observed) |
-| [§5.4.8](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.8/) | title not recorded | unknown | 1 | 1 | unknown | (observed) |
-| [§5.4.9](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.9/) | title not recorded | unknown | – | 6 | unknown | (observed) |
-| [§6.1](https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/) | title not recorded | unknown | 4 | 1 | unknown | (observed) |
-| [§6.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.1/) | title not recorded | unknown | 4 | 1 | unknown | (observed) |
-| [§6.2.2](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/) | title not recorded | unknown | 4 | 8 | unknown | (observed) |
-| [§6.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) | title not recorded | unknown | 4 | 1 | unknown | (observed) |
-| [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) | title not recorded | unknown | 3 | 1 | unknown | (observed) |
-| [§6.4](https://spin-arb.github.io/knuth-fascicles/works/v3/6.4/) | title not recorded | unknown | 5 | 4 | unknown | (observed) |
-
-These records list the algorithms, programs and theorems that Knuth's *Index to Algorithms and Theorems* names for each section; the sections' titles, page spans and remaining contents are not yet recorded.
+| [§answers](https://spin-arb.github.io/knuth-fascicles/works/v3/answers/) | [Answers to Exercises](https://spin-arb.github.io/knuth-fascicles/works/v3/answers/) | 584-747 | – | – | unknown | (observed) |
+| [§app-a](https://spin-arb.github.io/knuth-fascicles/works/v3/app-a/) | [Tables of Numerical Quantities](https://spin-arb.github.io/knuth-fascicles/works/v3/app-a/) | 748-751 | – | – | unknown | (observed) |
+| [§app-b](https://spin-arb.github.io/knuth-fascicles/works/v3/app-b/) | [Index to Notations](https://spin-arb.github.io/knuth-fascicles/works/v3/app-b/) | 752-756 | – | – | unknown | (observed) |
+| [§app-c](https://spin-arb.github.io/knuth-fascicles/works/v3/app-c/) | [Index to Algorithms and Theorems](https://spin-arb.github.io/knuth-fascicles/works/v3/app-c/) | 757-758 | – | – | unknown | (observed) |
+| [§index](https://spin-arb.github.io/knuth-fascicles/works/v3/index/) | [Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v3/index/) | unknown | – | – | unknown | (observed) |
+| [§5](https://spin-arb.github.io/knuth-fascicles/works/v3/5/) | [Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5/) | 1-391 | – | – | unknown | (observed) |
+| [§5.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1/) | [Combinatorial Properties of Permutations](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1/) | 11-73 | – | – | unknown | (observed) |
+| [§5.1.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) | [Inversions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) | 11-22 | 1 | – | unknown | (observed) |
+| [§5.1.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/) | [Permutations of a Multiset](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/) | 22-35 | – | 3 | unknown | (observed) |
+| [§5.1.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.3/) | [Runs](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.3/) | 35-47 | – | – | unknown | (observed) |
+| [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) | [Tableaux and Involutions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) | 47-73 | 8 | 6 | unknown | (observed) |
+| [§5.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2/) | [Internal Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2/) | 73-180 | 6 | – | unknown | (observed) |
+| [§5.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/) | [Sorting by Insertion](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/) | 80-105 | 4 | 6 | unknown | (observed) |
+| [§5.2.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.2/) | [Sorting by Exchanging](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.2/) | 105-138 | 5 | 1 | unknown | (observed) |
+| [§5.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) | [Sorting by Selection](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) | 138-158 | 6 | 2 | unknown | (observed) |
+| [§5.2.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.4/) | [Sorting by Merging](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.4/) | 158-168 | 5 | – | unknown | (observed) |
+| [§5.2.5](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.5/) | [Sorting by Distribution](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.5/) | 168-180 | 2 | 1 | unknown | (observed) |
+| [§5.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3/) | [Optimum Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3/) | 180-248 | – | – | unknown | (observed) |
+| [§5.3.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.1/) | [Minimum-Comparison Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.1/) | 180-197 | – | – | unknown | (observed) |
+| [§5.3.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.2/) | [Minimum-Comparison Merging](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.2/) | 197-207 | 1 | 2 | unknown | (observed) |
+| [§5.3.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.3/) | [Minimum-Comparison Selection](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.3/) | 207-219 | 1 | 2 | unknown | (observed) |
+| [§5.3.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) | [Networks for Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) | 219-248 | 1 | 3 | unknown | (observed) |
+| [§5.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4/) | [External Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4/) | 248-380 | – | – | unknown | (observed) |
+| [§5.4.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.1/) | [Multiway Merging and Replacement Selection](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.1/) | 252-267 | 2 | 1 | unknown | (observed) |
+| [§5.4.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.2/) | [The Polyphase Merge](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.2/) | 267-288 | 3 | – | unknown | (observed) |
+| [§5.4.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.3/) | [The Cascade Merge](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.3/) | 288-299 | 1 | – | unknown | (observed) |
+| [§5.4.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.4/) | [Reading Tape Backwards](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.4/) | 299-311 | 1 | – | unknown | (observed) |
+| [§5.4.5](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.5/) | [The Oscillating Sort](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.5/) | 311-317 | 2 | – | unknown | (observed) |
+| [§5.4.6](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.6/) | [Practical Considerations for Tape Merging](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.6/) | 317-343 | 1 | 1 | unknown | (observed) |
+| [§5.4.7](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.7/) | [External Radix Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.7/) | 343-348 | – | – | unknown | (observed) |
+| [§5.4.8](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.8/) | [Two-Tape Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.8/) | 348-356 | 1 | 1 | unknown | (observed) |
+| [§5.4.9](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.9/) | [Disks and Drums](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.9/) | 356-380 | – | 6 | unknown | (observed) |
+| [§5.5](https://spin-arb.github.io/knuth-fascicles/works/v3/5.5/) | [Summary, History, and Bibliography](https://spin-arb.github.io/knuth-fascicles/works/v3/5.5/) | 380-391 | – | – | unknown | (observed) |
+| [§6](https://spin-arb.github.io/knuth-fascicles/works/v3/6/) | [Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6/) | 392-583 | – | – | unknown | (observed) |
+| [§6.1](https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/) | [Sequential Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/) | 396-409 | 4 | 1 | unknown | (observed) |
+| [§6.2](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2/) | [Searching by Comparison of Keys](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2/) | 409-492 | – | – | unknown | (observed) |
+| [§6.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.1/) | [Searching an Ordered Table](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.1/) | 409-426 | 4 | 1 | unknown | (observed) |
+| [§6.2.2](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/) | [Binary Tree Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/) | 426-458 | 4 | 8 | unknown | (observed) |
+| [§6.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) | [Balanced Trees](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) | 458-481 | 4 | 1 | unknown | (observed) |
+| [§6.2.4](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.4/) | [Multiway Trees](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.4/) | 481-492 | – | – | unknown | (observed) |
+| [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) | [Digital Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) | 492-513 | 3 | 1 | unknown | (observed) |
+| [§6.4](https://spin-arb.github.io/knuth-fascicles/works/v3/6.4/) | [Hashing](https://spin-arb.github.io/knuth-fascicles/works/v3/6.4/) | 513-559 | 5 | 4 | unknown | (observed) |
+| [§6.5](https://spin-arb.github.io/knuth-fascicles/works/v3/6.5/) | [Retrieval on Secondary Keys](https://spin-arb.github.io/knuth-fascicles/works/v3/6.5/) | 559-583 | – | – | unknown | (observed) |
 
 ## Concepts recorded here
 
@@ -66,11 +81,12 @@ These records list the algorithms, programs and theorems that Knuth's *Index to 
 | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) | index | [Index to Algorithms and Theorems in Volume 3](https://www-cs-faculty.stanford.edu/~knuth/3-appc.ps.gz) |
 | [erickson-dynamic-programming-2019.pdf](https://spin-arb.github.io/knuth-fascicles/sources/#src-erickson-dynamic-programming-2019-pdf) | text-secondary | [Jeff Erickson Algorithms: Chapter 3 Dynamic Programming](https://raw.githubusercontent.com/jeffgerickson/algorithms/9d4f235ac54e094594e7db6332e20489ba8e830b/Chapters/03-dynprog.pdf) |
 | [cp-knuth-optimization.md](https://spin-arb.github.io/knuth-fascicles/sources/#src-cp-knuth-optimization-md) | text-secondary | [CP-Algorithms: Knuth optimization](https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/9392ad98aabadd2bc2feab65b91881918dfe560e/src/dynamic_programming/knuth-optimization.md) |
+| [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan) | contents | [Contents pages of Volume 3 (title page and contents), library catalogue enrichment scan (TU Ilmenau via GBV), ABBYY OCR text layer](https://www.gbv.de/dms/ilmenau/toc/755449886.PDF) |
 
 ## Declared coverage
 
-- **Inventoried**: unknown (26 sections have item lists from the Appendix C index sheet: 159 items with pages; section count, titles and spans not established)
-- **Errata resolved**: 100% of err3.textxt (55 of 55 entries; the 4 page-0.666 worked examples excluded): classified and summarised; 21 located in a section unit (17 observed), 34 at work level pending a page-to-section table
+- **Inventoried**: 43 contents entries located with printed spans from the free contents scan (research/errata/v1-v3-contents-units; unit records by fascicle-inventory--v1-v3-contents-spans); 26 sections also have item lists from the Appendix C index sheet (159 items with pages); exercise counts and defines/uses unknown
+- **Errata resolved**: 100% of err3.textxt (55 of 55 entries; the 4 page-0.666 worked examples excluded): classified and summarised; 49 observed, 6 provisional (answers placed by numbering and topic): every text-page row located in its section by the printed contents spans (research/errata/v1-v3-contents-units), answers in the Answers unit or their section
 - **State**: item lists; 3 provisional weighted-search prerequisite concepts, anchored by the p.711 pessimal-tree erratum; exact optimum-tree section attachment unknown
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).

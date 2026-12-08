@@ -105,8 +105,8 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | exercise 5.1.2-16 | not inventoried |
 | exercise 6.1-18 | not inventoried |
 | exercise 7.1-00 | not inventoried |
-| section 3.4.2 | v2 [§3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.2/) |
-| section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
+| section 3.4.2 | v2 [§3.4.2 Random Sampling and Shuffling](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.2/) |
+| section 6.3 | v3 [§6.3 Digital Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.

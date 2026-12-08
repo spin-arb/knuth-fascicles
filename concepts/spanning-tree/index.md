@@ -67,8 +67,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err1.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-98) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 371, line 1 of exercise 11 | exercise | A parenthetical citation to Prim is deleted from exercise 11. | (provisional) |
-| [`err1.textxt:99`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-99) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 371, line $-4$ of exercise 11 | wording | Minimal cost tree becomes minimum cost tree. | (provisional) |
+| [`err1.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-98) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 371, line 1 of exercise 11 | exercise | A parenthetical citation to Prim is deleted from exercise 11. | (observed) |
+| [`err1.textxt:99`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-99) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 371, line $-4$ of exercise 11 | wording | Minimal cost tree becomes minimum cost tree. | (observed) |
 | [`err1.textxt:177`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-177) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 579, new paragraph at end of answer 11 | bibliography | A reference paragraph citing Jarnik and Prim is added at the end of answer 11. | (provisional) |
 | [`err4f4.textxt:15`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-15) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 25, line 8 | bibliography | Corrects the year of Smith's master's thesis from 1999 to 1997 (draft page 22 gives 1999). | (observed) |
 | [`err4f4.textxt:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-16) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 25, line $-9$ | notation | Writes a one-edge set as {q} instead of the bare q in the spanning-tree discussion (draft page 22 has the bare q). | (observed) |

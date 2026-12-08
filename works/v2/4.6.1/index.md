@@ -1,20 +1,19 @@
-# §4.6.1 · v2
+# §4.6.1 Division of Polynomials · v2
 
-> Section 4.6.1 in Volume 2 (v2) of The Art of Computer Programming: 6 algorithms, 2 theorems, with sources and standing.
+> Section 4.6.1, Division of Polynomials, in Volume 2 (v2) of The Art of Computer Programming: 6 algorithms, 2 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.1/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.6.1. Inventory record v2:4.6.1: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.1/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.6.1, pp. 420-439. Inventory record v2:4.6.1: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.1/
 
 - **Record**: `v2:4.6.1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.6.1.toml))
-- **Pages**: unknown
+- **Pages**: pp. 420–439
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§4.6 Polynomial Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.6/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -48,9 +47,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err2.textxt:60`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-60) 2.423 line 3 of Lemma H (24.08.17) | bug | 2024-08-17 | v2:4.6.1:lemma-H | math | In Lemma H the polynomial u is written u(x). | (observed) |
-| [`err2.textxt:61`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-61) 2.431 in Table 1 (22.11.21) | bug | 2022-11-21 | v2:4.6.1:table-1 | math | Two exponents in rows C1, C0 and D0 of Table 1 are corrected (d_2^3 in C1 and C0; e_1 in D0). | (provisional) |
-| [`err2.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-62) 2.432 three lines before {\eq(23)} (22.12.08) | bug | 2022-12-08 | v2:4.6.1:eq-23 | math | A subscript in a coefficient C is corrected from n_2+n_j-1 to n_2-n_j-1. | (provisional) |
+| [`err2.textxt:61`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-61) 2.431 in Table 1 (22.11.21) | bug | 2022-11-21 | v2:4.6.1:table-1 | math | Two exponents in rows C1, C0 and D0 of Table 1 are corrected (d_2^3 in C1 and C0; e_1 in D0). | (observed) |
+| [`err2.textxt:62`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-62) 2.432 three lines before {\eq(23)} (22.12.08) | bug | 2022-12-08 | v2:4.6.1:eq-23 | math | A subscript in a coefficient C is corrected from n_2+n_j-1 to n_2-n_j-1. | (observed) |
 | [`err2.textxt:99`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-99) 2.673 bottom line (22.12.08) | bug | 2022-12-08 | v2:p673:l-1 | math | The closing formula is replaced by a product of powers of the leading coefficients with exponents defined from degree gaps. | (provisional) |
 | [`err2.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-100) 2.677 line $-2$ of answer 22 (24.08.17) | bug | 2024-08-17 | v2:4.6.1:ans-22 | typo | Coefficients y_j are renamed u_j. | (observed) |
 
-← [§4.5.4](@works/v2/4.5.4/) · [v2 contents](@works/v2/#contents) · [§4.6.2](@works/v2/4.6.2/) →
+← [§4.6 Polynomial Arithmetic](@works/v2/4.6/) · [v2 contents](@works/v2/#contents) · [§4.6.2 Factorization of Polynomials](@works/v2/4.6.2/) →

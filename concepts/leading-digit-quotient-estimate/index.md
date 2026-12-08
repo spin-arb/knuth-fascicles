@@ -19,35 +19,35 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### How it works
 
-- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; observed): The 2026 correction to D3 first handles b odd and h=b+2 by setting h=b-1; the previous test is used in the other cases.
+- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 272; observed): The 2026 correction to D3 first handles b odd and h=b+2 by setting h=b-1; the previous test is used in the other cases.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.272 step D3 (26.05.14)
 
 ### Results
 
-- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): The estimate never undershoots: q\<=h. This requires only a\>0, not normalization.
+- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): The estimate never undershoots: q\<=h. This requires only a\>0, not normalization.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
-- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): For b\>=2, n\>=2, n-digit v\>0 and 0\<=u\<b\*v, let a=v_{n-1} and q=floor(u/v). The estimate is h=floor((u_n\*b+u_{n-1})/a)=floor(u/(a\*b^(n-1))).
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; observed): For b\>=2, n\>=2, n-digit v\>0 and 0\<=u\<b\*v, let a=v_{n-1} and q=floor(u/v). The estimate is h=floor((u_n\*b+u_{n-1})/a)=floor(u/(a\*b^(n-1))).
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
-- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Put B=b^(n-1). Since a\*B\<=v, dividing u by a\*B cannot produce a smaller integer quotient than dividing u by v. The nested floor identity floor(floor(u/B)/a)=floor(u/(a\*B)) identifies this quotient with h.
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): Put B=b^(n-1). Since a\*B\<=v, dividing u by a\*B cannot produce a smaller integer quotient than dividing u by v. The nested floor identity floor(floor(u/B)/a)=floor(u/(a\*B)) identifies this quotient with h.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
-- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): The exceptional D3 replacement is exact: if h=b+2, h\<=q+3 and q\<=b-1 force q=b-1.
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 272; provisional): The exceptional D3 replacement is exact: if h=b+2, h\<=q+3 and q\<=b-1 force q=b-1.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Cost and measurements
 
-- **cost** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): Under normalization h-q\<=3, so the directly derived subtract-and-correct loop requires at most three decrements; when b is even the bound is two. These are correction counts, not a whole-division running-time claim.
+- **cost** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 272; provisional): Under normalization h-q\<=3, so the directly derived subtract-and-correct loop requires at most three decrements; when b is even the bound is two. These are correction counts, not a whole-division running-time claim.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Limitations
 
-- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Without normalization the constant error bound fails. In radix 10, u=189 and v=19 give q=9 but h=floor(18/1)=18, an overestimate of nine.
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): Without normalization the constant error bound fails. In radix 10, u=189 and v=19 give q=9 but h=floor(18/1)=18, an overestimate of nine.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ## Where it is treated
 
 | How | Section |
 |---|---|
-| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+| defined | v2 [§4.3.1 The Classical Algorithms](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
 
 ## Neighbourhood
 

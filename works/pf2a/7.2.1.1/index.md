@@ -102,10 +102,10 @@ Basis of the list: concept records from errata-resolution--err4f2; the rest of t
 | exercise 4.5.3-32 | not inventoried |
 | exercise 4.6.4-14 | not inventoried |
 | exercise 7.1-00 | not inventoried |
-| section 2.3.1 | v1 [§2.3.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/) |
-| section 2.3.4.2 | v1 [§2.3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) |
-| section 4.6.4 | v2 [§4.6.4](https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.4/) |
-| section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
+| section 2.3.1 | v1 [§2.3.1 Traversing Binary Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/) |
+| section 2.3.4.2 | v1 [§2.3.4.2 Oriented trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) |
+| section 4.6.4 | v2 [§4.6.4 Evaluation of Polynomials](https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.4/) |
+| section 6.3 | v3 [§6.3 Digital Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
 | section 7.1 | not inventoried |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.

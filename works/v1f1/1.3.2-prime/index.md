@@ -76,10 +76,10 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | chapter 15 | not inventoried |
 | chapter 7 | not inventoried |
 | equation 1.3.1´-7 | not inventoried |
-| section 1.2.10 | v1 [§1.2.10](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.10/) |
-| section 1.2.7 | v1 [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) |
+| section 1.2.10 | v1 [§1.2.10 Analysis of an Algorithm](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.10/) |
+| section 1.2.7 | v1 [§1.2.7 Harmonic Numbers](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) |
 | section 1.3.1´ | v1f1 [§1.3.1´ Description of MMIX](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/) |
-| section 4.4 | v2 [§4.4](https://spin-arb.github.io/knuth-fascicles/works/v2/4.4/) |
+| section 4.4 | v2 [§4.4 Radix Conversion](https://spin-arb.github.io/knuth-fascicles/works/v2/4.4/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

@@ -106,12 +106,12 @@ Basis of the list: every concept record whose defined_in names this unit or one 
 | exercise 7.1.4-209 | pf1b [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-209) in §7.1.4, v4a [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/exercises/#ex-209) in §7.1.4, v4f1 [Exercise 209](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-209) in §7.1.4 |
 | exercise 7.1.4-225 | pf1b [Exercise 225](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/exercises/#ex-225) in §7.1.4, v4a [Exercise 225](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/exercises/#ex-225) in §7.1.4, v4f1 [Exercise 225](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-225) in §7.1.4 |
 | exercise 7.2.1.4-68 | pf3b [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-68) in §7.2.1.4, v4a [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/exercises/#ex-68) in §7.2.1.4, v4f3 [Exercise 68](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/exercises/#ex-68) in §7.2.1.4 |
-| section 1.2 | not inventoried |
-| section 2.2.2 | v1 [§2.2.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.2/) |
-| section 2.2.6 | v1 [§2.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/) |
+| section 1.2 | v1 [§1.2 Mathematical Preliminaries](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2/) |
+| section 2.2.2 | v1 [§2.2.2 Sequential Allocation](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.2/) |
+| section 2.2.6 | v1 [§2.2.6 Arrays and Orthogonal Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/) |
 | section 2.3 | v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) |
-| section 3.4.1 | v2 [§3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.1/) |
-| section 6.3 | v3 [§6.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
+| section 3.4.1 | v2 [§3.4.1 Numerical Distributions](https://spin-arb.github.io/knuth-fascicles/works/v2/3.4.1/) |
+| section 6.3 | v3 [§6.3 Digital Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.3/) |
 | section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), v4a [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) |
 | section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), v4a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/), v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/) |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |

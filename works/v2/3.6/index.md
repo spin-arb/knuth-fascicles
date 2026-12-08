@@ -1,19 +1,19 @@
-# §3.6 · v2
+# §3.6 Summary · v2
 
-> Section 3.6 in Volume 2 (v2) of The Art of Computer Programming: its recorded locators, with sources and standing.
+> Section 3.6, Summary, in Volume 2 (v2) of The Art of Computer Programming: its recorded locators, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.6. Inventory record v2:3.6: https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.6, pp. 184-193. Inventory record v2:3.6: https://spin-arb.github.io/knuth-fascicles/works/v2/3.6/
 
 - **Record**: `v2:3.6` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/3.6.toml))
-- **Pages**: unknown
+- **Pages**: pp. 184–193
 - **Edition**: Volume 2, third edition, 2002 ninth-printing generator revision; historical author code mirrored by TestU01
-- **Parent**: `unknown` (no unit record yet)
+- **Parent**: v2 [§3 Random Numbers](https://spin-arb.github.io/knuth-fascicles/works/v2/3/)
 - **Standing**: (provisional)
-- **Evidence**: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 404-412,443,588-596,626; [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 28-85
+- **Evidence**: [testu01-uknuth.c](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-c) lines 404-412,443,588-596,626; [testu01-uknuth.tex](https://spin-arb.github.io/knuth-fascicles/sources/#src-testu01-uknuth-tex) lines 28-85; [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-The freely accessible historical author-program copies explicitly name section 3.6 and exercise 3.6-15. They establish the program connection, not the section title, span, complete list of algorithms or exercises. The concept records condense the routines and clearly label editorial invariants, counts and verification. Historical mirrored programs require seeding; the current author copies add a default seed. Unknown page locators are deliberate.
+The freely accessible historical author-program copies explicitly name section 3.6 and exercise 3.6-15. They establish the program connection, not the section title, span, complete list of algorithms or exercises. The concept records condense the routines and clearly label editorial invariants, counts and verification. Historical mirrored programs require seeding; the current author copies add a default seed. Unknown page locators are deliberate. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Concepts
 
@@ -32,6 +32,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err2.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-22) 2.184 line $-9$ (26.03.30) | improvement | 2026-03-30 | v2:p184:l-9 | wording | Ensures high potency becomes "maximizes the potency". | (provisional) |
-| [`err2.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-23) 2.185 line 2 of point {(v)} (24.06.30) | improvement | 2024-06-30 | v2:p185:l2 | wording | Drops the qualifier "when m is the computer's word size" from a gcd-with-m recommendation. | (provisional) |
+| [`err2.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-23) 2.185 line 2 of point {(v)} (24.06.30) | improvement | 2024-06-30 | v2:p185:l2 | wording | Drops the qualifier "when m is the computer's word size" from a gcd-with-m recommendation. | (observed) |
+| [`err2.textxt:24`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-24) 2.190 new rating for exercise 5 (23.11.15) | amendment | 2023-11-15 | v2:3.6:ex-5 | exercise | The difficulty rating of exercise 5 is lowered from 46 (research problem) to 45, as a solution is now known. | (observed) |
 
-← [§3.5](@works/v2/3.5/) · [v2 contents](@works/v2/#contents) · [§4.1](@works/v2/4.1/) →
+← [§3.5 What Is a Random Sequence?](@works/v2/3.5/) · [v2 contents](@works/v2/#contents) · [§4 Arithmetic](@works/v2/4/) →

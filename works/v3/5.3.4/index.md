@@ -1,20 +1,19 @@
-# §5.3.4 · v3
+# §5.3.4 Networks for Sorting · v3
 
-> Section 5.3.4 in Volume 3 (v3) of The Art of Computer Programming: 1 algorithm, 3 theorems, with sources and standing.
+> Section 5.3.4, Networks for Sorting, in Volume 3 (v3) of The Art of Computer Programming: 1 algorithm, 3 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.3.4. Inventory record v3:5.3.4: https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.3.4, pp. 219-248. Inventory record v3:5.3.4: https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/
 
 - **Record**: `v3:5.3.4` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/5.3.4.toml))
-- **Pages**: unknown
+- **Pages**: pp. 219–248
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v3 [§5.3 Optimum Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3/)
 - **Standing**: (observed)
-- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz)
+- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz); [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -47,5 +46,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err3.textxt:17`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-17) 3.224 line 1 below Fig.\ 48 [only in 2021 and 2022 printings] (23.03.17) | bug | 2023-03-17 | v3:p224:l1 | typo | A word misspelled in the line below Figure 48 is corrected; the entry says only the 2021 and 2022 printings had the error. | (observed) |
+| [`err3.textxt:18`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-18) 3.246 new rating for exercise 67 (24.02.22) | amendment | 2024-02-22 | v3:5.3.4:ex-67 | exercise | The difficulty rating of exercise 67 is lowered from M48 to M46; page 246 is after the last 5.3.4 item page and before the first 5.4.1 item page. | (observed) |
 
-← [§5.3.3](@works/v3/5.3.3/) · [v3 contents](@works/v3/#contents) · [§5.4.1](@works/v3/5.4.1/) →
+← [§5.3.3 Minimum-Comparison Selection](@works/v3/5.3.3/) · [v3 contents](@works/v3/#contents) · [§5.4 External Sorting](@works/v3/5.4/) →

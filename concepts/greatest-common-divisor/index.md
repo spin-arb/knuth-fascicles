@@ -41,7 +41,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | How | Section |
 |---|---|
-| occurs | v2 [§4.5.2](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/) |
+| occurs | v2 [§4.5.2 The Greatest Common Divisor](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.2/) |
 
 ## Neighbourhood
 

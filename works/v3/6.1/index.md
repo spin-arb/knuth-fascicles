@@ -1,20 +1,19 @@
-# §6.1 · v3
+# §6.1 Sequential Searching · v3
 
-> Section 6.1 in Volume 3 (v3) of The Art of Computer Programming: 4 algorithms, 3 programs, 1 theorem, with sources and standing.
+> Section 6.1, Sequential Searching, in Volume 3 (v3) of The Art of Computer Programming: 4 algorithms, 3 programs, 1 theorem, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §6.1. Inventory record v3:6.1: https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §6.1, pp. 396-409. Inventory record v3:6.1: https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/
 
 - **Record**: `v3:6.1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/6.1.toml))
-- **Pages**: unknown
+- **Pages**: pp. 396–409
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v3 [§6 Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6/)
 - **Standing**: (observed)
-- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz)
+- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz); [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -53,4 +52,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|---|---|
 | [`err3.textxt:22`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-22) 3.400 line 9 (23.11.15) | bug | 2023-11-15 | v3:p400:l9 | bibliography | A publisher's place in a reference changes from Reading, Mass. to Cambridge, Mass. | (observed) |
 
-← [§5.4.9](@works/v3/5.4.9/) · [v3 contents](@works/v3/#contents) · [§6.2.1](@works/v3/6.2.1/) →
+← [§6 Searching](@works/v3/6/) · [v3 contents](@works/v3/#contents) · [§6.2 Searching by Comparison of Keys](@works/v3/6.2/) →

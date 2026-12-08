@@ -77,10 +77,10 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 |---|---|
 | equation 1.2.4-1 | not inventoried |
 | exercise 1.4.3´-14 | v1f1 [Exercise 14](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/exercises/#ex-14) in §1.4.3´ |
-| section 1.2.4 | v1 [§1.2.4](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.4/) |
+| section 1.2.4 | v1 [§1.2.4 Integer Functions and Elementary Number Theory](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.4/) |
 | section 1.3.2´ | v1f1 [§1.3.2´ The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/) |
 | section 1.4´ | v1f1 [§1.4´ Some Fundamental Programming Techniques](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4-prime/) |
-| section 4.2 | not inventoried |
+| section 4.2 | v2 [§4.2 Floating Point Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2/) |
 
 Knuth cites by section number, not by edition; every inventoried edition carrying the number is offered.
 

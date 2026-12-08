@@ -1,20 +1,19 @@
-# §4.6.4 · v2
+# §4.6.4 Evaluation of Polynomials · v2
 
-> Section 4.6.4 in Volume 2 (v2) of The Art of Computer Programming: 7 algorithms, 6 theorems, with sources and standing.
+> Section 4.6.4, Evaluation of Polynomials, in Volume 2 (v2) of The Art of Computer Programming: 7 algorithms, 6 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.4/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.6.4. Inventory record v2:4.6.4: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.4/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.6.4, pp. 485-525. Inventory record v2:4.6.4: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.4/
 
 - **Record**: `v2:4.6.4` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.6.4.toml))
-- **Pages**: unknown
+- **Pages**: pp. 485–525
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§4.6 Polynomial Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.6/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -58,4 +57,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err2.textxt:109`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-109) 7.715 the end of answer 62 (23.11.10) | amendment | 2023-11-10 | v2:p715 | new-text | Adds a modern reference proving border rank 10 for T(2,2,3) and 14 for T(2,3,3). | (provisional) |
 | [`err2.textxt:110`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-110) 7.715 last line of answer 64 (23.11.10) | amendment | 2023-11-10 | v2:p715 | new-text | The border-rank remark is updated: rank of T(2,2,2) is 7 and that of T(3,3,3) is at least 17. | (provisional) |
 
-← [§4.6.3](@works/v2/4.6.3/) · [v2 contents](@works/v2/#contents) · [§4.7](@works/v2/4.7/) →
+← [§4.6.3 Evaluation of Powers](@works/v2/4.6.3/) · [v2 contents](@works/v2/#contents) · [§4.7 Manipulation of Power Series](@works/v2/4.7/) →

@@ -64,8 +64,8 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | section 1.3.1´ | v1f1 [§1.3.1´ Description of MMIX](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/) |
 | section 1.3.2´ | v1f1 [§1.3.2´ The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/) |
 | section 1.4.1´ | v1f1 [§1.4.1´ Subroutines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.1-prime/) |
-| section 2.2.5 | v1 [§2.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
-| section 6.1 | v3 [§6.1](https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/) |
+| section 2.2.5 | v1 [§2.2.5 Doubly Linked Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
+| section 6.1 | v3 [§6.1 Sequential Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.1/) |
 | table 1.3.1´-1 | not inventoried |
 | table 1.3.1´-2 | not inventoried |
 

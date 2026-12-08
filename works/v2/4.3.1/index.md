@@ -1,20 +1,19 @@
-# §4.3.1 · v2
+# §4.3.1 The Classical Algorithms · v2
 
-> Section 4.3.1 in Volume 2 (v2) of The Art of Computer Programming: 9 algorithms, 4 programs, 2 theorems, with sources and standing.
+> Section 4.3.1, The Classical Algorithms, in Volume 2 (v2) of The Art of Computer Programming: 9 algorithms, 4 programs, 2 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.3.1. Inventory record v2:4.3.1: https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.3.1, pp. 265-284. Inventory record v2:4.3.1: https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/
 
 - **Record**: `v2:4.3.1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.3.1.toml))
-- **Pages**: unknown
+- **Pages**: pp. 265–284
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§4.3 Multiple-Precision Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt) (2.271–272 replacements, 26.05.14)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt) (2.271–272 replacements, 26.05.14); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. The May 2026 errata add the bounded quotient-estimation content linked in defines; this is not full section coverage. The old index locates Theorem B on p.272, while the replacement is headed p.271. Its v_1 versus v_{n-1} ambiguity is documented in theorem-4-3-1b, not silently corrected.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. The May 2026 errata add the bounded quotient-estimation content linked in defines; this is not full section coverage. The old index locates Theorem B on p.272, while the replacement is headed p.271. Its v_1 versus v_{n-1} ambiguity is documented in theorem-4-3-1b, not silently corrected. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -71,4 +70,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err2.textxt:49`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-49) 2.278 line 16 {(or thereabouts)} (26.05.14) | amendment | 2026-05-14 | v2:p278:l16 | history | Credit for the theorems is softened: variants of Theorems A and B were proved by earlier authors. | (observed) |
 | [`err2.textxt:89`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-89) 2.624 last line of answer 7 (26.05.14) | amendment | 2026-05-14 | v2:4.3.1:ans-7 | cross-ref | The equation reference (6) becomes (7), following the renumbering of entry 48. | (observed) |
 
-← [§4.2.4](@works/v2/4.2.4/) · [v2 contents](@works/v2/#contents) · [§4.3.2](@works/v2/4.3.2/) →
+← [§4.3 Multiple-Precision Arithmetic](@works/v2/4.3/) · [v2 contents](@works/v2/#contents) · [§4.3.2 Modular Arithmetic](@works/v2/4.3.2/) →

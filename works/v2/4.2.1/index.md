@@ -1,20 +1,19 @@
-# §4.2.1 · v2
+# §4.2.1 Single-Precision Calculations · v2
 
-> Section 4.2.1 in Volume 2 (v2) of The Art of Computer Programming: 3 algorithms, 2 programs, with sources and standing.
+> Section 4.2.1, Single-Precision Calculations, in Volume 2 (v2) of The Art of Computer Programming: 3 algorithms, 2 programs, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.1/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.2.1. Inventory record v2:4.2.1: https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.1/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.2.1, pp. 214-229. Inventory record v2:4.2.1: https://spin-arb.github.io/knuth-fascicles/works/v2/4.2.1/
 
 - **Record**: `v2:4.2.1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.2.1.toml))
-- **Pages**: unknown
+- **Pages**: pp. 214–229
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§4.2 Floating Point Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.2/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -35,6 +34,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err2.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-38) 2.226 line 17 (23.11.15) | bug | 2023-11-15 | v2:p226:l17 | bibliography | A publisher's place is corrected from Reading, Mass. to Cambridge, Mass. | (provisional) |
+| [`err2.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-38) 2.226 line 17 (23.11.15) | bug | 2023-11-15 | v2:p226:l17 | bibliography | A publisher's place is corrected from Reading, Mass. to Cambridge, Mass. | (observed) |
 
-← [§4.1](@works/v2/4.1/) · [v2 contents](@works/v2/#contents) · [§4.2.2](@works/v2/4.2.2/) →
+← [§4.2 Floating Point Arithmetic](@works/v2/4.2/) · [v2 contents](@works/v2/#contents) · [§4.2.2 Accuracy of Floating Point Arithmetic](@works/v2/4.2.2/) →

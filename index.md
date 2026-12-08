@@ -8,16 +8,16 @@ An independent reference to Donald Knuth's volumes, fascicles and preliminary dr
 
 ## Volume 1: Fundamental Algorithms
 
-- [Volume 1: Fundamental algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v1/) (v1; inventoried)
+- [Volume 1: Fundamental algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v1/) (v1, 1997; inventoried)
 - [Volume 1, Fascicle 1: MMIX](https://spin-arb.github.io/knuth-fascicles/works/v1f1/) (v1f1, 2005; inventoried)
 
 ## Volume 2: Seminumerical Algorithms
 
-- [Volume 2: Seminumerical algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v2/) (v2, 2002; inventoried)
+- [Volume 2: Seminumerical algorithms, 3rd ed.](https://spin-arb.github.io/knuth-fascicles/works/v2/) (v2, 1997; inventoried)
 
 ## Volume 3: Sorting and Searching
 
-- [Volume 3: Sorting and searching, 2nd ed.](https://spin-arb.github.io/knuth-fascicles/works/v3/) (v3; inventoried)
+- [Volume 3: Sorting and searching, 2nd ed.](https://spin-arb.github.io/knuth-fascicles/works/v3/) (v3, 1998; inventoried)
 
 ## Volume 4: Combinatorial Algorithms
 

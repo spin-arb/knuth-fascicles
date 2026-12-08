@@ -1,20 +1,19 @@
-# §2.2.5 · v1
+# §2.2.5 Doubly Linked Lists · v1
 
-> Section 2.2.5 in Volume 1 (v1) of The Art of Computer Programming: 6 programs, with sources and standing.
+> Section 2.2.5, Doubly Linked Lists, in Volume 1 (v1) of The Art of Computer Programming: 6 programs, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.2.5. Inventory record v1:2.2.5: https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.2.5, pp. 280-298. Inventory record v1:2.2.5: https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/
 
 - **Record**: `v1:2.2.5` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/2.2.5.toml))
-- **Pages**: unknown
+- **Pages**: pp. 280–298
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v1 [§2.2 Linear Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2/)
 - **Standing**: (observed)
-- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz)
+- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 1 contents pages (scan pinned as v1-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Programs
 
@@ -42,6 +41,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err1.textxt:90`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-90) 1.286 second table entry for time 0180, column \.{D2} (23.07.07) | bug | 2023-07-07 | v1:p286 | table | One entry of a simulation table, time 0180 in column D2, is corrected to 0. | (observed) |
+| [`err1.textxt:91`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-91) 1.297 line 1 of exercise 8 (24.05.02) | bug | 2024-05-02 | v1:2.2.5:ex-8 | bibliography | A page range cited in the exercise changes from 277-292 to 277-291. | (observed) |
 | [`err1.textxt:172`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-172) 1.554 lines 1 and 2 of answer 6 (24.05.02) | amendment | 2024-05-02 | v1:2.2.5:ans-6 | algorithm | Steps U2 and U4 of the elevator simulation get a refined condition involving floor, in, out and state. | (provisional) |
 
-← [§2.2.4](@works/v1/2.2.4/) · [v1 contents](@works/v1/#contents) · [§2.2.6](@works/v1/2.2.6/) →
+← [§2.2.4 Circular Lists](@works/v1/2.2.4/) · [v1 contents](@works/v1/#contents) · [§2.2.6 Arrays and Orthogonal Lists](@works/v1/2.2.6/) →

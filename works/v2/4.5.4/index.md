@@ -1,20 +1,19 @@
-# §4.5.4 · v2
+# §4.5.4 Factoring into Primes · v2
 
-> Section 4.5.4 in Volume 2 (v2) of The Art of Computer Programming: 9 algorithms, 1 program, 3 theorems, with sources and standing.
+> Section 4.5.4, Factoring into Primes, in Volume 2 (v2) of The Art of Computer Programming: 9 algorithms, 1 program, 3 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.4/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.5.4. Inventory record v2:4.5.4: https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.4/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.5.4, pp. 379-418. Inventory record v2:4.5.4: https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.4/
 
 - **Record**: `v2:4.5.4` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.5.4.toml))
-- **Pages**: unknown
+- **Pages**: pp. 379–418
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§4.5 Rational Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -62,4 +61,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err2.textxt:97`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-97) 2.667 in the last paragraph of answer 41 (22.12.29) | amendment | 2022-12-29 | v2:4.5.4:ans-41 | new-text | Replaces the closing sentence with the 2022 record pi(10^29) by Baugh and Walisch, and OEIS A006880. | (observed) |
 | [`err2.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-98) 2.667 at the end of answer 41 (22.12.30) | amendment | 2022-12-30 | v2:4.5.4:ans-41 | bibliography | Adds an elementary method of Hirsch, Kessler and Mendlovic (arXiv 2212.09857) at the end of answer 41. | (observed) |
 
-← [§4.5.3](@works/v2/4.5.3/) · [v2 contents](@works/v2/#contents) · [§4.6.1](@works/v2/4.6.1/) →
+← [§4.5.3 Analysis of Euclid's Algorithm](@works/v2/4.5.3/) · [v2 contents](@works/v2/#contents) · [§4.6 Polynomial Arithmetic](@works/v2/4.6/) →

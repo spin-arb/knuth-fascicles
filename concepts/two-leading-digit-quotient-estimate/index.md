@@ -19,31 +19,31 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### How it works
 
-- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Compute R=u-H\*v. If R\<0, replace (H,R) by (H-1,R+v); otherwise keep it. At most one correction yields the exact quotient and remainder under the stated hypotheses.
+- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): Compute R=u-H\*v. If R\<0, replace (H,R) by (H-1,R+v); otherwise keep it. At most one correction yields the exact quotient and remainder under the stated hypotheses.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Results
 
-- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): Under b\>=2, n\>=2, 0\<=u\<b\*v and v_{n-1}\>=floor(b/2), set H=floor((u_n\*b^2+u_{n-1}\*b+u_{n-2})/(v_{n-1}\*b+v_{n-2})). Then H-1\<=q\<=H, where q=floor(u/v).
+- **formula** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; observed): Under b\>=2, n\>=2, 0\<=u\<b\*v and v_{n-1}\>=floor(b/2), set H=floor((u_n\*b^2+u_{n-1}\*b+u_{n-2})/(v_{n-1}\*b+v_{n-2})). Then H-1\<=q\<=H, where q=floor(u/v).
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
-- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Let C=b^(n-2) and d=floor(v/C). Then d\*C\<=v\<(d+1)\*C and H=floor(u/(d\*C)), giving q\<=H\<q+1+(q+1)/d. Since d\>=b\*floor(b/2)\>=b and q+1\<=b, H\<q+2; therefore H\<=q+1.
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): Let C=b^(n-2) and d=floor(v/C). Then d\*C\<=v\<(d+1)\*C and H=floor(u/(d\*C)), giving q\<=H\<q+1+(q+1)/d. Since d\>=b\*floor(b/2)\>=b and q+1\<=b, H\<q+2; therefore H\<=q+1.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Examples
 
-- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): For the radix-3 example u=45 and v=16, H=floor(15/5)=3, while q=2. Thus the error-one bound is attained; one correction changes remainder -3 to 13.
+- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): For the radix-3 example u=45 and v=16, H=floor(15/5)=3, while q=2. Thus the error-one bound is attained; one correction changes remainder -3 to 13.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Limitations
 
-- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): This tighter estimate needs an additional leading dividend and divisor digit. The errata do not provide a machine-cost comparison with the one-leading-digit method; no speed advantage is asserted.
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; observed): This tighter estimate needs an additional leading dividend and divisor digit. The errata do not provide a machine-cost comparison with the one-leading-digit method; no speed advantage is asserted.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
 
 ## Where it is treated
 
 | How | Section |
 |---|---|
-| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+| defined | v2 [§4.3.1 The Classical Algorithms](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
 
 ## Neighbourhood
 

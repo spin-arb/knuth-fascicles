@@ -1,20 +1,19 @@
-# §5.2.3 · v3
+# §5.2.3 Sorting by Selection · v3
 
-> Section 5.2.3 in Volume 3 (v3) of The Art of Computer Programming: 6 algorithms, 3 programs, 2 theorems, with sources and standing.
+> Section 5.2.3, Sorting by Selection, in Volume 3 (v3) of The Art of Computer Programming: 6 algorithms, 3 programs, 2 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.2.3. Inventory record v3:5.2.3: https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.2.3, pp. 138-158. Inventory record v3:5.2.3: https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/
 
 - **Record**: `v3:5.2.3` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/5.2.3.toml))
-- **Pages**: unknown
+- **Pages**: pp. 138–158
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v3 [§5.2 Internal Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2/)
 - **Standing**: (observed)
-- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz)
+- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz); [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -57,4 +56,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|---|---|
 | [`err3.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-42) 3.642 in answer 16 (22.05.22) | bug | 2022-05-22 | v3:p642:ans-16 | math | Two lines of the answer's recurrence are corrected: base case A_1=0, and a term 2^(l+1)-2 becomes 2^(l+1)-l-2. | (observed) |
 
-← [§5.2.2](@works/v3/5.2.2/) · [v3 contents](@works/v3/#contents) · [§5.2.4](@works/v3/5.2.4/) →
+← [§5.2.2 Sorting by Exchanging](@works/v3/5.2.2/) · [v3 contents](@works/v3/#contents) · [§5.2.4 Sorting by Merging](@works/v3/5.2.4/) →

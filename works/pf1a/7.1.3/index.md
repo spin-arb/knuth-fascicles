@@ -148,10 +148,10 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 4.5.4-8 | not inventoried |
 | exercise 4.6.4-14 | not inventoried |
 | exercise 7.1.1-30 | pf0b [Exercise 30](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/exercises/#ex-30) in §7.1.1, v4a [Exercise 30](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/exercises/#ex-30) in §7.1.1 |
-| section 2.3.5 | v1 [§2.3.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) |
-| section 3.3 | not inventoried |
-| section 4.3.1 | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
-| section 5.2.3 | v3 [§5.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) |
+| section 2.3.5 | v1 [§2.3.5 Lists and Garbage Collection](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) |
+| section 3.3 | v2 [§3.3 Statistical Tests](https://spin-arb.github.io/knuth-fascicles/works/v2/3.3/) |
+| section 4.3.1 | v2 [§4.3.1 The Classical Algorithms](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+| section 5.2.3 | v3 [§5.2.3 Sorting by Selection](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) |
 | section 7 | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/), v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/) |
 | section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
 | section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |

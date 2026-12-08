@@ -1,20 +1,19 @@
-# §4.5.3 · v2
+# §4.5.3 Analysis of Euclid's Algorithm · v2
 
-> Section 4.5.3 in Volume 2 (v2) of The Art of Computer Programming: 1 algorithm, 5 theorems, with sources and standing.
+> Section 4.5.3, Analysis of Euclid's Algorithm, in Volume 2 (v2) of The Art of Computer Programming: 1 algorithm, 5 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.3/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.5.3. Inventory record v2:4.5.3: https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.3/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.5.3, pp. 356-379. Inventory record v2:4.5.3: https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.3/
 
 - **Record**: `v2:4.5.3` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.5.3.toml))
-- **Pages**: unknown
+- **Pages**: pp. 356–379
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§4.5 Rational Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -45,9 +44,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err2.textxt:57`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-57) 2.359 line 5 (24.07.29) | improvement | 2024-07-29 | v2:p359:l5 | wording | Pattern that appears becomes "patterns that appear". | (provisional) |
+| [`err2.textxt:57`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-57) 2.359 line 5 (24.07.29) | improvement | 2024-07-29 | v2:p359:l5 | wording | Pattern that appears becomes "patterns that appear". | (observed) |
 | [`err2.textxt:93`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-93) 2.649 line 7 of answer 14 (26.05.28) | bug | 2026-05-28 | v2:p649 | math | The claim is narrowed to multiplying many, but not all, regular continued fractions. | (provisional) |
 | [`err2.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-94) 2.650 line 23 (24.07.29) | improvement | 2024-07-29 | v2:p650:l23 | notation | Names the function 2F0 as a hypergeometric function. | (provisional) |
 | [`err2.textxt:95`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-95) 2.651 line $-7$ of answer 16 (26.04.05) | bug | 2026-04-05 | v2:p651 | bibliography | An issue number is dropped from a volume-20 journal citation. | (provisional) |
 
-← [§4.5.2](@works/v2/4.5.2/) · [v2 contents](@works/v2/#contents) · [§4.5.4](@works/v2/4.5.4/) →
+← [§4.5.2 The Greatest Common Divisor](@works/v2/4.5.2/) · [v2 contents](@works/v2/#contents) · [§4.5.4 Factoring into Primes](@works/v2/4.5.4/) →

@@ -195,13 +195,13 @@ Basis of the list: concepts named by Knuth's identifier of an algorithm printed 
 | algorithm 7.2.1.2V | pf2b [Algorithm V](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/#alg-V) in §7.2.1.2, v4a [Algorithm V](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/#alg-V) in §7.2.1.2, v4f2 [Algorithm V](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/#alg-V) in §7.2.1.2 |
 | algorithm 7.2.1.3R | pf3a [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/#alg-R) in §7.2.1.3, v4a [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/#alg-R) in §7.2.1.3, v4f3 [Algorithm R](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/#alg-R) in §7.2.1.3 |
 | algorithm 7.2.2.1D | not inventoried |
-| section 1.2.1 | v1 [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) |
-| section 1.3.3 | v1 [§1.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) |
-| section 4.5.4 | v2 [§4.5.4](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.4/) |
-| section 5.2.3 | v3 [§5.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) |
-| section 5.3.4 | v3 [§5.3.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) |
-| section 6.4 | v3 [§6.4](https://spin-arb.github.io/knuth-fascicles/works/v3/6.4/) |
-| section 6.5 | not inventoried |
+| section 1.2.1 | v1 [§1.2.1 Mathematical Induction](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) |
+| section 1.3.3 | v1 [§1.3.3 Applications to Permutations](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) |
+| section 4.5.4 | v2 [§4.5.4 Factoring into Primes](https://spin-arb.github.io/knuth-fascicles/works/v2/4.5.4/) |
+| section 5.2.3 | v3 [§5.2.3 Sorting by Selection](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.3/) |
+| section 5.3.4 | v3 [§5.3.4 Networks for Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.4/) |
+| section 6.4 | v3 [§6.4 Hashing](https://spin-arb.github.io/knuth-fascicles/works/v3/6.4/) |
+| section 6.5 | v3 [§6.5 Retrieval on Secondary Keys](https://spin-arb.github.io/knuth-fascicles/works/v3/6.5/) |
 | section 7.1 | not inventoried |
 | section 7.1.1 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/), v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
 | section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |

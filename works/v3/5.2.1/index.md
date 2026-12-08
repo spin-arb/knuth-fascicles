@@ -1,20 +1,19 @@
-# §5.2.1 · v3
+# §5.2.1 Sorting by Insertion · v3
 
-> Section 5.2.1 in Volume 3 (v3) of The Art of Computer Programming: 4 algorithms, 4 programs, 6 theorems, with sources and standing.
+> Section 5.2.1, Sorting by Insertion, in Volume 3 (v3) of The Art of Computer Programming: 4 algorithms, 4 programs, 6 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.2.1. Inventory record v3:5.2.1: https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.2.1, pp. 80-105. Inventory record v3:5.2.1: https://spin-arb.github.io/knuth-fascicles/works/v3/5.2.1/
 
 - **Record**: `v3:5.2.1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/5.2.1.toml))
-- **Pages**: unknown
+- **Pages**: pp. 80–105
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v3 [§5.2 Internal Sorting](https://spin-arb.github.io/knuth-fascicles/works/v3/5.2/)
 - **Standing**: (observed)
-- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz)
+- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz); [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -59,4 +58,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err3.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-8) 3.93 replacement for lines $-5$ and $-4$ (25.05.26) | bug | 2025-05-26 | v3:p93:l-5 | math | Two lines are replaced by a statement that the increment sequence 1,5,19,41,109,209,505,... combines two Sedgewick-type sequences with a proven O(N^(4/3)) worst case. | (observed) |
 | [`err3.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-9) 3.95 lines $-5$ and $-4$ (23.03.12) | bug | 2023-03-12 | v3:p95:l-5 | math | The description of the increment rule is replaced by an explicit floor formula for h_s (a 4/5 times 9/4-power form) instead of the 2.25h_s variant. | (observed) |
 
-← [§5.2](@works/v3/5.2/) · [v3 contents](@works/v3/#contents) · [§5.2.2](@works/v3/5.2.2/) →
+← [§5.2 Internal Sorting](@works/v3/5.2/) · [v3 contents](@works/v3/#contents) · [§5.2.2 Sorting by Exchanging](@works/v3/5.2.2/) →

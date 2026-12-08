@@ -153,10 +153,10 @@ Basis of the list: concepts introduced or given their operative definition here 
 | exercise 7.2.2-75 | pf5b [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-75) in §7.2.2, v4b [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-75) in §7.2.2, v4f5 [Exercise 75](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-75) in §7.2.2 |
 | exercise 7.2.2-76 | pf5b [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-76) in §7.2.2, v4b [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-76) in §7.2.2, v4f5 [Exercise 76](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-76) in §7.2.2 |
 | exercise 7.2.2-78 | pf5b [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/#ex-78) in §7.2.2, v4b [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/exercises/#ex-78) in §7.2.2, v4f5 [Exercise 78](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/exercises/#ex-78) in §7.2.2 |
-| section 1.2 | not inventoried |
-| section 2.3.4.3 | v1 [§2.3.4.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.3/) |
-| section 5.1.4 | v3 [§5.1.4](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
-| section 6.2.2 | v3 [§6.2.2](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/) |
+| section 1.2 | v1 [§1.2 Mathematical Preliminaries](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2/) |
+| section 2.3.4.3 | v1 [§2.3.4.3 The infinity lemma](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.3/) |
+| section 5.1.4 | v3 [§5.1.4 Tableaux and Involutions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/) |
+| section 6.2.2 | v3 [§6.2.2 Binary Tree Searching](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.2/) |
 | section 7.1.3 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/), v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
 | section 7.1.4 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/), v4a [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/), v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/) |
 | section 7.2.1 | pf2a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1/), v4a [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1/), v4f2 [§7.2.1 Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1/) |

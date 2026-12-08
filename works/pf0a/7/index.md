@@ -95,11 +95,11 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | Reference as printed | Inventoried candidates (by edition) |
 |---|---|
 | chapter 5 | not inventoried |
-| section 2.2.5 | v1 [§2.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
-| section 2.2.6 | v1 [§2.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/) |
-| section 2.3.4.1 | v1 [§2.3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/) |
-| section 2.3.4.2 | v1 [§2.3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) |
-| section 6.5 | not inventoried |
+| section 2.2.5 | v1 [§2.2.5 Doubly Linked Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) |
+| section 2.2.6 | v1 [§2.2.6 Arrays and Orthogonal Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/) |
+| section 2.3.4.1 | v1 [§2.3.4.1 Free trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/) |
+| section 2.3.4.2 | v1 [§2.3.4.2 Oriented trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) |
+| section 6.5 | v3 [§6.5 Retrieval on Secondary Keys](https://spin-arb.github.io/knuth-fascicles/works/v3/6.5/) |
 | section 7.1.2 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/), v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
 | section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |

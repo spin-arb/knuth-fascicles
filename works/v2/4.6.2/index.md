@@ -1,20 +1,19 @@
-# §4.6.2 · v2
+# §4.6.2 Factorization of Polynomials · v2
 
-> Section 4.6.2 in Volume 2 (v2) of The Art of Computer Programming: 5 algorithms, with sources and standing.
+> Section 4.6.2, Factorization of Polynomials, in Volume 2 (v2) of The Art of Computer Programming: 5 algorithms, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.2/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.6.2. Inventory record v2:4.6.2: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.2/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §4.6.2, pp. 439-461. Inventory record v2:4.6.2: https://spin-arb.github.io/knuth-fascicles/works/v2/4.6.2/
 
 - **Record**: `v2:4.6.2` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/4.6.2.toml))
-- **Pages**: unknown
+- **Pages**: pp. 439–461
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§4.6 Polynomial Arithmetic](https://spin-arb.github.io/knuth-fascicles/works/v2/4.6/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -33,4 +32,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 4.6.2N |
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 4.6.2N |
 
-← [§4.6.1](@works/v2/4.6.1/) · [v2 contents](@works/v2/#contents) · [§4.6.3](@works/v2/4.6.3/) →
+← [§4.6.1 Division of Polynomials](@works/v2/4.6.1/) · [v2 contents](@works/v2/#contents) · [§4.6.3 Evaluation of Powers](@works/v2/4.6.3/) →

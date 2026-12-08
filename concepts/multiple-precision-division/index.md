@@ -19,28 +19,28 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### What it is
 
-- **definition** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Let b\>=2 and n\>=2 be integers. Write v=sum(v_i\*b^i,i=0..n-1), with 0\<=v_i\<b and v_{n-1}\>0; write u=sum(u_i\*b^i,i=0..n), with radix-b digits. Require 0\<=u\<b\*v. The exact quotient digit q=floor(u/v) lies in 0..b-1, and the remainder r=u-q\*v satisfies 0\<=r\<v.
+- **definition** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): Let b\>=2 and n\>=2 be integers. Write v=sum(v_i\*b^i,i=0..n-1), with 0\<=v_i\<b and v_{n-1}\>0; write u=sum(u_i\*b^i,i=0..n), with radix-b digits. Require 0\<=u\<b\*v. The exact quotient digit q=floor(u/v) lies in 0..b-1, and the remainder r=u-q\*v satisfies 0\<=r\<v.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
-- **assumption** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): Normalized divisors satisfy a=v_{n-1}\>=floor(b/2). This is the hypothesis used for the uniform trial-quotient error bound; it does not require b to be even.
+- **assumption** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; observed): Normalized divisors satisfy a=v_{n-1}\>=floor(b/2). This is the hypothesis used for the uniform trial-quotient error bound; it does not require b to be even.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
 
 ### How it works
 
-- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): Given an upper estimate h\>=q, cap it at b-1 and form R=u-h\*v. While R\<0, decrease h by one and increase R by v. On termination h=q and R=r. This is a directly derived correction scheme, not the complete published Algorithm D.
+- **method** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 272; provisional): Given an upper estimate h\>=q, cap it at b-1 and form R=u-h\*v. While R\<0, decrease h by one and increase R by v. On termination h=q and R=r. This is a directly derived correction scheme, not the complete published Algorithm D.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
-- **invariant** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; provisional): The correction loop maintains u=h\*v+R and h\>=q. Its exit condition R\>=0 forces h=q: a larger h would make R\<0. The initial overestimate bound therefore bounds the number of corrections.
+- **invariant** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 272; provisional): The correction loop maintains u=h\*v+R and h\>=q. Its exit condition R\>=0 forces h=q: a larger h would make R\<0. The initial overestimate bound therefore bounds the number of corrections.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Limitations
 
-- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 272; observed): The freely available correction gives the exceptional change to D3, but does not supply every step, normalization operation, or whole-division complexity. Those details are not asserted here.
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 272; observed): The freely available correction gives the exceptional change to D3, but does not supply every step, normalization operation, or whole-division complexity. Those details are not asserted here.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.272 step D3 (26.05.14)
 
 ## Where it is treated
 
 | How | Section |
 |---|---|
-| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+| defined | v2 [§4.3.1 The Classical Algorithms](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
 
 ## Neighbourhood
 

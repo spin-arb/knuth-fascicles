@@ -19,33 +19,33 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Results
 
-- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): Assume b\>=2, n\>=2, 0\<=u\<b\*v, q=floor(u/v), a=v_{n-1}\>=floor(b/2), and h=floor(u/(a\*b^(n-1))). Then h\<=q+3.
+- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; observed): Assume b\>=2, n\>=2, 0\<=u\<b\*v, q=floor(u/v), a=v_{n-1}\>=floor(b/2), and h=floor(u/(a\*b^(n-1))). Then h\<=q+3.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
-- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): If b is even then h\<=q+2. More generally, equality h=q+3 can occur only when b is odd, q=b-1, and the leading divisor digit a=(b-1)/2. The source prints v_1 in the last condition; the leading-digit interpretation is a provisional repair.
+- **theorem** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): If b is even then h\<=q+2. More generally, equality h=q+3 can occur only when b is odd, q=b-1, and the leading divisor digit a=(b-1)/2. The source prints v_1 in the last condition; the leading-digit interpretation is a provisional repair.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14); [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
-- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): Let B=b^(n-1). Since u\<(q+1)\*v and v\<(a+1)\*B, h\<=u/(a\*B)\<q+1+(q+1)/a. With q+1\<=b and a\>=floor(b/2), the right side is \<=q+4, hence the integer h is \<=q+3. For even b, or for odd b with q\<b-1 or a\>floor(b/2), it is \<=q+3, giving h\<=q+2.
+- **proof** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): Let B=b^(n-1). Since u\<(q+1)\*v and v\<(a+1)\*B, h\<=u/(a\*B)\<q+1+(q+1)/a. With q+1\<=b and a\>=floor(b/2), the right side is \<=q+4, hence the integer h is \<=q+3. For even b, or for odd b with q\<b-1 or a\>floor(b/2), it is \<=q+3, giving h\<=q+2.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14); [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Examples
 
-- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; provisional): The bound three is attained: b=3, n=3, u=45=(1200)_3 and v=16=(121)_3 yield q=2, remainder 13 and h=floor(5/1)=5=q+3. The leading digit is v_2=1 while v_1=2; thus the source condition literally naming v_1 is false for this example.
+- **example** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; provisional): The bound three is attained: b=3, n=3, u=45=(1200)_3 and v=16=(121)_3 yield q=2, remainder 13 and h=floor(5/1)=5=q+3. The leading digit is v_2=1 while v_1=2; thus the source condition literally naming v_1 is false for this example.
   Evidence: [`research/inventory/v2-division-estimates/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/LOG.md), derivations; [`research/inventory/v2-division-estimates/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v2-division-estimates/check.py)
 
 ### Limitations
 
-- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): The errata theorem and parts of its proof alternate between v_{n-1} and v_1. They agree for two-digit divisors but not in general. This record does not silently promote the repaired subscript to an observed source assertion.
+- **limitation** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; observed): The errata theorem and parts of its proof alternate between v_{n-1} and v_1. They agree for two-digit divisors but not in general. This record does not silently promote the repaired subscript to an observed source assertion.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
 
 ### History
 
-- **history** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) p. 271; observed): The replacement credits N. Kaludjerovic (2026). The old Appendix C index locates Theorem B at p.272; the new replacement is headed p.271, so both locations are retained with their distinct source contexts.
+- **history** ([v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) [§4](https://spin-arb.github.io/knuth-fascicles/works/v2/4/), p. 271; observed): The replacement credits N. Kaludjerovic (2026). The old Appendix C index locates Theorem B at p.272; the new replacement is headed p.271, so both locations are retained with their distinct source contexts.
   Evidence: [err2.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err2-textxt), 2.271 replacement cluster (26.05.14)
 
 ## Where it is treated
 
 | How | Section |
 |---|---|
-| defined | v2 [§4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
+| defined | v2 [§4.3.1 The Classical Algorithms](https://spin-arb.github.io/knuth-fascicles/works/v2/4.3.1/) |
 
 ## Neighbourhood
 
@@ -64,7 +64,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err2.textxt:45`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-45) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 271, replacement for the bottom eight lines | new-text | A new Theorem B bounds the trial quotient by q+3 for normalized divisors in any radix, with an equality case for odd radix, and a three-digit variant is added. | (observed) |
 | [`err2.textxt:49`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-49) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 278, line 16 {(or thereabouts)} | history | Credit for the theorems is softened: variants of Theorems A and B were proved by earlier authors. | (observed) |
-| [`err2.textxt:114`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-114) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 735, the page number for Theorem 4.3.1B | index | The listed page for Theorem 4.3.1B changes from 272 to 271. | (provisional) |
+| [`err2.textxt:114`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-114) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 735, the page number for Theorem 4.3.1B | index | The listed page for Theorem 4.3.1B changes from 272 to 271. | (observed) |
 
 ## Research
 

@@ -132,11 +132,11 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4a [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4f3 [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
 | exercise 7.2.1.5-12 | pf3b [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-12) in §7.2.1.5, v4a [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/exercises/#ex-12) in §7.2.1.5, v4f3 [Exercise 12](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/exercises/#ex-12) in §7.2.1.5 |
 | section 2.3 | v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) |
-| section 2.3.2 | v1 [§2.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) |
-| section 2.3.4.2 | v1 [§2.3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) |
-| section 2.3.4.4 | v1 [§2.3.4.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.4/) |
-| section 6.2.1 | v3 [§6.2.1](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.1/) |
-| section 6.2.3 | v3 [§6.2.3](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) |
+| section 2.3.2 | v1 [§2.3.2 Binary Tree Representation of Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) |
+| section 2.3.4.2 | v1 [§2.3.4.2 Oriented trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) |
+| section 2.3.4.4 | v1 [§2.3.4.4 Enumeration of trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.4/) |
+| section 6.2.1 | v3 [§6.2.1 Searching an Ordered Table](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.1/) |
+| section 6.2.3 | v3 [§6.2.3 Balanced Trees](https://spin-arb.github.io/knuth-fascicles/works/v3/6.2.3/) |
 | section 7.1 | not inventoried |
 | section 7.2.1.3 | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/), v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/), v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
 | section 7.2.2.1 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/), v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |

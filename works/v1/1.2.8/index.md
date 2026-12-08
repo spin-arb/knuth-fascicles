@@ -1,20 +1,19 @@
-# §1.2.8 · v1
+# §1.2.8 Fibonacci Numbers · v1
 
-> Section 1.2.8 in Volume 1 (v1) of The Art of Computer Programming: 1 theorem, with sources and standing.
+> Section 1.2.8, Fibonacci Numbers, in Volume 1 (v1) of The Art of Computer Programming: 1 theorem, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.2.8. Inventory record v1:1.2.8: https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.2.8, pp. 79-87. Inventory record v1:1.2.8: https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/
 
 - **Record**: `v1:1.2.8` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/1.2.8.toml))
-- **Pages**: unknown
+- **Pages**: pp. 79–87
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v1 [§1.2 Mathematical Preliminaries](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2/)
 - **Standing**: (observed)
-- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz)
+- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 1 contents pages (scan pinned as v1-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Theorems, lemmas and corollaries
 
@@ -38,14 +37,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err1.textxt:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-35) 1.79 line $-3$ (23.03.29) | bug | 2023-03-29 | v1:p79 | bibliography | A page number in the historical discussion is corrected by one. | (provisional) |
-| [`err1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-36) 1.80 second full paragraph, last line (23.03.29) | bug | 2023-03-29 | v1:p80 | bibliography | A page number on the last line of the second full paragraph is corrected from 126 to 124. | (provisional) |
-| [`err1.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-37) 1.80 third full paragraph, line 4 (22.04.06) | bug | 2022-04-06 | v1:p80 | math | An existence statement about Fibonacci numbers not exceeding a bound gains the condition k greater than 1. | (provisional) |
+| [`err1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-36) 1.80 second full paragraph, last line (23.03.29) | bug | 2023-03-29 | v1:p80 | bibliography | A page number on the last line of the second full paragraph is corrected from 126 to 124. | (observed) |
+| [`err1.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-37) 1.80 third full paragraph, line 4 (22.04.06) | bug | 2022-04-06 | v1:p80 | math | An existence statement about Fibonacci numbers not exceeding a bound gains the condition k greater than 1. | (observed) |
 | [`err1.textxt:38`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-38) 1.83 replacement for {\eq(13)} (22.08.07) | amendment | 2022-08-07 | v1:1.2.8:eq-13 | math | Equation (13) is replaced by a displayed statement of the conjugate golden ratio in three equivalent forms. | (observed) |
-| [`err1.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-39) 1.85 in exercises 22 and 23 (22.04.06) | bug | 2022-04-06 | v1:1.2.8:ex-22 | exercise | Exercises 22 and 23 gain the condition n at least 0, and exercise 25 should too. | (provisional) |
-| [`err1.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-40) 1.85 in exercise 29{(a)} (23.03.29) | improvement | 2023-03-29 | v1:1.2.8:ex-29a | exercise | The range in exercise 29(a) is restated as 0 at most k and n at most 6. | (provisional) |
-| [`err1.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-41) 1.86 in exercise 31 (22.04.06) | bug | 2022-04-06 | v1:1.2.8:ex-31 | exercise | Exercise 31's formula gains the condition n at least 0. | (provisional) |
+| [`err1.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-39) 1.85 in exercises 22 and 23 (22.04.06) | bug | 2022-04-06 | v1:1.2.8:ex-22 | exercise | Exercises 22 and 23 gain the condition n at least 0, and exercise 25 should too. | (observed) |
+| [`err1.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-40) 1.85 in exercise 29{(a)} (23.03.29) | improvement | 2023-03-29 | v1:1.2.8:ex-29a | exercise | The range in exercise 29(a) is restated as 0 at most k and n at most 6. | (observed) |
+| [`err1.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-41) 1.86 in exercise 31 (22.04.06) | bug | 2022-04-06 | v1:1.2.8:ex-31 | exercise | Exercise 31's formula gains the condition n at least 0. | (observed) |
 | [`err1.textxt:144`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-144) 1.494 new answer for exercise 31 (23.03.29) | amendment | 2023-03-29 | v1:1.2.8:ans-31 | new-text | Answer 31 is added: use exercise 11. | (provisional) |
 | [`err1.textxt:145`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-145) 1.495 line 1 of answer 37 (23.11.15) | bug | 2023-11-15 | v1:1.2.8:ans-37 | bibliography | A journal issue number is added to the citation. | (provisional) |
 | [`err1.textxt:146`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-146) 1.495 replacement for last line of answer 37 (23.03.29) | bug | 2023-03-29 | v1:1.2.8:ans-37 | bibliography | The last line of answer 37 is replaced by a citation of Schwenk in Fibonacci Quarterly. | (provisional) |
 
-← [§1.2.7](@works/v1/1.2.7/) · [v1 contents](@works/v1/#contents) · [§1.2.9 Generating Functions](@works/v1/1.2.9/) →
+← [§1.2.7 Harmonic Numbers](@works/v1/1.2.7/) · [v1 contents](@works/v1/#contents) · [§1.2.9 Generating Functions](@works/v1/1.2.9/) →

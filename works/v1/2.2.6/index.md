@@ -1,20 +1,19 @@
-# §2.2.6 · v1
+# §2.2.6 Arrays and Orthogonal Lists · v1
 
-> Section 2.2.6 in Volume 1 (v1) of The Art of Computer Programming: 2 algorithms, 1 program, with sources and standing.
+> Section 2.2.6, Arrays and Orthogonal Lists, in Volume 1 (v1) of The Art of Computer Programming: 2 algorithms, 1 program, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.2.6. Inventory record v1:2.2.6: https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.2.6, pp. 298-308. Inventory record v1:2.2.6: https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/
 
 - **Record**: `v1:2.2.6` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/2.2.6.toml))
-- **Pages**: unknown
+- **Pages**: pp. 298–308
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v1 [§2.2 Linear Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2/)
 - **Standing**: (observed)
-- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz)
+- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 1 contents pages (scan pinned as v1-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -40,7 +39,6 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:91`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-91) 1.297 line 1 of exercise 8 (24.05.02) | bug | 2024-05-02 | v1:2.2.6:ex-8 | bibliography | A page range cited in the exercise changes from 277-292 to 277-291. | (provisional) |
-| [`err1.textxt:92`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-92) 1.300 line 1 (23.07.07) | improvement | 2023-07-07 | v1:p300 | wording | Adds the condition c equals 1 before the reference to formulas (5) and (6). | (provisional) |
+| [`err1.textxt:92`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-92) 1.300 line 1 (23.07.07) | improvement | 2023-07-07 | v1:p300 | wording | Adds the condition c equals 1 before the reference to formulas (5) and (6). | (observed) |
 
-← [§2.2.5](@works/v1/2.2.5/) · [v1 contents](@works/v1/#contents) · [§2.3 Trees](@works/v1/2.3/) →
+← [§2.2.5 Doubly Linked Lists](@works/v1/2.2.5/) · [v1 contents](@works/v1/#contents) · [§2.3 Trees](@works/v1/2.3/) →

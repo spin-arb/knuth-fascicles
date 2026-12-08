@@ -1,20 +1,19 @@
-# §5.1.4 · v3
+# §5.1.4 Tableaux and Involutions · v3
 
-> Section 5.1.4 in Volume 3 (v3) of The Art of Computer Programming: 8 algorithms, 6 theorems, with sources and standing.
+> Section 5.1.4, Tableaux and Involutions, in Volume 3 (v3) of The Art of Computer Programming: 8 algorithms, 6 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.1.4. Inventory record v3:5.1.4: https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.1.4, pp. 47-73. Inventory record v3:5.1.4: https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.4/
 
 - **Record**: `v3:5.1.4` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/5.1.4.toml))
-- **Pages**: unknown
+- **Pages**: pp. 47–73
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v3 [§5.1 Combinatorial Properties of Permutations](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1/)
 - **Standing**: (observed)
-- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz)
+- **Evidence**: [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz); [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v3-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -59,4 +58,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err3.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-6) 3.64 append to the paragraph following {\eq(53)} (24.11.16) | amendment | 2024-11-16 | v3:p64 | new-text | A sentence is appended after equation (53) reporting that the asymptotic expansion has been computed to a much higher order by Ekhad, Kauers and Zeilberger (2024 arXiv paper). | (observed) |
 | [`err3.textxt:39`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-39) 3.612 line $-5$ of answer 33 (22.11.10) | bug | 2022-11-10 | v3:p612:ans-33 | bibliography | A cited page range start changes (40-70 to 49-70); the page also holds 5.1.4's Algorithm H answer, so the unit is the page-matched section. | (provisional) |
 
-← [§5.1.2](@works/v3/5.1.2/) · [v3 contents](@works/v3/#contents) · [§5.2](@works/v3/5.2/) →
+← [§5.1.3 Runs](@works/v3/5.1.3/) · [v3 contents](@works/v3/#contents) · [§5.2 Internal Sorting](@works/v3/5.2/) →

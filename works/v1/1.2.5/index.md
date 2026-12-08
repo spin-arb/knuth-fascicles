@@ -4,16 +4,16 @@
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.5/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.2.5. Inventory record v1:1.2.5: https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.5/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.2.5, pp. 45-52. Inventory record v1:1.2.5: https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.5/
 
 - **Record**: `v1:1.2.5` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/1.2.5.toml))
-- **Pages**: unknown
+- **Pages**: pp. 45–52
 - **Edition**: unknown
-- **Parent**: `unknown` (no unit record yet)
+- **Parent**: v1 [§1.2 Mathematical Preliminaries](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2/)
 - **Standing**: (provisional)
-- **Evidence**: [`research/errata/err1/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1/README.md)
+- **Evidence**: [`research/errata/err1/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1/README.md); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 
-Stub created so that errata rows of err1.textxt have a unit to point at. Title from the publisher section list (informit.com), which gives no pages. Span and contents unknown; no text is free.
+Stub created so that errata rows of err1.textxt have a unit to point at. Title from the publisher section list (informit.com), which gives no pages. Span and contents unknown; no text is free. Update 8 December 2026: Title, parent and printed span from the Volume 1 contents pages (scan pinned as v1-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Cited from
 
@@ -34,4 +34,4 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 | [`err1.textxt:132`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-132) 1.481 in answer 16 (25.08.22) | amendment | 2025-08-22 | v1:1.2.5:ans-16 | math | Answer 16 adds that the other factor is unbounded. | (provisional) |
 | [`err1.textxt:133`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-133) 1.481 line $-2$ of answer 20 (23.01.19) | bug | 2023-01-19 | v1:1.2.5:ans-20 | wording | Less than becomes at most. | (provisional) |
 
-← [§1.2.4](@works/v1/1.2.4/) · [v1 contents](@works/v1/#contents) · [§1.2.6 Binomial Coefficients](@works/v1/1.2.6/) →
+← [§1.2.4 Integer Functions and Elementary Number Theory](@works/v1/1.2.4/) · [v1 contents](@works/v1/#contents) · [§1.2.6 Binomial Coefficients](@works/v1/1.2.6/) →

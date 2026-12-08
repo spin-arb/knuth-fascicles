@@ -1,20 +1,19 @@
-# §3.3.2 · v2
+# §3.3.2 Empirical Tests · v2
 
-> Section 3.3.2 in Volume 2 (v2) of The Art of Computer Programming: 5 algorithms, with sources and standing.
+> Section 3.3.2, Empirical Tests, in Volume 2 (v2) of The Art of Computer Programming: 5 algorithms, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v2/3.3.2/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.3.2. Inventory record v2:3.3.2: https://spin-arb.github.io/knuth-fascicles/works/v2/3.3.2/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.3.2, pp. 61-80. Inventory record v2:3.3.2: https://spin-arb.github.io/knuth-fascicles/works/v2/3.3.2/
 
 - **Record**: `v2:3.3.2` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/3.3.2.toml))
-- **Pages**: unknown
+- **Pages**: pp. 61–80
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v2 [§3.3 Statistical Tests](https://spin-arb.github.io/knuth-fascicles/works/v2/3.3/)
 - **Standing**: (observed)
-- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz)
+- **Evidence**: [2-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-2-appc-ps-gz); [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v2-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -44,4 +43,4 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [`err2.textxt:15`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-15) 2.61 lines $-11$ and $-10$ (24.09.24) | improvement | 2024-09-24 | v2:p61:l-11 | wording | A remark that d will probably differ between tests is rephrased to say it generally takes different values depending on the test. | (provisional) |
 | [`err2.textxt:85`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-85) 2.572 line 3 (24.06.18) | amendment | 2024-06-18 | v2:p572:l3 | notation | The inequality "m much less than N" is replaced by words. | (provisional) |
 
-← [§3.3.1](@works/v2/3.3.1/) · [v2 contents](@works/v2/#contents) · [§3.3.3](@works/v2/3.3.3/) →
+← [§3.3.1 General Test Procedures for Studying Random Data](@works/v2/3.3.1/) · [v2 contents](@works/v2/#contents) · [§3.3.3 Theoretical Tests](@works/v2/3.3.3/) →

@@ -104,9 +104,9 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | exercise 7.2.1.5-35 | pf3b [Exercise 35](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/exercises/#ex-35) in §7.2.1.5, v4a [Exercise 35](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/exercises/#ex-35) in §7.2.1.5, v4f3 [Exercise 35](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/exercises/#ex-35) in §7.2.1.5 |
 | exercise 7.2.1.6-26 | pf4a [Exercise 26](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-26) in §7.2.1.6, v4a [Exercise 26](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/exercises/#ex-26) in §7.2.1.6, v4f4 [Exercise 26](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/exercises/#ex-26) in §7.2.1.6 |
 | exercise 7.2.1.6-90 | pf4a [Exercise 90](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/exercises/#ex-90) in §7.2.1.6, v4a [Exercise 90](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.6/exercises/#ex-90) in §7.2.1.6, v4f4 [Exercise 90](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.6/exercises/#ex-90) in §7.2.1.6 |
-| section 1.2.8 | v1 [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) |
-| section 2.3.4.5 | v1 [§2.3.4.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.5/) |
-| section 5.1.2 | v3 [§5.1.2](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/) |
+| section 1.2.8 | v1 [§1.2.8 Fibonacci Numbers](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) |
+| section 2.3.4.5 | v1 [§2.3.4.5 Path length](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.5/) |
+| section 5.1.2 | v3 [§5.1.2 Permutations of a Multiset](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.2/) |
 | section 5.5.4 | not inventoried |
 | section 7.2.1.1 | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/), v4a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/), v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 | section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/), v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |

@@ -83,9 +83,9 @@ Basis of the list: concept records: fascicle-inventory--concepts-combinations-pa
 | exercise 5.1.2-16 | not inventoried |
 | exercise 5.1.3-25 | not inventoried |
 | exercise 7.2.1.4-55 | pf3b [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4a [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/exercises/#ex-55) in §7.2.1.4, v4f3 [Exercise 55](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/exercises/#ex-55) in §7.2.1.4 |
-| section 2.3.3 | v1 [§2.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.3/) |
-| section 5.1.1 | v3 [§5.1.1](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
-| section 5.1.3 | not inventoried |
+| section 2.3.3 | v1 [§2.3.3 Other Representations of Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.3/) |
+| section 5.1.1 | v3 [§5.1.1 Inversions](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.1/) |
+| section 5.1.3 | v3 [§5.1.3 Runs](https://spin-arb.github.io/knuth-fascicles/works/v3/5.1.3/) |
 | section 7.2.1.2 | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/), v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/), v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 | section 7.2.1.4 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/), v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
 | section 7.2.1.7 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/), v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/), v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |

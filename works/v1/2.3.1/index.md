@@ -1,20 +1,19 @@
-# §2.3.1 · v1
+# §2.3.1 Traversing Binary Trees · v1
 
-> Section 2.3.1 in Volume 1 (v1) of The Art of Computer Programming: 12 algorithms, 3 programs, 2 theorems, with sources and standing.
+> Section 2.3.1, Traversing Binary Trees, in Volume 1 (v1) of The Art of Computer Programming: 12 algorithms, 3 programs, 2 theorems, with sources and standing.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/
 
-Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.3.1. Inventory record v1:2.3.1: https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §2.3.1, pp. 318-334. Inventory record v1:2.3.1: https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/
 
 - **Record**: `v1:2.3.1` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v1/2.3.1.toml))
-- **Pages**: unknown
+- **Pages**: pp. 318–334
 - **Edition**: unknown (the sheet is undated; registry Last-Modified 2011-01-07)
-- **Parent**: `unknown` (no unit record yet)
-- **Title note**: the index sheet names items, not sections
+- **Parent**: v1 [§2.3 Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/)
 - **Standing**: (observed)
-- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz)
+- **Evidence**: [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz); [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan)
 
-Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source.
+Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every algorithm, program and theorem the index names for this section is listed; items the index omits (and the section title and span) are unknown from this source. Update 8 December 2026: Title, parent and printed span from the Volume 1 contents pages (scan pinned as v1-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
 ## Algorithms
 
@@ -60,7 +59,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err1.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-94) 1.330 third line of the quotation (24.05.22) | bug | 2024-05-22 | v1:p330 | typo | Word order in the third line of the chapter or section quotation is corrected. | (provisional) |
+| [`err1.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-94) 1.330 third line of the quotation (24.05.22) | bug | 2024-05-22 | v1:p330 | typo | Word order in the third line of the chapter or section quotation is corrected. | (observed) |
 | [`err1.textxt:174`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-174) 1.565 line 4 of answer 13 (23.07.07) | bug | 2023-07-07 | v1:2.3.1:ans-13 | algorithm | Go on to T6 becomes go on to T6 prime, naming the primed variant of the algorithm. | (observed) |
 
-← [§2.3 Trees](@works/v1/2.3/) · [v1 contents](@works/v1/#contents) · [§2.3.2](@works/v1/2.3.2/) →
+← [§2.3 Trees](@works/v1/2.3/) · [v1 contents](@works/v1/#contents) · [§2.3.2 Binary Tree Representation of Trees](@works/v1/2.3.2/) →

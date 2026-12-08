@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 122 investigations: their recorded findings (569), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 124 investigations: their recorded findings (574), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 122
-- **Recorded findings**: 569
-- **Tool files**: 328
+- **Investigations**: 124
+- **Recorded findings**: 574
+- **Tool files**: 333
 - **Cited by concept records**: 47
 
 ## classification-crosswalk
@@ -68,6 +68,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f6-resolution/) | 5 observation, 1 open-question | 4 | – |
 | [err4f7-pf7a-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f7-pf7a-upgrade/) | 4 observation | 2 | – |
 | [err4f7-resolution: every entry of Knuth's Volume 4 Fascicle 7 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f7-resolution/) | 4 observation, 1 counterexample, 1 open-question | 5 | – |
+| [v1-v3-contents-units: log](https://spin-arb.github.io/knuth-fascicles/research/errata/v1-v3-contents-units/) | 1 oracle, 1 operation, 1 observation, 1 counterexample, 1 unknown | 4 | – |
 
 ## fascicle-inventory
 
@@ -107,6 +108,7 @@ The canonical records cite the investigations that established them. Each invest
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |
 | [prefascicles-8b-9c-12a-14a](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-8b-9c-12a-14a/) | 4 observation, 2 operation, 2 counterexample, 1 conjecture | 3 | – |
 | [swar-byte-comparison](https://spin-arb.github.io/knuth-fascicles/research/inventory/swar-byte-comparison/) | 1 counterexample, 1 theorem, 1 errata-candidate, 1 observation, 1 derivation, 1 next | 1 | 2 |
+| [v1-v3-contents-spans](https://spin-arb.github.io/knuth-fascicles/research/inventory/v1-v3-contents-spans/) | – | 1 | – |
 | [v1f1-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/v1f1-concepts/) | 5 observation, 2 lead | 6 | 6 |
 | [v1f1-mmix-draft](https://spin-arb.github.io/knuth-fascicles/research/inventory/v1f1-mmix-draft/) | 7 observation, 2 operation, 2 counterexample, 2 conjecture, 1 obstruction | 4 | – |
 | [Volume 2 quotient estimates](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-division-estimates/) | 1 observation, 1 counterexample, 1 operation | – | 4 |

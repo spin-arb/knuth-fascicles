@@ -1,6 +1,6 @@
 # Volume 1: Fundamental algorithms, 3rd ed.
 
-> Volume 1 of The Art of Computer Programming (v1): Fundamental algorithms, 3rd ed.. 45 section records with their named items, exercises and sources.
+> Volume 1 of The Art of Computer Programming (v1): Fundamental algorithms, 3rd ed.. 58 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/
 
@@ -13,51 +13,64 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/
 
 | § | Title | Pages | Alg. | Thm. | Exercises | Standing |
 |---|---|---|---|---|---|---|
-| [§answers](https://spin-arb.github.io/knuth-fascicles/works/v1/answers/) | [Answers to Exercises](https://spin-arb.github.io/knuth-fascicles/works/v1/answers/) | unknown | – | – | unknown | (provisional) |
-| [§app-b](https://spin-arb.github.io/knuth-fascicles/works/v1/app-b/) | [Index to Notations](https://spin-arb.github.io/knuth-fascicles/works/v1/app-b/) | unknown | – | – | unknown | (provisional) |
-| [§app-c](https://spin-arb.github.io/knuth-fascicles/works/v1/app-c/) | [Index to Algorithms and Theorems](https://spin-arb.github.io/knuth-fascicles/works/v1/app-c/) | unknown | – | – | unknown | (provisional) |
+| [§answers](https://spin-arb.github.io/knuth-fascicles/works/v1/answers/) | [Answers to Exercises](https://spin-arb.github.io/knuth-fascicles/works/v1/answers/) | 466-618 | – | – | unknown | (provisional) |
+| [§app-a](https://spin-arb.github.io/knuth-fascicles/works/v1/app-a/) | [Tables of Numerical Quantities](https://spin-arb.github.io/knuth-fascicles/works/v1/app-a/) | 619-622 | – | – | unknown | (observed) |
+| [§app-b](https://spin-arb.github.io/knuth-fascicles/works/v1/app-b/) | [Index to Notations](https://spin-arb.github.io/knuth-fascicles/works/v1/app-b/) | 623-627 | – | – | unknown | (provisional) |
+| [§app-c](https://spin-arb.github.io/knuth-fascicles/works/v1/app-c/) | [Index to Algorithms and Theorems](https://spin-arb.github.io/knuth-fascicles/works/v1/app-c/) | 628-629 | – | – | unknown | (provisional) |
 | [§index](https://spin-arb.github.io/knuth-fascicles/works/v1/index/) | [Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v1/index/) | unknown | – | – | unknown | (provisional) |
-| [§1.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/) | title not recorded | unknown | 2 | – | unknown | (observed) |
-| [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) | title not recorded | unknown | 2 | – | unknown | (observed) |
-| [§1.2.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.2/) | title not recorded | unknown | 2 | – | unknown | (observed) |
-| [§1.2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.3/) | [Sums and Products](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.3/) | unknown | – | – | unknown | (provisional) |
-| [§1.2.4](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.4/) | title not recorded | unknown | – | 5 | unknown | (observed) |
-| [§1.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.5/) | [Permutations and Factorials](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.5/) | unknown | – | – | unknown | (provisional) |
-| [§1.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.6/) | [Binomial Coefficients](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.6/) | unknown | – | – | unknown | (provisional) |
-| [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) | title not recorded | unknown | – | 1 | unknown | (observed) |
-| [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) | title not recorded | unknown | – | 1 | unknown | (observed) |
-| [§1.2.9](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.9/) | [Generating Functions](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.9/) | unknown | – | – | unknown | (provisional) |
-| [§1.2.10](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.10/) | title not recorded | unknown | 1 | 1 | unknown | (observed) |
-| [§1.2.11.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.1/) | title not recorded | unknown | – | – | unknown | (provisional) |
-| [§1.2.11.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.2/) | title not recorded | unknown | – | – | unknown | (provisional) |
-| [§1.2.11.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.3/) | title not recorded | unknown | – | 1 | unknown | (observed) |
-| [§1.3.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.1/) | [Description of MIX](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.1/) | unknown | – | – | unknown | (provisional) |
-| [§1.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.2/) | title not recorded | unknown | 2 | – | unknown | (observed) |
-| [§1.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) | title not recorded | unknown | 4 | – | unknown | (observed) |
-| [§1.4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3.1/) | title not recorded | unknown | – | – | unknown | (provisional) |
-| [§1.4.4](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.4/) | title not recorded | unknown | 6 | – | unknown | (observed) |
-| [§1.4.5](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.5/) | [History and Bibliography](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.5/) | unknown | – | – | unknown | (provisional) |
-| [§2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.1/) | title not recorded | unknown | 4 | – | unknown | (observed) |
-| [§2.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.1/) | [Stacks, Queues, and Deques](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.1/) | unknown | – | – | unknown | (provisional) |
-| [§2.2.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.2/) | title not recorded | unknown | 3 | – | unknown | (observed) |
-| [§2.2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.3/) | title not recorded | unknown | 4 | – | unknown | (observed) |
-| [§2.2.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.4/) | title not recorded | unknown | 2 | – | unknown | (observed) |
-| [§2.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) | title not recorded | unknown | – | – | unknown | (observed) |
-| [§2.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/) | title not recorded | unknown | 2 | – | unknown | (observed) |
-| [§2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) | [Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) | unknown | – | – | unknown | (provisional) |
-| [§2.3.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/) | title not recorded | unknown | 12 | 2 | unknown | (observed) |
-| [§2.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) | title not recorded | unknown | 1 | – | unknown | (observed) |
-| [§2.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.3/) | title not recorded | unknown | 7 | – | unknown | (observed) |
-| [§2.3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/) | title not recorded | unknown | – | 2 | unknown | (observed) |
-| [§2.3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) | title not recorded | unknown | 2 | 3 | unknown | (observed) |
-| [§2.3.4.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.3/) | title not recorded | unknown | – | 1 | unknown | (observed) |
-| [§2.3.4.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.4/) | title not recorded | unknown | 1 | 1 | unknown | (observed) |
-| [§2.3.4.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.5/) | title not recorded | unknown | 1 | – | unknown | (observed) |
-| [§2.3.4.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.6/) | title not recorded | unknown | – | – | unknown | (provisional) |
-| [§2.3.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) | title not recorded | unknown | 11 | – | unknown | (observed) |
-| [§2.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.4/) | title not recorded | unknown | 6 | – | unknown | (observed) |
-| [§2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.5/) | title not recorded | unknown | 10 | – | unknown | (observed) |
-| [§2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.6/) | [History and Bibliography](https://spin-arb.github.io/knuth-fascicles/works/v1/2.6/) | unknown | – | – | unknown | (provisional) |
+| [§1](https://spin-arb.github.io/knuth-fascicles/works/v1/1/) | [Basic Concepts](https://spin-arb.github.io/knuth-fascicles/works/v1/1/) | 1-231 | – | – | unknown | (observed) |
+| [§1.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/) | [Algorithms](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/) | 1-10 | 2 | – | unknown | (observed) |
+| [§1.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2/) | [Mathematical Preliminaries](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2/) | 10-124 | – | – | unknown | (observed) |
+| [§1.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) | [Mathematical Induction](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.1/) | 11-21 | 2 | – | unknown | (observed) |
+| [§1.2.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.2/) | [Numbers, Powers, and Logarithms](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.2/) | 21-27 | 2 | – | unknown | (observed) |
+| [§1.2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.3/) | [Sums and Products](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.3/) | 27-39 | – | – | unknown | (provisional) |
+| [§1.2.4](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.4/) | [Integer Functions and Elementary Number Theory](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.4/) | 39-45 | – | 5 | unknown | (observed) |
+| [§1.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.5/) | [Permutations and Factorials](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.5/) | 45-52 | – | – | unknown | (provisional) |
+| [§1.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.6/) | [Binomial Coefficients](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.6/) | 52-75 | – | – | unknown | (provisional) |
+| [§1.2.7](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) | [Harmonic Numbers](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.7/) | 75-79 | – | 1 | unknown | (observed) |
+| [§1.2.8](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) | [Fibonacci Numbers](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.8/) | 79-87 | – | 1 | unknown | (observed) |
+| [§1.2.9](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.9/) | [Generating Functions](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.9/) | 87-96 | – | – | unknown | (provisional) |
+| [§1.2.10](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.10/) | [Analysis of an Algorithm](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.10/) | 96-107 | 1 | 1 | unknown | (observed) |
+| [§1.2.11](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11/) | [Asymptotic Representations](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11/) | 107-124 | – | – | unknown | (observed) |
+| [§1.2.11.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.1/) | [The O-notation](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.1/) | 107-111 | – | – | unknown | (provisional) |
+| [§1.2.11.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.2/) | [Euler's summation formula](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.2/) | 111-116 | – | – | unknown | (provisional) |
+| [§1.2.11.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.3/) | [Some asymptotic calculations](https://spin-arb.github.io/knuth-fascicles/works/v1/1.2.11.3/) | 116-124 | – | 1 | unknown | (observed) |
+| [§1.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3/) | [MIX](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3/) | 124-186 | – | – | unknown | (observed) |
+| [§1.3.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.1/) | [Description of MIX](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.1/) | 124-144 | – | – | unknown | (provisional) |
+| [§1.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.2/) | [The MIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.2/) | 144-164 | 2 | – | unknown | (observed) |
+| [§1.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) | [Applications to Permutations](https://spin-arb.github.io/knuth-fascicles/works/v1/1.3.3/) | 164-186 | 4 | – | unknown | (observed) |
+| [§1.4](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4/) | [Some Fundamental Programming Techniques](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4/) | 186-231 | – | – | unknown | (observed) |
+| [§1.4.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.1/) | [Subroutines](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.1/) | 186-193 | – | – | unknown | (observed) |
+| [§1.4.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.2/) | [Coroutines](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.2/) | 193-200 | – | – | unknown | (observed) |
+| [§1.4.3](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3/) | [Interpretive Routines](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3/) | 200-215 | – | – | unknown | (observed) |
+| [§1.4.3.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3.1/) | [A MIX simulator](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3.1/) | 202-212 | – | – | unknown | (provisional) |
+| [§1.4.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3.2/) | [Trace routines](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.3.2/) | 212-215 | – | – | unknown | (observed) |
+| [§1.4.4](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.4/) | [Input and Output](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.4/) | 215-229 | 6 | – | unknown | (observed) |
+| [§1.4.5](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.5/) | [History and Bibliography](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.5/) | 229-231 | – | – | unknown | (provisional) |
+| [§2](https://spin-arb.github.io/knuth-fascicles/works/v1/2/) | [Information Structures](https://spin-arb.github.io/knuth-fascicles/works/v1/2/) | 232-465 | – | – | unknown | (observed) |
+| [§2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.1/) | [Introduction](https://spin-arb.github.io/knuth-fascicles/works/v1/2.1/) | 232-238 | 4 | – | unknown | (observed) |
+| [§2.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2/) | [Linear Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2/) | 238-308 | – | – | unknown | (observed) |
+| [§2.2.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.1/) | [Stacks, Queues, and Deques](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.1/) | 238-244 | – | – | unknown | (provisional) |
+| [§2.2.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.2/) | [Sequential Allocation](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.2/) | 244-254 | 3 | – | unknown | (observed) |
+| [§2.2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.3/) | [Linked Allocation](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.3/) | 254-273 | 4 | – | unknown | (observed) |
+| [§2.2.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.4/) | [Circular Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.4/) | 273-280 | 2 | – | unknown | (observed) |
+| [§2.2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) | [Doubly Linked Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.5/) | 280-298 | – | – | unknown | (observed) |
+| [§2.2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/) | [Arrays and Orthogonal Lists](https://spin-arb.github.io/knuth-fascicles/works/v1/2.2.6/) | 298-308 | 2 | – | unknown | (observed) |
+| [§2.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) | [Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3/) | 308-424 | – | – | unknown | (provisional) |
+| [§2.3.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/) | [Traversing Binary Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.1/) | 318-334 | 12 | 2 | unknown | (observed) |
+| [§2.3.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) | [Binary Tree Representation of Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.2/) | 334-348 | 1 | – | unknown | (observed) |
+| [§2.3.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.3/) | [Other Representations of Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.3/) | 348-362 | 7 | – | unknown | (observed) |
+| [§2.3.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4/) | [Basic Mathematical Properties of Trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4/) | 362-408 | – | – | unknown | (observed) |
+| [§2.3.4.1](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/) | [Free trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.1/) | 363-372 | – | 2 | unknown | (observed) |
+| [§2.3.4.2](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) | [Oriented trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.2/) | 372-382 | 2 | 3 | unknown | (observed) |
+| [§2.3.4.3](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.3/) | [The infinity lemma](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.3/) | 382-386 | – | 1 | unknown | (observed) |
+| [§2.3.4.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.4/) | [Enumeration of trees](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.4/) | 386-399 | 1 | 1 | unknown | (observed) |
+| [§2.3.4.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.5/) | [Path length](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.5/) | 399-406 | 1 | – | unknown | (observed) |
+| [§2.3.4.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.6/) | [History and bibliography](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.4.6/) | 406-408 | – | – | unknown | (provisional) |
+| [§2.3.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) | [Lists and Garbage Collection](https://spin-arb.github.io/knuth-fascicles/works/v1/2.3.5/) | 408-424 | 11 | – | unknown | (observed) |
+| [§2.4](https://spin-arb.github.io/knuth-fascicles/works/v1/2.4/) | [Multilinked Structures](https://spin-arb.github.io/knuth-fascicles/works/v1/2.4/) | 424-435 | 6 | – | unknown | (observed) |
+| [§2.5](https://spin-arb.github.io/knuth-fascicles/works/v1/2.5/) | [Dynamic Storage Allocation](https://spin-arb.github.io/knuth-fascicles/works/v1/2.5/) | 435-457 | 10 | – | unknown | (observed) |
+| [§2.6](https://spin-arb.github.io/knuth-fascicles/works/v1/2.6/) | [History and Bibliography](https://spin-arb.github.io/knuth-fascicles/works/v1/2.6/) | 457-465 | – | – | unknown | (provisional) |
 
 ## Errata
 
@@ -77,11 +90,12 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/
 | Source | Kind | Title |
 |---|---|---|
 | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) | index | [Index to Algorithms and Theorems in Volume 1](https://www-cs-faculty.stanford.edu/~knuth/1-appc.ps.gz) |
+| [v1-contents-scan](https://spin-arb.github.io/knuth-fascicles/sources/#src-v1-contents-scan) | contents | [Contents pages of Volume 1 (title page and contents), library catalogue enrichment scan (TU Ilmenau via GBV), ABBYY OCR text layer](https://www.gbv.de/dms/ilmenau/toc/772181063.PDF) |
 
 ## Declared coverage
 
-- **Inventoried**: unknown (28 sections have item lists from the Appendix C index sheet: 137 items with pages; section count, titles and spans not established)
-- **Errata resolved**: 100% of err1.textxt (186 of 186 rows; the 4 page-0.666 worked examples excluded): classified and summarised; units 33 observed, 146 provisional, 7 unknown (Volume 1 section page spans not freely available); incorporation from the file's note; second reader: 50-row seeded sample, 46 agree, 4 corrected (research/verify/err1-second-reader)
+- **Inventoried**: 58 contents entries located with printed spans from the free contents scan (research/errata/v1-v3-contents-units; unit records by fascicle-inventory--v1-v3-contents-spans): titles, parents and pages for every section, Answers, appendix and index; 28 sections also have item lists from the Appendix C index sheet (137 items with pages); exercise counts and defines/uses unknown
+- **Errata resolved**: 100% of err1.textxt (186 of 186 rows; the 4 page-0.666 worked examples excluded): classified and summarised; units 123 observed, 63 provisional, 0 unknown after the printed contents spans (research/errata/v1-v3-contents-units: 52 provisional rows are answers placed by numbering and topic, 9 on shared section-boundary pages, 2 on the Answers' epigraph page); incorporation from the file's note; second reader: 50-row seeded sample, 46 agree, 4 corrected (research/verify/err1-second-reader)
 - **State**: item lists only (index sheet)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/coverage/).
