@@ -104,6 +104,7 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [wikidata-oeis-pf3b-pf0a-v1f1](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/) | `research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/` | 4 observation | 12 |
 | [Investigation log](https://spin-arb.github.io/knuth-fascicles/research/inventory/v2-gcd-condensation/) | `research/inventory/v2-gcd-condensation/` | 2 observation, 1 operation, 1 obstruction | 2 |
 
 ## Classifications
@@ -111,5 +112,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68Q25`](https://zbmath.org/classification/?q=cc%3A68Q25) Analysis of algorithms and problem complexity | related | (provisional) | [`inventory/vocabularies/msc2020/codes.tsv:68Q25`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/vocabularies/msc2020/codes.tsv:68Q25) (Analysis of algorithms and problem complexity); classification judgement for the invariant and bit-cost analysis |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q622328`](https://www.wikidata.org/wiki/Q622328) | exact match | (provisional) | Wikidata item 'binary GCD algorithm' (algorithm that computes the greatest common divisor of two integers using only arithmetic shifts, comparisons, and subtraction), enwiki sitelink en:Binary_GCD_algorithm, fetched from Special:EntityData rev 2569292373 2026-12-08T13:16:53Z ([`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json)); match strength is a classification judgement: same concept |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Binary_GCD_algorithm`](https://en.wikipedia.org/wiki/Binary_GCD_algorithm) | exact match | (provisional) | enwiki sitelink of Wikidata Q622328 ([`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json)); same match as the item: same concept |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

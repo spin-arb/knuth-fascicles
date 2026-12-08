@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 183 investigations: their recorded findings (797), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 185 investigations: their recorded findings (802), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 183
-- **Recorded findings**: 797
-- **Tool files**: 510
-- **Cited by concept records**: 66
+- **Investigations**: 185
+- **Recorded findings**: 802
+- **Tool files**: 522
+- **Cited by concept records**: 67
 
 ## classification-crosswalk
 
@@ -47,6 +47,8 @@ The canonical records cite the investigations that established them. Each invest
 | [wikidata-oeis-7-1-boolean-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/) | 6 observation, 1 obstruction | 4 | 70 |
 | [wikidata-oeis-7-2-2-3-7-2-1-7](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/) | 4 observation | 6 | 42 |
 | [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | 5 observation, 1 obstruction | 7 | 64 |
+| [wikidata-oeis-pf3b-occurrences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-pf3b-occurrences/) | 1 observation | – | – |
+| [wikidata-oeis-pf3b-pf0a-v1f1](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/) | 4 observation | 12 | 91 |
 
 ## errata-resolution
 

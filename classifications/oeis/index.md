@@ -6,6 +6,15 @@ Source page: https://spin-arb.github.io/knuth-fascicles/classifications/oeis/
 
 On-Line Encyclopedia of Integer Sequences: an index of integer sequences, not of subjects.
 
+## A000009
+
+Authority entry: [https://oeis.org/A000009](https://oeis.org/A000009)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Euler's theorem on distinct and odd parts](https://spin-arb.github.io/knuth-fascicles/concepts/euler-distinct-odd-partition-theorem/) | theorem | related | (provisional) | OEIS A000009 'Expansion of Product_{m >= 1} (1 + x^m); number of partitions of n into distinct parts; number of partitions of n into odd parts.' (revision 609, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: the common count of the theorem's two classes (distinct parts, odd parts); both computed from the record's generating functions and equal to the entry |
+| [Partition into distinct parts](https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/) | mathematical-object | related | (provisional) | OEIS A000009 'Expansion of Product_{m >= 1} (1 + x^m); number of partitions of n into distinct parts; number of partitions of n into odd parts.' (revision 609, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts the record's partitions into distinct parts, q(n), whose generating function prod (1+z^k) the record states |
+
 ## A000041
 
 Authority entry: [https://oeis.org/A000041](https://oeis.org/A000041)
@@ -81,6 +90,14 @@ Authority entry: [https://oeis.org/A000170](https://oeis.org/A000170)
 |---|---|---|---|---|
 | [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | problem | exact match | (observed) | terms 0-16 agree with pf5b p.5; entry pinned in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (oeis) |
 
+## A000203
+
+Authority entry: [https://oeis.org/A000203](https://oeis.org/A000203)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Sum of divisors sigma(n)](https://spin-arb.github.io/knuth-fascicles/concepts/sum-of-divisors-function/) | sequence | exact match | (provisional) | OEIS A000203 'a(n) = sigma(n), the sum of the divisors of n. Also called sigma_1(n).' (revision 651, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=1..30 30 terms agree; match strength is a classification judgement: the concept is the arithmetic function sigma(n) itself |
+
 ## A000272
 
 Authority entry: [https://oeis.org/A000272](https://oeis.org/A000272)
@@ -114,6 +131,14 @@ Authority entry: [https://oeis.org/A000523](https://oeis.org/A000523)
 |---|---|---|---|---|
 | [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | mathematical-object | exact match | (observed) | OEIS A000523 name 'a(n) = floor(log_2(n)).' read 2026-12-08 (oeis.org JSON); basis read on pf1a ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz), sha256 9c86bfde…) p.10, p.11: the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf1a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader)); first reading: OEIS A000523 name read 2026-12-04: 'a(n) = floor(log_2(n)).'; match strength is a judgement |
 
+## A000571
+
+Authority entry: [https://oeis.org/A000571](https://oeis.org/A000571)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Landau's theorem on tournament score vectors](https://spin-arb.github.io/knuth-fascicles/concepts/landau-tournament-theorem/) | theorem | related | (provisional) | OEIS A000571 'Number of different score sequences that are possible in an n-team round-robin tournament.' (revision 162, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..10 11 terms agree; match strength is a classification judgement: counts the score vectors that the record's majorization criterion admits, computed by Landau's condition for m <= 10 |
+
 ## A000609
 
 Authority entry: [https://oeis.org/A000609](https://oeis.org/A000609)
@@ -129,6 +154,14 @@ Authority entry: [https://oeis.org/A000695](https://oeis.org/A000695)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/) | technique | related | (observed) | OEIS A000695 name 'Moser-de Bruijn sequence: sums of distinct powers of 4.' read 2026-12-08 (oeis.org JSON); basis read on pf1a ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz), sha256 9c86bfde…) p.16: x zip 0 spreads the bits of x into even positions, giving exactly the sums of distinct powers of 4; association only; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf1a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader)); first reading: OEIS A000695 name read 2026-12-04: 'Moser-de Bruijn sequence: sums of distinct powers of 4.'; match strength is a judgement |
+
+## A000700
+
+Authority entry: [https://oeis.org/A000700](https://oeis.org/A000700)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Self-conjugate partition](https://spin-arb.github.io/knuth-fascicles/concepts/self-conjugate-partition/) | mathematical-object | related | (provisional) | OEIS A000700 'Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partitions of n into distinct odd parts; number of self-conjugate partitions; number of symmetric Ferrers graphs with n nodes.' (revision 344, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts self-conjugate partitions by the generating function (1+z)(1+z^3)(1+z^5)... stated in the record (answer 15) |
 
 ## A001003
 
@@ -226,6 +259,14 @@ Authority entry: [https://oeis.org/A001813](https://oeis.org/A001813)
 |---|---|---|---|---|
 | [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/) | mathematical-object | exact match | (observed) | entry name 'Quadruple factorial numbers: a(n) = (2n)!/n!.' read at oeis.org (JSON, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: entry and name re-read in the pinned file (oeis.org entry JSON, fetched afresh, digest checked) and the match judged agree-with-note ([`research/crosswalk/pf4a-facets-confirm/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)) |
 
+## A002033
+
+Authority entry: [https://oeis.org/A002033](https://oeis.org/A002033)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Perfect partition](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-partition/) | mathematical-object | related | (provisional) | OEIS A002033 'Number of perfect partitions of n.' (revision 139, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts perfect partitions of n, computed as ordered factorizations of n+1 per the record's answer 67; the record's n = 5 example (3 perfect partitions) agrees |
+
 ## A002449
 
 Authority entry: [https://oeis.org/A002449](https://oeis.org/A002449)
@@ -265,6 +306,14 @@ Authority entry: [https://oeis.org/A004003](https://oeis.org/A004003)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (observed) | OEIS A004003 name read 2026-12-04: 'Number of domino tilings (or dimer coverings) of a 2n X 2n square.'; draft values among its terms: 12988816 (pf1b p.49) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (OEIS entry JSON fetched 2026-12-08, digest in [`research/crosswalk/printed-facets-second-reader/data/pins.sha256`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/pins.sha256)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
+
+## A004251
+
+Authority entry: [https://oeis.org/A004251](https://oeis.org/A004251)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Graphical degree sequence](https://spin-arb.github.io/knuth-fascicles/concepts/graphical-degree-sequence/) | problem | related | (provisional) | OEIS A004251 'Number of graphical partitions (degree-vectors for simple graphs with n vertices, or possible ordered row-sum vectors for a symmetric 0-1 matrix with diagonal values 0).' (revision 129, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..9 10 terms agree; match strength is a classification judgement: counts graphical nonincreasing sequences of length n (Erdos-Gallai); its terms for n = 1..9, less the 9 all-zero sequences, sum to the record's 6,058 graphical out of 33,089 |
 
 ## A005188
 
@@ -373,6 +422,14 @@ Authority entry: [https://oeis.org/A010815](https://oeis.org/A010815)
 |---|---|---|---|---|
 | [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/) | theorem | exact match | (observed) | oeis.org A010815 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); coefficients of prod (1-q^m), named from Euler's pentagonal theorem |
 
+## A010816
+
+Authority entry: [https://oeis.org/A010816](https://oeis.org/A010816)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Jacobi's identity for prod (1 - z^k)^3](https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-cube-identity/) | theorem | related | (provisional) | OEIS A010816 'Expansion of Product_{k>=1} (1 - x^k)^3.' (revision 116, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: the coefficient sequence of prod (1-z^k)^3, the left side of the record's identity |
+
 ## A011971
 
 Authority entry: [https://oeis.org/A011971](https://oeis.org/A011971)
@@ -405,6 +462,14 @@ Authority entry: [https://oeis.org/A016098](https://oeis.org/A016098)
 |---|---|---|---|---|
 | [Genji-ko diagrams (set partitions of five)](https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/) | historical-note | related | (observed) | OEIS A016098 name read 2026-12-08: 'Number of crossing set partitions of {1,2,...,n}.' ([`research/inventory/pf4b-history-concepts/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history-concepts/data/oeis-20261208.json)); its comments cite the genji-ko chapter heads for Bell(5) = 52 and their crossing cases; pf4b p.23 counts the 42 noncrossing ones, the complement (52 - 42 = 10 crossing) |
 
+## A018819
+
+Authority entry: [https://oeis.org/A018819](https://oeis.org/A018819)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Binary partition](https://spin-arb.github.io/knuth-fascicles/concepts/binary-partition/) | mathematical-object | related | (provisional) | OEIS A018819 'Binary partition function: number of partitions of n into powers of 2.' (revision 224, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts partitions of n into powers of 2, the record's definition |
+
 ## A023052
 
 Authority entry: [https://oeis.org/A023052](https://oeis.org/A023052)
@@ -429,6 +494,14 @@ Authority entry: [https://oeis.org/A030101](https://oeis.org/A030101)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Bit reversal x^R](https://spin-arb.github.io/knuth-fascicles/concepts/bit-reversal/) | technique | related | (observed) | OEIS A030101 name 'a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.' read 2026-12-08 (oeis.org JSON); basis read on pf1a ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz), sha256 9c86bfde…) p.12, p.13: reversing the bits of a word, x^R, by divide-and-conquer swaps and by delta-swaps (p.13 'an astonishing way to reverse 64 bits'); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf1a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader)); first reading: OEIS A030101 name read 2026-12-04: 'a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.'; match strength is a judgement |
+
+## A033179
+
+Authority entry: [https://oeis.org/A033179](https://oeis.org/A033179)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Equal sum and product equation](https://spin-arb.github.io/knuth-fascicles/concepts/sum-product-equation/) | problem | related | (provisional) | OEIS A033179 'Numbers k such that exactly one multiset of k positive integers has equal sum and product.' (revision 56, fetched 2026-12-08T13:05:56Z, [`research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json)); terms compared by tools/compare_oeis.py against the values stated in the record, n=1..8 8 terms agree; match strength is a classification judgement: the record's answer-69 list 2, 3, 4, 6, 24, 114, 174, 444 of n < 10^9 with only the trivial solution |
 
 ## A051775
 

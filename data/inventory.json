@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "efc896af4be2436fe4520927f258740e8d19857e",
+ "generated_from": "c90ab1abeb883475fd4ebbf0ed3a3c8fa32d8658",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -142604,6 +142604,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q56318457",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'computus' (calculation of the date of Easter), enwiki sitelink en:Date_of_Easter, fetched from Special:EntityData rev 2572640902 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: computus, the calculation of the date of Easter, of which Algorithm E is one realisation"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Date_of_Easter",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q56318457 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: computus, the calculation of the date of Easter, of which Algorithm E is one realisation"
     }
    ],
    "merged_into": "",
@@ -142693,6 +142707,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Primes'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1333681",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Trial division' (primality test), enwiki sitelink en:Trial_division, fetched from Special:EntityData rev 2306483585 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's table of primes is built by trial division"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Trial_division",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1333681 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's table of primes is built by trial division"
     }
    ],
    "merged_into": "",
@@ -144817,6 +144845,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 94A55 'Shift register sequences and sequences over finite alphabets in information and communication theory'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q746165",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'shift register' (cascade of flip-flops sharing the same clock, in which the output of each flip-flop is connected to the input of the next flip-flop in the chain, resulting in a circuit that shifts by one position the bit array stored in it), enwiki sitelink en:Shift_register, fetched from Special:EntityData rev 2548861619 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates sequences by a shift register"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Shift_register",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q746165 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates sequences by a shift register"
     }
    ],
    "merged_into": "",
@@ -144845,6 +144887,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q161519",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'permutation' (change of ordering in a (mathematical) set), enwiki sitelink en:Permutation, fetched from Special:EntityData rev 2573815137 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates all permutations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Permutation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q161519 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates all permutations"
     }
    ],
    "merged_into": "",
@@ -144874,6 +144930,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q161519",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'permutation' (change of ordering in a (mathematical) set), enwiki sitelink en:Permutation, fetched from Special:EntityData rev 2573815137 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates all permutations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Permutation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q161519 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates all permutations"
     }
    ],
    "merged_into": "",
@@ -144963,6 +145033,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q161519",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'permutation' (change of ordering in a (mathematical) set), enwiki sitelink en:Permutation, fetched from Special:EntityData rev 2573815137 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates all permutations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Permutation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q161519 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates all permutations"
     }
    ],
    "merged_into": "",
@@ -145001,6 +145085,13 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q161519",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'permutation' (change of ordering in a (mathematical) set), enwiki sitelink en:Permutation, fetched from Special:EntityData rev 2573815137 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates permutations in lexicographic order; the record's Wikipedia facet is on a section of the same article"
     }
    ],
    "merged_into": "",
@@ -145243,6 +145334,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202805",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'combination' (way of selecting things out of a group where order does not matter), enwiki sitelink en:Combination, fetched from Special:EntityData rev 2565253508 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates combinations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Combination",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202805 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates combinations"
     }
    ],
    "merged_into": "",
@@ -145350,6 +145455,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202805",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'combination' (way of selecting things out of a group where order does not matter), enwiki sitelink en:Combination, fetched from Special:EntityData rev 2565253508 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates combinations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Combination",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202805 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates combinations"
     }
    ],
    "merged_into": "",
@@ -145392,6 +145511,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202805",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'combination' (way of selecting things out of a group where order does not matter), enwiki sitelink en:Combination, fetched from Special:EntityData rev 2565253508 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates combinations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Combination",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202805 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates combinations"
     }
    ],
    "merged_into": "",
@@ -145432,6 +145565,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for combinations; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202805",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'combination' (way of selecting things out of a group where order does not matter), enwiki sitelink en:Combination, fetched from Special:EntityData rev 2565253508 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates combinations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Combination",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202805 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates combinations"
     }
    ],
    "merged_into": "",
@@ -145660,6 +145807,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): a generation algorithm for multiset partitions; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864377",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'multiset' (set (in mathematics) with repetitions allowed), enwiki sitelink en:Multiset, fetched from Special:EntityData rev 2556376707 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm generates the partitions of a multiset"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Multiset",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864377 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm generates the partitions of a multiset"
     }
    ],
    "merged_into": "",
@@ -152609,6 +152770,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.22, p.23: works on the SGB computer representation of a graph (ARCS, TIP, NEXT, utility fields COLOR and LINK); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q174733",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bipartite graph' (graph whose vertices can be divided into two disjoint and independent sets), enwiki sitelink en:Bipartite_graph, fetched from Special:EntityData rev 2549957289 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the algorithm tests whether a graph is bipartite"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bipartite_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q174733 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the algorithm tests whether a graph is bipartite"
     }
    ],
    "merged_into": "",
@@ -152691,6 +152866,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: a graph-generating algorithm (steps H1-H4) whose running time is about proportional to the number of edges generated; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q18207665",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Havel–Hakimi algorithm' (algorithm in graph theory), enwiki sitelink en:Havel–Hakimi_algorithm, fetched from Special:EntityData rev 2387189702 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record names Havel's method and the Havel-Hakimi construction; Knuth's version adds the tableau bookkeeping"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Havel–Hakimi_algorithm",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q18207665 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record names Havel's method and the Havel-Hakimi construction; Knuth's version adds the tableau bookkeeping"
     }
    ],
    "merged_into": "",
@@ -153747,6 +153936,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names basic hypergeometric functions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.19 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.54 (sha256 27406c17…, fetched afresh, digest checked): Heine's four-parameter identity, exercise 19, is a sum whose term ratio is rational in z^k; the authority's label names basic hypergeometric functions; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1062958",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'basic hypergeometric series' (q-analog of hypergeometric series), enwiki sitelink en:Basic_hypergeometric_series, fetched from Special:EntityData rev 2541643444 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Basic_hypergeometric_series",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1062958 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -155111,6 +155314,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "inventory/vocabularies/msc2020/codes.tsv:68Q25 (Analysis of algorithms and problem complexity); classification judgement for the invariant and bit-cost analysis"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q622328",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary GCD algorithm' (algorithm that computes the greatest common divisor of two integers using only arithmetic shifts, comparisons, and subtraction), enwiki sitelink en:Binary_GCD_algorithm, fetched from Special:EntityData rev 2569292373 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_GCD_algorithm",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q622328 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "content": [
@@ -155394,6 +155611,27 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): a partition with parts restricted to powers of 2; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an integer partition"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an integer partition"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A018819",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A018819 'Binary partition function: number of partitions of n into powers of 2.' (revision 224, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts partitions of n into powers of 2, the record's definition"
     }
    ],
    "merged_into": "",
@@ -155445,6 +155683,34 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: tree structures; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Data structures' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): preorder of the binary tree of exercise 10 lists partitions lexicographically; tree traversal is a data-structure technique, so 68P05 is the primary (broader) class; match corrected from relatedMatch to broadMatch, so a further reader is needed (match strength is a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1210082",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'tree traversal' (class of algorithms), enwiki sitelink en:Tree_traversal, fetched from Special:EntityData rev 2334850842 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: preorder is one tree traversal"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Tree_traversal",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1210082 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: preorder is one tree traversal"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q380172",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary tree' (tree data structure in which each node has at most two children), enwiki sitelink en:Binary_tree, fetched from Special:EntityData rev 2575794906 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: traversal of a binary tree"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_tree",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q380172 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: traversal of a binary tree"
     }
    ],
    "merged_into": "",
@@ -155586,6 +155852,62 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: characterised by Theorem B as having no cycle of odd length; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q174733",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bipartite graph' (graph whose vertices can be divided into two disjoint and independent sets), enwiki sitelink en:Bipartite_graph, fetched from Special:EntityData rev 2549957289 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bipartite_graph",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q174733 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q913598",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'complete bipartite graph' (every vertex of first set attached to every vertex of second set), enwiki sitelink en:Complete_bipartite_graph, fetched from Special:EntityData rev 2446565293 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a special case named in the record's scope"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Complete_bipartite_graph",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q913598 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a special case named in the record's scope"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1718082",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'multipartite graph' (graph whose vertices are or can be partitioned into multiple different independent sets), enwiki sitelink en:Multipartite_graph, fetched from Special:EntityData rev 2445771564 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record extends to k-partite graphs, of which the item is the general notion"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Multipartite_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1718082 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record extends to k-partite graphs, of which the item is the general notion"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2589168",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'star graph' (node-link graph in which one central node is the only neighbor of all the other nodes), enwiki sitelink en:Star_(graph_theory), fetched from Special:EntityData rev 2457044462 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a special case named in the record's scope"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Star_(graph_theory)",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2589168 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a special case named in the record's scope"
     }
    ],
    "merged_into": "",
@@ -156216,6 +156538,34 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial inequalities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): the partial-sum bounds are inequalities on counts of combinatorial objects, so 05A20 is the primary (broader) class; match corrected from relatedMatch to broadMatch, so a further reader is needed (match strength is a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q114043610",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Bonferroni inequalities' (generalization of the union bound), enwiki sitelink en:Bonferroni_inequalities, fetched from Special:EntityData rev 2398122304 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bonferroni_inequalities",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q114043610 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q849335",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'inclusion–exclusion principle' (counting technique in combinatorics), enwiki sitelink en:Inclusion–exclusion_principle, fetched from Special:EntityData rev 2555323134 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's bracketing property of inclusion-exclusion"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Inclusion–exclusion_principle",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q849335 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's bracketing property of inclusion-exclusion"
     }
    ],
    "merged_into": "",
@@ -157552,6 +157902,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a card game; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Recreational mathematics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked): exercise 70 is a card game played with piles of cards; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4996296",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Bulgarian solitaire' (card game), enwiki sitelink en:Bulgarian_solitaire, fetched from Special:EntityData rev 2571942456 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bulgarian_solitaire",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4996296 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -160870,6 +161234,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: states that Algorithm H succeeds on every graphical degree sequence, proved by majorization of reduced sequences; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q18207665",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Havel–Hakimi algorithm' (algorithm in graph theory), enwiki sitelink en:Havel–Hakimi_algorithm, fetched from Special:EntityData rev 2387189702 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the corollary justifies Algorithm 7H, Havel's method"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Havel–Hakimi_algorithm",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q18207665 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the corollary justifies Algorithm 7H, Havel's method"
     }
    ],
    "merged_into": "",
@@ -160944,6 +161322,34 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1339231",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'coroutine' (computer software component), enwiki sitelink en:Coroutine, fetched from Special:EntityData rev 2577082536 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Coroutine",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1339231 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2165493",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'software pipeline' (chain of processing software elements), enwiki sitelink en:Pipeline_(software), fetched from Special:EntityData rev 2545537668 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record treats pipes and filters as coroutine applications"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Pipeline_(software)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2165493 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record treats pipes and filters as coroutine applications"
     }
    ],
    "merged_into": "",
@@ -163176,6 +163582,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Higher logarithm functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: higher logarithm functions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Higher logarithm functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): exercise 25's hint defines Li2(x) = sum x^k/k^2, a higher logarithm; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1290753",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Spence's function' (special function), enwiki sitelink en:Dilogarithm, fetched from Special:EntityData rev 2421384049 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Dilogarithm",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1290753 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -163281,6 +163701,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Graphs and linear algebra (matrices, eigenvalues, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.19, p.20: represented by adjacency matrices whose powers count walks of each length; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1137726",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'directed graph' (graph with oriented edges), enwiki sitelink en:Directed_graph, fetched from Special:EntityData rev 2574067398 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Directed_graph",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1137726 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q727035",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'adjacency matrix' (square matrix used to represent a graph or network), enwiki sitelink en:Adjacency_matrix, fetched from Special:EntityData rev 2543250214 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's alias list names the adjacency matrix"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Adjacency_matrix",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q727035 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's alias list names the adjacency matrix"
     }
    ],
    "merged_into": "",
@@ -163406,6 +163854,27 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary theory of partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked): Euler's elementary generating-function proof that distinct and odd parts are equinumerous; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an integer partition"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an integer partition"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A000009",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A000009 'Expansion of Product_{m >= 1} (1 + x^m); number of partitions of n into distinct parts; number of partitions of n into odd parts.' (revision 609, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts the record's partitions into distinct parts, q(n), whose generating function prod (1+z^k) the record states"
     }
    ],
    "merged_into": "",
@@ -163895,6 +164364,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a pointer data structure (pf5c p.1, pf7a p.58); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Data structures' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.1 (sha256 1d0cb9e9…, fetched afresh, digest checked), sources/registry.tsv:fasc7a.ps.gz p.58 (sha256 24ab2d89…, fetched afresh, digest checked): Knuth introduces the doubly linked list (LLINK, RLINK) as a data structure and lists it among three candidate data structures for domains; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5300179",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'doubly linked list' (linked list in which each node references both its successor and its predecessor), enwiki sitelink en:Doubly_linked_list, fetched from Special:EntityData rev 2474833409 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Doubly_linked_list",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5300179 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -164048,6 +164531,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): answer 14's value t is the size of a Durfee rectangle in Sylvester's correspondence; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5316364",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Durfee square' (in number theory, the largest square contained within an integer partition’s Ferrers diagram), enwiki sitelink en:Durfee_square, fetched from Special:EntityData rev 2573645542 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record defines the rectangle as an analogue of the Durfee square"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Durfee_square",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5316364 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record defines the rectangle as an analogue of the Durfee square"
     }
    ],
    "merged_into": "",
@@ -164112,6 +164609,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.3 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.4 (sha256 27406c17…, fetched afresh, digest checked): the Durfee square is the largest square in a partition's Ferrers diagram; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5316364",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Durfee square' (in number theory, the largest square contained within an integer partition’s Ferrers diagram), enwiki sitelink en:Durfee_square, fetched from Special:EntityData rev 2573645542 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Durfee_square",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5316364 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -164337,6 +164848,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statistic on partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.55 (sha256 27406c17…, fetched afresh, digest checked): a combinatorial statistic on partitions; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7293214",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Rank of a partition' (at least two definitions in number theory), enwiki sitelink en:Rank_of_a_partition, fetched from Special:EntityData rev 2573936981 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the item's article covers Dyson's rank among other definitions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Rank_of_a_partition",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7293214 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the item's article covers Dyson's rank among other definitions"
     }
    ],
    "merged_into": "",
@@ -164609,6 +165134,27 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: it has bijective proofs (exercises 13-14); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial identities, bijective combinatorics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): exercises 13-14 (Franklin, Sylvester) and their answers give bijections refining it; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a theorem about integer partitions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a theorem about integer partitions"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A000009",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A000009 'Expansion of Product_{m >= 1} (1 + x^m); number of partitions of n into distinct parts; number of partitions of n into odd parts.' (revision 609, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: the common count of the theorem's two classes (distinct parts, odd parts); both computed from the record's generating functions and equal to the entry"
     }
    ],
    "merged_into": "",
@@ -164659,6 +165205,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotics; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): it is used for more accurate asymptotic information about ln P(e^-t); match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q282023",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Euler–Maclaurin formula' (theorem), enwiki sitelink en:Euler–Maclaurin_formula, fetched from Special:EntityData rev 2517410754 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Euler–Maclaurin_formula",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q282023 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -165324,6 +165884,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Finite abelian groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: finite abelian groups; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Finite abelian groups' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): exercise 65: every commutative group of m elements is a discrete torus T(m1,...,mn); match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q181296",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'abelian group' (group whose group operation is commutative), enwiki sitelink en:Abelian_group, fetched from Special:EntityData rev 2567635608 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a finite abelian group is an abelian group"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Abelian_group",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q181296 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a finite abelian group is an abelian group"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1057968",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'finite group' (mathematical group based upon a finite number of elements), enwiki sitelink en:Finite_group, fetched from Special:EntityData rev 2559609149 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a finite abelian group is a finite group"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Finite_group",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1057968 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a finite abelian group is a finite group"
     }
    ],
    "merged_into": "",
@@ -165460,6 +166048,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a limit law for random partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial probability' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): it is the limit law for the number of parts of a random partition; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1096862",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gumbel distribution' (probability distribution), enwiki sitelink en:Gumbel_distribution, fetched from Special:EntityData rev 2541697085 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gumbel_distribution",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1096862 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -166464,6 +167066,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): the row and column sums are partitions of n; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17015268",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gale–Ryser theorem' (Theorem in graph theory), enwiki sitelink en:Gale–Ryser_theorem, fetched from Special:EntityData rev 2437189959 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gale–Ryser_theorem",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q17015268 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -166736,6 +167352,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: binomial coefficients and q-identities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Binomial coefficients; factorials; \\(q\\)-identities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.73 (sha256 27406c17…, fetched afresh, digest checked): the authority's label names binomial coefficients and q-identities; answer 40 relates them to the z-nomial theorem; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5527834",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gaussian binomial coefficient' (family of polynomials), enwiki sitelink en:Gaussian_binomial_coefficient, fetched from Special:EntityData rev 2541722380 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gaussian_binomial_coefficient",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5527834 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -166928,6 +167558,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names generating functions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Exact enumeration problems, generating functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.5 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): Euler counted partitions by their generating functions; the authority's label names generating functions; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q860609",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'generating function' (formal power series with coefficients that encode information about a sequence), enwiki sitelink en:Generating_function, fetched from Special:EntityData rev 2559212546 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Generating_function",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q860609 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -167202,6 +167846,132 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Graph operations (line graphs, products, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.26, p.27, p.28: complement, line graph, union, direct sum, join and five graph products, each with its adjacency-matrix counterpart; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1028355",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'graph operation' (operation producing new graphs from old ones), enwiki sitelink en:Graph_operations, fetched from Special:EntityData rev 2348273912 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record is Section 7's catalogue of graph operations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Graph_operations",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1028355 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record is Section 7's catalogue of graph operations"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q902252",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'complement graph' (graph with same nodes but exactly those edges which are missing in the original graph), enwiki sitelink en:Complement_graph, fetched from Special:EntityData rev 2546594425 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Complement_graph",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q902252 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1378376",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'line graph' (concept in graph theory), enwiki sitelink en:Line_graph, fetched from Special:EntityData rev 2537241851 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Line_graph",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1378376 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3406706",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Cartesian product of graphs' (operation in graph theory), enwiki sitelink en:Cartesian_product_of_graphs, fetched from Special:EntityData rev 2426472092 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Cartesian_product_of_graphs",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3406706 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q15994781",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'tensor product of graphs' (mathematical operation in graph theory), enwiki sitelink en:Tensor_product_of_graphs, fetched from Special:EntityData rev 2440918227 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the operations the record defines (the direct or tensor product)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Tensor_product_of_graphs",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q15994781 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the operations the record defines (the direct or tensor product)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7624582",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'strong product of graphs' (binary operation in graph theory), enwiki sitelink en:Strong_product_of_graphs, fetched from Special:EntityData rev 2423990030 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Strong_product_of_graphs",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7624582 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6537715",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'lexicographic product of graphs' (graph in graph theory), enwiki sitelink en:Lexicographic_product_of_graphs, fetched from Special:EntityData rev 2423990024 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Lexicographic_product_of_graphs",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6537715 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q136480145",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'graph join' (operation that combines two graphs), enwiki sitelink en:Join_(graph_theory), fetched from Special:EntityData rev 2510753622 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Join_(graph_theory)",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q136480145 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the operations the record defines"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q958394",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'hypercube graph' (graphs formed by a hypercube's edges and vertices), enwiki sitelink en:Hypercube_graph, fetched from Special:EntityData rev 2453756862 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the k-cube is built in the record by products"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hypercube_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q958394 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the k-cube is built in the record by products"
     }
    ],
    "merged_into": "",
@@ -167368,6 +168138,48 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Coloring of graphs and hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17, p.35: k-colourable (k-partite) graphs defined on p.17; chromatic number defined on p.35 for hypergraphs and graphs; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q504843",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'graph coloring' (assignment of colors to elements of a graph subject to certain constraints), enwiki sitelink en:Graph_coloring, fetched from Special:EntityData rev 2547633277 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Graph_coloring",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q504843 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q184410",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'four color theorem' (statement in mathematics), enwiki sitelink en:Four_color_theorem, fetched from Special:EntityData rev 2545842140 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: named in the record"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Four_color_theorem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q184410 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: named in the record"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1050972",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'edge coloring' (an assignment of colors to the edges of a graph so that no two edges that share an endpoint have the same color as each other), enwiki sitelink en:Edge_coloring, fetched from Special:EntityData rev 2355281459 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record names edge colorability"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Edge_coloring",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1050972 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record names edge colorability"
     }
    ],
    "merged_into": "",
@@ -167561,6 +168373,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.13, p.20: the graph vocabulary fixed for a book of combinatorial algorithms, with computer representations discussed from p.20; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q141488",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'graph' (mathematical structure made of vertices connected in pairs by edges), enwiki sitelink en:Graph_(discrete_mathematics), fetched from Special:EntityData rev 2577803182 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record fixes simple undirected graphs; the item covers graphs generally"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Graph_(discrete_mathematics)",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q141488 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record fixes simple undirected graphs; the item covers graphs generally"
     }
    ],
    "merged_into": "",
@@ -167639,6 +168465,55 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.29: a sequence is graphical when some graph on 1..n has those vertex degrees; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q13368642",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'degree sequence' (nonincreasing sequence of vertex degrees), enwiki sitelink en:Degree_sequence, fetched from Special:EntityData rev 2575098423 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's graphical sequences are exactly the degree sequences of simple graphs"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Degree_sequence",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q13368642 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's graphical sequences are exactly the degree sequences of simple graphs"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5385323",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Erdős–Gallai theorem' (result in graph theory solving the graph realization problem), enwiki sitelink en:Erdős–Gallai_theorem, fetched from Special:EntityData rev 2439622218 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record checks Algorithm H against the Erdos-Gallai inequalities"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Erdős–Gallai_theorem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5385323 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record checks Algorithm H against the Erdos-Gallai inequalities"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q18207665",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Havel–Hakimi algorithm' (algorithm in graph theory), enwiki sitelink en:Havel–Hakimi_algorithm, fetched from Special:EntityData rev 2387189702 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's construction is Havel's method"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Havel–Hakimi_algorithm",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q18207665 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's construction is Havel's method"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A004251",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A004251 'Number of graphical partitions (degree-vectors for simple graphs with n vertices, or possible ordered row-sum vectors for a symmetric 0-1 matrix with diagonal values 0).' (revision 129, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..9 10 terms agree; match strength is a classification judgement: counts graphical nonincreasing sequences of length n (Erdos-Gallai); its terms for n = 1..9, less the 9 all-zero sequences, sum to the record's 6,058 graphical out of 33,089"
     }
    ],
    "merged_into": "",
@@ -168220,6 +169095,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Analytic theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: analytic theory of partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Analytic theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.8 (sha256 27406c17…, fetched afresh, digest checked): formula (32) is a convergent series for p(n), extending Hardy and Ramanujan's asymptotics; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q15846551",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'partition function' (number of partitions of an integer, often used in number theory), enwiki sitelink en:Partition_function_(number_theory), fetched from Special:EntityData rev 2446794219 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a formula for the partition function p(n)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Partition_function_(number_theory)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q15846551 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a formula for the partition function p(n)"
     }
    ],
    "merged_into": "",
@@ -168618,6 +169507,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a part of a partition's diagram; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked): in answer 14 the dots of the odd-parts partition are centred and divided into disjoint hooks of the diagram; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q20202373",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Ferrers diagram' (mathematical representation), enwiki sitelink en:Ferrers_diagram, fetched from Special:EntityData rev 2421232178 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: hooks are sets of cells of a Ferrers diagram"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Ferrers_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q20202373 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: hooks are sets of cells of a Ferrers diagram"
     }
    ],
    "merged_into": "",
@@ -168857,6 +169760,48 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Hypergraphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.32, p.33: hypergraphs defined as vertex sets with arbitrary subsets as edges, with incidence matrices, bipartite incidence graphs and duals; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q840247",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'hypergraph' (generalized undirected graph in which generalized edges connect one, two, or more nodes), enwiki sitelink en:Hypergraph, fetched from Special:EntityData rev 2577870483 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hypergraph",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q840247 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q739925",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'family of sets' (collection of some of the subsets of a set; collection of any sets whatsoever), enwiki sitelink en:Family_of_sets, fetched from Special:EntityData rev 2577728869 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's alias; a hypergraph is a family of sets with a vertex set"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Family_of_sets",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q739925 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's alias; a hypergraph is a family of sets with a vertex set"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q939272",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'incidence matrix' (matrix that shows the relationship between two classes of objects), enwiki sitelink en:Incidence_matrix, fetched from Special:EntityData rev 2463622868 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record names the incidence matrix"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Incidence_matrix",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q939272 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record names the incidence matrix"
     }
    ],
    "merged_into": "",
@@ -169369,6 +170314,62 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.34, p.35: covering and independent sets in graphs and hypergraphs, independence number and clique number; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1060343",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'independent set' (set of vertices in a graph, no two of which are adjacent), enwiki sitelink en:Independent_set_(graph_theory), fetched from Special:EntityData rev 2413256233 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record covers independent (stable) sets with vertex covers and cliques"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Independent_set_(graph_theory)",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1060343 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record covers independent (stable) sets with vertex covers and cliques"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q11515519",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'vertex cover' (a set of vertices that includes at least one endpoint of every edge in a graph), enwiki sitelink en:Vertex_cover, fetched from Special:EntityData rev 2551355123 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the three notions the record covers"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Vertex_cover",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q11515519 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the three notions the record covers"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q761631",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'clique' (subset of the vertices of a node-link graph that are all adjacent to each other), enwiki sitelink en:Clique_(graph_theory), fetched from Special:EntityData rev 2575559681 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: one of the three notions the record covers (cliques)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Clique_(graph_theory)",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q761631 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: one of the three notions the record covers (cliques)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1096734",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'clique cover problem' (problem of finding a minimal clique cover of a given graph), enwiki sitelink en:Clique_cover, fetched from Special:EntityData rev 2267194832 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record names clique covers; the item is the problem of finding one"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Clique_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1096734 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record names clique covers; the item is the problem of finding one"
     }
    ],
    "merged_into": "",
@@ -169537,6 +170538,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: compositions are classified with partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3a.ps.gz p.2 (sha256 d590ed46…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.0 (sha256 27406c17…, fetched afresh, digest checked): compositions are ordered sums (pf3a p.2) and Table 1 lists them beside partitions, but the pinned file's 05A17 text and description name only partitions of integers; classing compositions there is a convention the authority file does not state; not raised: the placement's basis is not on the pages read (match strength is a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3302331",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'composition' (mathematical concept), enwiki sitelink en:Composition_(combinatorics), fetched from Special:EntityData rev 2489321935 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Composition_(combinatorics)",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3302331 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -169689,6 +170704,48 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Theory of compilers and interpreters'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q183065",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'interpreter' (program that executes source code without a separate compilation step), enwiki sitelink en:Interpreter_(computing), fetched from Special:EntityData rev 2574790190 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's alias; Knuth's interpretive routines include simulators and trace routines"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Interpreter_(computing)",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q183065 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's alias; Knuth's interpretive routines include simulators and trace routines"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202871",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'emulator' (software that enables one computer system (called the host) to behave like another computer system (called the guest)), enwiki sitelink en:Emulator, fetched from Special:EntityData rev 2553457099 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: named in the record's aliases"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Emulator",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202871 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: named in the record's aliases"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q192726",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'virtual machine' (software that emulates an entire computer, often used to provide a different operating system or hardware architecture than the host system), enwiki sitelink en:Virtual_machine, fetched from Special:EntityData rev 2576150910 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: named in the record's aliases"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Virtual_machine",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q192726 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: named in the record's aliases"
     }
    ],
    "merged_into": "",
@@ -169795,6 +170852,27 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Dedekind eta function, Dedekind sums' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the product is the cube of the Dedekind eta function up to a power of z; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Dedekind eta function, Dedekind sums' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.8 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): p.8 records Dedekind's eta(tau) as z^(1/24)/P(z), i.e. z^(1/24) times prod (1 - z^k); exercise 23's product is the cube of that product; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q507393",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Jacobi triple product' (mathematical identity found by Jacobi in 1829), enwiki sitelink en:Jacobi_triple_product, fetched from Special:EntityData rev 2306475166 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: derived from the triple product identity"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Jacobi_triple_product",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q507393 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: derived from the triple product identity"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A010816",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A010816 'Expansion of Product_{k>=1} (1 - x^k)^3.' (revision 116, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: the coefficient sequence of prod (1-z^k)^3, the left side of the record's identity"
     }
    ],
    "merged_into": "",
@@ -169831,6 +170909,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Power residues, reciprocity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: power residues and reciprocity; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Power residues, reciprocity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.56 (sha256 27406c17…, fetched afresh, digest checked): Lehmer's formulas for A_k(n) use the Jacobi symbol of exercise 4.5.4-23; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q241015",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Jacobi symbol' (generalization of the Legendre symbol), enwiki sitelink en:Jacobi_symbol, fetched from Special:EntityData rev 2542395280 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Jacobi_symbol",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q241015 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -169895,6 +170987,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label '\\(q\\)-calculus and related topics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked): identity (19) is a product-sum identity in powers of u and v, a q-series identity; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q507393",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Jacobi triple product' (mathematical identity found by Jacobi in 1829), enwiki sitelink en:Jacobi_triple_product, fetched from Special:EntityData rev 2306475166 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Jacobi_triple_product",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q507393 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -170036,6 +171142,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.19 (sha256 27406c17…, fetched afresh, digest checked): exercise 17 defines a joint partition of n as a pair of an ordinary and a distinct-parts partition; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a pair of integer partitions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a pair of integer partitions"
     }
    ],
    "merged_into": "",
@@ -170782,6 +171902,41 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.23 (sha256 27406c17…, fetched afresh, digest checked): the score vectors are partitions of C(m,2) between two partitions in majorization; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1320634",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'tournament' (directed graph in which each pair of vertices are the endpoints of one edge), enwiki sitelink en:Tournament_(graph_theory), fetched from Special:EntityData rev 2504980373 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: score vectors of tournaments"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Tournament_(graph_theory)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1320634 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: score vectors of tournaments"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1994695",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'majorization' (preorder on vectors of real numbers), enwiki sitelink en:Majorization, fetched from Special:EntityData rev 2451538485 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: stated with majorization"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Majorization",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1994695 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: stated with majorization"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A000571",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A000571 'Number of different score sequences that are possible in an n-team round-robin tournament.' (revision 162, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..10 11 terms agree; match strength is a classification judgement: counts the score vectors that the record's majorization criterion admits, computed by Landau's condition for m <= 10"
     }
    ],
    "merged_into": "",
@@ -172049,6 +173204,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30: a lemma that graphical degree sequences stay graphical under majorization; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1994695",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'majorization' (preorder on vectors of real numbers), enwiki sitelink en:Majorization, fetched from Special:EntityData rev 2451538485 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the lemma is stated with majorization"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Majorization",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1994695 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the lemma is stated with majorization"
     }
    ],
    "merged_into": "",
@@ -172172,6 +173341,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial probability; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial probability' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.12 (sha256 27406c17…, fetched afresh, digest checked): the shape is the typical behaviour of a uniformly random partition; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q20202373",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Ferrers diagram' (mathematical representation), enwiki sitelink en:Ferrers_diagram, fetched from Special:EntityData rev 2421232178 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the limit shape is that of the Ferrers diagram"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Ferrers_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q20202373 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the limit shape is that of the Ferrers diagram"
     }
    ],
    "merged_into": "",
@@ -172872,6 +174055,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a permutation statistic; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Permutations, words, matrices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.63 (sha256 27406c17…, fetched afresh, digest checked): answer 66 uses the index (Section 5.1.1) of a permutation, the sum of descent positions; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6738350",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'major index' (mathematical measure of a permutation, in combinatorics), enwiki sitelink en:Major_index, fetched from Special:EntityData rev 2478659626 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Major_index",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6738350 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -174424,6 +175621,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotic expansions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): used for asymptotic estimates of ln P(e^-t); match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q606934",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Mellin transform' (mathematical operation), enwiki sitelink en:Mellin_transform, fetched from Special:EntityData rev 2574540493 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Mellin_transform",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q606934 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -175112,6 +176323,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: radix representation; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Radix representation; digital problems' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.64 (sha256 27406c17…, fetched afresh, digest checked): answer 67's perfect partitions correspond to mixed radix notation; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6884002",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'mixed radix numerical system' (positional numeral system in which positions have different numerical bases), enwiki sitelink en:Mixed_radix, fetched from Special:EntityData rev 1842308225 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Mixed_radix",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6884002 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -175317,6 +176542,48 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Theory of operating systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q220764",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'interrupt' (signal to the processor emitted by hardware or software indicating an event that needs immediate attention), enwiki sitelink en:Interrupt, fetched from Special:EntityData rev 2497043814 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: trips and traps are MMIX's interrupts"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Interrupt",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q220764 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: trips and traps are MMIX's interrupts"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3447554",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'trap' (program interrupt caused by an exceptional condition), enwiki sitelink en:Trap_(computing), fetched from Special:EntityData rev 1968816255 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: traps are one of the two kinds the record covers"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Trap_(computing)",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3447554 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: traps are one of the two kinds the record covers"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1322057",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a feature of MMIX"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:MMIX",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a feature of MMIX"
     }
    ],
    "merged_into": "",
@@ -175420,6 +176687,34 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Data structures'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1322057",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a feature of MMIX"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:MMIX",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a feature of MMIX"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q759899",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'call stack' (stack data structure that stores information about the active subroutines of a computer program), enwiki sitelink en:Call_stack, fetched from Special:EntityData rev 2570285771 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the register stack holds subroutine frames as a call stack does"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Call_stack",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q759899 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the register stack holds subroutine frames as a call stack does"
     }
    ],
    "merged_into": "",
@@ -175516,6 +176811,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Mathematical problems of computer architecture'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1322057",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a simulator of MMIX"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:MMIX",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a simulator of MMIX"
     }
    ],
    "merged_into": "",
@@ -175585,6 +176894,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Performance evaluation, queueing, and scheduling in the context of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1322057",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: MMIX's running-time model"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:MMIX",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: MMIX's running-time model"
     }
    ],
    "merged_into": "",
@@ -175675,6 +176998,34 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1322057",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: MMIX's assembly language"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:MMIX",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: MMIX's assembly language"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q165436",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'assembly language' (any low-level programming language in which there is a very strong correspondence between the instructions in the language and the architecture's machine code instructions), enwiki sitelink en:Assembly_language, fetched from Special:EntityData rev 2567652699 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an assembly language"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Assembly_language",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q165436 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an assembly language"
     }
    ],
    "merged_into": "",
@@ -176501,6 +177852,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial inequalities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.61 (sha256 27406c17…, fetched afresh, digest checked): answer 58 proves it through majorization of partitions; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q930173",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Muirhead's inequality' (theorem), enwiki sitelink en:Muirhead's_inequality, fetched from Special:EntityData rev 2523564672 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Muirhead's_inequality",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q930173 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -176696,6 +178061,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code, label and description 'Numerical algorithms for computer arithmetic, etc. [See also 68M07]' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); recommended by the 2026-12-08 second reading (research/crosswalk/printed-facets-second-reader/data/judgements.tsv) and adopted by settled 2026-12-08, research/crosswalk/contested-placements after reading err2.textxt 2.271-2.272 (26.05.14): the class is the subject of algorithms for computer arithmetic and contains the record's subject, estimating and correcting one quotient digit of a multiple-precision division; floating-point-rounding already sits there; two readers; match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q527381",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'arbitrary-precision arithmetic' (calculations where numbers' precision is only limited by computer memory), enwiki sitelink en:Arbitrary-precision_arithmetic, fetched from Special:EntityData rev 2557854728 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a step of multiple-precision arithmetic"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Arbitrary-precision_arithmetic",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q527381 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a step of multiple-precision arithmetic"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3526714",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'division algorithm' (algorithm for quotient and remainder of integer division), enwiki sitelink en:Division_algorithm, fetched from Special:EntityData rev 2513916164 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a division algorithm"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Division_algorithm",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3526714 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a division algorithm"
     }
    ],
    "merged_into": "",
@@ -176887,6 +178280,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Partitions of sets' covers it, broadMatch confirmed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864377",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'multiset' (set (in mathematics) with repetitions allowed), enwiki sitelink en:Multiset, fetched from Special:EntityData rev 2556376707 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: partitions of a multiset"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Multiset",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864377 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: partitions of a multiset"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: integer partitions are an extreme case named in the record"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "narrowMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: integer partitions are an extreme case named in the record"
     }
    ],
    "merged_into": "",
@@ -176945,6 +178366,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: permutations and words (pf2b p.1); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Permutations, words, matrices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc2b.ps.gz p.1 (sha256 78f5235f…, fetched afresh, digest checked): Algorithm L visits all permutations of a multiset, e.g. of {1,2,2,3}; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q161519",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'permutation' (change of ordering in a (mathematical) set), enwiki sitelink en:Permutation, fetched from Special:EntityData rev 2573815137 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a permutation of a multiset"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Permutation",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q161519 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a permutation of a multiset"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864377",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'multiset' (set (in mathematics) with repetitions allowed), enwiki sitelink en:Multiset, fetched from Special:EntityData rev 2556376707 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: permutations of a multiset"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Multiset",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864377 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: permutations of a multiset"
     }
    ],
    "merged_into": "",
@@ -177399,6 +178848,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): orderings of combinations; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202805",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'combination' (way of selecting things out of a group where order does not matter), enwiki sitelink en:Combination, fetched from Special:EntityData rev 2565253508 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: schemes for listing combinations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Combination",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202805 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: schemes for listing combinations"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q332772",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from Special:EntityData rev 2559539307 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the schemes are Gray-code conditions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gray_code",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the schemes are Gray-code conditions"
     }
    ],
    "merged_into": "",
@@ -178555,6 +180032,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.17 (sha256 27406c17…, fetched afresh, digest checked): exercise 3 defines a partition of n into m parts with |ai - aj| <= 1; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an integer partition"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an integer partition"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1994695",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'majorization' (preorder on vectors of real numbers), enwiki sitelink en:Majorization, fetched from Special:EntityData rev 2451538485 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record places it in the majorization order"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Majorization",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1994695 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record places it in the majorization order"
     }
    ],
    "merged_into": "",
@@ -178641,6 +180146,34 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "inventory/vocabularies/msc2020/codes.tsv; label verified in the pinned authority extract; mapping is a judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17154715",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Optimal binary search tree' (computer science concept), enwiki sitelink en:Optimal_binary_search_tree, fetched from Special:EntityData rev 2571966869 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Optimal_binary_search_tree",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q17154715 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q623818",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary search tree' (data structure in tree form with 0, 1, or 2 children per node, sorted for fast lookup), enwiki sitelink en:Binary_search_tree, fetched from Special:EntityData rev 2571897522 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an optimum binary search tree is a binary search tree"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_search_tree",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q623818 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an optimum binary search tree is a binary search tree"
     }
    ],
    "merged_into": "",
@@ -179258,6 +180791,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.3: introduced through Ozanam's card puzzle and Euler's 36-officers puzzle; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q615342",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Graeco-Latin square' (pair of orthogonal Latin squares of the same order such that no two cells contain the same ordered pair), enwiki sitelink en:Mutually_orthogonal_Latin_squares, fetched from Special:EntityData rev 2524096746 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Mutually_orthogonal_Latin_squares",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q615342 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q679367",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Latin square' (square array with symbols that each occur once per row and column), enwiki sitelink en:Latin_square, fetched from Special:EntityData rev 2524004522 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: named in the record"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Latin_square",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q679367 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: named in the record"
     }
    ],
    "merged_into": "",
@@ -179660,6 +181221,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked): the correspondences act on Ferrers diagrams of partitions; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q592286",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bijective proof' (proof technique in combinatorics that finds a bijection between the things to be counted and some easily countable things), enwiki sitelink en:Bijective_proof, fetched from Special:EntityData rev 2367051232 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a bijective proof applied to partition identities"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bijective_proof",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q592286 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a bijective proof applied to partition identities"
     }
    ],
    "merged_into": "",
@@ -179774,6 +181349,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q332772",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from Special:EntityData rev 2559539307 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: Gray codes for partitions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gray_code",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: Gray codes for partitions"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the objects listed"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the objects listed"
     }
    ],
    "merged_into": "",
@@ -180431,6 +182034,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.64 (sha256 27406c17…, fetched afresh, digest checked): answer 67 constructs them from ordered factorizations of n+1; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q112977092",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'perfect partition' (a partition of n, whose elements uniquely generate 1,2,...n), enwiki sitelink none, fetched from Special:EntityData rev 2307006690 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A002033",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A002033 'Number of perfect partitions of n.' (revision 139, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts perfect partitions of n, computed as ordered factorizations of n+1 per the record's answer 67; the record's n = 5 example (3 perfect partitions) agrees"
     }
    ],
    "merged_into": "",
@@ -180897,6 +182514,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statement about Fourier transforms; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.7 (sha256 27406c17…, fetched afresh, digest checked): formula (25) equates a sum of f(n+theta) with a sum of Fourier integrals of f; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q387743",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Poisson summation formula' (an equation that relates the Fourier series coefficients of the periodic summation of a function to values of the function's continuous Fourier transform), enwiki sitelink en:Poisson_summation_formula, fetched from Special:EntityData rev 2541582396 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Poisson_summation_formula",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q387743 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -182310,6 +183941,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions into a fixed number of parts; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.56 (sha256 27406c17…, fetched afresh, digest checked): exercise 31 and answer concern partitions into a fixed number of parts; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4218420",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Quasi-polynomial' (generalization of polynomials), enwiki sitelink en:Quasi-polynomial, fetched from Special:EntityData rev 2573643851 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Quasi-polynomial",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4218420 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -182504,6 +184149,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Partitions; congruences and congruential restrictions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.55 (sha256 27406c17…, fetched afresh, digest checked): exercise 24: p(n) is a multiple of 5 when n mod 5 = 4; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7288989",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Ramanujan's congruences' (some remarkable congruences for the partition function), enwiki sitelink en:Ramanujan's_congruences, fetched from Special:EntityData rev 2532770989 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Ramanujan's_congruences",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7288989 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -184198,6 +185857,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): answer 11's generating functions are products of the allowed factors; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an integer partition"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an integer partition"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3406279",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'change-making problem' (the computational problem of choosing as few coins as possible that add up to a given amount of money), enwiki sitelink en:Change-making_problem, fetched from Special:EntityData rev 2551041700 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's change-making count"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Change-making_problem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3406279 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's change-making count"
     }
    ],
    "merged_into": "",
@@ -184541,6 +186228,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a representation of integer partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.4 (sha256 27406c17…, fetched afresh, digest checked): the rim representation is introduced as one more way to represent partitions; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q20202373",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Ferrers diagram' (mathematical representation), enwiki sitelink en:Ferrers_diagram, fetched from Special:EntityData rev 2421232178 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the rim of the Ferrers diagram"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Ferrers_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q20202373 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the rim of the Ferrers diagram"
     }
    ],
    "merged_into": "",
@@ -185748,6 +187449,27 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked): exercise 15 defines self-conjugate partitions (alpha = alpha^T); match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: an integer partition"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: an integer partition"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A000700",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A000700 'Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partitions of n into distinct odd parts; number of self-conjugate partitions; number of symmetric Ferrers graphs with n nodes.' (revision 344, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=0..30 31 terms agree; match strength is a classification judgement: counts self-conjugate partitions by the generating function (1+z)(1+z^3)(1+z^5)... stated in the record (answer 15)"
     }
    ],
    "merged_into": "",
@@ -186215,6 +187937,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.11, p.12: descends from Lewis Carroll's Doublets word game, whose shortest transformations are shortest paths in this graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q965866",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Word ladder' (word game), enwiki sitelink en:Word_ladder, fetched from Special:EntityData rev 2558332822 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: Lewis Carroll's Doublets, the word-ladder game, is the graph's origin"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Word_ladder",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q965866 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: Lewis Carroll's Doublets, the word-ladder game, is the graph's origin"
     }
    ],
    "merged_into": "",
@@ -187369,6 +189105,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Gamma, beta and polygamma functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: of the gamma function; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Gamma, beta and polygamma functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.31 (sha256 27406c17…, fetched afresh, digest checked): (21) approximates 1/(n-1)! and agrees with Stirling's approximation; the factorial is the gamma function at integers; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q470877",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Stirling's approximation' (approximation for factorials), enwiki sitelink en:Stirling's_approximation, fetched from Special:EntityData rev 2574035714 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Stirling's_approximation",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q470877 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -188205,6 +189955,34 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'General topics in the theory of software'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q190686",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'subroutine' (sequence of instructions that can be called from other points in a computer program), enwiki sitelink en:Function_(computer_programming), fetched from Special:EntityData rev 2575566388 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Function_(computer_programming)",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q190686 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q759895",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'calling convention' (low-level scheme specifying how functions receive parameters and return values in a programming language implementation), enwiki sitelink en:Calling_convention, fetched from Special:EntityData rev 2525906069 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the record's calling sequences are what the item calls calling conventions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Calling_convention",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q759895 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the record's calling sequences are what the item calls calling conventions"
     }
    ],
    "merged_into": "",
@@ -188522,6 +190300,27 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Arithmetic functions; related numbers; inversion formulas' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an arithmetic function; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Arithmetic functions; related numbers; inversion formulas' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.19 (sha256 27406c17…, fetched afresh, digest checked): exercise 22 defines sigma(n), the sum of the positive divisors of n; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q915474",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'divisor function' (arithmetic function related to the divisors of an integer), enwiki sitelink en:Divisor_function, fetched from Special:EntityData rev 2548026771 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: sigma(n) is the divisor function sigma_1"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Divisor_function",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q915474 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: sigma(n) is the divisor function sigma_1"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A000203",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A000203 'a(n) = sigma(n), the sum of the divisors of n. Also called sigma_1(n).' (revision 651, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against tools/terms.py's computation from the record's own definition, n=1..30 30 terms agree; match strength is a classification judgement: the concept is the arithmetic function sigma(n) itself"
     }
    ],
    "merged_into": "",
@@ -188565,6 +190364,13 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Diophantine equations in many variables' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a Diophantine equation in many variables; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Diophantine equations in many variables' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked): exercise 69 asks for positive-integer solutions of x1 + ... + xn = x1 x2 ... xn, an equation in n variables; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A033179",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A033179 'Numbers k such that exactly one multiset of k positive integers has equal sum and product.' (revision 56, fetched 2026-12-08T13:05:56Z, research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-20261208.json); terms compared by tools/compare_oeis.py against the values stated in the record, n=1..8 8 terms agree; match strength is a classification judgement: the record's answer-69 list 2, 3, 4, 6, 24, 114, 174, 444 of n < 10^9 with only the trivial solution"
     }
    ],
    "merged_into": "",
@@ -191720,6 +193526,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): an exact count of listings; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202805",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'combination' (way of selecting things out of a group where order does not matter), enwiki sitelink en:Combination, fetched from Special:EntityData rev 2565253508 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a theorem about listings of combinations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Combination",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202805 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a theorem about listings of combinations"
     }
    ],
    "merged_into": "",
@@ -191760,6 +193580,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): existence of interchange orders for combinations; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q202805",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'combination' (way of selecting things out of a group where order does not matter), enwiki sitelink en:Combination, fetched from Special:EntityData rev 2565253508 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a theorem about listings of combinations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Combination",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q202805 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a theorem about listings of combinations"
     }
    ],
    "merged_into": "",
@@ -191969,6 +193803,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); first placement (research/inventory/v4f3-concepts-printed/data/ccs-placements.tsv): asymptotic enumeration of partitions by number of parts; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree-with-note (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1096862",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gumbel distribution' (probability distribution), enwiki sitelink en:Gumbel_distribution, fetched from Special:EntityData rev 2541697085 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the limit law is a Gumbel-type double-exponential distribution"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gumbel_distribution",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1096862 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the limit law is a Gumbel-type double-exponential distribution"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: a theorem about integer partitions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: a theorem about integer partitions"
     }
    ],
    "merged_into": "",
@@ -192042,6 +193904,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorial aspects of partitions of integers' covers it, broadMatch confirmed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q332772",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gray code' (ordering of binary strings such that subsequent strings differ only in one bit), enwiki sitelink en:Gray_code, fetched from Special:EntityData rev 2559539307 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: Savage's Gray paths for partitions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gray_code",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q332772 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: Savage's Gray paths for partitions"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1082910",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: Gray paths through integer partitions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_partition",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: Gray paths through integer partitions"
     }
    ],
    "merged_into": "",
@@ -194364,6 +196254,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Paths and cycles' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.17: the characterisation is in terms of odd-length cycles; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q174733",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bipartite graph' (graph whose vertices can be divided into two disjoint and independent sets), enwiki sitelink en:Bipartite_graph, fetched from Special:EntityData rev 2549957289 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the theorem characterises bipartite graphs"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bipartite_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q174733 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the theorem characterises bipartite graphs"
     }
    ],
    "merged_into": "",
@@ -195340,6 +197244,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the closed forms are factorial and binomial expressions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Factorials, binomial coefficients, combinatorial functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.0 (sha256 27406c17…, fetched afresh, digest checked): Table 1 (read on the rendered page image) names the objects counted (n-tuples, combinations, compositions, partitions) but gives no factorial or binomial closed forms, the basis of the placement; not raised: the placement's basis is not on the pages read (match strength is a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7857666",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Twelvefold way' (systematic classification of 12 related enumerative problems concerning two finite sets), enwiki sitelink en:Twelvefold_way, fetched from Special:EntityData rev 2549514336 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: same concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Twelvefold_way",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7857666 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: same concept"
     }
    ],
    "merged_into": "",
@@ -197166,6 +199084,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names q-identities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Binomial coefficients; factorials; \\(q\\)-identities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): the identity is the z-analogue of the binomial theorem; the authority's label names q-identities; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5527834",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Gaussian binomial coefficient' (family of polynomials), enwiki sitelink en:Gaussian_binomial_coefficient, fetched from Special:EntityData rev 2541722380 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: the theorem expands with Gaussian binomial coefficients (enwiki's 'Q-binomial theorem' redirects to the item's article)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Gaussian_binomial_coefficient",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5527834 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: the theorem expands with Gaussian binomial coefficients (enwiki's 'Q-binomial theorem' redirects to the item's article)"
     }
    ],
    "merged_into": "",
@@ -312486,6 +314418,69 @@
     "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/write_facets.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/"
+  },
+  {
+   "path": "research/crosswalk/wikidata-oeis-pf3b-occurrences/",
+   "programme": "classification-crosswalk",
+   "title": "wikidata-oeis-pf3b-occurrences: investigation log (append-only)",
+   "log": "research/crosswalk/wikidata-oeis-pf3b-occurrences/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Of the 45 concept records with no defined_in that occur only in pf0a, pf2-pf3, v1f1 or v2 units (mostly pf3b's partition material) and had no Wikidata facet, 40 now have one (46 facets: 23 exactMatch, 1 closeMatch, 10 broadMatch, 12 relatedMatch); p-partition, ramanujan-1psi1-summation, random-generation, ranking-and-unranking and sum-product-equation have no fitting item",
+     "evidence": "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/placements.tsv (rows for the concepts in research/crosswalk/wikidata-oeis-pf3b-occurrences/data/family.txt); research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/LOG.md",
+     "assumptions": "the pass, tools and pins are shared with wikidata-oeis-pf3b-pf0a-v1f1; match strengths provisional"
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-pf3b-occurrences/"
+  },
+  {
+   "path": "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/",
+   "programme": "classification-crosswalk",
+   "title": "wikidata-oeis-pf3b-pf0a-v1f1: investigation log (append-only)",
+   "log": "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Of the 63 concept records defined in pf0a, pf0c, pf2a, pf2b, pf3a, pf3b, v1f1, v2 or v3 units with no Wikidata facet, 50 now have one (88 facets: 10 exactMatch, 5 closeMatch, 8 broadMatch, 14 narrowMatch, 51 relatedMatch); 13 have no fitting item",
+     "evidence": "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/placements.tsv; data/items-20261208.json",
+     "assumptions": "match strengths are classification judgements (provisional); enwiki title and exact-label search only"
+    },
+    {
+     "kind": "observation",
+     "statement": "Ten OEIS facets are written whose terms agree with sequences computed from the records' own definitions or stated lists (A000009 twice, A000700, A018819, A002033, A010816, A000203, A004251, A000571, A033179)",
+     "evidence": "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/oeis-compare.txt; data/terms.tsv; data/oeis-20261208.json",
+     "assumptions": "terms compared up to n = 30 (n = 9 for A004251, 10 for A000571)"
+    },
+    {
+     "kind": "observation",
+     "statement": "The graphical-degree-sequence record's check counts (33,089 sequences, 6,058 graphical, n <= 9) equal C(2n-1,n) and A004251 summed over n = 1..9 less the 9 all-zero sequences",
+     "evidence": "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/terms.py; data/terms.tsv",
+     "assumptions": "the record excludes the all-zero sequence for each n"
+    },
+    {
+     "kind": "observation",
+     "statement": "Wikidata's item for Heine's identity (Q5699656) is the Fourier expansion of a reciprocal square root, not Heine's q-series transformation, and enwiki's 'Q-binomial theorem' redirects to the Gaussian binomial coefficient article",
+     "evidence": "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/resolved.json",
+     "assumptions": "as of 2026-12-08"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/accuracy_check.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/check_cues.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/compare_oeis.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/items.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/labels.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/lookup.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/lookup_pages.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/oeis.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/resolve.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/terms.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/write_facets.py",
+    "research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/tools/write_oeis.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/"
   },
   {
    "path": "research/errata/all1-pre-resolution/",
