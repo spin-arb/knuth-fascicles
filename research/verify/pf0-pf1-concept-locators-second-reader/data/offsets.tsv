@@ -1,0 +1,50 @@
+draft	target	offset	errata_row	key	old_text	found_on_draft	result
+pf0a	v4f0	+0	err4f0.textxt:270	v4f0.24 -> draft p.24	the smallest circle that passes through   and   does not enc		uninformative
+pf0b	v4f0	+46	err4f0.textxt:354	v4f0.49 -> draft p.3	Notation(s	2,3	agree
+pf0b	v4f0	+46	err4f0.textxt:358	v4f0.49 -> draft p.3	Left projection	3	agree
+pf0b	v4f0	+46	err4f0.textxt:358	v4f0.49 -> draft p.3	Right projection	3	agree
+pf0b	v4f0	+46	err4f0.textxt:363	v4f0.52 -> draft p.6	multilinear representation	6	agree
+pf0b	v4f0	+46	err4f0.textxt:368	v4f0.55 -> draft p.9	a best disjunctive normal form		uninformative
+pf0b	v4f0	+46	err4f0.textxt:372	v4f0.55 -> draft p.9	NP-complete	9	agree
+pf0b	v4f0	+46	err4f0.textxt:376	v4f0.56 -> draft p.10	truth tables	10	agree
+pf0b	v4f0	+46	err4f0.textxt:380	v4f0.60 -> draft p.14	in a paper	14	agree
+pf0b	v4f0	+46	err4f0.textxt:401	v4f0.63 -> draft p.17	if that was our preference	17	agree
+pf0b	v4f0	+46	err4f0.textxt:405	v4f0.75 -> draft p.29	McCullough	29	agree
+pf0b	v4f0	+46	err4f0.textxt:409	v4f0.90 -> draft p.44	A    subgraph	44	agree
+pf0b	v4f0	+46	err4f0.textxt:414	v4f0.90 -> draft p.44	Find a subgraph	44	agree
+pf0b	v4f0	+46	err4f0.textxt:423	v4f0.92 -> draft p.46	for all	45,46,47	agree
+pf0b	v4f0	+103	err4f0.textxt:615	v4f0.150 -> draft p.47	Can it be drawn with fewer than		uninformative
+pf0b	v4f0	+103	err4f0.textxt:636	v4f0.168 -> draft p.65	a subgraph	65	agree
+pf0c	v4a	+96	err4a.textxt:304	v4a.113 -> draft p.17	steps does emerge; and David Stevenson		uninformative
+pf0c	v4a	+96	err4a.textxt:337	v4a.115 -> draft p.19	telephone dial	19	agree
+pf0c	v4f0	+96	err4f0.textxt:511	v4f0.127 -> draft p.31	of part (b		uninformative
+pf0c	v4f0	+96	err4f0.textxt:520	v4f0.128 -> draft p.32	of part (a		uninformative
+pf0c	v4f0	+96	err4f0.textxt:520	v4f0.128 -> draft p.32	transducer	32	agree
+pf0c	v4f0	+96	err4f0.textxt:527	v4f0.130 -> draft p.34	s best	34	agree
+pf0c	v4f0	+96	err4f0.textxt:538	v4f0.135 -> draft p.39	This sequence		uninformative
+pf0c	v4f0	+143	err4f0.textxt:727	v4f0.182 -> draft p.39	to an appropriate bit vector of weight	39	agree
+pf0c	v4f0	+143	err4f0.textxt:769	v4f0.185 -> draft p.42	optimum depth and   has depth		uninformative
+pf0c	v4f0	+143	err4f0.textxt:769	v4f0.185 -> draft p.42	To prove validity	42	agree
+pf0c	v4f0	+143	err4f0.textxt:776	v4f0.186 -> draft p.43	use the otherwise-forbidden	43	agree
+pf0c	v4f0	+143	err4f0.textxt:783	v4f0.186 -> draft p.43	minimum occurs	43	agree
+pf0c	v4f0	+143	err4f0.textxt:811	v4f0.189 -> draft p.46	and the maximum depth is	46	agree
+pf0c	v4f0	+143	err4f0.textxt:811	v4f0.189 -> draft p.46	clearly superior to the conditional-sum method (which	46	agree
+pf0c	v4f0	+143	err4f0.textxt:946	v4f0.193 -> draft p.50	pt depth		uninformative
+pf0c	v4f0	+143	err4f0.textxt:986	v4f0.194 -> draft p.51	cost is   times a polynomial in		uninformative
+pf0c	v4f0	+143	err4f0.textxt:1000	v4f0.199 -> draft p.56	fewer then	56	agree
+pf1a	v4a	+132	err4a.textxt:345	v4a.127 -> draft p.-5	functions   can be computed in   steps		uninformative
+pf1a	v4a	+132	err4a.textxt:362	v4a.142 -> draft p.10	substrings	10	agree
+pf1a	v4a	+132	err4a.textxt:366	v4a.186 -> draft p.54	right parenthesis	54	agree
+pf1a	v4a	+132	err4a.textxt:366	v4a.186 -> draft p.54	the number	54,55	agree
+pf1a	v4a	+132	err4a.textxt:366	v4a.186 -> draft p.54	assuming that	54	agree
+pf1a	v4f1	+0	err4f1.textxt:242	v4f1.17 -> draft p.17	the necessary masks	17	agree
+pf1a	v4f1	+0	err4f1.textxt:272	v4f1.22 -> draft p.22	to storage allocation	22	agree
+pf1a	v4f1	+0	err4f1.textxt:286	v4f1.33 -> draft p.33	an    ancestor	33	agree
+pf1b	v4f1	+70	err4f1.textxt:456	v4f1.108 -> draft p.38	transmogrified	38	agree
+pf1b	v4f1	+70	err4f1.textxt:461	v4f1.108 -> draft p.38	appear at the right	38	agree
+pf1b	v4f1	+70	err4f1.textxt:465	v4f1.110 -> draft p.40	new size	40	agree
+pf1b	v4f1	+70	err4f1.textxt:469	v4f1.110 -> draft p.40	but every such spawns at most two beads of half the size in		uninformative
+pf1b	v4f1	+70	err4f1.textxt:475	v4f1.112 -> draft p.42	the variable that is currently called   is the original vari		uninformative
+pf1b	v4f1	+70	err4f1.textxt:481	v4f1.113 -> draft p.43	been entirely	43	agree
+pf1b	v4f1	+70	err4f1.textxt:512	v4f1.124 -> draft p.54	function is    sweet	54	agree
+pf1b	v4f1	+70	err4f1.textxt:520	v4f1.126 -> draft p.56	weights satisfying	56	agree
