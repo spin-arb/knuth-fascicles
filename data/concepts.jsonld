@@ -15571,6 +15571,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:33D15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -15578,8 +15581,8 @@
      "kf:code": "33D15",
      "kf:label": "Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names basic hypergeometric functions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names basic hypergeometric functions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.19 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.54 (sha256 27406c17…, fetched afresh, digest checked): Heine's four-parameter identity, exercise 19, is a sum whose term ratio is rational in z^k; the authority's label names basic hypergeometric functions; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -17759,6 +17762,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11P81"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -17766,8 +17775,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): exercise 64: partitions of n into powers of 2; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -17775,8 +17784,8 @@
      "kf:code": "11P81",
      "kf:label": "Elementary theory of partitions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): a partition with parts restricted to powers of 2; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -17834,18 +17843,18 @@
      "kf:scheme": "msc2020",
      "kf:code": "05C05",
      "kf:label": "Trees",
-     "kf:match": "skos:broadMatch",
+     "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: trees"
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: trees; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Trees' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): the concept is a visiting order (Section 2.3.1), not trees as graphs; the trees of exercise 10 are walked in preorder, so 05C05 is secondary and 68P05 primary; match corrected from broadMatch to relatedMatch, so a further reader is needed (match strength is a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68P05",
      "kf:label": "Data structures",
-     "kf:match": "skos:relatedMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: tree structures"
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: tree structures; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Data structures' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): preorder of the binary tree of exercise 10 lists partitions lexicographically; tree traversal is a data-structure technique, so 68P05 is the primary (broader) class; match corrected from relatedMatch to broadMatch, so a further reader is needed (match strength is a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -18873,18 +18882,18 @@
      "kf:scheme": "msc2020",
      "kf:code": "60E15",
      "kf:label": "Inequalities; stochastic orderings",
-     "kf:match": "skos:broadMatch",
+     "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: probabilistic inequalities"
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: probabilistic inequalities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Inequalities; stochastic orderings' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): answer 37 states the bracketing of inclusion-exclusion partial sums as bounds on counts; probability does not appear, so 60E15 is secondary; match corrected from broadMatch to relatedMatch, so a further reader is needed (match strength is a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05A20",
      "kf:label": "Combinatorial inequalities",
-     "kf:match": "skos:relatedMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities"
+     "kf:evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial inequalities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): the partial-sum bounds are inequalities on counts of combinatorial objects, so 05A20 is the primary (broader) class; match corrected from relatedMatch to broadMatch, so a further reader is needed (match strength is a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -20099,6 +20108,9 @@
    "kf:occursInRecord": [
     "pf5c:7.2.2.1"
    ],
+   "skos:broadMatch": [
+    "msc2020:90C57"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -20106,8 +20118,8 @@
      "kf:code": "90C57",
      "kf:label": "Polyhedral combinatorics, branch-and-bound, branch-and-cut",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names branch-and-bound; basis pf5c pp.53-54"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names branch-and-bound; basis pf5c pp.53-54; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.53 (sha256 1d0cb9e9…, fetched afresh, digest checked), sources/registry.tsv:fasc5c.ps.gz p.54 (sha256 1d0cb9e9…, fetched afresh, digest checked): Algorithm C$ keeps a cutoff T and rejects partial solutions early by lower bounds on the cost of completions; the authority's label names branch-and-bound; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -20433,6 +20445,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:00A08"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -20440,8 +20458,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: acts on integer partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: acts on integer partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.64 (sha256 27406c17…, fetched afresh, digest checked): each move takes one partition of n to another; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -20449,8 +20467,8 @@
      "kf:code": "00A08",
      "kf:label": "Recreational mathematics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a card game"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a card game; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Recreational mathematics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked): exercise 70 is a card game played with piles of cards; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -27471,6 +27489,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:33B30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -27478,8 +27499,8 @@
      "kf:code": "33B30",
      "kf:label": "Higher logarithm functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Higher logarithm functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: higher logarithm functions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Higher logarithm functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: higher logarithm functions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Higher logarithm functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): exercise 25's hint defines Li2(x) = sum x^k/k^2, a higher logarithm; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -27758,6 +27779,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11P81"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -27765,8 +27792,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.19 (sha256 27406c17…, fetched afresh, digest checked): exercise 12 and exercise 21 (q(n)) treat partitions of n into distinct parts; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -27774,8 +27801,8 @@
      "kf:code": "11P81",
      "kf:label": "Elementary theory of partitions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary theory of partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary theory of partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked): Euler's elementary generating-function proof that distinct and odd parts are equinumerous; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -28221,6 +28248,9 @@
     "pf5c:7.2.2.1",
     "pf7a:7.2.2.3"
    ],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28228,8 +28258,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a pointer data structure (pf5c p.1, pf7a p.58)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a pointer data structure (pf5c p.1, pf7a p.58); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Data structures' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.1 (sha256 1d0cb9e9…, fetched afresh, digest checked), sources/registry.tsv:fasc7a.ps.gz p.58 (sha256 24ab2d89…, fetched afresh, digest checked): Knuth introduces the doubly linked list (LLINK, RLINK) as a data structure and lists it among three candidate data structures for domains; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -28461,6 +28491,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28468,8 +28501,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): answer 14's value t is the size of a Durfee rectangle in Sylvester's correspondence; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -28515,6 +28548,9 @@
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28522,8 +28558,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.3 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.4 (sha256 27406c17…, fetched afresh, digest checked): the Durfee square is the largest square in a partition's Ferrers diagram; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -28799,6 +28835,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11P83"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28806,8 +28848,8 @@
      "kf:code": "11P83",
      "kf:label": "Partitions; congruences and congruential restrictions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Partitions; congruences and congruential restrictions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.55 (sha256 27406c17…, fetched afresh, digest checked): answer 24: Dyson's statistic (largest part minus number of parts) splits the partitions of 5n+4 and 7n+5 into equal classes; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -28815,8 +28857,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statistic on partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statistic on partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.55 (sha256 27406c17…, fetched afresh, digest checked): a combinatorial statistic on partitions; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -29150,6 +29192,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11P84"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A19"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -29157,8 +29205,8 @@
      "kf:code": "11P84",
      "kf:label": "Partition identities; identities of Rogers-Ramanujan type",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Partition identities; identities of Rogers-Ramanujan type' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked): exercise 12: partitions into distinct parts and into odd parts are equinumerous, a partition identity; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -29166,8 +29214,8 @@
      "kf:code": "05A19",
      "kf:label": "Combinatorial identities, bijective combinatorics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: it has bijective proofs (exercises 13-14)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: it has bijective proofs (exercises 13-14); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial identities, bijective combinatorics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): exercises 13-14 (Franklin, Sylvester) and their answers give bijections refining it; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -29229,6 +29277,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:65B15"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:41A60"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -29236,8 +29290,8 @@
      "kf:code": "65B15",
      "kf:label": "Euler-Maclaurin formula in numerical analysis",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Euler-Maclaurin formula in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names it"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Euler-Maclaurin formula in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names it; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Euler-Maclaurin formula in numerical analysis' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): Euler's summation formula (Section 1.2.11.2) is used to estimate ln P(e^-t); the authority's label names the formula; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -29245,8 +29299,8 @@
      "kf:code": "41A60",
      "kf:label": "Asymptotic approximations, asymptotic expansions (steepest descent, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotics"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotics; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): it is used for more accurate asymptotic information about ln P(e^-t); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -29991,6 +30045,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:20K01"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -29998,8 +30055,8 @@
      "kf:code": "20K01",
      "kf:label": "Finite abelian groups",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Finite abelian groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: finite abelian groups"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Finite abelian groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: finite abelian groups; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Finite abelian groups' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): exercise 65: every commutative group of m elements is a discrete torus T(m1,...,mn); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -30171,6 +30228,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:60G70"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:60C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -30178,8 +30241,8 @@
      "kf:code": "60G70",
      "kf:label": "Extreme value theory; extremal stochastic processes",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Extreme value theory; extremal stochastic processes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: extreme value theory"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Extreme value theory; extremal stochastic processes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: extreme value theory; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Extreme value theory; extremal stochastic processes' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): answer 35 names the limiting distribution e^(-e^((a-x)/b)) the Fisher-Tippett distribution; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -30187,8 +30250,8 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a limit law for random partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a limit law for random partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial probability' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): it is the limit law for the number of parts of a random partition; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -31504,6 +31567,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05B20"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31511,8 +31580,8 @@
      "kf:code": "05B20",
      "kf:label": "Combinatorial aspects of matrices (incidence, Hadamard, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of matrices (incidence, Hadamard, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial aspects of matrices"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of matrices (incidence, Hadamard, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial aspects of matrices; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of matrices (incidence, Hadamard, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): exercise 57: a 0-1 matrix with given row and column sums exists iff a majorization holds; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -31520,8 +31589,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): the row and column sums are partitions of n; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -31714,6 +31783,12 @@
     "pf3b:7.2.1.4",
     "pf3b:7.2.1.5"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A30"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11B65"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31721,8 +31796,8 @@
      "kf:code": "05A30",
      "kf:label": "\\(q\\)-calculus and related topics",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label '\\(q\\)-calculus and related topics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.73 (sha256 27406c17…, fetched afresh, digest checked): the z-nomial coefficients are z-analogues of binomial coefficients, as in answer 40 and Theorem C's sums; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -31730,8 +31805,8 @@
      "kf:code": "11B65",
      "kf:label": "Binomial coefficients; factorials; \\(q\\)-identities",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: binomial coefficients and q-identities"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: binomial coefficients and q-identities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Binomial coefficients; factorials; \\(q\\)-identities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.73 (sha256 27406c17…, fetched afresh, digest checked): the authority's label names binomial coefficients and q-identities; answer 40 relates them to the z-nomial theorem; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -31945,6 +32020,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31952,8 +32030,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names generating functions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names generating functions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Exact enumeration problems, generating functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.5 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): Euler counted partitions by their generating functions; the authority's label names generating functions; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -33542,6 +33620,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11P82"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -33549,8 +33630,8 @@
      "kf:code": "11P82",
      "kf:label": "Analytic theory of partitions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analytic theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: analytic theory of partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analytic theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: analytic theory of partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Analytic theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.8 (sha256 27406c17…, fetched afresh, digest checked): formula (32) is a convergent series for p(n), extending Hardy and Ramanujan's asymptotics; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -33614,6 +33695,12 @@
     "pf1a:7.1.3",
     "pf5c:7.2.2.1"
    ],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68P10"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -33621,8 +33708,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an implicit tree data structure (pf1a p.32)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an implicit tree data structure (pf1a p.32); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Data structures' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc1a.ps.gz p.32 (sha256 9c86bfde…, fetched afresh, digest checked): heaps are cited as an implicit data structure with a binary tree structure; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -33630,8 +33717,8 @@
      "kf:code": "68P10",
      "kf:label": "Searching and sorting",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the structure of heapsort and of priority selection (pf5c p.53 cites Algorithm 5.2.3H)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the structure of heapsort and of priority selection (pf5c p.53 cites Algorithm 5.2.3H); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Searching and sorting' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.53 (sha256 1d0cb9e9…, fetched afresh, digest checked): the heap-ordered BEST table is sifted as in Algorithm 5.2.3H (sorting by selection); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -34073,6 +34160,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -34080,8 +34170,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a part of a partition's diagram"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a part of a partition's diagram; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked): in answer 14 the dots of the odd-parts partition are centred and divided into disjoint hooks of the diagram; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -35256,7 +35346,7 @@
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: compositions are classified with partitions of integers"
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: compositions are classified with partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3a.ps.gz p.2 (sha256 d590ed46…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.0 (sha256 27406c17…, fetched afresh, digest checked): compositions are ordered sums (pf3a p.2) and Table 1 lists them beside partitions, but the pinned file's 05A17 text and description name only partitions of integers; classing compositions there is a convention the authority file does not state; not raised: the placement's basis is not on the pages read (match strength is a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -35527,6 +35617,12 @@
    "kf:occursInRecord": [
     "pf9b:7.2.2.8"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:20B30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35534,8 +35630,8 @@
      "kf:code": "05A05",
      "kf:label": "Permutations, words, matrices",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a class of permutations (pf9b p.1)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a class of permutations (pf9b p.1); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Permutations, words, matrices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc9b.ps.gz p.1 (sha256 d8ebee21…, fetched afresh, digest checked): an involution is a permutation of order 2 (fullswaps are fixed-point-free involutions); match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -35543,8 +35639,8 @@
      "kf:code": "20B30",
      "kf:label": "Symmetric groups",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elements of order at most 2 in the symmetric group"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elements of order at most 2 in the symmetric group; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Symmetric groups' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc9b.ps.gz p.1 (sha256 d8ebee21…, fetched afresh, digest checked), sources/registry.tsv:fasc9b.ps.gz p.6 (sha256 d8ebee21…, fetched afresh, digest checked): an involution has order 2, an element of the symmetric group; the Enigma plugboard is one; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -35586,6 +35682,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11P84"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11F20"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35593,8 +35695,8 @@
      "kf:code": "11P84",
      "kf:label": "Partition identities; identities of Rogers-Ramanujan type",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Partition identities; identities of Rogers-Ramanujan type' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): exercise 23 derives the identity from the triple product identity; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -35602,8 +35704,8 @@
      "kf:code": "11F20",
      "kf:label": "Dedekind eta function, Dedekind sums",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Dedekind eta function, Dedekind sums' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the product is the cube of the Dedekind eta function up to a power of z"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Dedekind eta function, Dedekind sums' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the product is the cube of the Dedekind eta function up to a power of z; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Dedekind eta function, Dedekind sums' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.8 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): p.8 records Dedekind's eta(tau) as z^(1/24)/P(z), i.e. z^(1/24) times prod (1 - z^k); exercise 23's product is the cube of that product; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -35656,6 +35758,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11A15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35663,8 +35768,8 @@
      "kf:code": "11A15",
      "kf:label": "Power residues, reciprocity",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Power residues, reciprocity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: power residues and reciprocity"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Power residues, reciprocity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: power residues and reciprocity; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Power residues, reciprocity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.56 (sha256 27406c17…, fetched afresh, digest checked): Lehmer's formulas for A_k(n) use the Jacobi symbol of exercise 4.5.4-23; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -35697,6 +35802,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11P84"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35704,8 +35815,8 @@
      "kf:code": "11P84",
      "kf:label": "Partition identities; identities of Rogers-Ramanujan type",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Partition identities; identities of Rogers-Ramanujan type' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked): identity (19) specialises to Euler's pentagonal identity and the recurrence for p(n); match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -35714,7 +35825,7 @@
      "kf:label": "Theta series; Weil representation; theta correspondences",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Theta series; Weil representation; theta correspondences' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: theta series"
+     "kf:evidence": "code and label 'Theta series; Weil representation; theta correspondences' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: theta series; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Theta series; Weil representation; theta correspondences' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked): the pages read never mention theta series; the placement rests on knowledge not on the page; not raised: the placement's basis is not on the pages read (match strength is a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -35722,8 +35833,8 @@
      "kf:code": "05A30",
      "kf:label": "\\(q\\)-calculus and related topics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label '\\(q\\)-calculus and related topics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked): identity (19) is a product-sum identity in powers of u and v, a q-series identity; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -35894,6 +36005,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35901,8 +36015,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.19 (sha256 27406c17…, fetched afresh, digest checked): exercise 17 defines a joint partition of n as a pair of an ordinary and a distinct-parts partition; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -36880,6 +36994,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05C20"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -36887,8 +37007,8 @@
      "kf:code": "05C20",
      "kf:label": "Directed graphs (digraphs), tournaments",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names tournaments"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names tournaments; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Directed graphs (digraphs), tournaments' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.23 (sha256 27406c17…, fetched afresh, digest checked): Landau's theorem characterises the score vectors of round-robin tournaments; the authority's label names tournaments; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -36896,8 +37016,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.23 (sha256 27406c17…, fetched afresh, digest checked): the score vectors are partitions of C(m,2) between two partitions in majorization; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -38575,6 +38695,12 @@
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:60C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -38582,8 +38708,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.12 (sha256 27406c17…, fetched afresh, digest checked): Fig. 30 and (49) give the limiting shape of a random partition's diagram; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -38591,8 +38717,8 @@
      "kf:code": "60C05",
      "kf:label": "Combinatorial probability",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial probability"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial probability; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial probability' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.12 (sha256 27406c17…, fetched afresh, digest checked): the shape is the typical behaviour of a uniformly random partition; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -39538,6 +39664,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -39545,8 +39674,8 @@
      "kf:code": "05A05",
      "kf:label": "Permutations, words, matrices",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a permutation statistic"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a permutation statistic; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Permutations, words, matrices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.63 (sha256 27406c17…, fetched afresh, digest checked): answer 66 uses the index (Section 5.1.1) of a permutation, the sum of descent positions; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -41492,6 +41621,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:44A15"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:41A60"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -41499,8 +41634,8 @@
      "kf:code": "44A15",
      "kf:label": "Special integral transforms (Legendre, Hilbert, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Special integral transforms (Legendre, Hilbert, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: special integral transforms"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Special integral transforms (Legendre, Hilbert, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: special integral transforms; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Special integral transforms (Legendre, Hilbert, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): Mellin transforms (Section 5.2.2) estimate ln P(e^-t), an integral transform; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -41508,8 +41643,8 @@
      "kf:code": "41A60",
      "kf:label": "Asymptotic approximations, asymptotic expansions (steepest descent, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotic expansions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotic expansions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.6 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked): used for asymptotic estimates of ln P(e^-t); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -42452,6 +42587,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11A63"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42459,8 +42597,8 @@
      "kf:code": "11A63",
      "kf:label": "Radix representation; digital problems",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: radix representation"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: radix representation; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Radix representation; digital problems' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.64 (sha256 27406c17…, fetched afresh, digest checked): answer 67's perfect partitions correspond to mixed radix notation; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -44209,6 +44347,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:26D15"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A20"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -44216,8 +44360,8 @@
      "kf:code": "26D15",
      "kf:label": "Inequalities for sums, series and integrals",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Inequalities for sums, series and integrals' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: inequalities for sums"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Inequalities for sums, series and integrals' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: inequalities for sums; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Inequalities for sums, series and integrals' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.61 (sha256 27406c17…, fetched afresh, digest checked): exercise 58 compares symmetrical means, sums of monomials in nonnegative x; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -44225,8 +44369,8 @@
      "kf:code": "05A20",
      "kf:label": "Combinatorial inequalities",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial inequalities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.61 (sha256 27406c17…, fetched afresh, digest checked): answer 58 proves it through majorization of partitions; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -44834,6 +44978,9 @@
     "pf3a:7.2.1.3",
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -44841,8 +44988,8 @@
      "kf:code": "05A05",
      "kf:label": "Permutations, words, matrices",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: permutations and words (pf2b p.1)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: permutations and words (pf2b p.1); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Permutations, words, matrices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc2b.ps.gz p.1 (sha256 78f5235f…, fetched afresh, digest checked): Algorithm L visits all permutations of a multiset, e.g. of {1,2,2,3}; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -46766,6 +46913,9 @@
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -46773,8 +46923,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.17 (sha256 27406c17…, fetched afresh, digest checked): exercise 3 defines a partition of n into m parts with |ai - aj| <= 1; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -47780,6 +47930,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:06A07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -47787,8 +47943,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked): exercise 66 replaces a1 >= a2 >= ... by a partial order on nonnegative compositions; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -47796,8 +47952,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorics of partially ordered sets"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorics of partially ordered sets; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorics of partially ordered sets' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.24 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.63 (sha256 27406c17…, fetched afresh, digest checked): the inequalities form a partial order, enumerated through topological sortings; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -48240,6 +48396,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A19"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -48247,8 +48409,8 @@
      "kf:code": "05A19",
      "kf:label": "Combinatorial identities, bijective combinatorics",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: bijective combinatorics"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: bijective combinatorics; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial identities, bijective combinatorics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked): answers 13, 14 and 17 are explicit correspondences between classes of partitions; Pak's survey of partition bijections is cited; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -48256,8 +48418,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked): the correspondences act on Ferrers diagrams of partitions; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -49241,6 +49403,9 @@
     "pf5c:7.2.2.1",
     "pf9b:7.2.2.8"
    ],
+   "skos:broadMatch": [
+    "msc2020:05C70"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -49248,8 +49413,8 @@
      "kf:code": "05C70",
      "kf:label": "Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names matching (pf5c p.38)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names matching (pf5c p.38); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.38 (sha256 1d0cb9e9…, fetched afresh, digest checked): the X2C problem is the classical task of finding a perfect matching, a set of edges containing each vertex exactly once; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -49297,6 +49462,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11P81"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -49304,8 +49475,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked): exercise 67 (MacMahon): a multiset with n+1 submultisets that partition 0..n; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -49313,8 +49484,8 @@
      "kf:code": "11P81",
      "kf:label": "Elementary theory of partitions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.64 (sha256 27406c17…, fetched afresh, digest checked): answer 67 constructs them from ordered factorizations of n+1; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -49929,6 +50100,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:42A38"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -49936,8 +50110,8 @@
      "kf:code": "42A38",
      "kf:label": "Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statement about Fourier transforms"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statement about Fourier transforms; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.7 (sha256 27406c17…, fetched afresh, digest checked): formula (25) equates a sum of f(n+theta) with a sum of Fourier integrals of f; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -51780,6 +51954,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A15"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11P81"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -51787,8 +51967,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the form of an enumeration formula"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the form of an enumeration formula; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Exact enumeration problems, generating functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.56 (sha256 27406c17…, fetched afresh, digest checked): answer 31: the number of partitions of n into k parts is a polynomial f_{k,r}(n) depending on n mod k!, an exact enumeration formula; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -51796,8 +51976,8 @@
      "kf:code": "11P81",
      "kf:label": "Elementary theory of partitions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions into a fixed number of parts"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions into a fixed number of parts; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.56 (sha256 27406c17…, fetched afresh, digest checked): exercise 31 and answer concern partitions into a fixed number of parts; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -51958,6 +52138,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:33D15"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -51965,8 +52151,8 @@
      "kf:code": "33D15",
      "kf:label": "Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a basic hypergeometric series identity"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a basic hypergeometric series identity; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.54 (sha256 27406c17…, fetched afresh, digest checked): answer 17 quotes Ramanujan's identity for a bilateral sum over n of w^n times ratios of products in z^(k+n), a basic hypergeometric series; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -51974,8 +52160,8 @@
      "kf:code": "05A30",
      "kf:label": "\\(q\\)-calculus and related topics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label '\\(q\\)-calculus and related topics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.54 (sha256 27406c17…, fetched afresh, digest checked): the identity is a q-series identity in z; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -52018,6 +52204,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11P83"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -52025,8 +52214,8 @@
      "kf:code": "11P83",
      "kf:label": "Partitions; congruences and congruential restrictions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Partitions; congruences and congruential restrictions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.20 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.55 (sha256 27406c17…, fetched afresh, digest checked): exercise 24: p(n) is a multiple of 5 when n mod 5 = 4; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -52400,6 +52589,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:68W20"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -52407,8 +52602,8 @@
      "kf:code": "68W20",
      "kf:label": "Randomized algorithms",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a randomized algorithm"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a randomized algorithm; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Randomized algorithms' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.21 (sha256 27406c17…, fetched afresh, digest checked): exercise 47 (Nijenhuis and Wilf) generates a random partition so that each occurs with equal probability; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -52416,8 +52611,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to integer partitions in 7.2.1.4"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to integer partitions in 7.2.1.4; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.21 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.58 (sha256 27406c17…, fetched afresh, digest checked): applied to partitions of n in the part-count representation; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -53102,6 +53297,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -53109,8 +53310,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial algorithms"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial algorithms; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorics in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.22 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.59 (sha256 27406c17…, fetched afresh, digest checked): exercises 52-53 find the millionth partition in a generation order by counting the partitions that precede it (Knuth does not use the words rank or unrank); match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -53118,8 +53319,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions in 7.2.1.4"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions in 7.2.1.4; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.22 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.59 (sha256 27406c17…, fetched afresh, digest checked): applied to partitions generated by Algorithms P and H; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -54317,6 +54518,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11P81"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -54324,8 +54531,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): exercise 11 counts partitions with parts from a coin set, with and without a bound on each multiplicity; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -54333,8 +54540,8 @@
      "kf:code": "11P81",
      "kf:label": "Elementary theory of partitions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Elementary theory of partitions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.52 (sha256 27406c17…, fetched afresh, digest checked): answer 11's generating functions are products of the allowed factors; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -54783,6 +54990,9 @@
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -54790,8 +55000,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a representation of integer partitions"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a representation of integer partitions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.4 (sha256 27406c17…, fetched afresh, digest checked): the rim representation is introduced as one more way to represent partitions; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -56225,6 +56435,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -56232,8 +56445,8 @@
      "kf:code": "05A17",
      "kf:label": "Combinatorial aspects of partitions of integers",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of partitions of integers' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.18 (sha256 27406c17…, fetched afresh, digest checked): exercise 15 defines self-conjugate partitions (alpha = alpha^T); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -56579,6 +56792,9 @@
    "kf:occursInRecord": [
     "pf5c:7.2.2.1"
    ],
+   "skos:broadMatch": [
+    "msc2020:05B40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -56586,8 +56802,8 @@
      "kf:code": "05B40",
      "kf:label": "Combinatorial aspects of packing and covering",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: packing and covering (pf5c p.29)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: packing and covering (pf5c p.29); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial aspects of packing and covering' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.29 (sha256 1d0cb9e9…, fetched afresh, digest checked): the not-necessarily-exact cover problem requires each item to appear in at least one option; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -56596,7 +56812,7 @@
      "kf:label": "Combinatorial optimization",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the optimisation version"
+     "kf:evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the optimisation version; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Combinatorial optimization' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.29 (sha256 1d0cb9e9…, fetched afresh, digest checked): p.29 states only the covering condition; the optimisation version (fewest or cheapest options) that the placement assumes is not on the page read; not raised: the placement's basis is not on the pages read (match strength is a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -58443,6 +58659,12 @@
     "pf3b:7.2.1.4",
     "pf3b:7.2.1.5"
    ],
+   "skos:broadMatch": [
+    "msc2020:41A60"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:33B15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -58450,8 +58672,8 @@
      "kf:code": "41A60",
      "kf:label": "Asymptotic approximations, asymptotic expansions (steepest descent, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an asymptotic expansion"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an asymptotic expansion; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.31 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.56 (sha256 27406c17…, fetched afresh, digest checked): Stirling's approximation is an asymptotic estimate of the factorial, used for a lower bound on ln p(n); match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -58459,8 +58681,8 @@
      "kf:code": "33B15",
      "kf:label": "Gamma, beta and polygamma functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Gamma, beta and polygamma functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: of the gamma function"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Gamma, beta and polygamma functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: of the gamma function; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Gamma, beta and polygamma functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.31 (sha256 27406c17…, fetched afresh, digest checked): (21) approximates 1/(n-1)! and agrees with Stirling's approximation; the factorial is the gamma function at integers; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -59781,6 +60003,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11A25"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -59788,8 +60013,8 @@
      "kf:code": "11A25",
      "kf:label": "Arithmetic functions; related numbers; inversion formulas",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Arithmetic functions; related numbers; inversion formulas' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an arithmetic function"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Arithmetic functions; related numbers; inversion formulas' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an arithmetic function; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Arithmetic functions; related numbers; inversion formulas' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.19 (sha256 27406c17…, fetched afresh, digest checked): exercise 22 defines sigma(n), the sum of the positive divisors of n; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -59851,6 +60076,9 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:11D72"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -59858,8 +60086,8 @@
      "kf:code": "11D72",
      "kf:label": "Diophantine equations in many variables",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Diophantine equations in many variables' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a Diophantine equation in many variables"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Diophantine equations in many variables' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a Diophantine equation in many variables; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Diophantine equations in many variables' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked): exercise 69 asks for positive-integer solutions of x1 + ... + xn = x1 x2 ... xn, an equation in n variables; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -68874,6 +69102,9 @@
     "pf3b:7.2.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05A15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -68881,8 +69112,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: exact enumeration"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: exact enumeration; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Exact enumeration problems, generating functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.0 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.1 (sha256 27406c17…, fetched afresh, digest checked): Table 1 is an array of basic counting problems for balls in urns; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -68891,7 +69122,7 @@
      "kf:label": "Factorials, binomial coefficients, combinatorial functions",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the closed forms are factorial and binomial expressions"
+     "kf:evidence": "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the closed forms are factorial and binomial expressions; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Factorials, binomial coefficients, combinatorial functions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.0 (sha256 27406c17…, fetched afresh, digest checked): Table 1 (read on the rendered page image) names the objects counted (n-tuples, combinations, compositions, partitions) but gives no factorial or binomial closed forms, the basis of the placement; not raised: the placement's basis is not on the pages read (match strength is a classification judgement)"
     }
    ],
    "kf:statement": [
@@ -71115,6 +71346,12 @@
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
    ],
+   "skos:broadMatch": [
+    "msc2020:05A30"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:11B65"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -71122,8 +71359,8 @@
      "kf:code": "05A30",
      "kf:label": "\\(q\\)-calculus and related topics",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a q-identity"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a q-identity; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label '\\(q\\)-calculus and related topics' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): answers 17(c) and 40 state the general z-nomial theorem as a product-sum identity in powers of z, a q-identity; match judged agree (match strength remains a classification judgement)"
     },
     {
      "@type": "kf:Mapping",
@@ -71131,8 +71368,8 @@
      "kf:code": "11B65",
      "kf:label": "Binomial coefficients; factorials; \\(q\\)-identities",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names q-identities"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names q-identities; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Binomial coefficients; factorials; \\(q\\)-identities' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.53 (sha256 27406c17…, fetched afresh, digest checked), sources/registry.tsv:fasc3b.ps.gz p.57 (sha256 27406c17…, fetched afresh, digest checked): the identity is the z-analogue of the binomial theorem; the authority's label names q-identities; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "kf:statement": [
