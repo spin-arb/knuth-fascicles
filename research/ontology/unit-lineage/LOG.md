@@ -120,3 +120,33 @@ yet incorporated now name the printed unit their own successors already named.
   stage" would be truer now that drafts link to fascicles (public-site).
 - `"unknown"` remains for fascicle prefaces, indexes and page-0 notes; reading Volume 4A/4B's
   prefaces against the fascicles' could settle whether any is reprinted.
+
+## Independent review (RULES C4), 8 December 2026
+
+Reviewed by an agent other than the author (swarm run 20261208T134215Z-5a5770; the investigation
+was re-acquired for integration after the author released it), at PR #203 head 9b7a4d76. The review
+did not change the frozen rule R1-R5 or any record.
+
+- **Locators (17).** An independent script re-derived each one from the records. Every target exists.
+  pf2b, pf3a, pf3b (2), pf4a and pf4b are named back by `draft_predecessor`; pf7a's two
+  excerpts by `aligned_from`; v4f2:7.2 and v4f2:7.2.1 by `fascicle_predecessor`. pf1a and pf1b
+  match v4f1's per-subsection `draft` keys. pf0b, pf0c, pf2a:7.2 and pf2a:7.2.1 rest on the
+  v4f0/v4f2 notes and v4a's `fascicle_predecessor`/`aligned_from` chain, as R5 allows. No draft
+  skips an existing printed-fascicle unit of its section. pf12a:7.4.1.2 and pf14a:7.5.1 stay
+  `"pending"` correctly: v4f7's units of those sections are only preface excerpts.
+- **"pending".** taocp.html was re-fetched with the pinned sha256 (bf8700b1...6fae) and contains
+  the cited sentences. For v1f1, the announcement is conditional and undated: the same page puts
+  the revision of Volumes 1-3 "after Volume 5 has been completed". It is still an announced,
+  unpublished stage under R2.
+- **Rule effect.** The new validator gives 340 `lineage` problems on origin/master c90ab1ab (after
+  #204-#207), as the PR states. On the merged tree (head + c90ab1ab) check.py reports 0 problems
+  in 285 records, validate.py 0, test_validate passes, `frontier.py check` reports 0 errors, and
+  the site builds 1191 pages. Master's later changes touch only pf6a/v4f6 `defines`/`uses`, so no
+  re-migration was needed.
+- **Finding, fixed after integration.** tools/migrate.py truncated data/migration.tsv even without
+  `--write`, so the re-run that this log's "What's next" suggests would have emptied the 225-row
+  evidence table. The review's own dry run did that and the table was restored from the PR head.
+  The dry run now writes nothing. `--write` never replaces an existing table: with no rows it
+  leaves the table as it is, and with rows it writes a dated table beside the original.
+
+Verdict: accepted for integration.
