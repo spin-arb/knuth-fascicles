@@ -27,6 +27,7 @@ Visits all n-tuples with 0 <= a_j < m_j in lexicographic order by counting in th
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | ← has variant | [Algorithm 7.2.1.1G (Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1g/) | (provisional) | pf2a p.6 = v4f2 p.6 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)): same tuples, Gray order instead of counting |
+| ← has variant | [Ranking and unranking of poetic meters (Indian prosody)](https://spin-arb.github.io/knuth-fascicles/concepts/indian-prosody-ranking/) | (observed) | pf4b:7.2.1.7 p.2: Kedara's procedure is essentially Algorithm 7.2.1.1M with radix 2 ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

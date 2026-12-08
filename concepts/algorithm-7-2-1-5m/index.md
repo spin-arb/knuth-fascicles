@@ -26,6 +26,7 @@ Visits all partitions of a multiset {n_1*1,...,n_m*m} with a stack of (component
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → requires | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/) | (observed) | pf3b p.39 |
+| ← has variant | [Wallis's algorithm for listing factorizations](https://spin-arb.github.io/knuth-fascicles/concepts/wallis-factorization-algorithm/) | (observed) | pf4b:7.2.1.7 p.33: equivalent to Algorithm 7.2.1.5M under lexicographic divisor order ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

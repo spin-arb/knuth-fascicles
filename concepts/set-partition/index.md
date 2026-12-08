@@ -30,6 +30,8 @@ A way to write a set as a union of nonempty disjoint blocks; equivalent to an eq
 |---|---|---|---|
 | → counts | [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/) | (observed) | pf3b p.28 |
 | → counts | [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/) | (observed) | pf3b p.34: partitions with exactly m blocks |
+| ← exemplified by | [Genji-ko diagrams (set partitions of five)](https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/) | (observed) | pf4b:7.2.1.7 p.17: the 52 partitions of a 5-set ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
+| ← specialised by | [Indecomposable set partition (complete rhyme scheme)](https://spin-arb.github.io/knuth-fascicles/concepts/indecomposable-set-partition/) | (observed) | pf4b:7.2.1.7 p.32: a set partition with no proper prefix block-union ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 | ← required by | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | (observed) | pf4a exercise 26 p.34 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 | ← generalised by | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/) | (observed) | pf3b p.38: the other extreme case |
 | ← required by | [Random set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/) | (observed) | pf3b p.36 |

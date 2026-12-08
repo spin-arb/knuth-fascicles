@@ -31,6 +31,7 @@ A way to write n as a sum of positive integers without regard to order, formally
 | → counts | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | (observed) | pf3b p.5: p(n) is the number of partitions of n |
 | → counts | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/) | (observed) | pf3b p.9 |
 | ← required by | [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4p/) | (observed) | pf3b p.2 |
+| ← solved by | [Boscovich's partition generation](https://spin-arb.github.io/knuth-fascicles/concepts/boscovich-partition-algorithm/) | (observed) | pf4b:7.2.1.7 p.21: generates all partitions of n ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 | ← required by | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | (observed) | pf3b p.3 |
 | ← required by | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | (observed) | pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ... |
 | ← generalised by | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/) | (observed) | pf3b p.38: partitions of n are partitions of a multiset of n equal elements |

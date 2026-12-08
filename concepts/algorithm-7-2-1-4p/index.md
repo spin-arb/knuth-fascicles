@@ -27,6 +27,7 @@ Visits all partitions of n from 'n' down to '11...1', tracking the last part q t
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → requires | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | (observed) | pf3b p.2 |
+| ← has variant | [Boscovich's partition generation](https://spin-arb.github.io/knuth-fascicles/concepts/boscovich-partition-algorithm/) | (observed) | pf4b:7.2.1.7 p.21: visits the same partitions in exactly the reverse order ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "c26821557a6e40f441ecbb66419de23c228a1ea3",
+ "generated_from": "e53e339fa008adbd6b6238dc12c25a449c9614e8",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -107380,6 +107380,12 @@
      "evidence": "sources/registry.tsv:fasc4b.ps.gz run-in heading p.1"
     },
     {
+     "title": "Meanwhile, in Europe",
+     "page": "3",
+     "level": 1,
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz run-in heading p.3 (bold on the page image; research/inventory/pf4b-history-concepts/LOG.md)"
+    },
+    {
      "title": "Early lists of permutations",
      "page": "4",
      "level": 1,
@@ -107408,6 +107414,12 @@
      "page": "8",
      "level": 1,
      "evidence": "sources/registry.tsv:fasc4b.ps.gz run-in heading p.8"
+    },
+    {
+     "title": "Tacquet, van Schooten, and Izquierdo",
+     "page": "12",
+     "level": 1,
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz run-in heading p.12 (bold on the page image; research/inventory/pf4b-history-concepts/LOG.md)"
     },
     {
      "title": "The null case",
@@ -107444,6 +107456,12 @@
      "page": "21",
      "level": 1,
      "evidence": "sources/registry.tsv:fasc4b.ps.gz run-in heading p.21"
+    },
+    {
+     "title": "Where were the trees?",
+     "page": "22",
+     "level": 1,
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz run-in heading p.22 (bold on the page image; research/inventory/pf4b-history-concepts/LOG.md)"
     },
     {
      "title": "After 1950",
@@ -107520,7 +107538,22 @@
     ],
     "note": "displayed equation numbers (1)-(35) in the main text, located by page in research/inventory/pf4b-history/data/structure.json"
    },
-   "defines": [],
+   "defines": [
+    "king-wen-ordering",
+    "indian-prosody-ranking",
+    "morse-code-sequence",
+    "yamatarajabhanasalagam",
+    "seki-permutation-rule",
+    "ludus-clericalis",
+    "llull-combinatorial-art",
+    "tot-tibi-problem",
+    "genji-ko",
+    "wallis-factorization-algorithm",
+    "boscovich-partition-algorithm",
+    "hindenburg-combinatorial-school",
+    "algorithm-7-2-1-7n",
+    "indecomposable-set-partition"
+   ],
    "uses": [
     "de-bruijn-cycle",
     "plain-changes",
@@ -107576,12 +107609,14 @@
    "standing": "observed",
    "evidence": [
     "sources/registry.tsv:fasc4b.ps.gz",
-    "rendering and extraction method: research/inventory/pf4b-history/LOG.md"
+    "rendering and extraction method: research/inventory/pf4b-history/LOG.md",
+    "research/inventory/pf4b-history-concepts/LOG.md"
    ],
-   "notes": "Located from the freely available pre-fascicle 4b on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 5 for pages 0-37), not Volume 4A's or Fascicle 4's. The title page calls the draft 'History of combinatorial generation'; the section heading and running heads read 'History and further references'. A historical survey: it names no algorithm of its own in the text (the one lettered algorithm, N, is in answer 16), and its run-in paragraphs trace n-tuples, permutations, combinations, set and integer partitions and trees from early sources to after 1950. Figures are numbered 44-47 (no Fig. 43 appears in this draft); the unnumbered displays of hexagram and meter lists are counted only where equation-numbered. defines is empty: the section introduces no concept not already recorded; uses lists recorded concepts whose history the text discusses (pages in LOG.md).",
+   "notes": "Located from the freely available pre-fascicle 4b on Knuth's site; every page is this draft's own pagination (printed page = PDF page - 5 for pages 0-37), not Volume 4A's or Fascicle 4's. The title page calls the draft 'History of combinatorial generation'; the section heading and running heads read 'History and further references'. A historical survey: it names no algorithm of its own in the text (the one lettered algorithm, N, is in answer 16), and its run-in paragraphs trace n-tuples, permutations, combinations, set and integer partitions and trees from early sources to after 1950. Figures are numbered 44-47 (no Fig. 43 appears in this draft); the unnumbered displays of hexagram and meter lists are counted only where equation-numbered. defines lists the fourteen concept records of research/inventory/pf4b-history-concepts (the historical lists, rules and puzzles the section itself introduces, Algorithm N of answer 16 and the indecomposable partitions of answer 26); uses lists recorded concepts whose history the text discusses (pages in research/inventory/pf4b-history/LOG.md). Three bold run-in heads (pp.3, 12, 22) missed by the first glyph-width pass were added from the page images.",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/",
    "_comments": {
-    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); Volume 4A pagination not established"
+    "incorporated_into": "provisional; basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); Volume 4A pagination not established",
+    "defines": "concept records: research/inventory/pf4b-history-concepts"
    },
    "exercise_rows": [
     {
@@ -145698,6 +145733,82 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6z/"
   },
   {
+   "id": "algorithm-7-2-1-7n",
+   "label": "Algorithm 7.2.1.7N (compositions with parts at most q)",
+   "aliases": [
+    "Algorithm N (answer 7.2.1.7-16)",
+    "Narayana's composition generator"
+   ],
+   "type": "algorithm",
+   "summary": "Answer 16's five-step algorithm that visits all compositions of n with every part at most q, in decreasing lexicographic order; Narayana Pandita (1356) gave essentially this procedure with the strings reversed. It makes F^(q)(n+q-1) visits.",
+   "defined_in": [
+    "pf4b:7.2.1.7:alg-N"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input n >= 1 and q >= 1. Visits every composition a1 ... at of n with 1 <= aj <= q exactly once, in decreasing lexicographic order; for n = 7, q = 3 there are 44, from 331 to 1111111.",
+     "at": "pf4b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.30 (answer 16, steps N1-N5); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the 44 compositions for n = 7, q = 3 equal the printed list; for q <= 5, n <= 15 every composition is visited once, in decreasing lexicographic order"
+    },
+    {
+     "kind": "method",
+     "text": "Keep the composition in a1..at with a sentinel a0 = 0 and a remainder r. Fill: append as many parts q as fit, then the remainder if positive; visit. Then scan back from the end over trailing 1s; if the scan reaches the sentinel, stop; otherwise decrease that part by one, set r to the total of what follows it plus one, truncate after it, and fill again.",
+     "at": "pf4b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.30 (answer 16)"
+    },
+    {
+     "kind": "cost",
+     "text": "Visits V(n) = F^(q)(n+q-1) = Theta(alpha_q^n) (qth-order Fibonacci, exercise 5.4.2-7). The tests in the backward scan number X(n) = X(n-1) + ... + X(n-q) + 1 = V(0) + ... + V(n) = (q V(n) + (q-1) V(n-1) + ... + V(n-q+1) - 1)/(q-1); the fill sets a part to q exactly Y(n) = X(n-q) times; the fill finds r = 0 exactly V(n-q) times.",
+     "at": "pf4b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.30 (answer 17, pp.30-31); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: V, X, Y and the r = 0 count instrumented for q = 2..5, n <= 17: all four relations hold when the scan's final test of the sentinel a0 counts as a test"
+    },
+    {
+     "kind": "history",
+     "text": "Narayana's sutras 79-80 give essentially this procedure with the strings reversed (decreasing colex), calling it a famous method of old dramatic art; no earlier description is known except for q = 2.",
+     "at": "pf4b:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.30 (answer 16)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "morse-code-sequence",
+     "standing": "provisional",
+     "evidence": "pf4b:7.2.1.7 p.2: q = 2 gives the m-beat sequences (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:narayana-pandita",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.26: exercise 16 is credited to Narayana Pandita, 1356 (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.30: an algorithm generating combinatorial patterns; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A17",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.26: compositions (ordered partitions) of n with bounded parts; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-7n/"
+  },
+  {
    "id": "algorithm-7-2-2-1c-dollar",
    "label": "Algorithm 7.2.2.1C$ (min-cost covers)",
    "aliases": [
@@ -154796,6 +154907,88 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/boolean-quantification/"
   },
   {
+   "id": "boscovich-partition-algorithm",
+   "label": "Boscovich's partition generation",
+   "aliases": [
+    "Boscovich's algorithm (1747)",
+    "partitions with parts in a set S"
+   ],
+   "type": "algorithm",
+   "summary": "R. J. Boscovich's 1747 method, the first published direct (successor-step) algorithm for integer partitions, visiting them in exactly the reverse of Algorithm 7.2.1.4P's order; his 1748 sequels restricted parts to a set S and generated partitions into m parts.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "history",
+     "text": "Giornale de' Letterati (Rome, 1747): for n = 6 the outputs (32) run 111111, 11112, 1122, 222, 1113, 123, 33, 114, 24, 15, 6, precisely the reverse of Algorithm 7.2.1.4P's order, which Knuth preferred as slightly easier and faster.",
+     "at": "pf4b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.21 (display (32)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: (32) is the reverse of decreasing lexicographic order"
+    },
+    {
+     "kind": "history",
+     "text": "1748 sequels: partitions with parts in a given set S (for raising sparse multinomials to powers; he required gcd(S) = 1, though the method can fail when 1 is not in S), and partitions of n into m parts, a task done slightly better by Hindenburg's Algorithm 7.2.1.4H.",
+     "at": "pf4b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.21"
+    },
+    {
+     "kind": "method",
+     "text": "Answer 32, parts in {1, 7, 10}: write the current partition as a.10 + b.7 + c.1, starting from c = n; if c >= 7 trade seven 1s for a 7; else if c + 7b >= 10 add a 10 and keep only 1s for the rest (c + 7b - 10 of them); else stop. For n = 20 this lists 20x1, 7+13x1, 2x7+6x1, 10+10x1, 10+7+3x1, 2x10.",
+     "at": "pf4b:p33",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.33 (answer 32); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the six partitions for n = 20 agree; the rule visits every partition of n into {1, 7, 10} exactly once for n = 1..299"
+    },
+    {
+     "kind": "history",
+     "text": "Predecessors listed partitions only by building on lists of smaller cases: de Moivre (1697) in increasing colex order (30), Montmort (1708) in increasing lexicographic order (31), the reverse of Algorithm 7.2.1.4P.",
+     "at": "pf4b:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.20 (displays (30), (31); answer 31); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: (30) is increasing colex and (31) is the reverse of decreasing lexicographic order"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "integer-partition",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.21: generates all partitions of n (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-4p",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.21: visits the same partitions in exactly the reverse order (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:roger-joseph-boscovich",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.21: Giornale de' Letterati 1747-1748 (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05A17",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.21: generation of integer partitions; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "01A50",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of mathematics in the 18th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.21: 1747-1748; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/boscovich-partition-algorithm/"
+  },
+  {
    "id": "branchless-computation",
    "label": "Branchless computation",
    "aliases": [
@@ -162454,6 +162647,96 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/"
   },
   {
+   "id": "genji-ko",
+   "label": "Genji-ko diagrams (set partitions of five)",
+   "aliases": [
+    "genji-ko",
+    "Genji incense game",
+    "genji-mon"
+   ],
+   "type": "historical-note",
+   "summary": "A Japanese incense game (from about 1500) whose 52 outcomes are the set partitions of five scents, each drawn as a diagram of five vertical bars joined by horizontals and named after a chapter of the Tale of Genji; the earliest known systematic use of set partitions. The 42 diagrams without crossings correspond to Catalan objects.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Five incense packets burned in turn; guests guess which are the same, i.e. which of the Bell(5) = 52 partitions of {1,...,5} was chosen. Each partition is a diagram of five vertical lines, blocks joined across the top (Fig. 47, read right to left: 12|345, 124|35, 1|24|35). Each of the 52 is named after a chapter of the Tale of Genji (25), in no logical order.",
+     "at": "pf4b:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.17 (Fig. 47, display (25)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: Bell(5) = 52"
+    },
+    {
+     "kind": "theorem",
+     "text": "The 42 genji-ko diagrams of (25) with no intersecting lines correspond to the 5-node binary trees and forests (noncrossing partitions are Catalan-counted, C5 = 42), a fact learned only in the 20th century.",
+     "at": "pf4b:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.23; recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 42 noncrossing partitions of {1..5}"
+    },
+    {
+     "kind": "history",
+     "text": "Japanese followers: Matsunaga found the Bell-number recurrence (26) and counts by block sizes; Arima's Shuki Sanpo (1769) solves Bell(n) = 678570 for n = 11; Saka (1782) found the recurrence (27) for Stirling subset numbers and tabulated n <= 11; Honda's recursive listing is exercise 24.",
+     "at": "pf4b:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.18 (pp.18); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: Bell(11) = 678570"
+    },
+    {
+     "kind": "example",
+     "text": "Exercise 27 asks how many partitions have a diagram with at most one crossing; the answer notes the diagrams must be made precise (all lines of a block of equal height) and that noncrossing ones number C_n.",
+     "at": "pf4b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 27)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "set-partition",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.17: the 52 partitions of a 5-set (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "counts",
+     "to": "bell-number",
+     "standing": "provisional",
+     "evidence": "pf4b:7.2.1.7 p.17: 52 = Bell(5) outcomes (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "exemplifies",
+     "to": "catalan-number",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.23: the 42 noncrossing diagrams (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "01A27",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of Japanese mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.17-18: the game, its diagrams and the Japanese work it inspired; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A18",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.17: diagrams of all set partitions of {1..5}; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A016098",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "OEIS A016098 name read 2026-12-08: 'Number of crossing set partitions of {1,2,...,n}.' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); its comments cite the genji-ko chapter heads for Bell(5) = 52 and their crossing cases; pf4b p.23 counts the 42 noncrossing ones, the complement (52 - 42 = 10 crossing)"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/"
+  },
+  {
    "id": "gospers-hack",
    "label": "Gosper's hack",
    "aliases": [
@@ -163570,6 +163853,69 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/"
   },
   {
+   "id": "hindenburg-combinatorial-school",
+   "label": "Hindenburg's combinatorial school",
+   "aliases": [
+    "Hindenburg's Combinatorial School",
+    "kombinatorische Schule"
+   ],
+   "type": "historical-note",
+   "summary": "C. F. Hindenburg and about a dozen followers (Leipzig, 1776-c.1800) who promoted combinatorial lists and formalism; they found Algorithm 7.2.1.4H, rediscovered Narayana's Algorithm 7.2.1.2L, and contributed Rothe's Morse-sequence successor and Klugel's permutation method (later Ord-Smith's), but little new mathematics, and gave combinatorics a bad name.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "history",
+     "text": "Hindenburg invented Algorithm 7.2.1.4H (partitions into m parts) and rediscovered Narayana's Algorithm 7.2.1.2L for multiset permutations; his 1776 booklet gave combinatorial meaning to decimal digits and ended with tables of 0000-9999.",
+     "at": "pf4b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.21 (pp.21-22)"
+    },
+    {
+     "kind": "history",
+     "text": "His 1796 Sammlung called de Moivre's multinomial theorem the most important proposition in analysis; Rothe's successor rule for Morse code sequences and Burkhardt's listing by number of dashes served to enumerate continuant terms; on its p.53 Klugel gave the permutation listing now called Ord-Smith's algorithm (7.2.1.2, Eqs. (23)-(26)).",
+     "at": "pf4b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.22"
+    },
+    {
+     "kind": "history",
+     "text": "Mittag-Leffler later shelved the school's work as 'Dekadenter'; Ettingshausen's Die combinatorische Analysis (1826) was the first text to treat generation methods perspicuously (lexicographic principles, permutations, combinations, partitions).",
+     "at": "pf4b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.22"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "attributed-to",
+     "to": "person:carl-friedrich-hindenburg",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.21: founder of the school (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "01A50",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of mathematics in the 18th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.21-22: Leipzig, 1776-1800; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05-03",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.21-22: a school of combinatorial analysis; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/hindenburg-combinatorial-school/"
+  },
+  {
    "id": "hoeffding-azuma-inequality",
    "label": "Hoeffding-Azuma inequality",
    "aliases": [],
@@ -164189,6 +164535,104 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/"
   },
   {
+   "id": "indecomposable-set-partition",
+   "label": "Indecomposable set partition (complete rhyme scheme)",
+   "aliases": [
+    "atomic set partition",
+    "rhyme scheme",
+    "complete indecomposable partition"
+   ],
+   "type": "mathematical-object",
+   "summary": "A partition of {1,...,n} that is not the union of a partition of {1,...,k} and one of {k+1,...,n} for any 0 < k < n; with no singleton blocks it is a 'complete' rhyme scheme that does not split into two poems. Counts 1, 1, 2, 6, 22, 92, 426, ... with generating function 1 - 1/B(z) in terms of the Bell numbers.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Exercises 25-26: a rhyme scheme for n lines is a set partition (lines in a block rhyme); complete means no singleton (every line rhymes with another, exercise 7.2.1.5-35), indecomposable means no split into a k-line and an (n-k)-line poem (exercise 7.2.1.2-100), and the single-block scheme is excluded as trivial.",
+     "at": "pf4b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.27 (exercises 25-26)"
+    },
+    {
+     "kind": "data",
+     "text": "Indecomposable partitions a_n = 1, 1, 2, 6, 22, 92, 426 (n = 1..7); also complete a'_n = 0, 1, 1, 3, 9, 33, 135; the count asked for in exercise 26 is a'_n - 1 for n >= 2. a_n also counts symmetric polynomials of degree n in noncommuting variables (Wolf 1936).",
+     "at": "pf4b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 26); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: brute force for n <= 9: a = 1,1,2,6,22,92,426,2146,11624 and a' = 0,1,1,3,9,33,135,609,2985"
+    },
+    {
+     "kind": "formula",
+     "text": "With B(z) the ordinary generating function of the Bell numbers, A(z) B(z) = B(z) - 1, so A(z) = 1 - 1/B(z); and the sum of a'_n z^n is z(B(z) - 1)/(1 + z B(z)). B(z) has no especially nice closed form.",
+     "at": "pf4b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 26); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: both identities checked on the first 9 coefficients"
+    },
+    {
+     "kind": "example",
+     "text": "Puttenham's Arte of English Poesie (1589) drew seven such 5-line schemes (28); there are eight, and the missing one is 14|235, the reflection of its second pattern.",
+     "at": "pf4b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 25; display (28) p.19); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the eight complete indecomposable non-trivial partitions of {1..5} include 14|235"
+    },
+    {
+     "kind": "construction",
+     "text": "Indecomposable set partitions with n > 1 correspond to vacillating tableau loops with no three consecutive zero shapes (exercise 7.2.1.5-27).",
+     "at": "pf4b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 26)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "set-partition",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.32: a set partition with no proper prefix block-union (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "bell-number",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.32: its generating function is 1 - 1/B(z) (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05A18",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.32: a class of set partitions; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A15",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.32: counts and generating functions; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A074664",
+     "match": "closeMatch",
+     "standing": "observed",
+     "evidence": "OEIS A074664 name read 2026-12-08: 'Number of algebraically independent elements of degree n in the algebra of symmetric polynomials in noncommuting variables.' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); its comments identify it also as the number of indecomposable (atomic) set partitions; terms 1, 1, 2, 6, 22, 92, 426 agree with answer 26 (pf4b p.32) and with the brute force to n = 9; close rather than exact because the entry is named for the polynomial interpretation"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A098742",
+     "match": "relatedMatch",
+     "standing": "observed",
+     "evidence": "OEIS A098742 name read 2026-12-08: 'Number of indecomposable set partitions of [1..n] without singletons.' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); a'_n of answer 26 (0, 1, 1, 3, 9, 33, 135), the complete indecomposable subclass; terms agree with the brute force to n = 9"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/indecomposable-set-partition/"
+  },
+  {
    "id": "independent-set",
    "label": "Independent sets, vertex covers and cliques",
    "aliases": [
@@ -164268,6 +164712,96 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/independent-set/"
+  },
+  {
+   "id": "indian-prosody-ranking",
+   "label": "Ranking and unranking of poetic meters (Indian prosody)",
+   "aliases": [
+    "Pingala's prastara",
+    "uddishta and nashta",
+    "Chandahsastra enumeration",
+    "Kedara's listing of meters"
+   ],
+   "type": "historical-note",
+   "summary": "Pingala's Chandahsastra (before A.D. 400) gave procedures to find the index of any n-syllable pattern of short and long syllables and the pattern of any index, the earliest known ranking and unranking of binary n-tuples; Kedara (8th century) gave a step-by-step listing procedure, possibly the first explicit algorithm for combinatorial generation.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "history",
+     "text": "Sanskrit syllables are short or long; Vedic verses have n syllables per line (n <= 8 typically), so prosodists classified all 2^n patterns. Pingala's Chandahsastra (written before A.D. 400, date uncertain) explained how to rank a pattern and unrank an index, going beyond Yang Hsiung's ranking-only scheme; his methods were also related to exponentiation (Algorithm 4.6.3A).",
+     "at": "pf4b:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.1 (pp.1-2)"
+    },
+    {
+     "kind": "history",
+     "text": "Kedara's Vrttaratnakara (thought to be 8th century) gave a step-by-step listing of all n-tuples of shorts and longs, essentially Algorithm 7.2.1.1M for radix 2; perhaps the first explicit algorithm for combinatorial sequence generation.",
+     "at": "pf4b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.2"
+    },
+    {
+     "kind": "history",
+     "text": "Pingala's code names for the eight three-syllable meters (3) are memorised through the nonsense word yamatarajabhanasalagam (see that record).",
+     "at": "pf4b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.2 (display (3))"
+    },
+    {
+     "kind": "history",
+     "text": "Of all pre-computer authors surveyed, only Kedara and Narayana explained a way of passing directly from one pattern to its successor without auxiliary tables.",
+     "at": "pf4b:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.21"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-1m",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.2: Kedara's procedure is essentially Algorithm 7.2.1.1M with radix 2 (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "morse-code-sequence",
+     "standing": "provisional",
+     "evidence": "pf4b:7.2.1.7 p.2: the m-beat ranking of Prakrta Paingala extends the n-syllable ranking (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:pingala",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.1: Chandahsastra (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:kedara",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.2: Vrttaratnakara (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "01A32",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of Indian mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.1-2: Pingala, Kedara and Prakrta Paingala; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05-03",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.1: ranking and unranking of binary n-tuples in antiquity; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/indian-prosody-ranking/"
   },
   {
    "id": "integer-partition",
@@ -164613,6 +165147,84 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/k-wise-independence/"
+  },
+  {
+   "id": "king-wen-ordering",
+   "label": "King Wen ordering of the I Ching hexagrams",
+   "aliases": [
+    "King Wen sequence",
+    "Wen Wang order of the 64 hexagrams",
+    "I Ching (Yijing) hexagram order"
+   ],
+   "type": "historical-note",
+   "summary": "The traditional order of the 64 hexagrams (binary 6-tuples of yin and yang lines) in the I Ching, Knuth's opening example of an ancient list of binary n-tuples: arranged in reflection or complement pairs but otherwise unsystematic, in contrast to Shao Yung's lexicographic order of about A.D. 1060 and Yang Hsiung's ranked ternary tetragrams.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Each of the 2^6 = 64 chapters of the I Ching is symbolized by a hexagram of six lines, each yin (broken) or yang (solid); the traditional sequence (1) is named after King Wen (c. 1100 B.C.), though no evidence dates such a list before the third century B.C. Hexagram 1 is pure yang, 2 pure yin, 64 alternates with yang on top.",
+     "at": "pf4b:p0",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.0 (display (1)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 64 distinct 6-bit values and the stated forms of hexagrams 1, 2 and 64 checked against OEIS A102241's data"
+    },
+    {
+     "kind": "theorem",
+     "text": "Pairing: every odd-numbered hexagram is followed by its top-to-bottom reflection unless the reflection leaves it unchanged; the eight reflection-symmetric hexagrams are paired with their complements (1 = 2, 27 = 28, 29 = 30, 61 = 62). Apart from the pairing and the placement of the four elemental trigrams the order looks random.",
+     "at": "pf4b:p0",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.0; recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 28 reflection pairs and 4 complement pairs; the symmetric hexagrams are exactly numbers 1, 2, 27, 28, 29, 30, 61, 62"
+    },
+    {
+     "kind": "history",
+     "text": "Shao Yung (about A.D. 1060) ordered the hexagrams lexicographically reading each from bottom to top, so a pattern could be found quickly; Leibniz, learning of it in 1702, wrongly inferred that Chinese mathematicians had known binary arithmetic.",
+     "at": "pf4b:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.1"
+    },
+    {
+     "kind": "history",
+     "text": "Yang Hsiung's Canon of Supreme Mystery (c. 2 B.C.) used 3^4 = 81 ternary tetragrams in strict lexicographic order, a complete ternary hierarchy (3 regions x 3 provinces x 3 departments x 3 families x 9 appraisals = 729 appraisals), with a radix-3 rule for the rank of each tetragram: ranking, but not unranking.",
+     "at": "pf4b:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.1; recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 3^4 = 81 and 3*3*3*3*9 = 729"
+    },
+    {
+     "kind": "example",
+     "text": "Exercise 2 maps codons to hexagrams (two lines per nucleotide, superimposed) so that hexagrams 34-54 of the King Wen order give 21 consecutive distinct outcomes (the 20 amino acids and the stopper); the answer shows the coincidence is unremarkable: about 31% of all orderings of the 64 hexagrams admit such a mapping.",
+     "at": "pf4b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.28 (exercise 2 p.25-26, answer 2 p.28)"
+    }
+   ],
+   "relations": [],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "01A25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of Chinese mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.0-1: the I Ching's hexagram list, Shao Yung and Yang Hsiung; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05-03",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.0: an ancient list of all 64 binary 6-tuples; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A102241",
+     "match": "exactMatch",
+     "standing": "observed",
+     "evidence": "OEIS A102241 name read 2026-12-08: 'Hexagrams of the Yi Jing [or I Ching] interpreted in base 10, with the top line = 2^5 (most significant bit) and the bottom line as 2^0 (least significant bit).' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); its terms are the hexagrams in the popular (King Wen) book order and it cites TAOCP Volume 4A Section 7.2.1.7; the pairing rule of pf4b p.0 holds on all 64 terms (research/inventory/pf4b-history-concepts/data/recompute.txt)"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/king-wen-ordering/"
   },
   {
    "id": "knights-tour",
@@ -166292,6 +166904,91 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/literal-block-distance/"
   },
   {
+   "id": "llull-combinatorial-art",
+   "label": "Llull's combinatorial art (ars combinatoria)",
+   "aliases": [
+    "Ars Magna",
+    "Llullian circles",
+    "Lullian art",
+    "ars combinatoria"
+   ],
+   "type": "historical-note",
+   "summary": "Ramon Llull's method (c. 1274 onward) of identifying basic principles, coding them by letters and contemplating all their pairwise and triple combinations, drawn as complete graphs, stair-step charts and movable concentric wheels; extended by Kircher (1669) to complete bipartite graphs and echoed in Schillinger's musical system.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "history",
+     "text": "Ars Compendiosa Inveniendi Veritatem (c. 1274): sixteen attributes of God give C(16,2) = 120 short essays; seven virtues and seven vices give C(14,2) = 91 subchapters; other chapters split into 28, 105, 6 and 120. Wibold's 56 virtues would have needed C(56,2) = 1540.",
+     "at": "pf4b:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.8 (pp.8-9); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 120, 91, 28, 105, 6, 1540"
+    },
+    {
+     "kind": "construction",
+     "text": "Fig. 44 (1280) draws the sixteen letter-coded attributes as the complete graph K16 and the virtues and vices as two independent K7s; Fig. 45 (c. 1325) reduces to nine (B..K) with the C(9,2) = 36 pairs in a stair-step chart, triangles as three-valued logics, and a vertical table that exercise 11 deciphers as the C(6,3) = 20 combinations of (b,c,d,B,C,D) in lexicographic order, with two typographic errors.",
+     "at": "pf4b:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.9 (Figs. 44-45; answer 11 pp.29-30); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 36 and 20"
+    },
+    {
+     "kind": "history",
+     "text": "Movable concentric wheels let several letter sets be combined at once; Kircher's Ars Magna Sciendi (1669) added five wheels and drew complete bipartite graphs K(m,n) (Fig. 46, K(9,9)).",
+     "at": "pf4b:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.11 (Fig. 46)"
+    },
+    {
+     "kind": "example",
+     "text": "Schillinger's System of Musical Composition (1946), the most extensive modern Llull-like work, lists the 24 permutations of {a,b,c,d} in plain-changes order and gives (13), a universal cycle of 2-combinations of {0,...,6}: an Eulerian trail in K7 using each of the 21 pairs once.",
+     "at": "pf4b:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.12 (display (13)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the 21 cyclically adjacent pairs of (13) are all distinct and exhaust the 2-subsets of 7"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "attributed-to",
+     "to": "person:ramon-llull",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.8: c. 1232-1316 (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "exemplifies",
+     "to": "combination",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.8: systematic contemplation of all pairs and triples (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "01A35",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of mathematics in Late Antiquity and medieval Europe' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.8-11: Llull's 13th-14th century works; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05-03",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.8-12: combinations as a method of inquiry; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A65",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Mathematics and music' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.12: Schillinger's combinatorial composition; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/llull-combinatorial-art/"
+  },
+  {
    "id": "local-equivalence",
    "label": "Exploiting local equivalence (bipairs)",
    "aliases": [
@@ -166551,6 +167248,69 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/"
+  },
+  {
+   "id": "ludus-clericalis",
+   "label": "Ludus Clericalis (Wibold's game of virtues)",
+   "aliases": [
+    "Wibold's dice game",
+    "game of 56 virtues"
+   ],
+   "type": "puzzle",
+   "summary": "Bishop Wibold of Cambrai's dice game (c. 965) assigning one of 56 virtues to each multiset of three dice; Knuth uses it for the early knowledge of the 56 = C(8,3) throws and asks for the expected number of throws until every virtue has appeared, a coupon-collector problem with unequal probabilities.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Each of the 56 unordered throws of three dice (combinations of 6 things 3 at a time with repetition, C(8,3)) names a virtue; players claim virtues as first thrown and the most virtuous wins; two virtues whose six dice total 21 combine. Balderic's chronicle about 150 years later records the table in lexicographic order.",
+     "at": "pf4b:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.7 (pp.7-8); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 56 throws: 6 triples, 30 with one pair, 20 all different; pairs totalling 21 are complementary triples"
+    },
+    {
+     "kind": "data",
+     "text": "Exercise 10: equal chances would give 56 H56 ~ 258.2 throws, but the three kinds occur with probabilities 1/216, 1/72 and 1/36, so the expected number of throws to see all 56 is the integral from 0 to infinity of 1 - (1 - e^(-t/216))^6 (1 - e^(-t/72))^30 (1 - e^(-t/36))^20 dt ~ 546.6, about 42% of the bound 216 H216.",
+     "at": "pf4b:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.29 (answer 10); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 56 H56 = 258.24, integral 546.56, ratio 0.425"
+    },
+    {
+     "kind": "history",
+     "text": "Another medieval manuscript ordered the 56 throws ad hoc (12); Lydgate's 'Chaunce of the Dyse' (early 1400s) indexes 56 verses in decreasing lexicographic order.",
+     "at": "pf4b:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.8 (display (12))"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "multiset-combination",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.7: the 56 throws are the 3-combinations of 6 with repetition (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "60C05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.29: expected waiting time to collect all 56 throws; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "01A35",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of mathematics in Late Antiquity and medieval Europe' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.7: a 10th-century game; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/ludus-clericalis/"
   },
   {
    "id": "lukasiewicz-three-valued-logic",
@@ -169695,6 +170455,92 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/mor-mxor-instructions/"
+  },
+  {
+   "id": "morse-code-sequence",
+   "label": "Morse code sequence (meters of m beats)",
+   "aliases": [
+    "m-beat rhythm",
+    "Fibonacci meter",
+    "Pingala-Hemachandra rhythms",
+    "matra-vrtta"
+   ],
+   "type": "mathematical-object",
+   "summary": "A sequence of short (one-beat) and long (two-beat) symbols with a fixed total number m of beats; there are F(m+1) of them. Indian prosodists listed, ranked and unranked them, finding the Fibonacci numbers; Hindenburg's school later generated them as the terms of continuants.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Treating a short syllable as one beat and a long syllable as two, the patterns with exactly m beats are Morse code sequences of length m; there are F(m+1) of them (exercise 4.5.3-32), 21 for m = 7, listed as (2). Their study led Indian prosodists to the Fibonacci numbers.",
+     "at": "pf4b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.2 (display (2)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: count F(m+1) for m = 1..15"
+    },
+    {
+     "kind": "method",
+     "text": "Unranking (Prakrta Paingala, c. 1320): to find the kth pattern, start from m shorts, write d = F(m+1) - k as a greedy sum of Fibonacci numbers F(j1) + ... + F(jt), and for each j replace the two shorts at beats j-1, j by a long. Example: the 5th pattern of (2) uses 21 - 5 = 16 = F7 + F4.",
+     "at": "pf4b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.2; recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the rule is a bijection k -> pattern for every m <= 12 and its inverse is ranking; for m = 7 it lists the 21 sequences in colex order with long before short"
+    },
+    {
+     "kind": "data",
+     "text": "Exercise 3: the millionth 30-beat meter in this colex ranking corresponds to F31 - 10^6 = F28 + F22 + F20 + F18 + F16 + F14 + F9, and the pattern whose longs sit at F5, F8, F10, F16, F18, F27, F30 has rank F31 - (sum) = 314159.",
+     "at": "pf4b:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.28 (answer 3); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: F31 = 1346269; both decompositions and the rank 314159 agree; unranking 10^6 and ranking the result return 10^6"
+    },
+    {
+     "kind": "history",
+     "text": "Narayana Pandita generalized to compositions of m with parts <= q, meeting the qth-order Fibonacci numbers later used in polyphase sorting, with ranking and unranking (exercise 16).",
+     "at": "pf4b:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.2"
+    },
+    {
+     "kind": "history",
+     "text": "Hindenburg's school: H. A. Rothe found how to step from a Morse code sequence to its lexicographic successor or predecessor, and J. C. Burkhardt generated them by number of dashes; their aim was listing the terms of the continuant K(x1, ..., xn), Eq. 4.5.3-(4).",
+     "at": "pf4b:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.22; recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: K(x1..xn) has F(n+1) terms for n = 1..14"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "algorithm-7-2-1-7n",
+     "standing": "provisional",
+     "evidence": "pf4b:7.2.1.7 p.2: Narayana's compositions with parts <= q generalise the q = 2 case (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "11B39",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Fibonacci and Lucas numbers and polynomials and generalizations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.2: the m-beat sequences number F(m+1) and their ranking uses Fibonacci sums; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.2: exact count F(m+1) of the m-beat sequences; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "01A32",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of Indian mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.1-2: Indian prosody as the source of the concept; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/morse-code-sequence/"
   },
   {
    "id": "mrv-heuristic",
@@ -177464,6 +178310,76 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/second-moment-principle/"
+  },
+  {
+   "id": "seki-permutation-rule",
+   "label": "Seki's rule for live and dead permutations",
+   "aliases": [
+    "Seki Takakazu's determinant expansion rule",
+    "alive and dead permutations"
+   ],
+   "type": "historical-note",
+   "summary": "Seki's 1683 recursive scheme for listing the n! permutations split into 'alive' (even) and 'dead' (odd) ones, to write out determinants: basic permutations from the live ones of size n-1, then rotations and reflections. It works for n <= 4 and fails from n = 5; answer 8 gives a repair.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "method",
+     "text": "Start with 12 alive, 21 dead. For n > 2: prefix 1 to every live permutation of n-1 with entries increased by 1, giving (n-1)!/2 basic permutations; from each form its n rotations (8) and the n rotations of its reversal (9). For odd n the rotations are alive and the reversals dead; for even n each row alternates alive, dead.",
+     "at": "pf4b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.6 (rules (8), (9))"
+    },
+    {
+     "kind": "example",
+     "text": "n = 3: basic 123 gives alive 123, 231, 312 and dead 321, 132, 213. n = 4: basic 1234, 1342, 1423; 1342 yields the eight signed terms of (10).",
+     "at": "pf4b:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.6 (display (10)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: n = 3 and n = 4 give an exact even/odd split of all n! permutations"
+    },
+    {
+     "kind": "limitation",
+     "text": "The rule fails for n > 4: for n = 5 the twelve basic permutations lead to all 60 even permutations being both alive and dead, since (9) differs from (8) by an even permutation; the error went unrecognised for centuries.",
+     "at": "pf4b:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.29 (answer 7; p.6); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: same set of 12 basic permutations; alive and dead intersect in 60 permutations for n = 5 and 360 for n = 6"
+    },
+    {
+     "kind": "construction",
+     "text": "Repair (answer 8): replace (9) by the permutations of (8) with their two ends exchanged and the middle rotated by one place; all parities then come out right and both classes put a1 in every position (a dual Sims table for the alternating group). Bezout (1764) published a simpler signed generation.",
+     "at": "pf4b:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.29 (answer 8, page image read); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: with this replacement the rule splits all n! permutations exactly into even and odd for n = 3..8"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "attributed-to",
+     "to": "person:takakazu-seki",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.6: 1683 booklet on elimination (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "01A27",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of Japanese mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.6: Seki's 1683 scheme; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A05",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.6: generation of even and odd permutations; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/seki-permutation-rule/"
   },
   {
    "id": "self-dual-boolean-function",
@@ -185400,6 +186316,97 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/top-down-bottom-up-chain-search/"
   },
   {
+   "id": "tot-tibi-problem",
+   "label": "The tot-tibi problem (Proteus verse enumeration)",
+   "aliases": [
+    "Bauhuis's verse",
+    "Proteus verses",
+    "permutable poetry",
+    "scannable permutations of 'Tot tibi sunt dotes'"
+   ],
+   "type": "puzzle",
+   "summary": "How many of the 8! orderings of the words of Bauhuis's Latin hexameter 'Tot tibi sunt dotes, Virgo, quot sidera caelo' still scan as a hexameter? Prestet, Wallis, Leibniz, Whitworth and Hartley gave 2196, 3276, 3096, 2580 and 2880; James Bernoulli's 3312, found by what is now the backtrack method, is correct.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Words and quantities (23): tot, sunt, quot long; dotes, caelo long-long; sidera long-short-short; tibi short-short or short-long; Virgo long-long or long-short. A hexameter (22) is four feet each dactyl (long-short-short) or spondee (long-long), a dactyl, then a spondee or trochee: 32 patterns.",
+     "at": "pf4b:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.15 (displays (22)-(23))"
+    },
+    {
+     "kind": "data",
+     "text": "Exactly 3312 permutations scan (answer 21): 2304 with tibi short-short and Virgo long-long and 432 with tibi short-long and Virgo long-short, when the fifth foot does not start inside a word, plus 576 where it starts in the middle of caelo, dotes or Virgo.",
+     "at": "pf4b:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.31 (answer 21); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: brute force over all 40320 orders gives 3312, split 2736 = 2304 + 432 with no word broken at the fifth foot and 576 with one"
+    },
+    {
+     "kind": "history",
+     "text": "Puteanus (1617) printed 1022 permutations (one per star in Ptolemy's catalogue; actually 1020 distinct), 139 of them with tibi short-long (verses 329 and 1022 of display (20)); Prestet 2196 (1675) then 3276 (1689); Wallis 3096 (1685); an anonymous reviewer, almost certainly Leibniz, 2580 (1686); Whitworth and Hartley 2880 (1902); Bernoulli 3312 (1692 lecture, proof in Ars Conjectandi 1713).",
+     "at": "pf4b:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.16 (pp.14-17; answers 19, 22); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: all seven verses of (20) and the original (19) scan; only 329 and 1022 need tibi short-long"
+    },
+    {
+     "kind": "method",
+     "text": "Bernoulli succeeded by an exhaustive, carefully indented case analysis that is the backtrack method; the problem is a special case of exact cover (Section 7.2.2).",
+     "at": "pf4b:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.17"
+    },
+    {
+     "kind": "example",
+     "text": "Exercise 20: the 1617 Dresden verse 'Dant tria jam Dresdae ...' (Kleppis) has 24480 scannable permutations, against Leibniz's 45870.",
+     "at": "pf4b:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.31 (answer 20); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 24480 by brute force, under our own assignment of syllable quantities (Dant, jam, ceu, sol, dat long; tria short-short; Dresdae, lucem long-long; lumina long-short-short), which the draft does not print"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "backtracking",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.17: Bernoulli's derivation adhered to the backtrack method (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "reduces-to",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.17: readily solved as a special case of exact cover (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:james-bernoulli",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.16: first correct count, 3312 (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05A05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.15: counting permutations of eight words subject to a metrical pattern; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "01A45",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.14-17: 1617-1713 attempts; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/tot-tibi-problem/"
+  },
+  {
    "id": "trace-monoid",
    "label": "Trace (partially commutative word) and its empilement",
    "aliases": [
@@ -186418,6 +187425,95 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/wald-equation/"
   },
   {
+   "id": "wallis-factorization-algorithm",
+   "label": "Wallis's algorithm for listing factorizations",
+   "aliases": [
+    "Wallis's aliquot-parts listing",
+    "factorizations of an integer (Wallis 1685)"
+   ],
+   "type": "algorithm",
+   "summary": "John Wallis's 1685 method for listing all factorizations of an integer, equivalently all partitions of a multiset of primes: order the divisors by number of prime factors and then colexicographically, take each divisor in decreasing order as first factor and recursively list the cofactor's factorizations whose first factor does not exceed it. With lexicographic divisor order it would be Algorithm 7.2.1.5M.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "method",
+     "text": "Answer 28: rank the divisors of n (as prime words like cbbaaa) by number of prime factors, then colex; for each divisor d in decreasing rank make d the first factor and append every factorization of n/d whose first factor ranks <= d.",
+     "at": "pf4b:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 28); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: this rule reproduces Wallis's 52 factorizations of a^3 b^2 c in exercise 28 in exactly his order"
+    },
+    {
+     "kind": "data",
+     "text": "For a^3 b^2 c Wallis listed 52 factorizations, starting cbbaaa, cbbaa.a and ending c.b.b.a.a.a.",
+     "at": "pf4b:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.27 (exercise 28); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 52 distinct factorizations, equal in number and order to the rule's output"
+    },
+    {
+     "kind": "history",
+     "text": "With the divisors in lexicographic order the procedure is Algorithm 7.2.1.5M on multiplicities (1, 2, 3); Wallis's ranking tends to follow numerical order when a, b, c are of similar size, exactly so for (a, b, c) = (7, 11, 13); generating the divisors amounts to generating multiset combinations (bounded compositions).",
+     "at": "pf4b:p33",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.33 (answer 28); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the divisor ranking is increasing numerically for (a, b, c) = (7, 11, 13)"
+    },
+    {
+     "kind": "history",
+     "text": "Factorizations of p^3 q^2 r are the partitions of the multiset {p,p,p,q,q,r}; Wallis's generality kept him from the special cases (prime powers: integer partitions; squarefree: set partitions) and so from partition numbers, Bell numbers and Stirling numbers.",
+     "at": "pf4b:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.19"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "multiset-partition",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.19: lists all factorizations, equivalent to multiset partitions (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "variant-of",
+     "to": "algorithm-7-2-1-5m",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.33: equivalent to Algorithm 7.2.1.5M under lexicographic divisor order (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:john-wallis",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.19: Discourse of Combinations (1685), chapter 3 (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05A18",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: multiset partitions, of which set partitions are the squarefree case; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05A17",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: prime-power case gives integer partitions; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "01A45",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: Wallis 1685; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/wallis-factorization-algorithm/"
+  },
+  {
    "id": "walsh-function",
    "label": "Walsh functions",
    "aliases": [
@@ -187126,6 +188222,68 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/xcc-supports/"
+  },
+  {
+   "id": "yamatarajabhanasalagam",
+   "label": "yamatarajabhanasalagam (mnemonic de Bruijn cycle)",
+   "aliases": [
+    "yamatarajabhanasalagam",
+    "Pingala's ganas mnemonic"
+   ],
+   "type": "historical-note",
+   "summary": "A ten-syllable Sanskrit nonsense word whose syllable quantities, short and long, contain every three-syllable meter exactly once, each just after its code name; traced at least to C. P. Brown's Sanskrit Prosody (1869), it is the earliest known appearance of a binary de Bruijn sequence.",
+   "defined_in": [
+    "pf4b:7.2.1.7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "construction",
+     "text": "The quantities of ya ma ta ra ja bha na sa la gam are S L L L S L S S S L (S short, L long); its eight windows of three consecutive syllables are the eight 3-syllable meters, and the window starting at each of the first eight syllables is the meter that syllable names in (3).",
+     "at": "pf4b:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.3 (display (4), page image read); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the quantity string is forced by the code names of (3) and its 8 windows are all distinct; read also on the page image of p.3"
+    },
+    {
+     "kind": "history",
+     "text": "Origin obscure; Subhash Kak traced it at least to C. P. Brown's Sanskrit Prosody (1869), p.28, so it is the earliest known appearance of a de Bruijn cycle encoding binary n-tuples.",
+     "at": "pf4b:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc4b.ps.gz p.3"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "de-bruijn-cycle",
+     "standing": "observed",
+     "evidence": "pf4b:7.2.1.7 p.3: a linear de Bruijn sequence of order 3 over {short, long} (sources/registry.tsv:fasc4b.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "indian-prosody-ranking",
+     "standing": "provisional",
+     "evidence": "pf4b:7.2.1.7 p.2: it encodes Pingala's code names (3) (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "01A32",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'History of Indian mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.3: a Sanskrit mnemonic; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R15",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.3: a word containing every 3-letter binary word once; match strength is a classification judgement, not yet second-read"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/yamatarajabhanasalagam/"
   },
   {
    "id": "zead",
@@ -238958,6 +240116,19 @@
     "research/inventory/pf4b-history/tools/structure.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history/"
+  },
+  {
+   "path": "research/inventory/pf4b-history-concepts/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf4b-history-concepts",
+   "log": "research/inventory/pf4b-history-concepts/LOG.md",
+   "findings": [],
+   "tools": [
+    "research/inventory/pf4b-history-concepts/tools/accuracy_check.py",
+    "research/inventory/pf4b-history-concepts/tools/recompute.py",
+    "research/inventory/pf4b-history-concepts/tools/write_concepts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history-concepts/"
   },
   {
    "path": "research/inventory/pf5a-mpr-concepts/",

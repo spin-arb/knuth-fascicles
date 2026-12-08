@@ -32,7 +32,7 @@ Counts of records actually present, per work, beside each work's declared covera
 | [pf3a](https://spin-arb.github.io/knuth-fascicles/works/pf3a/) | Pre-fascicle | 1 | 13 | 5 | 110 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.3 unit record; 5 algorithms, 8 theorems/lemmas/corollaries, Tables 1-3, Figs. 26-27, 110 exercises in a sidecar; defines/uses filled: 19 concept records (fascicle-inventory--concepts-combinations-partitions)) |
 | [pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) | Pre-fascicle | 2 | 9 | 12 | 154 | 2 | 0 | 100% of sections (2 of 2: 7.2.1.4, 7.2.1.5 unit records; 4 algorithms, 5 theorems, 4 tables, Figs. 28-35, 154 exercises in sidecars; defines/uses filled: 14 + 9 concept records (fascicle-inventory--concepts-combinations-partitions)) |
 | [pf4a](https://spin-arb.github.io/knuth-fascicles/works/pf4a/) | Pre-fascicle | 1 | 21 | 12 | 124 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.6 with 10 run-in subsections, 11 algorithms in the text and 9 in answers, Theorem S, Figs. 36-42, Tables 1-5, equations (1)-(58), 124 exercises in a sidecar; 40 concept records with 183 located content statements, relations and provisional MSC2020/ACM CCS/OEIS/Wikidata facets) |
-| [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | Pre-fascicle | 1 | 1 | 5 | 32 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.7 with 13 run-in subsections, no algorithm in the text and Algorithm N in answer 16, Figs. 44-47, Table 1, equations (1)-(35), 32 exercises in a sidecar; 38 cross-references; defines none, uses 10 recorded concepts); 130 of 130 locators re-read in independent -layout text |
+| [pf4b](https://spin-arb.github.io/knuth-fascicles/works/pf4b/) | Pre-fascicle | 1 | 1 | 5 | 32 | 1 | 0 | 100% of sections (1 of 1: 7.2.1.7 with 16 run-in subsections, no algorithm in the text and Algorithm N in answer 16, Figs. 44-47, Table 1, equations (1)-(35), 32 exercises in a sidecar; 38 cross-references; uses 10 recorded concepts); 130 of 130 locators re-read in independent -layout text; concept layer: 14 records with 56 page-located content items (historical lists, rules and puzzles, Algorithm N, indecomposable set partitions), all 56 locators re-read; every printed count, order and formula the draft's own data determine recomputed, all agreeing (fascicle-inventory--pf4b-history-concepts) |
 | [pf5a](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) | Pre-fascicle | 1 | 0 | 0 | 131 | 1 | 0 | 100% of sections (1 of 1: unnumbered MPR unit with 5 run-in subsections; 131 exercises in a sidecar; no named algorithms or theorems printed; 37 concept records defined here: probability basics, moment and tail inequalities, martingales, a.s./q.s., and the named exercise results) |
 | [pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) | Pre-fascicle | 1 | 10 | 6 | 79 | 1 | 0 | 100% of sections (1 of 1: 7.2.2 with 14 run-in subsections, 8 algorithms incl. 2 in answers and variant B*, Theorem/Corollary E, 79 exercises in a sidecar) |
 | [pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) | Pre-fascicle | 1 | 15 | 7 | 450 | 1 | 0 | 100% of sections (1 of 1: 7.2.2.1 with 19 run-in subsections, 12 algorithms (X C M P Z, 3 in exercises/answers, variants X$ C$ M$ P+), 3 theorems/lemmas, 450 exercises in a sidecar); concept layer: 26 records with 178 page-located content items (fascicle-inventory--concepts-dancing-links) |
@@ -47,10 +47,10 @@ Counts of records actually present, per work, beside each work's declared covera
 
 ## Concepts and classifications
 
-- **Concept records**: 529
-- **Typed relations**: 1040 (969 observed, 71 provisional)
-- **Relation targets without a record**: 77
-- **External mappings**: 1901 (1555 observed, 345 provisional, 1 unknown)
+- **Concept records**: 543
+- **Typed relations**: 1068 (992 observed, 76 provisional)
+- **Relation targets without a record**: 86
+- **External mappings**: 1936 (1559 observed, 376 provisional, 1 unknown)
 - **Concepts with no external mapping**: 0
 - **Section records with concept links**: 36 of 271
 

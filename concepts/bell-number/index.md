@@ -26,6 +26,8 @@ The number of partitions of an n-element set, written varpi_n (pf3b p.28); compu
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
+| ← counted by | [Genji-ko diagrams (set partitions of five)](https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/) | (provisional) | pf4b:7.2.1.7 p.17: 52 = Bell(5) outcomes ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
+| ← required by | [Indecomposable set partition (complete rhyme scheme)](https://spin-arb.github.io/knuth-fascicles/concepts/indecomposable-set-partition/) | (observed) | pf4b:7.2.1.7 p.32: its generating function is 1 - 1/B(z) ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 | ← required by | [Random set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/) | (observed) | pf3b p.38: Stam's urn probabilities sum to 1 by Dobinski's formula |
 | ← counted by | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/) | (observed) | pf3b p.28 |
 | ← specialised by | [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/) | (observed) | pf3b p.34: summing over m gives varpi_n |

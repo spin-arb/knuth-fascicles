@@ -373,6 +373,14 @@ Authority entry: [https://oeis.org/A016031](https://oeis.org/A016031)
 |---|---|---|---|---|
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | related | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A016031; counts binary de Bruijn cycles, 2^(2^(n-1)-n); match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (OEIS entry JSON fetched 2026-12-08, digest in [`research/crosswalk/printed-facets-second-reader/data/pins.sha256`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/pins.sha256)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
+## A016098
+
+Authority entry: [https://oeis.org/A016098](https://oeis.org/A016098)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Genji-ko diagrams (set partitions of five)](https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/) | historical-note | related | (observed) | OEIS A016098 name read 2026-12-08: 'Number of crossing set partitions of {1,2,...,n}.' ([`research/inventory/pf4b-history-concepts/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history-concepts/data/oeis-20261208.json)); its comments cite the genji-ko chapter heads for Bell(5) = 52 and their crossing cases; pf4b p.23 counts the 42 noncrossing ones, the complement (52 - 42 = 10 crossing) |
+
 ## A023052
 
 Authority entry: [https://oeis.org/A023052](https://oeis.org/A023052)
@@ -422,6 +430,14 @@ Authority entry: [https://oeis.org/A066037](https://oeis.org/A066037)
 |---|---|---|---|---|
 | [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/concepts/gray-cycle/) | mathematical-object | related | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A066037; undirected count, half of A003042; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (OEIS entry JSON fetched 2026-12-08, digest in [`research/crosswalk/printed-facets-second-reader/data/pins.sha256`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/pins.sha256)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
+## A074664
+
+Authority entry: [https://oeis.org/A074664](https://oeis.org/A074664)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Indecomposable set partition (complete rhyme scheme)](https://spin-arb.github.io/knuth-fascicles/concepts/indecomposable-set-partition/) | mathematical-object | close match | (observed) | OEIS A074664 name read 2026-12-08: 'Number of algebraically independent elements of degree n in the algebra of symmetric polynomials in noncommuting variables.' ([`research/inventory/pf4b-history-concepts/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history-concepts/data/oeis-20261208.json)); its comments identify it also as the number of indecomposable (atomic) set partitions; terms 1, 1, 2, 6, 22, 92, 426 agree with answer 26 (pf4b p.32) and with the brute force to n = 9; close rather than exact because the entry is named for the polynomial interpretation |
+
 ## A091299
 
 Authority entry: [https://oeis.org/A091299](https://oeis.org/A091299)
@@ -437,6 +453,22 @@ Authority entry: [https://oeis.org/A095988](https://oeis.org/A095988)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/) | mathematical-object | related | (observed) | oeis.org A095988 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); number of Gray codes for partitions of n; data 52, 652, 298896, 2291100484 for n = 7..10 agree with pf3b p.15 |
+
+## A098742
+
+Authority entry: [https://oeis.org/A098742](https://oeis.org/A098742)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Indecomposable set partition (complete rhyme scheme)](https://spin-arb.github.io/knuth-fascicles/concepts/indecomposable-set-partition/) | mathematical-object | related | (observed) | OEIS A098742 name read 2026-12-08: 'Number of indecomposable set partitions of (1..n) without singletons.' ([`research/inventory/pf4b-history-concepts/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history-concepts/data/oeis-20261208.json)); a'_n of answer 26 (0, 1, 1, 3, 9, 33, 135), the complete indecomposable subclass; terms agree with the brute force to n = 9 |
+
+## A102241
+
+Authority entry: [https://oeis.org/A102241](https://oeis.org/A102241)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [King Wen ordering of the I Ching hexagrams](https://spin-arb.github.io/knuth-fascicles/concepts/king-wen-ordering/) | historical-note | exact match | (observed) | OEIS A102241 name read 2026-12-08: 'Hexagrams of the Yi Jing (or I Ching) interpreted in base 10, with the top line = 2^5 (most significant bit) and the bottom line as 2^0 (least significant bit).' ([`research/inventory/pf4b-history-concepts/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history-concepts/data/oeis-20261208.json)); its terms are the hexagrams in the popular (King Wen) book order and it cites TAOCP Volume 4A Section 7.2.1.7; the pairing rule of pf4b p.0 holds on all 64 terms ([`research/inventory/pf4b-history-concepts/data/recompute.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4b-history-concepts/data/recompute.txt)) |
 
 ## A102896
 

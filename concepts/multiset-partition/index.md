@@ -28,6 +28,7 @@ Ways to split a multiset into submultisets, equivalently to write a vector of no
 | → generalises | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | (observed) | pf3b p.38: partitions of n are partitions of a multiset of n equal elements |
 | → generalises | [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/) | (observed) | pf3b p.38: the other extreme case |
 | ← required by | [Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-5m/) | (observed) | pf3b p.39 |
+| ← solved by | [Wallis's algorithm for listing factorizations](https://spin-arb.github.io/knuth-fascicles/concepts/wallis-factorization-algorithm/) | (observed) | pf4b:7.2.1.7 p.19: lists all factorizations, equivalent to multiset partitions ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

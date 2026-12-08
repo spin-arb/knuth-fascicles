@@ -28,6 +28,7 @@ A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)
 |---|---|---|---|
 | → generalises | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | (observed) | pf3a p.16 |
 | ← specialised by | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | (observed) | pf3a p.16: combinations of a multiset generalise those of a set |
+| ← exemplified by | [Ludus Clericalis (Wibold's game of virtues)](https://spin-arb.github.io/knuth-fascicles/concepts/ludus-clericalis/) | (observed) | pf4b:7.2.1.7 p.7: the 56 throws are the 3-combinations of 6 with repetition ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
