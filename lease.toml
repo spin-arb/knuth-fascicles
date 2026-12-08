@@ -11,4 +11,4 @@ question = "Do the 211 provisional facets (MSC2020, ACM CCS, Wikidata, Wikipedia
 draws_on = ["3e8e4702e82eef6c715216a7734c50a0441bc44c:research/crosswalk/pf7a-facets-second-reader"]
 checkpoint = "claude/project-thread-3vfp07"
 base = "346d0f6a7aae00cbc883e674afff6720327bb8f9"
-released = false
+released = true
