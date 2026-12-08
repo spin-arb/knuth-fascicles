@@ -11,4 +11,4 @@ question = "Do the 44 provisional MSC2020/ACM CCS/Wikidata/Wikipedia facets of t
 draws_on = ["research/crosswalk/pf7a-facets-second-reader@3e8e4702e82eef6c715216a7734c50a0441bc44c"]
 checkpoint = "claude/project-thread-h2gnpu"
 base = "3e8e4702e82eef6c715216a7734c50a0441bc44c"
-released = false
+released = true
