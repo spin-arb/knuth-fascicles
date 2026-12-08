@@ -1,0 +1,14 @@
+id = "errata-resolution--all2-prepre-resolution"
+holder = "claude-code"
+instance = "1140e334eaeb3e83"
+session = "c1e3ba870615"
+claimed_at = "2026-12-08T10:53:53+00:00"
+expires = "2026-12-08T16:53:53+00:00"
+owned_paths = ["research/errata/all2-prepre-resolution/", "inventory/errata/all2-prepre.ps.gz"]
+mechanisms = ["errata:all2-prepre.ps.gz"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of Knuth's earliest Volume 2 3rd-edition errata list all2-prepre.ps.gz (1997 to 2011) into inventory rows as all2-pre was, and add its exercise/answer pairs as Volume 2 answer-section anchors."
+draws_on = ["research/errata/all2-pre-resolution@686c575e255f55943001d35224029568b26a7738"]
+checkpoint = "claude/project-thread-x0ywz0"
+base = "686c575e255f55943001d35224029568b26a7738"
+released = false
