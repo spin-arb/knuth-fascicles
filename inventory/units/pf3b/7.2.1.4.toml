@@ -7,7 +7,7 @@ pages = "0-25"
 exercise_pages = "17-25"
 answer_pages = "51-65"
 editions = ["pf3b zeroth printing (revision 15), 31 Mar 2005"]
-incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+incorporated_into = "v4f3:7.2.1.4"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f3:7.2.1.4 names this draft as draft_predecessor (research/inventory/v4f3-printed-units); was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [{ title = "Generating all partitions of an integer", page = "1" }, { title = "Other representations of partitions", page = "3" }, { title = "The number of partitions", page = "5" }, { title = "The number of parts", page = "9" }, { title = "Analysis of the algorithms", page = "13" }, { title = "*A Gray code for partitions (starred)", page = "15" }, { title = "Exercises", page = "17" }]
 algorithms = [
   { id = "pf3b:7.2.1.4:alg-P", label = "Algorithm P (Partitions in reverse lexicographic order)", page = "2", steps = "P1, P2, P3, P4, P5, P6", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.2" },

@@ -5,7 +5,7 @@ title = "Multiway Merging and Replacement Selection"
 parent = "v3:5.4"
 pages = "252-267"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.4.1:alg-N", label = "Algorithm 5.4.1N", page = "265", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:5.4.1:alg-R", label = "Algorithm 5.4.1R", page = "257-258", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }

@@ -5,7 +5,7 @@ title = "Multilinked Structures"
 parent = "v1:2"
 pages = "424-435"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v1:2.4:alg-A", label = "Algorithm 2.4A", page = "428-429", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
   { id = "v1:2.4:alg-A′", label = "Algorithm 2.4A′", page = "605", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },

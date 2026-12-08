@@ -5,7 +5,7 @@ title = "Inversions"
 parent = "v3:5.1"
 pages = "11-22"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.1.1:alg-C", label = "Algorithm 5.1.1C", page = "591-592", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }
 ]

@@ -7,7 +7,7 @@ pages = "1-37"
 exercise_pages = "26-37"
 answer_pages = "38-57"
 editions = ["pf2b zeroth printing (revision 12), 10 Dec 2004"]
-incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+incorporated_into = "v4f2:7.2.1.2"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f2:7.2.1.2 names this draft as draft_predecessor (research/inventory/v4f2-printed-units/data/item-alignment.tsv); was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [{ title = "Adjacent interchanges", page = "2" }, { title = "Alphametics", page = "6" }, { title = "A general framework", page = "8" }, { title = "Using the general framework", page = "10" }, { title = "Bypassing unwanted blocks", page = "13" }, { title = "*Dual methods (starred)", page = "17" }, { title = "*Ehrlich's swap method (starred)", page = "19" }, { title = "*Using fewer generators (starred)", page = "20" }, { title = "Faster, faster", page = "21" }, { title = "Topological sorting", page = "24" }, { title = "Think twice before you permute", page = "26" }, { title = "Exercises", page = "26" }]
 algorithms = [
   { id = "pf2b:7.2.1.2:alg-L", label = "Algorithm L (Lexicographic permutation generation)", page = "1", steps = "L1, L2, L3, L4", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.1" },

@@ -8,7 +8,7 @@ exercise_pages = "25-27"
 answer_pages = "28-33"
 index_pages = "34-37"
 editions = ["pf4b pre-fascicle 4b, zeroth printing (revision 7), 28 October 2005 (title verso; copyright 2004; preface dated 12 October 2004)"]
-incorporated_into = "v4a:7.2.1.7"  # provisional; basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); Volume 4A pagination not established
+incorporated_into = "v4f4:7.2.1.7"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f4:7.2.1.7 names this draft as draft_predecessor and v4a:7.2.1.7 names v4f4:7.2.1.7 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.2.1.7', section-number match, and Volume 4 Fascicle 4 (2006) covering 7.2.1.6-7.2.1.7 (frontier/surface.tsv); was v4a:7.2.1.7 before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "7.2.1.7. History and further references", page = "0", level = 1, evidence = "sources/registry.tsv:fasc4b.ps.gz run-in heading p.0" },
   { title = "Indian prosody", page = "1", level = 1, evidence = "sources/registry.tsv:fasc4b.ps.gz run-in heading p.1" },

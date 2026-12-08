@@ -7,7 +7,7 @@ pages = "1-29"  # 1-26 = pf5a folios 1-26 +0 (observed segment); 27-29 print-onl
 exercise_pages = "12-29"  # start provisional (first draft exercise carried by the segment offset)
 answer_pages = "370-397"  # contents 'Answers 370'; MPR answers 1-144 named on 370-397 (err4b rows); draft answer folios 27-50 carried +343 (observed for 27-29: answers 1, 18) with anchors at +344 on draft 34 (answer 51, line 3) and 41 (answer 100), so answers on draft 30-35 carry the range folio+343..folio+344 (research/verify/v4b-units-second-reader)
 editions = ["Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"]
-incorporated_into = "unknown"
+incorporated_into = "none"
 aligned_from = "pf5a:mpr"  # the draft unit, page for page within each segment (research/inventory/v4b-printed-units/data/segments.tsv)
 fascicle_predecessor = "v4f5:mpr"  # the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f5 _work record)
 subsections = [

@@ -5,7 +5,7 @@ title = "How Fast Can We Multiply?"
 parent = "v2:4.3"
 pages = "294-319"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.3.3:alg-R", label = "Algorithm 4.3.3R", page = "312", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.3.3:alg-T", label = "Algorithm 4.3.3T", page = "299-301", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }

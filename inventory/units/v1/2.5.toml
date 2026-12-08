@@ -5,7 +5,7 @@ title = "Dynamic Storage Allocation"
 parent = "v1:2"
 pages = "435-457"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v1:2.5:alg-A", label = "Algorithm 2.5A", page = "437", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
   { id = "v1:2.5:alg-A′", label = "Algorithm 2.5A′", page = "438", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },

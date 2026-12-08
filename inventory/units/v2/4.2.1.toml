@@ -5,7 +5,7 @@ title = "Single-Precision Calculations"
 parent = "v2:4.2"
 pages = "214-229"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.2.1:alg-A", label = "Algorithm 4.2.1A", page = "216-217", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.2.1:alg-M", label = "Algorithm 4.2.1M", page = "220", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },

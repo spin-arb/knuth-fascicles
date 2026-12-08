@@ -5,7 +5,7 @@ title = "Sorting by Insertion"
 parent = "v3:5.2"
 pages = "80-105"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.2.1:alg-D", label = "Algorithm 5.2.1D", page = "84", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:5.2.1:alg-L", label = "Algorithm 5.2.1L", page = "96", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },

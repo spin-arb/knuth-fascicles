@@ -5,7 +5,7 @@ title = "The Polyphase Merge"
 parent = "v3:5.4"
 pages = "267-288"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.4.2:alg-A", label = "Algorithm 5.4.2A", page = "268", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:5.4.2:alg-B", label = "Algorithm 5.4.2B", page = "267", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },

@@ -7,7 +7,7 @@ pages = "3-24"
 exercise_pages = "17-24"
 answer_pages = "25-41"
 editions = ["pf12a zeroth printing (revision -76), 18 Sep 2026"]
-incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.4.1.2 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; its excerpt v4f7:7.4.1.2 is printed but the section is not; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [{ title = "Strong components", page = "6" }, { title = "Weak components", page = "11" }, { title = "Biconnected components", page = "15" }, { title = "Historical notes", page = "16" }, { title = "Exercises", page = "17" }]
 algorithms = [
   { id = "pf12a:7.4.1.2:alg-Q", label = "Algorithm Q (Quick digraph search)", page = "3", steps = "Q1, Q2, Q3, Q4, Q5, Q6", standing = "observed", evidence = "sources/registry.tsv:fasc12a.ps.gz p.3" },

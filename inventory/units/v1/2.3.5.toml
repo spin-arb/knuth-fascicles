@@ -5,7 +5,7 @@ title = "Lists and Garbage Collection"
 parent = "v1:2.3"
 pages = "408-424"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v1:2.3.5:alg-A", label = "Algorithm 2.3.5A", page = "415", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
   { id = "v1:2.3.5:alg-A′", label = "Algorithm 2.3.5A′", page = "415", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },

@@ -5,7 +5,7 @@ title = "Searching an Ordered Table"
 parent = "v3:6.2"
 pages = "409-426"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:6.2.1:alg-B", label = "Algorithm 6.2.1B", page = "410", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:6.2.1:alg-C", label = "Algorithm 6.2.1C", page = "415", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },

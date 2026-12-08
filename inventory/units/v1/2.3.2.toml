@@ -5,7 +5,7 @@ title = "Binary Tree Representation of Trees"
 parent = "v1:2.3"
 pages = "334-348"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v1:2.3.2:alg-D", label = "Algorithm 2.3.2D", page = "340", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" }
 ]

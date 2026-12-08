@@ -5,7 +5,7 @@ title = "Sorting by Distribution"
 parent = "v3:5.2"
 pages = "168-180"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.2.5:alg-H", label = "Algorithm 5.2.5H", page = "172", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:5.2.5:alg-R", label = "Algorithm 5.2.5R", page = "171-172", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }

@@ -5,7 +5,7 @@ title = "Two-Tape Sorting"
 parent = "v3:5.4"
 pages = "348-356"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.4.8:alg-K", label = "Algorithm 5.4.8K", page = "354-355", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }
 ]

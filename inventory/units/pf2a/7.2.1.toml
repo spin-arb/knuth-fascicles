@@ -5,7 +5,7 @@ title = "Generating basic combinatorial patterns"
 parent = "pf2a:7.2"
 pages = "1"
 editions = ["pf2a zeroth printing (revision 14), 10 Dec 2004"]
-incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+incorporated_into = "v4f2:7.2.1"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f2:7.2.1 maps its page from this draft (notes) and v4a:7.2.1 names v4f2:7.2.1 as fascicle_predecessor, pf2a:7.2.1 as aligned_from; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = []
 algorithms = [
 

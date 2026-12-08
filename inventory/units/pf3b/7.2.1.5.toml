@@ -7,7 +7,7 @@ pages = "25-50"
 exercise_pages = "41-50"
 answer_pages = "65-84"
 editions = ["pf3b zeroth printing (revision 15), 31 Mar 2005"]
-incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+incorporated_into = "v4f3:7.2.1.5"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f3:7.2.1.5 names this draft as draft_predecessor (research/inventory/v4f3-printed-units); was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [{ title = "Gray codes for set partitions", page = "27" }, { title = "The number of set partitions", page = "28" }, { title = "*Asymptotic estimates (starred)", page = "29" }, { title = "*Random set partitions (starred)", page = "36" }, { title = "*Partitions of a multiset (starred)", page = "38" }, { title = "Exercises", page = "41" }]
 algorithms = [
   { id = "pf3b:7.2.1.5:alg-H", label = "Algorithm H (Restricted growth strings in lexicographic order)", page = "26", steps = "H1, H2, H3, H4, H5, H6", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.26" },

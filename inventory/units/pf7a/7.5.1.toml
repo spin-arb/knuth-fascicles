@@ -5,7 +5,7 @@ title = "Bipartite matching"  # planned title; p.ix: 'Section 7.5.1 (“Bipartit
 parent = "pf7a:7.5"
 pages = "ix-xi"  # preface pages of pf7a
 editions = ["pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)"]
-incorporated_into = "unknown"  # a foretaste printed in the preface of a draft of 7.2.2.3
+incorporated_into = "v4f7:7.5.1"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f7:7.5.1 is aligned to this draft page for page (aligned_from); earlier basis: a foretaste printed in the preface of a draft of 7.2.2.3; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 algorithms = [
   { id = "pf7a:7.5.1:alg-H", label = "Algorithm H (Maximum bipartite matching)", page = "x-xi", steps = "see step list", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.x-xi; Index to Algorithms and Theorems p.262" }
 ]

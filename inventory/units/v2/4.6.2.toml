@@ -5,7 +5,7 @@ title = "Factorization of Polynomials"
 parent = "v2:4.6"
 pages = "439-461"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.6.2:alg-B", label = "Algorithm 4.6.2B", page = "441-442", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.6.2:alg-D", label = "Algorithm 4.6.2D", page = "447-448", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },

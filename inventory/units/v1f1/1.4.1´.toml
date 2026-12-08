@@ -7,7 +7,7 @@ pages = "52-66"
 exercise_pages = "65-66"
 answer_pages = "113-115"
 editions = ["v1f1 zeroth printing (revision 15), 15 Feb 2004 draft (fasc1.ps.gz)"]
-incorporated_into = "unknown"  # see _work.toml
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 'MMIX will also take the place of MIX in all subsequent editions of Volumes 1, 2, and 3'; no such edition is published; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "Using a memory stack", page = "57" },
   { title = "Using the register stack", page = "58" },

@@ -5,7 +5,7 @@ title = "Summary"
 parent = "v2:3"
 pages = "184-193"
 editions = ["Volume 2, third edition, 2002 ninth-printing generator revision; historical author code mirrored by TestU01"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = []
 programs = [
   { program = "ran_array / ran_start", url_path = "https://www-cs-faculty.stanford.edu/~knuth/programs/rng.c", standing = "provisional", evidence = "sources/registry.tsv:testu01-uknuth.c lines 398-497" },

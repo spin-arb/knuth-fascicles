@@ -7,7 +7,7 @@ pages = "1-112"  # printed pages = pf7a draft pages: 240 err4f7 keys naming an i
 exercise_pages = "113-157"
 answer_pages = "158-261"
 editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
-incorporated_into = "unknown"  # Volume 4C is not published; taocp.html: 4C 'is currently represented by' Fascicle 7
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): Volume 4C 'is currently represented by Volume 4 Fascicle 7'; 7.2.2.3 is in the outline of 'the remaining subvolumes, currently in preparation'; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 aligned_from = "pf7a:7.2.2.3"  # the draft unit this printed unit is aligned to, page for page
 subsections = [
   { title = "Related models", page = "2", level = 1, standing = "provisional", evidence = "pf7a:7.2.2.3 contents/run-in heading at this draft page; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv" },

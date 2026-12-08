@@ -7,7 +7,7 @@ pages = "0-28"
 exercise_pages = "29-37"
 answer_pages = "38-57"
 editions = ["pf0c pre-fascicle 0c, zeroth printing (revision 8), 30 January 2008 (copyright page; copyright 2006)"]
-incorporated_into = "v4a:7.1.2"  # provisional; basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; Fascicle 0 (2008) and Volume 4A (2011) pagination not established
+incorporated_into = "v4f0:7.1.2"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f0:7.1.2 maps its printed zone from this draft (cross_refs, notes) and v4a:7.1.2 names v4f0:7.1.2 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.2: Boolean evaluation' and section-number match; was v4a:7.1.2 before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "Section heading 7.1.2, epigraphs (Curtis 1962, Thoreau 1854) and Boolean chains", page = "0", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz p.0" },
   { title = "Optimum chains for n = 4", page = "3", level = 1, evidence = "sources/registry.tsv:fasc0c.ps.gz run-in heading p.3" },

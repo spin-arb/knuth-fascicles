@@ -5,7 +5,7 @@ title = "Evaluation of Powers"
 parent = "v2:4.6"
 pages = "461-485"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.6.3:alg-A", label = "Algorithm 4.6.3A", page = "462", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.6.3:alg-T", label = "Algorithm 4.6.3T", page = "692", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }

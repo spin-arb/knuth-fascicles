@@ -7,7 +7,7 @@ pages = "65-184"  # 65-183 = pf5c folios 1-119 +64 (observed segment, 28 err4b a
 exercise_pages = "124-184"  # start provisional (first draft exercise carried by the segment offset)
 answer_pages = "416-548"  # 419-548 observed (err4b answers 20-449); 416-418 = pf5c answer folios 120-122 +296, provisional
 editions = ["Volume 4B first edition (2022), as corrected through err4b.textxt (last change 2026); page keys from err4b heads and the publisher's contents"]
-incorporated_into = "unknown"
+incorporated_into = "none"
 aligned_from = "pf5c:7.2.2.1"  # the draft unit, page for page within each segment (research/inventory/v4b-printed-units/data/segments.tsv)
 fascicle_predecessor = "v4f5:7.2.2.1"  # the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f5 _work record)
 subsections = [

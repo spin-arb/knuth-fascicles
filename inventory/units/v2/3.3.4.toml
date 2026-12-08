@@ -5,7 +5,7 @@ title = "The Spectral Test"
 parent = "v2:3.3"
 pages = "93-119"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:3.3.4:alg-S", label = "Algorithm 3.3.4S", page = "102-103", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:3.3.4:alg-S′", label = "Algorithm 3.3.4S′", page = "582", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }

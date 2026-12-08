@@ -7,7 +7,7 @@ pages = "0-10"
 exercise_pages = "8-10"
 answer_pages = "11-14"
 editions = ["pf14a zeroth printing (revision -88), 18 Sep 2026"]
-incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.5.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; its excerpt v4f7:7.5.1 is printed but the section is not; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [{ title = "Historical remarks", page = "7" }, { title = "Exercises", page = "8" }]
 algorithms = [
   { id = "pf14a:7.5.1:alg-H", label = "Algorithm H (Maximum bipartite matching)", page = "4", steps = "H1, H2, H3, H4, H5, H6, H7, H8, H9, H10, H11, H12, H13, H14, H15, H16, H17", standing = "observed", evidence = "sources/registry.tsv:fasc14a.ps.gz p.4" }

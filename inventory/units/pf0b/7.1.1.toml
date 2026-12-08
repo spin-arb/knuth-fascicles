@@ -7,7 +7,7 @@ pages = "1-33"
 exercise_pages = "33-50"
 answer_pages = "51-77"
 editions = ["pf0b pre-fascicle 0b, zeroth printing (revision 14), 30 January 2008 (copyright page); preface dated 05 September 2005"]
-incorporated_into = "v4a:7.1.1"  # provisional; basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; Volume 4A pagination not established
+incorporated_into = "v4f0:7.1.1"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f0:7.1.1 maps its printed zone from this draft (cross_refs, notes) and v4a:7.1.1 names v4f0:7.1.1 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.1: Boolean basics' and section-number match; p.30 cites Table 2 as 'on page 71' while this draft prints it on p.25; was v4a:7.1.1 before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "7.1. Zeros and ones (opening of Section 7.1, with its epigraphs)", page = "1", level = 0, evidence = "sources/registry.tsv:fasc0b.ps.gz p.1" },
   { title = "7.1.1. Boolean basics (section heading)", page = "1", level = 1, evidence = "sources/registry.tsv:fasc0b.ps.gz p.1" },
