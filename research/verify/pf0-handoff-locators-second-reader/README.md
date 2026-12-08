@@ -47,3 +47,42 @@ digraph's naming on p.16 is re-read.
 readings. No record is changed. A negative control gives each term's share of the drafts' other pages.
 
 **Budget.** This session, lease to 2026-12-08T13:53Z; one fetch per draft; no paid source.
+
+## Result (2026-12-08)
+
+**The stop test is met: 6 of 6 locators agree** (`data/verdicts.tsv`; per-assertion rows in
+`data/results.tsv`; by-eye reads in `data/by-eye.tsv`). Both draft digests equal their registry pins
+(fasc0a `3fc8eac4...`, fasc0b `f704c4ba...`); folios at one constant shift (pf0a 9, pf0b 3;
+`data/folios.tsv`), as in the pf0-pf1 reading.
+
+- **A, draft reading.** Every row carries its subject on at least one listed draft page. The one
+  page-level miss, pf0a p.1 (both langford-pairs rows), is the chapter opener whose folio sits at the
+  foot, so the head rule cannot locate it; read by eye it opens with the Langford pairs problem
+  (231213) and the five basic questions. Two-sat's control share is loose (80%: the letters-only form
+  of "2SAT" is "sat"); pp.11 and 14 were read by eye and carry Krom clauses and "the 2SAT problem".
+- **B, local offset (frozen).** 4 informative keys within one page, all agreeing, 0 contradictions:
+  err4f0 4f0.56 "truth tables" on pf0b p.10 and 4f0.60 "in a paper" on p.14 (+46), and 4f0.8
+  "coding and cryptography" on pf0a p.8 (+0). The two v4a:7.1.1 rows and v4a:7 have no informative
+  key (err4a holds only post-2021 corrections; all4a-pre has no vendored old texts): "offset not
+  locally tested".
+- **Supplementary offset test** (`data/offsets.tsv`, enters no verdict): pf0b->v4f0 +46 8 agree,
+  0 contradict, 3 uninformative; pf0b->v4a +46 1 agree, 1 uninformative; pf0a->v4f0 +0 1 agree, 1
+  uninformative; pf0a->v4a +0 no keys. So the 7.1.1 offset +46 into Volume 4A is now confirmed by one
+  err4a key, where the pf0-pf1 reading had none.
+- **C, record integrity.** In all six rows the printed locator stands in `defined_in` beside its draft
+  locator.
+- **D, the cited all4a-pre rows.** Each of the four rows the author's check (b) cites describes
+  material that stands in the mirrored draft unit: display (4) on pf0a p.3, exercise 5's "exactly k
+  positions apart" on p.36, answer 8's Skolem variant on p.48 (all pf0a:7, the first two at offset 0
+  to the row's v4a page, as section7-pages.tsv has), and answer 54 on pf0b p.60 (7.1.1).
+- **E, the author's p.15/16 finding.** Partly differs: Fig. 6 ("The digraph corresponding to all
+  implications of (40) and (41)") and "This digraph does contain cycles" stand on p.15 in this
+  rendering; p.16 holds the general 2SAT construction, the strong-component lemma and Theorem K. The
+  record's `at = "pf0b:p15"` already names a page where the digraph appears; adding printed p.62 would
+  be an extension, not a correction. No edit is needed or made.
+
+**Standing.** Unchanged. The printed Fascicle 0 and Volume 4A are not read; the reading confirms the
+draft pages and the offsets at them, which is what the provisional (v4f0) and observed (v4a, through
+integrated errata rows) standings already claim.
+
+**Not done.** p.1's printed 4A page stays `unknown` (no observed alignment row, and none sought here).
