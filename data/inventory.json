@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "2e90db28414205ac372cd984073774c6fd1d373b",
+ "generated_from": "3b7d82adc4882b45904e4a50610e68fa3d735571",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -199871,7 +199871,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The printed sequence in answer 7 is named as d_0..d_2n before its description.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -199888,7 +199888,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "End of answer 43: girth 4 corrected to girth 3.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -199905,7 +199905,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Set A becomes \"Let A\" at the start of the answer.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -199922,7 +199922,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A stated divisibility condition is weakened from multiples of 4 to even numbers.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -199939,7 +199939,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Describes the roles of variables i and r more accurately (they delimit the available rows).",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -199956,7 +199956,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces all but the first paragraph of answer 105 with a corrected proof about Algorithm H.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -199973,7 +199973,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces the first paragraph of answer 108: the digraph version of Algorithm H is described as a list of changes to its steps.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -199990,7 +199990,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Open question replaced by a result: Chimani (2009, branch-and-cut) proved fewer than 12 crossings is impossible.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -200908,8 +200908,8 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
-   "summary": "Adds a pointer to Section 7.1.3, formula (83), after a displayed quantity.",
+   "standing": "observed",
+   "summary": "Adds a pointer to Section 7.1.3, formula (83), where the text introduces the bitwise formulas computing u and v from t.",
    "_file": "inventory/errata/err4f0.textxt/p97-134.tsv"
   },
   {
@@ -201129,7 +201129,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Reward wording changed from \"pay\" to \"award\".",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201146,7 +201146,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A cited publication year is corrected (1995 to 1994).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201180,7 +201180,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "New bracketed note on the epigraph's source explaining that the missing accents in the cited title are not an error (the 1770 edition first used them).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201214,7 +201214,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A research field is renamed in the text (discrete geometry and error-correcting codes in place of coding and cryptography).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201231,7 +201231,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces the bullet defining the cycle graph C_n: its edges, valid for n>=1, a true graph only for n>=3, a multigraph for n=1,2.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201248,7 +201248,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects the neighbourhood-graph criterion: the condition is that some circle through u and v encloses no other point, not that the smallest such circle does.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201265,7 +201265,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In the hypercube-as-product formula, the factors K_2 are written P_2.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201282,7 +201282,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Gives a corrected, more robust version of Algorithm H (realising a degree sequence as a graph): all four steps are reprinted.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201299,7 +201299,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A cited publication year is corrected (1993 to 1994).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201316,7 +201316,7 @@
    "nature": "math",
    "concepts": "satisfiability-problem",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Adds a new displayed formula (60), a set of exclusive-or and clause constraints arranged to parallel the earlier formula (57).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201333,7 +201333,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 2 raised from 18 to 20.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201350,7 +201350,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 18 raised from M23 to M26.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201367,7 +201367,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 23 raised from M21 to M23.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201384,7 +201384,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Warns that some copies show a stray ink blot on the rightmost illustration of exercise 43.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201401,7 +201401,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Ancestors become inclusive ancestors (a node counts as its own ancestor).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201418,7 +201418,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An assignment is written with the assignment arrow instead of an equals sign.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201435,7 +201435,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 78 raised from M26 to M27.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201452,7 +201452,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 105 raised from M34 to M38.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -201469,7 +201469,7 @@
    "nature": "math",
    "concepts": "satisfiability-problem",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A literal in the exercise's clause is changed (x3 to x4) to agree with the new formula (60).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -224196,6 +224196,43 @@
     "research/errata/err4f0-draft-align/tools/page_rows.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0-draft-align/"
+  },
+  {
+   "path": "research/errata/err4f0-pf0a-upgrade/",
+   "programme": "errata-resolution",
+   "title": "Investigation log: errata-resolution--err4f0-pf0a-upgrade",
+   "log": "research/errata/err4f0-pf0a-upgrade/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Reading each provisional err4f0 entry on the zone-mapped page of the free 2008 drafts raises 28 of 30 rows to observed (16 by the replaced reading, 11 by the named item, 1 by its anchor); err4f0 is now 93 of 95 observed.",
+     "evidence": "research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv; sources/registry.tsv:fasc0a.ps.gz,fasc0c.ps.gz",
+     "assumptions": "zone offsets of research/errata/err4f0-draft-align"
+    },
+    {
+     "kind": "observation",
+     "statement": "Printed v4f0 and pre-fascicle 0a agree line for line, not only page for page, in the Chapter 7 introduction (pp.3-44 = folios 3-44), its answers (pp.135-150 = folios 48-63) and front-matter page ix (= draft folio ix, the end of the draft Preface to Volume 4); pf0c folio 6 matches printed p.102 at line -17, consistent with the +96 text offset.",
+     "evidence": "research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv",
+     "assumptions": "line counts read by eye on pdftotext -layout output, discounting margin-index-only lines and display fragments"
+    },
+    {
+     "kind": "observation",
+     "statement": "Two err4f0 rows have no draft counterpart: printed x line 4 (Harary, Graph Theory, 1968; the draft has no folio x and prints that citation only as the fascicle-preface epigraph on folio iv) and printed 8 line 20 (Annals of Math.; absent from draft folios 7-9).",
+     "evidence": "research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv rows :12, :14",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "The earlier automated page readings of err4f0 (draft-errata-align-4f0-4a) agree with every one of the 11 in-range rows they could decide (10 readings found, :14 not found); the 17 rows they left page-only are decided here by eye.",
+     "evidence": "research/inventory/draft-errata-align-4f0-4a/data/errata-align-4f0-readings.tsv; research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv",
+     "assumptions": "the comparison was made after the verdicts were written"
+    }
+   ],
+   "tools": [
+    "research/errata/err4f0-pf0a-upgrade/tools/apply.py",
+    "research/errata/err4f0-pf0a-upgrade/tools/check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0-pf0a-upgrade/"
   },
   {
    "path": "research/errata/err4f1/",

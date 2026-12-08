@@ -21,8 +21,8 @@ Same section number in other works: v4a [§front-matter Front matter (title, cop
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err4f0.textxt:10`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-10) 4f0.ix line 9 (08.10.28) | amendment | 2008-10-28 | v4f0:pix:l9 | wording | Reward wording changed from "pay" to "award". | (provisional) |
-| [`err4f0.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-11) 4f0.ix line 17 (08.10.31) | bug | 2008-10-31 | v4f0:pix:l17 | bibliography | A cited publication year is corrected (1995 to 1994). | (provisional) |
+| [`err4f0.textxt:10`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-10) 4f0.ix line 9 (08.10.28) | amendment | 2008-10-28 | v4f0:pix:l9 | wording | Reward wording changed from "pay" to "award". | (observed) |
+| [`err4f0.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-11) 4f0.ix line 17 (08.10.31) | bug | 2008-10-31 | v4f0:pix:l17 | bibliography | A cited publication year is corrected (1995 to 1994). | (observed) |
 | [`err4f0.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-12) 4f0.x line 4 (08.10.31) | bug | 2008-10-31 | v4f0:px:l4 | bibliography | A cited publication year is corrected (1968 to 1969). | (provisional) |
 
 ← [§cover Cover](@works/v4f0/cover/) · [v4f0 contents](@works/v4f0/#contents) · [§index Index](@works/v4f0/index/) →
