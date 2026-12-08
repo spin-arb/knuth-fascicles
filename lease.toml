@@ -11,4 +11,4 @@ question = "Which of the Section 7.2.2 concept records with no Wikidata facet (o
 draws_on = ["inventory/concepts@66f125d9c8b2d87a53834d18f93166787b581a3d", "research/crosswalk/wikidata-7-2-1-generation@66f125d9c8b2d87a53834d18f93166787b581a3d"]
 checkpoint = "claude/project-thread-5skh67"
 base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
-released = false
+released = true
