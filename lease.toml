@@ -1,0 +1,14 @@
+id = "fascicle-inventory--v1-v3-contents-spans"
+holder = "claude-code"
+instance = "57a596ba7e25a99a"
+session = "31a5ad1e57e5"
+claimed_at = "2026-12-08T02:40:13+00:00"
+expires = "2026-12-08T08:40:13+00:00"
+owned_paths = ["research/inventory/v1-v3-contents-spans/", "inventory/units/v1/", "inventory/units/v2/", "inventory/units/v3/"]
+mechanisms = ["units:v1-v3:printed-contents-spans"]
+programmes = ["fascicle-inventory"]
+question = "Companion of errata-resolution--v1-v3-contents-units: give the Volume 1-3 section unit records their titles, parents and printed page spans from the free scanned contents pages, and add the section records the err1/err2/err3 rows newly need (e.g. v3:5.1.3, 5.5, 6.5, v3:answers)."
+draws_on = ["errata-resolution--v1-v3-contents-units"]
+checkpoint = "claude/project-thread-4vw2xb"
+base = "9a4fe01025ad33a260b1ef655e2eb17e71b08b09"
+released = false
