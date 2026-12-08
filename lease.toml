@@ -1,10 +1,10 @@
 id = "synthesise"
 holder = "claude-code"
-instance = "737ea9f6111495a0"
-session = "bd192525da4f"
-claimed_at = "2026-12-08T05:57:06+00:00"
-expires = "2026-12-08T07:42:06+00:00"
+instance = "03f2ec0e8417e51b"
+session = "0901e57f0b46"
+claimed_at = "2026-12-08T12:56:30+00:00"
+expires = "2026-12-08T15:56:30+00:00"
 owned_paths = []
 mechanisms = []
-base = "d2f746dcf23423cd70998537467d6ff57df191f0"
-released = true
+base = "27f536c9814102a6274e9020b956974073e4e192"
+released = false
