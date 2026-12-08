@@ -1,0 +1,14 @@
+id = "errata-resolution--err2-2e-resolution"
+holder = "claude-code"
+instance = "f6a4cbe929c1acbc"
+session = "867a6988729e"
+claimed_at = "2026-12-08T07:25:49+00:00"
+expires = "2026-12-08T13:25:49+00:00"
+owned_paths = ["research/errata/err2-2e-resolution/", "inventory/errata/err2-2e.ps.gz"]
+mechanisms = ["errata:err2-2e.ps.gz"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of err2-2e.ps.gz (Volume 2, 2nd edition errata, 1976-1997) to a row located in a v2e2 section by the 2nd-edition contents spans, or unknown with reason."
+draws_on = ["research/errata/archival-edition-changes@e668a14d8a304a590877a8f5ff6f1533685dff79"]
+checkpoint = "claude/project-thread-jl8b7l"
+base = "e668a14d8a304a590877a8f5ff6f1533685dff79"
+released = false
