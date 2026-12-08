@@ -1,7 +1,7 @@
 id	printed_key	kind	date	work	page	location	unit	item	nature	concepts	incorporated	standing	summary
 err1f1.textxt:55	1f1.52 line 14 (05.09.17)	improvement	2005-09-17	1f1	52	line 14	v1f1:1.4.1´	v1f1:p52:l14	wording	none	unknown	observed	'having less space' becomes 'occupying less space' in the motivation for subroutines.
 err1f1.textxt:56	1f1.53 line 8 (05.09.17)	improvement	2005-09-17	1f1	53	line 8	v1f1:1.4.1´	v1f1:p53:l8	wording	none	unknown	observed	'These MMIX instructions' becomes 'We'll see shortly that these MMIX instructions' (a forward reference).
-err1f1.textxt:57	1f1.54 line $-8$ (23.03.29)	bug	2023-03-29	1f1	54	line $-8$	v1f1:1.4.1´	v1f1:p54:l-8	notation	none	unknown	provisional	In the operand pattern '$,n' the n is set as a variable (italic) instead of as literal text.
+err1f1.textxt:57	1f1.54 line $-8$ (23.03.29)	bug	2023-03-29	1f1	54	line $-8$	v1f1:1.4.1´	v1f1:p54:l-8	notation	none	unknown	observed	In the operand pattern '$,n' the n is set as a variable (italic) instead of as literal text.
 err1f1.textxt:58	1f1.60 line 6 (18.12.17)	bug	2018-12-17	1f1	60	line 6	v1f1:1.4.1´	v1f1:p60:l6	wording	none	unknown	observed	'a PUSHJ subroutine' becomes 'a PUSHJ instruction'.
 err1f1.textxt:59	1f1.60 line $-3$ of {\eq(16)} (05.06.08)	bug	2005-06-08	1f1	60	line $-3$ of {\eq(16)}	v1f1:1.4.1´	v1f1:1.4.1´:eq-16	program	none	unknown	observed	Line 3 from the end of the listing (16) uses BN, not BNZ.
 err1f1.textxt:60	1f1.66 line 2 of exercise 13 (23.03.29)	amendment	2023-03-29	1f1	66	line 2 of exercise 13	v1f1:1.4.1´	v1f1:1.4.1´:ex-13	math	none	unknown	observed	Exercise 13 requires n to be nonnegative.
@@ -15,7 +15,7 @@ err1f1.textxt:67	1f1.76 lines $-15$ and $-14$ (11.06.03)	amendment	2011-06-03	1f
 err1f1.textxt:68	1f1.80 line {\it062\/} of the program (11.06.03)	amendment	2011-06-03	1f1	80	line {\it062\/} of the program	v1f1:1.4.3´	v1f1:p80	program	none	unknown	observed	The comment at program line 062 of the MMIX simulator reads 'clock' instead of 'cycle counter, rC'.
 err1f1.textxt:69	1f1.79 line $-9$ (19.02.15)	bug	2019-02-15	1f1	79	line $-9$	v1f1:1.4.3´	v1f1:p79:l-9	math	none	unknown	observed	A count is corrected from eight to seven.
 err1f1.textxt:70	1f1.80 line {\it068\/} of the program (09.04.19)	bug	2009-04-19	1f1	80	line {\it068\/} of the program	v1f1:1.4.3´	v1f1:p80	program	none	unknown	observed	The comment at program line 068 of the MMIX simulator is reworded as a plain sentence about setting t negative for a local register.
-err1f1.textxt:71	1f1.82 line 6 (05.05.19)	amendment	2005-05-19	1f1	82	line 6	v1f1:1.4.3´	v1f1:p82:l6	notation	bitwise-boolean-operations	unknown	provisional	A flag test uses the new bitwise AND symbol.
+err1f1.textxt:71	1f1.82 line 6 (05.05.19)	amendment	2005-05-19	1f1	82	line 6	v1f1:1.4.3´	v1f1:p82:l6	notation	bitwise-boolean-operations	unknown	observed	A flag test uses the new bitwise AND symbol.
 err1f1.textxt:72	1f1.82 lines {\it142--144\/} of the program (05.05.19)	amendment	2005-05-19	1f1	82	lines {\it142--144\/} of the program	v1f1:1.4.3´	v1f1:p82	notation	bitwise-boolean-operations	unknown	observed	At program lines 142-144 the AND with #ff uses the new symbol.
 err1f1.textxt:73	1f1.83 entire page (17.06.20)	bug	2017-06-20	1f1	83	entire page	v1f1:1.4.3´	v1f1:p83	figure	none	unknown	provisional	Layout: the whole page is to be shifted right so the page number aligns with the others.
 err1f1.textxt:74	1f1.83 line {\it158\/} of the program (05.05.19)	amendment	2005-05-19	1f1	83	line {\it158\/} of the program	v1f1:1.4.3´	v1f1:p83	notation	bitwise-boolean-operations	unknown	observed	At program line 158 the AND with #ffffff uses the new symbol.
@@ -28,5 +28,5 @@ err1f1.textxt:80	1f1.89 line $-4$ (20.06.29)	improvement	2020-06-29	1f1	89	line 
 err1f1.textxt:81	1f1.90 line 1 (11.06.03)	amendment	2011-06-03	1f1	90	line 1	v1f1:1.4.3´	v1f1:p90:l1	wording	none	unknown	observed	'clock, rC' becomes 'clock'.
 err1f1.textxt:82	1f1.90 line 5 (23.03.29)	bug	2023-03-29	1f1	90	line 5	v1f1:1.4.3´	v1f1:p90:l5	math	none	unknown	observed	The sign convention in the description of setting t is corrected to use the magnitude of t.
 err1f1.textxt:83	1f1.90 lines {\it580--584\/} of the program (11.06.04)	amendment	2011-06-04	1f1	90	lines {\it580--584\/} of the program	v1f1:1.4.3´	v1f1:p90	program	none	unknown	observed	At program lines 580-584 the constant #90 becomes #f0 in four places.
-err1f1.textxt:84	1f1.91 line 4 (11.06.04)	amendment	2011-06-04	1f1	91	line 4	v1f1:1.4.3´	v1f1:p91:l4	program	none	unknown	provisional	The constant #90 becomes #f0 in the text.
+err1f1.textxt:84	1f1.91 line 4 (11.06.04)	amendment	2011-06-04	1f1	91	line 4	v1f1:1.4.3´	v1f1:p91:l4	program	none	unknown	observed	The constant #90 becomes #f0 in the text.
 err1f1.textxt:85	1f1.92 last line of exercise 12 (20.06.29)	improvement	2020-06-29	1f1	92	last line of exercise 12	v1f1:1.4.3´	v1f1:1.4.3´:ex-12	wording	none	unknown	observed	The final line of exercise 12 says 'clocks and counters' for 'clocks'.
