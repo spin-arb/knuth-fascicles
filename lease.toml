@@ -11,4 +11,4 @@ question = "Which concepts does pre-fascicle 5a (Mathematical Preliminaries Redu
 draws_on = ["inventory/units/pf5a/mpr.toml@346d0f6a7aae00cbc883e674afff6720327bb8f9"]
 checkpoint = "claude/project-thread-r3yzlm"
 base = "346d0f6a7aae00cbc883e674afff6720327bb8f9"
-released = false
+released = true
