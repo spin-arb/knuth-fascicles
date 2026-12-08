@@ -60,7 +60,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err1-2e.ps.gz:466`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-191/errata/#err1-2e-ps-gz-466) | v1e2 | p. 583, answer 5 | answer | Answer 5 gives the number of series-parallel networks with n edges as 2cn (MacMahon). | (observed) |
+| [`err1-2e.ps.gz:466`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-191/errata/#err1-2e-ps-gz-466) | v1e2 | p. 583, answer 5 | answer | Answer 5 gives the number of series-parallel networks with n edges as 2cn (MacMahon). | (provisional) |
 | [`err4f4.textxt:54`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-191/errata/#err4f4-textxt-54) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-191/works/v4f4/) | p. 98, line 3 {(not line 2)} of step F4 in answer 99 | algorithm | Answer 99, step F4: the assignment to v_q uses k, dropping the xor with 1; the line is 3, not 2. | (observed) |
 | [`err4f4.textxt:17`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-191/errata/#err4f4-textxt-17) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-191/works/v4f4/) | p. 28, replacement for {\eq(54)} | figure | Replaces displayed equation (54), which defines four labelled graphs by picture, with corrected pictures (draft page 26). | (observed) |
 
