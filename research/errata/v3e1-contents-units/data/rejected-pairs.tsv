@@ -1,0 +1,12 @@
+answer_row	text_row	reason
+err3-1e.ps.gz:492	err3-1e.ps.gz:17	answer 19 on p.592 adds Feit's determinant for skew shapes (tableaux, 5.1.4, whose answers are on that page); 5.1.1's exercise 19 is Dedekind sums: same bulk date only
+err3-1e.ps.gz:642	err3-1e.ps.gz:17	a figure rectangle in answer 19 on p.676, among 6.2.3's answers; 5.1.1's exercise 19 shares only the bulk date 1976-05-14
+err3-1e.ps.gz:505	err3-1e.ps.gz:170	answer 14 on p.599 cites answer 5.2.2-16 and lies before 5.2.1's answers (p.600-605); 5.3.2's exercise 14 (M(3,n)) shares only the date
+err3-1e.ps.gz:521	err3-1e.ps.gz:347	answer 11 on p.606 (Sedgewick's maximum-exchange result, an exchange-sorting topic) lies among 5.2.x answers; 6.2.3's exercise 11 (balanced-tree node types) shares only the date
+err3-1e.ps.gz:523	err3-1e.ps.gz:348	answer 16 on p.607 is Sedgewick's exchange count in the final merge (5.2.2); 6.2.3's exercise 16 (nodes E and F) does not match
+err3-1e.ps.gz:641	err3-1e.ps.gz:120	answer 16 on p.676 is a balanced-tree deletion example (6.2.3); 5.2.2's exercise 16 does not match
+err3-1e.ps.gz:574	err3-1e.ps.gz:293	answer 22 on p.637 is about knockout trees (5.3.3); 6.2.1's exercise 22 (interpolation search) does not match
+err3-1e.ps.gz:609	err3-1e.ps.gz:168	answer 10 on p.664 is a bare reference among 5.4.9/5.5 answers (p.665); 5.3.2's exercise 10 shares only the bulk date 1976-05-14
+err3-1e.ps.gz:585	err3-1e.ps.gz:307	duplicate: the same answer pairs with the exercise-36 replacement row 320 in the same section
+err3-1e.ps.gz:488	err3-1e.ps.gz:22	T1: answer 25 on p.589 follows 5.1.2 and 5.1.3 anchors (pp.584-588); runs restated as descents is 5.1.3's subject, so the same-date pairing with 5.1.1's exercise 25 is dropped
+err3-1e.ps.gz:585	err3-1e.ps.gz:320	T1: answer 36 on p.640 (a to-appear reference given pages) lies among 5.3.4's answers (pp.641-643) before 5.4-6.1 anchors; the bulk-date pairing with 6.2.2's exercise 36 is dropped

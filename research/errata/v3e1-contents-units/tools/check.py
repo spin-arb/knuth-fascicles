@@ -44,6 +44,8 @@ for f in FILES:
     new.update(rows(open(INV + f).read()))
 assert old.keys() == new.keys(), "row set changed"
 changes = {r["id"]: r for r in csv.DictReader(open(D + "changes.tsv"), delimiter="\t")}
+answers = {r["id"]: r for r in csv.DictReader(open(D + "changes-answers.tsv"), delimiter="\t")}
+assert not set(changes) & set(answers)
 shared_d = {r["id"]: r for r in csv.DictReader(open(D + "shared.tsv"), delimiter="\t")}
 
 for i, n in new.items():
@@ -51,6 +53,14 @@ for i, n in new.items():
     diff = [k for k in o if o[k] != n[k]]
     if set(diff) - {"unit", "item", "standing"}:
         problems.append((i, "field changed", diff))
+    if i in answers:
+        c = answers[i]
+        if (c["unit"], c["item"], c["standing"]) != (n["unit"], n["item"], n["standing"]) or \
+                (c["old_unit"], c["old_item"], c["old_standing"]) != (o["unit"], o["item"], o["standing"]):
+            problems.append((i, "changes-answers.tsv disagrees"))
+        if not 571 <= int(n["page"]) <= 700 or o["unit"] != "v3e1:answers":
+            problems.append((i, "answer change outside the answer rule"))
+        continue
     if diff and i not in changes:
         problems.append((i, "changed but not in changes.tsv"))
     if not diff and i in changes:
@@ -114,6 +124,38 @@ for a in csv.DictReader(open("research/errata/err3-1e-resolution/data/anchors.ts
 if owner(571) != "answers":
     problems.append(("T0", "answers start"))
 
-print(len(changes), "changes;", len(problems), "problems")
+# part (b), stated independently: anchor sections from pairs.tsv (text side re-read from the
+# committed rows) and A2; T1; strict sandwich; provisional within the page's anchor bracket.
+rank = {u: k for k, (u, _) in enumerate(contents)}
+anc = {}
+for p_ in csv.DictReader(open(D + "pairs.tsv"), delimiter="\t"):
+    t = new[p_["text_row"]]
+    if t["standing"] != "observed" or t["unit"] != "v3e1:" + p_["section"]:
+        problems.append((p_["answer_row"], "pair text row not observed in its section"))
+    anc[p_["answer_row"]] = p_["section"]
+anc.update({"err3-1e.ps.gz:518": "5.2.1", "err3-1e.ps.gz:611": "5.5"})
+apts = sorted((int(new[r]["page"]), s_) for r, s_ in anc.items())
+for k, (pa, sa) in enumerate(apts):
+    for pb, sb in apts[k + 1:]:
+        if pb > pa and rank[sb] < rank[sa]:
+            problems.append(("T1", pa, sa, pb, sb))
+prov = {r["id"]: r["section"] for r in csv.DictReader(open(D + "provisional.tsv"), delimiter="\t")}
+for i, c in answers.items():
+    p = int(new[i]["page"])
+    sec = c["unit"].split(":", 1)[1]
+    if i in anc:
+        ok = sec == anc[i] and c["standing"] == "observed"
+    elif c["standing"] == "observed":
+        lo = max((q for q, s_ in apts if q < p and s_ == sec), default=None)
+        hi = min((q for q, s_ in apts if q > p and s_ == sec), default=None)
+        ok = lo is not None and hi is not None and all(s_ == sec for q, s_ in apts if lo <= q <= hi)
+    else:
+        b = [rank[s_] for q, s_ in apts if q < p]
+        a = [rank[s_] for q, s_ in apts if q > p]
+        ok = prov.get(i) == sec and (max(b) if b else 0) <= rank[sec] <= (min(a) if a else 10 ** 6)
+    if not ok:
+        problems.append((i, "answer placement not re-derived", sec, c["standing"]))
+
+print(len(changes), "text changes;", len(answers), "answer changes;", len(problems), "problems")
 for p in problems:
     print(p)
