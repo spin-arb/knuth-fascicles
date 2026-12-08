@@ -70,11 +70,17 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f1.textxt:40`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-40) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 108, line $-6$ | wording | Says transmogrified nodes are turned into (circled) 2-nodes. | (observed) |
 | [`err4f1.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-41) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 108, line $-2$ | wording | Makes the position of a node precise ('above t_2 at the right'). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | `research/crosswalk/prefascicle-facets-second-reader/` | 3 observation, 1 obstruction | 4 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68P05`](https://zbmath.org/classification/?q=cc%3A68P05) Data structures | related | (observed) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 ([`research/crosswalk/pf1b-msc-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1b-msc-second-reader)): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed |
-| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10010583.10010682.10010690` | related | (provisional) | concept 'Hardware → Electronic design automation → Logic synthesis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
-
-A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10010583.10010682.10010690` | related | (observed) | concept 'Hardware → Electronic design automation → Logic synthesis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Hardware → Electronic design automation → Logic synthesis' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
