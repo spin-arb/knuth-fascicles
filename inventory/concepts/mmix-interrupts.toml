@@ -1,0 +1,22 @@
+id = "mmix-interrupts"
+label = "MMIX trips and traps (interrupts)"
+aliases = ["trip", "trap", "TRIP", "TRAP", "RESUME", "trip handler", "trap handler"]
+type = "machine"
+summary = """MMIX's two kinds of program interruption: a trip transfers control to a handler in the user's own program (chiefly for enabled arithmetic exceptions), a trap to the operating system; special registers record the interrupted state and RESUME returns."""
+defined_in = ["v1f1:1.3.1´"]
+occurs_in = ["v1f1:1.3.2´", "v1f1:1.4.3´"]
+content = [
+  { kind = "definition", text = "Eight arithmetic exceptions in the order DVWIOUZX (integer divide check, integer overflow, float-to-fix overflow, invalid, floating overflow, underflow, division by zero, inexact). The low byte of rA holds their event bits, the next byte their enable bits, then two bits of rounding mode; the other 46 bits are zero.", at = "v1f1:p18", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.18" },
+  { kind = "method", text = "An exception whose enable bit is 0 just sets its event bit; an enabled one trips to location #10 for D, #20 for V, ..., #80 for X (the leftmost of several enabled exceptions wins); TRIP forces a trip to #00. On a trip rB gets $255, $255 gets rJ, rW the next address, rX has its sign bit set over the tripping instruction, and rY, rZ the operands (for a store, the address and the value).", at = "v1f1:p18", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.18" },
+  { kind = "method", text = "TRAP is the analogue for the operating system, using rBB, rWW, rXX, rYY, rZZ and the handler address in rT; dynamic traps from external interrupts (rK AND rQ nonzero) go to rTT. TRAP 0 (the all-zero tetrabyte) is the normal way to end a program, and other TRAP codes give the simulator's primitive input/output (Fopen, Fclose, Fread, Fgets, Fgetws, Fwrite, Fputs, Fputws, Fseek, Ftell).", at = "v1f1:p18", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.18-19, 40-43" },
+  { kind = "method", text = "RESUME 0: if rX is negative, continue at rW; if rX's leading byte is zero, execute the instruction in rX's lower half as though it stood at rW - 4 (usable even without an interrupt); other leading bytes ('ropcodes') are system actions. Exercise 1.4.3´-14 specifies ropcodes 1 (perform the inserted instruction with rY and rZ as operands) and 2 (set $X to rZ and raise a chosen set of exceptions).", at = "v1f1:p19", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.19, p.92 (exercise 1.4.3´-14)" },
+  { kind = "assumption", text = "IEEE floating point asymmetry: an underflow is reported only if the underflow trip is enabled or the result is also inexact; the simulator of Section 1.4.3´ enables its own underflow trip to record exact denormal results.", at = "v1f1:p89", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.89" },
+]
+relations = [
+  { rel = "requires", to = "mmix-computer", standing = "observed", evidence = "v1f1:1.3.1´ p.18 (sources/registry.tsv:fasc1.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68M07", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Mathematical problems of computer architecture'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "68N25", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Theory of operating systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

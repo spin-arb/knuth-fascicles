@@ -13,7 +13,7 @@ theorems = []  # no Theorem, Lemma or Corollary head in this section of the draf
 figures = []
 tables = []
 exercises = { count = 0, ranges = [] }  # the draft prints no exercises for this section
-defines = []  # concept records not yet written for this work (see the investigation findings)
+defines = ["mmix-computer"]
 uses = []
 cross_refs = []
 standing = "observed"

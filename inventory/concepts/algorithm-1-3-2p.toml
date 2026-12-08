@@ -1,0 +1,23 @@
+id = "algorithm-1-3-2p"
+label = "Algorithm 1.3.2´P (Print table of 500 primes)"
+aliases = ["Algorithm P (Section 1.3.2´)", "Program P", "table of primes by trial division"]
+type = "algorithm"
+summary = """Builds a table of the first 500 primes by trial division of odd candidates by the primes already found, stopping a candidate's trials once the quotient does not exceed the divisor, then prints them in 10 columns of 50; Program P is its MMIXAL realisation."""
+defined_in = ["v1f1:1.3.2´:alg-P"]
+occurs_in = ["v1f1:1.3.2´:prog-P", "v1f1:1.3.2´:fig-14", "v1f1:1.3.2´:fig-15", "v1f1:1.4.3´"]
+content = [
+  { kind = "contract", text = "Output: a title line and 50 lines holding PRIME[m], PRIME[50+m], ..., PRIME[450+m] as four-digit decimals; the table runs from 0002 to 3571 (the 500th prime), with 0229 heading the last row of the first column.", at = "v1f1:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.32; recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)" },
+  { kind = "method", text = "Steps P1-P8 fill the table: start with 2 and candidate 3; for each odd candidate n divide by PRIME[2], PRIME[3], ... until a remainder is zero (not prime) or the quotient is at most the divisor (prime, recorded); P9-P11 print.", at = "v1f1:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.32" },
+  { kind = "proof", text = "When no prime p = PRIME[k] so far divides n and the quotient q <= p, then n = pq + r < p^2 + p < (p+1)^2, so any prime divisor would exceed sqrt(n): n is prime. The table never runs short because Bertrand's postulate puts the next prime below p_k^2 + p_k.", at = "v1f1:p100", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.100 (answer 11)" },
+  { kind = "construction", text = "Program P counts registers toward zero (jj is negative and reaches 0 at the 500th prime), stores the table as wydes in the data segment, and converts to decimal by repeated division by 10 into a buffer preloaded with ' 0000'.", at = "v1f1:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.33-37" },
+  { kind = "data", text = "DIV in line 27 executes 9538 times; steps P1-P8 cost 641543 oops and P9-P11 124559 oops (excluding operating-system time), both recomputed exactly; the printed mems (10036 and 2804) recompute as 10037 and 2803 under Table 1's one mem per load or store, with the same total 12840.", at = "v1f1:p37", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.37; research/inventory/v1f1-concepts/data/checks-run.txt" },
+]
+relations = [
+  { rel = "requires", to = "mmixal", standing = "observed", evidence = "v1f1:1.3.2´ pp.32-37 (sources/registry.tsv:fasc1.ps.gz)" },
+  { rel = "requires", to = "mmix-timing-model", standing = "observed", evidence = "v1f1:1.3.2´ p.37 reports its cost in mems and oops (sources/registry.tsv:fasc1.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "11Y11", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Primality'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "11A41", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Primes'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

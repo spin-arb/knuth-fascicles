@@ -1,0 +1,21 @@
+id = "coroutine"
+label = "Coroutine"
+aliases = ["coroutine linkage", "one-pass versus multipass algorithm", "pipe", "filter"]
+type = "technique"
+summary = """Program components that call each other symmetrically, each resuming where it last stopped; subroutines are the special case that always restart at their beginning. On MMIX, two global registers and GO give linkage costing 3 upsilon each way, and n coroutines can replace an n-pass algorithm."""
+defined_in = ["v1f1:1.4.2´"]
+occurs_in = ["v1f1:1.4.3´"]
+content = [
+  { kind = "definition", text = "Coroutines A and B are activated by 'GO a,b,0' in A and 'GO b,a,0' in B, with a and b global registers; whichever is activated continues from the point after its last transfer.", at = "v1f1:p66", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.66-67" },
+  { kind = "example", text = "A code translator: input characters (whitespace <= #20 ignored) where a digit n means n+1 copies of the next character, terminated by a period, output in groups of three. 'a2b5e3426fg0zyw3210pq89r.' becomes 'abb bee eee e44 446 66f gzy w22 220 0pq 999 999 999 r.', and '1.' gives '.'. Coroutine In produces characters (calling subroutine NextChar), Out groups them; the program has 72 lines.", at = "v1f1:p67", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.67-70; example recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)" },
+  { kind = "limitation", text = "PUSHJ/POP suit subroutines but not coroutines: the register stack can become hopelessly entangled if two coroutines both use it (exercise 6); the example uses it only when In calls NextChar.", at = "v1f1:p70", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.70, p.73" },
+  { kind = "method", text = "Correspondence with multipass algorithms: an n-pass process with intermediate files can often be run as n coroutines in one pass (a Unix pipe of filters), and conversely; the multipass form is easier to design and divide among people and needs only one pass in memory at a time, the one-pass form avoids packing, writing, reading and unpacking intermediate data (Fig. 22).", at = "v1f1:p70", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.70-72" },
+]
+relations = [
+  { rel = "generalises", to = "subroutine", standing = "observed", evidence = "v1f1:1.4.2´ p.66 (sources/registry.tsv:fasc1.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68N19", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "68N15", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""
