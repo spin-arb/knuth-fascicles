@@ -50,3 +50,43 @@ the tools are copied from there with the population path changed.
 - *Re-verification before integration:* the mechanical script re-run on the final files must report
   no observed facet of the census failing M1-M2.
 - *Budget:* one session, about two hours; the HTTP limits above.
+
+**Amendment before judgement (2026-12-08T02:09Z).** The first Wikipedia `pageprops` requests were
+refused ("too many requests"; digest in `data/pins.sha256`); one spaced retry 45 s later succeeded
+(`data/wp-0.json`, `data/wp-1.json`, two requests in all). The mechanical script gained recognition of
+quoted titles with parentheses, OEIS "entry name" quotes and pairing of a Wikipedia page with the
+record's own Wikidata facet (`tools/mechanical.py` header lists the changes); the checks themselves
+are unchanged.
+
+## Result (2026-12-08T02:25Z)
+
+**Pins.** MSC2020 and CCS files fetched afresh match the frozen digests. OEIS: 10 distinct entries
+fetched by id, no refusal. Wikidata: one Query Service request for the 56 items on the population
+files (`data/wqs.json`). Wikipedia: 61 titles in two pageprops requests. Digests in `data/pins.sha256`.
+
+**Mechanical (`data/mechanical.tsv`): 241/241 pass M1.** M2: 233 match the quoted label, path, name,
+sitelink or item; 4 OEIS names are quoted prefixes; 4 MSC facets (52C20, 94A60, 11A63, 00A08) quoted no
+label, so the pinned label was recorded and is now quoted in their evidence. No code is missing, no
+item or page is a redirect, no label mismatches, and every Wikipedia page's `wikibase_item` is the
+record's own Wikidata facet.
+
+**Judgement (`data/judgements.tsv`): 216 agree, 25 agree-with-note, 0 disagree.** The notes are
+strength choices a third reader might make differently, not errors: specific solvers or structures
+recorded `closeMatch` or `relatedMatch` where `broadMatch` would also be defensible (CDCL Algorithm C,
+cyclic DPLL Algorithm D, the unique table as hash consing, the reliability polynomial as a
+pseudo-Boolean function, linear Boolean programming as integer programming); items that name a
+number sequence or a representation for a record about the structure it counts or the bijection it
+realises (Schröder–Hipparchus number, left-child right-sibling tree, noncrossing partition for the
+Kreweras lattice, Catalan's triangle for ballot numbers); Gray code and Tree (graph theory) as broad
+articles whose items' descriptions are narrower; Kirchhoff's theorem for a record that adds Knuth's
+aspects of product graphs; and two MSC associations (05C60 for comparator-inverter retracts, 92B20 for
+threshold functions).
+
+**Disposition.** All 241 facets raised from `provisional` to `observed` on the 102 files; evidence
+keeps the first-reader text and "match strength is a classification judgement" and appends this
+reading. Re-verification on the final files (`data/mechanical-final.tsv`): all 241 are `observed`
+and pass M1-M2. `software/validate/validate.py` reports 0 problems.
+
+**What remains provisional on pre-fascicle records.** Only the 36 facets whose evidence already
+records an earlier second (or third) reading that deliberately left them provisional (corrections
+awaiting another reader, unverified section anchors); they were outside this census.
