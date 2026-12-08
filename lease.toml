@@ -10,4 +10,4 @@ programmes = ["ontology-design", "fascicle-inventory"]
 question = "Independent RULES C4 review and integration of PR #203 (unit lineage schema change and its 225-record migration), by an agent other than its author"
 checkpoint = "claude/project-thread-6cy51r"
 base = "c90ab1abeb883475fd4ebbf0ed3a3c8fa32d8658"
-released = false
+released = true
