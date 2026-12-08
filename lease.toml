@@ -11,4 +11,4 @@ question = "Carry the draft locators of the 111 concept records keyed only to pf
 draws_on = ["research/inventory/v4f5-printed-units@e668a14d8a304a590877a8f5ff6f1533685dff79", "research/inventory/v4b-printed-units@e668a14d8a304a590877a8f5ff6f1533685dff79", "research/inventory/v4f6-v4f7-printed-units@e668a14d8a304a590877a8f5ff6f1533685dff79", "research/inventory/printed-pf7a-concept-locators@e668a14d8a304a590877a8f5ff6f1533685dff79"]
 checkpoint = "claude/project-thread-8knzst"
 base = "e668a14d8a304a590877a8f5ff6f1533685dff79"
-released = false
+released = true
