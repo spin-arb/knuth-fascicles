@@ -4,7 +4,7 @@ aliases = ["Stirling's formula"]
 type = "theorem"
 summary = """n! ~ sqrt(2 pi n) (n/e)^n (1 + 1/(12n) + 1/(288n^2) - ...), derived in Section 1.2.11.2; used in 7.2.1.4 to turn a composition bound into a lower bound on p(n) and in 7.2.1.5 in the asymptotics of Bell numbers."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4", "pf3b:7.2.1.5"]
+occurs_in = ["pf3b:7.2.1.4", "pf3b:7.2.1.5", "v4f3:7.2.1.4", "v4a:7.2.1.4", "v4f3:7.2.1.5", "v4a:7.2.1.5"]
 content = [
   { kind = "example", text = "Answer 33: with m = floor(sqrt(n)) Stirling's approximation turns the composition bound into ln p(n) >= 2 sqrt(n) - ln n - 1/2 ln 2 approximately.", at = "pf3b:p56", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.56" },
   { kind = "example", text = "7.2.1.5 equation (21): an asymptotic series obtained by the saddle point method agrees with Stirling's approximation, derived differently in 1.2.11.2-(19).", at = "pf3b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.31" }
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

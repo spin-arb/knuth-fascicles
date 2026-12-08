@@ -4,7 +4,7 @@ aliases = ["cover problem", "covering problem"]
 type = "problem"
 summary = """Choose options so that every item is covered at least once (usually as few or as cheap options as possible). In 7.2.2.1 it is the special case of MCC with multiplicity interval [1..M] and no secondary items, the 'cover problem' Knuth assigns to Section 7.2.2.6."""
 defined_in = []
-occurs_in = ["pf5c:7.2.2.1"]
+occurs_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 content = [
   { kind = "definition", text = "MCC with u_j = 1 and v_j = M for every primary item and no secondary items is the classical cover problem: every item covered at least once.", at = "pf5c:p29", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.29" }
 ]
@@ -15,3 +15,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

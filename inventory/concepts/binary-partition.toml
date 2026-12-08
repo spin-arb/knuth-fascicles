@@ -4,7 +4,7 @@ aliases = ["partition into powers of 2"]
 type = "mathematical-object"
 summary = """A partition of n all of whose parts are powers of 2; exercise 64 asks for a loopless Gray path through them in which each step replaces 2^k + 2^k by 2^(k+1) or back, and answer 64 gives the recursive rule of Colthurst and Kleber."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "definition", text = "Exercise 64: partitions of n into powers of 2.", at = "pf3b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.24" },
   { kind = "construction", text = "Answer 64: B(n) = B(n-1)^R 1, 2B(n/2) (2B the doubled parts, empty for odd n) is a Gray path from omega_(n-1) 1 to omega_n, where omega_n has q parts 2^k for n = 2^k q; B(8) runs 11111111, 2111111, ..., 44, 8.", at = "pf3b:p62", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.62" },
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

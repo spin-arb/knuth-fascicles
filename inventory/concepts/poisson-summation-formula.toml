@@ -4,7 +4,7 @@ aliases = ["Poisson's formula"]
 type = "theorem"
 summary = """sum_n f(n) equals sum_m of the Fourier transform of f at m, under conditions on f; Knuth uses it to prove Dedekind's functional equation for P(z) (Theorem 7.2.1.4D) and in exercises 26-27."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "theorem", text = "Stated with two alternative sufficient conditions on f; the function (27) built from ln P(e^-t) satisfies both, which proves Theorem D.", at = "pf3b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.7" },
   { kind = "limitation", text = "Knuth notes it is not a panacea for every summation problem.", at = "pf3b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.7" },
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

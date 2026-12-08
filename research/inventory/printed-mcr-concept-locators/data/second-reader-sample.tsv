@@ -1,0 +1,21 @@
+concept	printed_locator	printed_page	basis
+heap	v4b:7.2.2.1	117	content pf5c:p53 inside observed segment 7.2.2.1:text:1 (v4b-printed-units/data/segments.tsv), offset +64
+bulgarian-solitaire	v4f3:7.2.1.4	61	content pf3b:p25 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+doubly-linked-list	v4a:7.2.1.3	381	content pf3a:p27 inside observed segment 7.2.1.3:text:1 (v4a-printed-units/data/segments.tsv), offset +354
+durfee-rectangle	v4a:7.2.1.4	748	content pf3b:p52 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-9 (p.748) in v4a-printed-units/data/items.tsv
+strong-component	v4f7:7.2.2.3	81	term-pages pf7a:p81 inside observed page identity pf7a = v4f7 (v4f6-v4f7-printed-units/data/anchors-v4f7.tsv), offset +0
+ranking-and-unranking	v4a:7.2.1.4	412	content pf3b:p22 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+twelvefold-way	v4a:7.2.1.4	390	content pf3b:p0 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+major-index	v4f3:7.2.1.4	122	content pf3b:p63 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+stirling-approximation	v4f3:7.2.1.5	67	content pf3b:p31 inside observed zone 7.2.1.5:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+jacobi-symbol	v4f3:7.2.1.4	115	content pf3b:p56 inside observed zone 7.2.1.4:answers (v4f3-printed-units/data/page-zones.tsv), offset +59
+jacobi-cube-identity	v4f3:7.2.1.4	56	content pf3b:p20 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+poisson-summation-formula	v4a:7.2.1.4	397	content pf3b:p7 inside observed segment 7.2.1.4:text:1 (v4a-printed-units/data/segments.tsv), offset +390
+perfect-matching-problem	v4f5:7.2.2.1	100	content pf5c:p38 inside observed zone 7.2.2.1:text (v4f5-printed-units/data/page-zones.tsv), offset +62
+mixed-radix-number-system	v4a:7.2.1.4	760	content pf3b:p64 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-67 (p.760) in v4a-printed-units/data/items.tsv
+quasi-polynomial	v4f3:7.2.1.4	56	content pf3b:p20 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36
+hook	v4a:7.2.1.4	748	content pf3b:p52 holds pf3b:7.2.1.4 item aligned to v4a:7.2.1.4:ans-9 (p.748) in v4a-printed-units/data/items.tsv
+multiset-permutation	v4f3:7.2.1.3	4	content pf3a:p4 inside observed zone 7.2.1.3:text (v4f3-printed-units/data/page-zones.tsv), offset +0
+union-find	v4a:7.1.1	69	term-pages pf0b:p23 inside observed segment 7.1.1:text:1 (v4a-printed-units/data/segments.tsv), offset +46
+strong-component	v4f0:7.1.1	62	term-pages pf0b:p16 inside provisional zone v4f0:z3 (v4f0-published-unit-records/data/page-zones.tsv), offset +46
+generating-function	v4f3:7.2.1.4	41	content pf3b:p5 inside observed zone 7.2.1.4:text (v4f3-printed-units/data/page-zones.tsv), offset +36

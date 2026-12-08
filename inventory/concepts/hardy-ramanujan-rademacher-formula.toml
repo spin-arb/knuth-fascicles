@@ -4,7 +4,7 @@ aliases = ["Rademacher's series for p(n)"]
 type = "theorem"
 summary = """A convergent series for p(n) whose k-th term involves a modified Bessel function I_{3/2} and coefficients A_k(n); Hardy and Ramanujan found its asymptotic form (1918) and Rademacher made it convergent (1937). Equation (32) of 7.2.1.4."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "formula", text = "p(n) = (2 pi / (24n - 1)^(3/4)) sum_{k>=1} (A_k(n)/k) I_{3/2}((pi/k) sqrt((2/3)(n - 1/24))), equation (32), with A_k(n) given by (34).", at = "pf3b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.8" },
   { kind = "cost", text = "Odlyzko observed that for large n it is a near-optimal way to compute p(n) exactly.", at = "pf3b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.9" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

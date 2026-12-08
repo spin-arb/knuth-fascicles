@@ -3,7 +3,7 @@ label = "Rim representation of a partition"
 aliases = ["rim", "(p1...pt; q1...qt) form"]
 type = "notation"
 summary = """Represent a partition by the boundary path of its Ferrers diagram drawn as boxes, a bit string with n 0s and n 1s and exactly n inversions; grouping the runs gives the compact form (p1...pt; q1...qt) when the partition has t distinct parts."""
-defined_in = ["pf3b:7.2.1.4"]
+defined_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Replace the dots of the Ferrers diagram by boxes (a tableau shape as in 5.1.4) and walk the rim; down steps are 0s, right steps are 1s.", at = "pf3b:p4", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.4" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

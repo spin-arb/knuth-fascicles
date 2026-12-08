@@ -53,8 +53,8 @@ figures = [
 tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-112"], sidecar = "inventory/units/v4a/7.2.1.2.exercises.tsv", note = "draft pf2b has 112; the errata name exercises/answers up to 111; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by errata-named numbers; provisional
-defines = ["algorithm-7-2-1-2c", "algorithm-7-2-1-2e", "algorithm-7-2-1-2g", "algorithm-7-2-1-2h", "algorithm-7-2-1-2l", "algorithm-7-2-1-2p", "algorithm-7-2-1-2t", "algorithm-7-2-1-2v", "algorithm-7-2-1-2x", "plain-changes", "sims-table", "universal-cycle-of-permutations"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
-uses = ["alphametic", "cayley-graph"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
+defines = ["algorithm-7-2-1-2c", "algorithm-7-2-1-2e", "algorithm-7-2-1-2g", "algorithm-7-2-1-2h", "algorithm-7-2-1-2l", "algorithm-7-2-1-2p", "algorithm-7-2-1-2t", "algorithm-7-2-1-2v", "algorithm-7-2-1-2x", "plain-changes", "sims-table", "universal-cycle-of-permutations", "multiset-permutation"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
+uses = ["alphametic", "cayley-graph", "knights-tour"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "provisional"
 evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:fasc2b.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv", "research/inventory/v4a-printed-units/data/items.tsv"]

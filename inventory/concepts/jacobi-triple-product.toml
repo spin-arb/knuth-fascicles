@@ -4,7 +4,7 @@ aliases = ["triple product identity"]
 type = "theorem"
 summary = """prod_k (1 - u^k v^(k-1))(1 - u^(k-1) v^k)(1 - u^k v^k) = sum_n (-1)^n u^C(n,2) v^C(n+1,2) (equation (19)); setting u = z, v = z^2 gives Euler's pentagonal number theorem."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "formula", text = "Equation (19), summed over all integers n; with u = z and v = z^2 the left side becomes prod (1 - z^(3k-2))(1 - z^(3k-1))(1 - z^(3k)), see exercise 5.1.1-20.", at = "pf3b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.6" },
   { kind = "history", text = "Jacobi's proof is in section 66 of Fundamenta Nova Theoriae Functionum Ellipticarum (1829).", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" }
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

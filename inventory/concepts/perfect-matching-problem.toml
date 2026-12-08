@@ -4,7 +4,7 @@ aliases = ["perfect matching", "X2C problem"]
 type = "problem"
 summary = """Find a set of edges of a graph that contains every vertex exactly once; it is the exact cover problem whose options all have size 2 (X2C). Knuth defers efficient algorithms to Section 7.5.5."""
 defined_in = []
-occurs_in = ["pf5c:7.2.2.1", "pf9b:7.2.2.8"]
+occurs_in = ["pf5c:7.2.2.1", "pf9b:7.2.2.8", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 content = [
   { kind = "definition", text = "X2C: every option has two items, viewed as the edge between them; a solution is a perfect matching, a set of edges containing each vertex exactly once.", at = "pf5c:p38", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.38" },
   { kind = "data", text = "The complete graph K_2q has (2q-1)(2q-3)...(3)(1) = (2q)!/(2^q q!) perfect matchings; K_8 has 105.", at = "pf5c:p38", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.38" },
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

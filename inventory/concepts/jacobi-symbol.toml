@@ -4,7 +4,7 @@ aliases = ["(a/m)"]
 type = "notation"
 summary = """The generalisation (a/m) of the Legendre symbol to odd m, multiplicative in m (exercise 4.5.4-23); Lehmer used it to give explicit formulas for the Hardy-Ramanujan-Rademacher coefficients A_k(n) at prime powers k."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "formula", text = "Answer 28: Lehmer's explicit formulas for A_{p^e}(n) (p = 2, 3 and p >= 5) are written with the Jacobi symbol of exercise 4.5.4-23 and a sine or cosine of 4 pi m / p^e.", at = "pf3b:p56", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.56" }
 ]
@@ -14,3 +14,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

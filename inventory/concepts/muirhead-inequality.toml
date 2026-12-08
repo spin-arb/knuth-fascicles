@@ -4,7 +4,7 @@ aliases = ["symmetrical means inequality"]
 type = "theorem"
 summary = """For partitions alpha and beta of n with m parts, the symmetric mean of x^alpha is at least that of x^beta for all nonnegative x exactly when alpha majorizes beta; Muirhead's 1903 paper is the earliest known appearance of majorization."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "theorem", text = "Exercise 58 (symmetrical means): (1/m!) sum over permutations of x_p1^a1...x_pm^am >= the same with b's, for all x >= 0, iff alpha majorizes beta.", at = "pf3b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.24" },
   { kind = "proof", text = "Answer 58: necessity by setting x_1 = ... = x_k = x, the rest 1, and letting x grow; sufficiency by checking one covering step, where the difference is a nonnegative sum.", at = "pf3b:p61", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.61" },
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv
