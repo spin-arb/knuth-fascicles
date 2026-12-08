@@ -1,0 +1,34 @@
+# pf8a-second-reader: log
+
+> Investigation research/crosswalk/pf8a-second-reader/ of the knuth-fascicles inventory: 3 recorded findings, 3 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-170/research/crosswalk/pf8a-second-reader/
+
+Investigation `research/crosswalk/pf8a-second-reader/`.
+
+# pf8a-second-reader: log
+
+- **Record**: [`research/crosswalk/pf8a-second-reader/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/crosswalk/pf8a-second-reader/)
+- **Programme**: `classification-crosswalk`
+- **Log**: [`research/crosswalk/pf8a-second-reader/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader/LOG.md)
+- **Data files**: 4
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/crosswalk/pf8a-second-reader/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | unknown | data/check-a.tsv; data/facet-verdicts.tsv |
+| [2](#finding-2) | counterexample | unknown | data/relation-verdicts.tsv; pf8a p.7 |
+| [3](#finding-3) | operation | unknown | tools/check.py; tools/apply.py |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/apply.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader/tools/apply.py)
+- [`tools/check.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader/tools/check.py)
+- [`tools/probe.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader/tools/probe.py)
