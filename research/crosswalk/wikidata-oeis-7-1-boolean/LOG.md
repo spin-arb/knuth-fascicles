@@ -93,3 +93,9 @@ the denominator as 14; corrected afterwards (data/accuracy-check-summary.txt).
 ## Verdict
 Wikidata coverage of the Section 7.1 family rises from 0 of 101 to 70 of 101 (80 facets, provisional
 match strengths); OEIS gains 5 sequence facets on 3 records. No second reader.
+
+### Integration note (05:33Z)
+Merging origin/master (92ab0d51b8) conflicted in inventory/concepts/family-algebra.toml: the
+contested-placements consolidation (#159, whose hold declared no paths) withdrew its MSC2020 05A18
+facet. Resolved by keeping master's facets and appending this investigation's four; validate 0
+problems, frontier check 0 errors.
