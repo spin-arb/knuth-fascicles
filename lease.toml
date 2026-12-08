@@ -11,4 +11,4 @@ question = "Which concepts does pre-fascicle 0a (Section 7 draft) define that th
 draws_on = ["research/inventory/pf0a-combinatorial-intro@2e90db28414205ac372cd984073774c6fd1d373b"]
 checkpoint = "claude/project-thread-y8nfc6"
 base = "2e90db28414205ac372cd984073774c6fd1d373b"
-released = false
+released = true
