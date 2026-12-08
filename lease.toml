@@ -1,0 +1,14 @@
+id = "classification-crosswalk--msc-codes-extract-mpr"
+holder = "claude-code"
+instance = "1a3c68b621d92767"
+session = "1cdbead22901"
+claimed_at = "2026-12-08T04:13:03+00:00"
+expires = "2026-12-08T07:13:03+00:00"
+owned_paths = ["research/crosswalk/msc-codes-extract-mpr/", "inventory/vocabularies/msc2020/codes.tsv"]
+mechanisms = ["vocab:msc2020:codes-extract"]
+programmes = ["classification-crosswalk"]
+question = "Regenerate the attributed MSC2020 codes extract after the MPR first placements"
+draws_on = ["classification-crosswalk--mpr-first-placements"]
+checkpoint = "claude/project-thread-lvk9xp"
+base = "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"
+released = false
