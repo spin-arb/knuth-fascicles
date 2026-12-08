@@ -1,0 +1,2 @@
+entry	url	fetched	revision	entry_time	offset	sha256_of_json	value_used
+A123935	https://oeis.org/search?q=id:A123935&fmt=json	2026-12-08	10	2025-02-16T08:33:03-05:00	1	438930ebd860fe4c8652b6118d36dcb58c7bb84ad46065d5ff3979ea488a4130	a(8) = 62176 (8th term with offset 1: 0,0,16,0,164,1488,12756,62176)

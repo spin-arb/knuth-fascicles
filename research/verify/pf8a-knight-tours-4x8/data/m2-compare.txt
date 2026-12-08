@@ -1,0 +1,12 @@
+C1 row-1 cells 1-4	got=[7630, 2740, 2066, 3108]	printed=[7630, 2740, 2066, 3108]	agrees
+C2 row-2 cells 1-4	got=[0, 0, 0, 0]	printed=[0, 0, 0, 0]	agrees
+C3 total	got=62176	printed=62176	agrees
+C3 symmetry factor 4: total == 4*sum(C1)	got=62176	printed=62176	agrees
+C4 closed tours	got=0	printed=0	agrees
+C5 single-cycle tours	got=1904	printed=1904	agrees
+C6 max cycles	got=12	printed=12	agrees
+C6 tours attaining max	got=2	printed=2	agrees
+C6 relation t'_k = 31 - t_(31-k)	got=True	printed=True	agrees
+rows [[7630, 2740, 2066, 3108, 3108, 2066, 2740, 7630], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [7630, 2740, 2066, 3108, 3108, 2066, 2740, 7630]]
+hist [(1, 1904), (2, 7964), (3, 14486), (4, 16050), (5, 12134), (6, 6096), (7, 2386), (8, 882), (9, 194), (10, 62), (11, 16), (12, 2)]
+max tours [[0, 17, 27, 12, 29, 23, 6, 21, 31, 14, 4, 19, 2, 8, 25, 10, 16, 1, 11, 28, 13, 7, 22, 5, 15, 30, 20, 3, 18, 24, 9, 26], [5, 22, 7, 13, 28, 11, 1, 16, 26, 9, 24, 18, 3, 20, 30, 15, 21, 6, 23, 29, 12, 27, 17, 0, 10, 25, 8, 2, 19, 4, 14, 31]]
