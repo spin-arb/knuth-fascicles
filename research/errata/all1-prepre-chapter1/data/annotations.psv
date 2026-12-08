@@ -1,0 +1,217 @@
+5|@p|wording|none|The page count in the Library of Congress cataloguing data on the copyright page is raised by two (xx,650 to xx,652 pages).
+6|@p|wording|none|The preface's plan of the series no longer promises exactly three separate books for Volume 4 (4A, 4B, 4C) but several books (4A, 4B and so on).
+7|@p|wording|none|The preface's list of planned volumes gains chapter numbers for Volumes 6 and 7 (Chapters 11 and 12).
+8|@p|wording|none|The preface's offer of $2.56 to the first finder of each error is reworded from paying to awarding.
+9|@p|cross-ref|none|A page cross-reference inside step 2 of the flowchart in the preface (on how to read the series) points to the wrong roman pages and is shifted two pages earlier.
+10|@p|wording|none|A sentence in the notes on the exercises about mixing problem types is rewritten to say a motley mixture is often unfortunate.
+11|@p|wording|none|A phrase in the notes on the exercises gets an explicit subject (this distinction) in place of a bare pronoun.
+12|@p|wording|none|The notes on the exercises speak of later printings rather than later editions.
+13|@p|wording|none|The last line of the contents is replaced by two lines, listing Appendix C (Index to Algorithms and Theorems) with its page before the Index and Glossary.
+14|@p|typo|none|In lines 12-19 of the contents, section numbers such as 1.2.8 and 1.3 gain a trailing period for consistency.
+15|p|history|none|A year in parentheses on the chapter's first page is corrected from 1844 to 1843.
+16|p|history|none|In the account of the word's origin, a celebrated book is described as a celebrated Arabic text.
+17|p|typo|none|The transliterated title gains its hyphen and long-vowel mark (Kitab al-jabr with a macron).
+18|p|typo|none|A reference to step E3 of Algorithm E below Fig. 1 is lower-cased mid-sentence (step, not Step).
+19|p|notation|none|A displayed fraction in the worked trace of Euclid's algorithm is set inline as 544/119 = 4 + 68/119.
+20|p|math|none|Two mentions of the set of divisors in the discussion of Euclid's algorithm are made precise as the set of common divisors.
+21|eq-3|notation|none|In three places in Eq. (3) of Section 1.1 the function f is applied to a pair: f(sigma, j) becomes f((sigma, j)) twice and f(sigma, N) becomes f((sigma, N)) once.
+22|ex-5|wording|none|Exercise 5 says where a word appears after rather than in a passage.
+23|ex-5|wording|none|Exercise 5 asks for at least three items rather than exactly three.
+24|ex-9|exercise|none|Exercise 9's description of the initial-state set I is broadened from a single initial state to the set of initial states, each including the gcd program and its particular m and n.
+25|p|cross-ref|none|A bracketed note at the end of a paragraph in Section 1.2.1 gains a cross-reference to Section 7.2.1.4.
+26|p|math|none|In a base case on p.13 an exponent n-1 is corrected to 1-1 (phi to the 0 equals phi to the 1-1).
+27|p|wording|none|The statement of the extended Euclid algorithm in Section 1.2.1 is clarified: besides d it also computes two integers a and b that need not be positive.
+28|eq-7|math|none|Statement (7), the rule for verifying assertions attached to a flowchart's boxes, is replaced by a precise version: if an assertion on any arrow into a box holds before the box's operation, then all assertions on the relevant outgoing arrows hold after it.
+29|p|math|none|A list of variables m, n, c and r is completed by adding d.
+30|p|wording|none|Three phrases near the bottom of p.16 replace the word algorithm by method or procedure, and start the procedure with a stated set of values.
+31|p|bibliography|none|A reference in Section 1.2.1 is extended with an earlier source, The Penny Cyclopaedia volume 11 (1838), before the American Mathematical Monthly citation.
+32|p|math|none|A parenthetical clarification is added: a prime counts as the product of a single prime, itself.
+33|fig-5|history|none|The credit for the induction example illustrated in Fig. 5 moves from R. W. Floyd to Warren Lushbaugh, with a Mathematical Gazette 49 (1965) citation.
+34|p|notation|none|A multiplication dot is inserted before an opening parenthesis in lines 18 and 20.
+35|fig-5|figure|none|The Area part of Fig. 5 misses a middle term: 4*3*3^2 + 4*5*5^2 becomes 4*3*3^2 + 4*4*4^2 + 4*5*5^2.
+36|ex-13|math|none|In exercise 13 a condition in the stated state set is corrected from n = 0 to n > 0.
+37|p|math|none|In the definition of roots the variable is corrected from v to u (mth root of u).
+38|p|math|none|Rational numbers are given explicitly as r = p/q where they are introduced.
+39|p|math|none|An equation 1^x = 1 is corrected to b^x = 1.
+40|p|wording|none|The phrase the return is sharpened to the annual return in a compound-interest example.
+41|p|notation|none|A binary expansion is parenthesised and marked with its radix subscript 2.
+42|ex-26|exercise|none|Exercise 26 asks for a rigorous upper bound on the error rather than upper bounds on the accuracy.
+43|1.2.2:ex-30|new-exercise|none|A new exercise 30 is added at the end of Section 1.2.2: simplify a power of ln n whose exponent is a ratio of logarithms, for n > 1.
+44|1.2.3:p!|new-text|none|Text after Eq. (1) of Section 1.2.3 is expanded to define an empty sum as zero and to explain that the three-dots notation behaves peculiarly but sensibly in borderline cases (see exercise 1).
+45|1.2.3:p!|wording|none|A sentence about a double sum over j and k in Section 1.2.3 is reworded to name the sum explicitly rather than refer to the preceding sentence's example.
+46|1.2.3:p!|math|none|A sum from j = 1 to infinity is missing its summand; a_j is supplied.
+47|1.2.3:eq-3!|math|none|The bottom line of p.27 is replaced by the correct Eq. (3) of Section 1.2.3: a sum over R(j) equals the sum of two limits, over nonnegative and negative ranges of j.
+48|p|wording|none|The phrase the range is replaced by the relevant values.
+49|p|wording|none|Near the top of p.33 the range becomes relevant values, and a permutation of the range becomes such a permutation.
+50|p|math|none|An Iverson-bracket product's second range is corrected to 1 <= j <= i.
+51|p|exercise|none|Exercises 1-3 of Section 1.2.3 are replaced: a new [10] exercise on a_2 + ... + a_0 given that a_1 + ... + a_0 = 0, a [01] question on the sum's meaning when n = 3.14, and a new [13] exercise writing out two sums (over 0 <= n <= 5 and 0 <= n^2 <= 5) and explaining why they differ despite rule (b).
+52|ex-15|notation|none|n2^n in exercise 15 is written n x 2^n.
+53|ex-21|cross-ref|none|Exercise 21's reference to equations is corrected to (8) and (17).
+54|p|math|none|A matrix entry formula is corrected: a_ij = 1/(x_i + y_j), not 1/(x_i + y_i).
+55|1.2.4:p!|wording|none|A redundant word (both) is removed in line 6 of Section 1.2.4.
+56|p|typo|none|A comma is replaced by a period after modulo m.
+57|ex-6|typo|none|A spacing fix in the first line of exercise 6 (real numbers).
+58|ex-21|typo|none|A closing parenthesis is supplied after factors in exercise 21.
+59|1.2.4:ex-45|exercise|none|Exercise 45's hypothesis is stated explicitly: m and n are positive integers.
+60|1.2.4:ex-47|math|none|Exercise 47's congruence modulo 2 gains the exception that q is a multiple of p.
+61|1.2.4:ex-49|exercise|none|Exercise 49 specifies that the function f(x) is integer-valued.
+62|p|bibliography|none|The formula for the power of a prime dividing n! is credited with a citation to Legendre's Essai sur la Theorie des Nombres, second edition (Paris, 1808), page 8.
+63|p|bibliography|none|A citation of the 1808 Legendre work gains a page number, 219.
+64|fig-7|figure|none|Figure 7 receives better labels: coordinate pairs such as (1,1), (2,1), (3,2), (4,6) and axis numbering.
+65|eq-19|typo|none|A punctuation mark at the end of Eq. (19) is corrected from semicolon to period.
+66|p|history|none|The bracketed attribution of the rising and falling factorial-power notations is replaced: they are due to A. Capelli (1893) and L. Toscano (1939), with citations.
+67|p|history|none|Near the bottom of p.53 the Chinese name is given as Chu Shih-Chieh, and a sentence adds that Yang Hui in 1261 credited the triangle to Chia Hsien, whose work of about 1000 is lost.
+68|p|typo|none|The name Halayudha is spelled correctly; the list notes this affects the 12th to 14th printings only.
+69|p|history|none|A cited Sanskrit title is corrected from Chandah-sutra to Chandahsastra.
+70|p|history|none|The opening of p.54 is rewritten to credit Mahavira (Ganita Sara Sangraha, about 850) with rule (3) for binomial coefficients before Bhaskara's Lilavati of 1150.
+71|p|bibliography|none|A reference to Ettingshausen's book gains the section number 31.
+72|fig-8|figure|none|Typesetting of the caption of Figure 8: its second line should be in 9-point type.
+73|p|bibliography|none|A citation's place and year are reformatted as (Paris, 1772).
+74|p|bibliography|none|A page range in a citation gains part 1.
+75|p|history|none|The name Chu Shih-Chieh is given in Chinese order.
+76|p|bibliography|none|The British spelling Civilisation is restored in a cited book title.
+77|p|math|none|A special case is stated as m = 0 and n = -1 rather than only n = -1.
+78|p|math|none|A displayed binomial coefficient expression gains a factor 1/(n+1).
+79|p|bibliography|none|A page range in a citation is corrected to 233-247.
+80|p|typo|none|A misprint of or as of is corrected (r or less).
+81|ex-10|typo|none|The initial in the attribution (E. Lucas, 1877) in exercise 10 takes its accent.
+82|ex-17|typo|none|The name Chu-Vandermonde takes an en-dash.
+83|ex-31|exercise|none|Exercise 31 drops the restriction to nonnegative integers.
+84|ex-33|exercise|none|Exercise 33 is replaced: show (after Vandermonde, 1772) that the binomial formula also holds with falling and rising factorial powers.
+85|ex-56|math|combinatorial-number-system|The representation stated in exercise 56 (n as a sum of three binomial coefficients) is corrected with a different ordering of the parameters (a > b > c >= 0).
+86|ex-66|exercise|none|Exercise 66 is replaced by an HM30 exercise: for reals with x choose n equal to y choose n plus z choose (n-1), prove two inequalities relating x, y, z under stated bounds.
+87|ex-68|typo|none|The name is lower-cased as de Moivre.
+88|1.2.7:p|history|none|The opening of Section 1.2.7 on harmonic numbers adds that Chinese bamboo strips from before 186 B.C. already computed H_10 as an arithmetic exercise, citing C. Cullen, Historia Mathematica 34 (2007).
+89|p|cross-ref|none|A mention of the infinite series is given its equation reference 1.2.9-(17).
+90|p|notation|none|The Fibonacci sequence is written with angle-bracket sequence notation.
+91|p|history|none|The spelling Hemachandra is changed to Hemacandra.
+92|p|history|none|Johann Kepler is called Johannes Kepler.
+93|p|math|none|A bound at most k + 1 is corrected to at most k - 1.
+94|p|bibliography|none|A remark on sculpture gains a citation to T. A. Cook, The Curves of Life (1914), 420.
+95|p|bibliography|none|A citation is reformatted with its series abbreviation and place, (Paris, 1680).
+96|p|math|none|A divisibility statement's subscript is corrected from F_k to F_n.
+97|p|notation|none|Angle-bracket sequence notation is used for a sequence satisfying statement (8).
+98|p|wording|none|A quadratic equation is called a quadratic polynomial.
+99|p|history|none|The credit for solving linear recurrences after Eq. (14) is revised: D. Bernoulli (1728) with a citation, plus de Moivre (1722).
+100|p|cross-ref|none|The bottom line of p.86 gains a reference to exercise 34.
+101|1.2.9:p|typo|none|The name is lower-cased as de Moivre.
+102|1.2.9:p|typo|none|A stray closing parenthesis after a page range 125-169 is removed.
+103|p|math|none|A sum (a_0 + b_0) is corrected to the product (a_0 b_0).
+104|eq-13|math|none|The left side of Eq. (13) gains the condition n >= 0 alongside n mod m = r.
+105|eq-15|math|none|The lower limit of a sum in Eq. (15) is corrected from k >= 0 to k >= 1.
+106|ex-10|notation|none|Exercise 10 is to use the modern notation e_m in place of a_m throughout.
+107|ex-19|typo|none|Mismatched parenthesis sizes around 1/n - 1/(n+x) in exercise 19 are corrected.
+108|p|bibliography|none|A citation is reformatted to put the volume before (Paris, 1853).
+109|p|math|none|A subscript (n-k)k is corrected to (n-1)k.
+110|p|history|none|The attribution is corrected to T. N. Thiele in 1889 (not 1903), citing A. Hald in International Statistical Review 68 (2000).
+111|eq-23|math|none|A cumulant subscript in Eq. (23) is corrected (kappa_1 t^2 becomes kappa_2 t^2).
+112|p|math|none|A hypothesis is added before the exercises: f(t) >= 0 for all t in the domain of the random variable X.
+113|p|notation|none|The word probability is replaced by the symbol Pr.
+114|ex-14|typo|none|The name is lower-cased as de Moivre.
+115|ex-18|exercise|none|Exercise 18 drops the word distinct from its values.
+116|ex-18|math|none|Line 6 of exercise 18 is replaced by a corrected continued-fraction-like formula in z and partial sums of k_1, ..., k_n.
+117|ex-20|typo|none|A comma between a_1 and a_2 in exercise 20 is removed (a_1 a_2 ... a_n).
+118|1.2.11:p?|wording|none|After Eq. (1) the text names Euler's constant, with its pronunciation given in brackets, instead of a phonetic spelling.
+119|p|math|none|A term a_1 is corrected to a_1 n.
+120|p|typo|none|A plural is restored: all values.
+121|p|notation|none|Big Theta notation becomes Big Theta (with the symbol only, not the word notation).
+122|p|history|none|The statement that Jacques Bernoulli introduced the numbers is reworded: they were introduced to European mathematicians in James Bernoulli's work.
+123|p|typo|none|An equation number (9) is reset in the proper numeral style.
+124|p|notation|none|The function in a remainder term is corrected from f to f(x) with the m-th derivative indicated.
+125|p|math|none|The sign before an integral from 1 to infinity is corrected from plus-or-minus to minus.
+126|ex-3|math|none|A sign factor (-1)^m is removed from the Bernoulli-number term B_m/m! in exercise 3.
+127|1.2.11.2:ex-8|notation|none|In exercise 8 a logarithm of a factorial is set as ln (an + bn)!.
+128|1.2.11.2:ex-8|typo|none|A period is supplied at the end of exercise 8.
+129|p|math|none|A numeric coefficient over 8505 is corrected (its numerator from 1 to 16).
+130|ex-17|notation|none|The summation range in the display of exercise 17 is corrected to k >= 0.
+131|p|wording|none|The basic unit of information in MIX is called the basic unit of MIX data.
+132|p|wording|none|A footnote speaks of binary digits rather than binary bits.
+133|fig-13|figure|none|The bottom of Fig. 13 (MIX's input-output units) is redrawn: tape units U0-U7, disks and drums U8-U15, card reader, punch, line printer, typewriter and paper tape U16-U20.
+134|p|wording|none|A missing word is supplied: the right-hand portion of a register.
+135|p|typo|none|A comma after (store X) becomes a period, starting a new sentence.
+136|p|notation|none|A register is named rA rather than A.
+137|p|notation|none|The 10-byte number in the division instruction is identified as rAX.
+138|p|math|none|The quotient and remainder of the MIX division instruction are defined from rAX rather than rA.
+139|p|typo|none|The C in C = 48 + i is set in roman type.
+140|p|notation|none|The register is named rA in a field reference.
+141|p|wording|none|The text specifies that the comparison instructions are 42 in number.
+142|p|wording|none|The F field of a MIX instruction is said to be normally 1.
+143|p|wording|none|A clause about overlapping groups of locations in MOVE is reworded.
+144|p|typo|none|Spacing in a list of codes ending in 40 is corrected.
+145|p|typo|none|A plural is restored: registers A and X.
+146|p|cross-ref|none|A statement that something is unspecified is replaced by a reference to Section 4.2.1.
+147|p|cross-ref|none|A page reference on p.139 is reworded (on page 133); the list notes this concerns the 1st or 2nd printing.
+148|p|cross-ref|none|An unresolved page reference (??) is set to page 133; the list notes this concerns the 3rd to 5th printings.
+149|ex-13|typo|none|A closing quotation mark is supplied in exercise 13 after JNOV 1001.
+150|ex-23|wording|none|A missing word is supplied in exercise 23: the ability to load.
+151|1.3.1:p!|wording|none|The last line of the last exercise of Section 1.3.1 says that certain instructions cannot be used.
+152|p|notation|none|The three column names LOC, OP and ADDRESS are each quoted separately.
+153|p|cross-ref|none|A cross-reference is corrected from page 1 to page 96.
+154|p|wording|none|Two mentions of the program are changed to the algorithm.
+155|p|math|none|A list 25 and 35 is completed to 09, 25 and 35.
+156|p|wording|none|The assembly procedure gains the qualification that it may begin with con2.
+157|p|wording|none|ALF is described as a pseudo-operation rather than an operation.
+158|p|math|none|A list of numbers 42, 48 gains 50.
+159|p|typo|none|A stray period after that is is removed.
+160|p|typo|none|previous defined becomes previously defined in point 10.
+161|p|wording|none|The sentence promising a description of PL/MIX in Chapter 10 is deleted.
+162|ex-1|wording|none|Exercise 1 says what the algorithm is supposed to set rather than what you wish to set.
+163|ex-6|math|none|In exercise 6 the lower bound 1 <= d is made strict: 1 < d <= sqrt(n).
+164|ex-12|exercise|none|Exercise 12's rating is changed from M47 to HM42.
+165|p|wording|none|A bracketed remark about a date falling on a Sunday is made a parenthetical sentence.
+166|ex-20|wording|none|Exercise 20 says these lights rather than this traffic light.
+167|ex-21|typo|none|A misprint jumt is corrected to just in exercise 21.
+168|ex-21|history|none|The attribution in exercise 21 moves from Manuel Moschopoulos (Constantinople, about 1300) to Ibn al-Haytham (born in Basra about 965, died in Cairo about 1040).
+169|p|typo|none|A misprint is corrected: is white, not is what.
+170|p|wording|none|A card is said to correspond to the top row of the matrix.
+171|p|notation|none|The spacing in a formula at the top of p.166 should be made more consistent.
+172|alg-A|algorithm|none|Step A1 of Algorithm A (multiplying permutations) copies the input symbol rather than the element.
+173|p|typo|none|A bracketed instruction is corrected from See CURRENT to Set CURRENT.
+174|table-1|table|none|The first line of Table 1 should repeat the input formula (6).
+175|p|wording|none|A sentence is added that the method does not catch errors in the input.
+176|prog-A|program|none|A comment on line 30 of Program A speaks of the nonblank input symbol rather than element.
+177|p|wording|none|A sentence about inefficient uses of computing machinery is restructured.
+178|p|table|none|Lines -11 to -4 of p.170 are replaced by a table of eight rows giving line numbers and corrected relations (A = 1 + (C - 1), C = B + (A - B) and so on).
+179|p|math|none|A parenthetical illustration (it involves ...) is replaced by an explicit sum of terms such as 3F + 4G showing how they combine.
+180|p|typo|none|The species name is capitalised: Homo sapiens.
+181|prog-B|program|none|Line 26 of Program B: ENT3 1 is corrected to ENT3 0.
+182|alg-I|algorithm|none|The subscript of X in step I5 of Algorithm I (inverting a permutation in place) is corrected (the text dump shows a sign added before i).
+183|p|typo|none|A missing space before a cycle notation (1 6 3)(4 5) is supplied.
+184|p|typo|none|The name is lower-cased as de Moivre.
+185|p|history|none|A credit to W. A. Whitworth is extended to I. Todhunter's Algebra (second edition, 1860, section 762) as well.
+186|ex-6|exercise|none|The rating of exercise 6 is changed from M23 to M28.
+187|ex-11|math|none|A symbol pi^-1 in exercise 11 is corrected to pi.
+188|ex-12|math|none|A matrix size in exercise 12 is corrected from n x n to n x m.
+189|ex-22|notation|none|A colon in the notation P(n : k_1, k_2, k_3, ...) is replaced by a semicolon.
+190|ex-29|exercise|perfect-shuffle|Exercise 29 replaces the doubling permutation modulo 2n+1 by the perfect shuffle of {1, ..., 2n}, which takes (1, ..., 2n) to (2, 4, ..., 2n, 1, 3, ..., 2n-1).
+191|ex-30|math|none|A ratio in exercise 30 is corrected: (2^(d-1) - 1)(2n+1)/(2^d - 1) becomes (2^d - 1)(2n+1)/(2^(d+1) - 1).
+192|ex-31|exercise|none|Exercise 31: its rating changes from HM33 to HM38, m is required to exceed 1, and a misplaced exponent k is moved inside, giving m^(k+1) - (m-1)^k.
+193|p|wording|none|The description of a permutation by k going to (k + m) mod (m + n) is replaced by saying each x_k is replaced by x_p(k) with p(k) = (k + m) mod (m + n), for 0 <= k < m + n.
+194|ex-37|new-exercise|none|A new exercise 37 [M26] on even permutations: a permutation can be written as a product of an even number of 2-cycles iff it is a product of exactly two n-cycles.
+195|1.4.1:p|wording|subroutine|A phrase about the space saved by subroutines is reworded (by occupying less space).
+196|eq-10|program|subroutine|In the program fragment (10) the label EXIT C becomes EXITC.
+197|1.4.1:ex-6|exercise|subroutine|Exercise 6 is reworded: a subroutine naturally consumes more time and space than a hardware instruction would.
+198|p|notation|none|A register is named rJ rather than J.
+199|eq-3|notation|coroutine|The spaces between three-character groups in (3) should be wider.
+200|p|wording|coroutine|three-digit groups is corrected to three-character groups.
+201|p|typo|none|A stray superscript fragment after UNIX is removed and the registered mark set: UNIX(R) users.
+202|p|math|none|A list A, B and C is corrected to B, C and D.
+203|1.4.3:p|typo|interpretive-routine|The name TeX is typeset with its logo.
+204|1.4.3:p|typo|interpretive-routine|A registered mark on PostScript is set properly.
+205|1.4.3.1:p|typo|interpretive-routine|The closing parenthesis after the italic word emulator is set upright.
+206|p|program|none|A comment on line 009 of the simulator program is parenthesised (see line 033).
+207|p|program|none|In line 042 of the simulator program SPEC(1) is corrected to SPEC(10).
+208|p|program|none|Comments on lines 161 and 164 of the simulator program state that rI1 is the index of the simulated rA.
+209|p|typo|none|A missing opening quotation mark before ENTA -5,1 is supplied.
+210|p|cross-ref|none|An unresolved exercise reference (1.3.1-??) is set to 1.3.1-26; the list notes this affects the 3rd to 5th printings.
+211|p|program|none|In line 28 of the trace program JXL is corrected to JXNP.
+212|p|typo|none|A closing parenthesis is supplied after 52-53.
+213|fig-25|figure|none|Fig. 25 is redrawn: the ASSIGN steps A1-A3 and RELEASE step R1 above the buffer-control steps B1-B6.
+214|ex-1|exercise|none|Exercise 1 is divided into parts (a) and (b).
+215|p|typo|none|A period is supplied after necessary.
+216|p|bibliography|none|The machine name is written ILLIAC I.
+217|p|bibliography|none|A conference citation Nat. Conf. (1952) is replaced by its place and year (Toronto: 1952).
+218|p|bibliography|none|A sentence is added citing the trace routine for IBM's System/360 in A Compiler Generator by McKeeman, Horning and Wortman (Prentice-Hall, 1970), 305-363.
+219|p|bibliography|none|A citation Nat. Conf. is corrected to Nat. Meeting 13.
+220|p|history|none|The final paragraph's account of buffering is revised: the X1 computer with a Comp. J. 2 (1959) citation, and Dijkstra's 1959 doctoral thesis on synchronization primitives for long chains of buffers.
+221|p|typo|none|Two fixes in the quotation closing Chapter 1: About 1000 becomes About 1,000, and the problems new envisioned becomes problems now envisioned.
