@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "8d37b3ae390239af60519cc35af5d0c42b2059d7",
+ "generated_from": "d2f746dcf23423cd70998537467d6ff57df191f0",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -141111,7 +141111,9 @@
    "type": "mathematical-object",
    "summary": "Grains on the vertices of a digraph with a sink V0; any vertex holding at least its out-degree topples, sending one grain along each out-arc; avalanches terminate in a stable state independent of toppling order, and the recurrent states are counted by oriented spanning trees.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -144389,7 +144391,9 @@
    "type": "algorithm",
    "summary": "Generates all n-node binary trees directly as preorder link tables l1..ln, r1..rn (root always node 1), with fewer than 9 memory references per tree on average (W. Skarbek 1988; step B3 from J. Korsh).",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-B",
+    "v4a:7.2.1.6:alg-B"
    ],
    "occurs_in": [],
    "content": [
@@ -144485,7 +144489,9 @@
    "type": "algorithm",
    "summary": "Answer to exercise 99: a revolving-door Gray code for all spanning trees (or near trees) of a series-parallel graph, using focus pointers over the uneasy branch nodes and changing designated children cyclically.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-F",
+    "v4a:7.2.1.6:alg-F"
    ],
    "occurs_in": [],
    "content": [
@@ -144574,7 +144580,9 @@
    "type": "algorithm",
    "summary": "Determines an unknown monotone Boolean function from at most two evaluations per Christmas-tree row, by binary search on each row's threshold using the relative complements (Hansel 1966), which lie in earlier rows; worst-case optimal.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-H",
+    "v4a:7.2.1.6:alg-H"
    ],
    "occurs_in": [],
    "content": [
@@ -144670,7 +144678,9 @@
    "type": "algorithm",
    "summary": "Answer to exercise 22 (J. Korsh 2004): binary trees generated directly in linked preorder form in colex order of their run-length codes, as an alternative to Algorithm B.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-K",
+    "v4a:7.2.1.6:alg-K"
    ],
    "occurs_in": [],
    "content": [
@@ -144733,7 +144743,9 @@
    "type": "algorithm",
    "summary": "Generates all n-node binary trees (equivalently forests) so that each is obtained from its predecessor by one rotation, changing three links, at about 9 memory references per tree; node n roams back and forth over each (n-1)-node listing.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-L",
+    "v4a:7.2.1.6:alg-L"
    ],
    "occurs_in": [],
    "content": [
@@ -144857,7 +144869,9 @@
    "type": "algorithm",
    "summary": "Answer to exercise 25: the third 'very nice' Gray code for trees: all preorder link tables with exactly two links changing per step (one becomes zero, another nonzero), making node n a child of n-1 at both ends of each sublist; about 40% slower than Algorithm L in control overhead.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-M",
+    "v4a:7.2.1.6:alg-M"
    ],
    "occurs_in": [],
    "content": [
@@ -144925,7 +144939,9 @@
    "type": "algorithm",
    "summary": "A near-perfect Gray code for nested parentheses: each step changes one index z_j of a left parenthesis by 1 or 2, i.e. swaps () <-> )( or ()) <-> ))( locally, controlled by goal bits g_j.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-N",
+    "v4a:7.2.1.6:alg-N"
    ],
    "occurs_in": [],
    "content": [
@@ -145036,7 +145052,9 @@
    "type": "algorithm",
    "summary": "Generates all n-node oriented forests (all (n+1)-node rooted trees) as canonical parent-pointer sequences in decreasing lexicographic order of level codes, by decrementing the last nonzero level and cloning the subtree above it (Beyer and Hedetniemi 1980).",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-O",
+    "v4a:7.2.1.6:alg-O"
    ],
    "occurs_in": [],
    "content": [
@@ -145119,7 +145137,9 @@
    "type": "algorithm",
    "summary": "Lists all C_n nested strings of n parenthesis pairs in lexicographic order (')' < '('), changing on average only about a third of a pair per step beyond a trivial swap; refinements by I. Semba (1981).",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-P",
+    "v4a:7.2.1.6:alg-P"
    ],
    "occurs_in": [],
    "content": [
@@ -145215,7 +145235,9 @@
    "type": "algorithm",
    "summary": "Computes the prepostorder successor of a node and its level in a forest with PARENT, CHILD and SIB links in a bounded number of steps, so a full traversal is loopless.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-Q",
+    "v4a:7.2.1.6:alg-Q"
    ],
    "occurs_in": [],
    "content": [
@@ -145284,7 +145306,9 @@
    "type": "algorithm",
    "summary": "Builds a uniformly random N-node binary tree in linked form by N applications of Remy's insertion step, each one random integer in [0, 4n+1] and three link updates in a table where leaves are even and branch nodes odd.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-R",
+    "v4a:7.2.1.6:alg-R"
    ],
    "occurs_in": [],
    "content": [
@@ -145367,7 +145391,9 @@
    "type": "algorithm",
    "summary": "Visits all spanning trees of a connected multigraph in revolving-door order (each differs from its predecessor by one edge out, one in), implementing Feussner's contract/delete recursion on doubly linked arc lists with dancing-links deletion and a bridge test (M. J. Smith 1999).",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-S",
+    "v4a:7.2.1.6:alg-S"
    ],
    "occurs_in": [],
    "content": [
@@ -145525,7 +145551,9 @@
    "type": "algorithm",
    "summary": "Answer to exercise 20(b): Algorithm P adapted to list the preorder degree sequences b1...b_{3n+1} of all ternary trees with n internal nodes; Zaks notes index codes z with z_{k-1} < z_k <= 3k-2 are simpler still.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-T",
+    "v4a:7.2.1.6:alg-T"
    ],
    "occurs_in": [],
    "content": [
@@ -145615,7 +145643,9 @@
    "type": "algorithm",
    "summary": "Computes the Nth output of Algorithm P by walking from node nn to 00 in the ballot digraph, choosing ')' when N fits under C_p(q-1), with ballot numbers updated on the fly instead of a precomputed triangle (F. Ruskey 1978).",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-U",
+    "v4a:7.2.1.6:alg-U"
    ],
    "occurs_in": [],
    "content": [
@@ -145698,7 +145728,9 @@
    "type": "algorithm",
    "summary": "Generates a uniformly random nested string by a random worm walk from nn to 00 in the ballot digraph, going up with probability C_p(q-1)/C_pq, using only integers below n^2+n+1 (Arnold and Sleep 1980).",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-W",
+    "v4a:7.2.1.6:alg-W"
    ],
    "occurs_in": [],
    "content": [
@@ -145787,7 +145819,9 @@
    "type": "algorithm",
    "summary": "Answer to exercise 77: generates the rightmost elements of the Christmas tree pattern's rows in lexicographic order, i.e. the bit strings whose prefixes have at least half ones, with a P-like easy case.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-X",
+    "v4a:7.2.1.6:alg-X"
    ],
    "occurs_in": [],
    "content": [
@@ -145848,7 +145882,9 @@
    "type": "algorithm",
    "summary": "Answer to exercise 2 (after S. Zaks 1980): Algorithm P rewritten to produce the left-parenthesis indices z1...zn directly in the same order, with an easy case decrementing z_n.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:alg-Z",
+    "v4a:7.2.1.6:alg-Z"
    ],
    "occurs_in": [],
    "content": [
@@ -145910,7 +145946,9 @@
    "type": "algorithm",
    "summary": "Answer 16's five-step algorithm that visits all compositions of n with every part at most q, in decreasing lexicographic order; Narayana Pandita (1356) gave essentially this procedure with the strings reversed. It makes F^(q)(n+q-1) visits.",
    "defined_in": [
-    "pf4b:7.2.1.7:alg-N"
+    "pf4b:7.2.1.7:alg-N",
+    "v4f4:7.2.1.7:alg-N",
+    "v4a:7.2.1.7:alg-N"
    ],
    "occurs_in": [],
    "content": [
@@ -152115,7 +152153,9 @@
    "type": "sequence",
    "summary": "C_pq counts parenthesis strings with p '(' and q ')' that complete to nested strings, i.e. lattice paths from (p,q) to (0,0) staying in p <= q; it organises Algorithm P's recursion, unranking, random generation and the Christmas tree pattern's row counts.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -155266,7 +155306,9 @@
    "type": "algorithm",
    "summary": "R. J. Boscovich's 1747 method, the first published direct (successor-step) algorithm for integer partitions, visiting them in exactly the reverse of Algorithm 7.2.1.4P's order; his 1748 sequels restricted parts to a set S and generated partitions into m parts.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -155802,7 +155844,9 @@
    "type": "sequence",
    "summary": "C_n = binom(2n,n)/(n+1), the number of n-node forests, n-node binary trees and nested strings of n parenthesis pairs; 7.2.1.6 recalls its generating function and asymptotics and uses them to analyse every generator in the section.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -156220,7 +156264,9 @@
    "type": "mathematical-object",
    "summary": "An arrangement of all 2^n bit strings into binom(n,floor(n/2)) centred rows (saturated chains) and n+1 columns (by weight), built by a two-rows-from-one growth rule; it proves Sperner's theorem, underlies Hansel's monotone-function learner, and is described exactly by free parentheses.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -160112,7 +160158,8 @@
    "type": "mathematical-object",
    "summary": "An extended binary tree whose n+1 external nodes carry the labels 0..n; there are (2n)!/n! of them, each obtained in exactly one way by Remy's insertion step, which is why Algorithm R yields uniform random binary trees.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -162385,7 +162432,9 @@
    "type": "technique",
    "summary": "The bijection of Section 2.3.2 between n-node ordered forests and n-node binary trees (left link = leftmost child, right link = right sibling) on which 7.2.1.6 builds; the section adds conjugate, transpose and dual operations and alternative link conventions that make different generators natural.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -163112,7 +163161,9 @@
    "type": "historical-note",
    "summary": "A Japanese incense game (from about 1500) whose 52 outcomes are the set partitions of five scents, each drawn as a diagram of five vertical bars joined by horizontals and named after a chapter of the Tale of Genji; the earliest known systematic use of set partitions. The 42 diagrams without crossings correspond to Catalan objects.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -164331,7 +164382,8 @@
    "type": "historical-note",
    "summary": "C. F. Hindenburg and about a dozen followers (Leipzig, 1776-c.1800) who promoted combinatorial lists and formalism; they found Algorithm 7.2.1.4H, rediscovered Narayana's Algorithm 7.2.1.2L, and contributed Rothe's Morse-sequence successor and Klugel's permutation method (later Ord-Smith's), but little new mathematics, and gave combinatorics a bad name.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -165042,7 +165094,9 @@
    "type": "mathematical-object",
    "summary": "A partition of {1,...,n} that is not the union of a partition of {1,...,k} and one of {k+1,...,n} for any 0 < k < n; with no singleton blocks it is a 'complete' rhyme scheme that does not split into two poems. Counts 1, 1, 2, 6, 22, 92, 426, ... with generating function 1 - 1/B(z) in terms of the Bell numbers.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -165222,7 +165276,9 @@
    "type": "historical-note",
    "summary": "Pingala's Chandahsastra (before A.D. 400) gave procedures to find the index of any n-syllable pattern of short and long syllables and the pattern of any index, the earliest known ranking and unranking of binary n-tuples; Kedara (8th century) gave a step-by-step listing procedure, possibly the first explicit algorithm for combinatorial generation.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -165656,7 +165712,9 @@
    "type": "historical-note",
    "summary": "The traditional order of the 64 hexagrams (binary 6-tuples of yin and yang lines) in the I Ching, Knuth's opening example of an ancient list of binary n-tuples: arranged in reflection or complement pairs but otherwise unsystematic, in contrast to Shao Yung's lexicographic order of about A.D. 1060 and Yang Hsiung's ranked ternary tetragrams.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -165879,7 +165937,9 @@
    "type": "mathematical-object",
    "summary": "Order n-node forests by 'F coalesces F'' (nodes that are siblings in F' are siblings in F); sibling classes are exactly the noncrossing partitions of {1..n}, so this is the noncrossing-partition lattice, whose maximal chains count factorizations of an n-cycle.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -167447,7 +167507,9 @@
    "type": "historical-note",
    "summary": "Ramon Llull's method (c. 1274 onward) of identifying basic principles, coding them by letters and contemplating all their pairwise and triple combinations, drawn as complete graphs, stair-step charts and movable concentric wheels; extended by Kircher (1669) to complete bipartite graphs and echoed in Schillinger's musical system.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -167791,7 +167853,9 @@
    "type": "puzzle",
    "summary": "Bishop Wibold of Cambrai's dice game (c. 965) assigning one of 56 virtues to each multiset of three dice; Knuth uses it for the early knowledge of the 56 = C(8,3) throws and asks for the expected number of throws until every virtue has appeared, a coupon-collector problem with unequal probabilities.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -168618,7 +168682,9 @@
    "type": "theorem",
    "summary": "With C(G) the degree-minus-adjacency matrix, its eigenvalues ('aspects') 0 = alpha0 <= ... <= alpha_{n-1} give the number of spanning trees as alpha1...alpha_{n-1}/n; product graphs have sum aspects, which explains the 'round' spanning-tree counts of grids, cylinders, tori and cubes.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -170686,7 +170752,9 @@
    "summary": "Boolean functions nondecreasing in every variable; along each Christmas-tree row such a function is a step function, so it is determined by one threshold per row, which Hansel's algorithm finds with at most two evaluations per row and which bounds their number by 3^{M_n}.",
    "defined_in": [
     "pf0b:7.1.1",
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -171112,7 +171180,9 @@
    "type": "mathematical-object",
    "summary": "A sequence of short (one-beat) and long (two-beat) symbols with a fixed total number m of beats; there are F(m+1) of them. Indian prosodists listed, ranked and unranked them, finding the Fibonacci numbers; Hindenburg's school later generated them as the terms of continuants.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -172217,7 +172287,9 @@
    "type": "mathematical-object",
    "summary": "A string a1...a2n with n left and n right parentheses in which the kth '(' precedes the kth ')'; 7.2.1.6 uses it as the master encoding of forests and binary trees and gives five equivalent integer encodings (d, z, p, c and matchings) that all run through C_n values.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -173492,7 +173564,9 @@
    "type": "mathematical-object",
    "summary": "Forests in which only the parent relation matters (children unordered), given by parent pointers p1...pn; each has a unique canonical ordered representative (Scoins order: subtree level codes nonincreasing), which Algorithm O enumerates in decreasing lexicographic order.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -175483,7 +175557,9 @@
    "type": "technique",
    "summary": "Hybrid forest traversals that visit roots first on even levels and last on odd levels (or vice versa); consecutive nodes are always within distance 3, which gives Theorem S, a loopless successor routine (Algorithm Q) and the lucky/unlucky node theory.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -176511,7 +176587,8 @@
    "type": "mathematical-object",
    "summary": "Uniform distribution on the C_n n-node binary trees (or forests); 7.2.1.6 measures the average depth of each node by position and concludes that a random binary tree is on average the lower half of an ellipse n wide and 4 sqrt(n/pi) deep.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -176888,7 +176965,9 @@
    "type": "theorem",
    "summary": "If b1...bN are nonnegative integers with f = N - (b1+...+bN) > 0, exactly f cyclic shifts are valid preorder degree sequences of forests; this gives combinatorial proofs of Catalan formulas and a way to generate random forests with a prescribed degree distribution.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -178876,7 +178955,9 @@
    "type": "mathematical-object",
    "summary": "Binary trees whose nonnull right links are coloured white or black; S_n = 1, 1, 3, 11, 45, 197, ...; shrinking white links gives ordinary trees with n+1 leaves and no unary nodes, and a Gray code mixes rotations with Gray binary recolouring.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -179056,7 +179137,9 @@
    "type": "historical-note",
    "summary": "Seki's 1683 recursive scheme for listing the n! permutations split into 'alive' (even) and 'dead' (odd) ones, to write out determinants: basic permutations from the live ones of size n-1, then rotations and reflections. It works for n <= 4 and fails from n = 5; answer 8 gives a repair.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -179230,7 +179313,9 @@
    "type": "mathematical-object",
    "summary": "Two-terminal graphs built from single edges by serial and parallel superedges; represented by an alternating serial/parallel tree, their spanning trees and near trees obey simple product rules, so all of them can be listed without contraction or bridge tests (exercise 99 does it as a revolving-door Gray code).",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -180059,7 +180144,9 @@
    "type": "mathematical-object",
    "summary": "Sets of n-1 acyclic edges connecting all n vertices of a (multi)graph; their set obeys the contraction/deletion recursion S(G) = e S(G/e) U S(G\\e), which Feussner (1902) and Smith's revolving-door Algorithm S turn into generators, and their number is given by Laplacian eigenvalues.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -180295,7 +180382,9 @@
    "type": "theorem",
    "summary": "No clutter (antichain of subsets) of {1..n} has more than binom(n,floor(n/2)) members; the Christmas tree pattern proves it at once because a clutter meets each of its M_n chains at most once.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -180545,7 +180634,9 @@
    "type": "mathematical-object",
    "summary": "Order n-node forests by componentwise comparison of depth codes c1...cn; meet and join are componentwise min and max, the lattice is distributive, and its maximal chains are counted by standard Young tableaux of staircase shape.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -182032,7 +182123,9 @@
    "type": "mathematical-object",
    "summary": "Order n-node forests by F <= F' iff every node (in preorder) has at least as many descendants in F' as in F; this is a lattice whose meet is the componentwise minimum of scope coordinates and whose covering moves are rotations; its covering graph is the associahedron.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -184921,7 +185014,9 @@
    "type": "theorem",
    "summary": "Every connected graph's vertices can be listed cyclically with consecutive vertices at distance at most 3; for n > 2 this says G^3 is Hamiltonian. Proof: traverse a spanning tree in prepostorder. It guarantees a 'quasi-Gray code' for any family of patterns connected by short moves.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6:thm-S",
+    "v4a:7.2.1.6:thm-S"
    ],
    "occurs_in": [],
    "content": [
@@ -187468,7 +187563,9 @@
    "type": "puzzle",
    "summary": "How many of the 8! orderings of the words of Bauhuis's Latin hexameter 'Tot tibi sunt dotes, Virgo, quot sidera caelo' still scan as a hexameter? Prestet, Wallis, Leibniz, Whitworth and Hartley gave 2196, 3276, 3096, 2580 and 2880; James Bernoulli's 3312, found by what is now the backtrack method, is correct.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -187737,7 +187834,9 @@
    "type": "technique",
    "summary": "The local restructuring (A(alpha,beta),gamma) <-> (alpha,B(beta,gamma)) of a binary tree, which changes three links, preserves symmetric order (forest postorder), corresponds to one application of the associative law, and is the step of Algorithm L's Gray code and the covering relation of the Tamari lattice.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -188582,7 +188681,9 @@
    "type": "algorithm",
    "summary": "John Wallis's 1685 method for listing all factorizations of an integer, equivalently all partitions of a multiset of primes: order the divisors by number of prime factors and then colexicographically, take each divisor in decreasing order as first factor and recursively list the cofactor's factorizations whose first factor does not exceed it. With lexicographic divisor order it would be Algorithm 7.2.1.5M.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -189026,7 +189127,8 @@
    "type": "mathematical-object",
    "summary": "The sequence w0...w2n of a worm's depth while it crawls round a forest (+1 at each '(', -1 at each ')'); its plot is the forest's outline, a lattice path that tends to a Brownian excursion, and its statistics give the shape of a random forest.",
    "defined_in": [
-    "pf4a:7.2.1.6"
+    "pf4a:7.2.1.6",
+    "v4f4:7.2.1.6"
    ],
    "occurs_in": [],
    "content": [
@@ -189381,7 +189483,9 @@
    "type": "historical-note",
    "summary": "A ten-syllable Sanskrit nonsense word whose syllable quantities, short and long, contain every three-syllable meter exactly once, each just after its code name; traced at least to C. P. Brown's Sanskrit Prosody (1869), it is the earliest known appearance of a binary de Bruijn sequence.",
    "defined_in": [
-    "pf4b:7.2.1.7"
+    "pf4b:7.2.1.7",
+    "v4f4:7.2.1.7",
+    "v4a:7.2.1.7"
    ],
    "occurs_in": [],
    "content": [
@@ -245584,6 +245688,34 @@
     "research/inventory/prefascicles-8b-9c-12a-14a/tools/records_pf.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-8b-9c-12a-14a/"
+  },
+  {
+   "path": "research/inventory/printed-v4f4-concept-locators/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--printed-v4f4-concept-locators",
+   "log": "research/inventory/printed-v4f4-concept-locators/LOG.md",
+   "findings": [
+    {
+     "finding": "All 54 concept records drafted in pf4a:7.2.1.6 or pf4b:7.2.1.7 now name the printed v4f4 section (19 at item level), and 50 name the printed v4a section; 4 v4a placements stay unknown because their draft pages fall where the v4a offset changes.",
+     "evidence": "data/locators.tsv; tools/locate.py",
+     "standing": "provisional (3 v4f4 and 2 v4a item locators observed through errata)"
+    },
+    {
+     "finding": "The err4f4 index amendments confirm the v4f4 page offsets at nine pages located by concept records (pp.6, 23, 24, 50, 54, 63-66, 82, 106, 111), in both text and answer zones.",
+     "evidence": "data/index-check.tsv; sources/knuth/errata/err4f4.textxt index rows",
+     "standing": "observed"
+    },
+    {
+     "finding": "The MSC2020 codes extract had fallen 8 codes behind the concept records; regenerated here, then found already regenerated on master by #159 (165 codes after its withdrawals), byte-identical.",
+     "evidence": "inventory/vocabularies/msc2020/codes.tsv; MSC_2020.csv sha256 f7c88935...",
+     "standing": "observed"
+    }
+   ],
+   "tools": [
+    "research/inventory/printed-v4f4-concept-locators/tools/index_check.py",
+    "research/inventory/printed-v4f4-concept-locators/tools/locate.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-v4f4-concept-locators/"
   },
   {
    "path": "research/inventory/swar-byte-comparison/",

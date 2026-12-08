@@ -37,6 +37,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) |
+| defined | v4f4 [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7.2.1.7/) |
+| defined | v4a [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.7/) |
 
 ## Neighbourhood
 
@@ -55,6 +57,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf4b-history-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history-concepts/) | `research/inventory/pf4b-history-concepts/` | – | 3 |
+| [printed-v4f4-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-v4f4-concept-locators/) | `research/inventory/printed-v4f4-concept-locators/` | 3  | 2 |
 
 ## Classifications
 
