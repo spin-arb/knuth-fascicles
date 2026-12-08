@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 150 investigations: their recorded findings (677), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 151 investigations: their recorded findings (681), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 150
-- **Recorded findings**: 677
-- **Tool files**: 418
+- **Investigations**: 151
+- **Recorded findings**: 681
+- **Tool files**: 419
 - **Cited by concept records**: 58
 
 ## classification-crosswalk
@@ -55,6 +55,7 @@ The canonical records cite the investigations that established them. Each invest
 | [all1-prepre-resolution: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all1-prepre-resolution/) | 2 observation, 1 operation, 1 unknown | 6 | – |
 | [all4a-pre-draft-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/all4a-pre-draft-upgrade/) | 5 observation | 6 | – |
 | [all4a-pre-resolution: Knuth's earliest Volume 4A errata (2011 to Feb 2022), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/all4a-pre-resolution/) | – | 2 | – |
+| [archival-edition-changes: log](https://spin-arb.github.io/knuth-fascicles/research/errata/archival-edition-changes/) | 4 observation | 1 | – |
 | [err1: every entry of Knuth's Volume 1 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err1/) | 1 observation, 1 operation, 1 obstruction, 1 counterexample | 2 | – |
 | [err1f1: every entry of Knuth's Volume 1 Fascicle 1 (MMIX) errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err1f1/) | 3 observation, 2 counterexample, 1 operation, 1 lead | 2 | – |
 | [err1f1-draft-images: log](https://spin-arb.github.io/knuth-fascicles/research/errata/err1f1-draft-images/) | 3 observation, 1 obstruction | 2 | – |
