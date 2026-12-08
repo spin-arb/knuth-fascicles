@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "adbd3b7f92dae55051228bb1b677b16b785d3b6c",
+ "generated_from": "39a8bc778bd4f3bef003e41e6653e5ef955d264c",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -250653,6 +250653,49 @@
     "research/synthesis/coverage-feda89/tools/coverage.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/synthesis/coverage-feda89/"
+  },
+  {
+   "path": "research/synthesis/errata-convergence-feda89/",
+   "programme": "",
+   "title": "Errata convergence: does a longer fascicle life mean fewer errata in the hardcover? (8 December 2026)",
+   "log": "research/synthesis/errata-convergence-feda89/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "C1: R1 survives item-level classification. Of 415 hardcover errata in the 16 pair windows, 328 fall on carried-over material, 3 on material new to the hardcover (conjecture) and 84 are unknown; counting only carried-over bugs, long-exposure sections draw a median 0.10 of the fascicle's bugs against 0.56 for short exposure (0.14 against 0.55 on the pairs with at most 25% unknown rows).",
+     "evidence": "data/items.tsv; data/pairs.tsv; data/verdict.txt",
+     "assumptions": "counterparts rest on the integrated provisional alignments (exercise tables, unit records, page segments and zones)"
+    },
+    {
+     "kind": "observation",
+     "statement": "C2: R1 is not an artefact of the equal-window rule, the hardcover's reporting era, section length or item mix: in one fixed 640-day window the medians are 0.10 against 1.45; within 4A (one hardcover, one reporting era) 0.10 against 1.00; pages and answer shares overlap across the groups (Spearman pages vs ratio 0.06).",
+     "evidence": "data/confounds.tsv; data/verdict.txt",
+     "assumptions": "none"
+    },
+    {
+     "kind": "conjecture",
+     "statement": "C3: Exposure is inseparable from fascicle publication order inside 4A (Fascicles 2-4 in 2005-2006, 0-1 in 2008-2009, one hardcover in 2010), but 4B's short-exposure pairs from 2019 fascicles behave like 4A's, which argues against fascicle era as the cause.",
+     "evidence": "data/confounds.tsv (fascicle_first_year)",
+     "assumptions": "16 pairs from two hardcovers cannot show causation"
+    },
+    {
+     "kind": "observation",
+     "statement": "C4: Hardcover exercise errata fall on exercises the fascicle errata had already touched at 1.7 times the base rate (68 of 219 against 422 of 2,311 aligned exercises; z = 4.9). Long-exposure sections' few residual hardcover bugs fall mostly on touched material (15 of 21); short-exposure ones mostly on untouched material (65 of 103).",
+     "evidence": "data/pairs.tsv; data/verdict.txt",
+     "assumptions": "whether rework introduces bugs or long exercises attract errata in both eras is not separable here"
+    },
+    {
+     "kind": "prediction",
+     "statement": "C5: Recorded 2026-12-08 before any 4C errata: with L the dated span of Fascicle 7's errata when 4C's first erratum appears, 4C 7.2.2.3's bug ratio in the equal window will be >= 0.20 if L < 3 years (central 0.4-0.8) and <= 0.45 if L >= 4.8 years; either opposite outcome falsifies it.",
+     "evidence": "LOG.md (Dated prediction)",
+     "assumptions": "window and measure as synth.py"
+    }
+   ],
+   "tools": [
+    "research/synthesis/errata-convergence-feda89/tools/classify.py",
+    "research/synthesis/errata-convergence-feda89/tools/verdict.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/synthesis/errata-convergence-feda89/"
   },
   {
    "path": "research/synthesis/inventory-relations-723c43/",
