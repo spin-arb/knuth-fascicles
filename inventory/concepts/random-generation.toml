@@ -1,0 +1,21 @@
+id = "random-generation"
+label = "Random generation of combinatorial objects"
+aliases = ["uniform random sampling"]
+type = "technique"
+summary = """Produce one object of a class uniformly at random, typically by choosing parts with probabilities proportional to counts; for partitions Knuth gives Nijenhuis and Wilf's algorithm on the part-count representation, using a table of p(0..n)."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "method", text = "Exercise 47 (Nijenhuis and Wilf 1975): with p(0..n) tabulated, the algorithm builds the part counts c1...cn of a random partition step by step; answer 47 shows a pair (j, k) is chosen with probability k p(m - jk)/(m p(m)).", at = "pf3b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.21" },
+  { kind = "theorem", text = "Answer 47: by induction on n each partition arises with probability 1/p(n).", at = "pf3b:p58", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.58" },
+  { kind = "cost", text = "Answer 48: average running time of order n^(3/2); a more precise analysis is called desirable.", at = "pf3b:p58", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.58" }
+]
+relations = [
+  { rel = "applied-to", to = "integer-partition", standing = "provisional", evidence = "classification judgement: exercise 47 samples partitions" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a randomized algorithm" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to integer partitions in 7.2.1.4" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

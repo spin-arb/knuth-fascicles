@@ -1,0 +1,18 @@
+id = "generating-function"
+label = "Generating function"
+aliases = ["ordinary generating function", "power series generating function"]
+type = "technique"
+summary = """Encode a sequence a_0, a_1, ... as the power series sum a_n z^n and count by manipulating series; the chief tool of 7.2.1.4, from Euler's P(z) = prod 1/(1 - z^k) to the multivariate series of the exercises. Knuth treats the technique itself in Section 1.2.9."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "history", text = "Euler counted partitions of various kinds through their generating functions in papers of 1741 and later.", at = "pf3b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.5" },
+  { kind = "formula", text = "Partitions of n: sum p(n) z^n = 1/((1-z)(1-z^2)(1-z^3)...) = P(z), equation (17).", at = "pf3b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.5" },
+  { kind = "example", text = "Answer 12 proves Euler's distinct-parts/odd-parts theorem by cancelling factors in (1+z)(1+z^2)(1+z^3)... = 1/((1-z)(1-z^3)(1-z^5)...).", at = "pf3b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.52" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names generating functions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

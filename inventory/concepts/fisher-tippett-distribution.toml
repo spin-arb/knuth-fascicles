@@ -1,0 +1,18 @@
+id = "fisher-tippett-distribution"
+label = "Fisher-Tippett (Gumbel) distribution"
+aliases = ["Gumbel distribution", "double exponential distribution"]
+type = "mathematical-object"
+summary = """The extreme-value distribution F(x) = e^(-e^((a-x)/b)); the Erdos-Lehner limit law (43) for the number of parts of a random partition of n (Theorem 7.2.1.4E) has this form, with variance exactly 1 in Knuth's normalisation."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "theorem", text = "Answer 35: the Erdos-Lehner distribution (43) of Theorem E is of this type; with C = pi/sqrt(6) its mode is (1/C) ln(1/C), about -0.194, its median about 0.092, its mean (gamma - ln C)/C, about 0.256, and its variance zeta(2)/C^2 = 1 exactly; the distribution e^(-e^((a-x)/b)) is commonly called Fisher-Tippett.", at = "pf3b:p57", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.57" },
+  { kind = "history", text = "R. A. Fisher and L. H. C. Tippett, Proc. Cambridge Phil. Soc. 24 (1928); Knuth's index lists Gumbel under 'see Fisher'.", at = "pf3b:p57", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.57" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "60G70", match = "broadMatch", standing = "provisional", evidence = "code and label 'Extreme value theory; extremal stochastic processes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: extreme value theory" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a limit law for random partitions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

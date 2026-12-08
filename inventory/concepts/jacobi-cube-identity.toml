@@ -1,0 +1,20 @@
+id = "jacobi-cube-identity"
+label = "Jacobi's identity for prod (1 - z^k)^3"
+aliases = ["Jacobi's cube identity"]
+type = "theorem"
+summary = """prod_{k>=1} (1 - z^k)^3 = 1 - 3z + 5z^3 - 7z^6 + 9z^10 - ... = sum_n (-1)^n (2n+1) z^(n(n+1)/2), another formula of Jacobi's, derived from the triple product identity."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "formula", text = "Exercise 23: prod (1 - z^k)^3 = sum_{n>=0} (-1)^n (2n+1) z^(n(n+1)/2).", at = "pf3b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.20" },
+  { kind = "proof", text = "Answer 23: set u = w, v = z/w in (19), divide by 1 - w, and let w tend to 1 (legitimate for |z| < 1 and w near 1).", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" }
+]
+relations = [
+  { rel = "requires", to = "jacobi-triple-product", standing = "observed", evidence = "pf3b:7.2.1.4 p.20 (sources/registry.tsv:fasc3b.ps.gz): derived from (19)" }
+]
+facets = [
+  { scheme = "msc2020", code = "11P84", match = "broadMatch", standing = "provisional", evidence = "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity" },
+  { scheme = "msc2020", code = "11F20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Dedekind eta function, Dedekind sums' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the product is the cube of the Dedekind eta function up to a power of z" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

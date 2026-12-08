@@ -1,0 +1,20 @@
+id = "perfect-partition"
+label = "Perfect partition"
+aliases = []
+type = "mathematical-object"
+summary = """A multiset of positive integers summing to n with exactly n+1 submultisets, which are then partitions of 0, 1, ..., n each exactly once (MacMahon 1886); they correspond to ordered factorizations of n+1, as in mixed-radix notation."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "definition", text = "Exercise 67: {1,1,1,1,1}, {2,2,1} and {3,1,1} are perfect partitions of 5.", at = "pf3b:p25", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.25" },
+  { kind = "construction", text = "Answer 67: for n+1 = q1 q2 ... qr with every q_j >= 2, the multiset {(q1-1)*1, (q2-1)*q1, ..., (qr-1)*q1...q(r-1)} is perfect, and all perfect partitions arise so; the order of the factors matters; ", at = "pf3b:p64", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.64" }
+]
+relations = [
+  { rel = "requires", to = "mixed-radix-number-system", standing = "observed", evidence = "pf3b:7.2.1.4 p.64 (sources/registry.tsv:fasc3b.ps.gz): the correspondence is mixed-radix notation" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" },
+  { scheme = "msc2020", code = "11P81", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

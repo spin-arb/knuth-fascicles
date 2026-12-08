@@ -1,0 +1,18 @@
+id = "durfee-rectangle"
+label = "Durfee rectangle"
+aliases = []
+type = "mathematical-object"
+summary = """A rectangular analogue of the Durfee square that appears in the analysis of Sylvester's correspondence; its size t enters the formula pairing distinct-parts partitions with gaps against odd-parts partitions."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "construction", text = "Answer 14: in Sylvester's correspondence the parameter t is essentially the size of a 'Durfee rectangle'.", at = "pf3b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.52" }
+]
+relations = [
+  { rel = "requires", to = "durfee-square", standing = "observed", evidence = "pf3b:7.2.1.4 p.52 (sources/registry.tsv:fasc3b.ps.gz): named by analogy with the Durfee square" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

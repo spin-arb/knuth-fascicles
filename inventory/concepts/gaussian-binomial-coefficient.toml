@@ -1,0 +1,18 @@
+id = "gaussian-binomial-coefficient"
+label = "z-nomial (Gaussian binomial) coefficient"
+aliases = ["q-nomial coefficient", "Gaussian polynomial", "q-binomial coefficient"]
+type = "mathematical-object"
+summary = """The polynomial (n choose k)_z = (1-z^n)...(1-z^(n-k+1)) / ((1-z)...(1-z^k)), the generating function of partitions fitting in a k x (n-k) box; it reduces to the binomial coefficient at z = 1."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4", "pf3b:7.2.1.5"]
+content = [
+  { kind = "formula", text = "Answer 38: partitions with exactly m parts and largest part l have generating function z^(l+m-1) times the z-nomial coefficient (l+m-2 choose m-1)_z.", at = "pf3b:p57", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.57" },
+  { kind = "formula", text = "In 7.2.1.5 (answer on rook placements) q-nomial coefficients in y count free cells, giving y^((m-r)(n-r)) m!_y n!_y / ((m-r)!_y (n-r)!_y r!_y).", at = "pf3b:p73", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.73" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05A30", match = "broadMatch", standing = "provisional", evidence = "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus" },
+  { scheme = "msc2020", code = "11B65", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: binomial coefficients and q-identities" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

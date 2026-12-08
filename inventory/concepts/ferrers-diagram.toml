@@ -1,6 +1,6 @@
 id = "ferrers-diagram"
 label = "Ferrers diagram"
-aliases = ["Durfee square (largest square subarray)"]
+aliases = []
 type = "notation"
 summary = """The array of n dots with a_j dots in row j that pictures a partition, named after N. M. Ferrers (1853); its largest square subarray is the Durfee square, after W. P. Durfee (1882) (pf3b p.3, Fig. 28). Replacing dots by boxes gives the tableau shape behind the rim representation (p.4)."""
 defined_in = ["v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4"]

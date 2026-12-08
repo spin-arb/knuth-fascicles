@@ -1,0 +1,18 @@
+id = "dilogarithm"
+label = "Dilogarithm Li2(x)"
+aliases = ["Li2", "Euler's dilogarithm"]
+type = "mathematical-object"
+summary = """Li2(x) = x/1^2 + x^2/2^2 + x^3/3^2 + ...; it appears in the asymptotics of ln P(e^-t) and in Vershik's limit shapes, with the reflection identity Li2(x) + Li2(1-x) = zeta(2) - ln x ln(1-x)."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "definition", text = "Exercise 25 hint: Li2(x) = sum x^k/k^2 satisfies Li2(x) + Li2(1-x) = zeta(2) - (ln x) ln(1-x).", at = "pf3b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.20" },
+  { kind = "formula", text = "Answer 25: Euler's summation formula leaves the sum as Li2(e^-t)/t plus lower-order terms.", at = "pf3b:p55", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.55" },
+  { kind = "formula", text = "Answer 42: Vershik's limit-shape constant c involves sqrt(Li2(t)).", at = "pf3b:p58", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.58" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "33B30", match = "broadMatch", standing = "provisional", evidence = "code and label 'Higher logarithm functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: higher logarithm functions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

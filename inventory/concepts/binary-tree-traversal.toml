@@ -1,0 +1,18 @@
+id = "binary-tree-traversal"
+label = "Tree traversal order (preorder of a binary tree)"
+aliases = ["preorder", "tree traversal"]
+type = "technique"
+summary = """Visiting the nodes of a binary tree in a fixed order (preorder, inorder, postorder) as in Section 2.3.1; in 7.2.1.4 two binary trees contain all partitions, and preorder of the second gives lexicographic order."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "construction", text = "Exercise 10: (a) a binary tree containing every partition of every integer and (b) one containing all partitions of a given n.", at = "pf3b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.18" },
+  { kind = "theorem", text = "Answer 10: in (b) the partitions into m parts sit on level n - m in lexicographic order, and preorder of the whole tree gives lexicographic order.", at = "pf3b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.52" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05C05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: trees" },
+  { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: tree structures" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

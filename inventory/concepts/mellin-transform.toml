@@ -1,0 +1,18 @@
+id = "mellin-transform"
+label = "Mellin transform"
+aliases = []
+type = "technique"
+summary = """The integral transform f*(s) = integral_0^infinity f(t) t^(s-1) dt, which turns harmonic sums into products and, by residues, gives asymptotic expansions (Section 5.2.2); Knuth applies it to ln P(e^-t)."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "method", text = "Exercise 25(b): estimate ln P(e^-t) by Mellin transforms, with the dilogarithm as hint.", at = "pf3b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.20" },
+  { kind = "method", text = "Named with Euler's summation formula as the route to sharper estimates (Section 5.2.2).", at = "pf3b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.6" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "44A15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Special integral transforms (Legendre, Hilbert, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: special integral transforms" },
+  { scheme = "msc2020", code = "41A60", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotic expansions" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

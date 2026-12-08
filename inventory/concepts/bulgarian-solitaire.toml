@@ -1,0 +1,21 @@
+id = "bulgarian-solitaire"
+label = "Bulgarian solitaire"
+aliases = []
+type = "puzzle"
+summary = """A process on partitions: remove one card from each pile and form a new pile from them; every start ends in a cycle, and for triangular n = 1 + ... + m it reaches the fixed staircase m(m-1)...1 in at most m(m-1) steps."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "definition", text = "Exercise 70: n cards in piles; each step takes one card from every pile to form a new pile, mapping partitions of n to partitions of n.", at = "pf3b:p25", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.25" },
+  { kind = "theorem", text = "Answer 70: since the map is on a finite set the process reaches a cycle; many steps act as a cyclic shift of each northeast-southwest diagonal of the Ferrers diagram.", at = "pf3b:p64", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.64" },
+  { kind = "theorem", text = "Answer 71: when n = 1 + ... + m the start (m-1)(m-1)(m-2)...211 is at distance m(m-1) from the cyclic state, the maximum (Igusa 1985, Etienne 1991); Griggs and Ho conjectured a general maximum, verified for n <= 100.", at = "pf3b:p65", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.65" }
+]
+relations = [
+  { rel = "exemplifies", to = "integer-partition", standing = "observed", evidence = "pf3b:7.2.1.4 p.25 (sources/registry.tsv:fasc3b.ps.gz): a dynamical system on partitions of n" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: acts on integer partitions" },
+  { scheme = "msc2020", code = "00A08", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a card game" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

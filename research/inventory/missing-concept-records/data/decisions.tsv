@@ -1,0 +1,57 @@
+reference	decision	target	reason	evidence
+doubly-linked-list	created	doubly-linked-list	relation target with no record; Knuth uses it at the located pages.	sources/registry.tsv:fasc5c.ps.gz p.1
+heap	created	heap	relation target with no record; Knuth uses it at the located pages.	sources/registry.tsv:fasc5c.ps.gz p.53
+branch-and-bound	created	branch-and-bound	relation target with no record; Knuth uses it at the located pages. The name is a classification; Knuth describes the method without it.	sources/registry.tsv:fasc5c.ps.gz p.54
+bitwise-operations	merged	bitwise-boolean-operations	"the existing record already carries the alias ""bitwise operations"" and covers AND/OR/XOR on words; algorithm-7-2-2-1n uses bit-vector AND and OR (pf5c pp.63-64)"	inventory/concepts/bitwise-boolean-operations.toml; sources/registry.tsv:fasc5c.ps.gz p.64
+involution	created	involution	relation target with no record; Knuth uses it at the located pages.	sources/registry.tsv:fasc9b.ps.gz p.1
+multiset-permutation	created	multiset-permutation	relation target with no record; Knuth uses it at the located pages.	sources/registry.tsv:fasc2b.ps.gz p.1
+perfect-matching-problem	created	perfect-matching-problem	relation target with no record; Knuth uses it at the located pages.	sources/registry.tsv:fasc5c.ps.gz p.38
+set-cover-problem	created	set-cover-problem	relation target with no record; Knuth uses it at the located pages.	sources/registry.tsv:fasc5c.ps.gz p.29
+term:generating-function	created	generating-function	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.5
+term:z-nomial-theorem	created	z-nomial-theorem	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.53
+term:distinct-part-partition	created	distinct-part-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.19
+term:rim-representation	created	rim-representation	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.4
+term:hook	created	hook	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.53
+term:durfee-square	created	durfee-square	term with no record; located in the cited page; it was an alias of ferrers-diagram, which drops the alias now that the notion has its own record	sources/registry.tsv:fasc3b.ps.gz p.3
+term:poisson-summation-formula	created	poisson-summation-formula	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.7
+term:hardy-ramanujan-rademacher-formula	created	hardy-ramanujan-rademacher-formula	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.8
+term:gaussian-binomial-coefficient	created	gaussian-binomial-coefficient	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.57
+term:random-generation	created	random-generation	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.21
+term:ranking-and-unranking	created	ranking-and-unranking	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.22
+term:bulgarian-solitaire	created	bulgarian-solitaire	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.25
+term:twelvefold-way	created	twelvefold-way	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.0
+term:optimally-balanced-partition	created	optimally-balanced-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.17
+term:binary-tree-traversal	created	binary-tree-traversal	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.18
+term:restricted-partition	created	restricted-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.52
+term:euler-distinct-odd-partition-theorem	created	euler-distinct-odd-partition-theorem	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.18
+term:partition-bijection	created	partition-bijection	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.18
+term:durfee-rectangle	created	durfee-rectangle	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.52
+term:self-conjugate-partition	created	self-conjugate-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.18
+term:joint-partition	created	joint-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.19
+term:ramanujan-1psi1-summation	created	ramanujan-1psi1-summation	term with no record; located in the cited page; Knuth uses the notion without this name, which the record states	sources/registry.tsv:fasc3b.ps.gz p.54
+term:basic-hypergeometric-series	created	basic-hypergeometric-series	term with no record; located in the cited page; Knuth uses the notion without this name, which the record states	sources/registry.tsv:fasc3b.ps.gz p.19
+term:sum-of-divisors-function	created	sum-of-divisors-function	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.19
+term:jacobi-triple-product	created	jacobi-triple-product	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.6
+term:jacobi-cube-identity	created	jacobi-cube-identity	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.20
+term:ramanujan-congruences	created	ramanujan-congruences	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.20
+term:dyson-rank	created	dyson-rank	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.55
+term:euler-summation-formula	created	euler-summation-formula	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.6
+term:mellin-transform	created	mellin-transform	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.20
+term:dilogarithm	created	dilogarithm	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.20
+term:jacobi-symbol	created	jacobi-symbol	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.56
+term:quasi-polynomial	created	quasi-polynomial	term with no record; located in the cited page; Knuth uses the notion without this name, which the record states	sources/registry.tsv:fasc3b.ps.gz p.56
+term:composition	created	integer-composition	"created under the unambiguous id integer-composition (a bare ""composition"" collides with functional composition); the sidecar link is rewritten"	sources/registry.tsv:fasc3a.ps.gz p.2
+term:stirling-approximation	created	stirling-approximation	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.56
+term:fisher-tippett-distribution	created	fisher-tippett-distribution	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.57
+term:bonferroni-inequalities	created	bonferroni-inequalities	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.57
+term:limit-shape	created	limit-shape	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.12
+term:landau-tournament-theorem	created	landau-tournament-theorem	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.23
+term:gale-ryser-theorem	created	gale-ryser-theorem	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.24
+term:muirhead-inequality	created	muirhead-inequality	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.24
+term:binary-partition	created	binary-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.24
+term:finite-abelian-group	created	finite-abelian-group	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.24
+term:p-partition	created	p-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.24
+term:major-index	created	major-index	term with no record; located in the cited page; Knuth calls it the index of a permutation (Section 5.1.1)	sources/registry.tsv:fasc3b.ps.gz p.63
+term:perfect-partition	created	perfect-partition	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.25
+term:mixed-radix-number-system	created	mixed-radix-number-system	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.64
+term:sum-product-equation	created	sum-product-equation	term with no record; located in the cited page	sources/registry.tsv:fasc3b.ps.gz p.25

@@ -1,0 +1,21 @@
+id = "durfee-square"
+label = "Durfee square"
+aliases = ["trace of a partition (its side)"]
+type = "mathematical-object"
+summary = """The largest square of dots contained in a Ferrers diagram, named after W. P. Durfee (1882); its side k, the largest index with a_k >= k, is the partition's trace. Cutting it out leaves two partitions with parts at most k."""
+defined_in = ["pf3b:7.2.1.4"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "The largest square subarray of the Ferrers diagram; 8887211 has a 4 x 4 Durfee square (Fig. 28(a)).", at = "pf3b:p3", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.3" },
+  { kind = "definition", text = "It has k^2 dots, where k is the largest subscript with a_k >= k; Knuth calls k the trace.", at = "pf3b:p4", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.4" },
+  { kind = "formula", text = "Answer 16: removing the square leaves two independent partitions with largest part at most k, giving prod 1/(1 - w z^m) = sum_k w^k z^(k^2) / ((1-z)...(1-z^k)(1-wz)...(1-wz^k)).", at = "pf3b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.53" },
+  { kind = "history", text = "Named after W. P. Durfee, Johns Hopkins University Circular 2 (December 1882).", at = "pf3b:p3", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.3" }
+]
+relations = [
+  { rel = "requires", to = "ferrers-diagram", standing = "observed", evidence = "pf3b:7.2.1.4 p.3 (sources/registry.tsv:fasc3b.ps.gz): a square inside the diagram" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

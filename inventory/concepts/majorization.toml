@@ -35,5 +35,5 @@ facets = [
   { scheme = "msc2020", code = "06A07", match = "broadMatch", standing = "observed", evidence = "inventory/vocabularies/msc2020/codes.tsv: code exists with this label; classification judgement (a lattice on partitions); second reading 2026-12-07 (research/inventory/v4f3-concepts-printed/data/facet-review.tsv): scope 'Combinatorics of partially ordered sets' covers it, broadMatch confirmed" }
 ]
 merged_into = ""
-# targets not (yet) recorded as concepts: term:gale-ryser-theorem, term:muirhead-inequality (see pf3b 7.2.1.4.exercise-semantics.tsv)
+# targets not (yet) recorded as concepts: none
 # printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

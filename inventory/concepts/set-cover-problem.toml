@@ -1,0 +1,17 @@
+id = "set-cover-problem"
+label = "Set cover problem"
+aliases = ["cover problem", "covering problem"]
+type = "problem"
+summary = """Choose options so that every item is covered at least once (usually as few or as cheap options as possible). In 7.2.2.1 it is the special case of MCC with multiplicity interval [1..M] and no secondary items, the 'cover problem' Knuth assigns to Section 7.2.2.6."""
+defined_in = []
+occurs_in = ["pf5c:7.2.2.1"]
+content = [
+  { kind = "definition", text = "MCC with u_j = 1 and v_j = M for every primary item and no secondary items is the classical cover problem: every item covered at least once.", at = "pf5c:p29", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.29" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: packing and covering (pf5c p.29)" },
+  { scheme = "msc2020", code = "90C27", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the optimisation version" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

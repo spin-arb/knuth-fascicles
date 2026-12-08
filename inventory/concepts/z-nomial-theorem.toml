@@ -1,0 +1,18 @@
+id = "z-nomial-theorem"
+label = "z-nomial (q-binomial) theorem"
+aliases = ["q-nomial theorem", "q-binomial theorem"]
+type = "theorem"
+summary = """The q-analogue of the binomial theorem, expanding a finite product prod (1 + x z^k) as a sum of z-nomial (Gaussian) coefficients; Knuth's form is answer 1.2.6-58, and in 7.2.1.4 it is reached through joint partitions and used for Cauchy's distinct-parts count."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "theorem", text = "Answer 17(c): counting joint partitions with t parts in two ways yields a form of the general z-nomial theorem of answer 1.2.6-58.", at = "pf3b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.53" },
+  { kind = "formula", text = "Answer 40: partitions into m distinct parts all less than l have generating function z^(m(m+1)/2) times the z-nomial coefficient (l choose m)_z, 'essentially the z-nomial theorem'.", at = "pf3b:p57", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.57" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "05A30", match = "broadMatch", standing = "provisional", evidence = "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a q-identity" },
+  { scheme = "msc2020", code = "11B65", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names q-identities" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

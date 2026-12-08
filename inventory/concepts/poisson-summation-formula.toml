@@ -1,0 +1,18 @@
+id = "poisson-summation-formula"
+label = "Poisson summation formula"
+aliases = ["Poisson's formula"]
+type = "theorem"
+summary = """sum_n f(n) equals sum_m of the Fourier transform of f at m, under conditions on f; Knuth uses it to prove Dedekind's functional equation for P(z) (Theorem 7.2.1.4D) and in exercises 26-27."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "theorem", text = "Stated with two alternative sufficient conditions on f; the function (27) built from ln P(e^-t) satisfies both, which proves Theorem D.", at = "pf3b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.7" },
+  { kind = "limitation", text = "Knuth notes it is not a panacea for every summation problem.", at = "pf3b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.7" },
+  { kind = "history", text = "S. D. Poisson, Journal de l'Ecole Royale Polytechnique 12 (1823).", at = "pf3b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.7" }
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "42A38", match = "broadMatch", standing = "provisional", evidence = "code and label 'Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statement about Fourier transforms" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

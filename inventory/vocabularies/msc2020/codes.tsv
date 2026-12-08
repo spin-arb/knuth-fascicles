@@ -1,5 +1,5 @@
 code	text	concepts_using
-00A08	Recreational mathematics	ace-now,algorithm-1-3-2e,algorithm-7-2-2-4w,alphametic,knights-tour,langford-pairs,n-queens-problem,nontransitive-dice,orthogonal-latin-squares,pentomino,sgb-word-graph,skeleton-multiplication-puzzle,sudoku,word-rectangle
+00A08	Recreational mathematics	ace-now,algorithm-1-3-2e,algorithm-7-2-2-4w,alphametic,bulgarian-solitaire,knights-tour,langford-pairs,n-queens-problem,nontransitive-dice,orthogonal-latin-squares,pentomino,sgb-word-graph,skeleton-multiplication-puzzle,sudoku,word-rectangle
 00A65	Mathematics and music	llull-combinatorial-art
 01A25	History of Chinese mathematics	king-wen-ordering
 01A27	History of Japanese mathematics	genji-ko,seki-permutation-rule
@@ -13,24 +13,25 @@ code	text	concepts_using
 03B50	Many-valued logic	lukasiewicz-three-valued-logic
 03F20	Complexity of proofs	lemma-7-2-2-2b,resolution-refutation,rup-certificate,theorem-7-2-2-2b,theorem-7-2-2-2g,theorem-7-2-2-2r
 05-03	History of combinatorics	hindenburg-combinatorial-school,indian-prosody-ranking,king-wen-ordering,llull-combinatorial-art
-05A05	Permutations, words, matrices	algorithm-7-2-2l,bit-permutation-by-delta-swaps,delta-swap,fullswap,gospers-hack,langford-pairs,minwise-independent-permutations,perfect-shuffle,permutation-network,plain-changes,seki-permutation-rule,sheep-and-goats-operation,submask-enumeration,theorem-7-1-4k,tot-tibi-problem,universal-cycle-of-permutations
-05A10	Factorials, binomial coefficients, combinatorial functions	ballot-number,combination,combinatorial-number-system,theorem-7-2-1-3l
-05A15	Exact enumeration problems, generating functions	algorithm-7-1-4c,algorithm-7-2-1-6p,algorithm-7-2-1-6u,algorithm-7-2-2-1n,algorithm-7-2-2-4e,ballot-number,boolean-function-classification,catalan-number,indecomposable-set-partition,mobius-polynomial-of-graph,morse-code-sequence,multiset-combination,n-queens-problem,nested-parentheses,schroder-tree,theorem-7-2-1-3n,theorem-7-2-2-2f,trace-monoid,transfer-matrix-method,zero-suppressed-decision-diagram
+05A05	Permutations, words, matrices	algorithm-7-2-2l,bit-permutation-by-delta-swaps,delta-swap,fullswap,gospers-hack,involution,langford-pairs,major-index,minwise-independent-permutations,multiset-permutation,perfect-shuffle,permutation-network,plain-changes,seki-permutation-rule,sheep-and-goats-operation,submask-enumeration,theorem-7-1-4k,tot-tibi-problem,universal-cycle-of-permutations
+05A10	Factorials, binomial coefficients, combinatorial functions	ballot-number,combination,combinatorial-number-system,theorem-7-2-1-3l,twelvefold-way
+05A15	Exact enumeration problems, generating functions	algorithm-7-1-4c,algorithm-7-2-1-6p,algorithm-7-2-1-6u,algorithm-7-2-2-1n,algorithm-7-2-2-4e,ballot-number,boolean-function-classification,catalan-number,generating-function,indecomposable-set-partition,mobius-polynomial-of-graph,morse-code-sequence,multiset-combination,n-queens-problem,nested-parentheses,quasi-polynomial,schroder-tree,theorem-7-2-1-3n,theorem-7-2-2-2f,trace-monoid,transfer-matrix-method,twelvefold-way,zero-suppressed-decision-diagram
 05A16	Asymptotic enumeration	catalan-number,theorem-7-2-1-4e,worm-walk
-05A17	Combinatorial aspects of partitions of integers	algorithm-7-2-1-4p,algorithm-7-2-1-7n,boscovich-partition-algorithm,conjugate-partition,ferrers-diagram,integer-partition,majorization,multiset-combination,multiset-partition,partition-function,partition-gray-code,partition-into-m-parts,theorem-7-2-1-4c,theorem-7-2-1-4s,wallis-factorization-algorithm
+05A17	Combinatorial aspects of partitions of integers	algorithm-7-2-1-4p,algorithm-7-2-1-7n,binary-partition,boscovich-partition-algorithm,bulgarian-solitaire,conjugate-partition,distinct-part-partition,durfee-rectangle,durfee-square,dyson-rank,ferrers-diagram,gale-ryser-theorem,hook,integer-composition,integer-partition,joint-partition,landau-tournament-theorem,limit-shape,majorization,multiset-combination,multiset-partition,optimally-balanced-partition,p-partition,partition-bijection,partition-function,partition-gray-code,partition-into-m-parts,perfect-partition,random-generation,ranking-and-unranking,restricted-partition,rim-representation,self-conjugate-partition,theorem-7-2-1-4c,theorem-7-2-1-4s,wallis-factorization-algorithm
 05A18	Partitions of sets	algorithm-7-2-1-5h,genji-ko,indecomposable-set-partition,kreweras-lattice,multiset-partition,random-set-partition,restricted-growth-string,set-partition,set-partition-gray-code,wallis-factorization-algorithm
-05A19	Combinatorial identities, bijective combinatorics	raney-cycle-lemma,theorem-7-2-2-2f
-05A20	Combinatorial inequalities	four-functions-theorem
-05A30	\(q\)-calculus and related topics	theorem-7-2-1-4c
+05A19	Combinatorial identities, bijective combinatorics	euler-distinct-odd-partition-theorem,partition-bijection,raney-cycle-lemma,theorem-7-2-2-2f
+05A20	Combinatorial inequalities	bonferroni-inequalities,four-functions-theorem,muirhead-inequality
+05A30	\(q\)-calculus and related topics	gaussian-binomial-coefficient,jacobi-triple-product,ramanujan-1psi1-summation,theorem-7-2-1-4c,z-nomial-theorem
 05B15	Orthogonal arrays, Latin squares, Room squares	orthogonal-latin-squares,sudoku
-05B40	Combinatorial aspects of packing and covering	algorithm-7-2-2-1x,algorithm-7-2-2-3c,algorithm-7-2-2-3s,dancing-cells,exact-cover-problem,factoring-an-exact-cover-problem,local-equivalence,mcc-problem,mcc-sparse-set-method,primary-and-secondary-items,theorem-7-2-2-1s,xcc-problem,xcc-supports
+05B20	Combinatorial aspects of matrices (incidence, Hadamard, etc.)	gale-ryser-theorem
+05B40	Combinatorial aspects of packing and covering	algorithm-7-2-2-1x,algorithm-7-2-2-3c,algorithm-7-2-2-3s,dancing-cells,exact-cover-problem,factoring-an-exact-cover-problem,local-equivalence,mcc-problem,mcc-sparse-set-method,primary-and-secondary-items,set-cover-problem,theorem-7-2-2-1s,xcc-problem,xcc-supports
 05B45	Combinatorial aspects of tessellation and tiling problems	factoring-an-exact-cover-problem,pentagrid,polyomino
 05B50	Polyominoes	pentomino,polycube,polyomino,rookwise-connectivity
-05C05	Trees	algorithm-7-2-1-6b,algorithm-7-2-1-6l,algorithm-7-2-1-6o,algorithm-7-2-1-6r,algorithm-7-2-1-6s,algorithm-7-2-1-6t,binomial-tree,corollary-7-1-4s,decorated-binary-tree,delta-tree,forest-binary-tree-correspondence,nearest-common-ancestor-problem,oriented-forest,prepostorder,random-binary-tree,raney-cycle-lemma,schroder-tree,sideways-heap,spanning-tree,stratified-tree,tamari-lattice,tree-rotation
+05C05	Trees	algorithm-7-2-1-6b,algorithm-7-2-1-6l,algorithm-7-2-1-6o,algorithm-7-2-1-6r,algorithm-7-2-1-6s,algorithm-7-2-1-6t,binary-tree-traversal,binomial-tree,corollary-7-1-4s,decorated-binary-tree,delta-tree,forest-binary-tree-correspondence,nearest-common-ancestor-problem,oriented-forest,prepostorder,random-binary-tree,raney-cycle-lemma,schroder-tree,sideways-heap,spanning-tree,stratified-tree,tamari-lattice,tree-rotation
 05C07	Vertex degrees	algorithm-7h,corollary-7h,graphical-degree-sequence,lemma-7m
 05C12	Distance in graphs	corollary-7-1-1c,graph,median-graph,theorem-7-1-1c,theorem-7-1-1g
 05C15	Coloring of graphs and hypergraphs	bipartite-graph,csp-sat-translation,graph-coloring,theorem-7b
-05C20	Directed graphs (digraphs), tournaments	algorithm-7-2-2-4b,directed-graph,implication-digraph,shift-and-save-or-bump-digraph,strong-component,theorem-7-1-1k,weak-component
+05C20	Directed graphs (digraphs), tournaments	algorithm-7-2-2-4b,directed-graph,implication-digraph,landau-tournament-theorem,shift-and-save-or-bump-digraph,strong-component,theorem-7-1-1k,weak-component
 05C25	Graphs and abstract algebra (groups, rings, fields, etc.)	cayley-graph
 05C30	Enumeration in graph theory	algorithm-7-2-2-4e,algorithm-7-2-2-4e-plus,matrix-tree-theorem,oriented-forest,spanning-tree
 05C31	Graph polynomials	mobius-polynomial-of-graph,theorem-7-2-2-2s
@@ -42,7 +43,7 @@ code	text	concepts_using
 05C60	Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)	theorem-7-1-1f
 05C65	Hypergraphs	hypergraph
 05C69	Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)	independent-set,mobius-polynomial-of-graph,moody-hollis-maximal-cliques,theorem-7-2-2-2j
-05C70	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)	algorithm-7-5-1h,augmenting-path,bipartite-matching,cycle-cover,halls-marriage-theorem,theorem-7-2-2-2b,theorem-7-5-1h
+05C70	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)	algorithm-7-5-1h,augmenting-path,bipartite-matching,cycle-cover,halls-marriage-theorem,perfect-matching-problem,theorem-7-2-2-2b,theorem-7-5-1h
 05C75	Structural characterization of families of graphs	algorithm-7-1-1h,median-graph,series-parallel-graph
 05C76	Graph operations (line graphs, products, etc.)	graph-algebra,theorem-7-2-1-6s
 05C80	Random graphs (graph-theoretic aspects)	random-binary-tree,theorem-7-2-2-2c
@@ -53,7 +54,7 @@ code	text	concepts_using
 05D40	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)	algorithm-7-2-2-2m,almost-surely,combinatorial-nullstellensatz,conditional-expectation-inequality,first-moment-principle,fkg-inequality,lemma-7-2-2-2l,probabilistic-method,quite-surely,second-moment-principle,theorem-7-2-2-2j,theorem-7-2-2-2k,theorem-7-2-2-2l,theorem-7-2-2-2m,theorem-7-2-2-2s
 05E18	Group actions on combinatorial structures	boolean-function-classification
 05E40	Combinatorial aspects of commutative algebra	combinatorial-nullstellensatz
-06A07	Combinatorics of partially ordered sets	algorithm-7-2-1-2v,algorithm-7-2-1-6x,christmas-tree-pattern,kreweras-lattice,majorization,monotone-function-function,sperners-theorem,stanley-lattice
+06A07	Combinatorics of partially ordered sets	algorithm-7-2-1-2v,algorithm-7-2-1-6x,christmas-tree-pattern,kreweras-lattice,majorization,monotone-function-function,p-partition,sperners-theorem,stanley-lattice
 06A12	Semilattices	max-closed-constraint
 06A15	Galois correspondences, closure operators (in relation to ordered sets)	galois-connection,theorem-7-2-2-3p
 06B05	Structure theory of lattices	tamari-lattice
@@ -65,45 +66,61 @@ code	text	concepts_using
 08A70	Applications of universal algebra in computer science	clone-of-operations,csp-indicator-problem,csp-polymorphism,galois-connection,lemma-7-2-2-3m,lemma-7-2-2-3n,maltsev-operation,near-unanimity-operation,potent-relation-set,theorem-7-2-2-3d
 08B05	Equational logic, Mal'tsev conditions	maltsev-operation,near-unanimity-operation
 11A05	Multiplicative structure; Euclidean algorithm; greatest common divisors	greatest-common-divisor
+11A15	Power residues, reciprocity	jacobi-symbol
+11A25	Arithmetic functions; related numbers; inversion formulas	sum-of-divisors-function
 11A41	Primes	algorithm-1-3-2p
-11A63	Radix representation; digital problems	algorithm-7-2-2-8p,binary-logarithm-function,combinatorial-number-system,leading-digit-quotient-estimate,multiple-precision-division,perfect-digital-invariant,ruler-function,theorem-4-3-1b,two-leading-digit-quotient-estimate
+11A63	Radix representation; digital problems	algorithm-7-2-2-8p,binary-logarithm-function,combinatorial-number-system,leading-digit-quotient-estimate,mixed-radix-number-system,multiple-precision-division,perfect-digital-invariant,ruler-function,theorem-4-3-1b,two-leading-digit-quotient-estimate
 11A67	Other number representations	negafibonacci-number-system
 11B39	Fibonacci and Lucas numbers and polynomials and generalizations	morse-code-sequence,negafibonacci-number-system
+11B65	Binomial coefficients; factorials; \(q\)-identities	gaussian-binomial-coefficient,z-nomial-theorem
 11B73	Bell and Stirling numbers	bell-number,stirling-subset-number
 11B83	Special sequences and polynomials	catalan-number
 11C08	Polynomials in number theory	combinatorial-nullstellensatz
-11F20	Dedekind eta function, Dedekind sums	theorem-7-2-1-4d
+11D72	Diophantine equations in many variables	sum-product-equation
+11F20	Dedekind eta function, Dedekind sums	jacobi-cube-identity,theorem-7-2-1-4d
+11F27	Theta series; Weil representation; theta correspondences	jacobi-triple-product
 11K45	Pseudo-random numbers; Monte Carlo methods	lagged-generator-stream-separation,ran-array-generator,subtractive-lagged-fibonacci-generator
-11P81	Elementary theory of partitions	integer-partition
-11P82	Analytic theory of partitions	partition-function,theorem-7-2-1-4d,theorem-7-2-1-4e
-11P84	Partition identities; identities of Rogers-Ramanujan type	pentagonal-number-theorem
+11P81	Elementary theory of partitions	binary-partition,distinct-part-partition,integer-partition,perfect-partition,quasi-polynomial,restricted-partition
+11P82	Analytic theory of partitions	hardy-ramanujan-rademacher-formula,partition-function,theorem-7-2-1-4d,theorem-7-2-1-4e
+11P83	Partitions; congruences and congruential restrictions	dyson-rank,ramanujan-congruences
+11P84	Partition identities; identities of Rogers-Ramanujan type	euler-distinct-odd-partition-theorem,jacobi-cube-identity,jacobi-triple-product,pentagonal-number-theorem
 11Y11	Primality	algorithm-1-3-2p
 12E20	Finite fields (field-theoretic aspects)	mor-mxor-instructions,nim-multiplication
 16Y60	Semirings	bdd-semiring-evaluation
-20B30	Symmetric groups	fullswap
+20B30	Symmetric groups	fullswap,involution
 20B35	Subgroups of symmetric groups	sims-table
+20K01	Finite abelian groups	finite-abelian-group
 20M05	Free semigroups, generators and relations, word problems	theorem-7-2-2-2f,trace-monoid
 26A51	Convexity of real functions in one variable, generalizations	jensens-inequality
+26D15	Inequalities for sums, series and integrals	muirhead-inequality
+33B15	Gamma, beta and polygamma functions	stirling-approximation
+33B30	Higher logarithm functions	dilogarithm
+33D15	Basic hypergeometric functions in one variable, \({}_r\phi_s\)	basic-hypergeometric-series,ramanujan-1psi1-summation
 37B15	Dynamical aspects of cellular automata	cellular-automaton-3x3
+41A60	Asymptotic approximations, asymptotic expansions (steepest descent, etc.)	euler-summation-formula,mellin-transform,stirling-approximation
+42A38	Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type	poisson-summation-formula
 42C10	Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)	walsh-function
+44A15	Special integral transforms (Legendre, Hilbert, etc.)	mellin-transform
 51M10	Hyperbolic and elliptic geometries (general) and generalizations	pentagrid
 52B05	Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)	tamari-lattice
 52C20	Tilings in \(2\) dimensions (aspects of discrete geometry)	discrete-dissection,pentagrid
 52C22	Tilings in \(n\) dimensions (aspects of discrete geometry)	polycube
 54H30	Applications of general topology to computer science (e.g., digital topology, image processing)	guo-hall-thinning,levialdi-shrinking,surroundedness-tree
 60A05	Axioms; other general questions in probability	almost-surely,conditional-expectation,conditional-probability,coupling-of-random-variables,k-wise-independence,probability-space,quite-surely,random-variable,union-inequality
-60C05	Combinatorial probability	algorithm-7-2-1-6w,lemma-7-2-2-2l,ludus-clericalis,nontransitive-dice,polya-urn-model,random-binary-tree,random-k-sat,random-set-partition,sat-threshold,theorem-7-2-2-2c,theorem-7-2-2-2l,theorem-7-2-2-2s,worm-walk
-60E15	Inequalities; stochastic orderings	cantelli-inequality,chebyshevs-inequality,conditional-expectation-inequality,coupling-of-random-variables,first-moment-principle,fkg-inequality,four-functions-theorem,hoeffding-azuma-inequality,jensens-inequality,kolmogorovs-inequality,markovs-inequality,maximal-inequality,method-of-bounded-differences,paley-zygmund-inequality,second-moment-principle,union-inequality
+60C05	Combinatorial probability	algorithm-7-2-1-6w,fisher-tippett-distribution,lemma-7-2-2-2l,limit-shape,ludus-clericalis,nontransitive-dice,polya-urn-model,random-binary-tree,random-k-sat,random-set-partition,sat-threshold,theorem-7-2-2-2c,theorem-7-2-2-2l,theorem-7-2-2-2s,worm-walk
+60E15	Inequalities; stochastic orderings	bonferroni-inequalities,cantelli-inequality,chebyshevs-inequality,conditional-expectation-inequality,coupling-of-random-variables,first-moment-principle,fkg-inequality,four-functions-theorem,hoeffding-azuma-inequality,jensens-inequality,kolmogorovs-inequality,markovs-inequality,maximal-inequality,method-of-bounded-differences,paley-zygmund-inequality,second-moment-principle,union-inequality
 60G40	Stopping times; optimal stopping problems; gambling theory	ace-now,optional-stopping-principle,stopping-rule,wald-equation
 60G42	Martingales with discrete parameter	conditional-expectation,doob-martingale,fair-sequence,hoeffding-azuma-inequality,martingale,maximal-inequality,method-of-bounded-differences,optional-stopping-principle,polya-urn-model,submartingale
 60G48	Generalizations of martingales	submartingale
 60G50	Sums of independent random variables; random walks	kolmogorovs-inequality,theorem-7-2-2-2u,wald-equation
+60G70	Extreme value theory; extremal stochastic processes	fisher-tippett-distribution
 60J10	Markov chains (discrete-time Markov processes on discrete state spaces)	coupling-of-random-variables
 60J65	Brownian motion	worm-walk
 62-08	Computational methods for problems pertaining to statistics	online-mean-and-variance
 62B10	Statistical aspects of information-theoretic topics	relative-entropy
 62D05	Sampling theory, sample surveys	importance-sampling
 62N05	Reliability and life testing	reliability-polynomial
+65B15	Euler-Maclaurin formula in numerical analysis	euler-summation-formula
 65C05	Monte Carlo methods	algorithm-7-2-2-9c,algorithm-7-2-2-9p,algorithm-7-2-2e,backtrack-cost-estimation,importance-sampling,theorem-7-2-2e
 65C10	Random number generation in numerical analysis	lagged-generator-stream-separation,ran-array-generator,subtractive-lagged-fibonacci-generator
 65D17	Computer-aided design (modeling of curves and surfaces)	squine
@@ -117,8 +134,8 @@ code	text	concepts_using
 68N19	Other programming paradigms (object-oriented, sequential, concurrent, automatic, etc.)	coroutine
 68N20	Theory of compilers and interpreters	interpretive-routine,mmix-simulator
 68N25	Theory of operating systems	mmix-interrupts
-68P05	Data structures	algorithm-7-1-4j,algorithm-7-1-4r,algorithm-7-1-4s,algorithm-7-1-4u,algorithm-7-2-1-6q,algorithm-7-2-2-1z,algorithm-7-2-2-3c,bdd-base,bdd-level-swap,bdd-melding,bdd-synthesis-recursion,bdd-ternary-operations,binary-decision-diagram,binomial-tree,dancing-cells,dancing-links,forest-binary-tree-correspondence,memo-cache,mmix-register-stack,navigation-pile,optimum-binary-search-tree,packing-and-unpacking,prepostorder,quasi-bdd,range-minimum-query,reversible-memory-stack,sideways-heap,simpath,sparse-set,stanford-graphbase,theorem-7-1-4j-minus,theorem-7-1-4j-plus,tree-rotation,union-find,unique-table,watched-literals,zero-suppressed-decision-diagram
-68P10	Searching and sorting	algorithm-7-1-4u,optimum-binary-search-tree,optimum-bst-dynamic-programming,optimum-bst-monotone-roots,range-minimum-query,unique-table,zero-byte-test
+68P05	Data structures	algorithm-7-1-4j,algorithm-7-1-4r,algorithm-7-1-4s,algorithm-7-1-4u,algorithm-7-2-1-6q,algorithm-7-2-2-1z,algorithm-7-2-2-3c,bdd-base,bdd-level-swap,bdd-melding,bdd-synthesis-recursion,bdd-ternary-operations,binary-decision-diagram,binary-tree-traversal,binomial-tree,dancing-cells,dancing-links,doubly-linked-list,forest-binary-tree-correspondence,heap,memo-cache,mmix-register-stack,navigation-pile,optimum-binary-search-tree,packing-and-unpacking,prepostorder,quasi-bdd,range-minimum-query,reversible-memory-stack,sideways-heap,simpath,sparse-set,stanford-graphbase,theorem-7-1-4j-minus,theorem-7-1-4j-plus,tree-rotation,union-find,unique-table,watched-literals,zero-suppressed-decision-diagram
+68P10	Searching and sorting	algorithm-7-1-4u,heap,optimum-binary-search-tree,optimum-bst-dynamic-programming,optimum-bst-monotone-roots,range-minimum-query,unique-table,zero-byte-test
 68P20	Information storage and retrieval of data	minwise-independent-permutations,packing-and-unpacking
 68Q06	Networks and circuits as models of computation; circuit complexity	basic-ram,boolean-chain,boolean-complexity-lower-bounds,broadword-chain,corollary-7-1-1f,corollary-7-1-4y,full-adder,hidden-weighted-bit-function,minimum-memory-computation,theorem-7-1-1f,theorem-7-1-2l,theorem-7-1-2s,theorem-7-1-4a,theorem-7-1-4m,theorem-7-1-4x,theorem-7-1-4y,top-down-bottom-up-chain-search
 68Q17	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	boolean-complexity-lower-bounds,broadword-chain,corollary-7-1-3i,corollary-7-1-3l,corollary-7-1-3m,corollary-7-1-3w,lemma-7-1-3a,lemma-7-1-3b,master-profile-chart,potent-relation-set,theorem-7-1-2l,theorem-7-1-2s,theorem-7-1-3p,theorem-7-1-3p-prime,theorem-7-1-3r,theorem-7-1-3r-prime,theorem-7-1-4b,theorem-7-1-4k,theorem-7-1-4u,theorem-7-1-4x,theorem-7-2-2-3d,theorem-7-2-2-3f
@@ -128,7 +145,7 @@ code	text	concepts_using
 68Q70	Algebraic theory of languages and automata	trace-monoid
 68Q80	Cellular automata (computational aspects)	cellular-automaton-3x3
 68Q87	Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)	random-k-sat,sat-threshold,theorem-7-2-2-2c,theorem-7-2-2-9v
-68R05	Combinatorics in computer science	algorithm-7-1-4c,algorithm-7-2-1-1a,algorithm-7-2-1-1d,algorithm-7-2-1-1f,algorithm-7-2-1-1g,algorithm-7-2-1-1h,algorithm-7-2-1-1k,algorithm-7-2-1-1l,algorithm-7-2-1-1m,algorithm-7-2-1-1r,algorithm-7-2-1-1s,algorithm-7-2-1-2c,algorithm-7-2-1-2e,algorithm-7-2-1-2g,algorithm-7-2-1-2h,algorithm-7-2-1-2l,algorithm-7-2-1-2p,algorithm-7-2-1-2t,algorithm-7-2-1-2v,algorithm-7-2-1-2x,algorithm-7-2-1-3c,algorithm-7-2-1-3f,algorithm-7-2-1-3l,algorithm-7-2-1-3r,algorithm-7-2-1-3t,algorithm-7-2-1-4h,algorithm-7-2-1-4p,algorithm-7-2-1-5h,algorithm-7-2-1-5m,algorithm-7-2-1-6b,algorithm-7-2-1-6k,algorithm-7-2-1-6l,algorithm-7-2-1-6m,algorithm-7-2-1-6n,algorithm-7-2-1-6o,algorithm-7-2-1-6p,algorithm-7-2-1-6t,algorithm-7-2-1-6u,algorithm-7-2-1-6x,algorithm-7-2-1-6z,algorithm-7-2-1-7n,algorithm-7-2-2-1c,algorithm-7-2-2-1m,algorithm-7-2-2-1n,algorithm-7-2-2-1p,algorithm-7-2-2-1x,algorithm-7-2-2-1z,algorithm-7-2-2-4h,algorithm-7-2-2-8p,algorithm-7-2-2b,algorithm-7-2-2c,algorithm-7-2-2l,algorithm-7-2-2w,backtrack-tree,backtracking,chases-sequence,combination,constraint-satisfaction-problem,dancing-links,exact-cover-problem,focus-pointers,gray-binary-code,loopless-generation,mixed-radix-gray-code,near-perfect-combination-scheme,nested-parentheses,revolving-door-gray-code,set-partition-gray-code,subcube,top-down-bottom-up-chain-search,word-rectangle,xcc-problem
+68R05	Combinatorics in computer science	algorithm-7-1-4c,algorithm-7-2-1-1a,algorithm-7-2-1-1d,algorithm-7-2-1-1f,algorithm-7-2-1-1g,algorithm-7-2-1-1h,algorithm-7-2-1-1k,algorithm-7-2-1-1l,algorithm-7-2-1-1m,algorithm-7-2-1-1r,algorithm-7-2-1-1s,algorithm-7-2-1-2c,algorithm-7-2-1-2e,algorithm-7-2-1-2g,algorithm-7-2-1-2h,algorithm-7-2-1-2l,algorithm-7-2-1-2p,algorithm-7-2-1-2t,algorithm-7-2-1-2v,algorithm-7-2-1-2x,algorithm-7-2-1-3c,algorithm-7-2-1-3f,algorithm-7-2-1-3l,algorithm-7-2-1-3r,algorithm-7-2-1-3t,algorithm-7-2-1-4h,algorithm-7-2-1-4p,algorithm-7-2-1-5h,algorithm-7-2-1-5m,algorithm-7-2-1-6b,algorithm-7-2-1-6k,algorithm-7-2-1-6l,algorithm-7-2-1-6m,algorithm-7-2-1-6n,algorithm-7-2-1-6o,algorithm-7-2-1-6p,algorithm-7-2-1-6t,algorithm-7-2-1-6u,algorithm-7-2-1-6x,algorithm-7-2-1-6z,algorithm-7-2-1-7n,algorithm-7-2-2-1c,algorithm-7-2-2-1m,algorithm-7-2-2-1n,algorithm-7-2-2-1p,algorithm-7-2-2-1x,algorithm-7-2-2-1z,algorithm-7-2-2-4h,algorithm-7-2-2-8p,algorithm-7-2-2b,algorithm-7-2-2c,algorithm-7-2-2l,algorithm-7-2-2w,backtrack-tree,backtracking,chases-sequence,combination,constraint-satisfaction-problem,dancing-links,exact-cover-problem,focus-pointers,gray-binary-code,loopless-generation,mixed-radix-gray-code,near-perfect-combination-scheme,nested-parentheses,ranking-and-unranking,revolving-door-gray-code,set-partition-gray-code,subcube,top-down-bottom-up-chain-search,word-rectangle,xcc-problem
 68R07	Computational aspects of satisfiability	algorithm-7-1-1c,algorithm-7-2-2-2a,algorithm-7-2-2-2b,algorithm-7-2-2-2c,algorithm-7-2-2-2d,algorithm-7-2-2-2i,algorithm-7-2-2-2l,algorithm-7-2-2-2p,algorithm-7-2-2-2s,algorithm-7-2-2-2w,algorithm-7-2-2-2x,algorithm-7-2-2-2y,algorithm-7-2-2-4c,autarky,clause-learning,clause-purging,conflict-driven-clause-learning,csp-direct-encoding,csp-log-encoding,csp-order-encoding,csp-sat-translation,csp-support-encoding,dpll-procedure,horn-function,krom-function,literal-block-distance,lookahead-sat-solving,pure-literal,random-k-sat,rup-certificate,sat-restarts,satisfiability-problem,survey-propagation,theorem-7-1-1k,theorem-7-1-1s,theorem-7-2-2-2g,theorem-7-2-2-2u,two-sat,unit-propagation,watched-literals
 68R10	Graph theory (including graph drawing) in computer science	algorithm-7-4-1-2t,algorithm-7-5-1h,algorithm-7b,bipartite-matching,depth-first-search,graph,graph-search,implication-digraph,sgb-word-graph,stanford-graphbase
 68R15	Combinatorics on words	de-bruijn-cycle,pattern-01r-detection,prime-string,restricted-growth-string,truth-table-bead,yamatarajabhanasalagam,zead
@@ -141,7 +158,7 @@ code	text	concepts_using
 68V15	Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)	algorithm-7-2-2-2i,clause-learning,resolution-refutation,resolution-rule
 68W01	General topics in the theory of algorithms	algorithm-7-1-2l,algorithm-7-1-3b,bit-extraction-by-delta-shifts,bit-mapping-by-cyclic-delta-shifts,bit-reversal,bitwise-boolean-operations,branchless-computation,broadword-computing,delta-swap,footprint-heuristic,fredman-willard-msb,pattern-01r-detection,rightmost-bit-operations,scattered-accumulator,sideways-addition,zero-byte-test
 68W10	Parallel algorithms in computer science	bytewise-comparison,swar
-68W20	Randomized algorithms	algorithm-7-2-1-6r,algorithm-7-2-1-6w,algorithm-7-2-2-2m,algorithm-7-2-2-2p,algorithm-7-2-2-2w,algorithm-7-2-2-9c,algorithm-7-2-2-9p,algorithm-7-2-2e,backtrack-cost-estimation,corollary-7-2-2-2w,decorated-binary-tree,k-wise-independence,minwise-independent-permutations,reluctant-doubling,stratified-tree
+68W20	Randomized algorithms	algorithm-7-2-1-6r,algorithm-7-2-1-6w,algorithm-7-2-2-2m,algorithm-7-2-2-2p,algorithm-7-2-2-2w,algorithm-7-2-2-9c,algorithm-7-2-2-9p,algorithm-7-2-2e,backtrack-cost-estimation,corollary-7-2-2-2w,decorated-binary-tree,k-wise-independence,minwise-independent-permutations,random-generation,reluctant-doubling,stratified-tree
 68W40	Analysis of algorithms	algorithm-7-1-1c,algorithm-7-1-1e,algorithm-7-1-4j,algorithm-7-1-4r,algorithm-7-1-4s,algorithm-7-2-2-2a,algorithm-7-2-2-3d,backtrack-cost-estimation,bdd-synthesis-recursion,corollary-7-2-2-2w,corollary-7-2-2-9v,corollary-7-5-1k,lemma-7-2-2-1d,method-of-bounded-differences,mmix-timing-model,optimum-bst-dynamic-programming,optimum-bst-monotone-roots,progress-report,reluctant-doubling,theorem-7-2-1-4h,theorem-7-2-2-1e,theorem-7-2-2-2k,theorem-7-2-2-2m,theorem-7-2-2-2u,theorem-7-2-2-9v,theorem-7-2-2e,theorem-7-5-1h
 82B44	Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics	survey-propagation
 82C27	Dynamic critical phenomena in statistical mechanics	abelian-sandpile
@@ -149,9 +166,9 @@ code	text	concepts_using
 90C05	Linear programming	threshold-function
 90C09	Boolean programming	algorithm-7-1-4b,boolean-programming-problem,exact-cover-problem,min-cost-exact-cover
 90C10	Integer programming	boolean-programming-problem,mcc-problem
-90C27	Combinatorial optimization	algorithm-7-2-1-3f,algorithm-7-2-2-1c-dollar,algorithm-7-2-2-1x-dollar,min-cost-exact-cover
+90C27	Combinatorial optimization	algorithm-7-2-1-3f,algorithm-7-2-2-1c-dollar,algorithm-7-2-2-1x-dollar,min-cost-exact-cover,set-cover-problem
 90C39	Dynamic programming	algorithm-7-1-4b
-90C57	Polyhedral combinatorics, branch-and-bound, branch-and-cut	algorithm-7-2-2-1c-dollar
+90C57	Polyhedral combinatorics, branch-and-bound, branch-and-cut	algorithm-7-2-2-1c-dollar,branch-and-bound
 91A46	Combinatorial games	minimal-excludant,nim,nim-multiplication,nim-sum,tic-tac-toe-boolean-player
 91A60	Probabilistic games; gambling	ace-now,nontransitive-dice
 92B20	Neural networks for/in biological studies, artificial life and related topics	threshold-function

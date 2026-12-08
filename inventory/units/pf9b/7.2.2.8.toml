@@ -34,7 +34,7 @@ figures = [
 tables = ["pf9b:7.2.2.8:table-1"]
 exercises = { count = 70, ranges = ["1-96"], numbering_gaps = 26, recommended = 22, research_level = ["40 [HM46]", "89 [M46]", "95 [40]", "96 [40]"], sidecar = "inventory/units/pf9b/7.2.2.8.exercises.tsv" }
 defines = ["algorithm-7-2-2-8p", "delta-tree", "discrete-dissection", "enigma-machine", "fullswap", "perfect-digital-invariant", "skeleton-multiplication-puzzle"]  # concept records whose defined_in cites this unit or its items
-uses = ["algorithm-7-2-2b", "backtracking", "bombe", "dancing-links", "exact-cover-problem", "rookwise-connectivity", "satisfiability-problem", "union-find"]  # concept records whose occurs_in cites it
+uses = ["algorithm-7-2-2b", "backtracking", "bombe", "dancing-links", "exact-cover-problem", "rookwise-connectivity", "satisfiability-problem", "union-find", "involution", "perfect-matching-problem"]  # concept records whose occurs_in cites it
 cross_refs = ["algorithm 2.3.3E", "algorithm 7.2.1.3L", "algorithm 7.2.1.3T", "algorithm 7.2.2.2B", "algorithm 7.2.2B", "exercise 1.3.3-21", "exercise 1.3.3-38", "exercise 3.1-6", "exercise 7.1.3-100", "exercise 7.2.2.1-33", "exercise 7.2.2.1-34", "exercise 7.2.2.2-125", "section 1.3.3", "section 7.1.3", "section 7.2.1.3", "theorem 7.2.1.3L"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc9b.ps.gz", "sources/cache rendering checked by research/inventory/initial-research-surface/LOG.md"]

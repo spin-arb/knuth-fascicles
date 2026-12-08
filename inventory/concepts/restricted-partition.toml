@@ -1,0 +1,20 @@
+id = "restricted-partition"
+label = "Partition with restricted parts"
+aliases = ["partition into parts from a given set", "making change"]
+type = "mathematical-object"
+summary = """A partition whose parts come from a prescribed set, possibly with a bound on each multiplicity; its generating function is the product of the corresponding factors, as in counting the ways to make change."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "example", text = "Answer 11: one euro can be paid with coins of 1, 2, 5, 10, 20, 50 and 100 cents in 4563 ways, the coefficient of z^100 in 1/((1-z)(1-z^2)(1-z^5)...(1-z^100)); with at most two of each coin, in 7 ways.", at = "pf3b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.52" },
+  { kind = "formula", text = "In prod_k (1 + z^k + z^2k)(1 + z^2k + z^4k)(1 + z^5k + z^10k) the coefficient of z^(10n) is 2^(n+1) - 1 and that of z^(10n-1) is 2^n (citing Polya 1956).", at = "pf3b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.52" }
+]
+relations = [
+  { rel = "specialises", to = "integer-partition", standing = "provisional", evidence = "classification judgement: parts limited to a set" }
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers" },
+  { scheme = "msc2020", code = "11P81", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

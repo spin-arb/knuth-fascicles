@@ -1,0 +1,20 @@
+id = "sum-of-divisors-function"
+label = "Sum of divisors sigma(n)"
+aliases = ["sigma(n)", "divisor sum"]
+type = "sequence"
+summary = """sigma(n), the sum of the positive divisors of n; despite its irregular growth it satisfies almost the same pentagonal recurrence as p(n) (Euler), with n itself taking the place of p(0) in the exceptional terms."""
+defined_in = []
+occurs_in = ["pf3b:7.2.1.4"]
+content = [
+  { kind = "definition", text = "Exercise 22: sigma(n) = n + 1 when n is prime and can be much larger than n when n is highly composite.", at = "pf3b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.19" },
+  { kind = "formula", text = "Answer 22: sum sigma(n) z^n = z d/dz ln P(z) = (z + 2z^2 - 5z^5 - 7z^7 + ...)/(1 - z - z^2 + z^5 + z^7 - ...), whence the recurrence sigma(n) = sigma(n-1) + sigma(n-2) - sigma(n-5) - sigma(n-7) + ...", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" },
+  { kind = "history", text = "Euler, Bibliotheque Impartiale 3 (1751).", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" }
+]
+relations = [
+  { rel = "requires", to = "pentagonal-number-theorem", standing = "observed", evidence = "pf3b:7.2.1.4 p.54 (sources/registry.tsv:fasc3b.ps.gz): the recurrence comes from Euler's product" }
+]
+facets = [
+  { scheme = "msc2020", code = "11A25", match = "broadMatch", standing = "provisional", evidence = "code and label 'Arithmetic functions; related numbers; inversion formulas' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an arithmetic function" }
+]
+merged_into = ""
+# created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
