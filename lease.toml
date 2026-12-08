@@ -10,4 +10,4 @@ programmes = ["ontology-design", "fascicle-inventory"]
 question = "The located exercise tables carry three undocumented columns. knuth_lists records Knuth's preface lists (research problems, unsolved questions in answers, attribution wanted, credited to unpublished work) spelled 21 ways across 17 tables, with part letters dropped and four drafts' lists missing; research_level follows three conventions for ratings 40-45 (true, false, project); open_markers are keyword hits the public site shows as marks though some are false positives (pf8a ex-37 'are open' means open tours). Can one documented vocabulary carry every distinction the pinned prefaces make, re-derived from the prefaces and migrated losslessly across every table, with research_level made a deterministic function of the rating and open_markers documented as lexical leads?"
 checkpoint = "claude/project-thread-m3xq8w"
 base = "1d367d0d1f0fcfca81d2dc9148fab5ce756d6fc2"
-released = false
+released = true
