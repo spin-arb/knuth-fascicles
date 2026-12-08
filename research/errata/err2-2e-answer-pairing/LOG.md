@@ -60,3 +60,66 @@ and `frontier.py check` pass; (4) err2-2e-resolution's own `tools/check.py` is r
 disagreement it reports is explained by this rule.
 
 **Budget.** This session (about five hours of the lease). No paid or non-free source.
+
+## 09:20Z amendments while implementing, before any row is changed
+
+- **Rule S end pages.** As frozen ("a <= p <= b, a < b") a page that is an end anchor page of S
+  could also carry the previous or next section's answers (p.589 holds the last new answers of
+  4.3.3 and answer 1 of 4.4). Rule S is applied in its strict form only: S anchored at pages
+  a < p < b with no other section anchored on [a, b]. This only removes placements.
+- **Candidates for rule P** are the sections from the latest one anchored strictly before p to the
+  earliest one anchored strictly after p, in contents order (anchors on p itself lie between).
+- **A1 by topic.** Four pairs match by number and topic with dates a few days apart (rows
+  548/197, 561/220, 562/220, 706/456); the frozen A1 allows topic or date, so they are anchors.
+- One candidate pair rejected on topic: answer 40 on p.633 with the same-day 4.5.3 exercise 40
+  change (row 310), since answer 40 is about polynomial factors (4.6.2's new exercise 40, row 405).
+
+## 09:35Z placement
+
+`tools/pairs.py` lists 81 same-date pairs (one rejected above); with the 4 topic pairs,
+`data/pairs.tsv` has 85 A1 anchors; with the 2 A2 rows, 87 anchors in 26 sections. T1: 0
+monotonicity violations. `tools/place.py`: 170 of the 250 `v2e2:answers` rows placed: 85 anchors
+themselves (observed), 44 by strict rule S (observed), 41 by rule P (provisional, each with its
+basis in `data/provisional.tsv`, each checked to lie in the page's candidate sections). 80 rows stay
+in `v2e2:answers`, observed (no decisive anchor, and no subject naming one section). One rule-P
+draft (row 481, answer 19 pointing to Table 3.3.4-1) was withdrawn on re-reading: its subject does
+not single out 3.2.1.2 among four candidates.
+
+## 10:05Z incorporation, one further rule-P row, application and checks
+
+**Rule P addition.** Row 593 (step Y6 of an answer's Algorithm Y, p.599, candidates 4.5.2 and
+4.5.3): the 3rd edition's Appendix C lists Algorithm 4.5.2Y on an answer page, so Y is a 4.5.2
+answer algorithm; placed 4.5.2, provisional. Final: 171 placed (85 anchors, 44 rule S, 42 rule P),
+79 stay in `v2e2:answers`.
+
+**Incorporation (b).** `data/incorporation.tsv`, 6 rows:
+- I2 (2-appc.ps.gz, 3rd edition Appendix C): the plans to rename Algorithm 4.3.3C to T (row 252)
+  and Theorem 4.3.3C to B (row 253) are carried out (T and B listed, no 4.3.3C); answer 4.7-8's
+  algorithm G (row 706) is Algorithm 4.7G on answer page 720.
+- I1 + I2: the plan to eliminate Section 4.2.3 (row 216) was not carried out: the 3rd-edition
+  contents keep 4.2.3 (p.246) and Appendix C lists Programs 4.2.3A, D, M.
+- I3 (`tools/third_refs.py`, 10 candidate heads in the three 3rd-edition lists naming an exercise
+  number that err2-2e introduced or replaced in the same 3rd-edition section): two match in
+  content and are used: all2-prepre rerates 3.1 exercise 21 from 42, the rating of err2-2e's new
+  exercise 21 (row 18); all2-prepre corrects S_m to Q_m in line 3 of 4.5.4 exercise 43, the
+  Blum-integer exercise of row 363. Eight are not used: 3.2.2-8 (3rd-edition text is a different
+  exercise), 3.3.4-23 (a name spelling, no content link), 4.5.4-41 (3rd-edition line 11 has
+  f(1000;10), absent from err2-2e's seven-line exercise 41), 4.6.2-20 (consistent notation but no
+  content tie), 4.6.4-67 and 4.7-26 (bare symbol fixes), 4.6.4-68 (rating M45 against err2-2e's
+  HM30), 4.2.2-28 (no content tie). So exercise numbers were not always kept between editions.
+
+**Checks.** (1) `tools/check.py origin/master` (independent code, base rows read by `git show`):
+171 placements re-derived, changes.tsv equal, no other field or row changed, 6 incorporation
+values as tabled; 0 problems. Diagnostic: 0 answer-number inversions across pages within any
+placed section. (2) Re-read, seed 20261208, 10 pairs 654/402, 503/87, 476/23, 668/405, 579/273,
+569/236, 497/81, 637/360, 537/170, 655/403 against the rendered list: 10 of 10 agree in number and
+topic; the 6 incorporation decisions re-read against 2-appc and all2-prepre renderings and the
+contents table: 6 of 6. (3) Validator 0 problems; `frontier.py check` 0 errors. (4)
+err2-2e-resolution's `tools/check.py`: 34 problems, all "answer placed in a section without an
+answer item": its frozen rule only expected section placement for rows naming an answer number,
+while this rule places page-item rows (e.g. `v2e2:p599`) by sandwich or subject; explained, not a
+defect of either.
+
+Corroboration noted, not used to raise standing: the 3rd-edition Appendix C places answer
+algorithms 4.5.4F (p.659) and 4.6.4C, N (pp.713-714) where rows 616 (steps F2-F4) and 693-694
+(steps N5, C2, C4, N2) were put by rule P and rule S respectively.
