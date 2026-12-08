@@ -4,7 +4,7 @@ aliases = ["Jacobi's cube identity"]
 type = "theorem"
 summary = """prod_{k>=1} (1 - z^k)^3 = 1 - 3z + 5z^3 - 7z^6 + 9z^10 - ... = sum_n (-1)^n (2n+1) z^(n(n+1)/2), another formula of Jacobi's, derived from the triple product identity."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "formula", text = "Exercise 23: prod (1 - z^k)^3 = sum_{n>=0} (-1)^n (2n+1) z^(n(n+1)/2).", at = "pf3b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.20" },
   { kind = "proof", text = "Answer 23: set u = w, v = z/w in (19), divide by 1 - w, and let w tend to 1 (legitimate for |z| < 1 and w near 1).", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" }
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

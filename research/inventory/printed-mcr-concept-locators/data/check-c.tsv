@@ -1,0 +1,97 @@
+concept	printed_locator	carried_page	linked_exercises	missing_in_printed_table	relation
+basic-hypergeometric-series	v4f3:7.2.1.4	55	19	none	carried page is a linked exercise's page
+basic-hypergeometric-series	v4a:7.2.1.4	409	19	none	carried page is a linked exercise's page
+binary-partition	v4f3:7.2.1.4	60	64	none	carried page is a linked exercise's page
+binary-partition	v4a:7.2.1.4	414	64	none	carried page is a linked exercise's page
+binary-tree-traversal	v4f3:7.2.1.4	54	10	none	carried page is a linked exercise's page
+binary-tree-traversal	v4a:7.2.1.4	408	10	none	carried page is a linked exercise's page
+bonferroni-inequalities	v4f3:7.2.1.4	116	37	none	carried page is a linked exercise's page
+bonferroni-inequalities	v4a:7.2.1.4	753	37	none	carried page is a linked exercise's page
+bulgarian-solitaire	v4f3:7.2.1.4	61	70,71	none	carried page is a linked exercise's page
+bulgarian-solitaire	v4a:7.2.1.4	415	70,71	none	carried page is a linked exercise's page
+dilogarithm	v4f3:7.2.1.4	56	25	none	carried page is a linked exercise's page
+dilogarithm	v4a:7.2.1.4	410	25	none	carried page is a linked exercise's page
+distinct-part-partition	v4f3:7.2.1.4	54	21,34,40	none	carried page from another occurrence
+distinct-part-partition	v4a:7.2.1.4	408	21,34,40	none	carried page from another occurrence
+durfee-rectangle	v4f3:7.2.1.4	111	14	none	carried page is a linked exercise's page
+durfee-rectangle	v4a:7.2.1.4	748	14	none	carried page is a linked exercise's page
+durfee-square	v4f3:7.2.1.4	39	15,16	none	carried page from another occurrence
+durfee-square	v4a:7.2.1.4	393	15,16	none	carried page from another occurrence
+dyson-rank	v4f3:7.2.1.4	114	24	none	carried page is a linked exercise's page
+dyson-rank	v4a:7.2.1.4	751	24	none	carried page is a linked exercise's page
+euler-distinct-odd-partition-theorem	v4f3:7.2.1.4	54	12	none	carried page is a linked exercise's page
+euler-distinct-odd-partition-theorem	v4a:7.2.1.4	408	12	none	carried page is a linked exercise's page
+euler-summation-formula	v4f3:7.2.1.4	42	25	none	carried page from another occurrence
+euler-summation-formula	v4a:7.2.1.4	396	25	none	carried page from another occurrence
+finite-abelian-group	v4f3:7.2.1.4	60	65	none	carried page is a linked exercise's page
+finite-abelian-group	v4a:7.2.1.4	414	65	none	carried page is a linked exercise's page
+fisher-tippett-distribution	v4f3:7.2.1.4	116	35	none	carried page is a linked exercise's page
+fisher-tippett-distribution	v4a:7.2.1.4	753	35	none	carried page is a linked exercise's page
+gale-ryser-theorem	v4f3:7.2.1.4	60	57	none	carried page is a linked exercise's page
+gale-ryser-theorem	v4a:7.2.1.4	414	57	none	carried page is a linked exercise's page
+gaussian-binomial-coefficient	v4f3:7.2.1.4	116	38,40	none	carried page is a linked exercise's page
+gaussian-binomial-coefficient	v4a:7.2.1.4	753	38,40	none	carried page is a linked exercise's page
+generating-function	v4f3:7.2.1.4	41	11,12,16,29,49	none	carried page from another occurrence
+generating-function	v4a:7.2.1.4	395	11,12,16,29,49	none	carried page from another occurrence
+hardy-ramanujan-rademacher-formula	v4f3:7.2.1.4	44	28,41	none	carried page from another occurrence
+hardy-ramanujan-rademacher-formula	v4a:7.2.1.4	398	28,41	none	carried page from another occurrence
+hook	v4f3:7.2.1.4	111	14,15	none	carried page is a linked exercise's page
+hook	v4a:7.2.1.4	748	14,15	none	carried page is a linked exercise's page
+integer-composition	v4f3:7.2.1.4	56	33	none	carried page is a linked exercise's page
+integer-composition	v4a:7.2.1.4	410	33	none	carried page is a linked exercise's page
+jacobi-cube-identity	v4f3:7.2.1.4	56	23	none	carried page is a linked exercise's page
+jacobi-cube-identity	v4a:7.2.1.4	410	23	none	carried page is a linked exercise's page
+jacobi-symbol	v4f3:7.2.1.4	115	28	none	carried page is a linked exercise's page
+jacobi-symbol	v4a:7.2.1.4	752	28	none	carried page is a linked exercise's page
+jacobi-triple-product	v4f3:7.2.1.4	42	23	none	carried page from another occurrence
+jacobi-triple-product	v4a:7.2.1.4	396	23	none	carried page from another occurrence
+joint-partition	v4f3:7.2.1.4	55	17	none	carried page is a linked exercise's page
+joint-partition	v4a:7.2.1.4	409	17	none	carried page is a linked exercise's page
+landau-tournament-theorem	v4f3:7.2.1.4	59	56	none	carried page is a linked exercise's page
+landau-tournament-theorem	v4a:7.2.1.4	413	56	none	carried page is a linked exercise's page
+limit-shape	v4f3:7.2.1.4	48	42	none	carried page from another occurrence
+limit-shape	v4a:7.2.1.4	402	42	none	carried page from another occurrence
+major-index	v4f3:7.2.1.4	122	66	none	carried page is a linked exercise's page
+major-index	v4a:7.2.1.4	759	66	none	carried page is a linked exercise's page
+mellin-transform	v4f3:7.2.1.4	42	25	none	carried page from another occurrence
+mellin-transform	v4a:7.2.1.4	396	25	none	carried page from another occurrence
+mixed-radix-number-system	v4f3:7.2.1.4	123	67	none	carried page is a linked exercise's page
+mixed-radix-number-system	v4a:7.2.1.4	760	67	none	carried page is a linked exercise's page
+muirhead-inequality	v4f3:7.2.1.4	60	58	none	carried page is a linked exercise's page
+muirhead-inequality	v4a:7.2.1.4	414	58	none	carried page is a linked exercise's page
+optimally-balanced-partition	v4f3:7.2.1.4	53	3	none	carried page is a linked exercise's page
+optimally-balanced-partition	v4a:7.2.1.4	407	3	none	carried page is a linked exercise's page
+p-partition	v4f3:7.2.1.4	60	66	none	carried page is a linked exercise's page
+p-partition	v4a:7.2.1.4	414	66	none	carried page is a linked exercise's page
+partition-bijection	v4f3:7.2.1.4	54	13	none	carried page is a linked exercise's page
+partition-bijection	v4a:7.2.1.4	408	13	none	carried page is a linked exercise's page
+perfect-partition	v4f3:7.2.1.4	61	67	none	carried page is a linked exercise's page
+perfect-partition	v4a:7.2.1.4	415	67	none	carried page is a linked exercise's page
+poisson-summation-formula	v4f3:7.2.1.4	43	26,27	none	carried page from another occurrence
+poisson-summation-formula	v4a:7.2.1.4	397	26,27	none	carried page from another occurrence
+quasi-polynomial	v4f3:7.2.1.4	56	31	none	carried page is a linked exercise's page
+quasi-polynomial	v4a:7.2.1.4	410	31	none	carried page is a linked exercise's page
+ramanujan-1psi1-summation	v4f3:7.2.1.4	113	18	none	carried page from another occurrence
+ramanujan-1psi1-summation	v4a:7.2.1.4	750	18	none	carried page is a linked exercise's page
+ramanujan-congruences	v4f3:7.2.1.4	56	24	none	carried page is a linked exercise's page
+ramanujan-congruences	v4a:7.2.1.4	410	24	none	carried page is a linked exercise's page
+random-generation	v4f3:7.2.1.4	57	47,48	none	carried page is a linked exercise's page
+random-generation	v4a:7.2.1.4	411	47,48	none	carried page is a linked exercise's page
+ranking-and-unranking	v4f3:7.2.1.4	58	52,53	none	carried page is a linked exercise's page
+ranking-and-unranking	v4a:7.2.1.4	412	52,53	none	carried page is a linked exercise's page
+restricted-partition	v4f3:7.2.1.4	111	11	none	carried page is a linked exercise's page
+restricted-partition	v4a:7.2.1.4	748	11	none	carried page is a linked exercise's page
+rim-representation	v4f3:7.2.1.4	40	8,55	none	carried page from another occurrence
+rim-representation	v4a:7.2.1.4	394	8,55	none	carried page from another occurrence
+self-conjugate-partition	v4f3:7.2.1.4	54	15	none	carried page is a linked exercise's page
+self-conjugate-partition	v4a:7.2.1.4	408	15	none	carried page is a linked exercise's page
+stirling-approximation	v4f3:7.2.1.4	115	33	none	carried page is a linked exercise's page
+stirling-approximation	v4a:7.2.1.4	752	33	none	carried page is a linked exercise's page
+sum-of-divisors-function	v4f3:7.2.1.4	55	22	none	carried page is a linked exercise's page
+sum-of-divisors-function	v4a:7.2.1.4	409	22	none	carried page is a linked exercise's page
+sum-product-equation	v4f3:7.2.1.4	61	69	none	carried page is a linked exercise's page
+sum-product-equation	v4a:7.2.1.4	415	69	none	carried page is a linked exercise's page
+twelvefold-way	v4f3:7.2.1.4	36	1	none	carried page from another occurrence
+twelvefold-way	v4a:7.2.1.4	390	1	none	carried page from another occurrence
+z-nomial-theorem	v4f3:7.2.1.4	112	17,18,40	none	carried page is a linked exercise's page
+z-nomial-theorem	v4a:7.2.1.4	749	17,18,40	none	carried page is a linked exercise's page

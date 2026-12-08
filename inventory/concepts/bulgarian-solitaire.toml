@@ -4,7 +4,7 @@ aliases = []
 type = "puzzle"
 summary = """A process on partitions: remove one card from each pile and form a new pile from them; every start ends in a cycle, and for triangular n = 1 + ... + m it reaches the fixed staircase m(m-1)...1 in at most m(m-1) steps."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "definition", text = "Exercise 70: n cards in piles; each step takes one card from every pile to form a new pile, mapping partitions of n to partitions of n.", at = "pf3b:p25", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.25" },
   { kind = "theorem", text = "Answer 70: since the map is on a finite set the process reaches a cycle; many steps act as a cyclic shift of each northeast-southwest diagonal of the Ferrers diagram.", at = "pf3b:p64", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.64" },
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

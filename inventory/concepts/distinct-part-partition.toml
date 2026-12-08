@@ -4,7 +4,7 @@ aliases = ["strict partition", "q(n)"]
 type = "mathematical-object"
 summary = """A partition of n whose parts are all different, a_1 > a_2 > ...; their number q(n) has generating function prod (1 + z^k), equal by Euler to the number of partitions into odd parts."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "formula", text = "Exercise 21: q(n), the number of partitions of n into distinct parts, can be computed from p(0), ..., p(n).", at = "pf3b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.19" },
   { kind = "theorem", text = "Exercise 12 (Euler 1750): partitions of n into distinct parts are equinumerous with partitions into odd parts; 5 = 4+1 = 3+2 against 5 = 3+1+1 = 1+1+1+1+1.", at = "pf3b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.18" },
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

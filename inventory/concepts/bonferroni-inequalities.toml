@@ -4,7 +4,7 @@ aliases = ["bracketing property of inclusion-exclusion"]
 type = "theorem"
 summary = """Partial sums of the inclusion-exclusion formula alternately overestimate and underestimate: stopping after an odd term gives at most the true count, after an even term at least it."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "theorem", text = "Answer 37: an object with q properties is counted sum_{j<=r} (-1)^j C(q,j) = (-1)^r C(q-1,r) times by the partial sum ending at term r, at most [q = 0] for odd r and at least for even r; the generalised principle of exercise 1.3.3-26 brackets likewise.", at = "pf3b:p57", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.57" },
   { kind = "history", text = "C. Bonferroni, Pubblicazioni del R. Istituto Superiore di Scienze Economiche e Commerciali di Firenze 8 (1936).", at = "pf3b:p57", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.57" }
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

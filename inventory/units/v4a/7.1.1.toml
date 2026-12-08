@@ -66,7 +66,7 @@ tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-133"], sidecar = "inventory/units/v4a/7.1.1.exercises.tsv", note = "draft pf0b has 133; the errata name exercises/answers up to 132; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by errata-named numbers; provisional
 defines = ["algorithm-7-1-1c", "algorithm-7-1-1e", "algorithm-7-1-1h", "boolean-function-classification", "boolean-normal-forms", "corollary-7-1-1c", "corollary-7-1-1f", "corollary-7-1-1q", "horn-function", "krom-function", "lemma-7-1-1m", "median-algebra", "median-graph", "multilinear-representation", "prime-implicant", "self-dual-boolean-function", "subcube", "symmetric-boolean-function", "theorem-7-1-1c", "theorem-7-1-1f", "theorem-7-1-1g", "theorem-7-1-1h", "theorem-7-1-1k", "theorem-7-1-1p", "theorem-7-1-1q", "theorem-7-1-1s", "theorem-7-1-1t", "threshold-function", "implication-digraph", "two-sat"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
-uses = []
+uses = ["strong-component", "union-find"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "provisional"
 evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:fasc0b.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv", "research/inventory/v4a-printed-units/data/items.tsv"]

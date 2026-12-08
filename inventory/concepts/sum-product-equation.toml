@@ -4,7 +4,7 @@ aliases = ["x1 + ... + xn = x1...xn"]
 type = "problem"
 summary = """Solve x1 + ... + xn = x1 x2 ... xn in positive integers x1 >= ... >= xn; (n, 2, 1, ..., 1) always works, and exercise 69 finds every n < 10^9 for which it is the only solution: 2, 3, 4, 6, 24, 114, 174 and 444."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "definition", text = "Exercise 69: n = 5 has the three solutions 5,2,1,1,1; 3,3,1,1,1; 2,2,2,1,1.", at = "pf3b:p25", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.25" },
   { kind = "data", text = "Answer 69: a sieve with a bound N = 2^30 leaves exactly 2, 3, 4, 6, 24, 114, 174 and 444, after trying 32766, 1486539, 254887, 1511, 937, 478 and 4 candidate sequences in successive groups (citing E. Trost).", at = "pf3b:p64", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.64" }
@@ -15,3 +15,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

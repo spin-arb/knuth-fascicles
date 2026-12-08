@@ -3,8 +3,8 @@ label = "Composition of an integer"
 aliases = ["composition", "ordered partition of n"]
 type = "mathematical-object"
 summary = """An ordered sum n = p_1 + ... + p_m of positive integers; there are C(n-1, m-1) compositions into m parts, each a reordering of a partition, and an (s,t)-combination is equivalent to a composition of n+1 into t+1 parts."""
-defined_in = ["pf3a:7.2.1.3"]
-occurs_in = ["pf3b:7.2.1.4"]
+defined_in = ["pf3a:7.2.1.3", "v4f3:7.2.1.3", "v4a:7.2.1.3"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "definition", text = "Equation (9): an (s,t)-combination is equivalent to a composition n+1 = p_t + ... + p_1 + p_0 with all p_j >= 1.", at = "pf3a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc3a.ps.gz p.2" },
   { kind = "formula", text = "Exercise 33: there are exactly C(n-1, m-1) compositions of n into m parts (citing Eq. 7.2.1.3-(9)).", at = "pf3b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.20" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv
