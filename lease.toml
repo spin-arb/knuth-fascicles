@@ -1,0 +1,14 @@
+id = "fascicle-inventory--pf6a-sat-applications"
+holder = "claude-code"
+instance = "ded53a33b967dde2"
+session = "38bb763cb974"
+claimed_at = "2026-12-08T12:58:56+00:00"
+expires = "2026-12-08T18:58:56+00:00"
+owned_paths = ["research/inventory/pf6a-sat-applications/", "inventory/concepts/rivest-clauses.toml", "inventory/concepts/van-der-waerden-number.toml", "inventory/concepts/langford-clauses.toml", "inventory/concepts/cardinality-constraint-clauses.toml", "inventory/concepts/graph-coloring-clauses.toml", "inventory/concepts/mcgregor-graph.toml", "inventory/concepts/tseytin-encoding.toml", "inventory/concepts/factoring-clauses.toml", "inventory/concepts/stuck-at-fault-testing.toml", "inventory/concepts/dnf-learning-clauses.toml", "inventory/concepts/bounded-model-checking.toml", "inventory/concepts/game-of-life.toml", "inventory/concepts/mutual-exclusion-protocol.toml", "inventory/concepts/digital-tomography.toml", "inventory/concepts/satisfiability-problem.toml", "inventory/concepts/langford-pairs.toml", "inventory/concepts/exact-cover-problem.toml", "inventory/concepts/n-queens-problem.toml", "inventory/concepts/boolean-chain.toml", "inventory/concepts/cellular-automaton-3x3.toml", "inventory/concepts/boolean-normal-forms.toml", "inventory/concepts/symmetric-boolean-function.toml", "inventory/units/pf6a/7.2.2.2.toml", "inventory/units/v4f6/7.2.2.2.toml"]
+mechanisms = ["concepts:pf6a:7.2.2.2:pp1-26"]
+programmes = ["fascicle-inventory"]
+question = "Condense Section 7.2.2.2 pp.1-26 of pre-fascicle 6a (definitions and notation, the Rivest clauses, and the example applications: van der Waerden numbers, exact covering/Langford, graph coloring and cardinality constraints, factoring and Tseytin encoding, fault testing, learning a Boolean function, bounded model checking with Life and mutual exclusion, digital tomography) into located concept records, extending the pp.27-95 sets, and carry them to v4f6 through the observed page identity (v4b locators handed off: its unit is held)"
+draws_on = ["research/inventory/concepts-satisfiability/@27f536c9814102a6274e9020b956974073e4e192"]
+checkpoint = "claude/project-thread-b7hqep"
+base = "27f536c9814102a6274e9020b956974073e4e192"
+released = false
