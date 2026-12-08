@@ -10,4 +10,4 @@ programmes = ["open-questions"]
 question = "pf14a exercise 16 [46]: does a Tchoukaillon graph (one that may drive Hopcroft-Karp Algorithm H to satisfy exercise 15(a)'s equal-length, minimum-SAP assumption every round) exist for every s? Formalise the condition, verify answer 15(d)'s s=16 example mechanically, establish free literature status, and search small s computationally."
 checkpoint = "claude/project-thread-lpvrb3"
 base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
-released = false
+released = true
