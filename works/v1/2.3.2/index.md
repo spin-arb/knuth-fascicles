@@ -43,6 +43,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`all1-pre.ps.gz:112`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-112) Page 339 replacement for line 17 (14 Mar 2011) | bug | 2011-03-14 | v1:2.3.2:eq-21 | math | Display (21) for D(y) is corrected. | (observed) |
+| [`all1-prepre.ps.gz:551`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-551) Page 572 line 2 of answer 12 (15 Oct 2007) | bug | 2007-10-15 | v1:2.3.2:ans-12 | math | A missing argument R is inserted in a TREE expression in answer 12. | (provisional) |
 | [`err1.textxt:95`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-95) 1.336 lines 29--32 (24.04.26) | amendment | 2024-04-26 | v1:p336 | history | The explanation of how a title is inherited is replaced by a fuller statement of the order of succession. | (observed) |
 
 ← [§2.3.1 Traversing Binary Trees](@works/v1/2.3.1/) · [v1 contents](@works/v1/#contents) · [§2.3.3 Other Representations of Trees](@works/v1/2.3.3/) →

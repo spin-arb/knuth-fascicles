@@ -25,6 +25,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:460`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-460) Page 505 second display in answer 9 (17 Oct 2007) | bug | 2007-10-17 | v1:1.2.11.3:ans-9 | math | A variable in the second display of an answer 9 on p.505 is corrected from z to x. | (provisional) |
+| [`all1-prepre.ps.gz:461`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-461) Page 506 lines 3 and 4 (10 Aug 2008) | bug | 2008-08-10 | v1:p506 | math | The range of a double sum on p.506 lines 3-4 is corrected (twice). | (provisional) |
+| [`all1-prepre.ps.gz:462`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-462) Page 506 line -1 of answer 11 (10 Aug 2008) | improvement | 2008-08-10 | v1:1.2.11.3:ans-11 | notation | A fraction in answer 11 is parenthesized as n!/(e^n n^n). | (provisional) |
+| [`all1-prepre.ps.gz:463`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-463) Page 507 line 4 of answer 20 (01 Jan 2006) | bug | 2006-01-01 | v1:1.2.11.3:ans-20 | math | A sum in answer 20 gets a missing factor k. | (provisional) |
 | [`err1.textxt:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-66) 1.118 line 7 (24.12.30) | amendment | 2024-12-30 | v1:p118 | math | The substitution now records that u, v and w are nonnegative. | (observed) |
 | [`err1.textxt:67`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-67) 1.118 line 17 (24.12.30) | amendment | 2024-12-30 | v1:p118 | math | Bounds on absolute values are replaced by nonnegativity bounds on u, v and w, with a matching change on line 19. | (observed) |
 | [`err1.textxt:68`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-68) 1.118 line $-5$ (23.03.29) | bug | 2023-03-29 | v1:p118 | cross-ref | A reference to equation (13) of 1.2.11.3 is corrected to 1.2.11.1. | (observed) |

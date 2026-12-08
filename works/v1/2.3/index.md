@@ -27,6 +27,12 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:533`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-533) Page 561 line 1 of answer 6 (30 Aug 1997) | improvement | 1997-08-30 | v1:2.3:ans-6 | typo | Too much space before a word in answer 6 is reduced. | (provisional) |
+| [`all1-prepre.ps.gz:534`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-534) Page 561 line -2 (19 Dec 2001) | bug | 2001-12-19 | v1:p561:l-2 | notation | A nonempty intersection on p.561 is written with the empty-set symbol. | (provisional) |
+| [`all1-prepre.ps.gz:535`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-535) Page 562 line 1 (29 Sep 2010) | amendment | 2010-09-29 | v1:p562:l1 | wording | Line 1 of p.562 explains descendant of X as a proper ancestor or descendant. | (provisional) |
+| [`all1-prepre.ps.gz:536`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-536) Page 562 new answer 13 (15 Oct 2007) | bug | 2007-10-15 | v1:2.3:ans-13 | answer | A new answer 13 lists the Dewey prefixes of a node. | (provisional) |
+| [`all1-prepre.ps.gz:537`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-537) Page 563 answer 17 (13 Feb 2001) | improvement | 2001-02-13 | v1:2.3:ans-17 | notation | In answer 17 the letter F becomes Z three times, matching exercise 17. | (observed) |
+| [`all1-prepre.ps.gz:538`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-538) Page 564 line 6 (03 Feb 1998) | improvement | 1998-02-03 | v1:p564:l6 | notation | "2-D trees" becomes "2-d trees" on p.564. | (provisional) |
 | [`err1.textxt:93`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-93) 1.310 at the ``root'' of Fig.~{18(a)} (22.09.13) | amendment | 2022-09-13 | v1:p310 | figure | The root of a genealogical tree in Figure 18(a) is renamed from Charles to Charles III. | (observed) |
 
 ← [§2.2.6 Arrays and Orthogonal Lists](@works/v1/2.2.6/) · [v1 contents](@works/v1/#contents) · [§2.3.1 Traversing Binary Trees](@works/v1/2.3.1/) →

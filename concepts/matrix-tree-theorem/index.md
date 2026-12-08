@@ -54,6 +54,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:564`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-564) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 583, better answer for exercise 21 | answer | Answer 21 is replaced at the end of p.583 by a determinant argument with an added indeterminate, partitioned submatrices and the count of oriented subtrees. | (observed) |
 | [`all4a-pre.ps.gz:216`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-216) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 482, new copy after line 5 of exercise 104 | new-text | Exercise 104 adds that the matrix is called the Laplacian of G, with a pointer to answer 2.3.4.2-19. | (observed) |
 
 ## Research

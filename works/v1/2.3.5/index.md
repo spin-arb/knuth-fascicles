@@ -49,6 +49,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:592`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-592) Page 603 changes for consistency (29 Oct 1997) | improvement | 1997-10-29 | v1:p603 | wording | "Solution 1:" and "Solution 2:" on p.603 are typeset consistently. | (observed) |
 | [`err1.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-108) 1.421 line $-16$ (23.07.07) | bug | 2023-07-07 | v1:p421 | bibliography | A page range cited changes from 338-343 to 338-346. | (observed) |
 
 ← [§2.3.4.6 History and bibliography](@works/v1/2.3.4.6/) · [v1 contents](@works/v1/#contents) · [§2.4 Multilinked Structures](@works/v1/2.4/) →
