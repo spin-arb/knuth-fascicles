@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify", "fascicle-inventory"]
 question = "Do the 23 provisional content items of the three v2:3.6 lagged-generator concept records (ran-array-generator, subtractive-lagged-fibonacci-generator, lagged-generator-stream-separation) reproduce under an independent implementation and a second reading of the pinned TestU01 uknuth.c/.tex, cross-checked against Knuth's own current rng.c/rng-double.c check values?"
 checkpoint = "claude/project-thread-rj3alf"
 base = "3e60d9d9c37d263314b64a1d501841ff55b4ab2f"
-released = false
+released = true
