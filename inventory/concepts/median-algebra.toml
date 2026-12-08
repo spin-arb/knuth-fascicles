@@ -11,7 +11,7 @@ content = [
   { kind = "definition", text = "An ideal C satisfies <xyz> in C for x, y in C and any z (56); the interval [u..v] is {<xuv> : x in M} (57).", at = "pf0b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" },
   { kind = "theorem", text = "Zero-one principle: every median algebra is represented by labels (bit vectors with componentwise median), so an identity in <xyz> follows from (50)-(52) iff it holds for bits; e.g. <xw<ywz>> = <<xwy>wz> = <xwywz> (64), a median of five.", at = "pf0b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.22" },
   { kind = "formula", text = "If u-v is an edge, x -> <xuv> is a homomorphism onto the two-element interval, f(<xyz>) = <f(x)f(y)f(z)> by (54) (62); projecting on every edge gives the labels.", at = "pf0b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.21" },
-  { kind = "data", text = "Checked on bits exhaustively: (50)-(55), (64), (65) for s <= 6 and (67) for m = 2, 3.", at = "pf0b:p19", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+  { kind = "data", text = "Checked on bits exhaustively: (50)-(55), (64), (65) for s <= 6 and (67) for m = 2, 3.", at = "pf0b:p19", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (50)-(55), (64), (65) for s <= 6 and (67) for m <= 4 re-read on pp.19-22 and checked on bits (research/verify/pf0b-content-second-reader/data/readback2-output.txt)" }
 ]
 relations = [
   { rel = "requires", to = "lemma-7-1-1m", standing = "observed", evidence = "pf0b p.19 (sources/registry.tsv:fasc0b.ps.gz)" }

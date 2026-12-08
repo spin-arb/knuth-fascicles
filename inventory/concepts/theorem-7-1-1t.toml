@@ -9,7 +9,7 @@ content = [
   { kind = "definition", text = "N(f) is the number of x with f(x) = 1 and Sigma(f) their vector sum; for x1 OR x2, N = 3 and Sigma = (2, 2) (C. K. Chow, FOCS 2 (1961)).", at = "pf0b:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.30" },
   { kind = "theorem", text = "If N(f) = N(g), Sigma(f) = Sigma(g) and f is a threshold function, then f = g.", at = "pf0b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31" },
   { kind = "proof", text = "The k points where f = 1, g = 0 and the k where f = 0, g = 1 have equal sums; with f = [w.x >= t], w applied to the first sum is at least kt and to the second less than kt, so k = 0.", at = "pf0b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.31" },
-  { kind = "data", text = "Checked exhaustively: every threshold function of 3 and of 4 variables has Chow parameters shared by no other function.", at = "pf0b:p31", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+  { kind = "data", text = "Checked exhaustively: every threshold function of 3 and of 4 variables has Chow parameters shared by no other function.", at = "pf0b:p31", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: Theorem T re-read on p.31 and the n = 3, 4 instances reproduced with LP threshold tests (research/verify/pf0b-content-second-reader/data/extras-output.txt)" }
 ]
 relations = [
   { rel = "proves", to = "threshold-function", standing = "observed", evidence = "pf0b p.31 (sources/registry.tsv:fasc0b.ps.gz)" }

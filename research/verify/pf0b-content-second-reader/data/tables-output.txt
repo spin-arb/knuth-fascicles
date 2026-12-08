@@ -1,0 +1,36 @@
+Table 3 (counts)
+ n=0 mono 2 both 0 horn 2 krom 2 thr 2 canalizing(exh) 2 selfdual 0 symmetric 2
+ n=1 mono 3 both 1 horn 4 krom 4 thr 4 canalizing(exh) 4 selfdual 2 symmetric 4
+ n=2 mono 6 both 2 horn 14 krom 16 thr 14 canalizing(exh) 14 selfdual 4 symmetric 8
+ n=3 mono 20 both 4 horn 122 krom 166 thr 104 canalizing(exh) 120 selfdual 16 symmetric 16
+ n=4 mono 168 both 12 horn 4960 krom 4170 thr 1882 canalizing(exh) 3514 selfdual 256 symmetric 32
+ n=5 mono 7581 both 81 horn 2771104 krom 224716 thr 94572 canalizing(exh) 1292276 selfdual 65536 symmetric 64
+Table 4 (perm) classes
+  perm n=0 |G|=1 classes=1: arbitrary 2 self-dual 0 canalizing 2
+  perm n=1 |G|=1 classes=1: arbitrary 4 self-dual 2 canalizing 4
+  perm n=2 |G|=2 classes=2: arbitrary 12 self-dual 2 canalizing 10
+  perm n=3 |G|=6 classes=3: arbitrary 80 self-dual 8 canalizing 38
+  perm n=4 |G|=24 classes=5: arbitrary 3984 self-dual 32 canalizing 294
+  perm n=5 |G|=120 classes=7: arbitrary 37333248 self-dual 1088 canalizing 15774
+  perm n=6 |G|=720 classes=11: arbitrary 25626412338274304 self-dual 6385408 canalizing 149325022
+  perm n=0: mono 2 both 0 horn 2 krom 2 thr 2
+  perm n=1: mono 3 both 1 horn 4 krom 4 thr 4
+  perm n=2: mono 5 both 1 horn 10 krom 12 thr 10
+  perm n=3: mono 10 both 2 horn 38 krom 48 thr 34
+  perm n=4: mono 30 both 3 horn 368 krom 308 thr 178
+  perm n=5: mono 210 both 7 horn 29328 krom 3028 thr 1720
+Table 5 (NPN) classes
+  NPN n=0 |G|=2 classes=2: arbitrary 1 self-dual 0 canalizing 1
+  NPN n=1 |G|=4 classes=4: arbitrary 2 self-dual 1 canalizing 2
+  NPN n=2 |G|=16 classes=10: arbitrary 4 self-dual 1 canalizing 3
+  NPN n=3 |G|=96 classes=20: arbitrary 14 self-dual 3 canalizing 6
+  NPN n=4 |G|=768 classes=40: arbitrary 222 self-dual 7 canalizing 22
+  NPN n=5 |G|=7680 classes=72: arbitrary 616126 self-dual 83 canalizing 402
+  NPN n=6 |G|=92160 classes=130: arbitrary 200253952527184 self-dual 109950 canalizing 1228158
+  NPN n=0: thr 1 selfdual-thr 0 (functions 0); orbits meeting monotone-selfdual 0
+  NPN n=1: thr 2 selfdual-thr 1 (functions 2); orbits meeting monotone-selfdual 1
+  NPN n=2: thr 3 selfdual-thr 1 (functions 4); orbits meeting monotone-selfdual 1
+  NPN n=3: thr 6 selfdual-thr 2 (functions 14); orbits meeting monotone-selfdual 2
+  NPN n=4: thr 15 selfdual-thr 3 (functions 104); orbits meeting monotone-selfdual 3
+  NPN n=5: thr 63 selfdual-thr 7 (functions 1882); orbits meeting monotone-selfdual 7
+n=6: monotone 7828354, monotone self-dual 2646
