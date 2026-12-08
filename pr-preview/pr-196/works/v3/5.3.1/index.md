@@ -25,6 +25,7 @@ Title, parent and printed span from the Volume 3 contents pages (scan pinned as 
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:31`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-31) Page 192 new paragraph to follow line 13 (16 Jan 2022) | amendment | 2022-01-16 | v3:p192 | new-text | A new paragraph records that bounds on the minimum number of comparisons S(n) had reached lg n! plus a linear term, and that Sergeev (2021) proved lg n! plus a sublinear term, an asymptotic breakthrough. | (observed) |
 | [`all3-prepre.ps.gz:120`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-120) Page 183 line 23 (09 Aug 1998) | bug | 1998-08-09 | v3:p183:l23 | math | The information-theoretic bound is ceiling(lg n!), not ceiling(ln n!). | (observed) |
 | [`all3-prepre.ps.gz:121`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-121) Page 183 line 3 before (5) (10 Apr 2009) | amendment | 2009-04-10 | v3:p183 | wording | A description of how a sorting method begins is simplified (no comparison with merging four elements). | (observed) |
 | [`all3-prepre.ps.gz:122`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-122) Page 184 line 2 after (6) (05 Feb 2009) | improvement | 2009-02-05 | v3:p184 | math | "two more" becomes "one or two more" comparisons. | (observed) |

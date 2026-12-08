@@ -46,6 +46,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:70`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-70) Page 460 line 2 of Theorem A (01 Jan 2022) | amendment | 2022-01-01 | v3:6.2.3:thm-A | math | Theorem A's height bound for balanced trees replaces N+2 by N+1.063 in its second line. | (observed) |
+| [`all3-pre.ps.gz:71`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-71) Page 460 replacement for line -8 (01 Jan 2022) | amendment | 2022-01-01 | v3:p460 | math | A line in the proof of Theorem A is replaced by a sharper inequality between N and the Fibonacci number F_(h+2) expressed through powers of phi. | (observed) |
+| [`all3-pre.ps.gz:72`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-72) Page 464 line 16 (03 Apr 2016) | improvement | 2016-04-03 | v3:p464:l16 | notation | C log N is written C lg N. | (observed) |
 | [`all3-prepre.ps.gz:241`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-241) Page 459 line 3 (28 Jul 1999) | bug | 1999-07-28 | v3:p459:l3 | bibliography | The Russian journal title is transliterated Doklady Akademii Nauk. | (observed) |
 | [`all3-prepre.ps.gz:242`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-242) Page 459 line 4 (18 Oct 2008) | improvement | 2008-10-18 | v3:p459:l4 | bibliography | A citation becomes Soviet Math. Doklady 3 (1962). | (observed) |
 | [`all3-prepre.ps.gz:243`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-243) Page 460 line 2 of Theorem A (08 Dec 1998) | bug | 1998-12-08 | v3:6.2.3:thm-A | math | The constant in Theorem A (height of AVL trees) is 1.4405, not 1.4404. | (observed) |

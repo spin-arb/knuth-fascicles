@@ -20,6 +20,7 @@ Same section number in other works: v1 [§app-a Tables of Numerical Quantities](
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:135`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-135) Page 750 in Table 3 (the value of B1) (21 Mar 2021) | amendment | 2021-03-21 | v3:p750 | table | Table 3's value of B_1 is changed from -1/2 to +1/2, following the sign convention change. | (observed) |
 | [`all3-prepre.ps.gz:488`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-488) Page 749 Table 2 (06 May 1999) | plan | 1999-05-06 | v3:p749 | table | A plan to give Table 2's constants to 36 hexadecimal places instead of 45 octal places. | (observed) |
 | [`all3-prepre.ps.gz:489`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-489) Page 750 line 5 (16 Sep 2000) | amendment | 2000-09-16 | v3:p750:l5 | cross-ref | A list of exercise references on p.750 ends at 6.3-26. | (observed) |
 

@@ -26,6 +26,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:53`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-53) Page 315 bottom line [but only in 17th--28th printings!℄ (27 Mar 2011) | bug | 2011-03-27 | v3:p315 | typo | An extra article "a" is removed from the bottom line; the list says this applies only to the 17th-28th printings. | (observed) |
 | [`all3-prepre.ps.gz:178`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-178) Page 316 lines 1 and 2 (04 Dec 2005) | amendment | 2005-12-04 | v3:p316 | history | The patent remark is made historical: between 1968 and 1988 no one in the U.S.A. could legally use the method. | (observed) |
 | [`all3-prepre.ps.gz:179`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-179) Page 316 the T3 entry for Phase 5 (30 Apr 2008) | bug | 2008-04-30 | v3:p316 | table | The T3 entry for Phase 5 is written A1: rather than :A1. | (observed) |
 | [`all3-prepre.ps.gz:180`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-180) Page 316 line 2 of exercise 2 (14 Feb 2005) | bug | 2005-02-14 | v3:5.4.5:ex-2 | exercise | Exercise 2 has 10 dummy runs, not 11. | (observed) |

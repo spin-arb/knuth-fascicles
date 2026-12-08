@@ -28,6 +28,11 @@ Title, parent and printed span from the Volume 3 contents pages (scan pinned as 
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:83`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-83) Page 570 line -1 (28 Dec 2017) | amendment | 2017-12-28 | v3:p570:l-1 | wording | Superimposed coding is called superimposed random coding. | (observed) |
+| [`all3-pre.ps.gz:84`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-84) Page 571 line 8 (28 Dec 2017) | amendment | 2017-12-28 | v3:p571:l8 | bibliography | A citation adds U.S. Patent 3521034 (1970). | (observed) |
+| [`all3-pre.ps.gz:85`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-85) Page 571 line 9 (28 Dec 2017) | amendment | 2017-12-28 | v3:p571:l9 | wording | Superimposed coding is called superimposed random coding. | (observed) |
+| [`all3-pre.ps.gz:86`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-86) Page 573 line -16 (21 Apr 2016) | bug | 2016-04-21 | v3:p573:l-16 | math | A percentage computed from 286/8008 is corrected from about 3.5 to about 3.6. | (observed) |
+| [`all3-pre.ps.gz:87`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-87) Page 583 line 10 (17 Feb 2019) | bug | 2019-02-17 | v3:p583:l10 | bibliography | A journal citation's volume is corrected from Information and Control 63 to 64. | (observed) |
 | [`all3-prepre.ps.gz:298`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-298) Page 561 line -12 (12 Dec 1999) | bug | 1999-12-12 | v3:p561:l-12 | typo | "for examples" becomes "for example". | (observed) |
 | [`all3-prepre.ps.gz:299`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-299) Page 565 line -7 (07 Apr 2002) | bug | 2002-04-07 | v3:p565:l-7 | math | An expression becomes (l mod k) + 1. | (observed) |
 | [`all3-prepre.ps.gz:300`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-300) Page 566 line -4 (09 Sep 2010) | improvement | 2010-09-09 | v3:p566:l-4 | typo | Quotation marks are removed from "(CLASS, MAJOR) attribute". | (observed) |

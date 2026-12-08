@@ -25,6 +25,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:51`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-51) Page 297 line 13 (07 Jun 2016) | amendment | 2016-06-07 | v3:p297:l13 | history | A sentence is added that Jost Burgi had found very similar ideas before 1592, citing Folkerts, Launert and Thom (2016). | (observed) |
+| [`all3-pre.ps.gz:127`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-127) Page 687 last line of answer 7 (02 Jun 2013) | bug | 2013-06-02 | v3:5.4.3:ans-7 | math | The last line of answer 7 corrects a polyphase figure from 176 to 180. | (provisional) |
 | [`all3-prepre.ps.gz:172`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-172) Page 288 line 3 (19 Jun 2003) | amendment | 2003-06-19 | v3:p288:l3 | bibliography | "National Conf." becomes "Nat. Meeting" in a citation (p.288, shared with 5.4.3's start). | (provisional) |
 | [`all3-prepre.ps.gz:173`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-173) Page 289 lines 8--17 (18 Aug 2009) | improvement | 2009-08-18 | v3:p289:l8 | table | The table in lines 8-17 of p.289 can be compressed horizontally to stay out of the margin. | (observed) |
 | [`all3-prepre.ps.gz:174`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-174) Page 291 replacement for line 18 (30 Apr 2008) | bug | 2008-04-30 | v3:p291 | math | Line 18 of p.291 is replaced by the corrected conditions on D1, D2, D3. | (observed) |

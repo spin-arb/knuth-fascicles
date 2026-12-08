@@ -46,6 +46,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:104`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-104) Page 617 line -5 of answer 10 (29 Oct 2020) | bug | 2020-10-29 | v3:5.2:ans-10 | bibliography | The surname MacLeod in answer 10 is spelled Macleod. | (observed) |
+| [`all3-pre.ps.gz:105`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-105) Page 618 replacement for first lines of answer 13 (21 Dec 2019) | amendment | 2019-12-21 | v3:5.2:ans-13 | algorithm | The first lines of answer 13 are replaced by new steps D5'-D7' that finish the in-place distribution counting sort by permuting cycles. | (observed) |
 | [`all3-prepre.ps.gz:67`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-67) Page 74 hyphenation on lines -8 and -7 (09 Oct 2007) | improvement | 2007-10-09 | v3:p74 | typo | A hyphenation "rear-ranged" is changed to "re-arranged". | (observed) |
 | [`all3-prepre.ps.gz:68`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-68) Page 76 line -15 (21 Jul 1998) | bug | 1998-07-21 | v3:p76:l-15 | wording | "of other" becomes "of the other". | (observed) |
 | [`all3-prepre.ps.gz:69`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-69) Page 77 top line (07 Jun 1998) | bug | 1998-06-07 | v3:p77 | cross-ref | A reference at the top of p.77 is to Table 1, not Table 2. | (observed) |

@@ -20,6 +20,7 @@ Same section number in other works: v1 [§answers Answers to Exercises](https://
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:90`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-90) Page 589 lines 10 and 11 of answer 19 (16 May 2015) | amendment | 2015-05-16 | v3:p589 | bibliography | The name Jiang Ling in answer 19 is put in given-name-first order as Ling Jiang. | (observed) |
 | [`all3-prepre.ps.gz:312`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-312) Page 584 quotation from Lewis Carroll (13 Feb 2008) | amendment | 2008-02-13 | v3:p584 | history | The Lewis Carroll quotation opening the answers is declared not erroneous: its extra quotation marks and "down-stairs" follow his handwritten manuscript (facsimile of 1888). | (observed) |
 | [`all3-prepre.ps.gz:447`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-447) Page 685 line 1 of answer 5 (10 Jan 2003) | improvement | 2003-01-10 | v3:p685:ans-5 | wording | "k pass" becomes "kth pass" in answer 5 on p.685; the section is not decided. | (observed) |
 | [`all3-prepre.ps.gz:448`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-448) Page 688 line -9 (10 Jan 2003) | bug | 2003-01-10 | v3:p688:l-9 | math | A term cn becomes en on p.688; the section is not decided. | (observed) |

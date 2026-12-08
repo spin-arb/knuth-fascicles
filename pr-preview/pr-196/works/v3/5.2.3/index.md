@@ -54,6 +54,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:114`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-114) Page 642 line 6 of answer 16 (18 Mar 2016) | bug | 2016-03-18 | v3:5.2.3:ans-16 | typo | Answer 16 cites step I4 rather than step 4. | (observed) |
+| [`all3-pre.ps.gz:115`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-115) Page 644 line 2 of answer 28 (24 Apr 2015) | bug | 2015-04-24 | v3:5.2.3:ans-28 | math | A bound in answer 28 has its logarithm made base 3. | (observed) |
 | [`all3-prepre.ps.gz:103`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-103) Page 141 line -18 (23 May 1998) | bug | 1998-05-23 | v3:p141:l-18 | math | A set of keys in an example is {170, 275}, not {170, 175}. | (observed) |
 | [`all3-prepre.ps.gz:104`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-104) Page 148 line 4 (14 Sep 2000) | bug | 2000-09-14 | v3:p148:l4 | math | A logarithm is lg N, not ln N. | (observed) |
 | [`all3-prepre.ps.gz:105`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-105) Page 151 line -7 (01 May 1998) | bug | 1998-05-01 | v3:p151:l-7 | typo | A parenthesis is moved after "heaps." on p.151. | (observed) |

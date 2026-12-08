@@ -46,6 +46,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:30`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-30) Page 174 line 20 of the MIX program (04 Feb 2012) | bug | 2012-02-04 | v3:p174 | program | A comment in the MIX program says to go to R3 if the pass has not ended, reversing a wrong condition. | (observed) |
 | [`all3-prepre.ps.gz:117`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-117) Page 174 line 07 of the program (05 Oct 1999) | improvement | 1999-10-05 | v3:p174 | program | A period is added to a comment in line 07 of the program on p.174. | (observed) |
 | [`all3-prepre.ps.gz:118`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-118) Page 177 line 1 (20 Nov 1999) | bug | 1999-11-20 | v3:p177:l1 | typo | "sort if" becomes "sort it". | (observed) |
 | [`all3-prepre.ps.gz:119`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-119) Page 177 line -1 (10 Aug 1998) | improvement | 1998-08-10 | v3:p177:l-1 | wording | "signed-magnitude" is written without the hyphen. | (observed) |

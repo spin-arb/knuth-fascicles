@@ -31,6 +31,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:54`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-54) Page 330 line 6 after the caption to Fig. 85 (19 Aug 2015) | improvement | 2015-08-19 | v3:p330 | cross-ref | A list of figures cited after the caption of Fig. 85 adds Fig. 72. | (observed) |
+| [`all3-pre.ps.gz:55`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-55) Page 339 line 12 (26 Aug 2015) | improvement | 2015-08-26 | v3:p339:l12 | wording | A sentence about keys with the most significant fields first now says the numbers are in year-month-day format. | (observed) |
+| [`all3-pre.ps.gz:56`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-56) Page 342 line 3 of exercise 12 (31 Jul 2019) | bug | 2019-07-31 | v3:5.4.6:ex-12 | typo | A verb agreement error in exercise 12 is corrected. | (observed) |
 | [`all3-prepre.ps.gz:181`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-181) Page 328 line 23 (30 Apr 2008) | bug | 2008-04-30 | v3:p328:l23 | cross-ref | A reference is to example 5, not example 6. | (observed) |
 | [`all3-prepre.ps.gz:182`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-182) Page 329 line -15 (30 Apr 2008) | bug | 2008-04-30 | v3:p329:l-15 | table | A row of run labels on p.329 is corrected. | (observed) |
 | [`all3-prepre.ps.gz:183`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-183) Page 332 line 17 (28 Oct 2000) | bug | 2000-10-28 | v3:p332:l17 | notation | A product begins NC rather than nC. | (observed) |

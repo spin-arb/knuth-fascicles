@@ -19,6 +19,7 @@ Title, parent and printed span from the Volume 3 contents pages (scan pinned as 
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:57`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-pre-ps-gz-57) Page 344 line -4 (20 Apr 2019) | improvement | 2019-04-20 | v3:p344:l-4 | wording | A phrase about reading from tape D and writing is turned into active verbs. | (observed) |
 | [`all3-prepre.ps.gz:186`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-186) Page 345 lines -20, -19, and -18 (17 Sep 2004) | improvement | 2004-09-17 | v3:p345:l-20 | new-text | An explanation is added: imagine a merge sort run backwards, unmerging the output into subfiles until at time zero it is S runs. | (observed) |
 | [`all3-prepre.ps.gz:187`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all3-prepre-ps-gz-187) Page 348 line 3 of exercise 1 (10 Aug 1998) | improvement | 1998-08-10 | v3:5.4.7:ex-1 | wording | Exercise 1 says "mixed-radix number system" (exercises close 5.4.7). | (observed) |
 
