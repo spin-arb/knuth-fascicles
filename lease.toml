@@ -11,4 +11,4 @@ question = "Do the 37 provisional facets on the 14 pre-fascicle 0b (7.1.1) and 9
 draws_on = ["research/crosswalk/pf0c-facets-second-reader@0bcbb1726cbdc26fdb03ad912079d685cf08dc44"]
 checkpoint = "claude/project-thread-lt18ng"
 base = "0bcbb1726cbdc26fdb03ad912079d685cf08dc44"
-released = false
+released = true
