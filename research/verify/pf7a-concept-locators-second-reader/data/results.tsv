@@ -1,0 +1,166 @@
+concept	test	where	detail	result
+theorem-7-2-2-3d	C	v4f7:7.2.2.3:thm-D	['defined_in'] vs pf7a in ['defined_in']	agree
+theorem-7-2-2-3d	A	p.97	heading ['Theorem D'] on draft p.97; item page in listed pages: True	agree
+csp-log-encoding	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+csp-log-encoding	A	p.39	terms ['log encoding']	carries
+csp-log-encoding	A	p.41	terms ['log encoding']	carries
+csp-log-encoding	A	p.42	terms ['log encoding']	miss
+csp-log-encoding	A	p.45	terms ['log encoding']	carries
+csp-log-encoding	A	p.46	terms ['log encoding']	carries
+csp-log-encoding	A	p.48	terms ['log encoding']	carries
+csp-log-encoding	B	err4f7.textxt:359 4f7.41	old text 'quadruple' found on draft [41]	agree
+csp-log-encoding	B	err4f7.textxt:363 4f7.42	old text 'So the running times for      go down' found on draft []	uninformative
+csp-log-encoding	B	err4f7.textxt:368 4f7.43	old text 'eighth major deduction was' found on draft [43]	agree
+csp-log-encoding	B	err4f7.textxt:373 4f7.44	no usable old text (line $-16$ (26.09.05))	uninformative
+csp-log-encoding	B	err4f7.textxt:377 4f7.45	no usable old text (bottom line (26.09.14))	uninformative
+algorithm-7-2-2-3n	C	v4f7:7.2.2.3:alg-N	['defined_in'] vs pf7a in ['defined_in']	agree
+algorithm-7-2-2-3n	A	p.102	heading ['Algorithm N'] on draft p.102; item page in listed pages: True	agree
+algorithm-7-2-2-3n	B	err4f7.textxt:519 4f7.100	old text 'uniform polymorphism' found on draft [100]	agree
+algorithm-7-2-2-3n	B	err4f7.textxt:523 4f7.104	old text 'for use in Theorem M' found on draft [104]	agree
+algorithm-7-2-2-3n	B	err4f7.textxt:527 4f7.104	old text 'And as before, we consider   to be' found on draft []	uninformative
+theorem-7-2-2-3i	C	v4f7:7.2.2.3:thm-I	['defined_in'] vs pf7a in ['defined_in']	agree
+theorem-7-2-2-3i	A	p.80	heading ['Theorem I'] on draft p.80; item page in listed pages: True	agree
+theorem-7-2-2-3i	B	err4f7.textxt:459 4f7.79	old text 'no-three-in-a-line' found on draft [79]	agree
+theorem-7-2-2-3i	B	err4f7.textxt:463 4f7.82	old text 'element of' found on draft [82, 83]	agree
+theorem-7-2-2-3i	B	err4f7.textxt:468 4f7.82	old text 'connection or a two-fan' found on draft [82]	agree
+lemma-7-2-2-3n	C	v4f7:7.2.2.3:lemma-N	['defined_in'] vs pf7a in ['defined_in']	agree
+lemma-7-2-2-3n	A	p.99	heading ['Lemma N'] on draft p.99; item page in listed pages: True	agree
+lemma-7-2-2-3n	B	err4f7.textxt:519 4f7.100	old text 'uniform polymorphism' found on draft [100]	agree
+generalized-arc-consistency	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+generalized-arc-consistency	A	p.51	terms ['domain consistency', 'domain consistent', 'domain-consistent']	carries
+generalized-arc-consistency	A	p.54	terms ['domain consistency', 'domain consistent', 'domain-consistent']	carries
+generalized-arc-consistency	A	p.55	terms ['domain consistency', 'domain consistent', 'domain-consistent']	carries
+generalized-arc-consistency	A	p.56	terms ['domain consistency', 'domain consistent', 'domain-consistent']	carries
+generalized-arc-consistency	A	p.74	terms ['domain consistency', 'domain consistent', 'domain-consistent']	miss
+generalized-arc-consistency	B	err4f7.textxt:391 4f7.50	old text 'called a    binding' found on draft [50]	agree
+generalized-arc-consistency	B	err4f7.textxt:396 4f7.54	no usable old text (line 7 (26.09.13))	uninformative
+generalized-arc-consistency	B	err4f7.textxt:400 4f7.54	old text 'secondary items of' found on draft [54]	agree
+generalized-arc-consistency	B	err4f7.textxt:404 4f7.55	old text 'exercise' found on draft [54, 55, 56]	agree
+generalized-arc-consistency	B	err4f7.textxt:408 4f7.55	no usable old text (line $-5$ (26.03.05))	uninformative
+generalized-arc-consistency	B	err4f7.textxt:412 4f7.56	old text 'instances' found on draft [56]	agree
+generalized-arc-consistency	B	err4f7.textxt:417 4f7.63	old text 'See exercises' found on draft [63]	agree
+generalized-arc-consistency	B	err4f7.textxt:417 4f7.63	old text 'become empty' found on draft [63]	agree
+generalized-arc-consistency	B	err4f7.textxt:423 4f7.68	no usable old text (at the left of {\eq(123)} (26.09.13))	uninformative
+generalized-arc-consistency	B	err4f7.textxt:428 4f7.69	old text 'meganodes' found on draft [69]	agree
+generalized-arc-consistency	B	err4f7.textxt:428 4f7.69	no usable old text (lines $-13$ and $-11$, numerical adjustments (26.09.06))	uninformative
+generalized-arc-consistency	B	err4f7.textxt:428 4f7.69	old text 'T  to' found on draft [68, 69]	agree
+generalized-arc-consistency	B	err4f7.textxt:434 4f7.72	old text 's  for' found on draft [72, 73]	agree
+generalized-arc-consistency	B	err4f7.textxt:444 4f7.73	old text 'the corresponding heuristics in Algorithm B (see' found on draft [73]	agree
+generalized-arc-consistency	B	err4f7.textxt:449 4f7.74	old text 'Problems L, M, S' found on draft [74]	agree
+generalized-arc-consistency	B	err4f7.textxt:449 4f7.74	old text 'Problems C, R, W' found on draft []	uninformative
+generalized-arc-consistency	B	err4f7.textxt:449 4f7.74	old text 'Problems D, O, R, Y' found on draft [74]	agree
+constraint-satisfaction-problem	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+constraint-satisfaction-problem	A	p.38	terms ['CSP', 'constraint satisfaction']	carries
+constraint-satisfaction-problem	A	p.49	terms ['CSP', 'constraint satisfaction']	carries
+constraint-satisfaction-problem	A	p.50	terms ['CSP', 'constraint satisfaction']	carries
+constraint-satisfaction-problem	A	p.54	terms ['CSP', 'constraint satisfaction']	carries
+constraint-satisfaction-problem	A	p.56	terms ['CSP', 'constraint satisfaction']	carries
+constraint-satisfaction-problem	A	p.57	terms ['CSP', 'constraint satisfaction']	miss
+constraint-satisfaction-problem	A	p.58	terms ['CSP', 'constraint satisfaction']	carries
+constraint-satisfaction-problem	B	err4f7.textxt:354 4f7.37	no usable old text (3rd-from-last paragraph (25.12.27))	uninformative
+constraint-satisfaction-problem	B	err4f7.textxt:359 4f7.41	old text 'quadruple' found on draft [41]	agree
+constraint-satisfaction-problem	B	err4f7.textxt:363 4f7.42	old text 'So the running times for      go down' found on draft []	uninformative
+constraint-satisfaction-problem	B	err4f7.textxt:368 4f7.43	old text 'eighth major deduction was' found on draft [43]	agree
+constraint-satisfaction-problem	B	err4f7.textxt:373 4f7.44	no usable old text (line $-16$ (26.09.05))	uninformative
+constraint-satisfaction-problem	B	err4f7.textxt:377 4f7.45	no usable old text (bottom line (26.09.14))	uninformative
+constraint-satisfaction-problem	B	err4f7.textxt:391 4f7.50	old text 'called a    binding' found on draft [50]	agree
+constraint-satisfaction-problem	B	err4f7.textxt:396 4f7.54	no usable old text (line 7 (26.09.13))	uninformative
+constraint-satisfaction-problem	B	err4f7.textxt:400 4f7.54	old text 'secondary items of' found on draft [54]	agree
+constraint-satisfaction-problem	B	err4f7.textxt:404 4f7.55	old text 'exercise' found on draft [54, 55, 56]	agree
+constraint-satisfaction-problem	B	err4f7.textxt:408 4f7.55	no usable old text (line $-5$ (26.03.05))	uninformative
+constraint-satisfaction-problem	B	err4f7.textxt:412 4f7.56	old text 'instances' found on draft [56]	agree
+galois-connection	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+galois-connection	A	p.92	terms ['polarity', 'polarities', 'Galois']	carries
+galois-connection	A	p.93	terms ['polarity', 'polarities', 'Galois']	carries
+galois-connection	A	p.95	terms ['polarity', 'polarities', 'Galois']	carries
+galois-connection	B	err4f7.textxt:507 4f7.91	old text 'of which there are' found on draft [91]	agree
+galois-connection	B	err4f7.textxt:512 4f7.92	old text 'for all' found on draft [91, 92]	agree
+csp-support-encoding	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+csp-support-encoding	A	p.47	terms ['support encoding', 'support clause']	carries
+csp-support-encoding	A	p.48	terms ['support encoding', 'support clause']	carries
+csp-support-encoding	A	p.49	terms ['support encoding', 'support clause']	carries
+csp-support-encoding	B	err4f7.textxt:391 4f7.50	old text 'called a    binding' found on draft [50]	agree
+sparse-set	C	v4f7:7.2.2.3	['occurs_in'] vs pf7a in ['occurs_in']	agree
+sparse-set	A	p.59	terms ['sparse set', 'sparse-set', 'sparse']	carries
+sparse-set	A	p.60	terms ['sparse set', 'sparse-set', 'sparse']	carries
+potent-relation-set	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+potent-relation-set	A	p.90	terms ['potent', 'potency']	carries
+potent-relation-set	A	p.91	terms ['potent', 'potency']	carries
+potent-relation-set	B	err4f7.textxt:503 4f7.89	old text 'that fact that' found on draft [89]	agree
+potent-relation-set	B	err4f7.textxt:507 4f7.91	old text 'of which there are' found on draft [91]	agree
+potent-relation-set	B	err4f7.textxt:512 4f7.92	old text 'for all' found on draft [91, 92]	agree
+definition-7-2-2-3v	C	v4f7:7.2.2.3:def-V	['defined_in'] vs pf7a in ['defined_in']	agree
+definition-7-2-2-3v	A	p.50	heading ['Definition V'] on draft p.50; item page in listed pages: True	agree
+definition-7-2-2-3v	B	err4f7.textxt:391 4f7.50	old text 'called a    binding' found on draft [50]	agree
+definition-7-2-2-3v	B	err4f7.textxt:396 4f7.54	no usable old text (line 7 (26.09.13))	uninformative
+definition-7-2-2-3v	B	err4f7.textxt:400 4f7.54	old text 'secondary items of' found on draft [54]	agree
+definition-7-2-2-3v	B	err4f7.textxt:404 4f7.55	old text 'exercise' found on draft [54, 55, 56]	agree
+definition-7-2-2-3v	B	err4f7.textxt:408 4f7.55	no usable old text (line $-5$ (26.03.05))	uninformative
+max-closed-constraint	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+max-closed-constraint	A	p.82	terms ['max-closed']	carries
+max-closed-constraint	A	p.83	terms ['max-closed']	carries
+max-closed-constraint	A	p.85	terms ['max-closed']	carries
+max-closed-constraint	A	p.99	terms ['max-closed']	carries
+max-closed-constraint	B	err4f7.textxt:463 4f7.82	old text 'element of' found on draft [82, 83]	agree
+max-closed-constraint	B	err4f7.textxt:468 4f7.82	old text 'connection or a two-fan' found on draft [82]	agree
+max-closed-constraint	B	err4f7.textxt:472 4f7.84	old text 'blow up' found on draft [84]	agree
+max-closed-constraint	B	err4f7.textxt:476 4f7.85	old text 'path consistent will' found on draft [85]	agree
+max-closed-constraint	B	err4f7.textxt:499 4f7.86	old text 'the language ML' found on draft [86]	agree
+max-closed-constraint	B	err4f7.textxt:503 4f7.89	old text 'that fact that' found on draft [89]	agree
+max-closed-constraint	B	err4f7.textxt:507 4f7.91	old text 'of which there are' found on draft [91]	agree
+max-closed-constraint	B	err4f7.textxt:512 4f7.92	old text 'for all' found on draft [91, 92]	agree
+max-closed-constraint	B	err4f7.textxt:519 4f7.100	old text 'uniform polymorphism' found on draft [100]	agree
+mcc-sparse-set-method	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+mcc-sparse-set-method	A	p.77	terms ['Algorithm F', 'MCC']	carries
+mcc-sparse-set-method	A	p.78	terms ['Algorithm F', 'MCC']	carries
+mcc-sparse-set-method	A	p.79	terms ['Algorithm F', 'MCC']	carries
+mcc-sparse-set-method	B	err4f7.textxt:455 4f7.78	old text 'a small as possible' found on draft [78]	agree
+mcc-sparse-set-method	B	err4f7.textxt:459 4f7.79	old text 'no-three-in-a-line' found on draft [79]	agree
+xcc-supports	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+xcc-supports	A	p.70	terms ['support', 'trigger', 'fixit']	carries
+xcc-supports	A	p.71	terms ['support', 'trigger', 'fixit']	carries
+xcc-supports	A	p.72	terms ['support', 'trigger', 'fixit']	carries
+xcc-supports	B	err4f7.textxt:428 4f7.69	old text 'meganodes' found on draft [69]	agree
+xcc-supports	B	err4f7.textxt:428 4f7.69	no usable old text (lines $-13$ and $-11$, numerical adjustments (26.09.06))	uninformative
+xcc-supports	B	err4f7.textxt:428 4f7.69	old text 'T  to' found on draft [68, 69]	agree
+xcc-supports	B	err4f7.textxt:434 4f7.72	old text 's  for' found on draft [72, 73]	agree
+xcc-supports	B	err4f7.textxt:444 4f7.73	old text 'the corresponding heuristics in Algorithm B (see' found on draft [73]	agree
+theorem-7-2-2-3f	C	v4f7:7.2.2.3:thm-F	['defined_in'] vs pf7a in ['defined_in']	agree
+theorem-7-2-2-3f	A	p.91	heading ['Theorem F'] on draft p.91; item page in listed pages: True	agree
+theorem-7-2-2-3f	B	err4f7.textxt:507 4f7.91	old text 'of which there are' found on draft [91]	agree
+theorem-7-2-2-3f	B	err4f7.textxt:512 4f7.92	old text 'for all' found on draft [91, 92]	agree
+lemma-7-2-2-3r	C	v4f7:7.2.2.3:lemma-R	['defined_in'] vs pf7a in ['defined_in']	agree
+lemma-7-2-2-3r	A	p.84	heading ['Lemma R'] on draft p.84; item page in listed pages: True	agree
+lemma-7-2-2-3r	B	err4f7.textxt:472 4f7.84	old text 'blow up' found on draft [84]	agree
+lemma-7-2-2-3r	B	err4f7.textxt:476 4f7.85	old text 'path consistent will' found on draft [85]	agree
+csp-direct-encoding	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+csp-direct-encoding	A	p.39	terms ['direct encoding']	carries
+csp-direct-encoding	A	p.46	terms ['direct encoding']	carries
+csp-direct-encoding	A	p.47	terms ['direct encoding']	carries
+csp-direct-encoding	A	p.48	terms ['direct encoding']	carries
+csp-direct-encoding	B	err4f7.textxt:359 4f7.41	old text 'quadruple' found on draft [41]	agree
+csp-direct-encoding	B	err4f7.textxt:363 4f7.42	old text 'So the running times for      go down' found on draft []	uninformative
+csp-direct-encoding	B	err4f7.textxt:368 4f7.43	old text 'eighth major deduction was' found on draft [43]	agree
+csp-direct-encoding	B	err4f7.textxt:373 4f7.44	no usable old text (line $-16$ (26.09.05))	uninformative
+csp-direct-encoding	B	err4f7.textxt:377 4f7.45	no usable old text (bottom line (26.09.14))	uninformative
+domain-filtering	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+domain-filtering	A	p.48	terms ['domain filtering', 'filter', 'propagat']	carries
+domain-filtering	A	p.49	terms ['domain filtering', 'filter', 'propagat']	carries
+domain-filtering	A	p.52	terms ['domain filtering', 'filter', 'propagat']	carries
+domain-filtering	A	p.53	terms ['domain filtering', 'filter', 'propagat']	carries
+domain-filtering	B	err4f7.textxt:391 4f7.50	old text 'called a    binding' found on draft [50]	agree
+domain-filtering	B	err4f7.textxt:396 4f7.54	no usable old text (line 7 (26.09.13))	uninformative
+domain-filtering	B	err4f7.textxt:400 4f7.54	old text 'secondary items of' found on draft [54]	agree
+path-consistency	C	v4f7:7.2.2.3	['defined_in'] vs pf7a in ['defined_in']	agree
+path-consistency	A	p.84	terms ['path consistent', 'path consistency', 'path-consistent']	carries
+path-consistency	A	p.107	terms ['path consistent', 'path consistency', 'path-consistent']	carries
+path-consistency	B	err4f7.textxt:472 4f7.84	old text 'blow up' found on draft [84]	agree
+path-consistency	B	err4f7.textxt:476 4f7.85	old text 'path consistent will' found on draft [85]	agree
+path-consistency	B	err4f7.textxt:499 4f7.86	old text 'the language ML' found on draft [86]	agree
+path-consistency	B	err4f7.textxt:503 4f7.89	old text 'that fact that' found on draft [89]	agree
+path-consistency	B	err4f7.textxt:507 4f7.91	old text 'of which there are' found on draft [91]	agree
+path-consistency	B	err4f7.textxt:512 4f7.92	old text 'for all' found on draft [91, 92]	agree
+path-consistency	B	err4f7.textxt:519 4f7.100	old text 'uniform polymorphism' found on draft [100]	agree
+path-consistency	B	err4f7.textxt:523 4f7.104	old text 'for use in Theorem M' found on draft [104]	agree
+path-consistency	B	err4f7.textxt:527 4f7.104	old text 'And as before, we consider   to be' found on draft []	uninformative
+path-consistency	B	err4f7.textxt:559 4f7.108	old text 'stands for' found on draft [108]	agree
