@@ -1,0 +1,25 @@
+id = "unit-concept-backfill"
+title = "Fill printed units' defines and uses from the concept records that already name them"
+kind = "probe"
+zone = "smooth"
+needs = []
+priority = 2
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["backfill:unit-defines-uses"]
+needs_louis = ""
+question = """
+227 of 240 printed unit records have empty defines and uses, while for 18 of them concept records already name the unit in defined_in or occurs_in (228 references) and 12 more references are missing from units with non-empty lists (coverage synthesis 8 December, C3; research/synthesis/coverage-feda89/data/units-empty-but-named.tsv). Derive the inverse lists mechanically, decide the one real judgement (defines versus uses for a concept defined in a draft and reprinted), and add a validator check so the two directions cannot drift again. Repeat the derivation as printed-concept-locators-remaining lands.
+"""
+why = """
+Section pages are where readers and the site start; an empty concept list there makes a populated section look uninventoried.
+"""
+stop_test = """
+Frozen before writing: after the change, every concept locator naming a unit appears in that unit's defines or uses and every entry in a unit's lists is backed by the concept record, checked by a script kept in the investigation record; zero mismatches. Budget: one session.
+"""
+done_when = """
+Updated unit records, the script, a validator check if the schema allows it, and a delta.
+"""
+premises = ["research/synthesis/coverage-feda89/data/units-empty-but-named.tsv"]
+links = ["synthesise", "fascicle-inventory", "ontology-design"]

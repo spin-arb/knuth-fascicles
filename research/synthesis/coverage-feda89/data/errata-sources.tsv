@@ -1,0 +1,39 @@
+source	work	title	state	rows
+err1-2e.ps.gz	v1	Errata for Volume 1 (2nd ed.): changes to the third edition; archival	no row set	0
+all1-prepre.ps.gz	v1	Earliest errata for Volume 1 (3rd ed.), before 2011	row set	225
+all1-pre.ps.gz	v1	Earlier changes for Volume 1 (3rd ed.), 2011-2021	row set	183
+err1.ps.gz	v1	Errata for Volume 1 (after 2021)	text twin has row set	186
+all1.ps.gz	v1	Errata for Volume 1 (after 2021), long form	long form; short form has row set	0
+err1f1.ps.gz	v1f1	Errata for Volume 1 Fascicle 1 (MMIX)	text twin has row set	110
+all1f1.ps.gz	v1f1	Errata for Volume 1 Fascicle 1, long form	long form; short form has row set	0
+err2-2e.ps.gz	v2	Errata for Volume 2 (2nd ed.); archival	no row set	0
+all2-prepre.ps.gz	v2	Earliest errata for Volume 2 (3rd ed.), before 2011	no row set	0
+all2-pre.ps.gz	v2	Earlier changes for Volume 2 (3rd ed.), 2011-2021	no row set	0
+err2.ps.gz	v2	Errata for Volume 2 (after 2021)	text twin has row set	111
+all2.ps.gz	v2	Errata for Volume 2 (after 2021), long form	long form; short form has row set	0
+err3-1e.ps.gz	v3	Errata for Volume 3 (1st ed.); archival	no row set	0
+all3-prepre.ps.gz	v3	Earliest errata for Volume 3 (2nd ed.), before 2011	no row set	0
+all3-pre.ps.gz	v3	Earlier changes for Volume 3 (2nd ed.), 2011-2021	no row set	0
+err3.ps.gz	v3	Errata for Volume 3 (after 2021)	text twin has row set	55
+all3.ps.gz	v3	Errata for Volume 3 (after 2021), long form	long form; short form has row set	0
+err4f0.ps.gz	v4f0	Errata for Volume 4 Fascicle 0 (final, 2011)	text twin has row set	95
+all4f0.ps.gz	v4f0	Errata for Volume 4 Fascicle 0, long form	long form; short form has row set	0
+err4f1.ps.gz	v4f1	Errata for Volume 4 Fascicle 1 (final, 2011)	text twin has row set	117
+all4f1.ps.gz	v4f1	Errata for Volume 4 Fascicle 1, long form	long form; short form has row set	0
+err4f2.ps.gz	v4f2	Errata for Volume 4 Fascicle 2 (final, 2011)	text twin has row set	154
+all4f2.ps.gz	v4f2	Errata for Volume 4 Fascicle 2, long form	long form; short form has row set	0
+err4f3.ps.gz	v4f3	Errata for Volume 4 Fascicle 3 (final, 2011)	text twin has row set	181
+all4f3.ps.gz	v4f3	Errata for Volume 4 Fascicle 3, long form	long form; short form has row set	0
+err4f4.ps.gz	v4f4	Errata for Volume 4 Fascicle 4 (final, 2011)	text twin has row set	72
+all4f4.ps.gz	v4f4	Errata for Volume 4 Fascicle 4, long form	long form; short form has row set	0
+all4a-pre.ps.gz	v4a	Earliest errata for Volume 4A, before 2022	row set	461
+err4a.ps.gz	v4a	Errata for Volume 4A (after 2021)	text twin has row set	98
+all4a.ps.gz	v4a	Errata for Volume 4A (after 2021), long form	long form; short form has row set	0
+err4f5.ps.gz	v4f5	Errata for Volume 4 Fascicle 5 (final, 2022)	text twin has row set	213
+all4f5.ps.gz	v4f5	Errata for Volume 4 Fascicle 5, long form	long form; short form has row set	0
+err4f6.ps.gz	v4f6	Errata for Volume 4 Fascicle 6 (final, 2022)	text twin has row set	207
+all4f6.ps.gz	v4f6	Errata for Volume 4 Fascicle 6, long form	long form; short form has row set	0
+err4b.ps.gz	v4b	Errata for Volume 4B (1st ed.)	text twin has row set	240
+all4b.ps.gz	v4b	Errata for Volume 4B (1st ed.), long form	long form; short form has row set	0
+err4f7.ps.gz	v4f7	Errata for Volume 4 Fascicle 7 (live)	text twin has row set	337
+all4f7.ps.gz	v4f7	Errata for Volume 4 Fascicle 7, long form	long form; short form has row set	0

@@ -1,0 +1,25 @@
+id = "errata-locator-repairs"
+title = "Repair errata keyed to bare works, unsectioned Volume 2 answers and err4f6's incorporation"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context"]
+priority = 2
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["repair:errata-front-matter-units", "repair:v2-answer-sections", "repair:err4f6-incorporation"]
+needs_louis = ""
+question = """
+Three locator defects measured by the coverage synthesis (8 December, C6, C7): (1) 19 rows are keyed to a bare work id (all1-pre 9 and err1f1 8 on front-matter pages; err4f6 2) because v1 and v1f1 have no front-matter unit and err4f6's are not attached to v4f6:front-matter; (2) err2 has 41 heads naming an exercise or answer but only 15 rows carry an item, because Volume 2's answer pages have no section map and the rows sit on v2:answers by page (Knuth's head key 7.715 there means 2.715); (3) err4f6 records 197 rows' incorporation as unknown while err4f5, in the same situation, records an inferred v4b first printing: settle one standard for both from the files and the v4b unit alignment.
+"""
+why = """
+Each is a small, mechanical inconsistency that leaves correct information unreachable from the unit or item a reader would look under.
+"""
+stop_test = """
+Frozen before editing: zero errata rows keyed to a bare work id; every err2 row whose head names an answer or exercise carries an item locator or a stated reason; err4f5 and err4f6 incorporation follow one written rule with its standing. Budget: one session.
+"""
+done_when = """
+Updated unit and errata records, the rule in the investigation record, and a delta.
+"""
+premises = ["research/synthesis/coverage-feda89/data/dangling.tsv", "research/synthesis/coverage-feda89/data/cold-errata.tsv"]
+links = ["synthesise", "errata-resolution"]

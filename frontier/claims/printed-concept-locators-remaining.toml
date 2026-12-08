@@ -1,0 +1,25 @@
+id = "printed-concept-locators-remaining"
+title = "Locate the draft-keyed concepts of 7.1, 7.2.2-7.2.2.3 and MPR in the printed volumes"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context"]
+priority = 2
+status = "idea"
+expected_utility = 3
+owned_paths = []
+mechanisms = ["concept-locators:pf0-pf1-printed", "concept-locators:pf5-pf6-printed", "concept-locators:pf7-printed"]
+needs_louis = ""
+question = """
+316 concept records name only draft units, although each draft unit already has a printed counterpart with a unit record (coverage synthesis 8 December, C2; research/synthesis/coverage-feda89/data/concepts-unlocated-in-print.tsv): pf0a/pf0b/pf0c/pf1a/pf1b (170, into v4f0, v4f1 and v4a), pf5a/pf5b/pf5c/pf6a (108, into v4f5, v4f6 and v4b) and pf7a (38, into v4f7). Carry each concept's defined_in/occurs_in to the printed units through the existing page alignments, at item level where the item is aligned, and record which do not survive into print. The 7.2.1 range is excluded (already located, and fascicle-inventory--printed-7-2-1-concept-locators is live). The three mechanisms are separable.
+"""
+why = """
+The fascicles and hardcovers are what readers hold; a concept that is located only in a superseded draft cannot be found from the printed page, and 58% of concepts are in that state.
+"""
+stop_test = """
+Frozen before reading, per mechanism: every concept in its range ends with at least one printed locator or a stated reason it is absent from print, each locator justified by an integrated page alignment or a printed erratum; a second participant re-reads 20 random locators and agrees in at least 18. Budget: one session per mechanism plus the second reading.
+"""
+done_when = """
+Updated concept records in the mechanism's range, the alignment basis in the investigation record, and a delta.
+"""
+premises = ["research/synthesis/coverage-feda89/data/concepts-unlocated-in-print.tsv"]
+links = ["synthesise", "fascicle-inventory"]

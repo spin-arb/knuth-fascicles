@@ -1,0 +1,25 @@
+id = "missing-concept-records"
+title = "Create the concept records other records already point to"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context"]
+priority = 3
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["concepts:dangling-relation-targets", "concepts:pf3b-semantic-terms"]
+needs_louis = ""
+question = """
+Eight concept ids are relation targets with no record (doubly-linked-list, heap, branch-and-bound, bitwise-operations, involution, multiset-permutation, perfect-matching-problem, set-cover-problem; multiset-permutation is also in two units' uses), and the pf3b exercise-semantics sidecar names 48 term: notions with no record (coverage synthesis 8 December, C8; research/synthesis/coverage-feda89/data/missing-terms.tsv). Create located records for those Knuth's text defines or uses, merge any that duplicate an existing record under another id, and rewrite the references.
+"""
+why = """
+A relation to a missing record is a broken edge in the concept graph and an empty page on the site.
+"""
+stop_test = """
+Frozen before writing: zero dangling relation targets; every term: in the sidecar either has a record with a located definition or use, or is left as term: with a stated reason; MSC2020 placement for each new record. Budget: one session.
+"""
+done_when = """
+New or merged concept records, rewritten references, and a delta.
+"""
+premises = ["research/synthesis/coverage-feda89/data/dangling.tsv", "research/synthesis/coverage-feda89/data/missing-terms.tsv"]
+links = ["synthesise", "fascicle-inventory", "classification-crosswalk"]
