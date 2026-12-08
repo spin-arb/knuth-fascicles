@@ -1,11 +1,10 @@
 id = "contested-placements"
 holder = "claude-code"
 instance = "6acc14de045def60"
-session = "97e07832ed21"
-claimed_at = "2026-12-08T05:07:27+00:00"
-expires = "2026-12-08T07:07:27+00:00"
+session = "ec1e5333dd25"
+claimed_at = "2026-12-08T05:16:08+00:00"
+expires = "2026-12-08T07:16:08+00:00"
 owned_paths = []
-mechanisms = []
-base = "7de54b406af94ca0e36d0c6ebf91520661b79750"
-released = true
-purpose = "consolidation"
+mechanisms = ["verify:contested-placements"]
+base = "90ef992d55a3625fdd6cafe0ac7bea434217166a"
+released = false
