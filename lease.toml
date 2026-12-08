@@ -10,4 +10,4 @@ programmes = ["classification-crosswalk"]
 question = "Regenerate the MSC2020 codes extract so it lists every code the concept records use, including 08A70, 06A15, 08B05 and 06A12 introduced by the pf7a tractable-CSP records, each code checked in the pinned MSC_2020.csv"
 checkpoint = "claude/project-thread-nvt3ii"
 base = "8f8b6a975302f6bb06bf9898958d5feaa63877f3"
-released = false
+released = true
