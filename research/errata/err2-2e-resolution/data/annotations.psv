@@ -1,0 +1,725 @@
+4|@p|wording|none|Plan for the next edition: emphasis is to be set in italic type throughout instead of slanted type, keeping slanted type for theorem statements and publication names.
+5|@p|new-text|none|The preface's explanation of exercise ratings gains a remark: the rating modulo 5 measures the amount of detailed work, so a lower-rated exercise can take longer while a higher one needs more creativity.
+6|@p|exercise|none|The Notes on the Exercises' sample exercise 3 is replaced (Euler's 1772 four-fourth-powers conjecture, refuted by Elkies in 1987: find small solutions), and a further sample exercise asks for the case n > 4 of the equation with four nth powers.
+7|@p|typo|none|A misspelling of instrument is corrected.
+8|@p|cross-ref|none|A page number in the contents is corrected from 300 to 302.
+9|3:p|typo|none|In the chapter's first epigraph, Anyone becomes Any one.
+10|p|new-text|none|A sentence is added saying random numbers are crucial to randomized algorithms, often far superior to deterministic ones.
+11|p|new-text|none|A new application of random numbers, aesthetics (randomness making computer graphics and music livelier, with a Knuth reference), is inserted before recreation, which is relettered.
+12|p|history|none|History of hardware random number generation: the Ferranti Mark I (1951) had an instruction putting 20 noise-generated random bits in the accumulator, at Turing's recommendation.
+13|p|history|none|Historical references at the top of the page are extended: Lavington's account of the Mark I, and the remark that the Mark I's built-in random source proved unsatisfactory because results could not be reproduced.
+14|p|history|none|Random number tables return in the 1990s: Marsaglia's 1995 CD-ROM of 650 megabytes combining noise-diode output with scrambled deterministic data.
+15|p|wording|none|Terminology: such sequences are usually called pseudorandom or quasirandom in the technical literature, while the book mostly calls them random.
+16|ex-4|exercise|none|Exercise 4 (Algorithm K reaching zero) is rerated and gains a part (b) asking what Algorithm K does when applied repeatedly from a given starting value, using Table 1.
+17|ex-7|exercise|none|Exercise 7 asks for the greatest rather than the least value.
+18|ex-20|new-exercise|none|New exercises 20 and 21 on Algorithm K: find all starting values that reach the self-reproducing number of Table 1, and whether the mapping has exactly five cycles of stated lengths.
+19|ex-22|new-exercise|none|New exercise 22 (credited to Rolletschek): is it a good idea to use f(0), f(1), f(2), ... for a random function f instead of iterating f from x0?
+20|ex-23|new-exercise|none|New exercise 23 (Foata and Fuchs, 1970): each of the m^m functions on an m-element set can be encoded as a sequence that permutes its values, determines the function uniquely and lists its cyclic elements first.
+21|p|math|none|The statement about sequences X_{n+1} = f(X_n) is qualified to functions f that map a finite set into itself.
+22|p|wording|none|The remark on representing w in arithmetic modulo w+1 is reworded: w may be represented by 0, and the method's condition is restated so that overflow is avoided.
+23|3.2.1.1:ex-3!|exercise|none|Exercise 3 is replaced: computing ax mod m on machines that offer only single-word multiplication operations himult (upper half of a product) and lomult (lower half).
+24|3.2.1.1:ex-9!|exercise|none|Exercise 9 is replaced: a method for computing ax mod m in high-level languages that lack double-length division and the himult operation.
+25|3.2.1.1:ex-11!|new-exercise|none|New exercises from 11 on, including pencil-and-paper multiplication by 10 and by another constant modulo a special modulus close to a power of ten.
+26|p|bibliography|none|A citation of Carmichael is replaced by Gauss's Disquisitiones Arithmeticae (1801), articles 90-92.
+27|3.2.1.2:ex-22!|new-exercise|none|New exercise 22: choosing moduli of the form b^k +- b^l +- 1 so that the subtract-with-borrow and add-with-carry generators of exercise 3.2.1.1-13 have very long periods.
+28|ex-3|exercise|none|In exercise 3 a polynomial's exponent 14 is corrected to 13.
+29|3.2.1.3:ex-8!|wording|none|Exercise 8 speaks of nearly equal frequency instead of equal probability.
+30|p|cross-ref|none|A reference to exercise 3.3.4-25 is replaced by Coveyou's paper cited in the answer to exercise 8.
+31|p|history|none|History: Mauchly's unpublished 1949 extension of the middle-square method by a two-term recurrence.
+32|p|cross-ref|none|The pointer to exercise 11 for the period of the additive generator (7) is replaced by exercise 30, which proves the period 2^(e-1)(2^55-1) for modulus 2^e.
+33|p|wording|none|Lines near the foot of the page are reworded: (7) is not yet fully understood except in exercise 3.2.1.2-22, and the reason such sequences are hard to recommend is restated.
+34|table-1|table|none|Table 1 is replaced by a table of lag pairs (l, k) giving long periods modulo 2 for lagged Fibonacci generators, from (24,55) up to (9739,23209), with a reference for extensions.
+35|p|new-text|none|New text after Table 1 introduces the terms lags and lagged Fibonacci sequence and explains why lags such as (24,55) work well.
+36|p|cross-ref|none|A cross-reference to exercise 3.3.4-26 is corrected to 3.3.4-24.
+37|p|bibliography|none|A numerical value is changed from 100 to 168 and the Watson reference is replaced by Stahnke (Math. Comp. 1973).
+38|p|cross-ref|none|A cross-reference to exercise 3.3.4-26 is corrected to 3.3.4-24.
+39|p|wording|none|A listing of all the primitive polynomials becomes a listing of certain ones.
+40|p|wording|none|A parenthetical remark is replaced by the statement that later experiments showed (7) gives better results.
+41|p|new-text|none|Martin's method is described as easy to state (exercise 17) and reasonably efficient (exercise 29) but unsuitable for random numbers because it changes the sum of the last k values very little.
+42|p|new-text|none|New material on other generation schemes, notably the inversive congruential sequences of Eichenauer and Lehn.
+43|p|wording|none|A parenthetical concession is added that critics may be right about an unjustified assumption.
+44|p|new-text|none|The last eight lines are replaced: one random sequence can be used to permute another, as MacLaren and Marsaglia suggested, leading into the shuffling algorithm.
+45|p|cross-ref|none|Displayed equations on pp.32-33 are renumbered, (12) to (13) and (13) to (14).
+46|p|math|none|The period statement for Algorithm M is made exact: rejecting 0 in the Y sequence gives a stated period length for the combined generator.
+47|p|new-text|none|New paragraphs: shuffling changes only the order of numbers, not the numbers themselves, so a generator failing the birthday spacings test still fails after shuffling.
+48|p|new-text|none|New material: generators that do far more work per number can come with substantially stronger theoretical guarantees of randomness, with an example.
+49|ex-8|exercise|none|A condition in exercise 8 is simplified to d not congruent to 3c.
+50|ex-29|new-exercise|none|New exercise 29: compute the successor function of Martin's sequence (exercise 17) from the k-tuple alone.
+51|ex-30|new-exercise|none|New exercise 30 (R. P. Brent): period of the additive recurrence modulo 2^e when the characteristic polynomial is primitive modulo 2 and the seeds are not all even.
+52|ex-31|new-exercise|none|New exercise 31 (G. Marsaglia): period length of the multiplicative lagged sequence (7') modulo 8 for suitable seeds.
+53|ex-32|new-exercise|none|New exercises 32 and 33: recurrences satisfied by the 2-step and 3-step subsequences of the lagged Fibonacci sequence, and a polynomial formulation of its state.
+54|ex-34|new-exercise|none|New exercises from 34: a criterion for the inversive congruential sequence to have full period p+1 in terms of a polynomial's properties.
+55|table-1|table|none|Rounding errors in Table 1 (chi-square distribution percentage points) are corrected in several entries.
+56|p|typo|none|A doubled word is removed.
+57|eq-20|math|none|The numerator of equation (20) is corrected.
+58|p|math|none|A range 0 and 1 is corrected to 0 and n.
+59|p|math|none|The closing lines are replaced by exact formulas (25)-(26) for the distribution of the Kolmogorov-Smirnov statistic K_n^+, (26) first obtained by Smirnov (1944; also Birnbaum and Tingey 1951), and Smirnov's asymptotic formula (27).
+60|ex-19|typo|none|The spelling of Kolmogorov is corrected in exercise 19.
+61|ex-20|cross-ref|none|A reference to equation (28) in exercise 20 is corrected to (27).
+62|3.3.1:ex-25!|new-exercise|none|New exercise 25: for linear combinations of independent unit-variance variables with noise, express the covariance matrix and derive a chi-square-type statistic.
+63|3.3.2:p!|wording|none|The opening of the empirical-tests section speaks of tests that have traditionally been applied and adds that the section introduces ideas important later in other contexts.
+64|p|math|none|The tests are noted not to be mutually independent, and the statement about the difference of two chi-square statistics is corrected: V2 - V1 has the chi-square distribution with d(d-1) degrees of freedom for large n (exercise 24).
+65|p|wording|none|Labels such as 5 different are changed to 5 values in a list of cases.
+66|p|bibliography|none|The reference for the coupon collector's test adds Polya's 1930 paper.
+67|p|notation|none|An exchange in the text after Algorithm P uses the two-headed arrow notation.
+68|p|math|none|An exchange is corrected to swap U_r with U_{s+1}.
+69|eq-10|math|none|A term in equation (10) is corrected.
+70|eq-14|math|none|A subscript in the second equation of (14) is corrected from p to q.
+71|eq-18|math|none|A subscript in the second equation of (18) is corrected from p to q.
+72|p|math|none|Lines after (22) are replaced by the true inverse as a series, with the observation that a matrix product is very nearly 6 times a reciprocal, giving an approximation.
+73|p|new-text|none|A new test is inserted before the serial correlation test: Marsaglia's birthday spacings test (1984), with balls as birthdays in m days; later tests are relettered.
+74|p|math|none|Lines 3-14 are replaced: new bounds (25) for the serial correlation coefficient and the statement that the formula for the variance is an upper bound valid for independent variables.
+75|p|wording|none|Test K, tests on subsequences, is relettered L.
+76|p|wording|none|The historical remarks heading is relettered from L to M.
+77|p|cross-ref|none|A range of exercise numbers is corrected from 1-4 to 1-5.
+78|p|history|none|Subtract-with-borrow generators fail the gap test when the maximum gap length exceeds the largest lag (Vattulainen, Kankaala, Saarinen and Ala-Nissila, 1995).
+79|p|new-text|none|New paragraph: as computers consume more random numbers, once-adequate generators fail in sophisticated applications, so testing must keep pace.
+80|3.3.2:p?|math|none|Variables X_k + Y_k are corrected to U_k + V_k in an exercise near the top of the page.
+81|3.3.2:ex-19!|exercise|none|Exercises 19 and 20 are replaced, the first (J. P. Butler) on the expected value of the serial correlation coefficient for independent identically distributed variables.
+82|3.3.2:ex-23!|new-exercise|none|New exercises from 23: combining two periodic integer sequences with a random offset preserves equidistribution properties.
+83|3.3.2:ex-25!|new-exercise|none|New exercise 25 (research level): explain why a matrix product from (22) is close to 6 times a reciprocal matrix.
+84|3.3.2:ex-26!|new-exercise|none|New exercises from 26 on the spacings between sorted uniform deviates (circular spacings and their distribution).
+85|3.3.2:ex-31!|new-exercise|none|New exercise 31: although the least significant bits of the lagged Fibonacci generator 3.2.2-(7) have period 2^55-1, a run of 79 consecutive bits from a random starting point shows a provable statistical bias.
+86|3.3.2:ex-32!|new-exercise|none|New exercise 32 (J. H. Lindholm, 1968): statistics of blocks of bits produced by a maximal-period linear recurrence modulo 2.
+87|3.3.2:ex-35!|new-exercise|none|New exercise 35: estimate the mean and variance of the number of two-letter combinations missing from a random string over a large alphabet.
+88|eq-7|notation|none|The sawtooth function definition (7) is restated, with the companion definition by the ceiling and a combined form.
+89|p|math|none|A range of x is corrected in a sum's limits.
+90|eq-13|math|none|The last line of equation (13) is corrected.
+91|p|math|none|Lines 3 and 4 above (35) are replaced by a corrected identity expressing h/k plus a combination of the m's as alternating sums of partial quotients a1 - a2 + a3 - a4.
+92|eq-40|math|none|Inequality (40) bounding the generalized Dedekind sum by alternating sums of partial quotients is replaced.
+93|p|math|none|A numerical bound after (40) is corrected to read 55 <= sigma(a,m,c) <= 67.5.
+94|p|typo|none|A misspelling of arrangement is corrected.
+95|p|new-text|none|Plan: the next edition should discuss the LLL lattice-basis reduction algorithm and its improvements in connection with the spectral test.
+96|p|wording|none|Schmidt orthogonalization is renamed Gram-Schmidt orthogonalization.
+97|p|history|none|Credit is improved: a significant idea is attributed to Gauss, with a pointer to exercise 5.
+98|alg-S|algorithm|none|Step S1 of the spectral test algorithm also initialises t to 2.
+99|p|wording|none|The last two lines are reworded to say that larger z's behave differently.
+100|p|history|none|The exhaustive search of steps S9-S11 rarely reduces s; a case found in 1982 by Carling and Levine is given, and another from the author's own computations.
+101|table-1|table|none|Entries of Table 1 (multipliers and their spectral test results) are replaced, with new lines.
+102|p|table|none|Plan: more good multipliers for modulus 2^64 and nearby primes are expected as 64-bit computers spread.
+103|p|cross-ref|none|The equation number (37) is removed from the displayed equations.
+104|table-1|table|none|The figures of merit in Table 1 (lg of nu values and mu values) are replaced.
+105|p|new-text|none|Commentary on the lines of Table 1 is rewritten: line 10's high three-dimensional score despite a low two-dimensional one, line 11's history, and others.
+106|p|cross-ref|none|A reference to (38) is corrected to (37).
+107|p|math|none|A three-term linear relation among consecutive values is corrected to 9X_n - 6X_{n+1} + X_{n+2}.
+108|p|history|none|Attributions of Table 1's multipliers are rewritten (Borosh-Niederreiter, Waterman, Lavaux and Janssens, and others).
+109|p|history|none|Further attributions: one multiplier chosen for nearly cubical lattices (with a reference), another a random primitive root.
+110|p|new-text|none|The last three lines of Table 1 are explained as add-with-carry and subtract-with-borrow generators simulating huge moduli.
+111|p|math|none|The bounds (40)-(41) on the best possible nu_t, with the constants for dimensions 2-8, and a reference to Conway and Sloane's sphere-packing book.
+112|p|typo|none|A misspelling of congruential is corrected.
+113|p|cross-ref|none|A reference to exercise 3.2.1-21 is corrected to 3.2.1.2-21.
+114|p|cross-ref|none|A list of table lines is changed to lines 8 and 13.
+115|p|bibliography|none|A reference for Dieter's work is added (Math. Comp. 1975).
+116|p|bibliography|none|A bibliographic citation's publisher and page range are corrected.
+117|p|history|none|Stoneham's discrepancy result for sequences a^k X0 mod p is described in place of an earlier citation.
+118|ex-2|exercise|none|The function in exercise 2 is corrected by a half.
+119|ex-20|exercise|none|Exercise 20 is rerated and its condition extended to a mod 8 = 3 or 5, with a pointer to exercise 3.2.1.2-9.
+120|ex-23|exercise|none|A variable is corrected in four places in exercise 23.
+121|p|bibliography|none|A citation to a forthcoming paper in Matematicheskie Zametki at the foot of the page is replaced.
+122|ex-27|exercise|none|An argument list in exercise 27 runs to u_t rather than u_m.
+123|ex-28|exercise|none|Exercise 28 uses Euler's totient of m-1.
+124|ex-30|exercise|none|The bound on r_max in exercise 30 is corrected to O(max(a_1,...,a_s)/m).
+125|ex-32|new-exercise|none|New exercise 32 on the combined generator (38): relate the combined output to a single linear congruential sequence with a large modulus.
+126|p|bibliography|none|A publication year is corrected from 1976 to 1977.
+127|p|math|none|An index is corrected: x_{j+1} = j rather than x_j = j.
+128|p|new-text|none|New paragraph: probabilities given by dynamically changing weights, and the data structure of Matias, Vitter and Ni for sampling from them.
+129|p|bibliography|none|A citation's volume number (28 to 29) and page range are corrected.
+130|p|wording|none|Derivative is corrected to differential.
+131|eq-12|math|none|The normal distribution function (12) is restated via the error function.
+132|p|math|none|An expression 4/ln U is corrected to 4 ln U.
+133|p|bibliography|none|An alternative method needing fewer table entries (Ahrens and Dieter, CACM 1988) is cited.
+134|p|math|none|A case is to be treated specially rather than avoided: any convenient value may replace zero since its probability is tiny.
+135|alg-S|algorithm|none|Several corrections to Algorithm S of this section: (t+1)-bit numbers, a bit-string range, and the count of discarded bits.
+136|p|new-text|none|A warning is added that the product of many uniform deviates risks floating-point underflow.
+137|p|bibliography|none|A reference (Ann. Inst. Stat. Math. 1962) is added.
+138|p|new-text|none|Lines after Algorithm A (gamma deviates) are revised, with a new paragraph citing a faster though more complicated algorithm.
+139|p|bibliography|none|A reference to Wilson and Hilferty (1931) is added before Marsaglia's.
+140|p|math|none|A variable z is corrected to Z in an expression.
+141|p|history|none|A forthcoming-book reference is replaced by a pointer to a facsimile of von Neumann's letter of 21 May 1947, where the rejection method first appeared (Los Alamos Science special issue on Ulam).
+142|p|new-text|none|New paragraph: Hormann and Derflinger (1993) showed that the rejection method can be dangerous with linear congruential generators having small multipliers.
+143|3.4.1:p?|typo|none|In an exercise credited to Bentley and Saxe, the initial of J. B. Saxe and the word Find are corrected.
+144|3.4.1:ex-30!|new-exercise|none|New exercise 30: generate random points in the unit square so that the count in any rectangle of given area is Poisson distributed.
+145|3.4.1:ex-31!|new-exercise|none|New exercise 31: modify the normal-deviate Algorithms P, M, F and R so that the output is a function of a single uniform U.
+146|p|new-text|none|A remark is added that the algorithm becomes much simpler in a stated case.
+147|p|new-text|none|New paragraph: Algorithms S and R improve greatly when n/N is small by generating the number of records to skip instead of deciding record by record.
+148|p|history|none|The shuffling algorithm is attributed to Fisher and Yates (Statistical Tables, 1938) in ordinary language and to Durstenfeld (CACM 1964) in computer language.
+149|ex-8|exercise|none|Exercise 8 is replaced (J. S. Vitter): compute directly the number of records Algorithm S skips, instead of one uniform deviate per record.
+150|ex-16|exercise|none|Exercise 16 is deleted.
+151|3.5:p!|wording|none|The heading of Section 3.5 is starred, marking it as optional on first reading.
+152|p|math|none|A sequence's indexing starts from U_0 rather than U_1.
+153|p|notation|none|Plan: half-open intervals are to be written with the two-dot notation [0..1) here and throughout the books.
+154|p|math|none|The closing remark is replaced by the statement that an explicit-looking sequence of fractional parts of powers does satisfy the distribution property in question.
+155|p|history|none|Koksma's 1935 theorem (fractional parts of theta^(s_n) are 1-distributed for almost all theta > 1) and later work by Niederreiter and others replace the earlier lines.
+156|p|bibliography|none|An unpublished Ramshaw reference is replaced by references to Haber, Bejian and Faure, Faure, Tezuka and others on low-discrepancy sequences.
+157|p|wording|none|A bracketed question in a proof sketch is reworded to ask whether a case is unfinished.
+158|p|math|none|A chain of inequalities among the s_j is completed.
+159|p|math|none|The text from p.160 line 24 to p.161 line 8 is replaced by a new measure estimate (33) for the set B(r, epsilon), using exercise 1.2.10-22.
+160|p|math|none|The lines after Definition Q1 are replaced: by that definition there are 178 nonrandom binary sequences of length 11, listed.
+161|p|typo|none|The spelling of Kolmogorov is corrected.
+162|p|new-text|none|A generalized spectral test based on discrete Fourier transforms can test sequences against Definition Q1 (Compagner, 1995).
+163|p|cross-ref|none|A reference to exercise 1.1-8 is replaced by Section 1.1.
+164|p|new-text|none|Levin's reference gains a 1984 paper, and a new subsection F on pseudorandom numbers is begun before the summary.
+165|p|math|none|A number 47 is corrected to 46.
+166|p|history|none|The ideas are also traced to Solomonoff (1964, 1978).
+167|p|history|none|New paragraphs survey later developments, citing Li and Vitanyi's 1993 book on Kolmogorov complexity.
+168|p|new-text|none|A new epigraph quotation (Marsaglia, 1984) is inserted before the exercises.
+169|ex-20|exercise|none|Exercises 20 and 21 are replaced, the first (de Bruijn and Erdos) on the lengths of the subintervals into which the first n points of a sequence divide [0,1).
+170|ex-23|exercise|none|Exercises 23 and 24 are replaced, the first characterising k-distribution through 1-distribution of integer linear combinations of consecutive terms.
+171|ex-40|new-exercise|none|New exercises 40 and 41: complete the proof of Lemma P1, and find constructively the k whose existence Lemma P2's proof assumes.
+172|p|new-text|none|The choice of c is expanded: c = 1 or c = a with m the word size, and the cost of choosing c = 0 with m = 2^e (two bits of accuracy and half the seeds) is explained.
+173|p|cross-ref|none|A reference to Section 3.4.2 is corrected to 3.4.1.
+174|p|new-text|none|The text from p.171 line 17 to p.173 line 11 is replaced: a new rule viii (generate at most about m/1000 numbers), remarks on coding generators in C, and variants with a prime modulus.
+175|p|history|none|Ferrenberg and colleagues (Physical Review Letters, 1992) found that a well-regarded generator gave wrong results in a three-dimensional Ising-model simulation.
+176|p|bibliography|none|A year range and references are extended (J. Royal Stat. Soc. 1986; Tezuka's 1995 book Uniform Random Numbers).
+177|p|wording|none|Quasi-random is spelled quasirandom.
+178|p|history|none|The origins of computer Monte Carlo methods are referenced (Metropolis and Eckhardt, Los Alamos Science 1987).
+179|ex-5|history|none|In exercise 5, a new paragraph: Strachey used the Ferranti Mark I's random number hardware in 1952 to compose a love letter.
+180|ex-8|new-exercise|ran-array-generator|New exercise 8: polynomials formed from the output of ran_array after ran_start, and their relation for successive n.
+181|ex-9|new-exercise|ran-array-generator|New exercises 9 and 10: translate ran_array and ran_start into FORTRAN 77 producing the same numbers, and a floating-point version assuming proper rounding.
+182|ex-11|new-exercise|none|New exercise 11: a suitable generator for a minicomputer with 16-bit signed integer arithmetic only.
+183|ex-12|new-exercise|ran-array-generator|New exercise 12: compare the subtract-with-borrow generators of exercise 3.2.1.1-11 with the lagged Fibonacci generators of this section's programs.
+184|p|history|none|An epigraph's attribution is corrected to M. P. La Touche (1878).
+185|p|history|none|The romanisation and death date of Tsu Ch'ung-Chih are corrected (died A.D. 501).
+186|p|history|none|The romanisation of Chinese length units is corrected.
+187|p|typo|none|A Latin phrase is corrected to ex instituto hominum.
+188|p|history|none|Harriot's discovery of binary notation was first cited by Morley (1922); the first published treatment of the binary system is restated.
+189|p|history|none|A person's description is corrected to professor at the College of William and Mary.
+190|p|bibliography|none|A catalogue designation B0160 is corrected to C0160.
+191|p|bibliography|none|A privately printed reference is updated to its Tomash (Los Angeles, 1981) publication.
+192|p|new-text|none|Two's complement arithmetic on n-bit numbers is arithmetic modulo 2^n, ones' complement modulo 2^n - 1.
+193|fig-1|figure|none|The caption of Figure 1 names the set the twin-dragon.
+194|p|history|none|The set is also known as the twin-dragon fractal (Barnsley, Fractals Everywhere, 1993).
+195|p|history|none|Al-Tabari in Persia is credited, more than a century before Fibonacci, with a reference to Hermelink (1978).
+196|p|wording|none|Binomial is changed to combinatorial.
+197|ex-23|exercise|none|The conclusion of exercise 23 is restricted to digit sets containing 0, with a request to show it can fail otherwise.
+198|p|history|none|p-adic numbers are dated to Hensel's 1904 Crelle paper instead of about 1900.
+199|p|exercise|none|An exercise at the foot of the page asks to analyse the algorithm by showing a quantity k_n is a Fibonacci number.
+200|ex-34|new-exercise|none|New exercise 34 (Reitwiesner, 1960): represent an integer in binary with digits -1, 0, 1 using the fewest nonzero digits.
+201|4.2.1:p!|math|none|The floating-point example constant is Planck's constant h (6.6256), not Dirac's h-bar (1.0545); its value and floating-point representation are corrected.
+202|p|typo|none|Capitalisation of Computer System in a title is corrected.
+203|p|new-text|floating-point-rounding|Plan: the section is to be revised extensively to reflect ANSI/IEEE Standard 754, with references.
+204|p|typo|none|A misspelling of satisfied is corrected.
+205|eq-18|math|none|The relative-error bound (18) is replaced by a corrected chain of inequalities.
+206|eq-32|math|none|Bound (32) is strengthened by using a minimum of the two error terms.
+207|p|math|none|A variable r is corrected to t.
+208|p|new-text|floating-point-rounding|Lines on rounding are revised: repeated rounding of a number like 2.5454 leads to almost as much error, and exercise 23 shows the advantage of round-to-even.
+209|p|typo|none|A misspelling of precision is corrected.
+210|p|math|none|The floating-point examples use Planck's constant h instead of h-bar, with corrected representations here and on pp.225-226.
+211|p|history|none|An interval-arithmetic extension of Pascal developed at Karlsruhe in the early 1980s is described.
+212|p|bibliography|none|The German of a cited title is corrected.
+213|p|bibliography|none|A year is corrected from 1980 to 1981.
+214|4.2.2:ex-28!|new-exercise|none|New exercise 28 (U. Kulisch): a polynomial evaluated in standard double precision gives a wildly wrong value; compare an alternative evaluation.
+215|4.2.2:ex-29!|new-exercise|none|New exercise 29: approximate equality of floating-point quotients, assuming normalized arithmetic.
+216|p|new-text|none|Plan: Section 4.2.3 (double-precision calculations) is no longer of interest and will be eliminated in the next edition, its few remaining nuggets moved elsewhere.
+217|eq-23|typo|none|Broken type in equation (23) is repaired.
+218|p|bibliography|none|The survey references on the distribution of leading digits are extended (Raimi 1976, Schatte 1988).
+219|p|new-text|none|New paragraph: floating-point computations work mainly on non-integers, and theoretical results for leading digits of arbitrary real numbers are discussed.
+220|ex-17|history|none|Exercise 17 is credited to M. Tsuji instead of R. L. Duncan.
+221|ex-19|new-exercise|none|New exercise 19 (R. L. Duncan): the leading digits of the Fibonacci numbers obey the logarithmic law.
+222|p|wording|none|Any integer becomes any nonnegative integer.
+223|p|wording|none|Plan: a sentence about convenience is to be deleted and a sentence on p.251 reworded to promise a discussion of negative numbers and complement notations at the section's end.
+224|p|notation|none|Plan: multiprecision numbers are to be written with digit indices from n-1 down to 0 throughout the section.
+225|p|typo|none|A redundant article is removed.
+226|alg-D|algorithm|multiple-precision-division|The first lines of step D3 of Algorithm D (long division) are replaced: compute the trial quotient and remainder from the leading digits, then test against the second divisor digit and correct, repeating while the remainder is small.
+227|p|new-text|multiple-precision-division|When the radix is small enough that b^2 fits in a word, multiprecision division can be speeded up by not normalising the digits of intermediate results.
+228|p|math|none|A second-derivative formula on line 3 is corrected.
+229|p|cross-ref|none|A reference to 4.3.3D is corrected to 4.3.3R.
+230|p|cross-ref|none|A reference to equation 4.2.3-3 is corrected to 4.2.3-(2).
+231|p|bibliography|none|A reference to D. M. Smith (ACM TOMS 1991) is added.
+232|p|cross-ref|none|A pointer to Section 4.3.3E is added.
+233|4.3.1:ex-36!|cross-ref|none|In exercise 36, Appendix B is corrected to Appendix A.
+234|4.3.1:ex-36!|history|none|Exercise 36's history of computing pi is brought up to date: the billion-digit barrier was passed in 1989 by the Chudnovsky brothers and independently by Kanada and Tamura, with later records.
+235|4.3.1:ex-38!|new-exercise|none|New exercise 38: compute the rounded geometric mean of two n-bit integers using O(n) additions, subtractions and comparisons.
+236|4.3.1:ex-39!|new-exercise|none|New exercise 39: compute ln of a number to high precision from a precise approximation of a related quantity, using only multiprecision addition, subtraction and division by small numbers.
+237|4.3.1:ex-40!|new-exercise|none|New exercise 40 (Bailey, Borwein and Plouffe, 1996): compute the nth binary digit of pi without the previous digits, using their series.
+238|4.3.1:ex-41!|new-exercise|multiple-precision-division|New exercise 41: exact division when the remainder is known to be zero saves about 75 percent of Algorithm D's work.
+239|4.3.1:ex-42!|new-exercise|none|New exercise 42: Montgomery's trick for repeated arithmetic modulo a fixed n-place number prime to the base.
+240|4.3.1:ex-43!|new-exercise|none|New exercise 43: multiply 8-bit pixel fractions u/255 and v/255 with correct rounding quickly.
+241|p|history|none|History of the Chinese remainder theorem: medieval Indian kuttaka methods, and the first statement of Theorem C.
+242|p|math|none|An example set of moduli is replaced by 2^32-1, 2^31-1, 2^29-1 and two others suited to a 32-bit word.
+243|p|new-text|none|The text from p.273 line -2 to p.274 line 2 is replaced: there are much better ways to compute the M_j than (8), contrasting mathematical elegance with computational efficiency.
+244|p|bibliography|none|A year is corrected from 1965 to 1964.
+245|p|history|none|A reference to Fraenkel and Loewenthal (1971) is added, and a running time is corrected to 20 minutes.
+246|p|bibliography|none|A journal name is corrected to Rev. Roumaine de Math. Pures et Appl.
+247|4.3.2:ex-14!|new-exercise|none|New exercise 14 (Mersenne multiplication): cyclic convolution and multiplication modulo 2^n - 1.
+248|p|cross-ref|none|A pointer to exercise 16, which implements the approach, is added.
+249|p|bibliography|none|A volume number is corrected from 3 to 4.
+250|p|new-text|none|Plan: the Toom-Cook discussion is to be shortened to about a page and Schonhage's old modular method largely dropped.
+251|p|math|none|A sign in an expression is corrected.
+252|alg-C|notation|none|Plan: Algorithm C is to be renamed Algorithm T.
+253|thm-C|notation|none|Plan: Theorem C is to be renamed Theorem B.
+254|eq-23|math|none|Equation (23) has N corrected to n in its O-bounds.
+255|p|history|none|Similar all-integer ideas were found independently by J. M. Pollard (1971).
+256|p|notation|none|Signs are deleted from three displayed relations.
+257|eq-33|math|none|Equation (33) and the following line are corrected, defining t in binary.
+258|p|math|none|The last two lines are replaced by recurrences (39) for the real and imaginary parts of successive roots of unity, citing Tate (1995).
+259|p|math|none|An exponent is corrected in two places.
+260|p|math|none|A justification is added from (39) for the size of the rounding error.
+261|p|wording|none|A clause is deleted.
+262|p|new-text|none|Plan: before revising Section 4.3.3 the author wants to implement the Fourier transform algorithm and the all-integer method of exercise 4.6.4-59, the present text being armchair theory.
+263|p|new-text|none|The memory model is made explicit: access time proportional to the number of address bits.
+264|p|history|none|The Little Fermat computer (1986, Chudnovsky, Chudnovsky, Denneau and Younis), designed for fast multiplication of large integers.
+265|p|bibliography|none|A forthcoming reference is completed (STOC 1981) and Mansour, Nisan and Tiwari (STOC 1990) added.
+266|4.3.3:ex-12!|exercise|none|Exercise 12 is rerated from 30 to 40.
+267|4.3.3:ex-15!|exercise|none|Exercise 15's conclusion is corrected to an O(n log n) bound on pointer machines.
+268|4.3.3:ex-16!|new-exercise|none|New exercise 16: allocate memory for intermediate results in recursive multiplication based on (2).
+269|4.3.3:ex-17!|new-exercise|none|New exercise 17: compute uv mod m with a bounded number of operations under the rules of exercise 3.2.1.1-10, allowing comparisons.
+270|table-1|table|none|New Table 1 (suggested by Peter L. Montgomery): doubling a binary-coded decimal number by word operations, with the surrounding text.
+271|p|math|none|A digit is corrected in an expression.
+272|p|math|none|The value in Example 1 is corrected to 1419857.
+273|ex-1|exercise|none|A coefficient in exercise 1 is corrected from 2 to 9.
+274|p|math|none|A range condition is corrected to apply to u'.
+275|p|bibliography|none|IEEE Transactions references (1983, 1985, 1990) are added.
+276|p|history|none|Claims about the early history of Euclid's algorithm are softened, citing Knorr's The Evolution of the Euclidean Elements.
+277|p|history|greatest-common-divisor|Aristotle hinted at Euclid's algorithm in his Topics.
+278|p|wording|none|Discovered is changed to devised.
+279|p|math|binary-gcd-algorithm|Operation counts are corrected, giving a total of 13n + 8.
+280|p|history|binary-gcd-algorithm|The binary gcd algorithm may have been known in ancient China: the Nine Chapters on Arithmetic describes a related procedure.
+281|p|history|greatest-common-divisor|Algorithm X (extended Euclid) is traced to Aryabhata's Aryabhatiya, clarified by Bhaskara I.
+282|p|new-text|greatest-common-divisor|A reference to Cohen's computational number theory book, and a note that Euclid's algorithm extends to Gaussian integers and other rings.
+283|p|wording|none|A sentence about an algorithm's advantage is simplified.
+284|p|math|none|Plan: the derivation of the solution to (34) should be condensed to a few lines.
+285|ex-14|exercise|none|Exercise 14 is rerated from M26 to M21.
+286|p|math|none|An inequality is made strict.
+287|ex-28|exercise|none|Exercise 28 is rerated from M37 to M32.
+288|4.5.2:ex-37!|new-exercise|binary-gcd-algorithm|New exercise 37 (Brent and Kung): a binary gcd variant suited to hardware, avoiding the sign test of u - v.
+289|4.5.3:p!|bibliography|none|A history reference on continued fractions is replaced by Brezinski's History of Continued Fractions and Pade Approximants (1991).
+290|p|notation|none|Plan: continuant polynomials are to be written K_n as in Concrete Mathematics, instead of Q_n.
+291|p|history|none|Theorem F loses its attribution to Lame (1845): the result is essentially due to de Lagny (1733).
+292|p|cross-ref|none|Table 3 of Appendix B is corrected to Appendix A.
+293|p|history|none|Gauss first thought of the distribution problem on 5 February 1799; a reference to his Werke is added.
+294|p|math|none|Boundary values R_n(0) = R_n(1) are corrected to 0.
+295|p|math|none|A numerical constant's digits are corrected and extended.
+296|p|math|none|Numerical values of further eigenvalue constants are given, and references (Babenko; Mayer and Roepstorff 1987) extended.
+297|p|math|none|A lower bound is corrected.
+298|p|cross-ref|none|A reference to distribution function (21) is corrected to (22).
+299|p|wording|none|Partial fractions is corrected to continued fractions.
+300|p|typo|none|Typographical placement of displayed n = and T_n = is corrected, with a similar error on p.354.
+301|p|math|none|A term in a sum of logarithms is corrected from ln 52 to ln 55.
+302|p|cross-ref|none|A reference to exercise 27 is corrected to exercise 29.
+303|p|math|none|The grouping of an expression is corrected.
+304|p|math|none|Norton (1990) used (58) to extend exercise 29's calculations and prove that the empirical constant 0.06 in (57) has an exact closed form.
+305|p|math|none|A range condition is corrected to 0 <= v < N.
+306|p|history|none|An attribution to J. Lagrange is removed from an exercise.
+307|ex-13|history|none|A year in exercise 13 is corrected from 1797 to 1767.
+308|ex-30|wording|none|The variant in exercise 30 is called the greedy variant.
+309|p|math|none|A floor is corrected to a ceiling in a logarithmic bound.
+310|ex-40|history|none|Exercise 40's tree is named the Stern-Brocot tree rather than the Stern-Peirce tree.
+311|4.5.3:ex-45!|exercise|none|Exercise 45 is replaced: relate the vectors computed by the extended Euclidean Algorithm 4.5.2X to the regular continued fraction of u/v.
+312|4.5.3:ex-47!|new-exercise|none|New exercise 47 (rational reconstruction): recover a fraction x/y from its residue modulo m when x and y are small relative to sqrt(m).
+313|4.5.4:p!|bibliography|none|A reference is added to Williams and Shallit's comprehensive history of factoring before 1950 (1993).
+314|eq-5|math|none|Equation (5) expressing pi(x) through the logarithmic integral and Moebius-weighted terms is replaced.
+315|p|table|none|A table comparing pi(x), L(x) and Riemann's formula for x = 10^3 to 10^18 replaces earlier lines.
+316|p|math|none|A random integer is corrected to a random integer at most x.
+317|p|bibliography|none|An edition reference is removed.
+318|p|bibliography|none|Billingsley's exposition of the distribution of prime factors of a random integer (1973, 1974) is cited.
+319|p|wording|none|The subsection heading Factoring a la Monte Carlo becomes Factoring by pseudorandom cycles.
+320|p|notation|none|l(m) is written with a script ell, four changes.
+321|p|history|none|Pollard named his technique the rho method after the shape of the eventually periodic sequence.
+322|p|wording|none|The algorithm's name is changed from Monte Carlo factorization to factoring by the rho method.
+323|p|math|none|A constant A = 1 is corrected to A = 2.
+324|p|bibliography|none|A date is removed and Math. Comp. references (1981, 1982) are added to a factorisation of 2^256 + 1.
+325|p|bibliography|none|A reference's publisher and year are corrected (Carnegie Institution, 1919).
+326|p|history|none|History of special sieve machines for factoring: Lawrence proposed them in the 19th century and Carissan built one.
+327|p|history|none|The example of polynomial factorization becomes 4x^4 + 1 = (2x^2+2x+1)(2x^2-2x+1), which Euler sent to Goldbach in 1742.
+328|p|math|none|A constant in a bound is corrected from 4 to 2, and an unpublished Weinberger result is replaced by Bach (Math. Comp. 1990).
+329|p|new-text|none|Arazi (1994) observed that Algorithm P speeds up for large n using Montgomery's fast remainders (exercise 4.3.1-42).
+330|p|history|none|A forthcoming reference is replaced by the Adleman-Pomerance-Rumely primality test's running time and paper (1983), and later work of Adleman and Huang.
+331|alg-E|typo|none|Punctuation in step E5 is corrected.
+332|p|math|none|A count is corrected from 13 to 14 more times.
+333|p|math|none|Lines after (21) are corrected with a choice of ln m approximately sqrt(2 ln N ln ln N).
+334|p|math|none|A variable N is corrected to V in three places.
+335|p|bibliography|none|A reference is replaced by H. C. Williams (Math. Comp. 1981).
+336|p|new-text|none|Lines 1-15 are deleted; a revision is inserted on p.386.
+337|p|bibliography|none|A reference for Dixon's method (Math. Comp. 1981) is added.
+338|p|math|none|Lines 4-6 are replaced by a corrected running-time estimate with a new choice of r.
+339|p|new-text|none|New material after Theorem D on other factoring approaches, beginning with Pollard's p-1 method (1974).
+340|p|bibliography|none|A year is corrected from 1979 to 1978.
+341|p|new-text|none|New paragraph on precautions with the RSA scheme: the same message sent with small exponent to three recipients can be recovered by the Chinese remainder theorem.
+342|p|math|none|A numerical bound is corrected.
+343|p|bibliography|none|A page range is corrected.
+344|p|new-text|none|A remark on signed messages: the recipient could impersonate the sender, so a message should state whom it is for.
+345|p|math|none|gcd(x, y) is corrected to gcd(x - y, N).
+346|p|history|none|The account of Mersenne's claims is updated in several lines.
+347|p|new-text|none|The bottom line is replaced: calculation modulo 2^q - 1 is convenient (Section 4.3.2), and exercise 4.3.2-14 saves time for very large q.
+348|p|wording|none|Statements are softened (always becomes almost always; will probably change becomes might change).
+349|p|history|none|The history of the largest known prime is traced back to 1460, when an anonymous Italian author showed 2^17 - 1 and 2^19 - 1 prime (Picutti).
+350|ex-4|notation|none|A script ell is used in exercise 4.
+351|ex-8|exercise|none|The range in exercise 8 becomes odd numbers between 1 and N.
+352|ex-13|exercise|none|A negation and a variable are corrected in exercise 13.
+353|p|math|none|All primes is restricted to all odd primes.
+354|ex-23|cross-ref|jacobi-symbol|Exercise 23 notes that the symbol generalises the Legendre symbol of exercise 1.2.4-47.
+355|ex-24|exercise|none|A condition in exercise 24 is corrected to x mod n = 0.
+356|ex-25|exercise|none|The explicit formula in exercise 25 (a sum over zeros of the zeta function) is corrected.
+357|ex-31|cross-ref|none|A reference to formula 3.5-33 is replaced by exercise 1.2.10-22.
+358|ex-34|exercise|none|A size condition is added to exercise 34.
+359|ex-39|new-exercise|none|New exercise 39 (L. Adleman): an algorithm for discrete logarithms modulo a large prime.
+360|ex-40|new-exercise|none|New exercise 40: the largest 50-digit primes with the most occurrences of each decimal digit.
+361|ex-41|new-exercise|none|New exercise 41 (research): chains of primes in which each is a successor 2^k p + 1 of the previous.
+362|ex-42|new-exercise|none|New exercise 42 (H. W. Lenstra, Jr.): find all divisors of N in a residue class modulo s with few arithmetic operations.
+363|ex-43|new-exercise|none|New exercise 43: square roots modulo a Blum integer and the difficulty of predicting their bits.
+364|ex-44|new-exercise|none|New exercise 44 (J. Hastad): solving several cubic congruences with pairwise coprime moduli.
+365|ex-45|new-exercise|none|New exercise 45 (Pollard and Schnorr): solve x^2 - ay^2 = b modulo n efficiently without knowing n's factors.
+366|ex-46|new-exercise|none|New exercise 46 (unsolved puzzle): decipher an RSA-enciphered literary quotation.
+367|p|math|none|A condition is corrected to r1(x) = r2(x).
+368|p|wording|none|The dependence is restated as depending on how contents are calculated.
+369|p|typo|none|A parenthesis is corrected in a gcd expression.
+370|p|wording|none|Lines -10 to -6 are revised: rational-arithmetic gcd tends to be slower than the all-integer Algorithm E because of extra integer gcds.
+371|p|cross-ref|none|An equation reference (25) is corrected to (26).
+372|p|cross-ref|none|Equation references are shifted by one.
+373|p|new-text|none|Plan: the section's exposition is to be redone taking account of 19th-century work on determinants and Habicht (1948).
+374|p|wording|none|Divisors becomes divisors and resultants.
+375|p|typo|none|The spelling of a French word is corrected.
+376|ex-16|exercise|none|Exercise 16 is replaced: bound the number of roots of a nonzero multivariate polynomial in a product of finite sets.
+377|4.6.1:ex-27!|new-exercise|none|New exercise 27: divide u(x) by v(x) when the division is known to be exact.
+378|p|cross-ref|none|A reference to exercise 34 is extended to exercises 34 and 36.
+379|p|math|none|A complexity bound is corrected to O(n^3 (log p)^2).
+380|p|math|none|A step count is corrected to include a factor n.
+381|p|wording|none|A paragraph is deleted.
+382|p|math|none|An inequality is corrected to 1 < c < d.
+383|p|wording|none|A paragraph is deleted.
+384|p|math|none|An exponent in a gcd is corrected to (p^d - 1)/2.
+385|p|wording|none|A line is deleted.
+386|p|history|none|A faster distinct-degree factorization algorithm for very large p (Kaltofen and Shoup, 1995) is cited.
+387|p|history|none|New historical notes on finding the linear factors of a squarefree polynomial modulo p by gcds with x^(p-1) - 1 and shifted powers.
+388|p|bibliography|none|The average-case analysis of factoring random polynomials modulo p by Flajolet, Gourdon and Panario (1996) is cited.
+389|p|math|none|A quadratic factor is corrected.
+390|p|math|none|A sign is corrected in a product.
+391|p|new-text|none|Hensel's Lemma is named and described as extending a factorization modulo p uniquely to modulo p^e (exercise 22).
+392|p|cross-ref|none|A pointer to exercise 40, another solution of the leading coefficient problem, is added.
+393|p|math|none|An inequality is corrected to d <= r/2.
+394|p|new-text|none|New paragraph: the coefficient bound B can be decreased if it need only bound some proper divisor of u(x).
+395|p|math|none|An exponent is corrected.
+396|p|math|none|A degree condition is corrected to use the degrees of the factors.
+397|p|history|none|The LLL algorithm (Lenstra, Lenstra and Lovasz, 1982) was introduced to bound rigorously the cost of factoring integer polynomials.
+398|p|bibliography|none|Plan: the next edition should at least reference the state of the art for multivariate polynomial computation.
+399|p|new-text|none|A new epigraph (Cantor and Zassenhaus, 1981) is inserted before the exercises.
+400|ex-5|exercise|none|Factors becomes irreducible factors twice in exercise 5.
+401|ex-19|history|none|Exercise 19's criterion is credited first to Schonemann (1846), then popularised by Eisenstein (1850).
+402|ex-20|exercise|none|Exercise 20 is revised to use a norm notation and the Mahler measure M(u), with a new part.
+403|ex-21|exercise|none|Exercise 21 is replaced: bounds on the coefficients of multivariate integer polynomial factors.
+404|4.6.2:ex-38!|exercise|none|Exercise 38 is replaced by Perron's irreducibility criterion.
+405|4.6.2:ex-40!|new-exercise|none|New exercises from 40 (P. S. Wang): a way around the large leading coefficient in Hensel-lifting factorization.
+406|4.6.3:p!|history|none|The reference to Pingala's Chandah-sutra is corrected in the history of powering.
+407|p|table|none|The table tracing Algorithm A (right-to-left binary powering) on x^23 is replaced.
+408|p|history|none|A date is changed to 2000 B.C. and references on the Rhind papyrus (Chace, Struve) are added.
+409|p|wording|none|Binary methods are said to be of little or no help when the exponent exceeds the word size, rather than any integer greater than 1.
+410|p|bibliography|none|An author's initial is corrected (E. G. Thurber).
+411|p|cross-ref|none|A reference to exercise 29 is corrected to exercise 28.
+412|p|math|none|A term m' is added to an inequality.
+413|p|math|none|The last four lines are replaced: the smallest n with nu(n) = 5 and l(n) unequal to l*(n), and van Leeuwen's generalization of Theorem H.
+414|p|table|none|The table of c(r), the smallest n needing r steps in an addition chain, is replaced and extended.
+415|p|table|none|Values of c(r) for r > 18 are credited to Flammenkamp, with his bounds on c(r).
+416|p|table|none|The table of d(r), the number of n with l(n) = r, is replaced and extended.
+417|p|bibliography|none|A German series designation is corrected to Abteilung II.
+418|p|math|none|An index is corrected to a_i b_j.
+419|eq-2|math|none|A symbol in equation (2) is corrected.
+420|p|wording|none|More than 150 years earlier, with an example.
+421|p|history|none|Newton had used the idea in unpublished notes for several years (Mathematical Papers, ed. Whiteside).
+422|p|history|none|A method equivalent to Horner's was used in 13th-century China by Ch'in Chiu-Shao (Mikami, 1913).
+423|alg-D|algorithm|none|Two corrections to step D3 of the algorithm.
+424|p|math|none|A value of m is corrected to the ceiling of n/2.
+425|p|new-text|none|New paragraph: numerical accuracy is no issue when working modulo m; schemes (9) and (16) work under stated coprimality conditions.
+426|p|bibliography|none|A year is corrected to 1955.
+427|p|cross-ref|none|A pointer to exercise 67, a division-free method in O(n^4) steps, is added.
+428|p|history|none|Plan: a forthcoming reference is completed and the next edition will discuss later developments in matrix multiplication, the best bound then O(n^2.376).
+429|p|history|none|Interpolation formula (41): Lagrange taught it in 1795, but Waring had published it earlier.
+430|p|math|none|A count is corrected at the foot of the page.
+431|p|bibliography|none|Author order, page range and a reference (Bini and Pan, 1994) are corrected and added.
+432|eq-50|math|none|The matrices in (50) are replaced.
+433|eq-51|math|none|The matrices A, B, C in (51) are replaced.
+434|p|wording|none|Lines 3 and 4 are reworded: the coefficients can always be evaluated by a trivial identity.
+435|p|history|none|References on bilinear forms are completed, and the difficulty of computing the tensor rank of an arbitrary tensor is noted.
+436|ex-25|exercise|none|A sign is corrected in exercise 25.
+437|ex-48|exercise|none|Exercise 48 is rerated from M49 to M21.
+438|ex-58|exercise|none|A variable in exercise 58 is corrected.
+439|ex-59|exercise|none|A hint is added to exercise 59: a cyclic convolution of order 2n reduces to cyclic and negacyclic convolutions of order n.
+440|ex-63|cross-ref|none|A reference in exercise 63 is corrected to exercise 60.
+441|ex-65|new-exercise|none|New exercise 65: evaluate a monic polynomial with about n/2 multiplications and stated additions using precomputed parameters.
+442|ex-66|new-exercise|none|New exercise 66 (V. Strassen): evaluate a determinant without divisions using polynomially many operations.
+443|ex-67|new-exercise|none|New exercise 67: a recursive formula for the characteristic polynomial of a partitioned matrix.
+444|ex-68|new-exercise|none|New exercise 68: quolynomial chains (allowing division) can be converted into polynomial chains with bounded cost.
+445|ex-69|new-exercise|none|New exercise 69 (A. Nozaki, 1978): the role of multiplications by noninteger constants in polynomial evaluation.
+446|p|history|none|Euler (Introductio, 1748) is credited with a much simpler method for powers of power series.
+447|eq-12|math|none|Formula (12) (Lagrange inversion in coefficient form) is replaced, with a pointer to its algorithmic proof in exercise 16.
+448|p|math|none|A factor U_0 is added in two places.
+449|p|math|none|A bound is corrected and the algorithm cited is said to be essentially the method of exercise 16.
+450|p|notation|none|Iterates of a function are written with bracketed superscripts f^[n] rather than f^n.
+451|p|notation|none|Equation references are reset in the new style.
+452|p|math|none|An index is corrected to U_4.
+453|p|notation|none|The bracketed-superscript iteration notation is continued around (27) and (28).
+454|p|bibliography|none|The function V of (27) had earlier been considered by Kuczma (1968).
+455|ex-4|exercise|none|Exercise 4 is restated for e^V(z) when V_0 = 0 and ln V(z) when V_0 = 1.
+456|ex-8|exercise|none|Exercise 8 is rewritten with Lagrange's inversion formula for the composition of power series.
+457|ex-14|notation|none|Exercise 14 uses the bracketed iteration notation.
+458|ex-15|new-exercise|none|New exercise 15: for which U(z) is V(z) of (27) equal to z^k, and what follows for iterates.
+459|ex-16|new-exercise|none|New exercise 16: an algorithmic computation of the coefficients in Lagrange inversion.
+460|ex-17|new-exercise|none|New exercises from 17: the power matrix and poweroids of a power series.
+461|ex-26|new-exercise|none|New exercise 26 (D. Zeilberger): a recurrence for the coefficients of the product V(z)V(qz)...V(q^(m-1)z).
+462|ex-27|new-exercise|none|New exercise 27: multiplication and powers of Dirichlet series, of which ordinary power series are special cases.
+463|p|answer|none|Answers to the Notes on the Exercises' sample exercises 3 and 4 are replaced: Frye's solution of the four-fourth-powers equation (about 110 hours on a Connection Machine), and the remark about a claimed proof of the n > 4 case.
+464|p|answer|none|New paragraph in an answer on Chapter 3's introduction: taking ten readings and outputting the index of a unique strict minimum is legitimate.
+465|ans-2|answer|none|A numerical value in answer 2 is corrected (2.56 times a power of 10).
+466|ans-4|answer|none|Answer 4 gains part (b): Algorithm K from the given starting value behaves like Table 1's steps but reaches step K11 differently.
+467|ans-6|answer|none|Three corrections in answer 6 (a strict inequality, X_1, an index range).
+468|p|answer|none|Lines 17-21 of an answer on cycle detection are replaced: after X_n is stored it is compared with the next values, and the stopping point is characterised.
+469|p|answer|none|A formula at the top of the page is corrected.
+470|ans-13|answer|none|Answer 13's open question is settled: the average maximum cycle length is asymptotic to Q(m) ln 4 and the average of max(mu + lambda) to 1.9268 Q(m) (Flajolet and Odlyzko).
+471|ans-14|answer|none|Lines 6-9 of answer 14 are replaced by an exact sum for c_r(m), with a pointer to exercise 2.3.4.4-17.
+472|ans-15|answer|none|A power in answer 15 is corrected.
+473|ans-20|answer|none|New answers 20 and 21: working backwards through Algorithm K's mapping gives 597 starting values reaching the self-reproducing number, with the smallest and largest.
+474|ans-22|answer|none|New answer 22: indexing a truly random function would be ideal, but constructing one is the problem; Algorithm K's function is nonrandom.
+475|ans-23|answer|none|New answer 23: the encoding of a function by its inverse cyclic permutation followed by the construction of exercise 2.3.4.4-18.
+476|ans-3|answer|none|Answer 3 is replaced: computing ax mod m with himult and lomult via a precomputed inverse modulo w.
+477|ans-9|answer|none|Answer 9 is replaced: Schrage-style computation of ax mod m using q = floor(m/a) and r = m mod a, with a proof that intermediate values stay in range.
+478|ans-11|answer|none|New answers from 11: decimal shortcuts for multiplication modulo 9999998999.
+479|p|answer|none|Lines 8-9 of an answer are corrected with an explicit congruence for (a^(2^(e-1)) - 1)/(a - 1).
+480|ans-11|answer|none|A step in answer 11 is completed with explicit congruences.
+481|ans-19|answer|none|Answer 19 is replaced by a pointer to lines 17-20 of Table 3.3.4-1.
+482|ans-22|answer|none|New answer 22: Algorithm 4.5.4P can test moduli b^k +- b^l +- 1 for primality in reasonable time when the calculations use radix b.
+483|p|answer|none|A polynomial's exponent is corrected from 14 to 13.
+484|p|answer|none|Two lines are replaced by the cases p = 2 and p = 3 of a periodicity argument.
+485|ans-8|bibliography|none|A citation in answer 8 is corrected to SIAM (Philadelphia, 1969).
+486|ans-29|answer|none|New answer 29: an algorithm computing the successor in Martin's sequence with about k operations in the worst case and much less on average.
+487|ans-30|answer|none|New answer 30: the period modulo 8 is shown via conditions on x^(2^k - 1) modulo f(x), splitting f into even and odd parts.
+488|ans-31|answer|none|New answer 31: writing X_n as +-3^(Z_n) modulo 2^e reduces the multiplicative lagged sequence to additive ones, giving its period.
+489|ans-32|answer|none|New answers 32 and 33: generating functions give the recurrences for the 2- and 3-step subsequences.
+490|ans-34|answer|none|New answers from 34: the inversive congruential sequence expressed through a linear recurrence and powers of x modulo f(x).
+491|p|answer|none|The order of two terms is swapped in an answer.
+492|p|typo|none|A doubled parenthesis is removed.
+493|ans-20|answer|none|New answer 20: the O(1/n) term of the Kolmogorov-Smirnov asymptotics, and Lauwerier's complete expansion (1963).
+494|ans-25|answer|none|New answer 25: the covariance matrix is AA^T, and the singular value decomposition gives the statistic.
+495|ans-15|answer|none|A variable in answer 15 is corrected from S to X.
+496|p|answer|none|Variables in a product are corrected.
+497|ans-19|answer|none|New answers from 19: the serial correlation result holds whenever the joint distribution is symmetric.
+498|ans-23|answer|none|New answers from 23: Q is a cyclic convolution of P with the second sequence's distribution, whence the serial-test comparison.
+499|ans-25|answer|none|New answer 25: empirical tests show the ratio is very nearly t for t up to 5, with figures for t = 6.
+500|ans-26|answer|none|New answers from 26: spacings are uniformly distributed on a simplex, and an induction gives their joint distribution.
+501|ans-31|answer|none|New answer 31: the 79 bits split into 24 triples tied by the recurrence plus 7 free bits, which yields the bias.
+502|ans-32|answer|none|New answer 32: expected values for Lindholm's statistics via the linear structure of the recurrence.
+503|ans-35|answer|none|New answer 35: counting strings that exclude given two-letter substrings by generating functions, giving the mean and variance.
+504|ans-3|answer|none|Answer 3's Fourier series is written for the sawtooth function.
+505|ans-17|answer|none|Two corrections in answer 17 (an index, a sign).
+506|ans-20|answer|none|A composition s(s(x)) is corrected in answer 20.
+507|p|answer|none|A closing parenthesis is supplied in a fraction a(x + c')/d.
+508|ans-5|answer|none|A term in answer 5 is corrected.
+509|p|answer|none|Lines 3-5 are replaced: choosing a matrix S whose first column is a multiple of U_1 to transform the lattice basis.
+510|p|history|none|The values u and v also arise from Euclid's algorithm on p and x (Serret and Hermite, 1848).
+511|p|typo|none|Broken type at the end of line 2 is repaired.
+512|p|answer|none|Lines 8-13 are replaced: how line 14 of Table 3.3.4-1 was obtained, via a factorization and four representations as sums of two squares.
+513|ans-20|answer|none|Answer 20 is replaced: for a mod 8 = 5 the points of the period coincide with those of a related generator modulo 2^(e-2), with consequences for the spectral test.
+514|ans-24|answer|none|A modulus in answer 24 is corrected from n to m.
+515|p|bibliography|none|A reference to L'Ecuyer, Blouin and Couture (1993) is added.
+516|ans-27|answer|none|Maximum is corrected to minimum throughout answer 27.
+517|ans-27|answer|none|An argument list in answer 27 is corrected.
+518|ans-30|answer|none|Answer 30 is reorganised with a new paragraph bounding by f(u) = m sin(u/m).
+519|p|bibliography|none|A forthcoming reference is completed (BIT 1980).
+520|ans-32|answer|none|New answer 32: the combined generator's high-order bits are those of a single linear congruential sequence; the low-order bits are not covered by the argument.
+521|ans-3|answer|none|Answer 3's first lines are corrected: the deviation is at most 1/m and falls on the smallest results.
+522|p|answer|none|A loop in an answer's algorithm is restated (set n to k, then repeat).
+523|p|answer|none|An inequality is made strict.
+524|ans-10|answer|none|Parentheses are supplied in answer 10.
+525|ans-11|answer|none|A limit of integration in answer 11 is corrected.
+526|ans-21|answer|none|A constant in answer 21 is corrected to 1.71553.
+527|p|bibliography|none|A forthcoming reference is completed (volume 25, 1980).
+528|p|history|none|A reference is completed and the technique attributed to David Seneschol in the 1960s.
+529|ans-30|answer|none|New answer 30: generate Poisson points by exponential spacings and split binary fractions into coordinates.
+530|ans-31|answer|none|New answer 31: use U_1 as the seed of another generator and take further values from it.
+531|ans-5|answer|none|The range of a sum in answer 5 is corrected to start at k = 1.
+532|ans-8|answer|none|New answer 8 (the replaced exercise 8): the distribution of the number of skipped records and a sequential method to generate it from one uniform U.
+533|ans-15|answer|none|Two corrections to answer 15, with a CACM (1986) reference.
+534|ans-16|answer|none|Answer 16 is deleted (its exercise is deleted).
+535|ans-21|answer|none|Answers 20 and 21 are replaced: the extreme ratios of subinterval lengths and a bound for general sequences.
+536|ans-22|answer|none|A summation condition in answer 22 is corrected to a maximum of the |c_j|.
+537|ans-23|answer|none|Answers 23 and 24 are replaced: k-distribution via exercise 22 and discrete Fourier transforms (AMM 1968).
+538|ans-37|bibliography|none|Herzog's 1975 Ph.D. thesis is added to answer 37's references.
+539|ans-40|answer|none|New answers 40 and 41: completing Lemma P1's proof by conditional bit probabilities, and the constructive choice of k.
+540|3.6:ans-7!|bibliography|none|Answer 3.6-7's references on deciphering linear congruential sequences are completed (IEEE Trans. IT 1985), with Reeds' Cryptologia papers and Blum, Blum and Shub.
+541|ans-8|answer|ran-array-generator|New answer 8: since z^100 + z^37 + 1 is primitive modulo 2, the seeded polynomials are powers of z modulo it, giving a separation property of ran_start's streams.
+542|ans-9|answer|ran-array-generator|New answer 9: a FORTRAN 77 version of ran_array and ran_start producing the same numbers.
+543|ans-11|answer|none|New answer 11: a single 16-bit linear congruential generator is inadequate; combine three, with given multipliers and moduli.
+544|ans-12|answer|ran-array-generator|New answer 12: subtract-with-borrow code would resemble ran_array but be slower because of carries; floating point could be used exactly.
+545|ans-16|answer|none|Notational corrections in answer 16 (p written as P).
+546|p|answer|none|New paragraph before answer 19: Katai and Szabo showed radix -d + i gives a number system with digits 0 to d^2 (1975); further work by Gilbert.
+547|ans-19|bibliography|none|Answer 19 gains a JACM (1982) reference.
+548|ans-23|answer|none|Answer 23 is corrected for digit sets containing 0, with Brakke's observation that every real number has infinitely many representations in a related system.
+549|ans-24|typo|none|A misspelling of superfluous is corrected in answer 24.
+550|ans-32|answer|none|Answer 32 speaks of a constructively proved generalization.
+551|ans-33|answer|none|Several corrections to answer 33 across pp.567-568, with a J. Algorithms (1981) reference.
+552|ans-34|answer|none|New answer 34: the unique representation of n with digits -1, 0, 1 and no adjacent nonzeros, defined recursively.
+553|4.2.1:ans-1!|answer|none|Answer 4.2.1-1 is replaced with floating-point representations of Avogadro's number and Planck's constant h.
+554|p|program|none|A new instruction is inserted into an answer's MIX program.
+555|ans-19|answer|none|A value in answer 19 is corrected.
+556|ans-11|answer|none|A bound in answer 11 is corrected.
+557|p|history|floating-point-rounding|Summation with mixed signs can be improved by combining positive and negative terms (Espelid, SIAM Review 1995).
+558|ans-23|answer|floating-point-rounding|Answer 23 is replaced: the identity for u mod 1 holds for negative u near zero exactly when rounding is to even.
+559|ans-28|answer|none|New answer 28: Kulisch's example explained via convergents of the continued fraction of sqrt(3).
+560|ans-29|answer|none|New answer 29: an error bound for products of approximately equal floating-point numbers.
+561|ans-17|answer|none|Answer 17's reference is replaced (J. Math. Soc. Japan 1952), and harmonic probability is said to extend ordinary probability by a theorem of Cesaro.
+562|ans-17|answer|none|Logarithmic probability is corrected to harmonic probability in answer 17.
+563|ans-19|answer|none|New answer 19: leading digits of Fibonacci numbers follow from equidistribution of n log10 phi.
+564|p|program|none|Two instructions are corrected in an answer's MIX program.
+565|ans-13|program|none|The first instruction of answer 13's program is corrected.
+566|ans-15|answer|none|New paragraph after answer 15: correctly rounded multiprecision products can almost always be obtained with about half the work of the full product, with a test for the rare failures.
+567|ans-21|answer|none|An inequality in answer 21 is corrected.
+568|ans-38|answer|none|New answer 38: an invariant-maintaining loop computing the rounded geometric mean with additions and comparisons.
+569|ans-39|answer|none|New answer 39: compute the logarithm by successive reductions and a rapidly converging series.
+570|ans-40|answer|none|New answer 40: the Bailey-Borwein-Plouffe digit extraction via the sums S_j modulo 1.
+571|ans-41|answer|multiple-precision-division|New answer 41: exact division computing the high half by ordinary division and the low half by a 2-adic method.
+572|ans-42|answer|none|New answer 42: Montgomery reduction by zeroing the low digit with multiples of w.
+573|ans-43|answer|none|New answer 43: the pixel-product rounding formula is justified via exercise 1.2.4-35.
+574|ans-7|answer|none|The first paragraph of answer 7 is replaced, with a reference to Pritchard (CACM 1984).
+575|ans-14|answer|none|New answer 14: Mersenne multiplication by weighted floating-point cyclic convolution.
+576|ans-7|answer|none|A variable in answer 7 is corrected.
+577|ans-10|answer|none|An absolute value is supplied twice in answer 10.
+578|p|bibliography|none|A forthcoming reference is completed (SICOMP 1980).
+579|ans-1|answer|none|Indices in answer 1's nested formula are corrected.
+580|ans-16|answer|none|New answer 16: memory allocation for recursive multiplication.
+581|ans-17|answer|none|New answer 17: compute uv mod m using a split around sqrt(m) and formula (2).
+582|p|bibliography|none|A forthcoming reference is completed (SIGPLAN Notices 1990) and a Knuth paper in Beauty is Our Business added.
+583|ans-17|answer|none|New answer 17: a reference to Clinger (SIGPLAN Notices 1990).
+584|ans-4|answer|greatest-common-divisor|A gcd expression in answer 4 is corrected.
+585|ans-13|answer|none|A floor expression in answer 13 is corrected.
+586|ans-8|answer|none|Odd is corrected to even in answer 8.
+587|ans-14|cross-ref|none|The second paragraph of answer 14 is replaced by a pointer to exercise 4.5.3-45.
+588|ans-18|answer|none|A sign is corrected in answer 18.
+589|ans-23|answer|none|Several corrections in answer 23.
+590|ans-28|answer|binary-gcd-algorithm|Answer 28 is replaced by J. O. Shallit's solution on the number of subtraction steps of Algorithm B.
+591|ans-29|bibliography|none|A reference's publisher and year are corrected (Carnegie Institution, 1919).
+592|ans-34|answer|binary-gcd-algorithm|A possibly faster binary gcd algorithm is cited (Sorenson 1994; Shallit and Sorenson 1994).
+593|p|algorithm|none|A jump in step Y6 of an answer's algorithm is corrected to Y3.
+594|ans-35|bibliography|none|Bojanczyk and Brent (1987) are cited for an extension of the algorithm of exercise 37.
+595|ans-37|answer|binary-gcd-algorithm|New answer 37: bounds on the Brent-Kung binary gcd variant's iterations.
+596|ans-10|answer|none|Two corrections to answer 10.
+597|ans-11|bibliography|none|A note in answer 11 is replaced by a reference to Serret (1850).
+598|ans-12|history|none|The theory of continued fractions for quadratic irrationals is credited largely to Euler (1765) and Lagrange (1768).
+599|ans-15|answer|none|A bound in answer 15 is corrected to a minimum of two floors.
+600|p|answer|none|A variable and an inequality are corrected.
+601|p|history|none|The continued fraction for e was first found empirically by Roger Cotes (1714).
+602|ans-30|history|none|Answer 30's history is replaced by Vahlen's (1895) study of Euclid-like algorithms with other remainders.
+603|ans-31|history|none|A reference in answer 31 is removed, leaving the attribution to Binet.
+604|ans-35|answer|none|Pitteway and Castle (1988) found strong empirical evidence for an exact formula for the sum of partial quotients.
+605|ans-36|answer|none|Three corrections in answer 36.
+606|p|history|none|History of the Stern-Brocot tree: Stern (1858) and Brocot, with the idea of successive mediants.
+607|p|answer|none|A condition is corrected to depend on n mod 4.
+608|p|answer|none|The Stern-Peirce tree is renamed the Stern-Brocot tree and father becomes parent.
+609|ans-45|answer|none|Answer 45 is replaced (vectors of the extended Euclidean algorithm as continuants), followed by answer 46.
+610|ans-47|answer|none|New answer 47: rational reconstruction by searching the Stern-Brocot tree with tags ax - mz.
+611|ans-4|answer|none|A bound in answer 4 is corrected.
+612|ans-4|answer|none|A constant in answer 4 is given to more digits, with a BIT (1980) reference.
+613|ans-8|answer|none|A list in answer 8 is corrected.
+614|ans-8|history|none|The original sieve of Eratosthenes is located in Nicomachus's Introduction to Arithmetic (Book 1, Chapter 13).
+615|ans-9|history|none|Alford, Granville and Pomerance (1994) proved there are infinitely many Carmichael numbers, at least N^(2/7) below N.
+616|ans-12|algorithm|none|Several corrections to the algorithm in answer 12 (steps F2-F4 run k downward), with a caveat about precision.
+617|p|answer|none|A product is corrected.
+618|p|answer|none|Golomb's constant is named the Dickman-Golomb constant, 0.62433.
+619|ans-19|bibliography|none|Williams's p+1 factoring method (Math. Comp. 1982) is cited after answer 19.
+620|ans-21|answer|none|New answer 21: Bach's theory relevant to the conjecture (Information and Computation 1991).
+621|p|bibliography|none|A forthcoming reference is completed (volume 12, 1980).
+622|p|bibliography|none|A thesis reference is replaced by Theoretical Comp. Sci. (1980).
+623|ans-24|answer|none|Answer 24 is corrected: the number fails rather than passes, with a corrected count.
+624|p|answer|none|The opening formula of the page is corrected, with an adjustment for prime powers.
+625|ans-25|bibliography|none|References for developments after von Mangoldt are added (Karatsuba 1995; Bach and Shallit).
+626|ans-27|answer|none|Answer 27's list of n with the stated property is extended to all n below 300000, with further corrections.
+627|p|answer|none|A factorial term is squared.
+628|p|bibliography|none|A forthcoming reference is completed (J. Algorithms 1982, Schnorr's refinements of Theorem D).
+629|ans-31|answer|none|A ratio in answer 31 is corrected.
+630|ans-34|answer|none|Several corrections in answer 34 on bounds and probabilities.
+631|ans-35|answer|none|Initial values in answer 35 are corrected.
+632|ans-35|answer|none|A condition in answer 35 is corrected.
+633|ans-35|bibliography|none|A reference (IEEE Trans. Information Theory 1980) is added to answer 35.
+634|p|answer|none|The number is corrected to the square root of the number.
+635|ans-38|answer|none|Two corrections in answer 38.
+636|ans-39|answer|none|New answer 39: index calculus for discrete logarithms by solving linear relations modulo p-1.
+637|ans-40|answer|none|New answer 40: the ten largest 50-digit primes with the most repeated digits, expressed through r = (10^49 - 1)/9.
+638|ans-41|answer|none|New answer 41: primality is easy to prove for successors, the successors of 2 are Fermat primes, and a sixth Fermat prime is unknown.
+639|ans-42|answer|none|New answer 42: Lenstra's algorithm for divisors in a residue class.
+640|ans-43|answer|jacobi-symbol|New answer 43: using the Jacobi symbol and random samples to predict square-root parity bits.
+641|ans-44|answer|none|New answer 44: lattice reduction solves several polynomial congruences with coprime moduli.
+642|ans-45|answer|none|New answer 45: existence and construction of solutions of x^2 - ay^2 = b modulo n.
+643|p|answer|none|A formula for S_t is corrected.
+644|ans-6|answer|none|The average number of iterations of polynomial gcd algorithms (Norton 1989; Ma and von zur Gathen) is cited.
+645|ans-12|bibliography|none|A forthcoming reference in answer 12 is completed (Computing Supplement 1982).
+646|ans-12|bibliography|none|A forthcoming JACM reference in answer 12 is completed (1980).
+647|ans-15|answer|none|Row and column operations in answer 15 are corrected.
+648|ans-15|history|none|Answer 15 names the Gram-Schmidt orthogonalization process with a Crelle (1883) reference.
+649|ans-16|answer|none|Answer 16 is replaced: a nonzero multivariate polynomial has a bounded number of roots in a product of finite sets, by induction.
+650|ans-27|answer|none|New answer 27: exact polynomial division as in answer 4.3.1-41, simpler because polynomial arithmetic is carry-free.
+651|ans-4|history|none|The numbers in answer 4 were first found by Gauss (Werke 2).
+652|ans-13|answer|none|Factorizations in answer 13 are corrected.
+653|ans-15|bibliography|none|Pocklington (1917) is cited at the end of answer 15.
+654|ans-20|answer|none|Answer 20 is revised for the norm and Mahler-measure notation.
+655|ans-21|answer|none|Answer 21 is replaced by a coefficient identity for the multivariate bounds.
+656|ans-22|answer|none|Answer 22 gains a paragraph for the case where p divides q, satisfying Hensel's Lemma.
+657|p|history|none|Hensel's Lemma was actually invented by Gauss about 1799 in his unfinished Analysis Residuorum.
+658|ans-28|answer|none|Answer 28's last line is replaced: the small cases for p = 2 and a result of Knopfmacher and Warlimont (1995).
+659|ans-30|answer|none|Answer 30 introduces the trace of x.
+660|ans-30|answer|none|A term in answer 30 is corrected.
+661|p|history|none|The technique of factoring by gcd with a trace polynomial is traced to Arwin (1918).
+662|ans-33|answer|none|An inequality in answer 33 is made strict.
+663|p|answer|none|A remark is reworded: most polynomials are squarefree (exercise 2(b)).
+664|ans-34|answer|none|The end of answer 34 is shortened.
+665|ans-37|typo|none|An article is supplied in answer 37.
+666|ans-38|answer|none|Answer 38 is replaced for the new Perron's-criterion exercise.
+667|p|bibliography|none|A year is corrected from 1973 to 1972.
+668|ans-40|answer|none|New answer 40: turn a candidate factor's coefficients into rational fractions modulo p^e and test.
+669|ans-41|answer|none|New answer 41: Boyd's factorization showing a constant must exceed 2 if it exists.
+670|ans-5|answer|none|An index range in answer 5 is corrected.
+671|ans-15|answer|none|New answer 15: Flammenkamp (1991) characterised the n with nu(n) + 3 = l(n) < l*(n).
+672|ans-26|answer|none|Answer 26's reference is completed (Spencer Brown 1966), and Brent's improvement of the operation count is noted.
+673|ans-30|answer|none|Lines 5-8 of answer 30 are replaced: a generalized right-to-left binary method using signed digits when x^(-1) is available.
+674|ans-33|answer|none|A cross-reference and a constant in answer 33 are corrected.
+675|ans-35|answer|none|Zantema's analysis (1991) of the additive-cost variant is added to answer 35.
+676|ans-39|bibliography|none|A J. Algorithms (1981) reference is added to answer 39.
+677|ans-41|bibliography|none|Answer 41's reference is completed (SICOMP 1981) and hyphenation of NP-hard and NP-complete corrected.
+678|ans-7|answer|none|A loop direction in answer 7 is reversed, with a warning about rounding errors.
+679|ans-11|answer|none|New answer 11: approximate methods for dense matrices (Sinclair 1993), but the exact problem is asked.
+680|p|history|none|The record for 5 by 5 matrix multiplication (Makarov, 1987, 100 noncommutative multiplications) and lower bounds replace earlier lines.
+681|p|history|none|The fast Fourier transform was discovered by Gauss in 1805 and independently many times later, notably by Cooley and Tukey (Heideman et al.).
+682|ans-17|answer|none|Pandu Rangan's lower bound on additions is added to answer 17.
+683|p|answer|none|An expression is corrected.
+684|ans-40|answer|none|Lines 11-13 of answer 40 are replaced by a corrected evaluation scheme.
+685|ans-41|answer|none|Answer 41's references and statement are updated (Alt and van Leeuwen 1981).
+686|p|bibliography|none|A reference to Ganz (SICOMP 1995) is added.
+687|ans-44|answer|none|Indices in answer 44 are corrected.
+688|ans-45|typo|none|A word in answer 45 is corrected to given.
+689|ans-53|bibliography|none|An IEEE Trans. ASSP (1979) reference is added to answer 53.
+690|ans-55|answer|none|A variable in answer 55 is corrected.
+691|ans-57|answer|none|An inequality in answer 57 is made non-strict.
+692|ans-58|answer|none|A variable in answer 58 is corrected from t to r.
+693|p|answer|none|An answer's algorithm is said to be streamlinable, for example because a final value in step N5 is always zero.
+694|ans-59|algorithm|none|Several corrections to steps C2, C4 and N2 of the algorithm in answer 59 (correlation becomes convolution).
+695|p|answer|none|A bound on all z and Z variables, n bits more than the final convolution needs, is added.
+696|p|answer|none|Floors are corrected to ceilings in three recurrences.
+697|p|answer|none|A bound is strengthened to hold for S_n and S_(n+1) for all n, and lines 13-17 are deleted.
+698|ans-61|answer|none|Three corrections in answer 61.
+699|ans-65|answer|none|New answer 65: evaluating a monic polynomial of odd degree by splitting off a factor x^(m+1) + alpha, using precomputed powers.
+700|ans-66|answer|none|New answer 66: Strassen's division-free determinant via truncated power series in the off-diagonal variables.
+701|ans-67|answer|none|New answer 67: the characteristic polynomial identity from a block-determinant formula with a formal power series inverse.
+702|ans-68|answer|none|New answer 68: converting a quolynomial chain to a polynomial chain by power series expansion.
+703|ans-69|answer|none|New answer 69: Nozaki's argument on noninteger constants using unimodular transformations of exponent vectors.
+704|ans-4|answer|none|Answer 4 is corrected for W_0 and gains the rule for W(z) = ln V(z) when V_0 = 1.
+705|ans-6|answer|none|A function symbol in answer 6 is corrected.
+706|ans-8|answer|none|Answer 8 is replaced by an algorithm (steps G1-G3) computing Lagrange-inversion coefficients online.
+707|p|answer|none|An iterate is written in the bracketed notation, with a pointer to exercise 20.
+708|ans-13|bibliography|none|Answer 13's closing reference is replaced by Brent, Gustavson and Yun (J. Algorithms 1980).
+709|ans-14|answer|none|A derivative's argument is corrected in answer 14.
+710|ans-15|answer|none|New answer 15: solving a differential equation shows U(z) = z/(1 + cz^k)^(1/k), with iterates of the same form.
+711|ans-16|answer|none|New answer 16: the algorithmic Lagrange inversion is justified by a derivative identity.
+712|ans-17|answer|none|New answers from 17: convolution properties of power matrices and poweroids.
+713|ans-26|answer|none|New answer 26: Zeilberger's recurrence for the q-product's coefficients (J. Difference Eqs. and Applics. 1995).
+714|ans-27|answer|none|New answer 27: a derivation on Dirichlet series satisfying the product rule yields formulas for powers and exponentials.
+715|table-1|table|none|An entry in a table of numerical constants is corrected (17623 to 27623).
+716|p|history|none|Lines 1-8 are replaced: several 40-digit values were computed by John W. Wrench, Jr. on a desk calculator for the first edition and later checked by computer.
+717|p|math|none|The closed forms of the harmonic numbers H_(1/5) to H_(4/5) are corrected.
+718|p|cross-ref|none|The Index to Notations is to receive the corrections made to pp.607-611 of Volume 1.
+719|p|notation|none|Index to Notations entries for the nth iterate f^[n] and the nth induced function are added (Section 4.7).
+720|p|notation|none|An Index to Notations entry is corrected: cardinality written |S|, and cardinal becomes cardinality.
+721|p|notation|none|Plan: half-open intervals in the Index to Notations are to use the two-dot notation.
+722|p|notation|none|A symbol on line -4 of the Index to Notations is corrected (the rendered list does not show the change legibly).
+723|p|notation|none|The Index to Notations' definition of lcm is corrected for the case jk = 0.
+724|p|notation|none|The Index to Notations entry for Pr is replaced, with a new entry for expected value E X (Sections 3.5, 4.2.4, 1.2.10).
+725|p|notation|none|An entry for approximate equality (Sections 3.5, 4.2.2) is added at the foot of the Index to Notations.
+726|p|index|none|Miscellaneous changes to the index and glossary, corrections and entries for the new material, are collected here.
+727|p|index|none|The last three lines of the index, a pointer to further definitions, are deleted.
+728|@p|table|none|In some early printings the endpapers' character table showed character 54 as a semicolon instead of a colon.

@@ -12,6 +12,7 @@ needs_louis = ""
 question = """
 Seven registered errata sources have no row set (coverage synthesis 8 December, C5): all2-prepre (50 pages), all2-pre (19), all3-prepre (43), all3-pre (15), whose Volume 1 counterparts were resolved at 225 and 183 rows, and the archival edition-change files err1-2e (80), err2-2e (142), err3-1e (109). All seven are freely available from Knuth's site and matched their registry digests on 8 December 2026. Resolve the four current-edition files as all1-prepre and all1-pre were (research/errata/all1-prepre-resolution/, all1-pre-resolution/), each its own mechanism. For the archival files, first decide from their own text whether they are errata to a printed edition (in scope) or a description of the next edition, and record the decision.
 Archival decision made 8 December (research/errata/archival-edition-changes): all three are errata to the earlier printed editions, in scope, with work ids v1e2, v2e2, v3e1; err2-2e is locatable by the free Volume 2 2nd-edition contents (registry v2e2-contents-scan); err1-2e and err3-1e only by named anchors. Remaining mechanisms: the four current-edition lists and one resolution per archival file.
+err2-2e resolved 8 December (research/errata/err2-2e-resolution: 725 of 725 rows in v2e2 units; answers by section and incorporation left open). Remaining: the four current-edition lists, err3-1e and err1-2e.
 """
 why = """
 Volumes 2 and 3 have only their post-2021 errata resolved, so fifteen years of changes to two whole volumes are invisible to the inventory.
