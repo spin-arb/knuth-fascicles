@@ -1,0 +1,14 @@
+claim	locator	printed	first_reading	second_reading	verdict	evidence
+1	pf1b p.46 Table 1 Z8 best / worst	756 / 6791	attained; exact extremes	attained (2 methods); exact extremes (fs_dp n=8)	agrees	eval-printed.tsv; profile-eval.tsv; dp-mid.txt
+1	pf1b p.46 Table 1 Z12 best / worst	21931 / 866283	attained	attained (2 methods)	agrees	eval-printed.tsv; profile-eval.tsv
+2	pf1b p.46 Table 2 8x8 best	9700	9944	9944 (2 methods); 9700 is the exact base optimum	agrees (with first reading; disagrees with print)	eval-printed.tsv; profile-eval.tsv; dp-base.txt
+2	pf1b p.46 Table 2 8x8 worst	28678	attained; exact	attained (2 methods); exact (fs_dp)	agrees	eval-printed.tsv; profile-eval.tsv; dp-base.txt
+2	pf1b p.46 Table 2 12x12 best	648957	attained	attained (2 methods)	agrees	eval-printed.tsv; profile-eval.tsv
+2	pf1b p.46 Table 2 12x12 worst	4224195	4209095	4209095 (2 methods)	agrees (with first reading; disagrees with print)	eval-printed.tsv; profile-eval.tsv
+2	pf1b p.46 Table 2 16x8 best / worst	157061 / 1236251	attained	attained (2 methods)	agrees	eval-printed.tsv; profile-eval.tsv
+3	pf1b p.38 h25 min / max orderings	2090 / 35441	attained	attained	agrees	eval-printed.tsv
+4	ordering notation (rank, root, msb first)	-	only reading attaining	only reading of six attaining	agrees	eval-printed.tsv
+5	8x8 best repair (second row reversed); no transposition	9700	9700; none of 120	9700 (2 methods); none of 120	agrees	profile-eval.tsv; repairs.txt
+5	12x12 worst repair (x11 x23 exchanged); unique of 276	4224195	4224195; unique	4224195 (2 methods); unique of 276	agrees	profile-eval.tsv; repairs.txt
+6	pf1b p.47 Bmin(Z_n) n=1..9	4 8 14 31 63 136 315 756 1717	exact	exact (fs_dp; Bmax and counts too)	agrees	dp-mid.txt; dp-check.txt
+6	pf1b p.47 Bmin(Z_n) n=10..12	4026 9654 21931	exact n<=11; n=12 attained only	not attempted (n=12 attained via Table 1)	not attempted	-

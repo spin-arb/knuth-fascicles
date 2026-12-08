@@ -1,0 +1,13 @@
+entry	computed	printed	match	seconds
+T1 Z8 best	756	756	yes	0.0
+T1 Z8 worst	6791	6791	yes	0.0
+T1 Z12 best	21931	21931	yes	5.8
+T1 Z12 worst	866283	866283	yes	6.1
+T2 8x8 best	9944	9700	no	0.1
+T2 8x8 worst	28678	28678	yes	0.1
+T2 12x12 best	648957	648957	yes	51.4
+T2 12x12 worst	4209095	4224195	no	51.8
+T2 16x8 best	157061	157061	yes	37.9
+T2 16x8 worst	1236251	1236251	yes	59.1
+repair 8x8 best, second row reversed	9700	9700	yes	0.1
+repair 12x12 worst, x11 x23 swapped	4224195	4224195	yes	46.1
