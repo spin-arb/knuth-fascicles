@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify", "fascicle-inventory"]
 question = "Do the 18 unchecked provisional content items of online-mean-and-variance and floating-point-rounding (first reading research/inventory/v2-stable-statistics) reproduce under independent computation and a fresh read of their cited sources?"
 checkpoint = "claude/project-thread-6ilagl"
 base = "1d367d0d1f0fcfca81d2dc9148fab5ce756d6fc2"
-released = false
+released = true
