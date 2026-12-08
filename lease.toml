@@ -11,4 +11,4 @@ question = "Do the 20 sampled printed locators of fascicle-inventory--printed-pf
 draws_on = ["research/inventory/printed-pf0-pf1-concept-locators/data/second-reader-sample.tsv@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
 checkpoint = "claude/project-thread-akweej"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
-released = false
+released = true
