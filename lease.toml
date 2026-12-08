@@ -10,4 +10,4 @@ programmes = ["errata-resolution"]
 question = "Do the printed contents pages of Volumes 1 (3rd ed.), 2 (3rd ed.) and 3 (2nd ed.), freely available as library catalogue scans (GBV/TU Ilmenau), give section start pages that settle the unit of the 267 provisional or unknown err1/err2/err3 rows? Output: a pinned page-to-section table per volume and upgraded unit/standing on every row the table decides, with a frozen rule; answers rows stay as they are unless the head itself names the section."
 checkpoint = "claude/project-thread-4vw2xb"
 base = "9a4fe01025ad33a260b1ef655e2eb17e71b08b09"
-released = false
+released = true
