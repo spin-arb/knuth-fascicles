@@ -11,4 +11,4 @@ question = "Second reading of the 165 provisional Wikidata/enwiki/OEIS facets pl
 draws_on = ["research/crosswalk/wikidata-oeis-7-1-boolean@d2f746dcf23423cd70998537467d6ff57df191f0"]
 checkpoint = "claude/project-thread-xxqnwd"
 base = "d2f746dcf23423cd70998537467d6ff57df191f0"
-released = false
+released = true
