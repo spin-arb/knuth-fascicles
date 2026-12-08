@@ -11,4 +11,4 @@ question = "Which of the 719 undecided Volume 2 2nd-edition errata (err2-2e) and
 draws_on = ["research/errata/err2-2e-answer-pairing@3aa6db6ada7b328050efb1e2f779c8b125db8ba7", "research/errata/err1-2e-resolution@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
 checkpoint = "claude/project-thread-ap6q7t"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
-released = false
+released = true
