@@ -10,4 +10,4 @@ programmes = ["ontology-design"]
 question = "The 75 attributed-to/named-after relations target 66 undocumented person: ids (mixed slug conventions, no registry, any prefix passes the validator; 3 counts relations target oeis: ids). Should person: (and oeis:) targets be a documented, validated namespace with a person registry resolving each id to a name and Wikidata item, and what id rule keeps existing ids valid?"
 checkpoint = "claude/project-thread-xoh03b"
 base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
-released = false
+released = true
