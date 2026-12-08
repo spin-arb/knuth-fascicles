@@ -36529,7 +36529,7 @@
      "kf:text": "Hidden weighted bit, n = 25: Bmin = 2090 with ordering (3,5,...,17,25,24,...,18,16,...,2,1) and Bmax = 35,441.",
      "kf:at": "pf1b:p38",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.38"
+     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.38; second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): orderings re-read on a 200 dpi render; 2090 and 35441 attained by them under apply-built BDDs (data/eval-printed.tsv); their optimality not re-checked"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/master-profile-chart/#data-2",
@@ -36556,7 +36556,7 @@
      "kf:text": "Ordering notation: in (pi_1..pi_n) data and in the operand subscripts of Tables 1-2, pi_j is the rank of variable x_j (x_j tested at level pi_j, rank 1 at the root). Under this reading every exact printed pair checked here is attained (h25: 2090 and 35441); read as a root-first list of variables, the h25 orderings give 6957 and 13865 instead.",
      "kf:at": "pf1b:p38",
      "kf:standing": "provisional",
-     "kf:evidence": "established by execution: research/inventory/bdd-middle-bit-bmin/tools/eval_printed.py, data/eval-printed.txt; the draft does not state the convention at this point"
+     "kf:evidence": "established by execution: research/inventory/bdd-middle-bit-bmin/tools/eval_printed.py, data/eval-printed.txt; the draft does not state the convention at this point; second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): reproduced: of six readings of Tables 1-2 and four of h25 evaluated with apply-built BDDs, only this one attains any printed size, and it attains all but the two rows of the limitation item (data/eval-printed.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/master-profile-chart/#data-4",
@@ -36565,7 +36565,7 @@
      "kf:text": "Table 2 prints best and worst orderings for the whole product BDD base {z1..z(m+n)}: 8x8 Bmin 9700, Bmax 28678; 12x12 Bmin 648957, Bmax 4224195; 16x8 Bmin 157061, Bmax 1236251; p.47 remarks that these Bmax/Bmin ratios are surprisingly small, so all orderings might be roughly equivalent.",
      "kf:at": "pf1b:p46",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.46 (Table 2, read on a 400 dpi render) and p.47"
+     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.46 (Table 2, read on a 400 dpi render) and p.47; second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): sizes and orderings re-read on a 220 dpi render"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/master-profile-chart/#limitation-1",
@@ -36574,7 +36574,7 @@
      "kf:text": "Executed here, two of Table 2's six printed orderings do not attain their printed sizes: the 8x8 best ordering gives 9944 (not 9700) and the 12x12 worst ordering gives 4209095 (not 4224195); the other four are exact. 9700 is reached by printing the 8x8 second operand's ranks in reverse (x1 x2 ... x8, as in the 12x12 and 16x8 rows), and 4224195 by exchanging the adjacent entries x11 x23 (ranks of y5 and y4), the only one of 276 transpositions that does. The repairs are inferences; err4f1 and err4a have no entry for this table; whether the printed fascicle repeats the rows is unknown.",
      "kf:at": "pf1b:p46",
      "kf:standing": "provisional",
-     "kf:evidence": "two independent evaluators (research/inventory/bdd-middle-bit-bmin/tools/verify_tables.py and bmin.c EVAL mode): data/eval-printed.txt, data/transpositions-8x8-best.txt, data/transpositions-12x12-worst.txt; sources/knuth/errata/err4f1.textxt and err4a.textxt searched"
+     "kf:evidence": "two independent evaluators (research/inventory/bdd-middle-bit-bmin/tools/verify_tables.py and bmin.c EVAL mode): data/eval-printed.txt, data/transpositions-8x8-best.txt, data/transpositions-12x12-worst.txt; sources/knuth/errata/err4f1.textxt and err4a.textxt searched; second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): reproduced under two methods sharing no code with the first reading (apply-built BDDs, tools/robdd.c; truth-table count, tools/profile_eval.py): 9944 and 4209095, the other four exact; both repairs attain 9700 and 4224195 under both; the transposition search (tools/repairs.py, data/repairs.txt) gives none of 120 exchanges of two 8x8-best entries reaches 9700 (closest 9757) and exactly one of 276 for the 12x12 worst (x11 x23) reaches 4224195, as the first reading found"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/master-profile-chart/#data-5",
@@ -36583,7 +36583,7 @@
      "kf:text": "Computed here, not printed: exact Bmin and Bmax of the n x n product base over all (2n)! orderings, n = 1..9: Bmin 4, 15, 46, 143, 414, 1189, 3416, 9700, 27674; Bmax 4, 17, 59, 212, 718, 2432, 8260, 28678, 98398 (8x8 agreeing with Table 2). Bmax/Bmin = 1.00, 1.13, 1.28, 1.48, 1.73, 2.05, 2.42, 2.96, 3.56, rising by about 1.2 per step (Table 2's 12x12 pair gives 6.51), so the ratio is small for tabulated sizes but grows geometrically on this range; Bmin/2^(3n/2) = 2.32, 2.36, 2.37, 2.39 for n = 6..9 (2.48 from the printed n = 12 value). For n = 4..8 the 4 optimal orderings are: one operand complete, most significant bit first, then the other in a fixed order with its last two variables free, and the operand-exchanged pair.",
      "kf:at": "pf1b:p47",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/bdd-middle-bit-bmin/tools/bmin.c (exact subset dynamic programme; exhaustive cross-check for 3x3 and 4x4 in data/brute-check.txt); data/bmin-results.tsv"
+     "kf:evidence": "research/inventory/bdd-middle-bit-bmin/tools/bmin.c (exact subset dynamic programme; exhaustive cross-check for 3x3 and 4x4 in data/brute-check.txt); data/bmin-results.tsv; second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): n = 1..8 reproduced exactly (Bmin, Bmax and number of optimal orderings) by an independent subset programme (tools/fs_dp.py --base, data/dp-base.txt); n = 9 not re-run"
     }
    ],
    "kf:relation": [
@@ -56981,7 +56981,7 @@
      "kf:text": "Bmin(Z_n) for n = 1..12: 4, 8, 14, 31, 63, 136, 315, 756, 1717, 4026, 9654, 21931, close to 2^(6n/5) (2, 5, 12, 28, 64, 147, 338, 776, 1783, 4096, 9410, 21619); exercise 179 [M47] asks whether Bmin(Z_n) = Theta(2^(6n/5)). Tables 1-2 give best and worst orderings for Z8, Z12 and all bits.",
      "kf:at": "pf1b:p47",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.47; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'Bmin(Z_4)'); n = 1..11 recomputed exactly over all orderings by research/inventory/bdd-middle-bit-bmin/tools/bmin.c (data/bmin-results.tsv), all agreeing"
+     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.47; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'Bmin(Z_4)'); n = 1..11 recomputed exactly over all orderings by research/inventory/bdd-middle-bit-bmin/tools/bmin.c (data/bmin-results.tsv), all agreeing; second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): n = 1..9 recomputed exactly over all orderings by an independent subset programme (tools/fs_dp.py, itself checked against apply-built BDDs of every ordering for n <= 4), agreeing; n = 12's 21931 attained by Table 1's ordering under apply-built BDDs; the 2^(6n/5) row equals round(2^(6n/5)) for n = 1..12"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4x/#data-2",
@@ -56990,7 +56990,7 @@
      "kf:text": "Table 1 prints a best and a worst ordering for Z_8 (Bmin 756, Bmax 6791) and for Z_12 (Bmin 21931, Bmax 866283), each operand written most significant bit first with the subscript of each bit giving its rank in the ordering (rank 1 tested first).",
      "kf:at": "pf1b:p46",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.46 (Table 1, read on a 400 dpi render); the reading convention is the one under which all four printed sizes are attained (research/inventory/bdd-middle-bit-bmin/data/eval-printed.txt)"
+     "kf:evidence": "sources/registry.tsv:fasc1b.ps.gz p.46 (Table 1, read on a 400 dpi render); the reading convention is the one under which all four printed sizes are attained (research/inventory/bdd-middle-bit-bmin/data/eval-printed.txt); second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): orderings re-read on a 220 dpi render; all four sizes attained by apply-built BDDs (tools/robdd.c) and by a truth-table count (tools/profile_eval.py), and only under this convention among the six readings tried (data/eval-printed.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4x/#data-3",
@@ -56999,7 +56999,7 @@
      "kf:text": "Computed here, not printed: each of Table 1's four orderings attains exactly its printed size, and 756 and 6791 are the exact minimum and maximum over all 16! orderings of Z_8. Bmax(Z_n) for n = 1..11: 4, 9, 24, 71, 207, 649, 2019, 6791, 22185, 71999, 245055; number of optimal orderings: 2, 8, 20, 112, 240, 96, 96, 2880, 2880, 20160, 20160 (the bottom variable of an optimal ordering is x1, xn, y1 or yn, each in a quarter of them, n = 6..9).",
      "kf:at": "pf1b:p47",
      "kf:standing": "provisional",
-     "kf:evidence": "research/inventory/bdd-middle-bit-bmin/tools/bmin.c (exact subset dynamic programme, cross-checked against exhaustive enumeration for n <= 4 in data/brute-check.txt) and tools/verify_tables.py; data/bmin-results.tsv"
+     "kf:evidence": "research/inventory/bdd-middle-bit-bmin/tools/bmin.c (exact subset dynamic programme, cross-checked against exhaustive enumeration for n <= 4 in data/brute-check.txt) and tools/verify_tables.py; data/bmin-results.tsv; second reading 2026-12-08 (reproduce-and-verify--pf1b-bdd-optima-second-reader, research/verify/pf1b-bdd-optima-second-reader): Bmin, Bmax and the number of optimal orderings reproduced exactly for n = 1..9 by an independent programme (data/dp-mid.txt), so 756 and 6791 are the extremes of Z_8 under two exact programmes; Table 1's attainment reproduced; n = 10, 11 and the bottom-variable remark not re-run"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-4x/#data-4",
