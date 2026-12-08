@@ -11,4 +11,4 @@ question = "The same Wikidata/OEIS pass as wikidata-oeis-pf3b-pf0a-v1f1 for the 
 draws_on = ["research/crosswalk/wikidata-oeis-7-2-2-backtracking@27f536c9814102a6274e9020b956974073e4e192"]
 checkpoint = "claude/project-thread-guy5t9"
 base = "27f536c9814102a6274e9020b956974073e4e192"
-released = false
+released = true
