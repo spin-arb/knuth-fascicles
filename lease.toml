@@ -1,0 +1,13 @@
+id = "open-questions--pf9b-ex40-pdi-counts"
+holder = "claude-code"
+instance = "d04def0659d5fbc2"
+session = "785b15784aeb"
+claimed_at = "2026-12-08T00:29:49+00:00"
+expires = "2026-12-08T08:29:49+00:00"
+owned_paths = ["research/open-questions/pf9b-ex40-pdi-counts/"]
+mechanisms = ["oq:pf9b:ex-40"]
+programmes = ["open-questions"]
+question = "pf9b exercise 40 [HM46] asks whether infinitely many orders m have exactly two, or more than two, radix-10 perfect digital invariants (x = pi_m x); answer 40 cites empirical results for m <= 180. What is the free literature status of those counts, can an independent implementation of the multicombination search reproduce them for a stated range of m, and how far can the computational evidence be carried within a finite budget?"
+checkpoint = "claude/project-thread-uuvpnm"
+base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
+released = false
