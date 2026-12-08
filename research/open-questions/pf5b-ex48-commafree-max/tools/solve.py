@@ -19,6 +19,7 @@ def main():
     ap.add_argument("--out")
     ap.add_argument("--timeout", type=float, default=0)
     ap.add_argument("--solver", default="cadical195")
+    ap.add_argument("--require", action="append", default=[], help="a word whose cycle class must be represented")
     a = ap.parse_args()
     t0 = time.time()
     clauses, var, cvar, words, top = cf.build(a.m, a.n, a.encoding)
@@ -26,6 +27,9 @@ def main():
     # at most (nclass-K) classes missing
     card = CardEnc.atmost(lits=[-c for c in cvar], bound=nclass - a.K, top_id=top, encoding=EncType.seqcounter)
     cls = clauses + card.clauses
+    reps = sorted({cf.cycle_class(w) for w in words})
+    for r in a.require:
+        cls.append([cvar[reps.index(cf.cycle_class(cf.parse(r)))]])
     print(f"m={a.m} n={a.n} K={a.K} words={len(words)} classes={nclass} vars={max(card.nv, top)} clauses={len(cls)} enc={a.encoding}", flush=True)
     s = Solver(name=a.solver, bootstrap_with=cls)
     timer = None
