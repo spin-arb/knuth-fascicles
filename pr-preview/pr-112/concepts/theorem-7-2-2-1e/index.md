@@ -1,0 +1,87 @@
+# Theorem 7.2.2.1E (search-tree size of Algorithm X)
+
+> Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover problem explores O(4^{n/5}) search-tree nodes, and Omega(7^{n/8}) can occur.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/concepts/theorem-7-2-2-1e/
+
+Concept `theorem-7-2-2-1e`, type theorem.
+
+# Theorem 7.2.2.1E (search-tree size of Algorithm X)
+
+Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover problem explores O(4^{n/5}) search-tree nodes, and Omega(7^{n/8}) can occur.
+
+- **Record**: `theorem-7-2-2-1e` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/theorem-7-2-2-1e.toml))
+- **Type**: theorem
+- **Aliases**: Theorem E (Eppstein), doomsday function bound
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **assumption** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/), p. 34 (draft pagination); observed): Strict: no two options equal and no two items equal (any problem reduces to a strict one, exercise 179). Step X3 uses the MRV heuristic. Nodes are counted, not updates.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.34
+
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/exercises/), p. 172 (draft pagination); observed): Lower bound (exercise 182, D. Eppstein 2008): a strict problem with 8 options whose tree has 16 nodes and 7 solutions; n disjoint copies give 7^n solutions in a tree of (5 \* 7^n - 3)/2 nodes, with branching factor never above 3.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.172
+
+### Results
+
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/), p. 36 (draft pagination); observed): The search tree of a strict exact cover problem with n options has O(4^{n/5}) = O(1.31951^n) nodes; it may have Omega(7^{n/8}) = Omega(1.27537^n).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.36
+- **theorem** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/), p. 35 (draft pagination); observed): Structure of a t-way branch on item i with options o_1..o_t: every item lies in at least t options; with s_p the number of options meeting o_p, sorted s_1 \<= ... \<= s_t, there is a unique t' in \[0..t\] with s_p = t + p - 1 for p \<= t'; for t' \> 0 the options take the nested forms o_1 = 'i_1', o_2 = 'i_1 i_2', ... (exercise 180).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.35
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/), p. 35 (draft pagination); observed): Doomsday function: D(0) = D(1) = 1, D(n) = -infinity for n \< 0, and D(n) = max{d(n,t,t') : 1 \<= t \< n, 0 \<= t' \<= t} for n \>= 2, with d(n,t,0) = 1 + t D(n-t-1) and d(n,t,t') = t' + t' D(n-t-t'+1) + (t-t') D(n-t-t'-1) for t' \>= 1 (a term with zero multiplicity contributes 0). Every strict n-option problem's tree has at most D(n) nodes (p.36).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.35
+- **formula** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/exercises/), p. 172 (draft pagination); observed): Answer 181: D(5n + r) = 4^n c_r - 1/3 for n \>= 3, 0 \<= r \< 5, with (c_0, ..., c_4) = (188, 248, 320, 425, 566)/96.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.172
+
+### Cost and measurements
+
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/), p. 36 (draft pagination); observed): D(0..21) = 1, 1, 2, 4, 5, 6, 10, 13, 17, 22, 31, 41, 53, 69, 94, 125, 165, 213, 283, 377, 501, 661; for n \>= 19 the maximum is attained only at t = 4, t' = 0, so D(n) = 1 + 4 D(n-5). Reproduced by research/inventory/concepts-dancing-links/check_formulas.py (which also confirms uniqueness of t = 4 for 19 \<= n \<= 39).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.36
+
+### Limitations
+
+- **limitation** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1, exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/exercises/), p. 83 (draft pagination); observed): The exact growth rate, lim sup of (max tree size over strict n-option problems)^{1/n}, is posed as research problem 183 (rated 46).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.83
+
+### History
+
+- **history** ([pf5c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/), p. 36 (draft pagination); observed): Presented to Knuth by David Eppstein as a birthday greeting (blog post 11011110.github.io/blog/2008/01/10/analyzing-algorithm-x.html).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz) p.36
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/works/pf5c/7.2.2.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → analyses | [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/concepts/algorithm-7-2-2-1x/) | (observed) | pf5c:7.2.2.1 pp.34-36 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz)) |
+| → requires | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/concepts/mrv-heuristic/) | (observed) | pf5c:7.2.2.1 p.34 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz)): D(n) bounds the tree when step X3 uses MRV |
+| → attributed-to | `person:david-eppstein` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.36 and exercise 182 (p.83) ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/sources/#src-fasc5c-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [concepts-dancing-links](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/research/inventory/concepts-dancing-links/) | `research/inventory/concepts-dancing-links/` | 4 observation, 1 operation, 1 obstruction, 1 conjecture, 1 unknown | – |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-112/classifications/msc2020/) | [`68W40`](https://zbmath.org/classification/?q=cc%3A68W40) Analysis of algorithms | broader external class | (provisional) | code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
