@@ -1,0 +1,52 @@
+# Index (major index) of a permutation
+
+> The sum of the positions j at which a permutation has a descent x_j > x_(j+1); Knuth calls it the index (Section 5.1.1). It is the exponent in the generating function of P-partitions.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/concepts/major-index/
+
+Concept `major-index`, type mathematical-object.
+
+# Index (major index) of a permutation
+
+The sum of the positions j at which a permutation has a descent x_j > x_(j+1); Knuth calls it the index (Section 5.1.1). It is the exponent in the generating function of P-partitions.
+
+- **Record**: `major-index` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/major-index.toml))
+- **Type**: mathematical-object
+- **Aliases**: major index, ind
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/works/pf3b/7.2.1.4/exercises/), p. 63 (draft pagination); observed): Answer 66: t is the index of x1...xm (Section 5.1.1), the sum of the positions of its descents; for 314592687, t = 1 + 5 + 8 = 14.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/sources/#src-fasc3b-ps-gz) p.63
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| ← required by | [P-partition](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/concepts/p-partition/) | (observed) | pf3b:7.2.1.4 p.63 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/sources/#src-fasc3b-ps-gz)): the exponent |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 66](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/works/pf3b/7.2.1.4/exercises/#ex-66-about) | uses | derive, design | (observed) |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) Permutations, words, matrices | broader external class | (observed) | code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: a permutation statistic; second reading 2026-12-08, [`research/crosswalk/mcr-msc-second-reader:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mcr-msc-second-reader:) code and label 'Permutations, words, matrices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-198/sources/#src-fasc3b-ps-gz) p.63 (sha256 27406c17…, fetched afresh, digest checked): answer 66 uses the index (Section 5.1.1) of a permutation, the sum of descent positions; match judged agree (match strength remains a classification judgement) |
