@@ -50,7 +50,7 @@ Counts of records actually present, per work, beside each work's declared covera
 - **Concept records**: 543
 - **Typed relations**: 1068 (992 observed, 76 provisional)
 - **Relation targets without a record**: 86
-- **External mappings**: 1936 (1559 observed, 376 provisional, 1 unknown)
+- **External mappings**: 1937 (1759 observed, 177 provisional, 1 unknown)
 - **Concepts with no external mapping**: 0
 - **Section records with concept links**: 36 of 271
 

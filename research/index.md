@@ -1,22 +1,24 @@
 # Research
 
-> The inventory's 138 investigations: their recorded findings (625), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 140 investigations: their recorded findings (632), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 138
-- **Recorded findings**: 625
-- **Tool files**: 374
-- **Cited by concept records**: 51
+- **Investigations**: 140
+- **Recorded findings**: 632
+- **Tool files**: 379
+- **Cited by concept records**: 52
 
 ## classification-crosswalk
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [contested-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/contested-placements/) | 3 observation, 1 conjecture | 1 | – |
 | [Correction: cycle-cover's Wikidata and Wikipedia match strength](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/cycle-cover-match-correction/) | – | – | – |
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | – | 1 | 25 |
+| [mpr-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-facets-second-reader/) | 3 observation | 4 | 36 |
 | [mpr-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-first-placements/) | – | 1 | 36 |
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
 | [Regenerated MSC2020 codes extract (after the MPR first placements)](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-mpr/) | – | – | – |
