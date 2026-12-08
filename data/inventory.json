@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "964b763f04f345c52498711090f955d3750903a8",
+ "generated_from": "0a69a20b0947f32a80d179498e4e7369d3920aa0",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -320709,6 +320709,50 @@
     "research/verify/wikidata-7-2-1-second-reader/tools/fetch.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/wikidata-7-2-1-second-reader/"
+  },
+  {
+   "path": "research/verify/zarankiewicz-table-5/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--zarankiewicz-table-5",
+   "log": "research/verify/zarankiewicz-table-5/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "All 390 entries of Section 7.2.2.2 Table 5 as printed in pf6a (p.107, draft of 23 Sep 2015; Z(m,n) = 1 + the maximum number of 1s in a quad-free m x n matrix, m = 2..16, n = 2..27) were recomputed exactly: 389 agree and the one exception is Z(13,22), printed 80, whose true value is 70, the value err4b.textxt:83 (26.03.17) gives for Volume 4B p.291.",
+     "evidence": "research/verify/zarankiewicz-table-5/data/results.tsv; research/verify/zarankiewicz-table-5/data/witnesses.tsv; fasc6a.ps.gz p.107 (sha256 a2004921...)",
+     "assumptions": "symmetry breaking by lexicographic order inside row and column blocks (argument in tools/zcols.py and tools/ztypes.py); CaDiCaL 1.5.3 UNSAT verdicts trusted without proof certificates, except where the counting bound or tools/e83_lemma.py settles the entry"
+    },
+    {
+     "kind": "observation",
+     "statement": "Z(13,22) = 70 has a short hand proof: 70 ones force column sizes 4^4 3^18 with every pair of the 13 rows in exactly one column, so each row lies in an even number of 4-columns, and four 4-subsets of a 13-set pairwise meeting in at most one point cannot cover every point an even number of times. 80, the draft's and Volume 4B's original value, already exceeds the simple counting bound (at most 70 ones).",
+     "evidence": "research/verify/zarankiewicz-table-5/tools/e83_lemma.py; research/verify/zarankiewicz-table-5/data/e83-lemma.txt",
+     "assumptions": "none beyond the definition"
+    },
+    {
+     "kind": "capability",
+     "statement": "Exact Zarankiewicz numbers z(m,n;2,2) up to 16 x 27 in seconds per entry: split by column-size multisets admitted by the pair count, then by row types (how many columns of each size contain the row), each case a small CaDiCaL instance with block-wise lexicographic symmetry breaking; constructions by simulated annealing when SAT stalls.",
+     "evidence": "research/verify/zarankiewicz-table-5/tools/ztypes.py; research/verify/zarankiewicz-table-5/tools/anneal.c",
+     "assumptions": "enumeration of row types becomes slow (minutes) once the pair-count slack exceeds about 2; used here only for slack 0-1"
+    },
+    {
+     "kind": "observation",
+     "statement": "No concept record covers Zarankiewicz numbers or quad-free matrices (v4b 7.2.2.2 Table 5; pf6a pp.106-107, exercises 448-449, 495-497), though OEIS A376167 (Knuth's convention, citing Table 5), A400558 and A001197 index them: a candidate for fascicle-inventory and classification-crosswalk.",
+     "evidence": "research/verify/zarankiewicz-table-5/data/oeis-pin.tsv; grep of inventory/ on 2026-12-08",
+     "assumptions": "the exercise numbers are the draft's (pf6a), as the text cites them"
+    }
+   ],
+   "tools": [
+    "research/verify/zarankiewicz-table-5/tools/README.md",
+    "research/verify/zarankiewicz-table-5/tools/anneal.c",
+    "research/verify/zarankiewicz-table-5/tools/compare.py",
+    "research/verify/zarankiewicz-table-5/tools/driver.py",
+    "research/verify/zarankiewicz-table-5/tools/e83_lemma.py",
+    "research/verify/zarankiewicz-table-5/tools/final.py",
+    "research/verify/zarankiewicz-table-5/tools/zcols.py",
+    "research/verify/zarankiewicz-table-5/tools/zsat.py",
+    "research/verify/zarankiewicz-table-5/tools/ztypes.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/zarankiewicz-table-5/"
   }
  ]
 }

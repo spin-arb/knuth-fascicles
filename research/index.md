@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 187 investigations: their recorded findings (815), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 188 investigations: their recorded findings (819), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 187
-- **Recorded findings**: 815
-- **Tool files**: 527
+- **Investigations**: 188
+- **Recorded findings**: 819
+- **Tool files**: 536
 - **Cited by concept records**: 67
 
 ## classification-crosswalk
@@ -223,6 +223,7 @@ The canonical records cite the investigations that established them. Each invest
 | [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |
 | [wikidata-7-2-1-second-reader: second reading of the #89 Wikidata facets](https://spin-arb.github.io/knuth-fascicles/research/verify/wikidata-7-2-1-second-reader/) | 3 observation | 1 | – |
+| [zarankiewicz-table-5](https://spin-arb.github.io/knuth-fascicles/research/verify/zarankiewicz-table-5/) | 3 observation, 1 capability | 9 | – |
 
 ## research/synthesis/
 
