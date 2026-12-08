@@ -11,4 +11,4 @@ question = "Do the 195 provisional facets (MSC2020 72, ACM CCS 39, Wikidata 44, 
 draws_on = ["research/crosswalk/mpr-first-placements@7de54b406af94ca0e36d0c6ebf91520661b79750"]
 checkpoint = "claude/project-thread-s60tmr"
 base = "7de54b406af94ca0e36d0c6ebf91520661b79750"
-released = false
+released = true
