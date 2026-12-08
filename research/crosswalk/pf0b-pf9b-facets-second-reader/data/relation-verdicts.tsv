@@ -1,0 +1,4 @@
+concept	rel	to	verdict	page	note
+algorithm-7-2-2-8p	implements	backtracking	agree	pf9b p.12	the method is introduced as 'a nice backtrack algorithm' (choose x_m, then x_(m-1), ..., ruling out bad cases early) and stated as Algorithm P on p.13
+fullswap	specialises	involution	agree	pf9b p.1	a permutation is a fullswap iff it is a derangement as well as an involution
+union-find	applied-to	enigma-machine	agree	pf9b p.7	an equivalence (union-find) algorithm such as Algorithm 2.3.3E deduces all consequences of the plugboard equivalences in the Enigma toy problem

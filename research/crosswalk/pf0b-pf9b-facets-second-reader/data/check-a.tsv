@@ -1,0 +1,42 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-1-1e	msc2020	06E30	relatedMatch	yes	Boolean functions
+algorithm-7-1-1e	msc2020	68W40	relatedMatch	yes	Analysis of algorithms
+corollary-7-1-1f	msc2020	68Q06	relatedMatch	yes	Networks and circuits as models of computation; circuit complexity
+corollary-7-1-1q	msc2020	06E30	broadMatch	yes	Boolean functions
+lemma-7-1-1m	msc2020	08A62	relatedMatch	yes	Finitary algebras
+multilinear-representation	msc2020	06E30	broadMatch	yes	Boolean functions
+multilinear-representation	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+prime-implicant	msc2020	06E30	broadMatch	yes	Boolean functions
+prime-implicant	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+prime-implicant	wikidata	Q1291626	closeMatch	yes	implicant (enwiki 'Implicant'; research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)
+prime-implicant	wikipedia	en:Implicant	closeMatch	yes	enwiki sitelink of Q1291626 (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)
+subcube	msc2020	06E30	relatedMatch	yes	Boolean functions
+subcube	msc2020	68R05	relatedMatch	yes	Combinatorics in computer science
+theorem-7-1-1g	msc2020	05C12	relatedMatch	yes	Distance in graphs
+theorem-7-1-1g	msc2020	08A62	relatedMatch	yes	Finitary algebras
+theorem-7-1-1q	msc2020	06E30	broadMatch	yes	Boolean functions
+algorithm-7-2-2-8p	msc2020	11A63	broadMatch	yes	Radix representation; digital problems
+algorithm-7-2-2-8p	msc2020	68R05	relatedMatch	yes	Combinatorics in computer science
+algorithm-7-2-2-8p	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	yes	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking
+algorithm-7-2-2-8p	wikidata	Q85792806	relatedMatch	yes	perfect digital invariant (enwiki 'Perfect digital invariant'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-8p	wikipedia	en:Perfect digital invariant	relatedMatch	yes	enwiki sitelink of Q85792806 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+algorithm-7-2-2-8p	oeis	A023052	relatedMatch	no	scheme not checked
+delta-tree	msc2020	94A60	broadMatch	yes	Cryptography
+delta-tree	msc2020	68P05	relatedMatch	yes	Data structures
+delta-tree	acm-ccs-2012	10002978.10002979	broadMatch	yes	Security and privacy → Cryptography
+delta-tree	wikidata	Q150758	relatedMatch	yes	Enigma (enwiki 'Enigma machine'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+delta-tree	wikipedia	en:Enigma machine	relatedMatch	yes	enwiki sitelink of Q150758 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+fullswap	msc2020	05A05	broadMatch	yes	Permutations, words, matrices
+fullswap	msc2020	20B30	relatedMatch	yes	Symmetric groups
+fullswap	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	yes	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+fullswap	wikidata	Q846862	broadMatch	yes	involution (enwiki 'Involution (mathematics)'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+fullswap	wikipedia	en:Involution (mathematics)	broadMatch	yes	enwiki sitelink of Q846862 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+fullswap	oeis	A001147	relatedMatch	no	scheme not checked
+rookwise-connectivity	msc2020	05C40	broadMatch	yes	Connectivity
+rookwise-connectivity	msc2020	05B50	relatedMatch	yes	Polyominoes
+rookwise-connectivity	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	yes	Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems
+rookwise-connectivity	wikidata	Q7199712	broadMatch	yes	Pixel connectivity (enwiki 'Pixel connectivity'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+rookwise-connectivity	wikipedia	en:Pixel connectivity	broadMatch	yes	enwiki sitelink of Q7199712 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+union-find	wikidata	Q1259393	closeMatch	no	
+union-find	wikipedia	en:Disjoint-set_data_structure	closeMatch	no	
+union-find	msc2020	68P05	broadMatch	yes	Data structures
