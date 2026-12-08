@@ -1,11 +1,10 @@
 id = "missing-concept-records"
 holder = "claude-code"
 instance = "77e08a27e393861e"
-session = "eeff45672665"
-claimed_at = "2026-12-08T06:46:15+00:00"
-expires = "2026-12-08T14:46:15+00:00"
+session = "5388a626b4bf"
+claimed_at = "2026-12-08T07:05:11+00:00"
+expires = "2026-12-08T13:05:11+00:00"
 owned_paths = []
-mechanisms = []
-base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
-released = true
-purpose = "consolidation"
+mechanisms = ["concepts:dangling-relation-targets", "concepts:pf3b-semantic-terms"]
+base = "e6409b18db196511c6b4c559073440c15dd1007f"
+released = false
