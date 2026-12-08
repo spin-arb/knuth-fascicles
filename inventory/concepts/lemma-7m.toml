@@ -1,0 +1,19 @@
+id = "lemma-7m"
+label = "Lemma 7M (majorized degree sequences stay graphical)"
+aliases = ["Lemma M (Section 7)"]
+type = "theorem"
+summary = """If a degree sequence is graphical, so is every partition of the same sum that it majorizes; proved by reducing to a single unit transfer between two entries and swapping one edge."""
+defined_in = ["pf0a:7:lemma-M"]
+occurs_in = ["pf0a:7:cor-H"]
+content = [
+  { kind = "theorem", text = "If d1...dn is graphical and majorizes d'1...d'n, then d'1...d'n is graphical.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
+  { kind = "proof", text = "It suffices to move one unit from entry i to entry j > i (55); then d_i > d_j, so some vertex v is adjacent to i but not to j; replacing edge v -- i by v -- j gives the new sequence.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
+]
+relations = [
+  { rel = "requires", to = "majorization", standing = "observed", evidence = "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "applied-to", to = "graphical-degree-sequence", standing = "observed", evidence = "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

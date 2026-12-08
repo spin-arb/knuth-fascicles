@@ -1,0 +1,51 @@
+concept	scheme	code	match	verdict	new_match	page	note
+algorithm-7-2-2-3c	msc2020	05B40	broadMatch	agree		p.63	Algorithm C visits all solutions of an XCC (exact covering with colours) problem
+algorithm-7-2-2-3c	msc2020	68P05	relatedMatch	agree		p.61, p.63	its subject is the sparse-set data structure ('dancing cells', Table 3 p.61) on which the XCC search runs
+algorithm-7-2-2-3c	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	agree		p.63	a backtrack search: lists x and y 'for backtracking' and a TRAIL of saved sizes; hide sets FLAG so that backtracking occurs at once
+algorithm-7-2-2-3c	acm-ccs-2012	10002950.10003624.10003625.10003628	relatedMatch	agree		p.63	a combinatorial search algorithm visiting all solutions of a covering problem
+algorithm-7-2-2-3d	msc2020	68T20	broadMatch	agree		pp.52-53	constraint propagation (domain filtering to domain consistency or wipeout), a search-pruning strategy
+algorithm-7-2-2-3d	msc2020	68W40	relatedMatch	agree		p.53	the text analyses its work: time stamps avoid needless revise calls, yet 'a more fine-grained analysis' shows redundant tests remain (exercises 268-269)
+algorithm-7-2-2-3d	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.52	reduces CSP domains by revising constraints over their scopes, a constraint-processing algorithm
+algorithm-7-2-2-3s	msc2020	05B40	broadMatch	agree		p.72	'solves the same problems as Algorithm C' (XCC, exact covering with colours)
+algorithm-7-2-2-3s	msc2020	68T20	relatedMatch	agree		p.69, p.72	it 'looks ahead' by purging unsupported options, maintaining domain consistency during the search
+algorithm-7-2-2-3s	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	agree		p.72	a backtrack search by stages and levels with a TRAIL, as in Algorithm B
+algorithm-7-2-2-3s	acm-ccs-2012	10003752.10003790.10003795	relatedMatch	agree		pp.69-70	maintains domain consistency, a constraint-processing technique, on XCC problems
+constraint-satisfaction-problem	msc2020	68T20	broadMatch	agree		pp.38-39	general approaches to a new CSP: tailored backtracking, XCC, SAT, purpose-built CSP solvers from the constraint-processing community
+constraint-satisfaction-problem	msc2020	68R05	relatedMatch	agree		p.38	combinatorial instances throughout (subgraph isomorphism, colouring, graceful labelling, car sequencing)
+constraint-satisfaction-problem	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.39	the problem of 'a large community of researchers in constraint processing'; CSP solvers are its tools
+constraint-satisfaction-problem	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	agree		p.50	solving a CSP is viewed as a search tree over finite current domains
+csp-direct-encoding	msc2020	68R07	broadMatch	agree		p.39, p.46	an encoding of CSP variables and constraints as SAT clauses (at-least-one, at-most-one, preclusion clauses)
+csp-direct-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	agree		p.39	the clauses are input to a SAT solver; CCS's only SAT-solving concept sits under Hardware validation, but its label names SAT solving (as judged in research/crosswalk/pf6a-msc-ccs-second-reading)
+csp-log-encoding	msc2020	68R07	broadMatch	agree		p.39	an encoding of a d-valued variable by ceil(lg d) Boolean variables for a SAT solver
+csp-log-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	agree		p.39, p.42	an input form for SAT solvers, measured with Algorithm 7.2.2.2C; CCS's only SAT-solving concept, under Hardware validation
+csp-order-encoding	msc2020	68R07	broadMatch	agree		p.41, p.46	the order (unary) encoding v_j = [v >= j], whose order constraints become 2SAT clauses
+csp-order-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	agree		p.46	an input form for SAT solvers; CCS's only SAT-solving concept, under Hardware validation
+csp-sat-translation	msc2020	68R07	broadMatch	agree		p.39	'we can formulate any CSP as a satisfiability problem, and use the extremely well-developed SAT solvers'
+csp-sat-translation	msc2020	05C15	relatedMatch	agree		pp.41-42	CSP with constraints u != v is 'precisely the problem of coloring a graph with d colors'; the encodings are compared on 3-colouring Sierpinski gasket graphs
+csp-sat-translation	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	agree		p.42	encodings measured by running Algorithm 7.2.2.2C on the clauses; CCS's only SAT-solving concept, under Hardware validation
+csp-sat-translation	acm-ccs-2012	10002950.10003624.10003633.10003639	relatedMatch	agree		pp.41-42	graph colouring is the benchmark CSP for the nine encodings
+csp-support-encoding	msc2020	68R07	broadMatch	agree		p.47	support clauses (76) and hidden variables for k-ary relations, a SAT encoding of CSP constraints
+csp-support-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	agree		p.49	'support clauses are dual Horn clauses', which 'explains why SAT solvers handle them efficiently'; CCS's only SAT-solving concept, under Hardware validation
+dancing-cells	msc2020	68P05	broadMatch	agree		p.61	a sparse-set representation of the lists of Algorithm 7.2.2.1C (arrays ITEM, SET, NODE; Table 3)
+dancing-cells	msc2020	05B40	relatedMatch	agree		p.61	the structures of an XCC (exact covering with colours) solver
+dancing-cells	acm-ccs-2012	10003752.10003809.10010031	broadMatch	agree		p.61	a data-structure design competing with doubly linked lists
+dancing-cells	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	agree		p.63	the structures support backtracking (trail of sizes, Algorithm C)
+dancing-cells	wikidata	Q2393251	relatedMatch	agree		p.61	the named predecessor: sparse sets replace the doubly linked lists of dancing links, 'exquisite choreography once again'
+dancing-cells	wikidata	Q388260	relatedMatch	agree		p.61	the problem family (XCC) that dancing cells serves
+dancing-cells	wikipedia	en:Dancing links	relatedMatch	agree		p.61	article on the named predecessor technique
+definition-7-2-2-3v	msc2020	68T20	broadMatch	agree		p.50	viable and weakly viable bindings, the basis of forward and domain consistency in CSP search
+definition-7-2-2-3v	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		pp.50-51	a definition of constraint consistency (FC, DC) used by CSP solvers
+dom-wdeg-heuristic	msc2020	68T20	broadMatch	agree		pp.67-68	a conflict-directed variable-ordering heuristic for search (Boussemart et al., European Conf. on Artificial Intelligence)
+dom-wdeg-heuristic	acm-ccs-2012	10010147.10010178.10010205.10010206	broadMatch	agree		p.67	WTD is the heuristic function h(i) = SIZE(i)/WT(i), (122)
+domain-filtering	msc2020	68T20	broadMatch	agree		p.49	propagating constraints to prune domains before or during search
+domain-filtering	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		pp.49, 52	constraint propagation, revise(c, v) over a constraint's scope
+generalized-arc-consistency	msc2020	68T20	broadMatch	agree		pp.51, 54	maintaining domain consistency prunes the search tree (16 queens: 139,562,927 nodes)
+generalized-arc-consistency	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.51	domain consistency: every active binding has a supporting tuple in every constraint on its variable
+generalized-arc-consistency	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	agree		p.54	a look-ahead that shrinks the search tree, traded against time per node
+mcc-sparse-set-method	msc2020	05B40	broadMatch	agree		p.77	multiple covering with colours: each primary item covered between u_i and v_i times
+mcc-sparse-set-method	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	agree		p.77	Algorithm F is recursive two-way branching (o in S or not) on subproblems
+mcc-sparse-set-method	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	agree		p.77	Stappers's extension rests on dancing-cells structures with SLACK and BOUND fields
+xcc-supports	msc2020	68T20	broadMatch	agree		pp.69-70	maintaining domain consistency (look-ahead) in a search
+xcc-supports	msc2020	05B40	relatedMatch	agree		p.70	supports between options of an XCC problem
+xcc-supports	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.70	a support matrix witnesses domain consistency; purging removes unsupported options
+xcc-supports	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	agree		p.72	trigger stacks sorted by age, 'a rather elaborate mechanism' (Algorithm O+)

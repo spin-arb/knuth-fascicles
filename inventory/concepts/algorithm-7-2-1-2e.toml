@@ -8,7 +8,7 @@ occurs_in = ["v4f2:7.2.1.2:ans-55"]
 relations = [
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

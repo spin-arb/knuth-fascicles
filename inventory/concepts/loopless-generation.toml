@@ -8,9 +8,9 @@ occurs_in = ["pf2a:7.2.1.1:alg-L", "pf2a:7.2.1.1:alg-H", "pf2a:7.2.1.1:alg-K", "
 relations = [
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Loopless_algorithm", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q6675889); title and scope judgement" },
-  { scheme = "wikidata", code = "Q6675889", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Loopless_algorithm; title and scope judgement" },
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+  { scheme = "wikipedia", code = "en:Loopless_algorithm", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q6675889); title and scope judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
+  { scheme = "wikidata", code = "Q6675889", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Loopless_algorithm; title and scope judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wqs.json); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

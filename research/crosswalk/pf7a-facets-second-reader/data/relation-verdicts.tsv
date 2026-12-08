@@ -1,0 +1,43 @@
+concept	rel	to	standing_before	verdict	standing_after	page	note
+algorithm-7-2-2-3c	solves	xcc-problem	observed	agree	observed	p.63	locator read: the page states the relation
+algorithm-7-2-2-3c	implements	dancing-cells	observed	agree	observed	p.63	locator read: the page states the relation
+algorithm-7-2-2-3c	variant-of	algorithm-7-2-2-1c	observed	agree	observed	p.63	locator read: the page states the relation
+algorithm-7-2-2-3c	implements	mrv-heuristic	observed	agree	observed	p.63	locator read: the page states the relation
+algorithm-7-2-2-3d	implements	domain-filtering	observed	agree	observed	pp.52-53	locator read: the page states the relation
+algorithm-7-2-2-3d	solves	constraint-satisfaction-problem	provisional	kept-provisional	provisional	p.52	second reader disagrees with 'solves': Algorithm D 'attempts to reduce the domains' and ends with wipeout or domain consistency (p.52); it does not compute the CSP's solutions, so 'computes the problem's answer' does not hold; its observed 'implements domain-filtering' already records its role
+algorithm-7-2-2-3s	solves	xcc-problem	observed	agree	observed	p.72	locator read: the page states the relation
+algorithm-7-2-2-3s	implements	xcc-supports	observed	agree	observed	pp.71-72	locator read: the page states the relation
+algorithm-7-2-2-3s	implements	dancing-cells	observed	agree	observed	p.69	locator read: the page states the relation
+algorithm-7-2-2-3s	variant-of	algorithm-7-2-2-3c	observed	agree	observed	p.72	locator read: the page states the relation
+constraint-satisfaction-problem	reduces-to	xcc-problem	observed	agree	observed	p.38	locator read: the page states the relation
+constraint-satisfaction-problem	reduces-to	satisfiability-problem	observed	agree	observed	p.39	locator read: the page states the relation
+constraint-satisfaction-problem	requires	backtracking	observed	agree	observed	p.38, p.50	locator read: the page states the relation
+constraint-satisfaction-problem	requires	reversible-memory-stack	provisional	kept-provisional	provisional	p.57	p.57 presents Floyd's reversible memory (the trail) as 'one of the most common approaches' to updating and restoring current domains in a solver, not as needed to understand the problem; the relation belongs to CSP solving by backtracking, not to the problem
+csp-direct-encoding	specialises	csp-sat-translation	observed	agree	observed	p.39, p.46	locator read: the page states the relation
+csp-direct-encoding	applied-to	constraint-satisfaction-problem	observed	agree	observed	p.46	locator read: the page states the relation
+csp-log-encoding	specialises	csp-sat-translation	observed	agree	observed	p.39	locator read: the page states the relation
+csp-log-encoding	applied-to	constraint-satisfaction-problem	observed	agree	observed	p.39	locator read: the page states the relation
+csp-order-encoding	specialises	csp-sat-translation	observed	agree	observed	p.41, p.46	locator read: the page states the relation
+csp-order-encoding	applied-to	constraint-satisfaction-problem	observed	agree	observed	p.46	locator read: the page states the relation
+csp-sat-translation	applied-to	constraint-satisfaction-problem	observed	agree	observed	p.39	locator read: the page states the relation
+csp-sat-translation	requires	satisfiability-problem	observed	agree	observed	p.39	locator read: the page states the relation
+csp-sat-translation	requires	algorithm-7-2-2-2c	observed	agree	observed	pp.42-43	locator read: the page states the relation
+csp-support-encoding	specialises	csp-sat-translation	observed	agree	observed	p.41, p.47	locator read: the page states the relation
+csp-support-encoding	applied-to	constraint-satisfaction-problem	observed	agree	observed	p.47	locator read: the page states the relation
+dancing-cells	implements	sparse-set	observed	agree	observed	p.61	locator read: the page states the relation
+dancing-cells	variant-of	dancing-links	observed	agree	observed	p.61	locator read: the page states the relation
+dancing-cells	applied-to	xcc-problem	observed	agree	observed	p.63	locator read: the page states the relation
+definition-7-2-2-3v	requires	constraint-satisfaction-problem	observed	agree	observed	p.50	locator read: the page states the relation
+dom-wdeg-heuristic	specialises	dynamic-variable-ordering	observed	agree	observed	p.67	locator read: the page states the relation
+dom-wdeg-heuristic	applied-to	xcc-problem	observed	agree	observed	pp.67-68	locator read: the page states the relation
+dom-wdeg-heuristic	applied-to	constraint-satisfaction-problem	observed	agree	observed	p.68	locator read: the page states the relation
+domain-filtering	applied-to	constraint-satisfaction-problem	observed	agree	observed	pp.49-53	locator read: the page states the relation
+domain-filtering	requires	algorithm-7-1-1c	observed	agree	observed	p.49	locator read: the page states the relation
+domain-filtering	requires	horn-function	provisional	kept-provisional	provisional	p.49	p.49 offers Horn clauses as 'one way to understand such propagations' (and they are dual Horn clauses), and identifies filtering with the Horn core computation of Algorithm 7.1.1C, already recorded as observed; an aid to understanding, not stated as a prerequisite
+generalized-arc-consistency	applied-to	constraint-satisfaction-problem	observed	agree	observed	pp.50-56	locator read: the page states the relation
+generalized-arc-consistency	requires	definition-7-2-2-3v	observed	agree	observed	p.51	locator read: the page states the relation
+mcc-sparse-set-method	applied-to	mcc-problem	observed	agree	observed	pp.76-78	locator read: the page states the relation
+mcc-sparse-set-method	requires	dancing-cells	observed	agree	observed	p.77	locator read: the page states the relation
+mcc-sparse-set-method	requires	mcc-problem	observed	agree	observed	p.77	locator read: the page states the relation
+xcc-supports	applied-to	xcc-problem	observed	agree	observed	pp.69-72	locator read: the page states the relation
+xcc-supports	implements	generalized-arc-consistency	observed	agree	observed	p.70	locator read: the page states the relation

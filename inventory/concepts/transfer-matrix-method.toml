@@ -10,7 +10,7 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "05A15", match = "broadMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
-  { scheme = "wikipedia", code = "en:Transfer-matrix_method", match = "closeMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "wikipedia", code = "en:Transfer-matrix_method", match = "closeMatch", standing = "unknown", evidence = "this title now belongs to Wikidata Q130544104, described as a Wikimedia disambiguation page (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/wikidata-pages-lookup.json, 2026-12-08T00:39:59Z), so the article is not the record's concept; no enwiki article on the combinatorial method was found (titles tried in data/titles-2.txt); the statistical-mechanics article (Q7833983) is a different technique. Earlier evidence: title judgement; verify the article exists and matches" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

@@ -1,0 +1,17 @@
+id = "markovs-inequality"
+label = "Markov's inequality"
+aliases = ["Pr(X in S) <= E f(X)/s"]
+type = "theorem"
+summary = """If f is nonnegative and at least s > 0 on a set S, then Pr(X in S) <= E f(X)/s; the general form of the basic tail bound of Section 1.2.10, from which Chebyshev's inequality and exponential (f = e^(ax)) bounds follow by choosing f."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Pr(X in S) <= E f(X)/s whenever f >= 0 everywhere and f(x) >= s > 0 on S (both sides existing); with f(x) = |x|, Pr(|X| >= m) <= E|X|/m for m > 0.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+  { kind = "proof", text = "E f(X) >= Pr(X in S) s + Pr(X not in S) 0.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+  { kind = "history", text = "Named because A. A. Markov treated f(x) = |x|^a in Izvestiya Imp. Akad. Nauk (6) 1 (1907), 707-716.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+]
+relations = [
+  { rel = "attributed-to", to = "person:a-a-markov", standing = "observed", evidence = "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Markov 1907" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

@@ -1,0 +1,17 @@
+id = "quite-surely"
+label = "Quite surely (q.s.)"
+aliases = ["q.s.", "superpolynomially small probability"]
+type = "notation"
+summary = """An event holds quite surely when the probability that it fails is superpolynomially small, O(n^-K) for every fixed K; Knuth's abbreviation q.s. Any polynomial number of q.s. events hold together q.s."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "pn is superpolynomially small if pn = O(n^-K) for all fixed K; An holds quite surely (q.s.) when Pr(not An) is superpolynomially small.", at = "pf5a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.12" },
+  { kind = "example", text = "For n fair coins, Pr(heads <= .49n) <= e^(-.0001n) (exercise 1.2.10-21), so .49n < X1 + ... + Xn < .51n q.s.; if n^4 people each toss n coins, all of them land between .49n and .51n heads q.s.", at = "pf5a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.12" },
+  { kind = "limitation", text = "Such asymptotic statements can be empty in practice: the failure bound 2 n^4 e^(-.0001n) becomes negligible only for n beyond about 700,000.", at = "pf5a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.12" },
+]
+relations = [
+  { rel = "specialises", to = "almost-surely", standing = "observed", evidence = "pf5a:mpr p.12 (sources/registry.tsv:fasc5a.ps.gz): q.s. is a stronger form of a.s." },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

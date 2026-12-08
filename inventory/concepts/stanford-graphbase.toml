@@ -1,0 +1,23 @@
+id = "stanford-graphbase"
+label = "Stanford GraphBase (SGB) representation and generators"
+aliases = ["SGB", "SGB format", "vertex node / arc node", "ARCS, NEXT, TIP", "utility fields"]
+type = "data-structure"
+summary = """Knuth's library of graph data and generators and its linked representation of digraphs: a sequential array of vertex nodes, each pointing to a singly linked list of arc nodes (TIP, NEXT), with standard and utility fields; undirected edges are pairs of mate arcs. The algorithms of Volume 4 are written against this representation."""
+defined_in = ["pf0a:7"]
+occurs_in = ["pf0a:7:alg-B", "pf0a:7:fig-4", "pf0a:7:fig-5"]
+content = [
+  { kind = "definition", text = "Vertex node: standard fields NAME and ARCS (head of the list of d+(v) outgoing arcs); arc node: TIP (target vertex) and NEXT (next arc from the same vertex); a graph node holds M, N, VERTICES and ID; other fields are utility fields reused by algorithms.", at = "pf0a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.21-22" },
+  { kind = "method", text = "An undirected edge u -- v is stored as two arc nodes u -> v and v -> u, called mates; allocating them consecutively at aligned addresses lets MATE be computed from an address instead of stored (33).", at = "pf0a:p21", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.21-22" },
+  { kind = "assumption", text = "Algorithms in the book make no assumption about node sizes; a+k denotes the k-th arc node after a (34).", at = "pf0a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.22" },
+  { kind = "example", text = "Generators described: roget, book and bi_book, plane_miles, plane_lisa and bi_lisa, raman, random_graph, subsets, parts, simplex, board (Fig. 5), gunion; networks miles, econ, games and risc (a dag of gates).", at = "pf0a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.23-32" },
+  { kind = "definition", text = "Network: a graph or digraph whose vertices or arcs carry additional data; dag: a digraph with no oriented cycles.", at = "pf0a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.31-32" },
+]
+relations = [
+  { rel = "requires", to = "directed-graph", standing = "observed", evidence = "pf0a:7 pp.20-21 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "applied-to", to = "graph", standing = "observed", evidence = "pf0a:7 pp.20-25 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Data structures'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "68R10", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

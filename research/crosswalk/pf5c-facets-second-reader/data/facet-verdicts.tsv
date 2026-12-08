@@ -1,0 +1,71 @@
+concept	scheme	code	match	verdict	new_match	new_code	page	note
+algorithm-7-2-2-1c-dollar	msc2020	90C27	broadMatch	agree			pf5c p.52	Algorithm C$ is to find the K min-cost solutions of an XCC problem with option costs: a combinatorial optimisation algorithm
+algorithm-7-2-2-1c-dollar	msc2020	90C57	relatedMatch	agree			pf5c p.54	step C3$ jumps to C8$ when a lower bound on the cost of any completion reaches the cutoff T; the bounding half of branch-and-bound, used inside a dancing-links backtrack
+algorithm-7-2-2-1c-dollar	wikidata	Q2393251	relatedMatch	agree			pf5c p.53	Algorithm C$ generalises covering, purifying, uncovering and unpurifying with a cost threshold, justified as dancing links by exercise 2; an algorithm using the technique, not the technique
+algorithm-7-2-2-1c-dollar	wikipedia	en:Dancing_links	relatedMatch	agree			pf5c p.53	as for the Wikidata facet: the dancing-links operations with a threshold parameter
+algorithm-7-2-2-1c	msc2020	68R05	broadMatch	agree			pf5c p.26	Algorithm C (Exact covering with colors) visits all solutions of an XCC problem: a combinatorial algorithm
+algorithm-7-2-2-1c	wikidata	Q6424025	relatedMatch	agree			pf5c p.28	'Algorithm C — which extends Algorithm X and solves arbitrary XCC problems'; an extension of the item's algorithm, so related
+algorithm-7-2-2-1c	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	agree			pf5c p.28	as for the Wikidata facet: Algorithm C extends Algorithm X
+algorithm-7-2-2-1m	msc2020	68R05	broadMatch	agree			pf5c p.33	Algorithm M (Covering with multiplicities and colors) visits all solutions of an MCC problem: a combinatorial algorithm
+algorithm-7-2-2-1m	wikidata	Q2393251	relatedMatch	agree			pf5c p.28	'in Algorithm M below, we'll see that the dancing links approach can handle it'; an algorithm built on the technique
+algorithm-7-2-2-1m	wikipedia	en:Dancing_links	relatedMatch	agree			pf5c p.28	as for the Wikidata facet
+algorithm-7-2-2-1n	msc2020	05A15	relatedMatch	agree			pf5c p.63	exercise 40 counts the solutions of an exact cover problem without constructing them; exact enumeration is related, not the algorithm class
+algorithm-7-2-2-1n	msc2020	68R05	broadMatch	agree			pf5c p.64	steps N1-N4 are a bitwise combinatorial algorithm on n-bit item sets
+algorithm-7-2-2-1n	wikidata	Q380679	broadMatch	agree			pf5c p.64	the database of pairs (s_j, c_j) holds the number of ways to cover each item set exactly, extended row by row and merged on equal sets: a dynamic program over subsets (the term is not Knuth's on this page)
+algorithm-7-2-2-1n	wikipedia	en:Dynamic_programming	broadMatch	agree			pf5c p.64	as for the Wikidata facet
+algorithm-7-2-2-1n	wikidata	Q388260	relatedMatch	agree			pf5c p.63	the algorithm counts the solutions of an exact cover problem; related to the problem, not an instance of it
+algorithm-7-2-2-1n	wikipedia	en:Exact_cover	relatedMatch	agree			pf5c p.63	as for the Wikidata facet
+algorithm-7-2-2-1p	msc2020	68Q27	broadMatch	agree			pf5c p.44	preprocessing 'is often called kernelization', and Algorithm P is 'a case in point'
+algorithm-7-2-2-1p	msc2020	68R05	relatedMatch	disagree	broadMatch		pf5c p.46	Algorithm P (Preprocessing for exact covering) is itself a combinatorial algorithm on the data structures of Algorithm C, an instance of the class as Algorithms C, M, N and Z are (all broadMatch to 68R05)
+algorithm-7-2-2-1p	wikidata	Q388260	relatedMatch	agree			pf5c p.44	Algorithm P transforms an XCC problem into one with the same number of solutions; related to the problem
+algorithm-7-2-2-1p	wikipedia	en:Exact_cover	relatedMatch	agree			pf5c p.44	as for the Wikidata facet
+algorithm-7-2-2-1x-dollar	msc2020	90C27	broadMatch	agree			pf5c p.48	Algorithm X$ finds a minimum-cost solution and in fact the K least-cost ones: combinatorial optimisation
+algorithm-7-2-2-1x-dollar	wikidata	Q6424025	relatedMatch	agree			pf5c p.49	the modifications that convert Algorithm X to Algorithm X$; a variant of the item's algorithm, so related
+algorithm-7-2-2-1x-dollar	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	agree			pf5c p.49	as for the Wikidata facet
+algorithm-7-2-2-1z	msc2020	68P05	relatedMatch	agree			pf5c p.56	Algorithm Z outputs a ZDD and keeps a memo cache of signatures: data structures are related, not its class
+algorithm-7-2-2-1z	msc2020	68R05	broadMatch	agree			pf5c p.56	Algorithm Z (Dancing with ZDDs) is Algorithm C turned into a ZDD constructor for an XCC problem: a combinatorial algorithm
+algorithm-7-2-2-1z	wikidata	Q8069463	relatedMatch	agree			pf5c p.56	the algorithm outputs a free ZDD for the sets of options that satisfy the problem; it constructs instances of the item
+algorithm-7-2-2-1z	wikipedia	en:Zero-suppressed_decision_diagram	relatedMatch	agree			pf5c p.56	as for the Wikidata facet
+factoring-an-exact-cover-problem	msc2020	05B40	broadMatch	agree			pf5c p.19	weighted sums of the columns of an exact cover matrix give necessary conditions on any solution: a method within combinatorial covering
+factoring-an-exact-cover-problem	msc2020	05B45	relatedMatch	agree			pf5c p.20	the worked examples are tilings and packings (Soma cube, 21 straight trominoes and a monomino on the chessboard); tiling is related
+factoring-an-exact-cover-problem	wikidata	Q388260	relatedMatch	agree			pf5c p.19	a technique applied to exact cover problems; related
+factoring-an-exact-cover-problem	wikipedia	en:Exact_cover	relatedMatch	agree			pf5c p.19	as for the Wikidata facet
+lemma-7-2-2-1d	msc2020	68W40	broadMatch	agree			pf5c p.41	Lemma D describes the nodes of the MRV search tree of a direct sum, a statement in the analysis of Algorithm X
+lemma-7-2-2-1d	msc2020	68T20	relatedMatch	agree			pf5c p.41	the consequence drawn is that the MRV heuristic keeps the search focused; search heuristics are related
+lemma-7-2-2-1d	wikidata	Q6424025	relatedMatch	agree			pf5c p.40	the search tree is the one traversed by Algorithm X and MRV; a lemma about the item's algorithm
+lemma-7-2-2-1d	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	agree			pf5c p.40	as for the Wikidata facet
+local-equivalence	msc2020	05B40	broadMatch	agree			pf5c p.43	bipairs: two pairs of disjoint options covering the same items, so one half can be exchanged for the other in any exact cover; a property of combinatorial covers
+mcc-problem	msc2020	05B40	broadMatch	agree			pf5c p.29	MCC: each primary item covered between u_j and v_j times by the chosen options; a covering problem
+mcc-problem	msc2020	90C10	relatedMatch	agree			pf5c p.29	in matrix terms, all subsets of 0-1 rows whose sum lies in prescribed intervals: an integer feasibility problem, related
+mcc-problem	wikidata	Q1192100	relatedMatch	agree			pf5c p.29	the special case u_j = 1, v_j = M without secondary items is the classical not-necessarily-exact cover problem; the item (an optimisation problem) is related
+mcc-problem	wikipedia	en:Set_cover_problem	relatedMatch	agree			pf5c p.29	as for the Wikidata facet
+min-cost-exact-cover	msc2020	90C27	broadMatch	agree			pf5c p.47	each option is assigned a nonnegative cost and the task is to seek solutions of minimum cost: combinatorial optimisation
+min-cost-exact-cover	msc2020	90C09	relatedMatch	agree			pf5c p.47	a minimum-cost choice of a 0-1 vector of options subject to exact covering; Boolean programming is related
+min-cost-exact-cover	wikidata	Q388260	relatedMatch	agree			pf5c p.47	exact cover with costs on the options; related to the plain problem
+min-cost-exact-cover	wikipedia	en:Exact_cover	relatedMatch	agree			pf5c p.47	as for the Wikidata facet
+mrv-heuristic	msc2020	68T20	broadMatch	agree			pf5c p.61	exercise 9: branch on an item of minimum LEN, the minimum remaining values heuristic; a search heuristic
+option-preprocessing	msc2020	68Q27	broadMatch	agree			pf5c p.44	'preprocessing ... is an important paradigm, which is often called kernelization'
+pentomino	msc2020	05B50	broadMatch	agree			pf5c p.15	pentominoes are the n = 5 polyominoes in Golomb's definition
+pentomino	msc2020	00A08	relatedMatch	agree			pf5c p.15	the twelve pentominoes have become the personal friends of millions; recreations are related
+polycube	msc2020	05B50	broadMatch	disagree	relatedMatch		pf5c p.18	a polycube is a solid of unit cubes joined face to face, the three-dimensional counterpart of a polyomino (chirality arises at n = 4); polycubes are not polyominoes, so 05B50 is related, not broader
+polycube	msc2020	52C22	relatedMatch	agree			pf5c p.19	packing the Soma pieces into a 3 x 3 x 3 cube is a 3D tiling; related
+polyomino	msc2020	05B50	broadMatch	agree			pf5c p.15	a rookwise-connected region of n square cells, after Golomb
+polyomino	msc2020	05B45	relatedMatch	agree			pf5c p.15	the section uses polyominoes chiefly for packings of boxes; tiling is related
+primary-and-secondary-items	msc2020	05B40	broadMatch	agree			pf5c p.6	secondary items, which must be covered at most once rather than exactly once, introduced for the n queens problem; a refinement within combinatorial covering
+primary-and-secondary-items	wikidata	Q388260	relatedMatch	agree			pf5c p.6	a refinement of the exact cover problem; related
+primary-and-secondary-items	wikipedia	en:Exact_cover	relatedMatch	agree			pf5c p.6	as for the Wikidata facet
+progress-report	msc2020	68W40	relatedMatch	agree			pf5c p.9	reports during a long run of Algorithm X with running time in mems; related to analysis of algorithms
+progress-report	wikidata	Q798554	relatedMatch	agree			pf5c p.9	reports on the current state of a backtrack search tree; related to backtracking
+progress-report	wikipedia	en:Backtracking	relatedMatch	agree			pf5c p.9	as for the Wikidata facet
+sudoku	msc2020	05B15	broadMatch	agree			pf5c p.10	a sudoku square is a 9 x 9 array with each digit once in every row, column and box: a Latin square with box constraints
+sudoku	msc2020	00A08	relatedMatch	agree			pf5c p.10	sudoku ranks among the most popular recreations of all time
+theorem-7-2-2-1e	msc2020	68W40	broadMatch	agree			pf5c p.36	Theorem E bounds the size of the search tree of a strict exact cover problem with n options: O(4^(n/5)) and Omega(7^(n/8))
+theorem-7-2-2-1e	wikidata	Q6424025	relatedMatch	agree			pf5c p.34	the search tree is that of Algorithm X with MRV; a theorem about the item's algorithm
+theorem-7-2-2-1e	wikipedia	en:Knuth's_Algorithm_X	relatedMatch	agree			pf5c p.34	as for the Wikidata facet
+theorem-7-2-2-1s	msc2020	05B40	broadMatch	agree			pf5c p.44	Theorem S: if an exact cover problem has a solution it has a strong one; a statement about covers
+theorem-7-2-2-1s	wikidata	Q388260	relatedMatch	agree			pf5c p.44	a theorem about exact cover problems; related
+theorem-7-2-2-1s	wikipedia	en:Exact_cover	relatedMatch	agree			pf5c p.44	as for the Wikidata facet
+xcc-problem	msc2020	05B40	broadMatch	agree			pf5c p.24	exact covering with colors, defined from primary and secondary items whose colours must agree; a covering problem
+xcc-problem	msc2020	68R05	relatedMatch	agree			pf5c p.24	posed for computer solution (Algorithm C); related
+xcc-problem	wikidata	Q388260	relatedMatch	agree			pf5c p.24	XCC generalises exact cover (several options may share a secondary item of one colour); related
+xcc-problem	wikipedia	en:Exact_cover	relatedMatch	agree			pf5c p.24	as for the Wikidata facet

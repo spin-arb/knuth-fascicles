@@ -11,7 +11,9 @@ relations = [
   { rel = "requires", to = "bipartite-matching", standing = "provisional", evidence = "pf9b p.19 margin index hints: bipartite matching" }
 ]
 facets = [
-  { scheme = "msc2020", code = "52C20", match = "relatedMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" }
+  { scheme = "msc2020", code = "52C20", match = "relatedMatch", standing = "provisional", evidence = "classification judgement; verify against a pinned MSC2020 file" },
+  { scheme = "wikidata", code = "Q5282744", match = "closeMatch", standing = "provisional", evidence = "Wikidata item 'dissection puzzle' (tiling puzzle where a set of pieces can be assembled in different ways to produce two or more distinct geometric shapes), enwiki sitelink en:Dissection_puzzle, fetched from Special:EntityData rev 2537694473 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form" },
+  { scheme = "wikipedia", code = "en:Dissection_puzzle", match = "closeMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q5282744 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: bipartite-matching

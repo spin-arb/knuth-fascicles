@@ -15,6 +15,6 @@ relations = [
   { rel = "analyses", to = "algorithm-7-2-2-9c", standing = "observed", evidence = "pf9c:7.2.2.9 p.12 (sources/registry.tsv:fasc9c.ps.gz)" },
 ]
 facets = [
-  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement" },
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "observed", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.12: Corollary V states that var(X) of Algorithm C's estimate is an integer when every node cost is; a result about the algorithm's output distribution, within analysis of algorithms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)" },
 ]
 merged_into = ""

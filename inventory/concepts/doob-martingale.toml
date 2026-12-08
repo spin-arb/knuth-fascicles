@@ -1,0 +1,19 @@
+id = "doob-martingale"
+label = "Doob martingale"
+aliases = []
+type = "mathematical-object"
+summary = """Zn = E(Q | X0, ..., Xn) for any random variable Q and any sequence Xn, independent or not; it interpolates from E Q to Q as the inputs of an algorithm are revealed, so tail bounds on martingales become concentration bounds on algorithmic quantities."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Given any sequence Xn and any random variable Q, Zn = E(Q | X0, ..., Xn) is a martingale (exercise 91). In applications Q is an aspect of an algorithm and the Xn are its inputs, for example its random bits.", at = "pf5a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.9" },
+  { kind = "history", text = "J. L. Doob, Stochastic Processes (1953), page 92, Example 1; already in Trans. Amer. Math. Soc. 47 (1940), 486.", at = "pf5a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.9" },
+  { kind = "example", text = "Hashing t objects into m random lists: Q = number of empty lists, Z0 = E Q = m (m - 1)^t/m^t, Zt = Q.", at = "pf5a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.10 (set-up begins p.9)" },
+]
+relations = [
+  { rel = "specialises", to = "martingale", standing = "observed", evidence = "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): a general class of martingales" },
+  { rel = "requires", to = "conditional-expectation", standing = "observed", evidence = "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): defined by E(Q | X0, ..., Xn)" },
+  { rel = "attributed-to", to = "person:j-l-doob", standing = "observed", evidence = "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Doob 1940, 1953" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

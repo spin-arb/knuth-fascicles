@@ -15,6 +15,6 @@ relations = [
   { rel = "requires", to = "broadword-chain", standing = "observed", evidence = "pf1a p.24 (S_i, B_i of eq. (100)) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "68Q17", match = "relatedMatch", standing = "observed", evidence = "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.24: Lemma A: which input bits an output bit of a chain can depend on, the basis of the lower bounds; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""

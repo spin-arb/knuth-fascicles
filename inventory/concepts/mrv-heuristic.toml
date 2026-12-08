@@ -15,12 +15,12 @@ content = [
   { kind = "limitation", text = "MRV can lose focus when the input splits into independent parts (Lemma 7.2.2.1D); and without MRV, pentomino trees range from 71,191 to 1.5 billion nodes depending on cell order (p.18).", at = "pf5c:p40", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.40" }
 ]
 relations = [
-  { rel = "specialises", to = "dynamic-variable-ordering", standing = "provisional", evidence = "pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking" },
+  { rel = "specialises", to = "dynamic-variable-ordering", standing = "observed", evidence = "read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.26: pf5b p.10 introduces dynamic ordering of choices and p.26 traces the idea of dynamic ordering by branching on variables with the fewest remaining choices (margin: minimum remaining values); pf5c p.61 exercise 9 names that choice MRV (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking)" },
   { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.5 step X3 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "applied-to", to = "mcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 p.33 step M3 and exercise 166 (sources/registry.tsv:fasc5c.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+  { scheme = "msc2020", code = "68T20", match = "broadMatch", standing = "observed", evidence = "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.61: exercise 9: branch on an item of minimum LEN, the minimum remaining values heuristic; a search heuristic; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: dynamic-variable-ordering (held by fascicle-inventory--concepts-backtracking)

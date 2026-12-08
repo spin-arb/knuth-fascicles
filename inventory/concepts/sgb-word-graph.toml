@@ -1,0 +1,24 @@
+id = "sgb-word-graph"
+label = "SGB five-letter words and the graphs words(n,l,t,s)"
+aliases = ["WORDS(n)", "sgb-words.txt", "words(5757,0,0,0)", "word ladder graph", "Doublets"]
+type = "mathematical-object"
+summary = """Knuth's frozen list of 5757 common five-letter English words, ranked by frequency, and the Stanford GraphBase graphs on them in which two words are adjacent when they differ in exactly one position (Lewis Carroll's Doublets). Used throughout Volume 4 as realistic test data."""
+defined_in = ["pf0a:7"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "The SGB word list: 5757 five-letter words collected 1972-1992 and frozen; file sgb-words.txt lists them by frequency from 'which' to 'pupal'; WORDS(n) = the n most common.", at = "pf0a:p9", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.9-10" },
+  { kind = "data", text = "Words of rank 1000, 2000, 3000, 4000, 5000 are ditch, galls, visas, faker, pismo.", at = "pf0a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.10; recomputed from sgb-words.txt in research/inventory/pf0a-concepts/data/words-run.txt" },
+  { kind = "definition", text = "words(n,l,t,s): the SGB graph on n words (weights l, threshold t, seed s for tie-breaking) with edges between words at Hamming distance 1; words(n,0,0,0) is Carroll's graph on WORDS(n); every such graph is an induced subgraph of words(5757,0,0,0).", at = "pf0a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.12-13" },
+  { kind = "data", text = "words(5757,0,0,0) has 671 isolated words, 103 components of order 2 and a giant component of order 4493.", at = "pf0a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.16; recomputed in research/inventory/pf0a-concepts/data/words-run.txt" },
+  { kind = "data", text = "Giant components of words(n,0,0,0) for n = 5000, 4000, 3000, 2000, 1000 have orders 3825, 2986, 2056, 1186, 224; words(500,0,0,0) has 327 components, none of order 15 or more. The draft prints 1198 for n = 2000, a misprint corrected by erratum all4a-pre.ps.gz:31.", at = "pf0a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.16; recomputed in research/inventory/pf0a-concepts/data/words-run.txt; inventory/errata/all4a-pre.ps.gz/pv-280.tsv row 28" },
+  { kind = "example", text = "Other derived structures: word squares and symmetric word cubes (three from WORDS(3000), 83,576 from all 5757 words), edge rules by shared 4-letter subwords or dot products, and a digraph in which a word points to words containing its last four letters.", at = "pf0a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz pp.11-12 (read, not recomputed)" },
+]
+relations = [
+  { rel = "exemplifies", to = "graph", standing = "observed", evidence = "pf0a:7 pp.11-16 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "requires", to = "stanford-graphbase", standing = "observed", evidence = "pf0a:7 pp.9-12 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68R10", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "00A08", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

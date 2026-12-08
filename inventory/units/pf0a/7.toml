@@ -1,0 +1,60 @@
+id = "pf0a:7"
+work = "pf0a"
+section = "7"
+title = "Introduction to combinatorial searching"
+parent = "pf0a"
+pages = "1-35"
+exercise_pages = "36-46"
+answer_pages = "47-66"
+front_matter_pages = "i-x"  # title, copyright, preface pp.iii-iv (dated 28 April 2007), Preface to Volume 4 (draft) pp.v-ix
+index_pages = "67-74"  # Index and Glossary
+editions = ["pf0a pre-fascicle 0a, zeroth printing (revision 3), 30 January 2008 (copyright page); preface dated 28 April 2007"]
+incorporated_into = "v4f0:7"  # provisional; basis: title page 'A draft of Section 7: Introduction to combinatorial searching', section-number and title match with v4f0:7, and the v4f0:7 printed zone pp.1-35 / 36-46 / answers at offset 0 equal to these draft folios for text and exercises (research/inventory/v4f0-published-unit-records)
+subsections = [
+  { title = "Chapter 7. Combinatorial searching (chapter opening, with its four epigraphs; Langford pairs and the five basic questions)", page = "1", level = 0, evidence = "sources/registry.tsv:fasc0a.ps.gz p.1" },
+  { title = "Orthogonal latin squares", page = "3", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.3 (bold run-in heading)" },
+  { title = "Puzzles versus the real world", page = "7", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.7 (bold run-in heading)" },
+  { title = "The five-letter words of English", page = "9", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.9 (bold run-in heading)" },
+  { title = "Graphs from words", page = "11", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.11 (bold run-in heading)" },
+  { title = "Graph theory: The basics", page = "13", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.13 (bold run-in heading)" },
+  { title = "Paths and cycles", page = "15", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.15 (bold run-in heading)" },
+  { title = "Coloring", page = "17", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.17 (bold run-in heading)" },
+  { title = "Directed graphs", page = "18", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.18 (bold run-in heading)" },
+  { title = "Representation of graphs and digraphs", page = "19", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.19 (bold run-in heading)" },
+  { title = "A simple graph algorithm", page = "22", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.22 (bold run-in heading)" },
+  { title = "Examples of graphs", page = "23", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.23 (bold run-in heading)" },
+  { title = "Graph algebra", page = "26", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.26 (bold run-in heading)" },
+  { title = "*Graphical degree sequences", page = "29", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.29 (bold run-in heading)" },
+  { title = "Beyond graphs", page = "31", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.31 (bold run-in heading)" },
+  { title = "Hypergraphs", page = "32", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.32 (bold run-in heading)" },
+  { title = "Covering and independence", page = "34", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.34 (bold run-in heading)" },
+  { title = "Exercises", page = "36", level = 1, evidence = "sources/registry.tsv:fasc0a.ps.gz p.36" }
+]
+algorithms = [
+  { id = "pf0a:7:alg-B", label = "Algorithm B (Bipartiteness testing)", page = "22-23", steps = "B1, B2, B3, B4, B5, B6, B7, B8", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.22-23" },
+  { id = "pf0a:7:alg-H", label = "Algorithm H (Graph generator for specified degrees)", page = "30", steps = "H1, H2, H3, H4", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" }
+]
+programs = [
+  { id = "unknown", label = "MMIX program for Algorithm B (unlettered)", page = "56-57", lines = "unknown", implements = "pf0a:7:alg-B", region = "answers", answer = 71, note = "MMIXAL code in the answer to exercise 71, its lines commented with the step names B1-B8", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.56-57 (answer 71)" }
+]
+theorems = [
+  { id = "pf0a:7:thm-B", label = "Theorem B", page = "17", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.17" },
+  { id = "pf0a:7:lemma-M", label = "Lemma M", page = "30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
+  { id = "pf0a:7:cor-H", label = "Corollary H", page = "30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" }
+]
+figures = [
+  { id = "pf0a:7:fig-1", page = "4", region = "main", note = "the sixteen court cards arranged with no agreement in any line of four (Ozanam's puzzle)" },
+  { id = "pf0a:7:fig-2", page = "14", region = "main", note = "six example graphs: P5, C5, K5, the 3-cube, the Petersen graph, Chvatal's graph" },
+  { id = "pf0a:7:fig-3", page = "19", region = "main", note = "a digraph of order 17 and size 18 from a detective novel's berth alibis" },
+  { id = "pf0a:7:fig-4", page = "24", region = "main", note = "a digital rendition of the Mona Lisa (SGB plane_lisa data)" },
+  { id = "pf0a:7:fig-5", page = "25", region = "main", note = "samples of SGB board and simplex graphs" }
+]
+tables = []  # no numbered table in this draft
+exercises = { count = 145, ranges = ["1-145"], numbering_gaps = 0, recommended = 41, research_level = ["15 [50]", "16 [48]", "67 [M48]", "125 [M48]"], no_answer_printed = [], sidecar = "inventory/units/pf0a/7.exercises.tsv" }
+equations = { count = 66, ranges = ["1-66"], note = "displayed equation numbers (1)-(66) in the main text, pp.2-35, no gaps" }
+defines = ["langford-pairs", "exact-cover-problem", "hamiltonian-cycle-problem", "majorization", "graph", "directed-graph", "orthogonal-latin-squares", "sgb-word-graph", "stanford-graphbase", "graph-coloring", "bipartite-graph", "theorem-7b", "algorithm-7b", "graph-algebra", "graphical-degree-sequence", "algorithm-7h", "lemma-7m", "corollary-7h", "hypergraph", "independent-set"]
+uses = ["dancing-links", "depth-first-search", "cayley-graph"]
+cross_refs = ["chapter 5", "section 2.2.5", "section 2.2.6", "section 2.3.4.1", "section 2.3.4.2", "section 6.5", "section 7.1.2", "section 7.2.1.4", "section 7.2.2.1", "section 7.2.2.2", "section 7.2.3", "section 7.3.3", "section 7.4.1", "section 7.5.1", "section 7.5.5", "section 7.9", "algorithm 7.2.1.1L", "theorem 2.3.4.1A", "exercise 1.2.8-36", "exercise 2.3.4.2-18", "exercise 5-21", "exercise 7.2.1.4-55", "exercise 7.2.1.4-57", "exercise 7.2.1.6-124", "exercise 7.2.2.1-00"]
+standing = "observed"
+evidence = ["sources/registry.tsv:fasc0a.ps.gz", "research/inventory/pf0a-combinatorial-intro/LOG.md", "research/inventory/pf0a-concepts/LOG.md"]
+notes = """Pre-fascicle 0a (2008 draft) of the opening of Chapter 7: the five basic questions (existence, construction, enumeration, generation, optimization) on Langford pairs; orthogonal latin squares from Ozanam and Euler to Parker's transversal method and its exact-cover reformulation; the 5757 SGB five-letter words and the graphs words(n,l,t,s); a primer of graph theory (subgraphs, isomorphism, automorphisms, distance, girth, diameter, components, Hamiltonian paths, k-coloring and Theorem B, digraphs, walks, adjacency matrices and their powers); the SGB data structures (vertex and arc nodes, ARCS/NEXT/TIP, utility fields); Algorithm B; SGB generators (roget, book, plane_miles, plane_lisa, raman, random_graph, subsets, parts, simplex, board, miles, econ, games, risc); graph algebra (complement, line graph, union, direct sum, join, Cartesian, direct, strong, odd and lexicographic products); graphical degree sequences (Havel's method as Algorithm H, majorization, Lemma M, Corollary H); networks; hypergraphs, incidence matrices, duals and r-uniform hypergraphs; covers and independent sets, independence, chromatic and clique numbers; the exact cover problem defined. The front matter also carries a draft Preface to Volume 4 (pp.v-ix); the back matter is an Index and Glossary (pp.67-74)."""

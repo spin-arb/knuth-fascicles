@@ -9,7 +9,8 @@ relations = [
   { rel = "solves", to = "satisfiability-problem", standing = "observed", evidence = "programs.html entry SAT8 (sources/registry.tsv:programs.html)" }
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:WalkSAT", match = "closeMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "wikipedia", code = "en:WalkSAT", match = "closeMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" },
+  { scheme = "wikidata", code = "Q7961996", match = "closeMatch", standing = "provisional", evidence = "Wikidata item 'WalkSAT' (local search algorithm solving boolean satisfiability), enwiki sitelink en:WalkSAT, fetched from Special:EntityData rev 1622963979 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:WalkSAT facet (closeMatch)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

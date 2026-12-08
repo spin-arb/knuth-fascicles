@@ -15,6 +15,6 @@ relations = [
   { rel = "requires", to = "bitwise-boolean-operations", standing = "observed", evidence = "pf1a p.16 eq. (79) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "provisional", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "observed", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.16, p.17: extracting and compressing the bits selected by a mask with delta-shifts, a word-level bit-manipulation method; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""

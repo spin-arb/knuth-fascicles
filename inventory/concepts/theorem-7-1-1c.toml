@@ -9,7 +9,7 @@ content = [
   { kind = "definition", text = "C is convex if [u..v] is contained in C for u, v in C (the geometric name for an ideal); the convex hull is the smallest convex set containing given vertices; [u..v] is the hull of {u, v}.", at = "pf0b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.22" },
   { kind = "theorem", text = "The convex hull of {v1..vm} is {<v1 x v2 x ... x vm> : x in M} (66), and x is in it iff x = <v1 x v2 x ... x vm>.", at = "pf0b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.22" },
   { kind = "proof", text = "By the zero-one principle, <x <v1 y ... y vm> <v1 z ... z vm>> = <v1 <xyz> v2 <xyz> ... <xyz> vm> (67), so the set is convex; with x = y the median is the point of the hull closest to x and lies in [x..z] for every z of the hull.", at = "pf0b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.22" },
-  { kind = "data", text = "(67) checked on bits for m = 2, 3.", at = "pf0b:p22", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)" }
+  { kind = "data", text = "(67) checked on bits for m = 2, 3.", at = "pf0b:p22", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (67) re-read on p.22 and checked on bits for m = 2, 3, 4 (research/verify/pf0b-content-second-reader/data/readback2-output.txt)" }
 ]
 relations = [
   { rel = "requires", to = "median-graph", standing = "observed", evidence = "pf0b p.22 (sources/registry.tsv:fasc0b.ps.gz)" }

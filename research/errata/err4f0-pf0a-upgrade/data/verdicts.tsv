@@ -1,0 +1,31 @@
+id	rule	draft	draft_folio	read	standing	changed
+err4f0.textxt:10	b	pf0a	ix	draft folio ix (end of the draft's Preface to Volume 4) has 'cheerfully pay' on its line 9, the line the head names	observed	standing
+err4f0.textxt:11	b	pf0a	ix	line 17 of draft folio ix is the Papadimitriou epigraph citing Computational Complexity (1995)	observed	standing
+err4f0.textxt:12	none	pf0a	iv	the draft has no folio x; the only Harary 'Graph Theory (1968)' citation is the epigraph closing the fascicle preface on folio iv, which is not the page the head names, so no corresponding page holds the replaced reading	provisional	none
+err4f0.textxt:13	anchor	pf0a	3	line -13 of folio 3 is the line naming Ozanam's Recreations mathematiques without accents, the title the new note comments on; nothing is replaced	observed	standing
+err4f0.textxt:14	none	pf0a	7-9	no 'Annals of Math.' on folios 7-9 (the draft's only one is MacNeish on folio 5); line 20 of folio 8 is other text, so the cited reference entered after the draft	provisional	none
+err4f0.textxt:15	b	pf0a	8	line 22 of folio 8 ends 'coding and cryptography (see exercises 18-24)'	observed	standing
+err4f0.textxt:16	b	pf0a	13	lines -8 and -7 of folio 13 are the C_n bullet saying C_n is a graph only when n = 0 or n >= 3, the text replaced	observed	standing
+err4f0.textxt:17	b	pf0a	24	lines 5-6 of folio 24 define plane_miles adjacency by 'the smallest circle that passes through u and v does not enclose'	observed	standing
+err4f0.textxt:18	a	pf0a	28	folio 28 prints display (51), the k-cube as K_2 box K_2 box ... box K_2 (page image)	observed	standing
+err4f0.textxt:19	a	pf0a	30	folio 30 prints Algorithm H with steps H1-H4, the version the entry replaces	observed	standing
+err4f0.textxt:20	b	pf0a	32	line 8 of folio 32 cites The Stanford GraphBase (ACM Press, 1993)	observed	standing
+err4f0.textxt:21	a	pf0a	33	folio 33 prints display (60), eight clauses ending with (not x1 or not x2 or not x3) (page image), the formula the entry replaces	observed	standing
+err4f0.textxt:22	a	pf0a	36	exercise 2 on folio 36 is rated [18]	observed	standing
+err4f0.textxt:23	a	pf0a	37	exercise 18 on folio 37 is rated [M23]	observed	standing
+err4f0.textxt:24	a	pf0a	37	exercise 23 on folio 37 is rated [M21]	observed	standing
+err4f0.textxt:25	a	pf0a	39	exercise 43 and its four illustrations are on folio 39; the note concerns a printing blemish, which a draft cannot show	observed	standing
+err4f0.textxt:26	b	pf0a	41	line 2 of exercise 72 on folio 41 defines 'the ancestors' without 'inclusive'	observed	standing
+err4f0.textxt:27	b	pf0a	41	line 5 of exercise 75 on folio 41 has 't = j'	observed	standing
+err4f0.textxt:28	a	pf0a	42	exercise 78 on folio 42 is rated [M26]	observed	standing
+err4f0.textxt:29	a	pf0a	43	exercise 105 on folio 43 is rated [M34]	observed	standing
+err4f0.textxt:30	a	pf0a	44	exercise 119 on folio 44 refers to (60) and its final term (x1 or x2 or x3) with bars	observed	standing
+err4f0.textxt:47	b	pf0c	6	line -17 of pf0c folio 6 (= printed 102 - 96) ends 'compute u and v from t:' before the displays for u and v	observed	standing;summary=Adds a pointer to Section 7.1.3, formula (83), where the text introduces the bitwise formulas computing u and v from t.
+err4f0.textxt:55	b	pf0a	48	line 3 of answer 7 on folio 48 (= 135 - 87) gives the sequence (0,1,2,3,4,5,6,5,6,...,5,6,5,4,3,2,1,0) followed by 'This sequence'	observed	standing
+err4f0.textxt:56	b	pf0a	54	answer 43 on folio 54 (= 141 - 87) ends 'has girth 4'	observed	standing
+err4f0.textxt:57	b	pf0a	55	answer 60 on folio 55 (= 142 - 87) begins 'Set A ='	observed	standing
+err4f0.textxt:58	b	pf0a	57	line 7 of answer 78 on folio 57 (= 144 - 87) says the cycle lengths are all multiples of 4	observed	standing
+err4f0.textxt:59	b	pf0a	60	line 2 of answer 104 on folio 60 (= 147 - 87): 'Variables r and i mark the starting and ending row'	observed	standing
+err4f0.textxt:60	a	pf0a	60	answer 105 begins on folio 60 (= 147 - 87) with the Erdos-Gallai paragraph and continues	observed	standing
+err4f0.textxt:61	a	pf0a	61	answer 108 begins on folio 61 (= 148 - 87)	observed	standing
+err4f0.textxt:62	b	pf0a	63	line 2 of answer 133 on folio 63 (= 150 - 87) asks whether it can be drawn with fewer than 12 crossings	observed	standing

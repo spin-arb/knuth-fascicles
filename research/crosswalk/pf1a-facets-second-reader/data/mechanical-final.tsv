@@ -1,0 +1,212 @@
+concept	facet_index	scheme	code	match	standing	M1_code	M2_label	claimed_label	pinned_label
+algorithm-7-1-3b	0	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+algorithm-7-1-3b	1	msc2020	68Q25	relatedMatch	observed	pass	pass	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity
+algorithm-7-1-3r	0	msc2020	05C85	relatedMatch	observed	pass	pass	Graph algorithms (graph-theoretic aspects)	Graph algorithms (graph-theoretic aspects)
+algorithm-7-1-3r	1	acm-ccs-2012	10002950.10003624.10003633.10010917	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms	Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms
+algorithm-7-1-3t	0	msc2020	68U05	broadMatch	observed	pass	pass	Computer graphics; computational geometry (digital and algorithmic aspects)	Computer graphics; computational geometry (digital and algorithmic aspects)
+algorithm-7-1-3t	1	acm-ccs-2012	10010147.10010371.10010372.10010373	relatedMatch	observed	pass	pass	Computing methodologies → Computer graphics → Rendering → Rasterization	Computing methodologies → Computer graphics → Rendering → Rasterization
+algorithm-7-1-3v	0	msc2020	05C85	relatedMatch	observed	pass	pass	Graph algorithms (graph-theoretic aspects)	Graph algorithms (graph-theoretic aspects)
+algorithm-7-1-3v	1	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms → Data structures design and analysis	Theory of computation → Design and analysis of algorithms → Data structures design and analysis
+algorithm-7-1-3v	2	wikidata	Q4312352	broadMatch	observed	pass	pass	Lowest common ancestor	lowest common ancestor | term in computer science | enwiki=Lowest common ancestor
+algorithm-7-1-3v	3	wikipedia	en:Lowest_common_ancestor	broadMatch	observed	pass	pass	Q4312352	wikibase_item=Q4312352
+basic-ram	0	msc2020	68Q06	relatedMatch	observed	pass	pass	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity
+basic-ram	1	acm-ccs-2012	10003752.10003753.10010622	relatedMatch	observed	pass	pass	Theory of computation → Models of computation → Abstract machines	Theory of computation → Models of computation → Abstract machines
+basic-ram	2	wikidata	Q48970419	closeMatch	observed	pass	pass	Word RAM	Word RAM | model of computation in computer science | enwiki=Word RAM
+basic-ram	3	wikipedia	en:Word_RAM	closeMatch	observed	pass	pass	Q48970419	wikibase_item=Q48970419
+binary-logarithm-function	0	oeis	A000523	exactMatch	observed	pass	pass	a(n) = floor(log_2(n)).	a(n) = floor(log_2(n)).
+binary-logarithm-function	1	oeis	A053644	relatedMatch	observed	pass	pass	Most significant bit of n, msb(n); largest power of 2 less than or equal to n; write n in binary and change all but the first digit to zero.	Most significant bit of n, msb(n); largest power of 2 less than or equal to n; write n in binary and change all but the first digit to zero.
+binary-logarithm-function	2	msc2020	11A63	relatedMatch	observed	pass	pass	Radix representation; digital problems	Radix representation; digital problems
+binary-logarithm-function	3	wikidata	Q5449888	broadMatch	observed	pass	pass	Find first set	find first set and related operations | family of related bitwise operations on machine words | enwiki=Find first set
+binary-logarithm-function	4	wikipedia	en:Find_first_set	broadMatch	observed	pass	pass	Q5449888	wikibase_item=Q5449888
+binary-logarithm-function	5	wikidata	Q581168	relatedMatch	observed	pass	pass	Binary logarithm	binary logarithm | mathematical function | enwiki=Binary logarithm
+binary-logarithm-function	6	wikipedia	en:Binary_logarithm	relatedMatch	observed	pass	pass	Q581168	wikibase_item=Q581168
+bit-extraction-by-delta-shifts	0	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+bit-mapping-by-cyclic-delta-shifts	0	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+bit-permutation-by-delta-swaps	0	msc2020	05A05	relatedMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+bit-permutation-by-delta-swaps	1	acm-ccs-2012	10002950.10003624.10003625.10003627	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+bit-reversal	0	oeis	A030101	relatedMatch	observed	pass	pass	a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.	a(n) is the number produced when n is converted to binary digits, the binary digits are reversed and then converted back into a decimal number.
+bit-reversal	1	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+bit-reversal	2	wikidata	Q4918660	relatedMatch	observed	pass	pass	Bit-reversal permutation	bit-reversal permutation | permutation that reverses binary numbers | enwiki=Bit-reversal permutation
+bit-reversal	3	wikipedia	en:Bit-reversal_permutation	relatedMatch	observed	pass	pass	Q4918660	wikibase_item=Q4918660
+bitwise-boolean-operations	0	msc2020	06E30	relatedMatch	observed	pass	pass	Boolean functions	Boolean functions
+bitwise-boolean-operations	1	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+bitwise-boolean-operations	2	acm-ccs-2012	10010147.10010148.10010149.10010160	relatedMatch	observed	pass	pass	Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms	Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms
+bitwise-boolean-operations	3	wikidata	Q879126	closeMatch	observed	pass	pass	Bitwise operation	bitwise operation | computer operation that operates on values at the level of their individual bits | enwiki=Bitwise operation
+bitwise-boolean-operations	4	wikipedia	en:Bitwise_operation	closeMatch	observed	pass	pass	Q879126	wikibase_item=Q879126
+branchless-computation	0	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+branchless-computation	1	msc2020	68M07	relatedMatch	observed	pass	pass	Mathematical problems of computer architecture	Mathematical problems of computer architecture
+broadword-chain	0	msc2020	68Q06	relatedMatch	observed	pass	pass	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity
+broadword-chain	1	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+broadword-chain	2	acm-ccs-2012	10003752.10003777.10003781	relatedMatch	observed	pass	pass	Theory of computation → Computational complexity and cryptography → Circuit complexity	Theory of computation → Computational complexity and cryptography → Circuit complexity
+broadword-computing	0	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+broadword-computing	1	msc2020	68Q25	relatedMatch	observed	pass	pass	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity
+bytewise-comparison	0	msc2020	68W10	relatedMatch	observed	pass	pass	Parallel algorithms in computer science	Parallel algorithms in computer science
+bytewise-comparison	1	acm-ccs-2012	10003752.10003809.10010170	relatedMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms → Parallel algorithms	Theory of computation → Design and analysis of algorithms → Parallel algorithms
+bytewise-comparison	2	wikidata	Q3460296	broadMatch	observed	pass	pass	SWAR	SWAR | Parallel processing technique | enwiki=SWAR
+bytewise-comparison	3	wikipedia	en:SWAR	broadMatch	observed	pass	pass	Q3460296	wikibase_item=Q3460296
+cellular-automaton-3x3	0	msc2020	68Q80	broadMatch	observed	pass	pass	Cellular automata (computational aspects)	Cellular automata (computational aspects)
+cellular-automaton-3x3	1	msc2020	37B15	relatedMatch	observed	pass	pass	Dynamical aspects of cellular automata	Dynamical aspects of cellular automata
+cellular-automaton-3x3	2	wikidata	Q189156	broadMatch	observed	pass	pass	Cellular automaton	cellular automaton | discrete model studied in computability theory, mathematics, physics, complexity science, theoretical biology and microstructure modeling | enwiki=Cellular automaton
+cellular-automaton-3x3	3	wikipedia	en:Cellular_automaton	broadMatch	observed	pass	pass	Q189156	wikibase_item=Q189156
+cellular-automaton-3x3	4	wikidata	Q244615	relatedMatch	observed	pass	pass	Conway's Game of Life	Conway's Game of Life | two-dimensional cellular automaton devised by J. H. Conway in 1970 | enwiki=Conway's Game of Life
+cellular-automaton-3x3	5	wikipedia	en:Conway's_Game_of_Life	relatedMatch	observed	pass	pass	Q244615	wikibase_item=Q244615
+corollary-7-1-3i	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+corollary-7-1-3l	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+corollary-7-1-3m	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+corollary-7-1-3w	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+corollary-7-1-3w	1	msc2020	06E30	relatedMatch	observed	pass	pass	Boolean functions	Boolean functions
+cyclic-redundancy-check	0	msc2020	94B15	relatedMatch	observed	pass	pass	Cyclic codes	Cyclic codes
+cyclic-redundancy-check	1	acm-ccs-2012	10003033.10003083.10003095.10010752	relatedMatch	observed	pass	pass	Networks → Network properties → Network reliability → Error detection and error correction	Networks → Network properties → Network reliability → Error detection and error correction
+cyclic-redundancy-check	2	wikidata	Q245471	broadMatch	observed	pass	pass	Cyclic redundancy check	cyclic redundancy check | type of hash function used to detect errors in data storage or transmission | enwiki=Cyclic redundancy check
+cyclic-redundancy-check	3	wikipedia	en:Cyclic_redundancy_check	broadMatch	observed	pass	pass	Q245471	wikibase_item=Q245471
+delta-swap	0	msc2020	05A05	relatedMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+delta-swap	1	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+edge-parity-filling	0	msc2020	68U05	relatedMatch	observed	pass	pass	Computer graphics; computational geometry (digital and algorithmic aspects)	Computer graphics; computational geometry (digital and algorithmic aspects)
+edge-parity-filling	1	acm-ccs-2012	10010147.10010371.10010372.10010373	relatedMatch	observed	pass	pass	Computing methodologies → Computer graphics → Rendering → Rasterization	Computing methodologies → Computer graphics → Rendering → Rasterization
+edge-parity-filling	2	wikidata	Q260928	relatedMatch	observed	pass	pass	Jordan curve theorem	Jordan curve theorem | theorem stating that a closed curve divides the plane into two regions | enwiki=Jordan curve theorem
+edge-parity-filling	3	wikipedia	en:Jordan_curve_theorem	relatedMatch	observed	pass	pass	Q260928	wikibase_item=Q260928
+endianness	0	msc2020	68M07	relatedMatch	observed	pass	pass	Mathematical problems of computer architecture	Mathematical problems of computer architecture
+endianness	1	wikidata	Q339338	exactMatch	observed	pass	pass	Endianness	endianness | the order of the bytes, comprising a digital word, in computer memory, based on significance | enwiki=Endianness
+endianness	2	wikipedia	en:Endianness	exactMatch	observed	pass	pass	Q339338	wikibase_item=Q339338
+fredman-willard-msb	0	msc2020	68Q25	relatedMatch	observed	pass	pass	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity
+fredman-willard-msb	1	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+gospers-hack	0	acm-ccs-2012	10002950.10003624.10003625.10003627	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+gospers-hack	1	msc2020	05A05	relatedMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+guo-hall-thinning	0	msc2020	68U10	relatedMatch	observed	pass	pass	Computing methodologies for image processing	Computing methodologies for image processing
+guo-hall-thinning	1	msc2020	68T45	relatedMatch	observed	pass	pass	Machine vision and scene understanding	Machine vision and scene understanding
+guo-hall-thinning	2	msc2020	54H30	relatedMatch	observed	pass	pass	Applications of general topology to computer science (e.g., digital topology, image processing)	Applications of general topology to computer science (e.g., digital topology, image processing)
+guo-hall-thinning	3	wikidata	Q786441	relatedMatch	observed	pass	pass	Topological skeleton	topological skeleton | one-dimensional approximation to a given shape | enwiki=Topological skeleton
+guo-hall-thinning	4	wikipedia	en:Topological_skeleton	relatedMatch	observed	pass	pass	Q786441	wikibase_item=Q786441
+lemma-7-1-3a	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+lemma-7-1-3b	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+lemma-7-1-3b	1	acm-ccs-2012	10003752.10003809.10010055.10010058	relatedMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms → Streaming, sublinear and near linear time algorithms → Lower bounds and information complexity	Theory of computation → Design and analysis of algorithms → Streaming, sublinear and near linear time algorithms → Lower bounds and information complexity
+levialdi-shrinking	0	msc2020	68U10	relatedMatch	observed	pass	pass	Computing methodologies for image processing	Computing methodologies for image processing
+levialdi-shrinking	1	msc2020	54H30	relatedMatch	observed	pass	pass	Applications of general topology to computer science (e.g., digital topology, image processing)	Applications of general topology to computer science (e.g., digital topology, image processing)
+lukasiewicz-three-valued-logic	0	msc2020	03B50	broadMatch	observed	pass	pass	Many-valued logic	Many-valued logic
+lukasiewicz-three-valued-logic	1	wikidata	Q8080919	broadMatch	observed	pass	pass	Łukasiewicz logic	Łukasiewicz logic | many-valued logic | enwiki=Łukasiewicz logic
+lukasiewicz-three-valued-logic	2	wikipedia	en:Łukasiewicz_logic	broadMatch	observed	pass	pass	Q8080919	wikibase_item=Q8080919
+lukasiewicz-three-valued-logic	3	wikidata	Q185443	broadMatch	observed	pass	pass	Three-valued logic	three-valued logic | logic system in which there are three truth values indicating true, false and some indeterminate third value | enwiki=Three-valued logic
+lukasiewicz-three-valued-logic	4	wikipedia	en:Three-valued_logic	broadMatch	observed	pass	pass	Q185443	wikibase_item=Q185443
+magic-masks	0	msc2020	06E30	relatedMatch	observed	pass	pass	Boolean functions	Boolean functions
+minimal-excludant	0	msc2020	91A46	relatedMatch	observed	pass	pass	Combinatorial games	Combinatorial games
+minimal-excludant	1	wikidata	Q6825699	exactMatch	observed	pass	pass	Mex (mathematics)	mex | the minimum value of the complement set | enwiki=Mex (mathematics)
+minimal-excludant	2	wikipedia	en:Mex_(mathematics)	exactMatch	observed	pass	pass	Q6825699	wikibase_item=Q6825699
+minimal-excludant	3	wikidata	Q1687147	relatedMatch	observed	pass	pass	Sprague–Grundy theorem	Sprague–Grundy theorem | theorem in combinatorial game theory that every impartial game position is equivalent to a position in the game of nim | enwiki=Sprague–Grundy theorem
+minimal-excludant	4	wikipedia	en:Sprague–Grundy_theorem	relatedMatch	observed	pass	pass	Q1687147	wikibase_item=Q1687147
+moody-hollis-maximal-cliques	0	msc2020	05C69	relatedMatch	observed	pass	pass	Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)	Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)
+moody-hollis-maximal-cliques	1	acm-ccs-2012	10002950.10003624.10003633.10010917	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms	Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms
+moody-hollis-maximal-cliques	2	wikidata	Q1196873	broadMatch	observed	pass	pass	Clique problem	clique problem | computational problem of finding cliques in a graph | enwiki=Clique problem
+moody-hollis-maximal-cliques	3	wikipedia	en:Clique_problem	broadMatch	observed	pass	pass	Q1196873	wikibase_item=Q1196873
+mor-mxor-instructions	0	msc2020	68M07	relatedMatch	observed	pass	pass	Mathematical problems of computer architecture	Mathematical problems of computer architecture
+mor-mxor-instructions	1	msc2020	12E20	relatedMatch	observed	pass	pass	Finite fields (field-theoretic aspects)	Finite fields (field-theoretic aspects)
+navigation-pile	0	msc2020	68P05	broadMatch	observed	pass	pass	Data structures	Data structures
+navigation-pile	1	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms → Data structures design and analysis	Theory of computation → Design and analysis of algorithms → Data structures design and analysis
+nearest-common-ancestor-problem	0	msc2020	05C05	relatedMatch	observed	pass	pass	Trees	Trees
+nearest-common-ancestor-problem	1	acm-ccs-2012	10002950.10003624.10003633.10003634	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Trees	Mathematics of computing → Discrete mathematics → Graph theory → Trees
+nearest-common-ancestor-problem	2	wikidata	Q4312352	exactMatch	observed	pass	pass	Lowest common ancestor	lowest common ancestor | term in computer science | enwiki=Lowest common ancestor
+nearest-common-ancestor-problem	3	wikipedia	en:Lowest_common_ancestor	exactMatch	observed	pass	pass	Q4312352	wikibase_item=Q4312352
+negafibonacci-number-system	0	oeis	A215022	exactMatch	observed	pass	pass	NegaFibonacci representation code for n.	NegaFibonacci representation code for n.
+negafibonacci-number-system	1	oeis	A215023	closeMatch	observed	pass	pass	NegaFibonacci representation for -n.	NegaFibonacci representation for -n.
+negafibonacci-number-system	2	msc2020	11A67	broadMatch	observed	pass	pass	Other number representations	Other number representations
+negafibonacci-number-system	3	msc2020	11B39	relatedMatch	observed	pass	pass	Fibonacci and Lucas numbers and polynomials and generalizations	Fibonacci and Lucas numbers and polynomials and generalizations
+negafibonacci-number-system	4	wikidata	Q16254296	exactMatch	observed	pass	pass	Negafibonacci coding	NegaFibonacci coding | None | enwiki=Negafibonacci coding
+negafibonacci-number-system	5	wikipedia	en:Negafibonacci_coding	exactMatch	observed	pass	pass	Q16254296	wikibase_item=Q16254296
+nim-multiplication	0	oeis	A051775	exactMatch	observed	pass	pass	Table T(n,m) = Nim-product of n and m, read by antidiagonals, for n >= 0, m >= 0.	Table T(n,m) = Nim-product of n and m, read by antidiagonals, for n >= 0, m >= 0.
+nim-multiplication	1	msc2020	12E20	relatedMatch	observed	pass	pass	Finite fields (field-theoretic aspects)	Finite fields (field-theoretic aspects)
+nim-multiplication	2	msc2020	91A46	relatedMatch	observed	pass	pass	Combinatorial games	Combinatorial games
+nim-multiplication	3	wikidata	Q2392819	broadMatch	observed	pass	pass	Nimber	nimber | number used in combinatorial game theory | enwiki=Nimber
+nim-multiplication	4	wikipedia	en:Nimber	broadMatch	observed	pass	pass	Q2392819	wikibase_item=Q2392819
+nim-sum	0	oeis	A003987	exactMatch	observed	pass	pass	Table of n XOR m (or Nim-sum of n and m) read by antidiagonals with m>=0, n>=0.	Table of n XOR m (or Nim-sum of n and m) read by antidiagonals with m>=0, n>=0.
+nim-sum	1	msc2020	91A46	relatedMatch	observed	pass	pass	Combinatorial games	Combinatorial games
+nim-sum	2	wikidata	Q498186	broadMatch	observed	pass	pass	Exclusive or	exclusive or | true when either but not both inputs are true | enwiki=Exclusive or
+nim-sum	3	wikipedia	en:Exclusive_or	broadMatch	observed	pass	pass	Q498186	wikibase_item=Q498186
+nim-sum	4	wikidata	Q2392819	relatedMatch	observed	pass	pass	Nimber	nimber | number used in combinatorial game theory | enwiki=Nimber
+nim-sum	5	wikipedia	en:Nimber	relatedMatch	observed	pass	pass	Q2392819	wikibase_item=Q2392819
+nim	0	msc2020	91A46	broadMatch	observed	pass	pass	Combinatorial games	Combinatorial games
+nim	1	acm-ccs-2012	10003752.10010070.10010099.10010100	relatedMatch	observed	pass	pass	Theory of computation → Theory and algorithms for application domains → Algorithmic game theory and mechanism design → Algorithmic game theory	Theory of computation → Theory and algorithms for application domains → Algorithmic game theory and mechanism design → Algorithmic game theory
+nim	2	wikidata	Q724409	exactMatch	observed	pass	pass	Nim	Nim | game of strategy | enwiki=Nim
+nim	3	wikipedia	en:Nim	exactMatch	observed	pass	pass	Q724409	wikibase_item=Q724409
+nim	4	wikidata	Q1687147	relatedMatch	observed	pass	pass	Sprague–Grundy theorem	Sprague–Grundy theorem | theorem in combinatorial game theory that every impartial game position is equivalent to a position in the game of nim | enwiki=Sprague–Grundy theorem
+nim	5	wikipedia	en:Sprague–Grundy_theorem	relatedMatch	observed	pass	pass	Q1687147	wikibase_item=Q1687147
+packing-and-unpacking	0	msc2020	68P05	relatedMatch	observed	pass	pass	Data structures	Data structures
+packing-and-unpacking	1	msc2020	68P20	relatedMatch	observed	pass	pass	Information storage and retrieval of data	Information storage and retrieval of data
+packing-and-unpacking	2	wikidata	Q2374485	closeMatch	observed	pass	pass	Bit field	bit field | data structure used in computer programming | enwiki=Bit field
+packing-and-unpacking	3	wikipedia	en:Bit_field	closeMatch	observed	pass	pass	Q2374485	wikibase_item=Q2374485
+packing-and-unpacking	4	wikidata	Q1992074	relatedMatch	observed	pass	pass	Bit array	bit array | array data structure that compactly stores bits | enwiki=Bit array
+packing-and-unpacking	5	wikipedia	en:Bit_array	relatedMatch	observed	pass	pass	Q1992074	wikibase_item=Q1992074
+pattern-01r-detection	0	msc2020	68R15	relatedMatch	observed	pass	pass	Combinatorics on words	Combinatorics on words
+pattern-01r-detection	1	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+pentagrid	0	msc2020	52C20	relatedMatch	observed	pass	pass	Tilings in \(2\) dimensions (aspects of discrete geometry)	Tilings in \(2\) dimensions (aspects of discrete geometry)
+pentagrid	1	msc2020	51M10	relatedMatch	observed	pass	pass	Hyperbolic and elliptic geometries (general) and generalizations	Hyperbolic and elliptic geometries (general) and generalizations
+pentagrid	2	msc2020	05B45	relatedMatch	observed	pass	pass	Combinatorial aspects of tessellation and tiling problems	Combinatorial aspects of tessellation and tiling problems
+pentagrid	3	wikidata	Q7100400	closeMatch	observed	pass	pass	Order-4 pentagonal tiling	Order-4 pentagonal tiling | Regular tiling of the hyperbolic plane | enwiki=Order-4 pentagonal tiling
+pentagrid	4	wikipedia	en:Order-4_pentagonal_tiling	closeMatch	observed	pass	pass	Q7100400	wikibase_item=Q7100400
+perfect-shuffle	0	oeis	A000695	relatedMatch	observed	pass	pass	Moser-de Bruijn sequence: sums of distinct powers of 4.	Moser-de Bruijn sequence: sums of distinct powers of 4.
+perfect-shuffle	1	msc2020	05A05	relatedMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+perfect-shuffle	2	wikidata	Q135766	relatedMatch	observed	pass	pass	Z-order curve	Z-order curve | function which maps multidimensional data to one dimension while preserving locality of the data points | enwiki=Z-order curve
+perfect-shuffle	3	wikipedia	en:Z-order_curve	relatedMatch	observed	pass	pass	Q135766	wikibase_item=Q135766
+perfect-shuffle	4	wikidata	Q28405345	relatedMatch	observed	pass	pass	Moser–de Bruijn sequence	Moser–De Bruijn sequence | number, sum of distinct powers of 4 | enwiki=Moser–de Bruijn sequence
+perfect-shuffle	5	wikipedia	en:Moser–de_Bruijn_sequence	relatedMatch	observed	pass	pass	Q28405345	wikibase_item=Q28405345
+permutation-network	0	acm-ccs-2012	10010520.10010521.10010528.10010530	relatedMatch	observed	pass	pass	Computer systems organization → Architectures → Parallel architectures → Interconnection architectures	Computer systems organization → Architectures → Parallel architectures → Interconnection architectures
+permutation-network	1	msc2020	68M07	relatedMatch	observed	pass	pass	Mathematical problems of computer architecture	Mathematical problems of computer architecture
+permutation-network	2	msc2020	05A05	relatedMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+pixel-algebra	0	msc2020	68U10	relatedMatch	observed	pass	pass	Computing methodologies for image processing	Computing methodologies for image processing
+pixel-algebra	1	acm-ccs-2012	10010147.10010371.10010382.10010383	relatedMatch	observed	pass	pass	Computing methodologies → Computer graphics → Image manipulation → Image processing	Computing methodologies → Computer graphics → Image manipulation → Image processing
+range-minimum-query	0	msc2020	68P05	relatedMatch	observed	pass	pass	Data structures	Data structures
+range-minimum-query	1	msc2020	68P10	relatedMatch	observed	pass	pass	Searching and sorting	Searching and sorting
+range-minimum-query	2	wikidata	Q2130898	exactMatch	observed	pass	pass	Range minimum query	Range Minimum Query | solves the problem of finding the minimal value in a sub-array of an array of comparable objects | enwiki=Range minimum query
+range-minimum-query	3	wikipedia	en:Range_minimum_query	exactMatch	observed	pass	pass	Q2130898	wikibase_item=Q2130898
+range-minimum-query	4	wikidata	Q5047286	relatedMatch	observed	pass	pass	Cartesian tree	Cartesian tree | binary tree derived from a sequence of numbers | enwiki=Cartesian tree
+range-minimum-query	5	wikipedia	en:Cartesian_tree	relatedMatch	observed	pass	pass	Q5047286	wikibase_item=Q5047286
+reachability-problem	0	msc2020	05C85	relatedMatch	observed	pass	pass	Graph algorithms (graph-theoretic aspects)	Graph algorithms (graph-theoretic aspects)
+reachability-problem	1	msc2020	05C38	relatedMatch	observed	pass	pass	Paths and cycles	Paths and cycles
+reachability-problem	2	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems	Mathematics of computing → Discrete mathematics → Graph theory → Paths and connectivity problems
+reachability-problem	3	wikidata	Q1361526	exactMatch	observed	pass	pass	Reachability	reachability | whether one vertex can be reached from another in a graph | enwiki=Reachability
+reachability-problem	4	wikipedia	en:Reachability	exactMatch	observed	pass	pass	Q1361526	wikibase_item=Q1361526
+reachability-problem	5	wikidata	Q1501387	relatedMatch	observed	pass	pass	Transitive closure	transitive closure | operation on binary relations | enwiki=Transitive closure
+reachability-problem	6	wikipedia	en:Transitive_closure	relatedMatch	observed	pass	pass	Q1501387	wikibase_item=Q1501387
+rightmost-bit-operations	0	oeis	A006519	relatedMatch	observed	pass	pass	Highest power of 2 dividing n.	Highest power of 2 dividing n.
+rightmost-bit-operations	1	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+rightmost-bit-operations	2	wikidata	Q540627	broadMatch	observed	pass	pass	Bit manipulation	Bit manipulation | algorithmically modifying data below the word level | enwiki=Bit manipulation
+rightmost-bit-operations	3	wikipedia	en:Bit_manipulation	broadMatch	observed	pass	pass	Q540627	wikibase_item=Q540627
+ruler-function	0	oeis	A007814	exactMatch	observed	pass	pass	Exponent of highest power of 2 dividing n, a.k.a. the binary carry sequence, the ruler sequence, or the 2-adic valuation of n.	Exponent of highest power of 2 dividing n, a.k.a. the binary carry sequence, the ruler sequence, or the 2-adic valuation of n.
+ruler-function	1	oeis	A001511	closeMatch	observed	pass	pass	The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.	The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.
+ruler-function	2	msc2020	11A63	relatedMatch	observed	pass	pass	Radix representation; digital problems	Radix representation; digital problems
+ruler-function	3	wikidata	Q5449888	broadMatch	observed	pass	pass	Find first set	find first set and related operations | family of related bitwise operations on machine words | enwiki=Find first set
+ruler-function	4	wikipedia	en:Find_first_set	broadMatch	observed	pass	pass	Q5449888	wikibase_item=Q5449888
+scattered-accumulator	0	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+sheep-and-goats-operation	0	msc2020	05A05	relatedMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+sideways-addition	0	oeis	A000120	exactMatch	observed	pass	pass	Ones-counting sequence: number of 1's in binary expansion of n (or the binary weight of n).	Ones-counting sequence: number of 1's in binary expansion of n (or the binary weight of n).
+sideways-addition	1	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+sideways-addition	2	wikidata	Q5645805	exactMatch	observed	pass	pass	Hamming weight	Hamming weight | number of nonzero symbols in a string | enwiki=Hamming weight
+sideways-addition	3	wikipedia	en:Hamming_weight	exactMatch	observed	pass	pass	Q5645805	wikibase_item=Q5645805
+sideways-heap	0	msc2020	68P05	broadMatch	observed	pass	pass	Data structures	Data structures
+sideways-heap	1	msc2020	05C05	relatedMatch	observed	pass	pass	Trees	Trees
+sideways-heap	2	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms → Data structures design and analysis	Theory of computation → Design and analysis of algorithms → Data structures design and analysis
+squine	0	msc2020	65D17	relatedMatch	observed	pass	pass	Computer-aided design (modeling of curves and surfaces)	Computer-aided design (modeling of curves and surfaces)
+squine	1	acm-ccs-2012	10010147.10010371.10010396.10010399	relatedMatch	observed	pass	pass	Computing methodologies → Computer graphics → Shape modeling → Parametric curve and surface models	Computing methodologies → Computer graphics → Shape modeling → Parametric curve and surface models
+squine	2	wikidata	Q214728	broadMatch	observed	pass	pass	Bézier curve	Bézier curve | curve used in computer graphics and related fields | enwiki=Bézier curve
+squine	3	wikipedia	en:Bézier_curve	broadMatch	observed	pass	pass	Q214728	wikibase_item=Q214728
+submask-enumeration	0	acm-ccs-2012	10002950.10003624.10003625.10003627	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+submask-enumeration	1	msc2020	05A05	relatedMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+surroundedness-tree	0	msc2020	68U10	relatedMatch	observed	pass	pass	Computing methodologies for image processing	Computing methodologies for image processing
+surroundedness-tree	1	msc2020	54H30	relatedMatch	observed	pass	pass	Applications of general topology to computer science (e.g., digital topology, image processing)	Applications of general topology to computer science (e.g., digital topology, image processing)
+surroundedness-tree	2	msc2020	68U03	relatedMatch	observed	pass	pass	Computational aspects of digital topology	Computational aspects of digital topology
+surroundedness-tree	3	wikidata	Q3136397	relatedMatch	observed	pass	pass	Connected-component labeling	connected-component labeling | algorithm for finding contiguous subsets of pixels in a digital image | enwiki=Connected-component labeling
+surroundedness-tree	4	wikipedia	en:Connected-component_labeling	relatedMatch	observed	pass	pass	Q3136397	wikibase_item=Q3136397
+swar	0	msc2020	68W10	relatedMatch	observed	pass	pass	Parallel algorithms in computer science	Parallel algorithms in computer science
+swar	1	acm-ccs-2012	10003752.10003809.10010170	relatedMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms → Parallel algorithms	Theory of computation → Design and analysis of algorithms → Parallel algorithms
+swar	2	wikidata	Q3460296	exactMatch	observed	pass	pass	SWAR	SWAR | Parallel processing technique | enwiki=SWAR
+swar	3	wikipedia	en:SWAR	exactMatch	observed	pass	pass	Q3460296	wikibase_item=Q3460296
+ternary-to-two-bit-encoding	0	msc2020	06E30	relatedMatch	observed	pass	pass	Boolean functions	Boolean functions
+ternary-to-two-bit-encoding	1	msc2020	94C11	relatedMatch	observed	pass	pass	Switching theory, applications of Boolean algebras to circuits and networks	Switching theory, applications of Boolean algebras to circuits and networks
+theorem-7-1-3p-prime	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+theorem-7-1-3p	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+theorem-7-1-3r-prime	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+theorem-7-1-3r	0	msc2020	68Q17	relatedMatch	observed	pass	pass	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+two-adic-integers	0	msc2020	11E95	relatedMatch	provisional	pass	pass	\(p\)-adic theory	\(p\)-adic theory
+two-adic-integers	1	msc2020	11D88	relatedMatch	provisional	pass	pass	\(p\)-adic and power series fields	\(p\)-adic and power series fields
+two-adic-integers	2	wikidata	Q311627	broadMatch	observed	pass	pass	P-adic number	p-adic number | number system for a prime p which extends the ordinary arithmetic of the rational numbers in a different way from the extension of the rational number system to the real and complex number systems | enwiki=P-adic number
+two-adic-integers	3	wikipedia	en:P-adic_number	broadMatch	observed	pass	pass	Q311627	wikibase_item=Q311627
+zero-byte-test	0	msc2020	68W01	broadMatch	observed	pass	pass	General topics in the theory of algorithms	General topics in the theory of algorithms
+zero-byte-test	1	msc2020	68P10	relatedMatch	observed	pass	pass	Searching and sorting	Searching and sorting

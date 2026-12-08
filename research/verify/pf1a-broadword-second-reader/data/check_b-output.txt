@@ -1,0 +1,15 @@
+PASS  swar#6/bytewise#11 (87),(88),(89), ans 88, 90, 92, 93, (91), (93), ans 96 <=: all 2^24 pairs, b=4 n=3  0 failing pairs (last reason 0)
+PASS  swar#6/bytewise#11 same formulas, 65536 byte pairs x 8 positions + 2e5 random, 64-bit  0 failing
+PASS  zero-byte-test#2 (90) rightmost zero byte and (91) with c*l, c = 1..128, adversarial words  0 failing
+PASS  bytewise#10 (91) with c = 129 fails at x = 0 (t = 0)  
+PASS  zero-byte-test#2 (92) beaching/belching  be*ching
+PASS  zero-byte-test#3/swar#6 (94) a = #2040810204081, three shift-adds equal it, top byte = flag pattern for all 256  
+PASS  zero-byte-test#2 answer 94 first paragraph  0 failing
+PASS  bytewise#8/#9 answer 94 general clause vs execution  b=3 n=3: clause mismatches=88960, theorem failures=0, constants with clause exact for all x=85, existence-test characterisation failures=0
+PASS  bytewise#8/#9 answer 94 general clause vs execution  b=4 n=3: clause mismatches=6011904, theorem failures=0, constants with clause exact for all x=585, existence-test characterisation failures=0
+PASS  bytewise#8/#9 answer 94 general clause vs execution  b=8 n=2: clause mismatches=1069531136, theorem failures=0, constants with clause exact for all x=16513, existence-test characterisation failures=0
+PASS  bytewise#9 characterisation counts 16513 constants  16513
+PASS  zero-byte-test#4 byte model  disagreements=16384 of 131072, with l_j>=128: 16384, at l_j=128: 1 (outside x_j=0,b_j=1: 0); my condition failures=0
+PASS  bytewise#8/#9, zero-byte-test#4 named counterexamples (L=129: byte t_0 = 0, the whole word is not 0)  L=128*l,x=0: t=#0000000000000080; L=129,x=0: t=9259542123273814016; L=#8101,x=#ffffffffffff0001: t=0; x=0,l=#c80a: byte1=0
+
+13 of 13 checks pass

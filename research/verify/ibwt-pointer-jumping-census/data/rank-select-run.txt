@@ -1,0 +1,9 @@
+(91) exact zero-byte flags, all byte pairs in 3 lane pairs x 4 backgrounds	checks=786432	failures=0
+(91) exact zero-byte flags, 200000 random words with planted zeros	checks=200000	failures=0
+(90) rightmost zero byte (or none) agrees, same words	checks=200000	failures=0
+(90) full flag set differs from exact (expected; why rank needs (91))	words=200000	differing=1022
+(93) exact bytewise x_j < y_j, all byte pairs in lanes 0,3,7 x 4 backgrounds	checks=786432	failures=0
+byte rank (91)+(62) and select (91)+(62)+(93), all 256 c, 64 words each, all i and k	checks=213327	failures=0
+bridge (ours): inverse BWT by Wyllie list ranking over LF with word rank, 300 random texts	checks=300	failures=0
+bridge pointer-jumping rounds, max over texts of length <= 400	9
+TOTAL failures=0

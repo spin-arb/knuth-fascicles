@@ -9,7 +9,8 @@ relations = [
   { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "provisional", evidence = "pf8a:7.2.2.4 p.42 (sources/registry.tsv:fasc8a.ps.gz) placement as a subsection of 7.2.2.4 only; body is a placeholder" }
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Color-coding", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "wikipedia", code = "en:Color-coding", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" },
+  { scheme = "wikidata", code = "Q5148529", match = "exactMatch", standing = "provisional", evidence = "Wikidata item 'Color-coding' (computer science and graph theory method), enwiki sitelink en:Color-coding, fetched from Special:EntityData rev 2183634585 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Color-coding facet (exactMatch); the record notes that the subsection body is not yet written, so the match rests on the heading alone" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

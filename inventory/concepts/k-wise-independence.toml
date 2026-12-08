@@ -1,0 +1,19 @@
+id = "k-wise-independence"
+label = "Independence and k-wise independence of random variables"
+aliases = ["pairwise independence", "independent random variables", "independent events"]
+type = "mathematical-object"
+summary = """Random variables are independent when their joint probabilities factor; a system is k-wise independent when every k of its variables are independent. (k+1)-wise independence implies k-wise but not conversely; events are independent when their indicator variables are."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "X1, ..., Xk are independent if Pr(X1 = x1 and ... and Xk = xk) = Pr(X1 = x1) ... Pr(Xk = xk) for all (x1, ..., xk); a system of n variables is k-wise independent if no k of them are dependent.", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
+  { kind = "theorem", text = "Pairwise independence does not imply that three variables are independent (exercise 6); k-wise independence does not imply (k+1)-wise independence, but (k+1)-wise does imply k-wise.", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
+  { kind = "theorem", text = "Events A1, ..., Ak are independent (their indicators are) if and only if Pr(intersection of Aj, j in J) = product of Pr(Aj), j in J, for every J subset of {1..k} (exercise 20); A and B are independent iff Pr(A | B) = Pr(A).", at = "pf5a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.2" },
+  { kind = "example", text = "The top and bottom cards of a shuffled pack are not independent: Pr(T = t and B = b) differs from 1/52^2 for every t and b.", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
+]
+relations = [
+  { rel = "requires", to = "random-variable", standing = "observed", evidence = "pf5a:mpr p.1 (sources/registry.tsv:fasc5a.ps.gz): defined on random variables" },
+  { rel = "requires", to = "conditional-probability", standing = "observed", evidence = "pf5a:mpr p.2 (sources/registry.tsv:fasc5a.ps.gz): characterised through Pr(A | B)" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

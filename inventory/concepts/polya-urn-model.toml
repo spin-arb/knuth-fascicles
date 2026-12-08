@@ -1,0 +1,22 @@
+id = "polya-urn-model"
+label = "Pólya's urn model"
+aliases = ["Eggenberger-Pólya urn", "Friedman's urn"]
+type = "mathematical-object"
+summary = """An urn starting with one red and one black ball; each step draws a ball at random and returns it with another of the same colour. All n+1 compositions at level n are equally likely, yet early imbalances persist; the red fraction is a martingale. Friedman's urn adds the opposite colour instead."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "construction", text = "Start with (r, b) = (1, 1); repeatedly draw a random ball, replace it, and add a ball of the same colour. Fig. P (p.7) shows the levels with branch probabilities r/(r+b) and b/(r+b).", at = "pf5a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.6" },
+  { kind = "theorem", text = "All n + 1 nodes on level n are reached with probability 1/(n + 1), and at any given step the chance of drawing red is 1/2; after a first black draw the probability that red ever overtakes black is 2 ln 2 - 1, about .386 (exercise 88).", at = "pf5a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.6" },
+  { kind = "formula", text = "The ratio r/(r + b) is a martingale: with X0 = 1 and Xn = [the nth ball is red], Zn = (X0 + ... + Xn)/(n + 2).", at = "pf5a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.6" },
+  { kind = "theorem", text = "In every generalisation that adds kn balls of the chosen colour at step n (kn possibly negative, while balls remain), red/(red + black) is still a martingale.", at = "pf5a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.39 (answer 82(a))" },
+  { kind = "history", text = "F. Eggenberger and G. Pólya, Zeitschrift für angewandte Math. und Mech. 3 (1923), 279-289.", at = "pf5a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.6" },
+  { kind = "construction", text = "Bernard Friedman's urn: add a ball of the opposite colour; the level probabilities change markedly (exercise 74), and exercise 75 asks for a martingale for it.", at = "pf5a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.19 (exercises 74-75)" },
+]
+relations = [
+  { rel = "exemplifies", to = "martingale", standing = "observed", evidence = "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): the text's first example of a martingale" },
+  { rel = "attributed-to", to = "person:g-polya", standing = "observed", evidence = "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923" },
+  { rel = "attributed-to", to = "person:f-eggenberger", standing = "observed", evidence = "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

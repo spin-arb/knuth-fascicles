@@ -8,7 +8,7 @@ occurs_in = []
 content = [
   { kind = "theorem", text = "f is expressible as a conjunction of Horn clauses iff f(x) = f(y) = 1 implies f(x AND y) = 1 for all bit vectors x, y (33).", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11" },
   { kind = "proof", text = "Necessity: if a Horn clause (x0 OR NOT x1 OR ... OR NOT xk) holds at x and y it holds at x AND y, by distributing; sufficiency: under (33) every prime clause of f is a Horn clause (exercise 44). Source: Alfred Horn, J. Symbolic Logic 16 (1951), Lemma 7.", at = "pf0b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.11" },
-  { kind = "data", text = "Checked: for n <= 3 the AND-closed sets equal the sets definable by conjunctions of Horn clauses (exhaustive), and AND-closure counts reproduce Table 3's Horn row for n <= 5.", at = "pf0b:p11", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt" }
+  { kind = "data", text = "Checked: for n <= 3 the AND-closed sets equal the sets definable by conjunctions of Horn clauses (exhaustive), and AND-closure counts reproduce Table 3's Horn row for n <= 5.", at = "pf0b:p11", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt; second reading 2026-12-08: reproduced (Horn-CNF-definable = AND-closed for n <= 3; the Horn row of Table 3 for n <= 5 by top-variable splitting; research/verify/pf0b-content-second-reader/data/extras-output.txt, tables-output.txt)" }
 ]
 relations = [
   { rel = "proves", to = "horn-function", standing = "observed", evidence = "pf0b p.11 (sources/registry.tsv:fasc0b.ps.gz)" }

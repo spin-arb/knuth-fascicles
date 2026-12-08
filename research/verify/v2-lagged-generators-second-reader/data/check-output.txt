@@ -1,0 +1,23 @@
+PASS impl-int == pinned C ran_start state + 1000 ran_arr_next, 7 seeds
+PASS impl-frac (exact units of 2^-52) == pinned C ranf_start state + 1000 outputs, 7 seeds
+PASS subtr#6 every C fractional output is an exact multiple of 2^-52 in [0,1)
+PASS ran#7 integer state[0] after 2009x1009 and 1009x2009 = 995235265 (mine, pinned C, rng.c) | mine 995235265 995235265; rng.c ['995235265', '995235265']
+PASS ran#7 both paths advance 2027081 positions
+PASS ran#7 fractional state[0] = 0.36410514377569680455 (mine exact, rng-double.c) | exact value 1639783789831909/4503599627370496 = 0.3641051437756968; exact *10^20 rounded 36410514377569680455
+PASS ran#0/#2 output = X_t..X_{t+n-1}, exit state = X_{t+n}..X_{t+n+99}; ran#3 exactly n ops; ran#1 63 short-lag operands from the new state (120 random cases)
+PASS ran#4 j-th scalar = X_{1009 floor(j/100) + j mod 100}, against naive extension and pinned C
+PASS ran#5 retained 100/1009, discarded 909, amortised 1009/100 per scalar
+PASS ran#6 reinitialisation resets the buffer pointer (pinned C after 37 draws + ran_start(5)) | [543575139, 616848525, 441688423, 506096347, 252904755]
+PASS ran#6 sentinel -1 lies outside every output (all 7000 C outputs >= 0)
+PASS subtr#0 values stay in [0, 2^30)
+PASS subtr#3 all-even state stays even; all-zero stays zero
+PASS subtr#4 X_{j-100} = (X_j + X_{j-37}) mod M on 4900 steps (inverse map)
+PASS subtr#4 toy model (lags 5,2 mod 4): window shift is a permutation of all 1024 states
+PASS subtr#5 ranf outputs are not the integer outputs divided by 2^30 (seed 310952)
+PASS subtr#2 differences of residues lie in (-2^30, 2^30), inside 32-bit signed
+PASS lagged#1 bootstrap entries even; after the increment entry 1 alone is odd (37 seeds)
+PASS lagged#2 bit_length(seed) + 69 preparation iterations; lagged#3 warm-up = 1990 positions
+PASS lagged#4 fractional bootstrap: exactly entry 1 odd in units of 2^-52
+PASS ext: parity of preparation buffer = z^e mod z^100+z^37+1, e = 2^69 (2^L + bitrev_L(seed)) (51 seeds)
+PASS ext: 2^L + bitrev_L(seed) is odd and distinct for all seeds < 2^12
+22 of 22 checks pass

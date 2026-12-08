@@ -10,8 +10,8 @@ relations = [
   { rel = "requires", to = "augmenting-path", standing = "observed", evidence = "pf14a:7.5.1 p.5 (sources/registry.tsv:fasc14a.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)" },
-  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms" }
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "observed", evidence = "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.5: bounds the current matching size against the maximum matching; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" },
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "observed", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.5: the bound drives Corollary K's running-time analysis; the theorem itself is about matchings; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

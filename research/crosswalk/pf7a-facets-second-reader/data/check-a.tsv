@@ -1,0 +1,51 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-2-2-3c	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+algorithm-7-2-2-3c	msc2020	68P05	relatedMatch	yes	Data structures
+algorithm-7-2-2-3c	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	yes	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking
+algorithm-7-2-2-3c	acm-ccs-2012	10002950.10003624.10003625.10003628	relatedMatch	yes	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-2-3d	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+algorithm-7-2-2-3d	msc2020	68W40	relatedMatch	yes	Analysis of algorithms
+algorithm-7-2-2-3d	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+algorithm-7-2-2-3s	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+algorithm-7-2-2-3s	msc2020	68T20	relatedMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+algorithm-7-2-2-3s	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	yes	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking
+algorithm-7-2-2-3s	acm-ccs-2012	10003752.10003790.10003795	relatedMatch	yes	Theory of computation → Logic → Constraint and logic programming
+constraint-satisfaction-problem	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+constraint-satisfaction-problem	msc2020	68R05	relatedMatch	yes	Combinatorics in computer science
+constraint-satisfaction-problem	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+constraint-satisfaction-problem	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	yes	Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search
+csp-direct-encoding	msc2020	68R07	broadMatch	yes	Computational aspects of satisfiability
+csp-direct-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	yes	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving
+csp-log-encoding	msc2020	68R07	broadMatch	yes	Computational aspects of satisfiability
+csp-log-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	yes	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving
+csp-order-encoding	msc2020	68R07	broadMatch	yes	Computational aspects of satisfiability
+csp-order-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	yes	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving
+csp-sat-translation	msc2020	68R07	broadMatch	yes	Computational aspects of satisfiability
+csp-sat-translation	msc2020	05C15	relatedMatch	yes	Coloring of graphs and hypergraphs
+csp-sat-translation	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	yes	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving
+csp-sat-translation	acm-ccs-2012	10002950.10003624.10003633.10003639	relatedMatch	yes	Mathematics of computing → Discrete mathematics → Graph theory → Graph coloring
+csp-support-encoding	msc2020	68R07	broadMatch	yes	Computational aspects of satisfiability
+csp-support-encoding	acm-ccs-2012	10010583.10010717.10010721.10010727	broadMatch	yes	Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving
+dancing-cells	msc2020	68P05	broadMatch	yes	Data structures
+dancing-cells	msc2020	05B40	relatedMatch	yes	Combinatorial aspects of packing and covering
+dancing-cells	acm-ccs-2012	10003752.10003809.10010031	broadMatch	yes	Theory of computation → Design and analysis of algorithms → Data structures design and analysis
+dancing-cells	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	yes	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking
+dancing-cells	wikidata	Q2393251	relatedMatch	yes	Dancing Links (enwiki 'Dancing links'; research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json)
+dancing-cells	wikidata	Q388260	relatedMatch	yes	exact cover (enwiki 'Exact cover'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+dancing-cells	wikipedia	en:Dancing links	relatedMatch	yes	enwiki sitelink of Q2393251 (research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json)
+definition-7-2-2-3v	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+definition-7-2-2-3v	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+dom-wdeg-heuristic	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+dom-wdeg-heuristic	acm-ccs-2012	10010147.10010178.10010205.10010206	broadMatch	yes	Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction
+domain-filtering	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+domain-filtering	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+generalized-arc-consistency	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+generalized-arc-consistency	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+generalized-arc-consistency	acm-ccs-2012	10010147.10010178.10010205.10010207	relatedMatch	yes	Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search
+mcc-sparse-set-method	msc2020	05B40	broadMatch	yes	Combinatorial aspects of packing and covering
+mcc-sparse-set-method	acm-ccs-2012	10003752.10003809.10011254.10011255	broadMatch	yes	Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking
+mcc-sparse-set-method	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	yes	Theory of computation → Design and analysis of algorithms → Data structures design and analysis
+xcc-supports	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+xcc-supports	msc2020	05B40	relatedMatch	yes	Combinatorial aspects of packing and covering
+xcc-supports	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+xcc-supports	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	yes	Theory of computation → Design and analysis of algorithms → Data structures design and analysis

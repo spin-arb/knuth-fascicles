@@ -9,8 +9,8 @@ relations = [
   { rel = "requires", to = "gray-binary-code", standing = "observed", evidence = "pf2a p.8 = v4f2 p.8 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): Walsh's discovery tied to Gray binary code; (17) uses b_j XOR b_{j+1}" }
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Walsh_function", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1934233); title and scope judgement" },
-  { scheme = "wikidata", code = "Q1934233", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Walsh_function; title and scope judgement" },
+  { scheme = "wikipedia", code = "en:Walsh_function", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1934233); title and scope judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
+  { scheme = "wikidata", code = "Q1934233", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Walsh_function; title and scope judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wqs.json); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
   { scheme = "msc2020", code = "42C10", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 42C10, whose label names Walsh functions" }
 ]
 merged_into = ""

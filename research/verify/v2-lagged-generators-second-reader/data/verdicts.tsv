@@ -1,0 +1,24 @@
+key	verdict	standing_after	evidence
+ran-array-generator#0	agrees	provisional	data/check-output.txt (ran#0/#2); uknuth.c 429-440 read
+ran-array-generator#1	agrees	provisional	data/check-output.txt (ran#1: 63 operands); uknuth.c 437-440 read
+ran-array-generator#2	agrees	provisional	data/check-output.txt (120 random states and lengths, both generators)
+ran-array-generator#3	agrees	provisional	data/check-output.txt (exactly n operations counted)
+ran-array-generator#4	agrees	provisional	data/check-output.txt (ran#4, naive extension and pinned C, 7 seeds x 1000)
+ran-array-generator#5	agrees	provisional	arithmetic; uknuth.c 443-457 read
+ran-array-generator#6	agrees	provisional	data/check-output.txt (ran#6); uknuth.c 448-457, 492-493 read
+ran-array-generator#7	agrees	provisional	data/check-output.txt; data/rng_main.txt; data/rng_double_main.txt (Knuth's current rng.c/rng-double.c print the same values)
+ran-array-generator#8	agrees	provisional	uknuth.c has no 314159; rng.c lines 11-12, 88-91 add it; uknuth.tex 10-12 read
+subtractive-lagged-fibonacci-generator#0	agrees	provisional	uknuth.c 421-440 read; data/check-output.txt (subtr#0)
+subtractive-lagged-fibonacci-generator#1	agrees	provisional	uknuth.tex 35-42 read
+subtractive-lagged-fibonacci-generator#2	agrees	provisional	uknuth.c 419-424 read; range arithmetic
+subtractive-lagged-fibonacci-generator#3	agrees	provisional	data/check-output.txt (subtr#3)
+subtractive-lagged-fibonacci-generator#4	agrees	provisional	data/check-output.txt (subtr#4 inverse on 4900 steps; toy model exhaustive)
+subtractive-lagged-fibonacci-generator#5	agrees	provisional	uknuth.tex 65-85 and uknuth.c 605-623 read; data/check-output.txt (subtr#5)
+subtractive-lagged-fibonacci-generator#6	agrees	provisional	data/check-output.txt (exact integer model == C doubles, 7 seeds x 1100 values; all on the 2^-52 grid)
+subtractive-lagged-fibonacci-generator#7	agrees	provisional	uknuth.c and uknuth.tex contain no period, discrepancy or security statement (searched)
+lagged-generator-stream-separation#0	agrees	provisional	uknuth.tex 44-60 (stated under Ran_array1); uknuth.c 542-543, 551 enforce the same bound and negative-seed loading for Ran_array2
+lagged-generator-stream-separation#1	agrees	provisional	uknuth.c 472-477 read; data/check-output.txt (lagged#1)
+lagged-generator-stream-separation#2	agrees	provisional	uknuth.c 478-488 read; data/check-output.txt (lagged#2: bit_length + 69 iterations); parity interpretation reconstructed (ext rows)
+lagged-generator-stream-separation#3	agrees	provisional	uknuth.c 411-412, 491-493 read; data/check-output.txt (1990 warm-up positions)
+lagged-generator-stream-separation#4	agrees	provisional	uknuth.c 655-680 read; data/check-output.txt (lagged#4)
+lagged-generator-stream-separation#5	agrees	provisional	uknuth.c 460, 643 read; the low-bit reconstruction (ext) is our own derivation and does not establish the theorem

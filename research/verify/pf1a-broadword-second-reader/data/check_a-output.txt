@@ -1,0 +1,35 @@
+PASS  (52) Martin's constant has 64 distinct 6-bit windows  
+PASS  (53) decode table derived from the constant equals the printed table  
+PASS  (52) decode[(a*(x&-x)) mod 2^64 >> 58] = rho x on 20000 random words  
+PASS  ruler-function#5 count d=2  count=2 formula=2 top-split=(1, 1, 0)
+PASS  ruler-function#5 count d=3  count=4 formula=4 top-split=(2, 2, 0)
+PASS  ruler-function#5 count d=4  count=32 formula=32 top-split=(16, 16, 0)
+PASS  ruler-function#5 count d=5  count=4096 formula=4096 top-split=(2048, 2048, 0)
+PASS  ruler-function#5 brute force d=2  2
+PASS  ruler-function#5 brute force d=3  4
+PASS  ruler-function#5 brute force d=4  32
+PASS  ruler-function#5 d=6 value  
+PASS  ruler-function#6 prefer-one constant  prefer-one=#03f79d71b4cb0a89, first differing bit index from the top=47
+PASS  ruler-function#6 printed cycle is no rotation of FKM/complement/reversal/compl.reversal  
+PASS  binary-logarithm-function#6 (58) exhaustive on positive 10-bit pairs  
+PASS  binary-logarithm-function#6 (58) on 1e5 random 64-bit pairs (half forced to share lambda)  
+PASS  binary-logarithm-function#6 (58) returns true at x = y = 0  
+PASS  sideways-addition#4 (62) Gillies-Miller  
+PASS  sideways-addition#4 (63) Wegner loop  
+PASS  sideways-addition#4 dense loop counts zeros  
+PASS  sideways-addition#4 (61) rho x = 1 + nu(x-1) - nu x  
+PASS  sideways-addition#4 (61) sum_{k<=n} rho k = n - nu n for n <= 5000  
+PASS  fredman-willard-msb#3 (95) g=4 all nonzero 16-bit x  
+PASS  fredman-willard-msb#3 (95) g=8 edge + random  6127 words
+PASS  fredman-willard-msb#3 (95) g=16 edge + random  6511 words
+PASS  fredman-willard-msb#3 t2+t2 for t2<<1 (g=4, all x)  
+PASS  fredman-willard-msb#3 answer 106 variant w & m = 2^(lambda x), g=4 all x  
+PASS  fredman-willard-msb#3 answer 106 variant g=8 edge + random  
+PASS  fredman-willard-msb#3 answer 106 variant g=16 edge + random  
+PASS  scattered-accumulator#2 (86) on 4000 random 16-bit masks with alien bits  
+PASS  scattered-accumulator#2 (t|~chi)+t' form gives the same sum  
+PASS  permutation-network#7 masks for (72)/(73) example  #11 #00 #02 #13 #05
+PASS  permutation-network#7 result is (x7 x5 x0 x6 x1 x4 x2 x3)  
+PASS  permutation-network#4 / bit-permutation-by-delta-swaps#2 random permutations d=1..6 (masks submasks of mu_{d,k}; inverse by reversal)  
+
+33 of 33 checks pass

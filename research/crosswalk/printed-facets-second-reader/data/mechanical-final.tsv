@@ -1,0 +1,331 @@
+concept	facet_index	scheme	code	match	standing	M1_code	M2_label	claimed_label	pinned_label
+algorithm-7-2-1-1a	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1a	1	msc2020	94A55	relatedMatch	observed	pass	pass	Shift register sequences and sequences over finite alphabets in information and communication theory	Shift register sequences and sequences over finite alphabets in information and communication theory
+algorithm-7-2-1-1a	2	wikidata	Q6675889	broadMatch	observed	pass	pass	Loopless algorithm	loopless algorithm | imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time | enwiki=Loopless algorithm
+algorithm-7-2-1-1a	3	wikipedia	en:Loopless_algorithm	broadMatch	observed	pass	pass	Q6675889	wikibase_item=Q6675889
+algorithm-7-2-1-1a	4	wikidata	Q681101	relatedMatch	observed	pass	pass	Linear-feedback shift register	linear feedback shift register | type of shift register in computing | enwiki=Linear-feedback shift register
+algorithm-7-2-1-1a	5	wikipedia	en:Linear-feedback_shift_register	relatedMatch	observed	pass	pass	Q681101	wikibase_item=Q681101
+algorithm-7-2-1-1d	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1d	1	wikidata	Q1953457	relatedMatch	observed	pass	pass	De Bruijn sequence	De Bruijn sequence | circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once | enwiki=De Bruijn sequence
+algorithm-7-2-1-1d	2	wikipedia	en:De_Bruijn_sequence	relatedMatch	observed	pass	pass	Q1953457	wikibase_item=Q1953457
+algorithm-7-2-1-1f	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1f	1	wikidata	Q1878827	relatedMatch	observed	pass	pass	Lyndon word	Lyndon word | String that is strictly smaller in lexicographic order than all of its rotations | enwiki=Lyndon word
+algorithm-7-2-1-1f	2	wikipedia	en:Lyndon_word	relatedMatch	observed	pass	pass	Q1878827	wikibase_item=Q1878827
+algorithm-7-2-1-1g	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1g	1	wikidata	Q332772	relatedMatch	observed	pass	pass	Gray code	Gray code | ordering of binary strings such that subsequent strings differ only in one bit | enwiki=Gray code
+algorithm-7-2-1-1g	2	wikipedia	en:Gray_code	relatedMatch	observed	pass	pass	Q332772	wikibase_item=Q332772
+algorithm-7-2-1-1h	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1h	1	wikidata	Q6675889	broadMatch	observed	pass	pass	Loopless algorithm	loopless algorithm | imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time | enwiki=Loopless algorithm
+algorithm-7-2-1-1h	2	wikipedia	en:Loopless_algorithm	broadMatch	observed	pass	pass	Q6675889	wikibase_item=Q6675889
+algorithm-7-2-1-1k	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1k	1	wikidata	Q6675889	broadMatch	observed	pass	pass	Loopless algorithm	loopless algorithm | imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time | enwiki=Loopless algorithm
+algorithm-7-2-1-1k	2	wikipedia	en:Loopless_algorithm	broadMatch	observed	pass	pass	Q6675889	wikibase_item=Q6675889
+algorithm-7-2-1-1l	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1l	1	wikidata	Q6675889	broadMatch	observed	pass	pass	Loopless algorithm	loopless algorithm | imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time | enwiki=Loopless algorithm
+algorithm-7-2-1-1l	2	wikipedia	en:Loopless_algorithm	broadMatch	observed	pass	pass	Q6675889	wikibase_item=Q6675889
+algorithm-7-2-1-1l	3	wikidata	Q332772	relatedMatch	observed	pass	pass	Gray code	Gray code | ordering of binary strings such that subsequent strings differ only in one bit | enwiki=Gray code
+algorithm-7-2-1-1l	4	wikipedia	en:Gray_code	relatedMatch	observed	pass	pass	Q332772	wikibase_item=Q332772
+algorithm-7-2-1-1m	0	wikipedia	en:Mixed_radix	relatedMatch	observed	pass	pass	Q6884002	wikibase_item=Q6884002
+algorithm-7-2-1-1m	1	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1m	2	wikidata	Q6884002	relatedMatch	observed	pass	pass	Mixed radix	mixed radix numerical system | positional numeral system in which positions have different numerical bases | enwiki=Mixed radix
+algorithm-7-2-1-1r	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1r	1	wikidata	Q1953457	relatedMatch	observed	pass	pass	De Bruijn sequence	De Bruijn sequence | circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once | enwiki=De Bruijn sequence
+algorithm-7-2-1-1r	2	wikipedia	en:De_Bruijn_sequence	relatedMatch	observed	pass	pass	Q1953457	wikibase_item=Q1953457
+algorithm-7-2-1-1s	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-1s	1	msc2020	94A55	relatedMatch	observed	pass	pass	Shift register sequences and sequences over finite alphabets in information and communication theory	Shift register sequences and sequences over finite alphabets in information and communication theory
+algorithm-7-2-1-2c	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2e	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2g	0	wikipedia	en:Heap's_algorithm	narrowMatch	observed	pass	pass	Q16907296	wikibase_item=Q16907296
+algorithm-7-2-1-2g	1	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2g	2	wikidata	Q16907296	narrowMatch	observed	pass	pass	Heap's algorithm	Heap's algorithm | combinatorial algorithm | enwiki=Heap's algorithm
+algorithm-7-2-1-2h	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2l	0	wikipedia	en:Permutation#Generation_in_lexicographic_order	closeMatch	provisional	pass	pass	Q161519	wikibase_item=Q161519 (section anchor not checked)
+algorithm-7-2-1-2l	1	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2p	0	wikipedia	en:Steinhaus–Johnson–Trotter_algorithm	closeMatch	observed	pass	pass	Q4925248	wikibase_item=Q4925248
+algorithm-7-2-1-2p	1	wikidata	Q4925248	closeMatch	observed	pass	pass	Steinhaus–Johnson–Trotter algorithm	Steinhaus–Johnson–Trotter algorithm | an algorithm that generates all permutations of a finite set | enwiki=Steinhaus–Johnson–Trotter algorithm
+algorithm-7-2-1-2p	2	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2t	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2t	1	wikidata	Q4925248	broadMatch	observed	pass	pass	Steinhaus–Johnson–Trotter algorithm	Steinhaus–Johnson–Trotter algorithm | an algorithm that generates all permutations of a finite set | enwiki=Steinhaus–Johnson–Trotter algorithm
+algorithm-7-2-1-2t	2	wikipedia	en:Steinhaus–Johnson–Trotter_algorithm	broadMatch	observed	pass	pass	Q4925248	wikibase_item=Q4925248
+algorithm-7-2-1-2v	0	wikipedia	en:Topological_sorting	broadMatch	observed	pass	pass	Q753127	wikibase_item=Q753127
+algorithm-7-2-1-2v	1	msc2020	06A07	broadMatch	observed	pass	pass	Combinatorics of partially ordered sets	Combinatorics of partially ordered sets
+algorithm-7-2-1-2v	2	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2v	3	wikidata	Q753127	broadMatch	observed	pass	pass	Topological sorting	topological sorting | an ordering of the vertices of the directed graph for which each edge is directed from earlier to later in the ordering | enwiki=Topological sorting
+algorithm-7-2-1-2x	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-1-2x	1	wikidata	Q1332573	relatedMatch	observed	pass	pass	Verbal arithmetic	Verbal arithmetic | a puzzle of reconstructing equations that have been enciphered into words | enwiki=Verbal arithmetic
+algorithm-7-2-1-2x	2	wikipedia	en:Verbal_arithmetic	relatedMatch	observed	pass	pass	Q1332573	wikibase_item=Q1332573
+algorithm-7-2-1-3c	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-3c	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-3f	0	wikidata	Q864457	relatedMatch	observed	pass	no-quote		knapsack problem | problem in combinatorial optimization | enwiki=Knapsack problem
+algorithm-7-2-1-3f	1	msc2020	90C27	relatedMatch	observed	pass	no-quote		Combinatorial optimization
+algorithm-7-2-1-3f	2	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-3f	3	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-3f	4	acm-ccs-2012	10002950.10003624.10003625.10003630	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial optimization	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial optimization
+algorithm-7-2-1-3l	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-3l	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-3r	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-3r	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-3t	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-3t	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-4h	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-4h	1	wikidata	Q1082910	relatedMatch	observed	pass	pass	Integer partition	integer partition | decomposition of an integer as a sum of positive integers | enwiki=Integer partition
+algorithm-7-2-1-4h	2	wikipedia	en:Integer_partition	relatedMatch	observed	pass	pass	Q1082910	wikibase_item=Q1082910
+algorithm-7-2-1-4h	3	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-4p	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-4p	1	msc2020	05A17	relatedMatch	observed	pass	no-quote		Combinatorial aspects of partitions of integers
+algorithm-7-2-1-4p	2	wikidata	Q1082910	relatedMatch	observed	pass	pass	Integer partition	integer partition | decomposition of an integer as a sum of positive integers | enwiki=Integer partition
+algorithm-7-2-1-4p	3	wikipedia	en:Integer_partition	relatedMatch	observed	pass	pass	Q1082910	wikibase_item=Q1082910
+algorithm-7-2-1-4p	4	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-5h	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-5h	1	msc2020	05A18	relatedMatch	observed	pass	no-quote		Partitions of sets
+algorithm-7-2-1-5h	2	wikidata	Q381060	relatedMatch	observed	pass	pass	Partition of a set	partition of a set | mathematical ways to group elements of a set | enwiki=Partition of a set
+algorithm-7-2-1-5h	3	wikipedia	en:Partition_of_a_set	relatedMatch	observed	pass	pass	Q381060	wikibase_item=Q381060
+algorithm-7-2-1-5h	4	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-1-5m	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+algorithm-7-2-1-5m	1	acm-ccs-2012	10002950.10003624.10003625.10003628	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms
+algorithm-7-2-2-1x	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+algorithm-7-2-2-1x	1	msc2020	05B40	relatedMatch	observed	pass	pass	Combinatorial aspects of packing and covering	Combinatorial aspects of packing and covering
+algorithm-7-2-2-1x	2	wikidata	Q6424025	exactMatch	observed	pass	no-quote		Knuth's Algorithm X | Algorithm for exact cover problem | enwiki=Knuth's Algorithm X
+algorithm-7-2-2-1x	3	wikipedia	en:Knuth's_Algorithm_X	exactMatch	observed	unfetched	unfetched		
+algorithm-7-2-2-2s	0	msc2020	68R07	broadMatch	observed	pass	pass	Computational aspects of satisfiability	Computational aspects of satisfiability
+algorithm-7-2-2-2s	1	msc2020	68T20	relatedMatch	observed	pass	pass	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+algorithm-7-2-2-2s	2	acm-ccs-2012	10003752.10003790.10003794	broadMatch	observed	pass	pass	Theory of computation → Logic → Automated reasoning	Theory of computation → Logic → Automated reasoning
+algorithm-7-2-2-2s	3	wikidata	Q875276	relatedMatch	observed	pass	pass	Boolean satisfiability problem	boolean satisfiability problem | problem of determining if a Boolean formula could be made true | enwiki=Boolean satisfiability problem
+algorithm-7-2-2-2s	4	wikidata	Q4060686	relatedMatch	observed	pass	pass	Belief propagation	belief propagation | algorithm | enwiki=Belief propagation
+algorithm-7-2-2-2s	5	wikipedia	en:Boolean satisfiability problem	relatedMatch	observed	pass	pass	Q875276	wikibase_item=Q875276
+alphametic	0	wikipedia	en:Verbal_arithmetic	exactMatch	observed	pass	pass	Q1332573	wikibase_item=Q1332573
+alphametic	1	wikidata	Q1332573	exactMatch	observed	pass	pass	Verbal arithmetic	Verbal arithmetic | a puzzle of reconstructing equations that have been enciphered into words | enwiki=Verbal arithmetic
+alphametic	2	msc2020	00A08	broadMatch	observed	pass	pass	Recreational mathematics	Recreational mathematics
+backtracking	0	msc2020	68T20	relatedMatch	observed	pass	no-quote		Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+backtracking	1	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+backtracking	2	wikidata	Q798554	exactMatch	observed	pass	no-quote		backtracking | class of algorithm | enwiki=Backtracking
+backtracking	3	wikipedia	en:Backtracking	exactMatch	observed	pass	pass	Q798554	wikibase_item=Q798554
+backtracking	4	oeis	A272435	relatedMatch	observed	unfetched	unfetched		
+balanced-gray-code	0	wikipedia	en:Gray_code#Balanced_Gray_code	exactMatch	provisional	pass	no-quote		wikibase_item=Q332772 (section anchor not checked)
+balanced-gray-code	1	msc2020	05C45	broadMatch	observed	pass	pass	Eulerian and Hamiltonian graphs	Eulerian and Hamiltonian graphs
+balanced-gray-code	2	wikidata	Q332772	broadMatch	observed	pass	pass	Gray code	Gray code | ordering of binary strings such that subsequent strings differ only in one bit | enwiki=Gray code
+bell-number	0	oeis	A000110	exactMatch	observed	unfetched	unfetched		
+bell-number	1	wikidata	Q816063	exactMatch	observed	pass	no-quote		Bell number | integer sequence counting the possible partitions of a set | enwiki=Bell number
+bell-number	2	wikipedia	en:Bell_number	exactMatch	observed	unfetched	unfetched		
+bell-number	3	msc2020	11B73	broadMatch	observed	pass	no-quote		Bell and Stirling numbers
+bell-number	4	oeis	A011971	relatedMatch	observed	unfetched	unfetched		
+bell-number	5	wikidata	Q3998567	relatedMatch	observed	pass	no-quote		Bell triangle | triangle of numbers analogous to Pascal's triangle | enwiki=Bell triangle
+bell-number	6	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+binary-decision-diagram	0	msc2020	68P05	broadMatch	observed	pass	pass	Data structures	Data structures
+binary-decision-diagram	1	msc2020	06E30	relatedMatch	observed	pass	pass	Boolean functions	Boolean functions
+binary-decision-diagram	2	msc2020	94C11	relatedMatch	observed	pass	pass	Switching theory, applications of Boolean algebras to circuits and networks	Switching theory, applications of Boolean algebras to circuits and networks
+binary-decision-diagram	3	acm-ccs-2012	10002950.10003648.10003649.10003653	relatedMatch	observed	pass	pass	Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams	Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams
+binary-decision-diagram	4	acm-ccs-2012	10010147.10010148.10010164.10010167	broadMatch	observed	pass	pass	Computing methodologies → Symbolic and algebraic manipulation → Representation of mathematical objects → Representation of Boolean functions	Computing methodologies → Symbolic and algebraic manipulation → Representation of mathematical objects → Representation of Boolean functions
+binary-decision-diagram	5	wikidata	Q864155	exactMatch	observed	pass	pass	Binary decision diagram	binary decision diagram | data structure | enwiki=Binary decision diagram
+binary-decision-diagram	6	wikipedia	en:Binary_decision_diagram	exactMatch	observed	pass	pass	Q864155	wikibase_item=Q864155
+binary-decision-diagram	7	oeis	A007341	relatedMatch	observed	unfetched	unfetched		
+binomial-tree	0	wikidata	Q3607994	closeMatch	observed	pass	no-quote		binomial tree | ordered tree data structure of order k ≥ 0, that is Bk, whose root has k children where the ith child is binomial tree of order k-i | enwiki=None
+binomial-tree	1	msc2020	05C05	broadMatch	observed	pass	no-quote		Trees
+binomial-tree	2	msc2020	68P05	relatedMatch	observed	pass	no-quote		Data structures
+binomial-tree	3	acm-ccs-2012	10002950.10003624.10003633.10003634	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Graph theory → Trees	Mathematics of computing → Discrete mathematics → Graph theory → Trees
+cayley-graph	0	wikipedia	en:Cayley_graph	exactMatch	observed	pass	pass	Q859174	wikibase_item=Q859174
+cayley-graph	1	wikidata	Q859174	exactMatch	observed	pass	pass	Cayley graph	Cayley graph | graph whose vertices and edges represent the elements of a group and their products with the generators of the group | enwiki=Cayley graph
+cayley-graph	2	msc2020	05C25	broadMatch	observed	pass	pass	Graphs and abstract algebra (groups, rings, fields, etc.)	Graphs and abstract algebra (groups, rings, fields, etc.)
+cayley-graph	3	msc2020	05C45	relatedMatch	observed	pass	pass	Eulerian and Hamiltonian graphs	Eulerian and Hamiltonian graphs
+chases-sequence	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+chases-sequence	1	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+combination	0	wikidata	Q202805	exactMatch	observed	pass	no-quote		combination | way of selecting things out of a group where order does not matter | enwiki=Combination
+combination	1	wikipedia	en:Combination	exactMatch	observed	unfetched	unfetched		
+combination	2	oeis	A007318	relatedMatch	observed	unfetched	unfetched		
+combination	3	msc2020	05A10	broadMatch	observed	pass	no-quote		Factorials, binomial coefficients, combinatorial functions
+combination	4	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+combination	5	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+combinatorial-number-system	0	wikidata	Q5150829	exactMatch	observed	pass	no-quote		Combinatorial number system | concept in mathematics | enwiki=Combinatorial number system
+combinatorial-number-system	1	wikipedia	en:Combinatorial_number_system	exactMatch	observed	pass	no-quote		wikibase_item=Q5150829
+combinatorial-number-system	2	oeis	A194847	relatedMatch	observed	unfetched	unfetched		
+combinatorial-number-system	3	msc2020	05A10	broadMatch	observed	pass	no-quote		Factorials, binomial coefficients, combinatorial functions
+combinatorial-number-system	4	msc2020	11A63	relatedMatch	observed	pass	no-quote		Radix representation; digital problems
+combinatorial-number-system	5	acm-ccs-2012	10002950.10003624.10003625.10003627	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+conjugate-partition	0	msc2020	05A17	broadMatch	observed	pass	no-quote		Combinatorial aspects of partitions of integers
+conjugate-partition	1	wikidata	Q20202373	relatedMatch	observed	pass	pass	Ferrers diagram	Ferrers diagram | mathematical representation | enwiki=Ferrers diagram
+conjugate-partition	2	wikipedia	en:Integer_partition#Ferrers_diagram	relatedMatch	provisional	pass	FAIL	Q20202373	wikibase_item=Q1082910 (section anchor not checked)
+dancing-links	0	msc2020	68P05	broadMatch	observed	pass	pass	Data structures	Data structures
+dancing-links	1	msc2020	68R05	relatedMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+dancing-links	2	wikidata	Q2393251	exactMatch	observed	pass	no-quote		Dancing Links | a technique for reverting a deleted node from a circular doubly linked list | enwiki=Dancing links
+dancing-links	3	wikipedia	en:Dancing_links	exactMatch	observed	unfetched	unfetched		
+de-bruijn-cycle	0	wikipedia	en:De_Bruijn_sequence	exactMatch	observed	pass	pass	Q1953457	wikibase_item=Q1953457
+de-bruijn-cycle	1	wikidata	Q1953457	exactMatch	observed	pass	pass	De Bruijn sequence	De Bruijn sequence | circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once | enwiki=De Bruijn sequence
+de-bruijn-cycle	2	oeis	A016031	relatedMatch	observed	pass	pass	De Bruijn's sequence: 2^(2^(n-1) - n): number of ways of arranging 2^n bits in circle so all 2^n consecutive strings of length n are distinct.	De Bruijn's sequence: 2^(2^(n-1) - n): number of ways of arranging 2^n bits in circle so all 2^n consecutive strings of length n are distinct.
+de-bruijn-cycle	3	msc2020	68R15	broadMatch	observed	pass	pass	Combinatorics on words	Combinatorics on words
+de-bruijn-cycle	4	msc2020	94A55	relatedMatch	observed	pass	pass	Shift register sequences and sequences over finite alphabets in information and communication theory	Shift register sequences and sequences over finite alphabets in information and communication theory
+exact-cover-problem	0	msc2020	05B40	broadMatch	observed	pass	pass	Combinatorial aspects of packing and covering	Combinatorial aspects of packing and covering
+exact-cover-problem	1	msc2020	68R05	relatedMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+exact-cover-problem	2	msc2020	90C09	relatedMatch	observed	pass	pass	Boolean programming	Boolean programming
+exact-cover-problem	3	wikidata	Q388260	closeMatch	observed	pass	no-quote		exact cover | disjoint family of sets, drawn from a larger collection, with the same union as the whole collection | enwiki=Exact cover
+exact-cover-problem	4	wikipedia	en:Exact_cover	exactMatch	observed	unfetched	unfetched		
+floating-point-rounding	0	msc2020	65G50	broadMatch	observed	pass	pass	Roundoff error	Roundoff error
+floating-point-rounding	1	msc2020	65Y04	relatedMatch	observed	pass	pass	Numerical algorithms for computer arithmetic, etc.	Numerical algorithms for computer arithmetic, etc.
+floating-point-rounding	2	acm-ccs-2012	10002950.10003714.10003715	broadMatch	observed	pass	pass	Mathematics of computing → Mathematical analysis → Numerical analysis	Mathematics of computing → Mathematical analysis → Numerical analysis
+floating-point-rounding	3	wikidata	Q2145211	broadMatch	observed	pass	pass	Round-off error	round-off error | difference between the result produced by an algorithm when using exact arithmetic and when using finite-precision, rounded arithmetic | enwiki=Round-off error
+floating-point-rounding	4	wikidata	Q117879	relatedMatch	observed	pass	pass	Floating-point arithmetic	floating point | computer format for representing rational numbers | enwiki=Floating-point arithmetic
+floating-point-rounding	5	wikipedia	en:Round-off error	broadMatch	observed	pass	pass	Q2145211	wikibase_item=Q2145211
+focus-pointers	0	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+focus-pointers	1	wikidata	Q6675889	relatedMatch	observed	pass	pass	Loopless algorithm	loopless algorithm | imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time | enwiki=Loopless algorithm
+focus-pointers	2	wikipedia	en:Loopless_algorithm	relatedMatch	observed	pass	pass	Q6675889	wikibase_item=Q6675889
+gray-binary-code	0	wikipedia	en:Gray_code	exactMatch	observed	pass	pass	Q332772	wikibase_item=Q332772
+gray-binary-code	1	wikidata	Q332772	exactMatch	observed	pass	pass	Gray code	Gray code | ordering of binary strings such that subsequent strings differ only in one bit | enwiki=Gray code
+gray-binary-code	2	oeis	A003188	closeMatch	observed	pass	pass	Decimal equivalent of Gray code for n.	Decimal equivalent of Gray code for n.
+gray-binary-code	3	oeis	A006068	relatedMatch	observed	pass	pass	a(n) is Gray-coded into n.	a(n) is Gray-coded into n.
+gray-binary-code	4	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+gray-binary-code	5	msc2020	05C45	relatedMatch	observed	pass	pass	Eulerian and Hamiltonian graphs	Eulerian and Hamiltonian graphs
+gray-cycle	0	oeis	A003042	relatedMatch	observed	unfetched	unfetched		
+gray-cycle	1	oeis	A066037	relatedMatch	observed	pass	pass	Number of (undirected) Hamiltonian cycles in the binary n-cube, or the number of cyclic n-bit Gray codes.	Number of (undirected) Hamiltonian cycles in the binary n-cube, or the number of cyclic n-bit Gray codes.
+gray-cycle	2	wikipedia	en:Hypercube_graph	relatedMatch	observed	pass	pass	Q958394	wikibase_item=Q958394
+gray-cycle	3	msc2020	05C45	broadMatch	observed	pass	pass	Eulerian and Hamiltonian graphs	Eulerian and Hamiltonian graphs
+gray-cycle	4	wikidata	Q958394	relatedMatch	observed	pass	pass	Hypercube graph	hypercube graph | graphs formed by a hypercube's edges and vertices | enwiki=Hypercube graph
+gray-path	0	oeis	A091299	relatedMatch	observed	pass	pass	Number of (directed) Hamiltonian paths (or Gray codes) on the n-cube.	Number of (directed) Hamiltonian paths (or Gray codes) on the n-cube.
+gray-path	1	wikipedia	en:Hamiltonian_path	broadMatch	observed	pass	pass	Q273037	wikibase_item=Q273037
+gray-path	2	msc2020	05C45	broadMatch	observed	pass	pass	Eulerian and Hamiltonian graphs	Eulerian and Hamiltonian graphs
+gray-path	3	wikidata	Q273037	broadMatch	observed	pass	pass	Hamiltonian path	Hamiltonian path | path in a graph that visits each vertex exactly once | enwiki=Hamiltonian path
+lagged-generator-stream-separation	0	msc2020	65C10	broadMatch	observed	pass	pass	Random number generation in numerical analysis	Random number generation in numerical analysis
+lagged-generator-stream-separation	1	msc2020	11K45	relatedMatch	observed	pass	pass	Pseudo-random numbers; Monte Carlo methods	Pseudo-random numbers; Monte Carlo methods
+lagged-generator-stream-separation	2	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	observed	pass	pass	Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation	Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation
+lagged-generator-stream-separation	3	wikidata	Q1886131	relatedMatch	observed	pass	pass	Random seed	random seed | value used to initialize a pseudo-random number generator | enwiki=Random seed
+lagged-generator-stream-separation	4	wikidata	Q2719731	relatedMatch	observed	pass	pass	Lagged Fibonacci generator	Lagged Fibonacci generator | example of a pseudorandom number generator | enwiki=Lagged Fibonacci generator
+lagged-generator-stream-separation	5	wikipedia	en:Random seed	relatedMatch	observed	pass	pass	Q1886131	wikibase_item=Q1886131
+leading-digit-quotient-estimate	0	msc2020	11A63	broadMatch	provisional	pass	pass	Radix representation; digital problems	Radix representation; digital problems
+loopless-generation	0	wikipedia	en:Loopless_algorithm	exactMatch	observed	pass	pass	Q6675889	wikibase_item=Q6675889
+loopless-generation	1	wikidata	Q6675889	exactMatch	observed	pass	pass	Loopless algorithm	loopless algorithm | imperative algorithm that generates successive combinatorial objects in constant time and the first object in linear time | enwiki=Loopless algorithm
+loopless-generation	2	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+mixed-radix-gray-code	0	wikipedia	en:Gray_code	broadMatch	observed	pass	pass	Q332772	wikibase_item=Q332772
+mixed-radix-gray-code	1	wikipedia	en:Mixed_radix	relatedMatch	observed	pass	pass	Q6884002	wikibase_item=Q6884002
+mixed-radix-gray-code	2	msc2020	68R05	broadMatch	observed	pass	pass	Combinatorics in computer science	Combinatorics in computer science
+mixed-radix-gray-code	3	wikidata	Q332772	broadMatch	observed	pass	pass	Gray code	Gray code | ordering of binary strings such that subsequent strings differ only in one bit | enwiki=Gray code
+mixed-radix-gray-code	4	wikidata	Q6884002	relatedMatch	observed	pass	pass	Mixed radix	mixed radix numerical system | positional numeral system in which positions have different numerical bases | enwiki=Mixed radix
+monotonic-gray-code	0	wikipedia	en:Gray_code#Monotonic_Gray_code	exactMatch	provisional	pass	no-quote		wikibase_item=Q332772 (section anchor not checked)
+monotonic-gray-code	1	msc2020	05C45	broadMatch	observed	pass	pass	Eulerian and Hamiltonian graphs	Eulerian and Hamiltonian graphs
+monotonic-gray-code	2	wikidata	Q332772	broadMatch	observed	pass	pass	Gray code	Gray code | ordering of binary strings such that subsequent strings differ only in one bit | enwiki=Gray code
+multiple-precision-division	0	msc2020	11A63	broadMatch	provisional	pass	pass	Radix representation; digital problems	Radix representation; digital problems
+multiset-combination	0	msc2020	05A15	broadMatch	observed	pass	no-quote		Exact enumeration problems, generating functions
+multiset-combination	1	msc2020	05A17	relatedMatch	observed	pass	no-quote		Combinatorial aspects of partitions of integers
+multiset-combination	2	wikidata	Q2985052	closeMatch	observed	pass	pass	none	repeated combination | None | enwiki=None
+multiset-combination	3	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+near-perfect-combination-scheme	0	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+near-perfect-combination-scheme	1	msc2020	94B25	relatedMatch	observed	pass	no-quote		Combinatorial codes
+near-perfect-combination-scheme	2	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+online-mean-and-variance	0	msc2020	62-08	broadMatch	observed	pass	pass	Computational methods for problems pertaining to statistics	Computational methods for problems pertaining to statistics
+online-mean-and-variance	1	msc2020	65G50	relatedMatch	observed	pass	pass	Roundoff error	Roundoff error
+online-mean-and-variance	2	acm-ccs-2012	10002950.10003714.10003715	relatedMatch	observed	pass	pass	Mathematics of computing → Mathematical analysis → Numerical analysis	Mathematics of computing → Mathematical analysis → Numerical analysis
+online-mean-and-variance	3	wikidata	Q4724375	broadMatch	observed	pass	pass	Algorithms for calculating variance	algorithms for calculating variance | important algorithms in numerical statistics | enwiki=Algorithms for calculating variance
+online-mean-and-variance	4	wikipedia	en:Algorithms for calculating variance	broadMatch	observed	pass	pass	Q4724375	wikibase_item=Q4724375
+partition-function	0	oeis	A000041	exactMatch	observed	unfetched	unfetched		
+partition-function	1	wikidata	Q15846551	exactMatch	observed	pass	no-quote		partition function | number of partitions of an integer, often used in number theory | enwiki=Partition function (number theory)
+partition-function	2	wikipedia	en:Partition_function_(number_theory)	exactMatch	observed	unfetched	unfetched		
+partition-function	3	msc2020	11P82	broadMatch	observed	pass	no-quote		Analytic theory of partitions
+partition-function	4	msc2020	05A17	relatedMatch	observed	pass	no-quote		Combinatorial aspects of partitions of integers
+partition-function	5	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+partition-into-m-parts	0	oeis	A008284	closeMatch	observed	unfetched	unfetched		
+partition-into-m-parts	1	msc2020	05A17	broadMatch	observed	pass	no-quote		Combinatorial aspects of partitions of integers
+partition-into-m-parts	2	wikidata	Q1082910	relatedMatch	observed	pass	pass	Integer partition	integer partition | decomposition of an integer as a sum of positive integers | enwiki=Integer partition
+partition-into-m-parts	3	wikipedia	en:Integer_partition	relatedMatch	observed	pass	pass	Q1082910	wikibase_item=Q1082910
+partition-into-m-parts	4	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+pentagonal-number-theorem	0	wikidata	Q282649	exactMatch	observed	pass	no-quote		pentagonal number theorem | theorem | enwiki=Pentagonal number theorem
+pentagonal-number-theorem	1	wikipedia	en:Pentagonal_number_theorem	exactMatch	observed	unfetched	unfetched		
+pentagonal-number-theorem	2	oeis	A010815	exactMatch	observed	unfetched	unfetched		
+pentagonal-number-theorem	3	oeis	A001318	relatedMatch	observed	unfetched	unfetched		
+pentagonal-number-theorem	4	msc2020	11P84	broadMatch	observed	pass	no-quote		Partition identities; identities of Rogers-Ramanujan type
+pentagonal-number-theorem	5	acm-ccs-2012	10002950.10003624.10003625.10003629	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions	Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions
+plain-changes	0	wikipedia	en:Steinhaus–Johnson–Trotter_algorithm	exactMatch	observed	pass	pass	Q4925248	wikibase_item=Q4925248
+plain-changes	1	wikidata	Q4925248	exactMatch	observed	pass	pass	Steinhaus–Johnson–Trotter algorithm	Steinhaus–Johnson–Trotter algorithm | an algorithm that generates all permutations of a finite set | enwiki=Steinhaus–Johnson–Trotter algorithm
+plain-changes	2	wikipedia	en:Change_ringing	relatedMatch	observed	pass	pass	Q461406	wikibase_item=Q461406
+plain-changes	3	msc2020	05A05	broadMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+prime-string	0	wikipedia	en:Lyndon_word	exactMatch	observed	pass	pass	Q1878827	wikibase_item=Q1878827
+prime-string	1	wikidata	Q1878827	exactMatch	observed	pass	pass	Lyndon word	Lyndon word | String that is strictly smaller in lexicographic order than all of its rotations | enwiki=Lyndon word
+prime-string	2	oeis	A001037	relatedMatch	observed	pass	pass-prefix	Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 colors when turning over is not allowed and with pri	Number of degree-n irreducible polynomials over GF(2); number of n-bead necklaces with beads of 2 colors when turning over is not allowed and with primitive period n; number of binary Lyndon words of length n.
+prime-string	3	msc2020	68R15	broadMatch	observed	pass	pass	Combinatorics on words	Combinatorics on words
+ran-array-generator	0	msc2020	65C10	broadMatch	observed	pass	pass	Random number generation in numerical analysis	Random number generation in numerical analysis
+ran-array-generator	1	msc2020	11K45	relatedMatch	observed	pass	pass	Pseudo-random numbers; Monte Carlo methods	Pseudo-random numbers; Monte Carlo methods
+ran-array-generator	2	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	observed	pass	pass	Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation	Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation
+ran-array-generator	3	wikidata	Q2719731	relatedMatch	observed	pass	pass	Lagged Fibonacci generator	Lagged Fibonacci generator | example of a pseudorandom number generator | enwiki=Lagged Fibonacci generator
+ran-array-generator	4	wikipedia	en:Lagged Fibonacci generator	relatedMatch	observed	pass	pass	Q2719731	wikibase_item=Q2719731
+random-set-partition	0	msc2020	60C05	broadMatch	observed	pass	no-quote		Combinatorial probability
+random-set-partition	1	msc2020	05A18	relatedMatch	observed	pass	no-quote		Partitions of sets
+random-set-partition	2	wikidata	Q381060	relatedMatch	observed	pass	pass	Partition of a set	partition of a set | mathematical ways to group elements of a set | enwiki=Partition of a set
+random-set-partition	3	wikipedia	en:Partition_of_a_set	relatedMatch	observed	pass	pass	Q381060	wikibase_item=Q381060
+restricted-growth-string	0	msc2020	05A18	broadMatch	observed	pass	no-quote		Partitions of sets
+restricted-growth-string	1	msc2020	68R15	relatedMatch	observed	pass	no-quote		Combinatorics on words
+restricted-growth-string	2	wikidata	Q381060	relatedMatch	observed	pass	pass	Partition of a set	partition of a set | mathematical ways to group elements of a set | enwiki=Partition of a set
+restricted-growth-string	3	wikipedia	en:Partition_of_a_set	relatedMatch	observed	pass	pass	Q381060	wikibase_item=Q381060
+restricted-growth-string	4	acm-ccs-2012	10002950.10003624.10003625.10003631	relatedMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorics on words	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorics on words
+revolving-door-gray-code	0	oeis	A155971	relatedMatch	observed	unfetched	unfetched		
+revolving-door-gray-code	1	msc2020	68R05	broadMatch	observed	pass	no-quote		Combinatorics in computer science
+revolving-door-gray-code	2	msc2020	94B25	relatedMatch	observed	pass	no-quote		Combinatorial codes
+revolving-door-gray-code	3	wikidata	Q332772	relatedMatch	observed	pass	pass	Gray code	Gray code | ordering of binary strings such that subsequent strings differ only in one bit | enwiki=Gray code
+revolving-door-gray-code	4	wikipedia	en:Gray_code	relatedMatch	observed	pass	pass	Q332772	wikibase_item=Q332772
+revolving-door-gray-code	5	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+set-partition-gray-code	0	msc2020	05A18	broadMatch	observed	pass	no-quote		Partitions of sets
+set-partition-gray-code	1	msc2020	68R05	relatedMatch	observed	pass	no-quote		Combinatorics in computer science
+set-partition-gray-code	2	wikidata	Q381060	relatedMatch	observed	pass	pass	Partition of a set	partition of a set | mathematical ways to group elements of a set | enwiki=Partition of a set
+set-partition-gray-code	3	wikipedia	en:Partition_of_a_set	relatedMatch	observed	pass	pass	Q381060	wikibase_item=Q381060
+shadow	0	msc2020	05D05	broadMatch	observed	pass	no-quote		Extremal set theory
+shadow	1	oeis	A123572	relatedMatch	observed	unfetched	unfetched		
+shadow	2	wikidata	Q3527102	relatedMatch	observed	pass	pass	Kruskal–Katona theorem	Kruskal–Katona theorem | a theorem about the numbers of faces of different dimensions in an abstract simplicial complex | enwiki=Kruskal–Katona theorem
+shadow	3	wikipedia	en:Kruskal–Katona_theorem	relatedMatch	observed	pass	pass	Q3527102	wikibase_item=Q3527102
+sims-table	0	wikipedia	en:Schreier–Sims_algorithm	relatedMatch	observed	pass	pass	Q7432874	wikibase_item=Q7432874
+sims-table	1	wikipedia	en:Strong_generating_set	relatedMatch	observed	pass	pass	Q7624555	wikibase_item=Q7624555
+sims-table	2	msc2020	20B35	broadMatch	observed	pass	pass	Subgroups of symmetric groups	Subgroups of symmetric groups
+sims-table	3	wikidata	Q7432874	relatedMatch	observed	pass	pass	Schreier–Sims algorithm	Schreier–Sims algorithm | Polynomial algorithm for order of permutation group computation | enwiki=Schreier–Sims algorithm
+sims-table	4	wikidata	Q7624555	relatedMatch	observed	pass	pass	Strong generating set	Strong generating set | concept in the group theory of mathematics | enwiki=Strong generating set
+stirling-subset-number	0	oeis	A008277	exactMatch	observed	unfetched	unfetched		
+stirling-subset-number	1	wikidata	Q2601117	exactMatch	observed	pass	no-quote		Stirling number of the second kind | number of ways to partition a set of n objects into k non-empty subsets | enwiki=Stirling numbers of the second kind
+stirling-subset-number	2	wikipedia	en:Stirling_numbers_of_the_second_kind	exactMatch	observed	unfetched	unfetched		
+stirling-subset-number	3	msc2020	11B73	broadMatch	observed	pass	no-quote		Bell and Stirling numbers
+stirling-subset-number	4	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+subtractive-lagged-fibonacci-generator	0	msc2020	65C10	broadMatch	observed	pass	pass	Random number generation in numerical analysis	Random number generation in numerical analysis
+subtractive-lagged-fibonacci-generator	1	msc2020	11K45	relatedMatch	observed	pass	pass	Pseudo-random numbers; Monte Carlo methods	Pseudo-random numbers; Monte Carlo methods
+subtractive-lagged-fibonacci-generator	2	acm-ccs-2012	10002950.10003648.10003670.10003687	broadMatch	observed	pass	pass	Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation	Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation
+subtractive-lagged-fibonacci-generator	3	wikidata	Q2719731	broadMatch	observed	pass	pass	Lagged Fibonacci generator	Lagged Fibonacci generator | example of a pseudorandom number generator | enwiki=Lagged Fibonacci generator
+subtractive-lagged-fibonacci-generator	4	wikipedia	en:Lagged Fibonacci generator	broadMatch	observed	pass	pass	Q2719731	wikibase_item=Q2719731
+theorem-4-3-1b	0	msc2020	11A63	broadMatch	provisional	pass	pass	Radix representation; digital problems	Radix representation; digital problems
+theorem-7-2-1-3k	0	wikidata	Q3527102	exactMatch	observed	pass	no-quote		Kruskal–Katona theorem | a theorem about the numbers of faces of different dimensions in an abstract simplicial complex | enwiki=Kruskal–Katona theorem
+theorem-7-2-1-3k	1	wikipedia	en:Kruskal–Katona_theorem	exactMatch	observed	pass	no-quote		wikibase_item=Q3527102
+theorem-7-2-1-3k	2	msc2020	05D05	broadMatch	observed	pass	no-quote		Extremal set theory
+theorem-7-2-1-3k	3	oeis	A123572	relatedMatch	observed	unfetched	unfetched		
+theorem-7-2-1-3k	4	acm-ccs-2012	10002950.10003624.10003625.10003626	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems
+theorem-7-2-1-3l	0	msc2020	05A10	broadMatch	observed	pass	no-quote		Factorials, binomial coefficients, combinatorial functions
+theorem-7-2-1-3l	1	wikidata	Q5150829	relatedMatch	observed	pass	pass	Combinatorial number system	Combinatorial number system | concept in mathematics | enwiki=Combinatorial number system
+theorem-7-2-1-3l	2	wikipedia	en:Combinatorial_number_system	relatedMatch	observed	pass	pass	Q5150829	wikibase_item=Q5150829
+theorem-7-2-1-3l	3	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+theorem-7-2-1-3m	0	msc2020	05D05	broadMatch	observed	pass	no-quote		Extremal set theory
+theorem-7-2-1-3m	1	wikidata	Q3527102	relatedMatch	observed	pass	pass	Kruskal–Katona theorem	Kruskal–Katona theorem | a theorem about the numbers of faces of different dimensions in an abstract simplicial complex | enwiki=Kruskal–Katona theorem
+theorem-7-2-1-3m	2	wikipedia	en:Kruskal–Katona_theorem	relatedMatch	observed	pass	pass	Q3527102	wikibase_item=Q3527102
+theorem-7-2-1-3m	3	acm-ccs-2012	10002950.10003624.10003625.10003626	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems	Mathematics of computing → Discrete mathematics → Combinatorics → Combinatoric problems
+theorem-7-2-1-3n	0	msc2020	05A15	relatedMatch	observed	pass	no-quote		Exact enumeration problems, generating functions
+theorem-7-2-1-3n	1	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+theorem-7-2-1-3p	0	msc2020	05C45	relatedMatch	observed	pass	no-quote		Eulerian and Hamiltonian graphs
+theorem-7-2-1-3p	1	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations	Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations
+theorem-7-2-1-3w	0	msc2020	05D05	broadMatch	observed	pass	no-quote		Extremal set theory
+theorem-7-2-1-4c	0	msc2020	05A17	broadMatch	observed	pass	no-quote		Combinatorial aspects of partitions of integers
+theorem-7-2-1-4c	1	msc2020	05A30	relatedMatch	observed	pass	no-quote		\(q\)-calculus and related topics
+theorem-7-2-1-4c	2	wikidata	Q5527834	relatedMatch	observed	pass	pass	Gaussian binomial coefficient	Gaussian binomial coefficient | family of polynomials | enwiki=Gaussian binomial coefficient
+theorem-7-2-1-4c	3	wikipedia	en:Gaussian_binomial_coefficient	relatedMatch	observed	pass	pass	Q5527834	wikibase_item=Q5527834
+theorem-7-2-1-4c	4	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+theorem-7-2-1-4d	0	wikidata	Q1182161	relatedMatch	observed	pass	no-quote		Dedekind eta function | modular form | enwiki=Dedekind eta function
+theorem-7-2-1-4d	1	msc2020	11F20	relatedMatch	observed	pass	no-quote		Dedekind eta function, Dedekind sums
+theorem-7-2-1-4d	2	msc2020	11P82	broadMatch	observed	pass	no-quote		Analytic theory of partitions
+theorem-7-2-1-4d	3	acm-ccs-2012	10002950.10003624.10003625.10003629	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions	Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions
+theorem-7-2-1-4e	0	msc2020	05A16	broadMatch	observed	pass	no-quote		Asymptotic enumeration
+theorem-7-2-1-4e	1	msc2020	11P82	relatedMatch	observed	pass	no-quote		Analytic theory of partitions
+theorem-7-2-1-4e	2	acm-ccs-2012	10002950.10003624.10003625.10003632	broadMatch	observed	pass	pass	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration	Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration
+theorem-7-2-1-4h	0	msc2020	68W40	broadMatch	observed	pass	no-quote		Analysis of algorithms
+theorem-7-2-1-4h	1	acm-ccs-2012	10003752.10003809	broadMatch	observed	pass	pass	Theory of computation → Design and analysis of algorithms	Theory of computation → Design and analysis of algorithms
+two-leading-digit-quotient-estimate	0	msc2020	11A63	broadMatch	provisional	pass	pass	Radix representation; digital problems	Radix representation; digital problems
+universal-cycle-of-permutations	0	wikipedia	en:Superpermutation	relatedMatch	observed	pass	pass	Q17048413	wikibase_item=Q17048413
+universal-cycle-of-permutations	1	msc2020	05A05	broadMatch	observed	pass	pass	Permutations, words, matrices	Permutations, words, matrices
+universal-cycle-of-permutations	2	wikidata	Q17048413	relatedMatch	observed	pass	pass	Superpermutation	superpermutation | string of n symbols that contains each permutation of n symbols as a substring | enwiki=Superpermutation
+walsh-function	0	wikipedia	en:Walsh_function	exactMatch	observed	pass	pass	Q1934233	wikibase_item=Q1934233
+walsh-function	1	wikidata	Q1934233	exactMatch	observed	pass	pass	Walsh function	Walsh function | concept in mathematics | enwiki=Walsh function
+walsh-function	2	msc2020	42C10	broadMatch	observed	pass	pass	Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)	Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)
+zero-suppressed-decision-diagram	0	msc2020	68P05	broadMatch	observed	pass	pass	Data structures	Data structures
+zero-suppressed-decision-diagram	1	msc2020	05A15	relatedMatch	observed	pass	pass	Exact enumeration problems, generating functions	Exact enumeration problems, generating functions
+zero-suppressed-decision-diagram	2	acm-ccs-2012	10002950.10003648.10003649.10003653	relatedMatch	observed	pass	pass	Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams	Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams
+zero-suppressed-decision-diagram	3	oeis	A004003	relatedMatch	observed	pass	pass	Number of domino tilings (or dimer coverings) of a 2n X 2n square.	Number of domino tilings (or dimer coverings) of a 2n X 2n square.
+zero-suppressed-decision-diagram	4	oeis	A007764	relatedMatch	observed	pass	pass	Number of nonintersecting (or self-avoiding) rook paths joining opposite corners of an n X n grid.	Number of nonintersecting (or self-avoiding) rook paths joining opposite corners of an n X n grid.
+zero-suppressed-decision-diagram	5	oeis	A140517	relatedMatch	observed	pass	pass	Number of cycles in an n X n grid.	Number of cycles in an n X n grid.
+zero-suppressed-decision-diagram	6	wikidata	Q8069463	exactMatch	observed	pass	pass	Zero-suppressed decision diagram	Zero-suppressed decision diagram | kind of binary decision diagram | enwiki=Zero-suppressed decision diagram
+zero-suppressed-decision-diagram	7	wikipedia	en:Zero-suppressed_decision_diagram	exactMatch	observed	pass	pass	Q8069463	wikibase_item=Q8069463

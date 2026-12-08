@@ -8,7 +8,7 @@ occurs_in = []
 content = [
   { kind = "theorem", text = "f is a conjunction of Krom clauses iff f(x) = f(y) = f(z) = 1 implies f(<x1y1z1>, ..., <xnynzn>) = 1 (68).", at = "pf0b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26" },
   { kind = "proof", text = "Necessity by checking a clause x1 OR x2 at sorted x1 <= y1 <= z1; sufficiency: a prime clause u1 OR ... OR uk with k >= 3 has witnesses x(j) true for f with only uj true, and the median of three of them falsifies the clause. Schaefer, STOC 10 (1978), Lemma 3.1B.", at = "pf0b:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.26" },
-  { kind = "data", text = "Checked: median-closed sets equal 2-clause-definable sets for n <= 3 and the median-closure counts reproduce Table 3's Krom row for n <= 5.", at = "pf0b:p26", standing = "provisional", evidence = "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt; data/boolcount-n5-output.txt" }
+  { kind = "data", text = "Checked: median-closed sets equal 2-clause-definable sets for n <= 3 and the median-closure counts reproduce Table 3's Krom row for n <= 5.", at = "pf0b:p26", standing = "observed", evidence = "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt; data/boolcount-n5-output.txt; second reading 2026-12-08: reproduced (2CNF-definable = median-closed for n <= 3; the Krom row for n <= 5 by top-variable splitting; research/verify/pf0b-content-second-reader/data/extras-output.txt, tables-output.txt)" }
 ]
 relations = [
   { rel = "proves", to = "krom-function", standing = "observed", evidence = "pf0b p.26 (sources/registry.tsv:fasc0b.ps.gz)" },

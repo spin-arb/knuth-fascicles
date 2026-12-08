@@ -1,0 +1,19 @@
+id = "conditional-expectation"
+label = "Conditional expectation"
+aliases = ["E(X | Y)", "E(X | A)"]
+type = "mathematical-object"
+summary = """Expectation restricted to the world where an event holds, E(X | A); and, given another random variable Y, the random variable E(X | Y) whose value at w averages X over the atomic events where Y takes the value Y(w). The identity E X = E(E(X | Y)) is MPR's workhorse and the base of the martingale definitions."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "E(X | A) = sum over w in A of X(w) Pr(w)/Pr(A) = sum over x of x Pr(X = x and A)/Pr(A); if Pr(A) = 0, E(X | A) is E X.", at = "pf5a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.2 (definition begins p.2, the Pr(A) = 0 convention p.3)" },
+  { kind = "formula", text = "E X = sum over y of E(X | Y = y) Pr(Y = y), written compactly as E X = E(E(X | Y)).", at = "pf5a:p3", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.3" },
+  { kind = "definition", text = "E(X | Y) is itself a random variable: at w it is the average of X(w') over the w' with Y(w') = Y(w); likewise for E(X | Y1, ..., Yr). For Boolean Y it does not mean E(X | Y = 1), a misreading the text warns against.", at = "pf5a:p3", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.3" },
+  { kind = "example", text = "For a uniformly random bit vector X1...Xn of weight m: E(X2 | X1) = (m - X1)/(n - 1), and E(Xk | X1, ..., X(k-1)) = (m - nu(X1...X(k-1)))/(n + 1 - k) for 1 <= k <= n.", at = "pf5a:p3", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.3" },
+]
+relations = [
+  { rel = "requires", to = "conditional-probability", standing = "observed", evidence = "pf5a:mpr p.2 (sources/registry.tsv:fasc5a.ps.gz): built from conditional probabilities" },
+  { rel = "requires", to = "random-variable", standing = "observed", evidence = "pf5a:mpr p.3 (sources/registry.tsv:fasc5a.ps.gz): E(X | Y) is a random variable" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

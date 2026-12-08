@@ -9,7 +9,8 @@ relations = [
   { rel = "applied-to", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.40 (sources/registry.tsv:fasc8a.ps.gz)" }
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Counterexample-guided_abstraction_refinement", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "wikipedia", code = "en:Counterexample-guided_abstraction_refinement", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" },
+  { scheme = "wikidata", code = "Q127513779", match = "exactMatch", standing = "provisional", evidence = "Wikidata item 'counterexample-guided abstraction refinement' (technique for symbolic model checking and logic calculi), enwiki sitelink en:Counterexample-guided_abstraction_refinement, fetched from Special:EntityData rev 2565323503 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Counterexample-guided_abstraction_refinement facet (exactMatch)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

@@ -1,0 +1,38 @@
+concept	scheme	code	match	verdict	new_match	new_code	page	note
+algorithm-7-1-1e	msc2020	06E30	relatedMatch	agree			pf0b p.37	Algorithm E (exercise 30c) finds the maximal subcubes of a union of subcubes, which are the prime implicants of the function true on it; Boolean functions are related, not the algorithm's class
+algorithm-7-1-1e	msc2020	68W40	relatedMatch	agree			pf0b p.56	answer 30 discusses the average running time (nearly proportional to the output) and that the output may be huge
+corollary-7-1-1f	msc2020	68Q06	relatedMatch	agree			pf0b p.28	Corollary F: with AND/OR-closed median labels the retraction is realised by a network of comparator modules only, after permuting coordinates
+corollary-7-1-1q	msc2020	06E30	broadMatch	agree			pf0b p.9	Corollary Q characterises the disjunctive prime form of a monotone Boolean function; a statement inside the Boolean-functions class
+lemma-7-1-1m	msc2020	08A62	relatedMatch	agree			pf0b p.19	Lemma M: intervals [u..v] of a median algebra (a ternary finitary algebra) are ideals, and x is in [u..v] iff x = <uxv>
+multilinear-representation	msc2020	06E30	broadMatch	agree			pf0b p.6	every Boolean function has a unique multilinear representation, a sum mod 2 of some of the 2^n monomials (19); a representation of Boolean functions
+multilinear-representation	msc2020	94C11	relatedMatch	agree			pf0b p.6	the mod-2 sum-of-monomials form is the ring-sum (Reed-Muller) expansion used in switching theory; associative, not hierarchical
+prime-implicant	msc2020	06E30	broadMatch	agree			pf0b p.8	prime implicants defined (an implicant no literal of which can be removed; Quine 1952) as maximal subcubes inside the true points
+prime-implicant	msc2020	94C11	relatedMatch	agree			pf0b p.9	shortest DNF via prime implicants, with McCluskey's Introduction to the Theory of Switching Circuits cited as the practical reference
+prime-implicant	wikidata	Q1291626	closeMatch	disagree	broadMatch		pf0b p.8	the record is the prime implicant (and the family of prime implicants as a ZDD); the item is 'implicant', a strictly broader notion of which a prime implicant is the irreducible case
+prime-implicant	wikipedia	en:Implicant	closeMatch	disagree	broadMatch		pf0b p.8	the article is about implicants in general (prime implicants are one of its topics); the record's concept is narrower
+subcube	msc2020	06E30	relatedMatch	agree			pf0b p.8	subcubes (wildcard strings over 0, 1, *) of the n-cube correspond to implicants of a Boolean function and maximal ones to prime implicants
+subcube	msc2020	68R05	relatedMatch	agree			pf0b p.8	a combinatorial object of the n-cube used for computing with Boolean functions
+theorem-7-1-1g	msc2020	05C12	relatedMatch	agree			pf0b p.20	Theorem G: x is in the interval [u..v] iff x lies on a shortest path from u to v in the graph (61)
+theorem-7-1-1g	msc2020	08A62	relatedMatch	agree			pf0b p.20	the theorem concerns finite median algebras and the graph they define
+theorem-7-1-1q	msc2020	06E30	broadMatch	agree			pf0b p.9	Theorem Q: the shortest DNF of a monotone Boolean function is its disjunctive prime form (Quine 1953)
+algorithm-7-2-2-8p	msc2020	11A63	broadMatch	agree			pf9b p.11	perfect digital invariants (numbers equal to the sum of mth powers of their decimal digits) are a digital problem; Algorithm P is stated on p.13
+algorithm-7-2-2-8p	msc2020	68R05	relatedMatch	agree			pf9b p.13	Algorithm P generates the (m+1)-digit PDIs by finding the appropriate multicombinations of digits
+algorithm-7-2-2-8p	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	disagree	broadMatch		pf9b p.12	p.12 introduces the method as 'a nice backtrack algorithm' choosing x_m, x_(m-1), ... and pruning early, and p.13 states it as Algorithm P; the algorithm is an instance of backtracking, so the CCS concept is broader, not merely related
+algorithm-7-2-2-8p	wikidata	Q85792806	relatedMatch	agree			pf9b p.11	the item is the perfect digital invariant, the object the algorithm finds
+algorithm-7-2-2-8p	wikipedia	en:Perfect digital invariant	relatedMatch	agree			pf9b p.11	the article is the object the algorithm finds
+delta-tree	msc2020	94A60	broadMatch	agree			pf9b p.5	the delta tree characterises valid rotor-offset sequences, and paths in it drive the brute-force recovery of Enigma configurations from known plaintext
+delta-tree	msc2020	68P05	relatedMatch	disagree	broadMatch	05C05	pf9b p.5	the delta tree is a rooted tree (Fig. 296) whose root-to-level paths are exactly the valid offset sequences mod 26; it is a combinatorial characterisation enumerated by brute force, not a data structure for storing or retrieving; code corrected to 05C05 'Trees' (read in MSC_2020.csv), which contains it
+delta-tree	acm-ccs-2012	10002978.10002979	broadMatch	agree			pf9b p.5	used in cryptanalysis of the Enigma (finding the rotors, offsets and path that map CHAOS to XYZZY)
+delta-tree	wikidata	Q150758	relatedMatch	agree			pf9b p.5	the machine whose stepping produces the valid offset sequences the tree describes
+delta-tree	wikipedia	en:Enigma machine	relatedMatch	agree			pf9b p.5	the machine whose stepping produces the valid offset sequences the tree describes
+fullswap	msc2020	05A05	broadMatch	agree			pf9b p.1	a fullswap is a permutation consisting of disjoint 2-cycles (a derangement that is an involution); 26!/(2^13 13!) of them on 26 letters
+fullswap	msc2020	20B30	relatedMatch	agree			pf9b p.1	an element of order 2 of the symmetric group with no fixed points
+fullswap	acm-ccs-2012	10002950.10003624.10003625.10003627	broadMatch	agree			pf9b p.1	a class of permutations
+fullswap	wikidata	Q846862	broadMatch	agree			pf9b p.1	p.1 defines a fullswap as a derangement and an involution; involution is the broader notion
+fullswap	wikipedia	en:Involution (mathematics)	broadMatch	agree			pf9b p.1	as for the Wikidata item: fixed-point-free involutions are a subclass
+rookwise-connectivity	msc2020	05C40	broadMatch	agree			pf9b p.21	dissections counted by whether pieces are rookwise connected, contrasted with kingwise connectivity; a connectivity notion on the grid graph
+rookwise-connectivity	msc2020	05B50	relatedMatch	agree			pf9b p.21	rookwise-connected pieces of a discrete dissection are polyominoes
+rookwise-connectivity	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	agree			pf9b p.21	connectivity of cell sets, counted for 1,042,383 four-colour dissections (51,472 rookwise connected)
+rookwise-connectivity	wikidata	Q7199712	broadMatch	agree			pf9b p.21	pixel connectivity covers both 4-adjacency (rookwise) and 8-adjacency (kingwise), which p.21 contrasts
+rookwise-connectivity	wikipedia	en:Pixel connectivity	broadMatch	agree			pf9b p.21	as for the Wikidata item
+union-find	msc2020	68P05	broadMatch	agree			pf12a p.1	Section 7.4.1.1 'Union-find algorithms' opens with connectedness; pf9b p.7 names Algorithm 2.3.3E 'also known as a union-find algorithm' as deducing all consequences of simple equivalences; a disjoint-set data structure, inside Data structures

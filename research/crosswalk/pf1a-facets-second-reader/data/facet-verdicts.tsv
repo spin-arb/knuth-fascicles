@@ -1,0 +1,212 @@
+concept	scheme	code	match	verdict	page	note
+algorithm-7-1-3b	msc2020	68W01	broadMatch	agree	p.22	Algorithm B computes lambda x = floor(lg x) with n-bit broadword steps (scale down, replicate into fields, compare all fields, compress), an algorithm whose cost in steps is the point
+algorithm-7-1-3b	msc2020	68Q25	relatedMatch	agree	p.22	Algorithm B computes lambda x = floor(lg x) with n-bit broadword steps (scale down, replicate into fields, compare all fields, compress), an algorithm whose cost in steps is the point
+algorithm-7-1-3r	msc2020	05C85	relatedMatch	agree	p.27	Algorithm R computes the set of vertices reachable from Q in a simple digraph given by successor sets, a graph algorithm
+algorithm-7-1-3r	acm-ccs-2012	10002950.10003624.10003633.10010917	relatedMatch	agree	p.27	Algorithm R computes the set of vertices reachable from Q in a simple digraph given by successor sets, a graph algorithm
+algorithm-7-1-3t	msc2020	68U05	broadMatch	agree	p.46	Algorithm T decides how to digitize a portion of a conic section by creating horizontal and vertical pixel edges, i.e. rasterizes a curve
+algorithm-7-1-3t	acm-ccs-2012	10010147.10010371.10010372.10010373	relatedMatch	agree	p.46	Algorithm T decides how to digitize a portion of a conic section by creating horizontal and vertical pixel edges, i.e. rasterizes a curve
+algorithm-7-1-3v	msc2020	05C85	relatedMatch	agree	p.34	Algorithm V computes the nearest common ancestor of two vertices of an oriented forest from precomputed tables, a constant-time query on a preprocessed tree structure
+algorithm-7-1-3v	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	agree	p.34	Algorithm V computes the nearest common ancestor of two vertices of an oriented forest from precomputed tables, a constant-time query on a preprocessed tree structure
+algorithm-7-1-3v	wikidata	Q4312352	broadMatch	agree	p.34	the item is the nearest (lowest) common ancestor concept, whose article covers the problem and its algorithms including Schieber-Vishkin; broader than Algorithm V
+algorithm-7-1-3v	wikipedia	en:Lowest_common_ancestor	broadMatch	agree	p.34	article on the nearest (lowest) common ancestor problem and its algorithms; broader than Algorithm V
+basic-ram	msc2020	68Q06	relatedMatch	agree	p.26	the basic RAM is introduced to carry the broadword-chain (circuit-like) lower bounds over to programs; association only, and 68Q04 'Classical models of computation' would also fit (not added)
+basic-ram	acm-ccs-2012	10003752.10003753.10010622	relatedMatch	agree	p.26	the basic RAM is introduced as an abstract reduced-instruction-set computer, a model of computation used to carry the broadword-chain lower bounds over to programs
+basic-ram	wikidata	Q48970419	closeMatch	agree	p.26	the basic RAM is introduced as an abstract reduced-instruction-set computer, a model of computation used to carry the broadword-chain lower bounds over to programs
+basic-ram	wikipedia	en:Word_RAM	closeMatch	agree	p.26	the basic RAM is introduced as an abstract reduced-instruction-set computer, a model of computation used to carry the broadword-chain lower bounds over to programs
+binary-logarithm-function	oeis	A000523	exactMatch	agree	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+binary-logarithm-function	oeis	A053644	relatedMatch	agree	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+binary-logarithm-function	msc2020	11A63	relatedMatch	agree	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+binary-logarithm-function	wikidata	Q5449888	broadMatch	agree	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+binary-logarithm-function	wikipedia	en:Find_first_set	broadMatch	agree	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+binary-logarithm-function	wikidata	Q581168	relatedMatch	agree	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+binary-logarithm-function	wikipedia	en:Binary_logarithm	relatedMatch	agree	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+bit-extraction-by-delta-shifts	msc2020	68W01	broadMatch	agree	p.16, p.17	extracting and compressing the bits selected by a mask with delta-shifts, a word-level bit-manipulation method
+bit-mapping-by-cyclic-delta-shifts	msc2020	68W01	broadMatch	agree	p.17	Chung and Wong's cyclic delta-shifts applying an arbitrary mapping of bit positions, a word-level bit-manipulation method
+bit-permutation-by-delta-swaps	msc2020	05A05	relatedMatch	agree	p.13	'Bit permutation in general': the delta-swap methods extend to any permutation of the bits of a register, with masks from a permutation network
+bit-permutation-by-delta-swaps	acm-ccs-2012	10002950.10003624.10003625.10003627	relatedMatch	agree	p.13	'Bit permutation in general': the delta-swap methods extend to any permutation of the bits of a register, with masks from a permutation network
+bit-reversal	oeis	A030101	relatedMatch	agree	p.12, p.13	reversing the bits of a word, x^R, by divide-and-conquer swaps and by delta-swaps (p.13 'an astonishing way to reverse 64 bits')
+bit-reversal	msc2020	68W01	broadMatch	agree	p.12, p.13	reversing the bits of a word, x^R, by divide-and-conquer swaps and by delta-swaps (p.13 'an astonishing way to reverse 64 bits')
+bit-reversal	wikidata	Q4918660	relatedMatch	agree	p.12, p.13	reversing the bits of a word, x^R, by divide-and-conquer swaps and by delta-swaps (p.13 'an astonishing way to reverse 64 bits')
+bit-reversal	wikipedia	en:Bit-reversal_permutation	relatedMatch	agree	p.12, p.13	reversing the bits of a word, x^R, by divide-and-conquer swaps and by delta-swaps (p.13 'an astonishing way to reverse 64 bits')
+bitwise-boolean-operations	msc2020	06E30	relatedMatch	agree	p.2	AND, OR and XOR applied bitwise to integers (EDSAC collate, Manchester Mark I), the section's subject
+bitwise-boolean-operations	msc2020	68W01	broadMatch	agree	p.2	AND, OR and XOR applied bitwise to integers (EDSAC collate, Manchester Mark I), the section's subject
+bitwise-boolean-operations	acm-ccs-2012	10010147.10010148.10010149.10010160	relatedMatch	agree	p.2	AND, OR and XOR applied bitwise to integers (EDSAC collate, Manchester Mark I), the section's subject
+bitwise-boolean-operations	wikidata	Q879126	closeMatch	agree	p.2	AND, OR and XOR applied bitwise to integers (EDSAC collate, Manchester Mark I), the section's subject
+bitwise-boolean-operations	wikipedia	en:Bitwise_operation	closeMatch	agree	p.2	AND, OR and XOR applied bitwise to integers (EDSAC collate, Manchester Mark I), the section's subject
+branchless-computation	msc2020	68W01	broadMatch	agree	p.48, p.49	'Branchless computation': replacing conditional branches by conditional-set instructions and masks, motivated by pipelined machines
+branchless-computation	msc2020	68M07	relatedMatch	agree	p.48, p.49	'Branchless computation': replacing conditional branches by conditional-set instructions and masks, motivated by pipelined machines
+broadword-chain	msc2020	68Q06	relatedMatch	agree	p.23, p.24	2-adic chains and n-bit broadword chains, straight-line programs of bitwise and arithmetic steps, the model in which the section proves its lower bounds
+broadword-chain	msc2020	68Q17	relatedMatch	agree	p.23, p.24	2-adic chains and n-bit broadword chains, straight-line programs of bitwise and arithmetic steps, the model in which the section proves its lower bounds
+broadword-chain	acm-ccs-2012	10003752.10003777.10003781	relatedMatch	agree	p.23, p.24	2-adic chains and n-bit broadword chains, straight-line programs of bitwise and arithmetic steps, the model in which the section proves its lower bounds
+broadword-computing	msc2020	68W01	broadMatch	agree	p.21	'Broadword computing': Ramshaw's term for n-bit computation on wide words, and the methods that are 2-adic
+broadword-computing	msc2020	68Q25	relatedMatch	agree	p.21	'Broadword computing': Ramshaw's term for n-bit computation on wide words, and the methods that are 2-adic
+bytewise-comparison	msc2020	68W10	relatedMatch	agree	p.21	the zero-byte tests reread as tests for bytes less than a constant, comparing all eight bytes of a word at once
+bytewise-comparison	acm-ccs-2012	10003752.10003809.10010170	relatedMatch	agree	p.21	the zero-byte tests reread as tests for bytes less than a constant, comparing all eight bytes of a word at once
+bytewise-comparison	wikidata	Q3460296	broadMatch	agree	p.21	the zero-byte tests reread as tests for bytes less than a constant, comparing all eight bytes of a word at once
+bytewise-comparison	wikipedia	en:SWAR	broadMatch	agree	p.21	the zero-byte tests reread as tests for bytes less than a constant, comparing all eight bytes of a word at once
+cellular-automaton-3x3	msc2020	68Q80	broadMatch	agree	p.40	bitmaps updated by a rule on each pixel's 3x3 neighbourhood (cellular automaton), with Conway's Life as an instance
+cellular-automaton-3x3	msc2020	37B15	relatedMatch	agree	p.40	bitmaps updated by a rule on each pixel's 3x3 neighbourhood (cellular automaton), with Conway's Life as an instance
+cellular-automaton-3x3	wikidata	Q189156	broadMatch	agree	p.40	bitmaps updated by a rule on each pixel's 3x3 neighbourhood (cellular automaton), with Conway's Life as an instance
+cellular-automaton-3x3	wikipedia	en:Cellular_automaton	broadMatch	agree	p.40	bitmaps updated by a rule on each pixel's 3x3 neighbourhood (cellular automaton), with Conway's Life as an instance
+cellular-automaton-3x3	wikidata	Q244615	relatedMatch	agree	p.40	Conway's Life appears as an instance of the 3x3 automata
+cellular-automaton-3x3	wikipedia	en:Conway's_Game_of_Life	relatedMatch	agree	p.40	Conway's Life appears as an instance of the 3x3 automata
+corollary-7-1-3i	msc2020	68Q17	relatedMatch	agree	p.24	Corollary I: functions that no 2-adic chain can compute, a statement of computational impossibility
+corollary-7-1-3l	msc2020	68Q17	relatedMatch	agree	p.25	Corollary L: computing floor(lg x) needs Omega(log log n) non-shift broadword steps, a lower bound
+corollary-7-1-3m	msc2020	68Q17	relatedMatch	agree	p.26	Corollary M: multiplication by certain constants modulo 2^n requires Omega(log n) broadword steps, a lower bound
+corollary-7-1-3w	msc2020	68Q17	relatedMatch	agree	p.24	Corollary W: which n-bit functions have shift-free broadword chains, a characterization of computability by bitwise and additive steps
+corollary-7-1-3w	msc2020	06E30	relatedMatch	agree	p.24	Corollary W: which n-bit functions have shift-free broadword chains, a characterization of computability by bitwise and additive steps
+cyclic-redundancy-check	msc2020	94B15	relatedMatch	agree	p.51	cyclic redundancy checking: bytes as polynomials, a 16-bit remainder modulo p(x) = x^16 + x^15 + x^2 + 1 appended to detect transmission errors, sped up with MXOR
+cyclic-redundancy-check	acm-ccs-2012	10003033.10003083.10003095.10010752	relatedMatch	agree	p.51	cyclic redundancy checking: bytes as polynomials, a 16-bit remainder modulo p(x) = x^16 + x^15 + x^2 + 1 appended to detect transmission errors, sped up with MXOR
+cyclic-redundancy-check	wikidata	Q245471	broadMatch	agree	p.51	cyclic redundancy checking: bytes as polynomials, a 16-bit remainder modulo p(x) = x^16 + x^15 + x^2 + 1 appended to detect transmission errors, sped up with MXOR
+cyclic-redundancy-check	wikipedia	en:Cyclic_redundancy_check	broadMatch	agree	p.51	cyclic redundancy checking: bytes as polynomials, a 16-bit remainder modulo p(x) = x^16 + x^15 + x^2 + 1 appended to detect transmission errors, sped up with MXOR
+delta-swap	msc2020	05A05	relatedMatch	agree	p.13	delta-swaps exchange masked bit pairs a distance delta apart; they compose into bit permutations
+delta-swap	msc2020	68W01	broadMatch	agree	p.13	delta-swaps exchange masked bit pairs a distance delta apart; they compose into bit permutations
+edge-parity-filling	msc2020	68U05	relatedMatch	agree	p.44, p.45	filling contours by working with the edges between pixels rather than the pixels, with the Jordan curve theorem cited for inside and outside
+edge-parity-filling	acm-ccs-2012	10010147.10010371.10010372.10010373	relatedMatch	agree	p.44, p.45	filling contours by working with the edges between pixels rather than the pixels, with the Jordan curve theorem cited for inside and outside
+edge-parity-filling	wikidata	Q260928	relatedMatch	agree	p.44	the Jordan curve theorem is cited where pixel edges and inside/outside are introduced; association only
+edge-parity-filling	wikipedia	en:Jordan_curve_theorem	relatedMatch	agree	p.44	the Jordan curve theorem is cited where pixel edges and inside/outside are introduced; association only
+endianness	msc2020	68M07	relatedMatch	agree	p.6, p.7	big-endian versus little-endian conventions for numbering bits and bytes
+endianness	wikidata	Q339338	exactMatch	agree	p.6, p.7	big-endian versus little-endian conventions for numbering bits and bytes
+endianness	wikipedia	en:Endianness	exactMatch	agree	p.6, p.7	big-endian versus little-endian conventions for numbering bits and bytes
+fredman-willard-msb	msc2020	68Q25	relatedMatch	agree	p.22	Fredman and Willard's constant-step broadword computation of floor(lg x), with its step count analysed
+fredman-willard-msb	msc2020	68W01	broadMatch	agree	p.22	Fredman and Willard's constant-step broadword computation of floor(lg x), with its step count analysed
+gospers-hack	acm-ccs-2012	10002950.10003624.10003625.10003627	relatedMatch	agree	p.54	Gosper's hack: the next larger integer with the same number of 1 bits, stepping through combinations
+gospers-hack	msc2020	05A05	relatedMatch	agree	p.54	Gosper's hack: the next larger integer with the same number of 1 bits, stepping through combinations
+guo-hall-thinning	msc2020	68U10	relatedMatch	agree	p.41	Guo and Hall's 3x3 automaton thinning an image while preserving its connectivity structure
+guo-hall-thinning	msc2020	68T45	relatedMatch	agree	p.41	Guo and Hall's 3x3 automaton thinning an image while preserving its connectivity structure
+guo-hall-thinning	msc2020	54H30	relatedMatch	agree	p.41	Guo and Hall's 3x3 automaton thinning an image while preserving its connectivity structure
+guo-hall-thinning	wikidata	Q786441	relatedMatch	agree	p.41	Guo and Hall's 3x3 automaton thinning an image while preserving its connectivity structure
+guo-hall-thinning	wikipedia	en:Topological_skeleton	relatedMatch	agree	p.41	Guo and Hall's 3x3 automaton thinning an image while preserving its connectivity structure
+lemma-7-1-3a	msc2020	68Q17	relatedMatch	agree	p.24	Lemma A: which input bits an output bit of a chain can depend on, the basis of the lower bounds
+lemma-7-1-3b	msc2020	68Q17	relatedMatch	agree	p.25	Lemma B: few output bit patterns when input windows are zero, the principal lower-bound tool
+lemma-7-1-3b	acm-ccs-2012	10003752.10003809.10010055.10010058	relatedMatch	agree	p.25	Lemma B is a counting lower-bound tool; CCS files its only 'Lower bounds and information complexity' class under streaming and sublinear algorithms, so the match is association only
+levialdi-shrinking	msc2020	68U10	relatedMatch	agree	p.42	Levialdi's shrinking transformation of bitmaps, a digital-topology image method
+levialdi-shrinking	msc2020	54H30	relatedMatch	agree	p.42	Levialdi's shrinking transformation of bitmaps, a digital-topology image method
+lukasiewicz-three-valued-logic	msc2020	03B50	broadMatch	agree	p.31	Lukasiewicz's three-valued logic of false, maybe and true, whose operations the two-bit encodings evaluate
+lukasiewicz-three-valued-logic	wikidata	Q8080919	broadMatch	agree	p.31	Lukasiewicz's three-valued logic of false, maybe and true, whose operations the two-bit encodings evaluate
+lukasiewicz-three-valued-logic	wikipedia	en:Łukasiewicz_logic	broadMatch	agree	p.31	Lukasiewicz's three-valued logic of false, maybe and true, whose operations the two-bit encodings evaluate
+lukasiewicz-three-valued-logic	wikidata	Q185443	broadMatch	agree	p.31	Lukasiewicz's three-valued logic of false, maybe and true, whose operations the two-bit encodings evaluate
+lukasiewicz-three-valued-logic	wikipedia	en:Three-valued_logic	broadMatch	agree	p.31	Lukasiewicz's three-valued logic of false, maybe and true, whose operations the two-bit encodings evaluate
+magic-masks	msc2020	06E30	relatedMatch	agree	p.9	the magic masks mu_k, constants of alternating blocks of 0s and 1s used by the bitwise divide-and-conquer methods
+minimal-excludant	msc2020	91A46	relatedMatch	agree	p.52	mex, the minimal excludant, in exercise 8 with nim sums (the Sprague-Grundy rule)
+minimal-excludant	wikidata	Q6825699	exactMatch	agree	p.52	mex, the minimal excludant, in exercise 8 with nim sums (the Sprague-Grundy rule)
+minimal-excludant	wikipedia	en:Mex_(mathematics)	exactMatch	agree	p.52	mex, the minimal excludant, in exercise 8 with nim sums (the Sprague-Grundy rule)
+minimal-excludant	wikidata	Q1687147	relatedMatch	agree	p.52, p.71	exercise 8 expresses nim sums through mex (the Sprague-Grundy rule); Sprague and Grundy are credited in the answers (p.71)
+minimal-excludant	wikipedia	en:Sprague–Grundy_theorem	relatedMatch	agree	p.52, p.71	the Sprague-Grundy rule of exercise 8, credited on p.71
+moody-hollis-maximal-cliques	msc2020	05C69	relatedMatch	agree	p.62, p.63	exercise 132 (Moody and Hollis): bitwise computation of all maximal cliques of a graph from its adjacency matrix
+moody-hollis-maximal-cliques	acm-ccs-2012	10002950.10003624.10003633.10010917	relatedMatch	agree	p.62, p.63	exercise 132 (Moody and Hollis): bitwise computation of all maximal cliques of a graph from its adjacency matrix
+moody-hollis-maximal-cliques	wikidata	Q1196873	broadMatch	agree	p.62, p.63	exercise 132 (Moody and Hollis): bitwise computation of all maximal cliques of a graph from its adjacency matrix
+moody-hollis-maximal-cliques	wikipedia	en:Clique_problem	broadMatch	agree	p.62, p.63	exercise 132 (Moody and Hollis): bitwise computation of all maximal cliques of a graph from its adjacency matrix
+mor-mxor-instructions	msc2020	68M07	relatedMatch	agree	p.50	MMIX's MOR and MXOR, 8x8 Boolean matrix multiplication instructions; XOR and MXOR implement addition and multiplication in a finite field of 2^k elements, k <= 8
+mor-mxor-instructions	msc2020	12E20	relatedMatch	agree	p.50	XOR and MXOR directly implement addition and multiplication in a finite field of 2^k elements, k <= 8 (exercise 1.3.1-37)
+navigation-pile	msc2020	68P05	broadMatch	agree	p.35	the navigation pile, a priority-queue data structure on a sideways heap
+navigation-pile	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	agree	p.35	the navigation pile, a priority-queue data structure on a sideways heap
+nearest-common-ancestor-problem	msc2020	05C05	relatedMatch	agree	p.33	the nearest common ancestor of two vertices of an oriented forest (tree)
+nearest-common-ancestor-problem	acm-ccs-2012	10002950.10003624.10003633.10003634	relatedMatch	agree	p.33	the nearest common ancestor of two vertices of an oriented forest (tree)
+nearest-common-ancestor-problem	wikidata	Q4312352	exactMatch	agree	p.33	the same problem under its other name (lowest common ancestor)
+nearest-common-ancestor-problem	wikipedia	en:Lowest_common_ancestor	exactMatch	agree	p.33	the same problem under its other name (lowest common ancestor)
+negafibonacci-number-system	oeis	A215022	exactMatch	agree	p.36	A215022 lists the negaFibonacci representation codes of n >= 0, the system's values on the nonnegative integers
+negafibonacci-number-system	oeis	A215023	closeMatch	agree	p.36	A215023 lists the representations of the negative integers -n; the system on pp.36-37 represents every integer, so the entry is one half of it (closeMatch, as recorded)
+negafibonacci-number-system	msc2020	11A67	broadMatch	agree	p.36, p.37	the negaFibonacci number system, representing every integer by non-consecutive negaFibonacci numbers
+negafibonacci-number-system	msc2020	11B39	relatedMatch	agree	p.36, p.37	the negaFibonacci number system, representing every integer by non-consecutive negaFibonacci numbers
+negafibonacci-number-system	wikidata	Q16254296	exactMatch	agree	p.36, p.37	the negaFibonacci number system, representing every integer by non-consecutive negaFibonacci numbers
+negafibonacci-number-system	wikipedia	en:Negafibonacci_coding	exactMatch	agree	p.36, p.37	the negaFibonacci number system, representing every integer by non-consecutive negaFibonacci numbers
+nim-multiplication	oeis	A051775	exactMatch	agree	p.52	Conway's nim multiplication and the field it gives (exercises on p.52, answers pp.71-73)
+nim-multiplication	msc2020	12E20	relatedMatch	agree	p.52	Conway's nim multiplication and the field it gives (exercises on p.52, answers pp.71-73)
+nim-multiplication	msc2020	91A46	relatedMatch	agree	p.52	Conway's nim multiplication and the field it gives (exercises on p.52, answers pp.71-73)
+nim-multiplication	wikidata	Q2392819	broadMatch	agree	p.52	Conway's nim multiplication and the field it gives (exercises on p.52, answers pp.71-73)
+nim-multiplication	wikipedia	en:Nimber	broadMatch	agree	p.52	Conway's nim multiplication and the field it gives (exercises on p.52, answers pp.71-73)
+nim-sum	oeis	A003987	exactMatch	agree	p.2	nim sum, the bitwise XOR named after the game Nim
+nim-sum	msc2020	91A46	relatedMatch	agree	p.2	nim sum, the bitwise XOR named after the game Nim
+nim-sum	wikidata	Q498186	broadMatch	agree	p.2	nim sum, the bitwise XOR named after the game Nim
+nim-sum	wikipedia	en:Exclusive_or	broadMatch	agree	p.2	nim sum, the bitwise XOR named after the game Nim
+nim-sum	wikidata	Q2392819	relatedMatch	agree	p.2	nim sum, the bitwise XOR named after the game Nim
+nim-sum	wikipedia	en:Nimber	relatedMatch	agree	p.2	nim sum, the bitwise XOR named after the game Nim
+nim	msc2020	91A46	broadMatch	agree	p.52	the game Nim and its second-order variant in the exercises
+nim	acm-ccs-2012	10003752.10010070.10010099.10010100	relatedMatch	agree	p.52	the game Nim and its second-order variant in the exercises
+nim	wikidata	Q724409	exactMatch	agree	p.52	the game Nim and its second-order variant in the exercises
+nim	wikipedia	en:Nim	exactMatch	agree	p.52	the game Nim and its second-order variant in the exercises
+nim	wikidata	Q1687147	relatedMatch	agree	p.52, p.71	Nim positions valued by nim sums and mex, the Sprague-Grundy theory (p.71)
+nim	wikipedia	en:Sprague–Grundy_theorem	relatedMatch	agree	p.52, p.71	Nim positions valued by nim sums and mex, the Sprague-Grundy theory (p.71)
+packing-and-unpacking	msc2020	68P05	relatedMatch	agree	p.4, p.5	packing several small fields into a word and unpacking them with shifts and masks
+packing-and-unpacking	msc2020	68P20	relatedMatch	agree	p.4, p.5	packing several small fields into a word and unpacking them with shifts and masks
+packing-and-unpacking	wikidata	Q2374485	closeMatch	agree	p.4, p.5	packing several small fields into a word and unpacking them with shifts and masks
+packing-and-unpacking	wikipedia	en:Bit_field	closeMatch	agree	p.4, p.5	packing several small fields into a word and unpacking them with shifts and masks
+packing-and-unpacking	wikidata	Q1992074	relatedMatch	agree	p.4, p.5	packing several small fields into a word and unpacking them with shifts and masks
+packing-and-unpacking	wikipedia	en:Bit_array	relatedMatch	agree	p.4, p.5	packing several small fields into a word and unpacking them with shifts and masks
+pattern-01r-detection	msc2020	68R15	relatedMatch	agree	p.22, p.23	Paterson and Knuth's broadword detection of all occurrences of 0 followed by r 1s in a bit string
+pattern-01r-detection	msc2020	68W01	broadMatch	agree	p.22, p.23	Paterson and Knuth's broadword detection of all occurrences of 0 followed by r 1s in a bit string
+pentagrid	msc2020	52C20	relatedMatch	agree	p.38	the pentagrid (right-angled regular pentagons tiling the hyperbolic plane), its cells coded by negaFibonacci codes
+pentagrid	msc2020	51M10	relatedMatch	agree	p.38	the pentagrid (right-angled regular pentagons tiling the hyperbolic plane), its cells coded by negaFibonacci codes
+pentagrid	msc2020	05B45	relatedMatch	agree	p.38	the pentagrid (right-angled regular pentagons tiling the hyperbolic plane), its cells coded by negaFibonacci codes
+pentagrid	wikidata	Q7100400	closeMatch	agree	p.38	the pentagrid (right-angled regular pentagons tiling the hyperbolic plane), its cells coded by negaFibonacci codes
+pentagrid	wikipedia	en:Order-4_pentagonal_tiling	closeMatch	agree	p.38	the pentagrid (right-angled regular pentagons tiling the hyperbolic plane), its cells coded by negaFibonacci codes
+perfect-shuffle	oeis	A000695	relatedMatch	agree	p.16	x zip 0 spreads the bits of x into even positions, giving exactly the sums of distinct powers of 4; association only
+perfect-shuffle	msc2020	05A05	relatedMatch	agree	p.16	the zipper function x zip y interleaving the bits of x and y (perfect shuffle), useful for 2-dimensional data
+perfect-shuffle	wikidata	Q135766	relatedMatch	agree	p.16	bit interleaving for 2-dimensional data is the Z-order (Morton) code
+perfect-shuffle	wikipedia	en:Z-order_curve	relatedMatch	agree	p.16	bit interleaving for 2-dimensional data is the Z-order (Morton) code
+perfect-shuffle	wikidata	Q28405345	relatedMatch	agree	p.16	x zip 0 gives the Moser-de Bruijn numbers; association only
+perfect-shuffle	wikipedia	en:Moser–de_Bruijn_sequence	relatedMatch	agree	p.16	x zip 0 gives the Moser-de Bruijn numbers; association only
+permutation-network	acm-ccs-2012	10010520.10010521.10010528.10010530	relatedMatch	agree	p.13	permutation networks (Duguid-Le Corre, Slepian-Benes) supplying the delta-swap masks for any bit permutation
+permutation-network	msc2020	68M07	relatedMatch	agree	p.13	permutation networks (Duguid-Le Corre, Slepian-Benes) supplying the delta-swap masks for any bit permutation
+permutation-network	msc2020	05A05	relatedMatch	agree	p.13	permutation networks (Duguid-Le Corre, Slepian-Benes) supplying the delta-swap masks for any bit permutation
+pixel-algebra	msc2020	68U10	relatedMatch	agree	p.39, p.40	Boolean algebra on bitmaps with one-pixel shifts X^N, X^W, X^E, X^S, expressing local image operations such as 'custering'
+pixel-algebra	acm-ccs-2012	10010147.10010371.10010382.10010383	relatedMatch	agree	p.39, p.40	Boolean algebra on bitmaps with one-pixel shifts X^N, X^W, X^E, X^S, expressing local image operations such as 'custering'
+range-minimum-query	msc2020	68P05	relatedMatch	agree	p.64	exercise 150 defines the range minimum query problem and shows that Algorithm V solves it after O(n) preprocessing (answer p.95 via a Cartesian-tree construction)
+range-minimum-query	msc2020	68P10	relatedMatch	agree	p.64	exercise 150 defines the range minimum query problem and shows that Algorithm V solves it after O(n) preprocessing (answer p.95 via a Cartesian-tree construction)
+range-minimum-query	wikidata	Q2130898	exactMatch	agree	p.64	exercise 150 defines the range minimum query problem and shows that Algorithm V solves it after O(n) preprocessing (answer p.95 via a Cartesian-tree construction)
+range-minimum-query	wikipedia	en:Range_minimum_query	exactMatch	agree	p.64	exercise 150 defines the range minimum query problem and shows that Algorithm V solves it after O(n) preprocessing (answer p.95 via a Cartesian-tree construction)
+range-minimum-query	wikidata	Q5047286	relatedMatch	agree	p.95	answer 150 reduces RMQ to nearest common ancestors in the binary search tree built from the keys sorted by value, i.e. the Cartesian tree
+range-minimum-query	wikipedia	en:Cartesian_tree	relatedMatch	agree	p.95	answer 150's tree is the Cartesian tree of the array
+reachability-problem	msc2020	05C85	relatedMatch	agree	p.27	finding the elements reachable from a given set of vertices in a directed graph
+reachability-problem	msc2020	05C38	relatedMatch	agree	p.27	finding the elements reachable from a given set of vertices in a directed graph
+reachability-problem	acm-ccs-2012	10002950.10003624.10003633.10003640	relatedMatch	agree	p.27	finding the elements reachable from a given set of vertices in a directed graph
+reachability-problem	wikidata	Q1361526	exactMatch	agree	p.27	finding the elements reachable from a given set of vertices in a directed graph
+reachability-problem	wikipedia	en:Reachability	exactMatch	agree	p.27	finding the elements reachable from a given set of vertices in a directed graph
+reachability-problem	wikidata	Q1501387	relatedMatch	agree	p.27	finding the elements reachable from a given set of vertices in a directed graph
+reachability-problem	wikipedia	en:Transitive_closure	relatedMatch	agree	p.27	finding the elements reachable from a given set of vertices in a directed graph
+rightmost-bit-operations	oeis	A006519	relatedMatch	agree	p.8	operations on the rightmost 1 bit of a 2-adic integer, such as x & -x which extracts it
+rightmost-bit-operations	msc2020	68W01	broadMatch	agree	p.8	operations on the rightmost 1 bit of a 2-adic integer, such as x & -x which extracts it
+rightmost-bit-operations	wikidata	Q540627	broadMatch	agree	p.8	operations on the rightmost 1 bit of a 2-adic integer, such as x & -x which extracts it
+rightmost-bit-operations	wikipedia	en:Bit_manipulation	broadMatch	agree	p.8	operations on the rightmost 1 bit of a 2-adic integer, such as x & -x which extracts it
+ruler-function	oeis	A007814	exactMatch	agree	p.8	the ruler function rho x, the number of trailing zeros of x
+ruler-function	oeis	A001511	closeMatch	agree	p.8	the ruler function rho x, the number of trailing zeros of x
+ruler-function	msc2020	11A63	relatedMatch	agree	p.8	the ruler function rho x, the number of trailing zeros of x
+ruler-function	wikidata	Q5449888	broadMatch	agree	p.8	the ruler function rho x, the number of trailing zeros of x
+ruler-function	wikipedia	en:Find_first_set	broadMatch	agree	p.8	the ruler function rho x, the number of trailing zeros of x
+scattered-accumulator	msc2020	68W01	broadMatch	agree	p.18, p.19	arithmetic on numbers whose bits are scattered under a mask
+sheep-and-goats-operation	msc2020	05A05	relatedMatch	agree	p.17, p.18	the sheep-and-goats operation that separates the bits selected by a mask, a bit permutation primitive
+sideways-addition	oeis	A000120	exactMatch	agree	p.11	sideways addition nu x, the number of 1 bits, computed by divide and conquer
+sideways-addition	msc2020	68W01	broadMatch	agree	p.11	sideways addition nu x, the number of 1 bits, computed by divide and conquer
+sideways-addition	wikidata	Q5645805	exactMatch	agree	p.11	sideways addition nu x, the number of 1 bits, computed by divide and conquer
+sideways-addition	wikipedia	en:Hamming_weight	exactMatch	agree	p.11	sideways addition nu x, the number of 1 bits, computed by divide and conquer
+sideways-heap	msc2020	68P05	broadMatch	agree	p.32, p.33	the sideways heap, an implicit binary tree on the positive integers
+sideways-heap	msc2020	05C05	relatedMatch	agree	p.32, p.33	the sideways heap, an implicit binary tree on the positive integers
+sideways-heap	acm-ccs-2012	10003752.10003809.10010031	relatedMatch	agree	p.32, p.33	the sideways heap, an implicit binary tree on the positive integers
+squine	msc2020	65D17	relatedMatch	agree	p.48	squines, piecewise conics called quadratic Bezier splines, defining outlines such as Fig. 19
+squine	acm-ccs-2012	10010147.10010371.10010396.10010399	relatedMatch	agree	p.48	squines, piecewise conics called quadratic Bezier splines, defining outlines such as Fig. 19
+squine	wikidata	Q214728	broadMatch	agree	p.48	squines are 'quadratic Bezier splines', a special case of Bezier curves
+squine	wikipedia	en:Bézier_curve	broadMatch	agree	p.48	squines are 'quadratic Bezier splines', a special case of Bezier curves
+submask-enumeration	acm-ccs-2012	10002950.10003624.10003625.10003627	relatedMatch	agree	p.18	visiting all subsets of a masked set and all members of a subcube
+submask-enumeration	msc2020	05A05	relatedMatch	agree	p.18	visiting all subsets of a masked set and all members of a subcube
+surroundedness-tree	msc2020	68U10	relatedMatch	agree	p.41, p.43	the surroundedness tree of the black and white components of a bitmap
+surroundedness-tree	msc2020	54H30	relatedMatch	agree	p.41, p.43	the surroundedness tree of the black and white components of a bitmap
+surroundedness-tree	msc2020	68U03	relatedMatch	agree	p.41, p.43	the surroundedness tree of the black and white components of a bitmap
+surroundedness-tree	wikidata	Q3136397	relatedMatch	agree	p.41, p.43	the surroundedness tree of the black and white components of a bitmap
+surroundedness-tree	wikipedia	en:Connected-component_labeling	relatedMatch	agree	p.41, p.43	the surroundedness tree of the black and white components of a bitmap
+swar	msc2020	68W10	relatedMatch	agree	p.20	'SIMD Within A Register' (Fisher and Dietz): arithmetic on all bytes of a word at once
+swar	acm-ccs-2012	10003752.10003809.10010170	relatedMatch	agree	p.20	'SIMD Within A Register' (Fisher and Dietz): arithmetic on all bytes of a word at once
+swar	wikidata	Q3460296	exactMatch	agree	p.20	'SIMD Within A Register' (Fisher and Dietz): arithmetic on all bytes of a word at once
+swar	wikipedia	en:SWAR	exactMatch	agree	p.20	'SIMD Within A Register' (Fisher and Dietz): arithmetic on all bytes of a word at once
+ternary-to-two-bit-encoding	msc2020	06E30	relatedMatch	agree	p.29, p.31	choosing two-bit encodings of three-valued data so that the needed Boolean operations are cheapest
+ternary-to-two-bit-encoding	msc2020	94C11	relatedMatch	agree	p.29, p.31	choosing two-bit encodings of three-valued data so that the needed Boolean operations are cheapest
+theorem-7-1-3p-prime	msc2020	68Q17	relatedMatch	agree	p.27	Theorem P': a lower bound on the steps a basic RAM needs to reverse bits
+theorem-7-1-3p	msc2020	68Q17	relatedMatch	agree	p.25	Theorem P: bit reversal needs Omega(log n) non-shift broadword steps, a lower bound
+theorem-7-1-3r-prime	msc2020	68Q17	relatedMatch	agree	p.26	Theorem R': a lower bound on the steps a basic RAM needs for the ruler function
+theorem-7-1-3r	msc2020	68Q17	relatedMatch	agree	p.25	Theorem R: the ruler function needs Omega(log log n) non-shift broadword steps, a lower bound
+two-adic-integers	msc2020	11E95	relatedMatch	disagree	p.2	11E95 'p-adic theory' sits under 11Exx 'Forms and linear algebraic groups' (the p-adic theory of quadratic forms); p.2 uses 2-adic integers as infinite bit strings for bitwise operations and says nothing about forms
+two-adic-integers	msc2020	11D88	relatedMatch	disagree	p.2	11D88 'p-adic and power series fields' sits under 11Dxx 'Diophantine equations'; p.2 concerns no Diophantine equation
+two-adic-integers	wikidata	Q311627	broadMatch	agree	p.2	2-adic integers, infinite binary strings, as the domain of the bitwise operations
+two-adic-integers	wikipedia	en:P-adic_number	broadMatch	agree	p.2	2-adic integers, infinite binary strings, as the domain of the bitwise operations
+zero-byte-test	msc2020	68W01	broadMatch	agree	p.20	Mycroft's test whether a word contains a zero byte, used to search a string for the first appearance of a byte value
+zero-byte-test	msc2020	68P10	relatedMatch	agree	p.20	the test serves to search a long string for the first appearance of a byte value

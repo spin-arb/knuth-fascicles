@@ -3,8 +3,12 @@ label = "Hamiltonian path and cycle problems"
 aliases = ["Hamiltonian circuit", "spanning cycle", "HC", "HP"]
 type = "problem"
 summary = """Find, list or count paths or cycles that visit every vertex of a graph exactly once; the subject of Section 7.2.2.4."""
-defined_in = ["pf8a:7.2.2.4"]
+defined_in = ["pf0a:7", "pf8a:7.2.2.4"]
 occurs_in = []
+content = [
+  { kind = "definition", text = "Section 7 defines a Hamiltonian path or cycle as a spanning path or cycle, and a Hamiltonian graph as one with a Hamiltonian cycle; named for Hamilton's 1859 dodecahedron puzzle, studied earlier for polyhedra by Kirkman (1858), and in knight's-tour form going back to ninth-century India (Section 7.3.3).", at = "pf0a:p15", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.15" },
+  { kind = "example", text = "The Petersen graph is the smallest 3-regular graph that is neither planar nor Hamiltonian (de Polignac 1899).", at = "pf0a:p15", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.15" },
+]
 relations = [
   { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.37 (sources/registry.tsv:fasc8a.ps.gz) subsection 'SAT encodings'" }
 ]

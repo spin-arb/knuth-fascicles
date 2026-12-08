@@ -1,0 +1,17 @@
+id = "almost-surely"
+label = "Almost surely (a.s.)"
+aliases = ["a.s."]
+type = "notation"
+summary = """An event An depending on n holds almost surely when Pr(An) tends to 1 as n tends to infinity; MPR's asymptotic convention, abbreviated a.s. Finitely many a.s. events hold together a.s."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "'An a.s.' means lim Pr(An) = 1 as n -> infinity, equivalently Pr(not An) -> 0; n is understood to be large.", at = "pf5a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.11" },
+  { kind = "example", text = "In n fair coin tosses, .49n < X1 + ... + Xn < .51n a.s.", at = "pf5a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.11" },
+  { kind = "theorem", text = "If An and Bn are both a.s., so is An intersect Bn, independent or not, since Pr(not Cn) <= Pr(not An) + Pr(not Bn).", at = "pf5a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.11" },
+]
+relations = [
+  { rel = "requires", to = "union-inequality", standing = "observed", evidence = "pf5a:mpr p.11 (sources/registry.tsv:fasc5a.ps.gz): the combination argument is a union bound" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

@@ -1,0 +1,18 @@
+id = "ace-now"
+label = "Ace Now (card game)"
+aliases = ["Say Red"]
+type = "puzzle"
+summary = """Turn up a shuffled deck one card at a time, deciding before each card whether to stop; stopping wins $12 if the next card is an ace and loses $1 otherwise. The fraction of aces left is a martingale, so every strategy wins exactly $0 on average."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "example", text = "Rules: before seeing the nth card say Stop or Deal (Stop forced at n = 52); after stopping, win $12 if the next card is an ace, else lose $1. The text asks for the best and worst strategies.", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8" },
+  { kind = "theorem", text = "Zn = (4 - X1 - ... - Xn)/(52 - n), with Xn = [the nth card is an ace], is a martingale; hence E Z_N = 1/13 for every stopping rule and all strategies are equally good.", at = "pf5a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.19 (exercise 82)" },
+  { kind = "history", text = "A variant of R. Connelly's game 'Say Red', Pallbearers Review 9 (1974), 702.", at = "pf5a:p39", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.39 (answer 82(c))" },
+]
+relations = [
+  { rel = "exemplifies", to = "optional-stopping-principle", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): introduced to illustrate it" },
+  { rel = "attributed-to", to = "person:r-connelly", standing = "observed", evidence = "pf5a:mpr p.39 (sources/registry.tsv:fasc5a.ps.gz): answer 82: variant of Connelly's 'Say Red'" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""
