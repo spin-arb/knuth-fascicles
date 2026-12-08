@@ -1,0 +1,21 @@
+id = "v1:front-matter"
+work = "v1"
+section = "front-matter"
+title = "Front matter (roman pages: preface, notes on the exercises and other prefatory pages; with the dust jacket, which all1-pre keys as page 0)"
+parent = "v1"
+pages = "unknown (roman pages; all1-pre heads name 0, v, x, xi, xiv and xvi; all1-prepre heads iv, vii, xi, xii and xv-xix)"
+editions = ["v1 3rd ed. (1997), as corrected through all1-prepre.ps.gz (1997-2011) and all1-pre.ps.gz (27th printing of 2011 to the 49th of 2022)"]
+incorporated_into = ""
+subsections = []
+algorithms = []
+programs = []
+theorems = []
+figures = []
+tables = []
+exercises = { count = 0, ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "provisional"
+evidence = ["sources/registry.tsv:all1-pre.ps.gz", "sources/registry.tsv:all1-prepre.ps.gz", "sources/registry.tsv:v1-contents-scan", "research/errata/locator-repairs/README.md"]
+notes = """Unit exists so the 19 rows on roman pages and the jacket (all1-pre.ps.gz:5-13, all1-prepre.ps.gz:5-14) locate in a unit rather than the bare work. The Volume 1 contents scan (v1-contents-scan) begins at Chapter 1, p.1, and gives no roman pages, so the span and its layout are unknown; which page holds which prefatory piece is taken only from the rows' own summaries (all1-pre: preface citations at v and x, the preface's close at xi, chapter quotations at xiv, Notes on the Exercises at xvi; all1-prepre: Library of Congress data at iv, a flowchart at xii). Knuth's page 0 is the back flap of the dust jacket, not a printed page; it is kept here because his own numbering places it before page i."""

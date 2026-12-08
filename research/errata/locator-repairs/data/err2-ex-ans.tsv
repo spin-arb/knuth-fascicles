@@ -1,0 +1,42 @@
+id	printed_key	unit	item	decision	reason
+err2.textxt:16	2.140 line 2 of exercise 25 (24.08.17)	v2:3.4.1	v2:3.4.1:ex-25	item	
+err2.textxt:21	2.182 replacement for lines 4 and 5 of exercise 26 (24.09.23)	v2:3.5	v2:3.5:ex-26	item	
+err2.textxt:24	2.190 new rating for exercise 5 (23.11.15)	v2:3.6	v2:3.6:ex-5	item	
+err2.textxt:36	2.209 just before the exercises (22.11.02)	v2:4.1	v2:p209	reason	names the exercise list as a place, not one exercise: the change sits in 4.1's text just before its exercises
+err2.textxt:41	2.245 line $-6$ of exercise 28 (25.02.12)	v2:4.2.2	v2:4.2.2:ex-28	item	
+err2.textxt:42	2.263 line $-4$ of exercise 12 (24.06.18)	v2:4.2.4	v2:4.2.4:ex-12	item	
+err2.textxt:54	3.328 last line of exercise 9 (24.07.29)	v2:4.4	v2:4.4:ex-9	item	
+err2.textxt:56	2.354 replacement for exercise 11 (24.07.29)	v2:4.5.2	v2:4.5.2:ex-11	item	
+err2.textxt:71	2.485 rewording exercise 37 (22.08.14)	v2:4.6.3	v2:4.6.3:ex-37	item	
+err2.textxt:72	2.485 in exercise 43 (24.09.24)	v2:4.6.3	v2:4.6.3:ex-43	item	
+err2.textxt:74	2.537 new exercise (24.04.01)	v2:4.7	v2:4.7:ex-29	item	
+err2.textxt:76	2.538 new answer for Notes on the Exercises (23.11.24)	v2:answers	v2:p538	reason	the answer to the Notes on the Exercises (front matter) opens the answers chapter before any section's answers; no section owns it and no item form exists
+err2.textxt:77	2.539 line 10 of answer 6 (24.12.23)	v2:answers	v2:p539:l10	reason	answers zone before the 3.2.2 index anchor (p557): candidates 3.1, 3.2.1, 3.2.1.1, 3.2.1.2, 3.2.1.3; order constraints (answer 6 on p539, answer 3 on p543) show only that a section starts between p539 and p543; content (a Berlin Sitzungsberichte citation) fits no single section
+err2.textxt:78	2.543 line 2 of answer 3 (24.12.23)	v2:answers	v2:p543:l2	reason	answers before p557; follows answer 6 on p539, so a later section than row 77's, but which of 3.2.1 to 3.2.1.3 is not fixed by order or content
+err2.textxt:79	2.545 replacement for lines $-5$ and $-4$ of answer 11 (24.12.23)	v2:answers	v2:p545:l-5	reason	answers before p557; same section as row 78 or a later one (answer 11 after answer 3); the modular-multiplication constants fit 3.2.1.1 or 3.2.1.2, not uniquely
+err2.textxt:80	2.552 line 1 of answer 7 (24.12.23)	v2:answers	v2:p552:l1	reason	answers before p557; answer 7 after answer 11 on p545, so a later section than row 79's; candidates 3.2.1.2, 3.2.1.3, 3.2.2; citation-year change fits none uniquely
+err2.textxt:81	2.555 line 1 of answer 21 (26.04.05)	v2:answers	v2:p555:l1	reason	answers before the 3.2.2 anchor on p557; same section as row 80 or a later one; a typographic change gives no topic
+err2.textxt:82	2.559 line 5 of answer 6 (24.06.18)	v2:3.3.1	v2:3.3.1:ans-6	item	
+err2.textxt:83	2.560 lines 1--3 of answer 13 (24.06.18)	v2:3.3.1	v2:3.3.1:ans-13	item	
+err2.textxt:84	2.561 in answer 16 (24.06.18)	v2:3.3.1	v2:3.3.1:ans-16	item	
+err2.textxt:86	2.586 line 9 of answer 10 (24.06.30)	v2:answers	v2:p586	reason	between the 3.3.4 anchor (p582) and the 3.4.1 anchor (pp587-589): 3.3.4 or 3.4.1; wording change fits both
+err2.textxt:87	2.609 lines 4 and 5 of answer 30 (25.07.03)	v2:4.1	v2:4.1:ans-30	item	
+err2.textxt:88	2.610 in answer 32 (24.07.22)	v2:4.1	v2:4.1:ans-32	item	
+err2.textxt:89	2.624 last line of answer 7 (26.05.14)	v2:4.3.1	v2:4.3.1:ans-7	item	
+err2.textxt:90	2.628 line 9 of answer 39 (24.09.30)	v2:answers	v2:p628	reason	between the 4.3.1 anchors (to p625; answer 7 on p624) and 4.4 (p636): 4.3.1, 4.3.2 or 4.3.3; answer 39 after answer 7 forces no reset; the added Euler history fits none uniquely
+err2.textxt:92	2.645 in the Morris reference, beginning of answer 34 (22.11.10)	v2:answers	v2:p645	reason	between 4.4 (p636) and 4.5.2 (p646): 4.4, 4.5.1 or 4.5.2; a citation page fix gives no topic
+err2.textxt:93	2.649 line 7 of answer 14 (26.05.28)	v2:4.5.3	v2:4.5.3:ans-14	item	
+err2.textxt:95	2.651 line $-7$ of answer 16 (26.04.05)	v2:4.5.3	v2:4.5.3:ans-16	item	
+err2.textxt:97	2.667 in the last paragraph of answer 41 (22.12.29)	v2:4.5.4	v2:4.5.4:ans-41	item	
+err2.textxt:98	2.667 at the end of answer 41 (22.12.30)	v2:4.5.4	v2:4.5.4:ans-41	item	
+err2.textxt:100	2.677 line $-2$ of answer 22 (24.08.17)	v2:4.6.1	v2:4.6.1:ans-22	item	
+err2.textxt:101	2.679 in last paragraph of answer 2 (24.08.17)	v2:4.6.2	v2:4.6.2:ans-2	item	
+err2.textxt:102	2.686 line 1 of answer 26 (24.08.17)	v2:answers	v2:p686	reason	between the 4.6.2 anchors (pp681-682; answer 2 on p679, row 101) and 4.6.3 (p691): 4.6.2 or 4.6.3; answer 26 after answer 2 forces no reset; the bit-vector wording suggests 4.6.2's factoring answers but this is not established from free sources
+err2.textxt:103	2.693 line 1 of answer 15 (24.08.17)	v2:4.6.3	v2:4.6.3:ans-15	item	
+err2.textxt:104	2.697 in answer 39 (22.08.14)	v2:4.6.3	v2:4.6.3:ans-39	item	
+err2.textxt:106	2.698 bottom line of answer 41 (22.02.22)	v2:4.6.3	v2:4.6.3:ans-41	item	
+err2.textxt:107	2.698 bottom line of answer 42 (24.09.24)	v2:4.6.3	v2:4.6.3:ans-42	item	
+err2.textxt:108	2.700 near the end of answer 12 (22.11.10)	v2:4.6.4	v2:4.6.4:ans-12	item	
+err2.textxt:109	7.715 the end of answer 62 (23.11.10)	v2:4.6.4	v2:4.6.4:ans-62	item	
+err2.textxt:110	7.715 last line of answer 64 (23.11.10)	v2:4.6.4	v2:4.6.4:ans-64	item	
+err2.textxt:111	7.725 new answer (24.04.01)	v2:4.7	v2:4.7:ans-29	item	
