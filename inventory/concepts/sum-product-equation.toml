@@ -11,7 +11,7 @@ content = [
 ]
 relations = []
 facets = [
-  { scheme = "msc2020", code = "11D72", match = "broadMatch", standing = "provisional", evidence = "code and label 'Diophantine equations in many variables' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a Diophantine equation in many variables" }
+  { scheme = "msc2020", code = "11D72", match = "broadMatch", standing = "observed", evidence = "code and label 'Diophantine equations in many variables' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a Diophantine equation in many variables; second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Diophantine equations in many variables' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc3b.ps.gz p.25 (sha256 27406c17…, fetched afresh, digest checked): exercise 69 asks for positive-integer solutions of x1 + ... + xn = x1 x2 ... xn, an equation in n variables; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

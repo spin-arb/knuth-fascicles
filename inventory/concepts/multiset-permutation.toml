@@ -12,7 +12,7 @@ content = [
 ]
 relations = []
 facets = [
-  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: permutations and words (pf2b p.1)" }
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "observed", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: permutations and words (pf2b p.1); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Permutations, words, matrices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc2b.ps.gz p.1 (sha256 78f5235f…, fetched afresh, digest checked): Algorithm L visits all permutations of a multiset, e.g. of {1,2,2,3}; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

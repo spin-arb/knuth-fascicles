@@ -12,7 +12,7 @@ content = [
 ]
 relations = []
 facets = [
-  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "provisional", evidence = "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names matching (pf5c p.38)" }
+  { scheme = "msc2020", code = "05C70", match = "broadMatch", standing = "observed", evidence = "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names matching (pf5c p.38); second reading 2026-12-08, research/crosswalk/mcr-msc-second-reader: code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on sources/registry.tsv:fasc5c.ps.gz p.38 (sha256 1d0cb9e9…, fetched afresh, digest checked): the X2C problem is the classical task of finding a perfect matching, a set of edges containing each vertex exactly once; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft

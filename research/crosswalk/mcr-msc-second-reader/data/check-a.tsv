@@ -1,0 +1,88 @@
+concept	scheme	code	match	standing	found	authority_reads
+doubly-linked-list	msc2020	68P05	broadMatch	provisional	yes	Data structures
+heap	msc2020	68P05	broadMatch	provisional	yes	Data structures
+heap	msc2020	68P10	relatedMatch	provisional	yes	Searching and sorting
+branch-and-bound	msc2020	90C57	broadMatch	provisional	yes	Polyhedral combinatorics, branch-and-bound, branch-and-cut
+involution	msc2020	05A05	broadMatch	provisional	yes	Permutations, words, matrices
+involution	msc2020	20B30	relatedMatch	provisional	yes	Symmetric groups
+multiset-permutation	msc2020	05A05	broadMatch	provisional	yes	Permutations, words, matrices
+perfect-matching-problem	msc2020	05C70	broadMatch	provisional	yes	Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)
+set-cover-problem	msc2020	05B40	broadMatch	provisional	yes	Combinatorial aspects of packing and covering
+set-cover-problem	msc2020	90C27	relatedMatch	provisional	yes	Combinatorial optimization
+generating-function	msc2020	05A15	broadMatch	provisional	yes	Exact enumeration problems, generating functions
+z-nomial-theorem	msc2020	05A30	broadMatch	provisional	yes	\(q\)-calculus and related topics
+z-nomial-theorem	msc2020	11B65	relatedMatch	provisional	yes	Binomial coefficients; factorials; \(q\)-identities
+distinct-part-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+distinct-part-partition	msc2020	11P81	relatedMatch	provisional	yes	Elementary theory of partitions
+rim-representation	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+hook	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+durfee-square	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+poisson-summation-formula	msc2020	42A38	broadMatch	provisional	yes	Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type
+hardy-ramanujan-rademacher-formula	msc2020	11P82	broadMatch	provisional	yes	Analytic theory of partitions
+gaussian-binomial-coefficient	msc2020	05A30	broadMatch	provisional	yes	\(q\)-calculus and related topics
+gaussian-binomial-coefficient	msc2020	11B65	relatedMatch	provisional	yes	Binomial coefficients; factorials; \(q\)-identities
+random-generation	msc2020	68W20	broadMatch	provisional	yes	Randomized algorithms
+random-generation	msc2020	05A17	relatedMatch	provisional	yes	Combinatorial aspects of partitions of integers
+ranking-and-unranking	msc2020	68R05	broadMatch	provisional	yes	Combinatorics in computer science
+ranking-and-unranking	msc2020	05A17	relatedMatch	provisional	yes	Combinatorial aspects of partitions of integers
+bulgarian-solitaire	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+bulgarian-solitaire	msc2020	00A08	relatedMatch	provisional	yes	Recreational mathematics
+twelvefold-way	msc2020	05A15	broadMatch	provisional	yes	Exact enumeration problems, generating functions
+twelvefold-way	msc2020	05A10	relatedMatch	provisional	yes	Factorials, binomial coefficients, combinatorial functions
+optimally-balanced-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+binary-tree-traversal	msc2020	05C05	broadMatch	provisional	yes	Trees
+binary-tree-traversal	msc2020	68P05	relatedMatch	provisional	yes	Data structures
+restricted-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+restricted-partition	msc2020	11P81	relatedMatch	provisional	yes	Elementary theory of partitions
+euler-distinct-odd-partition-theorem	msc2020	11P84	broadMatch	provisional	yes	Partition identities; identities of Rogers-Ramanujan type
+euler-distinct-odd-partition-theorem	msc2020	05A19	relatedMatch	provisional	yes	Combinatorial identities, bijective combinatorics
+partition-bijection	msc2020	05A19	broadMatch	provisional	yes	Combinatorial identities, bijective combinatorics
+partition-bijection	msc2020	05A17	relatedMatch	provisional	yes	Combinatorial aspects of partitions of integers
+durfee-rectangle	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+self-conjugate-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+joint-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+ramanujan-1psi1-summation	msc2020	33D15	broadMatch	provisional	yes	Basic hypergeometric functions in one variable, \({}_r\phi_s\)
+ramanujan-1psi1-summation	msc2020	05A30	relatedMatch	provisional	yes	\(q\)-calculus and related topics
+basic-hypergeometric-series	msc2020	33D15	broadMatch	provisional	yes	Basic hypergeometric functions in one variable, \({}_r\phi_s\)
+sum-of-divisors-function	msc2020	11A25	broadMatch	provisional	yes	Arithmetic functions; related numbers; inversion formulas
+jacobi-triple-product	msc2020	11P84	broadMatch	provisional	yes	Partition identities; identities of Rogers-Ramanujan type
+jacobi-triple-product	msc2020	11F27	relatedMatch	provisional	yes	Theta series; Weil representation; theta correspondences
+jacobi-triple-product	msc2020	05A30	relatedMatch	provisional	yes	\(q\)-calculus and related topics
+jacobi-cube-identity	msc2020	11P84	broadMatch	provisional	yes	Partition identities; identities of Rogers-Ramanujan type
+jacobi-cube-identity	msc2020	11F20	relatedMatch	provisional	yes	Dedekind eta function, Dedekind sums
+ramanujan-congruences	msc2020	11P83	broadMatch	provisional	yes	Partitions; congruences and congruential restrictions
+dyson-rank	msc2020	11P83	broadMatch	provisional	yes	Partitions; congruences and congruential restrictions
+dyson-rank	msc2020	05A17	relatedMatch	provisional	yes	Combinatorial aspects of partitions of integers
+euler-summation-formula	msc2020	65B15	broadMatch	provisional	yes	Euler-Maclaurin formula in numerical analysis
+euler-summation-formula	msc2020	41A60	relatedMatch	provisional	yes	Asymptotic approximations, asymptotic expansions (steepest descent, etc.)
+mellin-transform	msc2020	44A15	broadMatch	provisional	yes	Special integral transforms (Legendre, Hilbert, etc.)
+mellin-transform	msc2020	41A60	relatedMatch	provisional	yes	Asymptotic approximations, asymptotic expansions (steepest descent, etc.)
+dilogarithm	msc2020	33B30	broadMatch	provisional	yes	Higher logarithm functions
+jacobi-symbol	msc2020	11A15	broadMatch	provisional	yes	Power residues, reciprocity
+quasi-polynomial	msc2020	05A15	broadMatch	provisional	yes	Exact enumeration problems, generating functions
+quasi-polynomial	msc2020	11P81	relatedMatch	provisional	yes	Elementary theory of partitions
+integer-composition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+stirling-approximation	msc2020	41A60	broadMatch	provisional	yes	Asymptotic approximations, asymptotic expansions (steepest descent, etc.)
+stirling-approximation	msc2020	33B15	relatedMatch	provisional	yes	Gamma, beta and polygamma functions
+fisher-tippett-distribution	msc2020	60G70	broadMatch	provisional	yes	Extreme value theory; extremal stochastic processes
+fisher-tippett-distribution	msc2020	60C05	relatedMatch	provisional	yes	Combinatorial probability
+bonferroni-inequalities	msc2020	60E15	broadMatch	provisional	yes	Inequalities; stochastic orderings
+bonferroni-inequalities	msc2020	05A20	relatedMatch	provisional	yes	Combinatorial inequalities
+limit-shape	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+limit-shape	msc2020	60C05	relatedMatch	provisional	yes	Combinatorial probability
+landau-tournament-theorem	msc2020	05C20	broadMatch	provisional	yes	Directed graphs (digraphs), tournaments
+landau-tournament-theorem	msc2020	05A17	relatedMatch	provisional	yes	Combinatorial aspects of partitions of integers
+gale-ryser-theorem	msc2020	05B20	broadMatch	provisional	yes	Combinatorial aspects of matrices (incidence, Hadamard, etc.)
+gale-ryser-theorem	msc2020	05A17	relatedMatch	provisional	yes	Combinatorial aspects of partitions of integers
+muirhead-inequality	msc2020	26D15	broadMatch	provisional	yes	Inequalities for sums, series and integrals
+muirhead-inequality	msc2020	05A20	relatedMatch	provisional	yes	Combinatorial inequalities
+binary-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+binary-partition	msc2020	11P81	relatedMatch	provisional	yes	Elementary theory of partitions
+finite-abelian-group	msc2020	20K01	broadMatch	provisional	yes	Finite abelian groups
+p-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+p-partition	msc2020	06A07	relatedMatch	provisional	yes	Combinatorics of partially ordered sets
+major-index	msc2020	05A05	broadMatch	provisional	yes	Permutations, words, matrices
+perfect-partition	msc2020	05A17	broadMatch	provisional	yes	Combinatorial aspects of partitions of integers
+perfect-partition	msc2020	11P81	relatedMatch	provisional	yes	Elementary theory of partitions
+mixed-radix-number-system	msc2020	11A63	broadMatch	provisional	yes	Radix representation; digital problems
+sum-product-equation	msc2020	11D72	broadMatch	provisional	yes	Diophantine equations in many variables
