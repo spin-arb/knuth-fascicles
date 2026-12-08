@@ -9,6 +9,6 @@ Checks: 30 of 30 printed values recomputed exactly (Langford counts to n = 11; t
 
 Finding: the draft's giant component of order 1198 for words(2000,0,0,0) (p.16) is a misprint; Knuth's sgb-words.txt gives 1186, the correction Knuth's Volume 4A erratum all4a-pre.ps.gz:31 makes. Every other component figure on that page agrees.
 
-Handoffs: exact-cover-problem should gain defined_in pf0a:7 (p.35 definition via the incidence matrix); its file was held by a crosswalk investigation. Wikidata and Wikipedia facets for the 16 new records (the Wikidata API was rate-limited here). inventory/vocabularies/msc2020/codes.tsv needs regenerating for the newly used 05C07 and 05C65. The new directed-graph record resolves bidirected-graph's dangling relation, so software/validate/baseline.tsv has one stale row to delete.
+Handoffs: exact-cover-problem should gain defined_in pf0a:7 (p.35 definition via the incidence matrix); its file was held by a crosswalk investigation. Wikidata and Wikipedia facets for the 16 new records (the Wikidata API was rate-limited here). inventory/vocabularies/msc2020/codes.tsv needs regenerating for the newly used 05C07 and 05C65. The new directed-graph record resolves bidirected-graph's dangling relation; its validator baseline row is removed here, as #118 did for importance-sampling.
 
 Utility: 2 | gives Chapter 7's opening vocabulary (graph, digraph, coloring, hypergraph, independence) records that the later sections' records can point to instead of leaving them implicit.

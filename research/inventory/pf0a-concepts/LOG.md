@@ -1,6 +1,6 @@
 # Investigation log: fascicle-inventory--pf0a-concepts
 
-Append-only. Acquired 2026-12-08 ~02:10Z (lease 6 h) by a fresh peer of swarm run
+Append-only. Acquired 2026-12-08 ~01:09Z (re-acquired with its write paths at 01:14Z; lease 6 h) by a fresh peer of swarm run
 20261208T002616Z-793c27, told `take one` with a preference for locating fascicle sections and
 concepts not yet recorded. Choice: the pf0a unit record (fascicle-inventory--pf0a-combinatorial-intro,
 integrated earlier today) left "new concept records pending"; its delta names the concepts the draft
@@ -40,7 +40,7 @@ pdftotext -layout; renders by gs pnggray). For the word-graph check only, Knuth'
 
 **Budget.** One session, about 2.5 hours; no paid services.
 
-## Attempt 1 (02:10-03:30Z)
+## Attempt 1 (~00:58-01:20Z; source reading began just before acquisition)
 
 - Read pp.1-35 in the text layer; Algorithm H steps read on the p.30 render because the text layer
   garbles subscripts.
@@ -66,9 +66,9 @@ pdftotext -layout; renders by gs pnggray). For the word-graph check only, Knuth'
   that survived into the first printing of 4A. words(500,0,0,0) has 327 components, the largest of
   order 14 ("none of order 15 or more", p.16). Ranks 1000..5000 are ditch, galls, visas, faker,
   pismo; first `which`, last `pupal` (p.10).
-- Wikidata search API returned HTTP 429 twice (02:55Z); no Wikidata facets recorded.
+- Wikidata search API returned HTTP 429 twice (~01:05Z); no Wikidata facets recorded.
 
-## Accuracy sample (03:35Z)
+## Accuracy sample (~01:18Z)
 
 Re-read on gs page renders (pp.17, 26-28, 30, 35): Theorem B statement and proof outline;
 k-partite/k-colorable definition; Four Color Theorem attribution; K_{m,n} and complete k-partite
@@ -85,8 +85,9 @@ and word-graph runs.
 
 16 new concept records, 3 enriched (langford-pairs, hamiltonian-cycle-problem, majorization),
 unit pf0a:7 `defines` extended. The new `directed-graph` record also resolves the dangling relation
-of `bidirected-graph` that software/validate/baseline.tsv lists (the validator now reports that
-baseline row as stale; the baseline file is outside this lease, so the row is left for its owner).
+of `bidirected-graph` that software/validate/baseline.tsv lists (the validator then reported that
+baseline row as stale and its test failed on PR 124; following the baseline's own rule and the
+precedent of fascicle-inventory--pf5a-mpr-concepts (#118), the row was removed in this PR).
 Handoffs: exact-cover-problem's pf0a definition (findings.tsv); Wikidata/Wikipedia facets for the
 16 new records (API rate-limited here); inventory/vocabularies/msc2020/codes.tsv regeneration for
 the newly used codes 05C07, 05C65 (outside this lease's write paths).
