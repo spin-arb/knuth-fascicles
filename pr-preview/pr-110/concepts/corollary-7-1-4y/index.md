@@ -1,0 +1,50 @@
+# Corollary Y (BDD base of all product bits)
+
+> For m <= n, the BDD base of all m + n bits of an m-bit by n-bit product has fewer than 3(m + n) 2^(m + (n+1)/2) nodes, far below the 2^(m+n)-order size typical of m + n random functions of m + n variables.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/concepts/corollary-7-1-4y/
+
+Concept `corollary-7-1-4y`, type theorem.
+
+# Corollary Y (BDD base of all product bits)
+
+For m <= n, the BDD base of all m + n bits of an m-bit by n-bit product has fewer than 3(m + n) 2^(m + (n+1)/2) nodes, far below the 2^(m+n)-order size typical of m + n random functions of m + n variables.
+
+- **Record**: `corollary-7-1-4y` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/corollary-7-1-4y.toml))
+- **Type**: theorem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/works/pf1b/7.1.4/), p. 47 (draft pagination); observed): If m \<= n, B(Z^(1)_{m,n}, ..., Z^(m+n)_{m,n}) \< 3(m + n) 2^(m + (n+1)/2).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/sources/#src-fasc1b-ps-gz) p.47
+
+### Cost and measurements
+
+- **data** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/works/pf1b/7.1.4/), p. 47 (draft pagination); observed): Empirically Bmax/Bmin is surprisingly small for the full base (Table 2), so all orderings might be roughly equivalent; best orderings for Zn and the full base remain mysterious.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/sources/#src-fasc1b-ps-gz) p.47
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/works/pf1b/7.1.4/) |
+| defines (unit record) | v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/works/v4f1/7.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Theorem Y (any product bit with one constant operand has small BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/concepts/theorem-7-1-4y/) | (observed) | pf1b p.47 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/sources/#src-fasc1b-ps-gz)) |
+| → analyses | [BDD base (shared BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/concepts/bdd-base/) | (observed) | pf1b p.47 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/sources/#src-fasc1b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-110/classifications/msc2020/) | [`68Q06`](https://zbmath.org/classification/?q=cc%3A68Q06) Networks and circuits as models of computation; circuit complexity | related | (observed) | code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 ([`research/crosswalk/pf1b-msc-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1b-msc-second-reader)): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed |
