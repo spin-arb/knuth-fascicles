@@ -11,4 +11,4 @@ question = "Do the 31 provisional content items and relations of the six Volume 
 draws_on = ["research/inventory/v2-gcd-condensation@2c55a1058ff2529df413ec6145ed3704f8e28df0", "research/inventory/v2-division-estimates@2c55a1058ff2529df413ec6145ed3704f8e28df0"]
 checkpoint = "claude/project-thread-peh65u"
 base = "2c55a1058ff2529df413ec6145ed3704f8e28df0"
-released = false
+released = true
