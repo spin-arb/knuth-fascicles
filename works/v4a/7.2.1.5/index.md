@@ -57,6 +57,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 ## Concepts
 
 - **Defines**: [Algorithm 7.2.1.5H (Restricted growth strings in lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-5h/), [Algorithm 7.2.1.5M (Multipartitions in decreasing lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-5m/), [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/), [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/), [Random set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/), [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/), [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/), [Gray codes for set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition-gray-code/), [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/)
+- **Uses**: [z-nomial (Gaussian binomial) coefficient](https://spin-arb.github.io/knuth-fascicles/concepts/gaussian-binomial-coefficient/), [Stirling's approximation](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-approximation/)
 
 Basis of the list: derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 

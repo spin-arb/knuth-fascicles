@@ -38,6 +38,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+| defined | v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
+| defined | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 
 ## Neighbourhood
 
@@ -54,6 +56,14 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | Exercise | Link | Task | Standing |
 |---|---|---|---|
 | pf3b [§7.2.1.4 exercise 1](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-1-about) | concerns | derive | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-mcr-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/) | `research/inventory/printed-mcr-concept-locators/` | 5  | 2 |
 
 ## Classifications
 

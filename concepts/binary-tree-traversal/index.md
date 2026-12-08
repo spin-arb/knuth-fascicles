@@ -33,6 +33,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+| occurs | v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
+| occurs | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 
 ## Neighbourhood
 
@@ -53,6 +55,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err1-2e.ps.gz:437`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-437) | v1e2 | p. 560, better answer to exercise 13 | answer | A better answer to exercise 13 (Araujo) gives postorder traversal with a last-visited pointer. | (observed) |
 | [`err1-2e.ps.gz:438`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-438) | v1e2 | p. 562, replacement for answer 21 | answer | Answer 21 is replaced by Morris's stackless traversal, Robson's method and Lindstrom-Dwyer triple-order traversal, with a pointer to prepostorder. | (observed) |
 | [`err1-2e.ps.gz:439`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-439) | v1e2 | p. 562, replacement for answer 22 (extends to page 563) | program | Answer 22 is replaced by a MIX program for Morris's traversal with its running time. | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-mcr-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/) | `research/inventory/printed-mcr-concept-locators/` | 5  | 2 |
 
 ## Classifications
 

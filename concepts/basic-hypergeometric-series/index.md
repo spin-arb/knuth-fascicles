@@ -30,6 +30,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+| occurs | v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
+| occurs | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 
 ## Neighbourhood
 
@@ -48,6 +50,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`err1-2e.ps.gz:324`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-324) | v1e2 | p. 488, replacement for lines 4--7 of answer 58 | answer | Answer 58 is extended with q-nomial coefficient facts, Gauss's introduction of them, the q-nomial theorem and the Cauchy-Heine formula. | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-mcr-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/) | `research/inventory/printed-mcr-concept-locators/` | 5  | 2 |
 
 ## Classifications
 

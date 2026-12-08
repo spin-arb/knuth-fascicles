@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb",
+ "generated_from": "51f30006e25b044f5544c4f108cb47dc6bb3e6f9",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -12179,7 +12179,10 @@
     "implication-digraph",
     "two-sat"
    ],
-   "uses": [],
+   "uses": [
+    "strong-component",
+    "union-find"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -12200,7 +12203,8 @@
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f0 _work record)",
     "programs": "draft programs are recorded on pf0b:7.1.1",
     "exercises": "range: draft numbering extended by errata-named numbers; provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -15457,7 +15461,9 @@
     "two-adic-integers",
     "zero-byte-test"
    ],
-   "uses": [],
+   "uses": [
+    "heap"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -15478,7 +15484,8 @@
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f1 _work record)",
     "programs": "draft programs are recorded on pf1a:7.1.3",
     "exercises": "range: draft numbering extended by errata-named numbers; provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -23318,11 +23325,13 @@
     "algorithm-7-2-1-2x",
     "plain-changes",
     "sims-table",
-    "universal-cycle-of-permutations"
+    "universal-cycle-of-permutations",
+    "multiset-permutation"
    ],
    "uses": [
     "alphametic",
-    "cayley-graph"
+    "cayley-graph",
+    "knights-tour"
    ],
    "cross_refs": [],
    "standing": "provisional",
@@ -24849,9 +24858,13 @@
     "theorem-7-2-1-3m",
     "theorem-7-2-1-3n",
     "theorem-7-2-1-3p",
-    "theorem-7-2-1-3w"
+    "theorem-7-2-1-3w",
+    "integer-composition"
    ],
-   "uses": [],
+   "uses": [
+    "doubly-linked-list",
+    "multiset-permutation"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -24872,7 +24885,8 @@
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f3 _work record)",
     "programs": "draft programs are recorded on pf3a:7.2.1.3",
     "exercises": "range: draft numbering extended by errata-named numbers; provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -26309,10 +26323,59 @@
     "theorem-7-2-1-4d",
     "theorem-7-2-1-4e",
     "theorem-7-2-1-4h",
-    "theorem-7-2-1-4s"
+    "theorem-7-2-1-4s",
+    "durfee-square",
+    "limit-shape",
+    "optimally-balanced-partition",
+    "rim-representation",
+    "twelvefold-way"
    ],
    "uses": [
-    "majorization"
+    "majorization",
+    "basic-hypergeometric-series",
+    "binary-partition",
+    "binary-tree-traversal",
+    "bonferroni-inequalities",
+    "bulgarian-solitaire",
+    "dilogarithm",
+    "distinct-part-partition",
+    "durfee-rectangle",
+    "dyson-rank",
+    "euler-distinct-odd-partition-theorem",
+    "euler-summation-formula",
+    "finite-abelian-group",
+    "fisher-tippett-distribution",
+    "gale-ryser-theorem",
+    "gaussian-binomial-coefficient",
+    "generating-function",
+    "hardy-ramanujan-rademacher-formula",
+    "hook",
+    "integer-composition",
+    "jacobi-cube-identity",
+    "jacobi-symbol",
+    "jacobi-triple-product",
+    "joint-partition",
+    "landau-tournament-theorem",
+    "major-index",
+    "mellin-transform",
+    "mixed-radix-number-system",
+    "muirhead-inequality",
+    "multiset-permutation",
+    "p-partition",
+    "partition-bijection",
+    "perfect-partition",
+    "poisson-summation-formula",
+    "quasi-polynomial",
+    "ramanujan-1psi1-summation",
+    "ramanujan-congruences",
+    "random-generation",
+    "ranking-and-unranking",
+    "restricted-partition",
+    "self-conjugate-partition",
+    "stirling-approximation",
+    "sum-of-divisors-function",
+    "sum-product-equation",
+    "z-nomial-theorem"
    ],
    "cross_refs": [],
    "standing": "provisional",
@@ -27275,7 +27338,10 @@
     "set-partition-gray-code",
     "stirling-subset-number"
    ],
-   "uses": [],
+   "uses": [
+    "gaussian-binomial-coefficient",
+    "stirling-approximation"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -27296,7 +27362,8 @@
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f3 _work record)",
     "programs": "draft programs are recorded on pf3b:7.2.1.5",
     "exercises": "range: draft numbering extended by errata-named numbers; provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -28643,7 +28710,9 @@
     "theorem-7-2-1-6s",
     "tree-rotation"
    ],
-   "uses": [],
+   "uses": [
+    "doubly-linked-list"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -28664,7 +28733,8 @@
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f4 _work record)",
     "programs": "draft programs are recorded on pf4a:7.2.1.6",
     "exercises": "range: draft numbering extended by errata-named numbers; provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -32846,7 +32916,8 @@
     "word-rectangle"
    ],
    "uses": [
-    "langford-pairs"
+    "langford-pairs",
+    "depth-first-search"
    ],
    "cross_refs": [],
    "standing": "provisional",
@@ -34139,7 +34210,13 @@
    "uses": [
     "dynamic-variable-ordering",
     "n-queens-problem",
-    "word-rectangle"
+    "word-rectangle",
+    "bipartite-matching",
+    "branch-and-bound",
+    "doubly-linked-list",
+    "heap",
+    "perfect-matching-problem",
+    "set-cover-problem"
    ],
    "cross_refs": [],
    "standing": "provisional",
@@ -40117,7 +40194,9 @@
    "uses": [
     "conditional-probability",
     "fkg-inequality",
-    "probability-space"
+    "probability-space",
+    "bipartite-matching",
+    "strong-component"
    ],
    "cross_refs": [],
    "standing": "provisional",
@@ -46133,7 +46212,9 @@
     "theorem-7b",
     "langford-pairs"
    ],
-   "uses": [],
+   "uses": [
+    "depth-first-search"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -46146,7 +46227,8 @@
     "pages": "provisional zone bounds, +-1 page; see research/inventory/v4f0-published-unit-records/data/page-zones.tsv",
     "incorporated_into": "provisional; section-number match",
     "algorithms": "printed lettering not established beyond the draft: pf0a has no unit record yet",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    }
   },
   {
@@ -46204,7 +46286,10 @@
     "implication-digraph",
     "two-sat"
    ],
-   "uses": [],
+   "uses": [
+    "strong-component",
+    "union-find"
+   ],
    "cross_refs": [
     "pf0b:7.1.1"
    ],
@@ -46219,7 +46304,8 @@
     "pages": "provisional zone bounds, +-1 page; see research/inventory/v4f0-published-unit-records/data/page-zones.tsv",
     "incorporated_into": "provisional; section-number match",
     "algorithms": "printed lettering not established beyond the draft: see the draft unit pf0b:7.1.1",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    }
   },
   {
@@ -46913,7 +46999,8 @@
    ],
    "uses": [
     "de-bruijn-cycle",
-    "rookwise-connectivity"
+    "rookwise-connectivity",
+    "heap"
    ],
    "cross_refs": [
     "pf1a:7.1.3"
@@ -46930,7 +47017,8 @@
    "_comments": {
     "pages": "provisional: draft 1-51 + 0; research/inventory/v4f1-printed-units/data/page-zones.tsv",
     "incorporated_into": "provisional; section-number match and err4f1's note on Volume 4A",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -56052,9 +56140,12 @@
     "cayley-graph",
     "plain-changes",
     "sims-table",
-    "universal-cycle-of-permutations"
+    "universal-cycle-of-permutations",
+    "multiset-permutation"
    ],
-   "uses": [],
+   "uses": [
+    "knights-tour"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -56072,7 +56163,8 @@
     "incorporated_into": "provisional; Fascicles 0-4 became Volume 4A (2011); err4f2 rows mark changes 'Volume 4A only'",
     "draft_predecessor": "alignment: research/inventory/v4f2-printed-units/data/item-alignment.tsv",
     "exercises": "ranges: draft numbering, provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -57431,9 +57523,13 @@
     "theorem-7-2-1-3m",
     "theorem-7-2-1-3n",
     "theorem-7-2-1-3p",
-    "theorem-7-2-1-3w"
+    "theorem-7-2-1-3w",
+    "integer-composition"
    ],
-   "uses": [],
+   "uses": [
+    "doubly-linked-list",
+    "multiset-permutation"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -57452,7 +57548,8 @@
     "incorporated_into": "provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'",
     "draft_predecessor": "alignment: research/inventory/v4f3-printed-units/data/item-alignment.tsv",
     "exercises": "ranges: draft numbering, provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -58648,9 +58745,59 @@
     "theorem-7-2-1-4d",
     "theorem-7-2-1-4e",
     "theorem-7-2-1-4h",
-    "theorem-7-2-1-4s"
+    "theorem-7-2-1-4s",
+    "durfee-square",
+    "limit-shape",
+    "optimally-balanced-partition",
+    "rim-representation",
+    "twelvefold-way"
    ],
-   "uses": [],
+   "uses": [
+    "basic-hypergeometric-series",
+    "binary-partition",
+    "binary-tree-traversal",
+    "bonferroni-inequalities",
+    "bulgarian-solitaire",
+    "dilogarithm",
+    "distinct-part-partition",
+    "durfee-rectangle",
+    "dyson-rank",
+    "euler-distinct-odd-partition-theorem",
+    "euler-summation-formula",
+    "finite-abelian-group",
+    "fisher-tippett-distribution",
+    "gale-ryser-theorem",
+    "gaussian-binomial-coefficient",
+    "generating-function",
+    "hardy-ramanujan-rademacher-formula",
+    "hook",
+    "integer-composition",
+    "jacobi-cube-identity",
+    "jacobi-symbol",
+    "jacobi-triple-product",
+    "joint-partition",
+    "landau-tournament-theorem",
+    "major-index",
+    "mellin-transform",
+    "mixed-radix-number-system",
+    "muirhead-inequality",
+    "multiset-permutation",
+    "p-partition",
+    "partition-bijection",
+    "perfect-partition",
+    "poisson-summation-formula",
+    "quasi-polynomial",
+    "ramanujan-1psi1-summation",
+    "ramanujan-congruences",
+    "random-generation",
+    "ranking-and-unranking",
+    "restricted-partition",
+    "self-conjugate-partition",
+    "stirling-approximation",
+    "sum-of-divisors-function",
+    "sum-product-equation",
+    "z-nomial-theorem"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -58669,7 +58816,8 @@
     "incorporated_into": "provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'",
     "draft_predecessor": "alignment: research/inventory/v4f3-printed-units/data/item-alignment.tsv",
     "exercises": "ranges: draft numbering, provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -59457,7 +59605,10 @@
     "set-partition-gray-code",
     "stirling-subset-number"
    ],
-   "uses": [],
+   "uses": [
+    "gaussian-binomial-coefficient",
+    "stirling-approximation"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -59476,7 +59627,8 @@
     "incorporated_into": "provisional; Fascicles 0-4 became Volume 4A (2011); err4f3 rows mark changes 'v4a 1st printing'",
     "draft_predecessor": "alignment: research/inventory/v4f3-printed-units/data/item-alignment.tsv",
     "exercises": "ranges: draft numbering, provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -60715,7 +60867,9 @@
     "tree-rotation",
     "worm-walk"
    ],
-   "uses": [],
+   "uses": [
+    "doubly-linked-list"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -60733,7 +60887,8 @@
     "incorporated_into": "provisional; Fascicles 0-4 became Volume 4A (2011); err4f4 rows mark changes 'v4a 1st printing (file note)'",
     "draft_predecessor": "alignment: research/inventory/v4f4-printed-units/data/item-alignment.tsv",
     "exercises": "ranges: draft numbering, provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -64046,7 +64201,8 @@
    ],
    "uses": [
     "langford-pairs",
-    "polyomino"
+    "polyomino",
+    "depth-first-search"
    ],
    "cross_refs": [],
    "standing": "provisional",
@@ -65142,7 +65298,13 @@
    "uses": [
     "dynamic-variable-ordering",
     "n-queens-problem",
-    "word-rectangle"
+    "word-rectangle",
+    "bipartite-matching",
+    "branch-and-bound",
+    "doubly-linked-list",
+    "heap",
+    "perfect-matching-problem",
+    "set-cover-problem"
    ],
    "cross_refs": [],
    "standing": "provisional",
@@ -70334,7 +70496,9 @@
    "uses": [
     "conditional-probability",
     "fkg-inequality",
-    "probability-space"
+    "probability-space",
+    "bipartite-matching",
+    "strong-component"
    ],
    "cross_refs": [
     "algorithm 2.5R",
@@ -77688,7 +77852,9 @@
    ],
    "uses": [
     "sparse-set",
-    "dynamic-variable-ordering"
+    "dynamic-variable-ordering",
+    "doubly-linked-list",
+    "strong-component"
    ],
    "cross_refs": [
     "algorithm 2.3.3E",
@@ -153414,7 +153580,9 @@
    "summary": "Series whose term ratio is a rational function of z^k; in 7.2.1.4 Knuth meets one through Heine's four-parameter identity (1847), exercise 19, which contains the Durfee-square identity of answer 16 as the case x = y = 0. Knuth does not use the series' name; it is our classification.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -155045,7 +155213,9 @@
    "summary": "A partition of n all of whose parts are powers of 2; exercise 64 asks for a loopless Gray path through them in which each step replaces 2^k + 2^k by 2^(k+1) or back, and answer 64 gives the recursive rule of Colthurst and Kleber.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -155101,7 +155271,9 @@
    "summary": "Visiting the nodes of a binary tree in a fixed order (preorder, inorder, postorder) as in Section 2.3.1; in 7.2.1.4 two binary trees contain all partitions, and preorder of the second gives lexicographic order.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -155295,7 +155467,11 @@
    ],
    "occurs_in": [
     "pf5c:7.2.2.1",
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "relations": [],
    "facets": [
@@ -155866,7 +156042,9 @@
    "summary": "Partial sums of the inclusion-exclusion formula alternately overestimate and underestimate: stopping after an odd term gives at most the true count, after an even term at least it.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -156784,7 +156962,9 @@
    "summary": "Backtrack search for a least-cost solution that discards a partial solution as soon as a lower bound on the cost of every completion reaches the current cutoff. The name is a classification: Knuth's text in 7.2.2.1 describes the cutoff and lower bounds of Algorithm C$ without using it.",
    "defined_in": [],
    "occurs_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "content": [
     {
@@ -157027,7 +157207,9 @@
    "summary": "A process on partitions: remove one card from each pile and form a new pile from them; every start ends in a cycle, and for triangular n = 1 + ... + m it reaches the fixed staircase m(m-1)...1 in at most m(m-1) steps.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -162078,7 +162260,10 @@
    ],
    "occurs_in": [
     "pf0a:7",
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f0:7",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "relations": [
     {
@@ -162170,7 +162355,9 @@
    "summary": "Li2(x) = x/1^2 + x^2/2^2 + x^3/3^2 + ...; it appears in the asymptotics of ln P(e^-t) and in Vershik's limit shapes, with the reflection identity Li2(x) + Li2(1-x) = zeta(2) - ln x ln(1-x).",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -162384,7 +162571,9 @@
    "summary": "A partition of n whose parts are all different, a_1 > a_2 > ...; their number q(n) has generating function prod (1 + z^k), equal by Euler to the number of partitions into odd parts.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -162727,7 +162916,14 @@
     "pf3a:7.2.1.3",
     "pf4a:7.2.1.6",
     "pf5c:7.2.2.1",
-    "pf7a:7.2.2.3"
+    "pf7a:7.2.2.3",
+    "v4f3:7.2.1.3",
+    "v4a:7.2.1.3",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1",
+    "v4f7:7.2.2.3"
    ],
    "content": [
     {
@@ -162906,7 +163102,9 @@
    "summary": "A rectangular analogue of the Durfee square that appears in the analysis of Sylvester's correspondence; its size t enters the formula pairing distinct-parts partitions with gaps against odd-parts partitions.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -162946,7 +163144,9 @@
    "type": "mathematical-object",
    "summary": "The largest square of dots contained in a Ferrers diagram, named after W. P. Durfee (1882); its side k, the largest index with a_k >= k, is the partition's trace. Cutting it out leaves two partitions with parts at most k.",
    "defined_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "content": [
@@ -163184,7 +163384,9 @@
    "summary": "The largest part minus the number of parts; Dyson conjectured that it splits the partitions of 5n+4 (and 7n+5) into five (seven) equal classes, explaining Ramanujan's congruences combinatorially, as Atkin and Swinnerton-Dyer proved.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -163440,7 +163642,9 @@
    "summary": "The number of partitions of n into distinct parts equals the number into odd parts (Euler 1750); Franklin's and Sylvester's refinements, exercises 13-14, give bijections that refine it.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -163502,7 +163706,9 @@
    "summary": "Approximates sum f(k) by the integral of f plus correction terms involving Bernoulli numbers and derivatives of f (Section 1.2.11.2); Knuth uses it, or Mellin transforms, to sharpen the estimate of ln P(e^-t).",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -164059,7 +164265,9 @@
    "summary": "Every commutative group of order m is a discrete torus T(m1,...,mn) with m = m1...mn and each m_j a multiple of m_(j+1); the groups of order m are therefore counted by p(e1)...p(er) for m = p1^e1...pr^er, and exercise 65 generates them with Gray codes for partitions.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -164193,7 +164401,9 @@
    "summary": "The extreme-value distribution F(x) = e^(-e^((a-x)/b)); the Erdos-Lehner limit law (43) for the number of parts of a random partition of n (Theorem 7.2.1.4E) has this form, with variance exactly 1 in Knuth's normalisation.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -165175,7 +165385,9 @@
    "summary": "A 0-1 matrix with row sums r = r1 r2 ... and column sums c = c1 c2 ... exists if and only if r is majorized by the conjugate of c; exercise 57.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -165331,7 +165543,11 @@
    "defined_in": [],
    "occurs_in": [
     "pf3b:7.2.1.4",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4",
+    "v4f3:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "content": [
     {
@@ -165507,7 +165723,9 @@
    "summary": "Encode a sequence a_0, a_1, ... as the power series sum a_n z^n and count by manipulating series; the chief tool of 7.2.1.4, from Euler's P(z) = prod 1/(1 - z^k) to the multivariate series of the exercises. Knuth treats the technique itself in Section 1.2.9.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -166693,7 +166911,9 @@
    "summary": "A convergent series for p(n) whose k-th term involves a modified Bessel function I_{3/2} and coefficients A_k(n); Hardy and Ramanujan found its asymptotic form (1918) and Rademacher made it convergent (1937). Equation (32) of 7.2.1.4.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -166750,7 +166970,11 @@
    "defined_in": [],
    "occurs_in": [
     "pf1a:7.1.3",
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f1:7.1.3",
+    "v4a:7.1.3",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "content": [
     {
@@ -167092,7 +167316,9 @@
    "summary": "An L-shaped set of cells consisting of a diagonal cell with the cells to its right and below it; a self-conjugate diagram splits into disjoint hooks of distinct odd sizes, and Sylvester's correspondence centres the dots of odd parts into hooks.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -167955,10 +168181,14 @@
    "type": "mathematical-object",
    "summary": "An ordered sum n = p_1 + ... + p_m of positive integers; there are C(n-1, m-1) compositions into m parts, each a reordering of a partition, and an (s,t)-combination is equivalent to a composition of n+1 into t+1 parts.",
    "defined_in": [
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4f3:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -168214,7 +168444,9 @@
    "summary": "prod_{k>=1} (1 - z^k)^3 = 1 - 3z + 5z^3 - 7z^6 + 9z^10 - ... = sum_n (-1)^n (2n+1) z^(n(n+1)/2), another formula of Jacobi's, derived from the triple product identity.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -168269,7 +168501,9 @@
    "summary": "The generalisation (a/m) of the Legendre symbol to odd m, multiplicative in m (exercise 4.5.4-23); Lehmer used it to give explicit formulas for the Hardy-Ramanujan-Rademacher coefficients A_k(n) at prime powers k.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -168303,7 +168537,9 @@
    "summary": "prod_k (1 - u^k v^(k-1))(1 - u^(k-1) v^k)(1 - u^k v^k) = sum_n (-1)^n u^C(n,2) v^C(n+1,2) (equation (19)); setting u = z, v = z^2 gives Euler's pentagonal number theorem.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -168449,7 +168685,9 @@
    "summary": "A pair (a_1 >= ... >= a_r; b_1 > ... > b_s) of an ordinary and a distinct-parts partition whose parts sum to n together; drawn as a merged Ferrers diagram with marked corners, conjugation maps joint partitions to joint partitions and yields the z-nomial theorem.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -168701,7 +168939,9 @@
     "pf8a:7.2.2.4:ex-160",
     "pf8a:7.2.2.4:ex-161",
     "pf8a:7.2.2.4:ex-210",
-    "pf2b:7.2.1.2"
+    "pf2b:7.2.1.2",
+    "v4f2:7.2.1.2",
+    "v4a:7.2.1.2"
    ],
    "relations": [
     {
@@ -169170,7 +169410,9 @@
    "summary": "A partition of C(m,2) is the score vector of a round-robin tournament among m players exactly when it lies, in majorization, between the most balanced scores and (m-1)(m-2)...1 0; so all score vectors can be generated by exercise 56's interval algorithm.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -170411,7 +170653,9 @@
    "type": "theorem",
    "summary": "Scaled by sqrt(n), the Ferrers diagram of a uniformly random partition of n concentrates near the curve e^(-Cx) + e^(-Cy) = 1, C = pi/sqrt(6) (Temperley's curve, (49)); other constraints give other shapes, such as (50) for m parts and Vershik's for doubly bounded partitions.",
    "defined_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "content": [
@@ -171124,7 +171368,9 @@
    "summary": "The sum of the positions j at which a permutation has a descent x_j > x_(j+1); Knuth calls it the index (Section 5.1.1). It is the exponent in the generating function of P-partitions.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -172563,7 +172809,9 @@
    "summary": "The integral transform f*(s) = integral_0^infinity f(t) t^(s-1) dt, which turns harmonic sums into products and, by residues, gives asymptotic expansions (Section 5.2.2); Knuth applies it to ln P(e^-t).",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -173263,7 +173511,9 @@
    "summary": "Writing a number with digits a_j in positions of radices m_j, worth a_1 m_2 m_3 ... + ...; the digits range over 0 <= a_j < m_j and every number below the product has one representation. It underlies perfect partitions and mixed-radix generation.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -174594,7 +174844,9 @@
    "summary": "For partitions alpha and beta of n with m parts, the symmetric mean of x^alpha is at least that of x^beta for all nonnegative x exactly when alpha majorizes beta; Muirhead's 1903 paper is the earliest known appearance of majorization.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -175042,11 +175294,17 @@
    "type": "mathematical-object",
    "summary": "An arrangement in a row of all the elements of a multiset, equal elements being indistinguishable; Algorithm 7.2.1.2L visits them in lexicographic order. (s,t)-combinations as bit strings and partitions of n via the rim are both permutations of a two-letter multiset.",
    "defined_in": [
-    "pf2b:7.2.1.2"
+    "pf2b:7.2.1.2",
+    "v4f2:7.2.1.2",
+    "v4a:7.2.1.2"
    ],
    "occurs_in": [
     "pf3a:7.2.1.3",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.3",
+    "v4a:7.2.1.3",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -176470,7 +176728,9 @@
    "type": "mathematical-object",
    "summary": "The partition of n into m parts whose parts differ by at most 1, namely ceil(n/m) ... floor(n/m); it is unique, the smallest partition into m parts in the majorization order, and maximises the product of the parts.",
    "defined_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "content": [
@@ -177235,7 +177495,9 @@
    "summary": "A nonnegative composition a_1...a_m of n satisfying inequalities a_j >= a_k prescribed by a partial order P (MacMahon's 'up-down' example); by stable sorting each falls under exactly one topological permutation, so their generating function is sum z^(index of the permutation) / ((1-z)...(1-z^m)).",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -177571,7 +177833,9 @@
    "summary": "Prove that two classes of partitions are equinumerous by an explicit one-to-one correspondence, usually drawn on Ferrers diagrams; exercises 13-18 give Franklin's, Sylvester's and Zeilberger's, and Knuth points to Pak's survey.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -178285,7 +178549,9 @@
    "defined_in": [],
    "occurs_in": [
     "pf5c:7.2.2.1",
-    "pf9b:7.2.2.8"
+    "pf9b:7.2.2.8",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "content": [
     {
@@ -178331,7 +178597,9 @@
    "summary": "A multiset of positive integers summing to n with exactly n+1 submultisets, which are then partitions of 0, 1, ..., n each exactly once (MacMahon 1886); they correspond to ordered factorizations of n+1, as in mixed-radix notation.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -178802,7 +179070,9 @@
    "summary": "sum_n f(n) equals sum_m of the Fourier transform of f at m, under conditions on f; Knuth uses it to prove Dedekind's functional equation for P(z) (Theorem 7.2.1.4D) and in exercises 26-27.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -180199,7 +180469,9 @@
    "summary": "A function of n that agrees with one polynomial on each residue class modulo some period; the number of partitions of n into k parts is one, with leading term n^(k-1)/(k!(k-1)!). Knuth describes the property without using the name, which is our classification.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -180333,7 +180605,9 @@
    "summary": "Ramanujan's bilateral identity expressing sum_n w^n prod_k (1 - b z^(k+n))/(1 - a z^(k+n)) as a ratio of infinite products; Knuth quotes it in his own words from Hardy's Ramanujan (12.12.2) as reachable by extending Zeilberger's bijection. The name 1psi1 is our classification.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -180382,7 +180656,9 @@
    "summary": "p(n) is a multiple of 5 when n mod 5 = 4 and of 7 when n mod 7 = 5 (Ramanujan 1919); the proof in exercise 24 uses Jacobi's cube identity and B(z)^p = B(z^p) mod p.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -180666,7 +180942,9 @@
    "summary": "Produce one object of a class uniformly at random, typically by choosing parts with probabilities proportional to counts; for partitions Knuth gives Nijenhuis and Wilf's algorithm on the part-count representation, using a table of p(0..n).",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -181177,7 +181455,9 @@
    "summary": "Map an object to its position in a generation order (ranking) or a position back to its object (unranking) by counting how many objects precede it, so the millionth item can be found without generating the first 999,999.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -182070,7 +182350,9 @@
    "summary": "A partition whose parts come from a prescribed set, possibly with a bound on each multiplicity; its generating function is the product of the corresponding factors, as in counting the ways to make change.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -182410,7 +182692,9 @@
    "type": "notation",
    "summary": "Represent a partition by the boundary path of its Ferrers diagram drawn as boxes, a bit string with n 0s and n 1s and exactly n inversions; grouping the runs gives the compact form (p1...pt; q1...qt) when the partition has t distinct parts.",
    "defined_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "content": [
@@ -183469,7 +183753,9 @@
    "summary": "A partition equal to its conjugate, alpha = alpha^T, so its Ferrers diagram is symmetric about the diagonal; those of trace k correspond to partitions into k distinct odd parts (hooks), giving the generating function (1+z)(1+z^3)(1+z^5)...",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -183730,7 +184016,9 @@
    "summary": "Choose options so that every item is covered at least once (usually as few or as cheap options as possible). In 7.2.2.1 it is the special case of MCC with multiplicity interval [1..M] and no secondary items, the 'cover problem' Knuth assigns to Section 7.2.2.6.",
    "defined_in": [],
    "occurs_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "content": [
     {
@@ -185090,7 +185378,11 @@
    "defined_in": [],
    "occurs_in": [
     "pf3b:7.2.1.4",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4",
+    "v4f3:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "content": [
     {
@@ -185394,7 +185686,12 @@
    "occurs_in": [
     "pf0b:7.1.1",
     "pf6a:7.2.2.2",
-    "pf7a:7.2.2.3"
+    "pf7a:7.2.2.3",
+    "v4f0:7.1.1",
+    "v4a:7.1.1",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2",
+    "v4f7:7.2.2.3"
    ],
    "relations": [
     {
@@ -186082,7 +186379,9 @@
    "summary": "sigma(n), the sum of the positive divisors of n; despite its irregular growth it satisfies almost the same pentagonal recurrence as p(n) (Euler), with n itself taking the place of p(0) in the exceptional terms.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -186137,7 +186436,9 @@
    "summary": "Solve x1 + ... + xn = x1 x2 ... xn in positive integers x1 >= ... >= xn; (n, 2, 1, ..., 1) always works, and exercise 69 finds every n < 10^9 for which it is the only solution: 2, 3, 4, 6, 24, 114, 174 and 444.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -192690,7 +192991,9 @@
    "type": "problem",
    "summary": "Stanley's 2 x 2 x 3 array of counting problems for placing n balls into m urns: balls labelled or not, urns labelled or not, and at most one, at least one or any number of balls per urn; Knuth opens 7.2.1.4 with it (Table 1) and notes that the five entries left after earlier sections all involve partitions.",
    "defined_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "content": [
@@ -193012,7 +193315,9 @@
    "occurs_in": [
     "pf9b:7.2.2.8",
     "pf12a:7.4.1.1",
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "relations": [
     {
@@ -194336,7 +194641,9 @@
    "summary": "The q-analogue of the binomial theorem, expanding a finite product prod (1 + x z^k) as a sum of z-nomial (Gaussian) coefficients; Knuth's form is answer 1.2.6-58, and in 7.2.1.4 it is reached through joint partitions and used for Cauchy's distinct-parts count.",
    "defined_in": [],
    "occurs_in": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "content": [
     {
@@ -313282,6 +313589,44 @@
     "research/inventory/printed-7-2-1-concept-locators/tools/span_check.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/"
+  },
+  {
+   "path": "research/inventory/printed-mcr-concept-locators/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--printed-mcr-concept-locators",
+   "log": "research/inventory/printed-mcr-concept-locators/LOG.md",
+   "findings": [
+    {
+     "finding": "All 59 concept records that named a draft unit with a printed counterpart but no printed locator now name their printed sections: 141 section locators (v4a 60, v4f3 54, v4b 9, v4f5 7, v4f0 3, v4f2 2, v4f6 2, v4f7 2, v4f1 1, v4f4 1); concepts unlocated in print fall from 107 to 48, none of which has a printed counterpart.",
+     "evidence": "data/locators.tsv; tools/locate.py; coverage-feda89/tools/coverage.py rerun",
+     "standing": "provisional (positions inferred through integrated alignments; printed text not read)"
+    },
+    {
+     "finding": "Seven records that every earlier rule left unknown had no content page in the draft they cite; reading the pinned drafts located the term on nine pages (six confirmed by the draft's own index), which then carried normally.",
+     "evidence": "data/term-pages.tsv; fasc0a/0b/2b/5b/5c/6a/7a digest-checked 2026-12-08",
+     "standing": "observed (the draft pages)"
+    },
+    {
+     "finding": "Two carried pages agree exactly with independent printed errata keys: Bulgarian solitaire at v4f3 p.61 (err4f3.textxt:81) and the knight's tour at v4f2 p.72 (err4f2.textxt:65); ten more errata rows place these concepts in the same printed sections; none contradicts.",
+     "evidence": "data/check-b.tsv",
+     "standing": "observed"
+    },
+    {
+     "finding": "v4a's observed answer segment for 7.2.1.4 covers only draft pages 55-63; the per-answer item alignment in v4a items.tsv still places answers 1-23 and 67-72 in v4a 7.2.1.4, which is enough for a section locator (12 locators rest on it).",
+     "evidence": "data/locators.tsv basis 'holds ... item aligned'; research/inventory/v4a-printed-units/data/items.tsv",
+     "standing": "provisional"
+    },
+    {
+     "finding": "The 45 concepts counted as only in unprinted drafts include items of 7.4.1.2 and 7.5.1 that the v4f7 preface prints as foretastes (aligned from pf7a, not from the pf12a/pf14a drafts the records cite), so the unprinted count overstates.",
+     "evidence": "inventory/units/v4f7/7.4.1.2.toml; inventory/units/v4f7/7.5.1.toml; LOG.md next steps",
+     "standing": "conjecture"
+    }
+   ],
+   "tools": [
+    "research/inventory/printed-mcr-concept-locators/tools/checks.py",
+    "research/inventory/printed-mcr-concept-locators/tools/locate.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/"
   },
   {
    "path": "research/inventory/printed-pf0-handoff-locators/",

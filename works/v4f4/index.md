@@ -62,6 +62,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Catalan numbers C_n](https://spin-arb.github.io/knuth-fascicles/concepts/catalan-number/)
 - [Christmas tree pattern](https://spin-arb.github.io/knuth-fascicles/concepts/christmas-tree-pattern/)
 - [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/)
+- [Doubly linked list](https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/)
 - [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/)
 - [Genji-ko diagrams (set partitions of five)](https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/)
 - [Hindenburg's combinatorial school](https://spin-arb.github.io/knuth-fascicles/concepts/hindenburg-combinatorial-school/)

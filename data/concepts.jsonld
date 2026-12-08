@@ -15569,7 +15569,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:33D15"
@@ -17760,7 +17762,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -17835,7 +17839,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:mapping": [
     {
@@ -18101,7 +18107,11 @@
    ],
    "kf:occursInRecord": [
     "pf5c:7.2.2.1",
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "skos:broadMatch": [
     "wikidata:Q65088751",
@@ -18874,7 +18884,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:mapping": [
     {
@@ -20106,7 +20118,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "skos:broadMatch": [
     "msc2020:90C57"
@@ -20443,7 +20457,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -27376,7 +27392,10 @@
    ],
    "kf:occursInRecord": [
     "pf0a:7",
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f0:7",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "skos:exactMatch": [
     "wikidata:Q816319",
@@ -27507,7 +27526,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:33B30"
@@ -27797,7 +27818,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -28266,7 +28289,14 @@
     "pf3a:7.2.1.3",
     "pf4a:7.2.1.6",
     "pf5c:7.2.2.1",
-    "pf7a:7.2.2.3"
+    "pf7a:7.2.2.3",
+    "v4f3:7.2.1.3",
+    "v4a:7.2.1.3",
+    "v4f4:7.2.1.6",
+    "v4a:7.2.1.6",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1",
+    "v4f7:7.2.2.3"
    ],
    "skos:broadMatch": [
     "msc2020:68P05"
@@ -28509,7 +28539,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -28562,10 +28594,14 @@
    ],
    "skos:scopeNote": "The largest square of dots contained in a Ferrers diagram, named after W. P. Durfee (1882); its side k, the largest index with a_k >= k, is the partition's trace. Cutting it out leaves two partitions with parts at most k.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -28882,7 +28918,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11P83"
@@ -29239,7 +29277,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11P84"
@@ -29324,7 +29364,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:65B15"
@@ -30092,7 +30134,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:20K01"
@@ -30275,7 +30319,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:60G70"
@@ -31625,7 +31671,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05B20"
@@ -31841,7 +31889,11 @@
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
     "pf3b:7.2.1.4",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4",
+    "v4f3:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "skos:broadMatch": [
     "msc2020:05A30"
@@ -32078,7 +32130,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A15"
@@ -33678,7 +33732,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11P82"
@@ -33753,7 +33809,11 @@
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
     "pf1a:7.1.3",
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f1:7.1.3",
+    "v4a:7.1.3",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "skos:broadMatch": [
     "msc2020:68P05"
@@ -34218,7 +34278,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -35394,13 +35456,19 @@
    ],
    "skos:scopeNote": "An ordered sum n = p_1 + ... + p_m of positive integers; there are C(n-1, m-1) compositions into m parts, each a reordering of a partition, and an (s,t)-combination is equivalent to a composition of n+1 into t+1 parts.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4f3:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:mapping": [
     {
@@ -35744,7 +35812,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11P84"
@@ -35820,7 +35890,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11A15"
@@ -35864,7 +35936,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11P84"
@@ -36067,7 +36141,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -36403,7 +36479,9 @@
     "pf8a:7.2.2.4:ex-160",
     "pf8a:7.2.2.4:ex-161",
     "pf8a:7.2.2.4:ex-210",
-    "pf2b:7.2.1.2"
+    "pf2b:7.2.1.2",
+    "v4f2:7.2.1.2",
+    "v4a:7.2.1.2"
    ],
    "skos:broadMatch": [
     "msc2020:00A08"
@@ -37056,7 +37134,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05C20"
@@ -38757,10 +38837,14 @@
    ],
    "skos:scopeNote": "Scaled by sqrt(n), the Ferrers diagram of a uniformly random partition of n concentrates near the curve e^(-Cx) + e^(-Cy) = 1, C = pi/sqrt(6) (Temperley's curve, (49)); other constraints give other shapes, such as (50) for m parts and Vershik's for doubly bounded partitions.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -39730,7 +39814,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A05"
@@ -41687,7 +41773,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:44A15"
@@ -42653,7 +42741,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11A63"
@@ -44413,7 +44503,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:26D15"
@@ -45037,14 +45129,22 @@
    ],
    "skos:scopeNote": "An arrangement in a row of all the elements of a multiset, equal elements being indistinguishable; Algorithm 7.2.1.2L visits them in lexicographic order. (s,t)-combinations as bit strings and partitions of n via the rim are both permutations of a two-letter multiset.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf2b:7.2.1.2"
+    "pf2b:7.2.1.2",
+    "v4f2:7.2.1.2",
+    "v4a:7.2.1.2"
    ],
    "kf:occursInRecord": [
     "pf3a:7.2.1.3",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.3",
+    "v4a:7.2.1.3",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A05"
@@ -46995,10 +47095,14 @@
    ],
    "skos:scopeNote": "The partition of n into m parts whose parts differ by at most 1, namely ceil(n/m) ... floor(n/m); it is unique, the smallest partition into m parts in the majorization order, and maximises the product of the parts.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -48016,7 +48120,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -48482,7 +48588,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A19"
@@ -49489,7 +49597,9 @@
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
     "pf5c:7.2.2.1",
-    "pf9b:7.2.2.8"
+    "pf9b:7.2.2.8",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "skos:broadMatch": [
     "msc2020:05C70"
@@ -49548,7 +49658,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -50186,7 +50298,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:42A38"
@@ -52088,7 +52202,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A15"
@@ -52272,7 +52388,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:33D15"
@@ -52338,7 +52456,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11P83"
@@ -52723,7 +52843,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:68W20"
@@ -53431,7 +53553,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:68R05"
@@ -54652,7 +54776,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -55120,10 +55246,14 @@
    ],
    "skos:scopeNote": "Represent a partition by the boundary path of its Ferrers diagram drawn as boxes, a bit string with n 0s and n 1s and exactly n inversions; grouping the runs gives the compact form (p1...pt; q1...qt) when the partition has t distinct parts.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -56569,7 +56699,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A17"
@@ -56926,7 +57058,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "skos:broadMatch": [
     "msc2020:05B40"
@@ -58793,7 +58927,11 @@
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
     "pf3b:7.2.1.4",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4",
+    "v4f3:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "skos:broadMatch": [
     "msc2020:41A60"
@@ -59209,7 +59347,12 @@
    "kf:occursInRecord": [
     "pf0b:7.1.1",
     "pf6a:7.2.2.2",
-    "pf7a:7.2.2.3"
+    "pf7a:7.2.2.3",
+    "v4f0:7.1.1",
+    "v4a:7.1.1",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2",
+    "v4f7:7.2.2.3"
    ],
    "skos:exactMatch": [
     "wikidata:Q2003238",
@@ -60137,7 +60280,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11A25"
@@ -60210,7 +60355,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:11D72"
@@ -69232,10 +69379,14 @@
    ],
    "skos:scopeNote": "Stanley's 2 x 2 x 3 array of counting problems for placing n balls into m urns: balls labelled or not, urns labelled or not, and at most one, at least one or any number of balls per urn; Knuth opens 7.2.1.4 with it (Table 1) and notes that the five entries left after earlier sections all involve partitions.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -69674,7 +69825,9 @@
    "kf:occursInRecord": [
     "pf9b:7.2.2.8",
     "pf12a:7.4.1.1",
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "skos:closeMatch": [
     "wikidata:Q1259393",
@@ -71504,7 +71657,9 @@
    "kf:definedIn": [],
    "kf:definedInRecord": [],
    "kf:occursInRecord": [
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4f3:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "skos:broadMatch": [
     "msc2020:05A30"

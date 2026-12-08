@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 174 investigations: their recorded findings (757), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 175 investigations: their recorded findings (762), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 174
-- **Recorded findings**: 757
-- **Tool files**: 478
-- **Cited by concept records**: 63
+- **Investigations**: 175
+- **Recorded findings**: 762
+- **Tool files**: 480
+- **Cited by concept records**: 64
 
 ## classification-crosswalk
 
@@ -137,6 +137,7 @@ The canonical records cite the investigations that established them. Each invest
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |
 | [prefascicles-8b-9c-12a-14a](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-8b-9c-12a-14a/) | 4 observation, 2 operation, 2 counterexample, 1 conjecture | 3 | – |
 | [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | 5  | 4 | 53 |
+| [printed-mcr-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/) | 5  | 2 | 59 |
 | [printed-pf0-handoff-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf0-handoff-locators/) | – | 2 | 3 |
 | [printed-pf0-pf1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf0-pf1-concept-locators/) | 4  | 2 | 167 |
 | [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | 3  | 2 | 111 |

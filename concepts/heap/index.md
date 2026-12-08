@@ -31,6 +31,10 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|
 | occurs | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) |
 | occurs | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
+| occurs | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/) |
+| occurs | v4a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/) |
+| occurs | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
+| occurs | v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -65,6 +69,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err3-1e.ps.gz:549`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-549) | v3e1 | p. 619, last line of answer 31 | history | Answer 31 notes van Leeuwen and Wood's interval heap. | (observed) |
 | [`err3-1e.ps.gz:551`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-551) | v3e1 | p. 620, new answer | answer | New answer 38: proof of the heapsort promotion lower bound, with references to near-extremal permutations. | (observed) |
 | [`err3-1e.ps.gz:552`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-552) | v3e1 | p. 620, new answer | answer | New answer 39: expected depth of the kth-largest element via digital search tree theory (Poblete). | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-mcr-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/) | `research/inventory/printed-mcr-concept-locators/` | 5  | 2 |
 
 ## Classifications
 

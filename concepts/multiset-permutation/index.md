@@ -35,8 +35,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defined | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
+| defined | v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/) |
 | occurs | pf3a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/) |
 | occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+| occurs | v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/) |
+| occurs | v4a [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/) |
+| occurs | v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
+| occurs | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 
 ## Neighbourhood
 
@@ -61,6 +67,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err3-1e.ps.gz:472`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-472) | v3e1 | p. 583, last three lines of answer 16 | history | Answer 16's attribution is corrected to F. Franklin (1882), with MacMahon's multiset formula (1916). | (observed) |
 | [`err3-1e.ps.gz:476`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-476) | v3e1 | p. 584, new answers | answer | New answers 21-23: counts with bounded descents, the correspondence and weighted sums for multiset permutations, and the DNA parity result. | (observed) |
 | [`err3-1e.ps.gz:477`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-477) | v3e1 | p. 584, new answer | answer | New answer 24: sorting two-line arrays with respect to a relation (Guo-Niu Han). | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-mcr-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/) | `research/inventory/printed-mcr-concept-locators/` | 5  | 2 |
 
 ## Classifications
 

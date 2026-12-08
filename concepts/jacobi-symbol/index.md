@@ -28,6 +28,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+| occurs | v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
+| occurs | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 
 ## Neighbourhood
 
@@ -47,6 +49,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`err2-2e.ps.gz:354`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-354) | v2e2 | p. 396, new sentence to follow line 3 of exercise 23 | cross-ref | Exercise 23 notes that the symbol generalises the Legendre symbol of exercise 1.2.4-47. | (observed) |
 | [`err2-2e.ps.gz:640`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-640) | v2e2 | p. 616, new answer | answer | New answer 43: using the Jacobi symbol and random samples to predict square-root parity bits. | (observed) |
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-mcr-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-mcr-concept-locators/) | `research/inventory/printed-mcr-concept-locators/` | 5  | 2 |
 
 ## Classifications
 

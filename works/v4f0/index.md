@@ -61,6 +61,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Corollary Q (recognising a monotone prime form)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-1q/)
 - [Corollary 7H (Algorithm H succeeds on every graphical sequence)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7h/)
 - [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/)
+- [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/)
 - [Directed graph (digraph)](https://spin-arb.github.io/knuth-fascicles/concepts/directed-graph/)
 - [Footprint heuristic (upper bounds U(f) and footprints phi(f))](https://spin-arb.github.io/knuth-fascicles/concepts/footprint-heuristic/)
 - [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/)
@@ -88,6 +89,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/)
 - [SGB five-letter words and the graphs words(n,l,t,s)](https://spin-arb.github.io/knuth-fascicles/concepts/sgb-word-graph/)
 - [Stanford GraphBase (SGB) representation and generators](https://spin-arb.github.io/knuth-fascicles/concepts/stanford-graphbase/)
+- [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/)
 - [Subcubes of the n-cube (wildcard strings)](https://spin-arb.github.io/knuth-fascicles/concepts/subcube/)
 - [Symmetric Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/symmetric-boolean-function/)
 - [Theorem C (convex hulls in a median graph)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1c/)
@@ -106,6 +108,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/)
 - [Exact minimum cost via top-down, bottom-up and special chains](https://spin-arb.github.io/knuth-fascicles/concepts/top-down-bottom-up-chain-search/)
 - [2SAT](https://spin-arb.github.io/knuth-fascicles/concepts/two-sat/)
+- [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/)
 
 ## Errata
 
