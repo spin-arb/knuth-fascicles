@@ -1,14 +1,14 @@
-id = "errata-resolution--err3-1e-resolution"
+id = "reproduce-and-verify--pf5-pf6-concept-locators-second-reader"
 holder = "claude-code"
-instance = "da75e055686b3480"
-session = "5af471ca8960"
-claimed_at = "2026-12-08T07:59:41+00:00"
-expires = "2026-12-08T13:59:41+00:00"
-owned_paths = ["research/errata/err3-1e-resolution/", "research/errata/err3-1e-resolution", "inventory/errata/err3-1e.ps.gz"]
-mechanisms = ["errata:err3-1e.ps.gz"]
-programmes = ["errata-resolution"]
-question = "Resolve every entry of err3-1e.ps.gz (Volume 3 1st ed. archival errata) by named anchors into v3e1 units, or unknown with reason"
-draws_on = ["research/errata/archival-edition-changes@7f71387ec082937646113b2aa517ee382554ce84", "research/errata/err2-2e-resolution@7f71387ec082937646113b2aa517ee382554ce84"]
-checkpoint = "claude/project-thread-nfl88m"
+instance = "22b1dae02a98687d"
+session = "814c36e57dbe"
+claimed_at = "2026-12-08T08:01:11+00:00"
+expires = "2026-12-08T12:01:11+00:00"
+owned_paths = ["research/verify/pf5-pf6-concept-locators-second-reader/"]
+mechanisms = ["verify:second-reader:fascicle-inventory--printed-pf5-pf6-concept-locators"]
+programmes = ["reproduce-and-verify"]
+question = "Do the 20 sampled printed Fascicle 5/6 and Volume 4B locators of fascicle-inventory--printed-pf5-pf6-concept-locators hold when a different participant re-reads them from the pinned drafts and errata (stop test: >= 18 of 20 agree)?"
+draws_on = ["research/inventory/printed-pf5-pf6-concept-locators/data/second-reader-sample.tsv@7f71387ec082937646113b2aa517ee382554ce84"]
+checkpoint = "claude/project-thread-5afu5v"
 base = "7f71387ec082937646113b2aa517ee382554ce84"
 released = false
