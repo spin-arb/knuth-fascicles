@@ -1,0 +1,13 @@
+id = "classification-crosswalk--pf0a-facets-second-reader"
+holder = "claude-code"
+instance = "25ab34d407cde913"
+session = "4548c8e30e40"
+claimed_at = "2026-12-08T01:48:58+00:00"
+expires = "2026-12-08T09:48:58+00:00"
+owned_paths = ["research/crosswalk/pf0a-facets-second-reader/"]
+mechanisms = ["facets:pf0a:second-reading"]
+programmes = ["classification-crosswalk"]
+question = "Do the 28 provisional facets (26 MSC2020, 2 Wikidata) on the 19 concept records defined in pre-fascicle 0a hold up against the pinned authority files and the draft pages they cite?"
+checkpoint = "claude/project-thread-gr7nm8"
+base = "f95f7b82dfee3d0a0642febdf4423677da58a7f9"
+released = false
