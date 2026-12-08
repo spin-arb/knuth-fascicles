@@ -1,6 +1,6 @@
 # Volume 1: Fundamental algorithms, 3rd ed.
 
-> Volume 1 of The Art of Computer Programming (v1): Fundamental algorithms, 3rd ed.. 58 section records with their named items, exercises and sources.
+> Volume 1 of The Art of Computer Programming (v1): Fundamental algorithms, 3rd ed.. 59 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/
 
@@ -17,6 +17,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v1/
 | [§app-a](https://spin-arb.github.io/knuth-fascicles/works/v1/app-a/) | [Tables of Numerical Quantities](https://spin-arb.github.io/knuth-fascicles/works/v1/app-a/) | 619-622 | – | – | unknown | (observed) |
 | [§app-b](https://spin-arb.github.io/knuth-fascicles/works/v1/app-b/) | [Index to Notations](https://spin-arb.github.io/knuth-fascicles/works/v1/app-b/) | 623-627 | – | – | unknown | (provisional) |
 | [§app-c](https://spin-arb.github.io/knuth-fascicles/works/v1/app-c/) | [Index to Algorithms and Theorems](https://spin-arb.github.io/knuth-fascicles/works/v1/app-c/) | 628-629 | – | – | unknown | (provisional) |
+| [§front-matter](https://spin-arb.github.io/knuth-fascicles/works/v1/front-matter/) | [Front matter (roman pages: preface, notes on the exercises and other prefatory pages; with the dust jacket, which all1-pre keys as page 0)](https://spin-arb.github.io/knuth-fascicles/works/v1/front-matter/) | unknown (roman pages; all1-pre heads name 0, v, x, xi, xiv and xvi; all1-prepre heads iv, vii, xi, xii and xv-xix) | – | – | 0 | (provisional) |
 | [§index](https://spin-arb.github.io/knuth-fascicles/works/v1/index/) | [Index and Glossary](https://spin-arb.github.io/knuth-fascicles/works/v1/index/) | unknown | – | – | unknown | (provisional) |
 | [§1](https://spin-arb.github.io/knuth-fascicles/works/v1/1/) | [Basic Concepts](https://spin-arb.github.io/knuth-fascicles/works/v1/1/) | 1-231 | – | – | unknown | (observed) |
 | [§1.1](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/) | [Algorithms](https://spin-arb.github.io/knuth-fascicles/works/v1/1.1/) | 1-10 | 2 | – | unknown | (observed) |

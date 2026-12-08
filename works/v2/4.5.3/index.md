@@ -45,8 +45,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err2.textxt:57`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-57) 2.359 line 5 (24.07.29) | improvement | 2024-07-29 | v2:p359:l5 | wording | Pattern that appears becomes "patterns that appear". | (observed) |
-| [`err2.textxt:93`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-93) 2.649 line 7 of answer 14 (26.05.28) | bug | 2026-05-28 | v2:p649 | math | The claim is narrowed to multiplying many, but not all, regular continued fractions. | (provisional) |
+| [`err2.textxt:93`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-93) 2.649 line 7 of answer 14 (26.05.28) | bug | 2026-05-28 | v2:4.5.3:ans-14 | math | The claim is narrowed to multiplying many, but not all, regular continued fractions. | (provisional) |
 | [`err2.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-94) 2.650 line 23 (24.07.29) | improvement | 2024-07-29 | v2:p650:l23 | notation | Names the function 2F0 as a hypergeometric function. | (provisional) |
-| [`err2.textxt:95`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-95) 2.651 line $-7$ of answer 16 (26.04.05) | bug | 2026-04-05 | v2:p651 | bibliography | An issue number is dropped from a volume-20 journal citation. | (provisional) |
+| [`err2.textxt:95`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-95) 2.651 line $-7$ of answer 16 (26.04.05) | bug | 2026-04-05 | v2:4.5.3:ans-16 | bibliography | An issue number is dropped from a volume-20 journal citation. | (provisional) |
 
 ← [§4.5.2 The Greatest Common Divisor](@works/v2/4.5.2/) · [v2 contents](@works/v2/#contents) · [§4.5.4 Factoring into Primes](@works/v2/4.5.4/) →

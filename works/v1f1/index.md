@@ -1,6 +1,6 @@
 # Volume 1, Fascicle 1: MMIX
 
-> Volume 1, Fascicle 1 of The Art of Computer Programming (v1f1): MMIX. 8 section records with their named items, exercises and sources.
+> Volume 1, Fascicle 1 of The Art of Computer Programming (v1f1): MMIX. 10 section records with their named items, exercises and sources.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/works/v1f1/
 
@@ -24,6 +24,8 @@ Section numbers carry a prime (1.3´, 1.4´) because they replace the MIX-based 
 
 | § | Title | Pages | Alg. | Thm. | Exercises | Standing |
 |---|---|---|---|---|---|---|
+| [§front-matter](https://spin-arb.github.io/knuth-fascicles/works/v1f1/front-matter/) | [Front matter (title, copyright and preface pages i-v, and the contents page 1)](https://spin-arb.github.io/knuth-fascicles/works/v1f1/front-matter/) | i-v, 1 | – | – | 0 | (provisional) |
+| [§index](https://spin-arb.github.io/knuth-fascicles/works/v1f1/index/) | [Index](https://spin-arb.github.io/knuth-fascicles/works/v1f1/index/) | 127-134 | – | – | 0 | (provisional) |
 | [§1.3.1´](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/) | [Description of MMIX](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.1-prime/) | 2-28 | – | – | 58 | (observed) |
 | [§1.3.2´](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/) | [The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.2-prime/) | 28-51 | 2 | – | 35 | (observed) |
 | [§1.3.3´](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.3-prime/) | [Applications to Permutations](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.3.3-prime/) | 51 | – | – | 0 | (observed) |

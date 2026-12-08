@@ -21,8 +21,8 @@ Placeholder so errata rows can cite this section: the Appendix C index sheet lis
 |---|---|---|---|---|---|---|
 | [`err2.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-11) 2.57 line 3 (24.06.18) | amendment | 2024-06-18 | v2:p57:l3 | math | The maximum over all real x in the Kolmogorov-Smirnov statistic becomes a supremum. | (observed) |
 | [`err2.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-12) 2.57 Smirnov reference near the bottom (22.11.10) | bug | 2022-11-10 | v2:p57 | bibliography | First page of the cited Smirnov paper corrected from 176 to 179. | (observed) |
-| [`err2.textxt:82`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-82) 2.559 line 5 of answer 6 (24.06.18) | amendment | 2024-06-18 | v2:p559:l5 | notation | Max becomes "sup" in answer 6. | (provisional) |
-| [`err2.textxt:83`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-83) 2.560 lines 1--3 of answer 13 (24.06.18) | amendment | 2024-06-18 | v2:p560:l1 | wording | A parenthetical note about the notation "max" is removed from answer 13. | (provisional) |
-| [`err2.textxt:84`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-84) 2.561 in answer 16 (24.06.18) | improvement | 2024-06-18 | v2:p561 | math | Answer 16 now cites the Table 1 values for x_p=z sqrt 2 and nu>30. | (provisional) |
+| [`err2.textxt:82`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-82) 2.559 line 5 of answer 6 (24.06.18) | amendment | 2024-06-18 | v2:3.3.1:ans-6 | notation | Max becomes "sup" in answer 6. | (provisional) |
+| [`err2.textxt:83`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-83) 2.560 lines 1--3 of answer 13 (24.06.18) | amendment | 2024-06-18 | v2:3.3.1:ans-13 | wording | A parenthetical note about the notation "max" is removed from answer 13. | (provisional) |
+| [`err2.textxt:84`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-84) 2.561 in answer 16 (24.06.18) | improvement | 2024-06-18 | v2:3.3.1:ans-16 | math | Answer 16 now cites the Table 1 values for x_p=z sqrt 2 and nu>30. | (provisional) |
 
 ← [§3.3 Statistical Tests](@works/v2/3.3/) · [v2 contents](@works/v2/#contents) · [§3.3.2 Empirical Tests](@works/v2/3.3.2/) →

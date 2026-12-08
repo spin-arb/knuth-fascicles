@@ -26,4 +26,4 @@ Same section number in other works: v2 [§app-c Index to Algorithms and Theorems
 | [`all1-prepre.ps.gz:610`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-610) Page 629 quotation for bottom of the page (07 Jan 2011) | amendment | 2011-01-07 | v1:p629 | new-text | A quotation from Stephane Mallat's A Wavelet Tour of Signal Processing (1998), on the need for numerical experiments, is added at the bottom of the page. | (observed) |
 | [`err1.textxt:188`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-188) 1.629 page numbers for Algorithms {2.3.5H and 2.3.5Z} (23.07.07) | bug | 2023-07-07 | v1:p629 | index | Page numbers listed for Algorithms 2.3.5H and 2.3.5Z change from 605 to 604. | (observed) |
 
-← [§app-b Index to Notations](@works/v1/app-b/) · [v1 contents](@works/v1/#contents) · [§index Index and Glossary](@works/v1/index/) →
+← [§app-b Index to Notations](@works/v1/app-b/) · [v1 contents](@works/v1/#contents) · [§front-matter Front matter (roman pages: preface, notes on the exercises and other prefatory pages; with the dust jacket, which all1-pre keys as page 0)](@works/v1/front-matter/) →

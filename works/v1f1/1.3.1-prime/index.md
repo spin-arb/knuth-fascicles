@@ -138,4 +138,4 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 | [`err1f1.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-36) 1f1.23 lines $-12$ and $-11$ (20.01.24) | amendment | 2020-01-24 | v1f1:p23:l-12 | wording | The remark that commercial machines lack MOR and MXOR is softened (they 'rarely' have them, and the situation is improving). | (observed) |
 | [`err1f1.textxt:37`](https://spin-arb.github.io/knuth-fascicles/errata/#err1f1-textxt-37) 1f1.25 line $-2$ (05.05.19) | amendment | 2005-05-19 | v1f1:p25:l-2 | notation | An exercise on set operations uses the new bitwise AND and OR symbols. | (observed) |
 
-[v1f1 contents](@works/v1f1/#contents) · [§1.3.2´ The MMIX Assembly Language](@works/v1f1/1.3.2-prime/) →
+← [§index Index](@works/v1f1/index/) · [v1f1 contents](@works/v1f1/#contents) · [§1.3.2´ The MMIX Assembly Language](@works/v1f1/1.3.2-prime/) →

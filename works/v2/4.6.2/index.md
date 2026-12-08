@@ -32,4 +32,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | algorithm 4.6.2N |
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | algorithm 4.6.2N |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err2.textxt:101`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-101) 2.679 in last paragraph of answer 2 (24.08.17) | improvement | 2024-08-17 | v2:4.6.2:ans-2 | math | In the last paragraph of answer 2 the power r moves from w(x) to v(x), and the final v(x) becomes w(x). | (observed) |
+
 ← [§4.6.1 Division of Polynomials](@works/v2/4.6.1/) · [v2 contents](@works/v2/#contents) · [§4.6.3 Evaluation of Powers](@works/v2/4.6.3/) →

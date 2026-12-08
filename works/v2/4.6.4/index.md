@@ -53,8 +53,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err2.textxt:73`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-73) 2.505 line $-2$ (25.07.17) | bug | 2025-07-17 | v2:p505:l-2 | typo | MacMillan becomes "Macmillan". | (observed) |
-| [`err2.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-108) 2.700 near the end of answer 12 (22.11.10) | amendment | 2022-11-10 | v2:p700 | bibliography | An arXiv preprint citation is replaced by its journal version, Linear Algebra and Its Applications 438 (2013). | (provisional) |
-| [`err2.textxt:109`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-109) 7.715 the end of answer 62 (23.11.10) | amendment | 2023-11-10 | v2:p715 | new-text | Adds a modern reference proving border rank 10 for T(2,2,3) and 14 for T(2,3,3). | (provisional) |
-| [`err2.textxt:110`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-110) 7.715 last line of answer 64 (23.11.10) | amendment | 2023-11-10 | v2:p715 | new-text | The border-rank remark is updated: rank of T(2,2,2) is 7 and that of T(3,3,3) is at least 17. | (provisional) |
+| [`err2.textxt:108`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-108) 2.700 near the end of answer 12 (22.11.10) | amendment | 2022-11-10 | v2:4.6.4:ans-12 | bibliography | An arXiv preprint citation is replaced by its journal version, Linear Algebra and Its Applications 438 (2013). | (provisional) |
+| [`err2.textxt:109`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-109) 7.715 the end of answer 62 (23.11.10) | amendment | 2023-11-10 | v2:4.6.4:ans-62 | new-text | Adds a modern reference proving border rank 10 for T(2,2,3) and 14 for T(2,3,3). | (provisional) |
+| [`err2.textxt:110`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-110) 7.715 last line of answer 64 (23.11.10) | amendment | 2023-11-10 | v2:4.6.4:ans-64 | new-text | The border-rank remark is updated: rank of T(2,2,2) is 7 and that of T(3,3,3) is at least 17. | (provisional) |
 
 ← [§4.6.3 Evaluation of Powers](@works/v2/4.6.3/) · [v2 contents](@works/v2/#contents) · [§4.7 Manipulation of Power Series](@works/v2/4.7/) →
