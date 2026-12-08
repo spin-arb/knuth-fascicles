@@ -11,4 +11,4 @@ question = "Resolve every entry of all1-prepre.ps.gz (Volume 1 changes before 20
 draws_on = ["research/errata/all1-pre-resolution@7de54b406af94ca0e36d0c6ebf91520661b79750", "research/errata/v1-v3-contents-units@7de54b406af94ca0e36d0c6ebf91520661b79750"]
 checkpoint = "claude/project-thread-jxdeld"
 base = "7de54b406af94ca0e36d0c6ebf91520661b79750"
-released = false
+released = true
