@@ -22,7 +22,9 @@ relations = [
   { rel = "attributed-to", to = "person:david-eppstein", standing = "observed", evidence = "pf5c:7.2.2.1 p.36 and exercise 182 (p.83) (sources/registry.tsv:fasc5c.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q6424025", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: bounds the search tree of Algorithm X (the item)" },
+  { scheme = "wikipedia", code = "en:Knuth's_Algorithm_X", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: bounds the search tree of Algorithm X (the item)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:david-eppstein

@@ -1,0 +1,107 @@
+{
+ "fetched": "2026-12-08T00:35:31Z",
+ "endpoint": "https://oeis.org/search?fmt=json",
+ "queries": [
+  {
+   "concept": "theorem-7-2-2-1e",
+   "query": "1,1,2,4,5,6,10,13,17,22,31,41,53,69,94,125,165,213,283,377,501,661",
+   "hits": []
+  },
+  {
+   "concept": "n-queens-problem",
+   "query": "1,1,1,3,7,23,83,405,2113,12657,82297,596483",
+   "hits": [
+    {
+     "A": "A099152",
+     "name": "Number of n X n permutation matrices in which the sums of the entries of each NorthEast-SouthWest diagonal are 0 or 1.",
+     "data": "1,1,1,3,7,23,83,405,2113,12657,82297,596483,4698655,40071743,367854835,3622508685,38027715185,424060091065,5006620130753,62395131973755,818456924866815,11271715349614463,162620408199641115",
+     "offset": "0,4",
+     "revision": 58,
+     "time": "2026-12-06T00:01:58-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "perfect-digital-invariant",
+   "query": "id:A023052",
+   "hits": [
+    {
+     "A": "A023052",
+     "name": "Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.",
+     "data": "0,1,2,3,4,5,6,7,8,9,153,370,371,407,1634,4150,4151,8208,9474,54748,92727,93084,194979,548834,1741725,4210818,9800817,9926315,14459929,24678050,24678051,88593477,146511208,472335975,534494836,912985153",
+     "offset": "1,3",
+     "revision": 105,
+     "time": "2026-08-17T21:09:22-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "perfect-digital-invariant",
+   "query": "id:A005188",
+   "hits": [
+    {
+     "A": "A005188",
+     "name": "Armstrong (or pluperfect, or Plus Perfect, or narcissistic) numbers: m-digit nonnegative numbers equal to sum of the m-th powers of their digits.",
+     "data": "0,1,2,3,4,5,6,7,8,9,153,370,371,407,1634,8208,9474,54748,92727,93084,548834,1741725,4210818,9800817,9926315,24678050,24678051,88593477,146511208,472335975,534494836,912985153,4679307774,32164049650,32",
+     "offset": "1,3",
+     "revision": 192,
+     "time": "2026-08-17T21:09:46-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "stratified-tree",
+   "query": "676157",
+   "hits": [
+    {
+     "A": "A001190",
+     "name": "Wedderburn-Etherington numbers: unlabeled binary rooted trees (every node has outdegree 0 or 2) with n endpoints (and 2n-1 nodes in all).",
+     "data": "0,1,1,1,2,3,6,11,23,46,98,207,451,983,2179,4850,10905,24631,56011,127912,293547,676157,1563372,3626149,8436379,19680277,46026618,107890609,253450711,596572387,1406818759,3323236238,7862958391,18632325",
+     "offset": "0,5",
+     "revision": 348,
+     "time": "2026-11-13T10:28:54-05:00"
+    },
+    {
+     "A": "A036656",
+     "name": "Number of n-node rooted unlabeled trees with outdegree <= 2 and exactly 1 edge at the root.",
+     "data": "0,0,1,1,2,3,6,11,23,46,98,207,451,983,2179,4850,10905,24631,56011,127912,293547,676157,1563372,3626149,8436379,19680277,46026618,107890609,253450711,596572387,1406818759,3323236238,7862958391",
+     "offset": "0,5",
+     "revision": 15,
+     "time": "2022-06-12T03:00:12-04:00"
+    },
+    {
+     "A": "A344613",
+     "name": "Number of rooted binary trees (in which all inner nodes have precisely two children) with n leaves and with maximal number of cherries (i.e., maximal number of pendant subtrees with two leaves).",
+     "data": "1,1,1,1,2,1,4,2,9,3,20,6,46,11,106,23,248,46,582,98,1376,207,3264,451,7777,983,18581,2179,44526,4850,106936,10905,257379,24631,620577,56011,1498788,127912,3625026,293547,8779271,676157,21287278,156337",
+     "offset": "1,5",
+     "revision": 39,
+     "time": "2021-06-10T15:03:02-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "algorithm-7-2-2-9p",
+   "query": "26,33607",
+   "hits": []
+  },
+  {
+   "concept": "n-queens-problem",
+   "query": "312,396,430,458,458,430,396,312",
+   "hits": []
+  },
+  {
+   "concept": "mcc-problem",
+   "query": "4860 queens dominate",
+   "hits": [
+    {
+     "A": "A002564",
+     "name": "Number of different ways one can attack all squares on an n X n chessboard using the minimum number of queens.",
+     "data": "1,4,1,12,186,4,86,4860,114,8,2,8,288,4632,205832,2968,124,16,84",
+     "offset": "1,2",
+     "revision": 106,
+     "time": "2025-07-28T08:44:54-04:00"
+    }
+   ]
+  }
+ ]
+}

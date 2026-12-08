@@ -36,7 +36,7 @@ def main(tpath, lpath):
       OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc)='en') }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
     }""" % " ".join(lit(t) for t in titles))
-    time.sleep(2)
+    time.sleep(65)
     by_label = q("""SELECT ?s ?item ?itemLabel ?desc ?enwiki WHERE {
       VALUES ?s { %s }
       { ?item rdfs:label ?s } UNION { ?item skos:altLabel ?s }

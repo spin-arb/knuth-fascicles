@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Append the Wikidata (and enwiki sitelink) facets of data/placements.tsv to the concept records.
 
-Usage: write_facets.py REPO_ROOT data/placements.tsv data/items-20261207.json
+Usage: write_facets.py REPO_ROOT data/placements.tsv data/items-20261208.json
+(Adapted from research/crosswalk/wikidata-7-2-1-generation/tools/write_facets.py.)
 For a 'mirror' row the record's existing Wikipedia facet must name the item's enwiki article (else
 the row is refused). For a 'new' row an enwiki facet with the same match is added too, unless the
 record already has a Wikipedia facet on that article (with or without a section anchor).
@@ -37,14 +38,14 @@ def main(root, ppath, ipath):
         have = {(f["scheme"], f["code"]) for f in rec.get("facets", [])}
         wp = [f["code"] for f in rec.get("facets", []) if f["scheme"] == "wikipedia"]
         it = items[r["qid"]]
-        art = it["enwiki"]
+        art = it["enwiki"].replace(" ", "_")
         if r["basis"] == "mirror" and not any(c.split("#")[0] == "en:" + art for c in wp):
             print("REFUSED (mirror without article)", r["concept"], r["qid"], file=sys.stderr)
             refused += 1
             continue
         ev_item = (f"Wikidata item '{it['label']}' ({it['description'] or 'no English description'}), "
-                   f"enwiki sitelink {('en:' + art) if art else 'none'}, fetched from the Wikidata Query Service "
-                   f"{fetched} ({PIN}); match strength is a classification judgement: {r['note']}")
+                   f"enwiki sitelink {('en:' + art) if art else 'none'}, fetched from Special:EntityData "
+                   f"rev {it['lastrevid']} {fetched} ({PIN}); match strength is a classification judgement: {r['note']}")
         new = []
         if ("wikidata", r["qid"]) not in have:
             new.append(facet("wikidata", r["qid"], r["match"], "provisional", ev_item))
@@ -57,13 +58,17 @@ def main(root, ppath, ipath):
         m = re.search(r"^facets = \[(.*?)^\]", text, re.S | re.M)
         if m:
             body = m.group(1).rstrip()
-            sep = "," if body.strip() else ""
+            sep = "," if body.strip() and not body.endswith(",") else ""
             text = text[:m.start()] + "facets = [" + body + sep + "\n" + ",\n".join(new) + "\n]" + text[m.end():]
         else:
             m = re.search(r"^facets = \[\]\s*$", text, re.M)
             assert m, path
             text = text[:m.start()] + "facets = [\n" + ",\n".join(new) + "\n]" + text[m.end():]
-        tomllib.loads(text)
+        try:
+            tomllib.loads(text)
+        except Exception as e:
+            print("TOML", path, e, file=sys.stderr)
+            raise
         open(path, "w").write(text)
         added += len(new)
     print(f"facets added {added}; rows refused {refused}", file=sys.stderr)

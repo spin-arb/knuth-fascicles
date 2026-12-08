@@ -1,0 +1,704 @@
+{
+ "by_title": {
+  "2-satisfiability": "Q4596967",
+  "Autarky": "Q309070",
+  "Backjumping": "Q4839679",
+  "Backtracking": "Q798554",
+  "Bidirected graph": "Q4904180",
+  "Bombe": "Q480476",
+  "Boolean satisfiability algorithm heuristics": "Q25111867",
+  "Boolean satisfiability problem": "Q875276",
+  "Branch and bound": "Q897659",
+  "Chaff algorithm": "Q5066777",
+  "Color-coding": "Q5148529",
+  "Combinatorial search": "Q5150830",
+  "Comma-free code": "Q16769588",
+  "Conflict-driven clause learning": "Q17008878",
+  "Constraint satisfaction problem": "Q1128326",
+  "Cook–Levin theorem": "Q377276",
+  "Counterexample-guided abstraction refinement": "Q127513779",
+  "DPLL algorithm": "Q2030088",
+  "Dancing Links": "Q2393251",
+  "Davis–Putnam algorithm": "Q1177898",
+  "Decision tree": "Q831366",
+  "Dissection puzzle": "Q5282744",
+  "Dynamic programming": "Q380679",
+  "Eight queens puzzle": "Q623317",
+  "Enigma machine": "Q150758",
+  "Exact cover": "Q388260",
+  "Exact cover problem": "Q388260",
+  "Expander graph": "Q776602",
+  "Glucose (SAT solver)": null,
+  "Hamiltonian cycle": "Q9197353",
+  "Hamiltonian path": "Q273037",
+  "Heap (data structure)": "Q274089",
+  "Heuristic (computer science)": "Q1981968",
+  "Implication graph": "Q17098063",
+  "Integer programming": "Q6042592",
+  "Knuth's Algorithm X": "Q6424025",
+  "Langford pairing": "Q3503249",
+  "Literal (mathematical logic)": "Q14235582",
+  "Local search (optimization)": "Q1868524",
+  "Look-ahead": "Q579112",
+  "Look-ahead (backtracking)": "Q6674930",
+  "Lookahead": "Q579112",
+  "MiniSat": null,
+  "Monte Carlo method": "Q232207",
+  "Narcissistic number": "Q777616",
+  "Pentomino": "Q247406",
+  "Perfect digital invariant": "Q85792806",
+  "Phase transition": "Q185357",
+  "Pigeonhole principle": "Q188276",
+  "Polyomino": "Q1144819",
+  "Proof complexity": "Q7249999",
+  "Pure literal": "Q14235582",
+  "Pure literal elimination": null,
+  "Random k-SAT": null,
+  "Resolution (logic)": "Q1051925",
+  "Resolution proof": null,
+  "Restart (SAT)": null,
+  "Satisfiability threshold": null,
+  "Search tree": "Q621673",
+  "Set cover problem": "Q1192100",
+  "Set partitioning problem": null,
+  "Skeleton division": null,
+  "Sparse set": "Q7573802",
+  "Stratified sampling": "Q1517706",
+  "Trail (SAT)": null,
+  "Transfer-matrix method": "Q130544104",
+  "Undo": "Q513420",
+  "Unit propagation": "Q1307834",
+  "Variable ordering": null,
+  "Verbal arithmetic": "Q1332573",
+  "WalkSAT": "Q7961996",
+  "Word square": "Q2940408",
+  "Zero-suppressed decision diagram": "Q8069463"
+ },
+ "endpoints": [
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T00:39:59Z",
+ "items": {
+  "Q1051925": {
+   "aliases": [
+    "resolution principle"
+   ],
+   "description": "in logic, rule of inference",
+   "enwiki": "Resolution (logic)",
+   "id": "Q1051925",
+   "label": "resolution",
+   "lastrevid": 2463938210,
+   "modified": "2026-02-16T11:50:45Z"
+  },
+  "Q1128326": {
+   "aliases": [
+    "CSP"
+   ],
+   "description": "mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations",
+   "enwiki": "Constraint satisfaction problem",
+   "id": "Q1128326",
+   "label": "constraint satisfaction problem",
+   "lastrevid": 2552335332,
+   "modified": "2026-10-02T22:41:52Z"
+  },
+  "Q1144819": {
+   "aliases": [
+    "planar polyominoid"
+   ],
+   "description": "polyform whose cells are squares",
+   "enwiki": "Polyomino",
+   "id": "Q1144819",
+   "label": "polyomino",
+   "lastrevid": 2535912279,
+   "modified": "2026-08-24T19:17:10Z"
+  },
+  "Q1177898": {
+   "aliases": [
+    "Davis-Putnam algorithm",
+    "Davis–Putnam procedure"
+   ],
+   "description": "algorithm for check the validity of a logic formula",
+   "enwiki": "Davis–Putnam algorithm",
+   "id": "Q1177898",
+   "label": "Davis–Putnam algorithm",
+   "lastrevid": 2569330285,
+   "modified": "2026-11-14T19:27:34Z"
+  },
+  "Q1192100": {
+   "aliases": [
+    "set covering"
+   ],
+   "description": "classical problem in combinatorics",
+   "enwiki": "Set cover problem",
+   "id": "Q1192100",
+   "label": "set cover problem",
+   "lastrevid": 2361565883,
+   "modified": "2025-06-15T19:56:32Z"
+  },
+  "Q127513779": {
+   "aliases": [],
+   "description": "technique for symbolic model checking and logic calculi",
+   "enwiki": "Counterexample-guided abstraction refinement",
+   "id": "Q127513779",
+   "label": "counterexample-guided abstraction refinement",
+   "lastrevid": 2565323503,
+   "modified": "2026-11-06T10:07:04Z"
+  },
+  "Q130544104": {
+   "aliases": [],
+   "description": "Wikimedia disambiguation page",
+   "enwiki": "Transfer-matrix method",
+   "id": "Q130544104",
+   "label": "Transfer-matrix method",
+   "lastrevid": 2547854130,
+   "modified": "2026-09-20T02:51:54Z"
+  },
+  "Q1307834": {
+   "aliases": [
+    "UP",
+    "Boolean Constraint propagation",
+    "BCP",
+    "one-literal rule",
+    "OLR"
+   ],
+   "description": "procedure of automated theorem proving",
+   "enwiki": "Unit propagation",
+   "id": "Q1307834",
+   "label": "Unit propagation",
+   "lastrevid": 1752527097,
+   "modified": "2022-10-16T20:49:31Z"
+  },
+  "Q1332573": {
+   "aliases": [
+    "alphametic",
+    "cryptarithm"
+   ],
+   "description": "a puzzle of reconstructing equations that have been enciphered into words",
+   "enwiki": "Verbal arithmetic",
+   "id": "Q1332573",
+   "label": "Verbal arithmetic",
+   "lastrevid": 2549673177,
+   "modified": "2026-09-26T14:27:39Z"
+  },
+  "Q14235582": {
+   "aliases": [],
+   "description": "in logic, atomic formula (atom) or its negation",
+   "enwiki": "Literal (mathematical logic)",
+   "id": "Q14235582",
+   "label": "literal",
+   "lastrevid": 2526610921,
+   "modified": "2026-08-03T03:43:50Z"
+  },
+  "Q150758": {
+   "aliases": [
+    "Enigma machine"
+   ],
+   "description": "German cipher machine",
+   "enwiki": "Enigma machine",
+   "id": "Q150758",
+   "label": "Enigma",
+   "lastrevid": 2546751082,
+   "modified": "2026-09-16T18:13:40Z"
+  },
+  "Q1517706": {
+   "aliases": [],
+   "description": "type of sampling",
+   "enwiki": "Stratified sampling",
+   "id": "Q1517706",
+   "label": "stratified sampling",
+   "lastrevid": 2530569639,
+   "modified": "2026-08-12T20:37:00Z"
+  },
+  "Q16769588": {
+   "aliases": [],
+   "description": "block code in which no concatenation of two codewords contains a valid codeword that overlaps both",
+   "enwiki": "Comma-free code",
+   "id": "Q16769588",
+   "label": "comma-free code",
+   "lastrevid": 2393742624,
+   "modified": "2025-08-18T10:45:41Z"
+  },
+  "Q17008878": {
+   "aliases": [],
+   "description": "SAT solving algorithm",
+   "enwiki": "Conflict-driven clause learning",
+   "id": "Q17008878",
+   "label": "Conflict Driven Clause Learning",
+   "lastrevid": 2565970888,
+   "modified": "2026-11-07T16:32:04Z"
+  },
+  "Q17098063": {
+   "aliases": [],
+   "description": "directed graph representing a Boolean expression",
+   "enwiki": "Implication graph",
+   "id": "Q17098063",
+   "label": "implication graph",
+   "lastrevid": 2393738924,
+   "modified": "2025-08-18T10:28:15Z"
+  },
+  "Q185357": {
+   "aliases": [
+    "phase transition",
+    "phase transformation",
+    "phase transitions"
+   ],
+   "description": "transitions between solid, liquid and gaseous states of matter, and, in rare cases, plasma",
+   "enwiki": "Phase transition",
+   "id": "Q185357",
+   "label": "phase change",
+   "lastrevid": 2553218881,
+   "modified": "2026-10-04T22:56:22Z"
+  },
+  "Q1868524": {
+   "aliases": [
+    "LS"
+   ],
+   "description": "method for problem solving in optimization",
+   "enwiki": "Local search (optimization)",
+   "id": "Q1868524",
+   "label": "local search",
+   "lastrevid": 2576171255,
+   "modified": "2026-11-29T20:46:09Z"
+  },
+  "Q188276": {
+   "aliases": [
+    "Dirichlet's box principle",
+    "Dirichlet’s principle"
+   ],
+   "description": "mathematical lemma that, if 𝑛 items are put into 𝑚 containers, with 𝑛>𝑚, then at least one container must contain more than one item",
+   "enwiki": "Pigeonhole principle",
+   "id": "Q188276",
+   "label": "pigeonhole principle",
+   "lastrevid": 2555854446,
+   "modified": "2026-10-11T10:54:40Z"
+  },
+  "Q1981968": {
+   "aliases": [
+    "computer heuristic",
+    "computer heuristics",
+    "heuristic algorithm",
+    "heuristic programming"
+   ],
+   "description": "type of algorithm that may sometimes fail or produce an approximate, incorrect, or suboptimal result",
+   "enwiki": "Heuristic (computer science)",
+   "id": "Q1981968",
+   "label": "heuristic",
+   "lastrevid": 2535348613,
+   "modified": "2026-08-23T09:57:24Z"
+  },
+  "Q2030088": {
+   "aliases": [
+    "Davis-Putnam-Logemann-Loveland algorithm"
+   ],
+   "description": "algorithm for solving the CNF-SAT problem",
+   "enwiki": "DPLL algorithm",
+   "id": "Q2030088",
+   "label": "DPLL algorithm",
+   "lastrevid": 2553235178,
+   "modified": "2026-10-04T23:54:40Z"
+  },
+  "Q232207": {
+   "aliases": [
+    "MC method",
+    "Monte Carlo experiment",
+    "Monte Carlo simulation",
+    "Monte Carlo algorithm"
+   ],
+   "description": "broad class of computational algorithms using random sampling to obtain numerical results",
+   "enwiki": "Monte Carlo method",
+   "id": "Q232207",
+   "label": "Monte Carlo method",
+   "lastrevid": 2573522983,
+   "modified": "2026-11-22T05:53:46Z"
+  },
+  "Q2393251": {
+   "aliases": [],
+   "description": "a technique for reverting a deleted node from a circular doubly linked list",
+   "enwiki": "Dancing links",
+   "id": "Q2393251",
+   "label": "Dancing Links",
+   "lastrevid": 2572548392,
+   "modified": "2026-11-20T10:03:55Z"
+  },
+  "Q247406": {
+   "aliases": [
+    "5-omino"
+   ],
+   "description": "a polygon in the plane made of 5 equal-sized squares connected edge-to-edge",
+   "enwiki": "Pentomino",
+   "id": "Q247406",
+   "label": "pentomino",
+   "lastrevid": 2555638403,
+   "modified": "2026-10-10T16:53:57Z"
+  },
+  "Q25111867": {
+   "aliases": [],
+   "description": "",
+   "enwiki": "Boolean satisfiability algorithm heuristics",
+   "id": "Q25111867",
+   "label": "Boolean satisfiability algorithm heuristics",
+   "lastrevid": 2446613535,
+   "modified": "2025-12-24T15:47:41Z"
+  },
+  "Q273037": {
+   "aliases": [
+    "Hamilton path",
+    "traceable path"
+   ],
+   "description": "path in a graph that visits each vertex exactly once",
+   "enwiki": "Hamiltonian path",
+   "id": "Q273037",
+   "label": "Hamiltonian path",
+   "lastrevid": 2572849685,
+   "modified": "2026-11-20T21:11:22Z"
+  },
+  "Q274089": {
+   "aliases": [
+    "heap data structure"
+   ],
+   "description": "tree-based data structure in computer science",
+   "enwiki": "Heap (data structure)",
+   "id": "Q274089",
+   "label": "heap",
+   "lastrevid": 2578575936,
+   "modified": "2026-12-06T13:09:45Z"
+  },
+  "Q2940408": {
+   "aliases": [],
+   "description": "reads both horizonally and vertically",
+   "enwiki": "Word square",
+   "id": "Q2940408",
+   "label": "word square",
+   "lastrevid": 2498781225,
+   "modified": "2026-05-28T15:40:04Z"
+  },
+  "Q309070": {
+   "aliases": [
+    "closed economy",
+    "autarkeia"
+   ],
+   "description": "characteristic of self-sufficiency, usually applied to political states or to their economic systems",
+   "enwiki": "Autarky",
+   "id": "Q309070",
+   "label": "autarky",
+   "lastrevid": 2576847927,
+   "modified": "2026-12-02T02:30:16Z"
+  },
+  "Q3503249": {
+   "aliases": [],
+   "description": "Sequence of integers",
+   "enwiki": "Langford pairing",
+   "id": "Q3503249",
+   "label": "Langford pairing",
+   "lastrevid": 2336042988,
+   "modified": "2025-04-08T22:08:54Z"
+  },
+  "Q377276": {
+   "aliases": [
+    "Cook's theorem"
+   ],
+   "description": "theorem that Boolean satisfiability is NP-complete and therefore that NP-complete problems exist",
+   "enwiki": "Cook–Levin theorem",
+   "id": "Q377276",
+   "label": "Cook–Levin theorem",
+   "lastrevid": 2273321304,
+   "modified": "2024-11-11T16:59:33Z"
+  },
+  "Q380679": {
+   "aliases": [
+    "dynamic optimization",
+    "DP"
+   ],
+   "description": "problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively",
+   "enwiki": "Dynamic programming",
+   "id": "Q380679",
+   "label": "dynamic programming",
+   "lastrevid": 2567766024,
+   "modified": "2026-11-11T00:19:22Z"
+  },
+  "Q388260": {
+   "aliases": [],
+   "description": "disjoint family of sets, drawn from a larger collection, with the same union as the whole collection",
+   "enwiki": "Exact cover",
+   "id": "Q388260",
+   "label": "exact cover",
+   "lastrevid": 1941414171,
+   "modified": "2023-07-27T14:20:32Z"
+  },
+  "Q4596967": {
+   "aliases": [],
+   "description": "theoretical computer science problem",
+   "enwiki": "2-satisfiability",
+   "id": "Q4596967",
+   "label": "2-satisfiability",
+   "lastrevid": 2565954515,
+   "modified": "2026-11-07T15:41:42Z"
+  },
+  "Q480476": {
+   "aliases": [],
+   "description": "codebreaking device created at Bletchley Park (United Kingdom)",
+   "enwiki": "Bombe",
+   "id": "Q480476",
+   "label": "Bombe",
+   "lastrevid": 2514298469,
+   "modified": "2026-07-06T01:38:43Z"
+  },
+  "Q4839679": {
+   "aliases": [],
+   "description": "in backtracking algorithms, technique that reduces search space",
+   "enwiki": "Backjumping",
+   "id": "Q4839679",
+   "label": "backjumping",
+   "lastrevid": 2565083233,
+   "modified": "2026-11-05T17:08:17Z"
+  },
+  "Q4904180": {
+   "aliases": [],
+   "description": "graph whose edges are given independent directions at both ends",
+   "enwiki": "Bidirected graph",
+   "id": "Q4904180",
+   "label": "bidirected graph",
+   "lastrevid": 2251503577,
+   "modified": "2024-09-22T09:04:41Z"
+  },
+  "Q5066777": {
+   "aliases": [],
+   "description": "programming algorithm",
+   "enwiki": "Chaff algorithm",
+   "id": "Q5066777",
+   "label": "Chaff algorithm",
+   "lastrevid": 2570177259,
+   "modified": "2026-11-16T05:45:01Z"
+  },
+  "Q513420": {
+   "aliases": [],
+   "description": "computer command",
+   "enwiki": "Undo",
+   "id": "Q513420",
+   "label": "undo",
+   "lastrevid": 2546217580,
+   "modified": "2026-09-15T14:00:32Z"
+  },
+  "Q5148529": {
+   "aliases": [],
+   "description": "computer science and graph theory method",
+   "enwiki": "Color-coding",
+   "id": "Q5148529",
+   "label": "Color-coding",
+   "lastrevid": 2183634585,
+   "modified": "2024-06-19T11:16:58Z"
+  },
+  "Q5150830": {
+   "aliases": [],
+   "description": "",
+   "enwiki": "Combinatorial search",
+   "id": "Q5150830",
+   "label": "combinatorial search",
+   "lastrevid": 2359108758,
+   "modified": "2025-06-10T19:09:05Z"
+  },
+  "Q5282744": {
+   "aliases": [
+    "transformation puzzle",
+    "Richter Puzzle"
+   ],
+   "description": "tiling puzzle where a set of pieces can be assembled in different ways to produce two or more distinct geometric shapes",
+   "enwiki": "Dissection puzzle",
+   "id": "Q5282744",
+   "label": "dissection puzzle",
+   "lastrevid": 2537694473,
+   "modified": "2026-08-29T09:32:14Z"
+  },
+  "Q579112": {
+   "aliases": [],
+   "description": "Wikimedia disambiguation page",
+   "enwiki": "Lookahead",
+   "id": "Q579112",
+   "label": "Lookahead",
+   "lastrevid": 2538838275,
+   "modified": "2026-09-01T01:11:13Z"
+  },
+  "Q6042592": {
+   "aliases": [
+    "ILP",
+    "integer linear programming"
+   ],
+   "description": "mathematical optimization problem in which variables are restricted to be integers",
+   "enwiki": "Integer programming",
+   "id": "Q6042592",
+   "label": "integer programming",
+   "lastrevid": 2433850618,
+   "modified": "2025-11-25T15:06:18Z"
+  },
+  "Q621673": {
+   "aliases": [],
+   "description": "data structure in tree form sorted for fast lookup",
+   "enwiki": "Search tree",
+   "id": "Q621673",
+   "label": "search tree",
+   "lastrevid": 2512697857,
+   "modified": "2026-07-01T18:36:24Z"
+  },
+  "Q623317": {
+   "aliases": [
+    "Eight queens problem",
+    "8 queens problem",
+    "8 queens puzzle",
+    "N queens puzzle",
+    "N queens problem"
+   ],
+   "description": "mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other",
+   "enwiki": "Eight queens puzzle",
+   "id": "Q623317",
+   "label": "Eight queens puzzle",
+   "lastrevid": 2559598561,
+   "modified": "2026-10-21T22:41:30Z"
+  },
+  "Q6424025": {
+   "aliases": [],
+   "description": "Algorithm for exact cover problem",
+   "enwiki": "Knuth's Algorithm X",
+   "id": "Q6424025",
+   "label": "Knuth's Algorithm X",
+   "lastrevid": 2570665542,
+   "modified": "2026-11-17T02:20:18Z"
+  },
+  "Q6674930": {
+   "aliases": [],
+   "description": "subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values",
+   "enwiki": "Look-ahead (backtracking)",
+   "id": "Q6674930",
+   "label": "Look-ahead",
+   "lastrevid": 2257021446,
+   "modified": "2024-10-06T12:00:42Z"
+  },
+  "Q7249999": {
+   "aliases": [],
+   "description": "field in logic and theoretical computer science",
+   "enwiki": "Proof complexity",
+   "id": "Q7249999",
+   "label": "proof complexity",
+   "lastrevid": 2563507506,
+   "modified": "2026-11-01T18:02:17Z"
+  },
+  "Q7573802": {
+   "aliases": [],
+   "description": "type of formal language in computational complexity theory",
+   "enwiki": "Sparse language",
+   "id": "Q7573802",
+   "label": "Sparse language",
+   "lastrevid": 1343923692,
+   "modified": "2021-01-19T03:10:17Z"
+  },
+  "Q776602": {
+   "aliases": [],
+   "description": "sparse graph used in the combinatorics branch of mathematics",
+   "enwiki": "Expander graph",
+   "id": "Q776602",
+   "label": "expander graph",
+   "lastrevid": 2455979121,
+   "modified": "2026-01-19T01:01:17Z"
+  },
+  "Q777616": {
+   "aliases": [
+    "Armstrong number",
+    "pluperfect digital invariant",
+    "plus perfect number",
+    "PPDI"
+   ],
+   "description": "integer expressible as the sum of the (number of digits)th power of each of its digits",
+   "enwiki": "Narcissistic number",
+   "id": "Q777616",
+   "label": "narcissistic number",
+   "lastrevid": 2481126510,
+   "modified": "2026-04-13T19:54:06Z"
+  },
+  "Q7961996": {
+   "aliases": [],
+   "description": "local search algorithm solving boolean satisfiability",
+   "enwiki": "WalkSAT",
+   "id": "Q7961996",
+   "label": "WalkSAT",
+   "lastrevid": 1622963979,
+   "modified": "2022-04-21T18:20:24Z"
+  },
+  "Q798554": {
+   "aliases": [
+    "Backtracking Algorithm",
+    "Backtracking Algorithms"
+   ],
+   "description": "class of algorithm",
+   "enwiki": "Backtracking",
+   "id": "Q798554",
+   "label": "backtracking",
+   "lastrevid": 2530029124,
+   "modified": "2026-08-11T14:11:07Z"
+  },
+  "Q8069463": {
+   "aliases": [],
+   "description": "kind of binary decision diagram",
+   "enwiki": "Zero-suppressed decision diagram",
+   "id": "Q8069463",
+   "label": "Zero-suppressed decision diagram",
+   "lastrevid": 2568977732,
+   "modified": "2026-11-14T01:58:45Z"
+  },
+  "Q831366": {
+   "aliases": [],
+   "description": "decision support tool",
+   "enwiki": "Decision tree",
+   "id": "Q831366",
+   "label": "decision tree",
+   "lastrevid": 2575855603,
+   "modified": "2026-11-28T19:16:59Z"
+  },
+  "Q85792806": {
+   "aliases": [
+    "PDI"
+   ],
+   "description": "number in a given number base that is the sum of its own digits each raised to a given power",
+   "enwiki": "Perfect digital invariant",
+   "id": "Q85792806",
+   "label": "perfect digital invariant",
+   "lastrevid": 2381254910,
+   "modified": "2025-07-18T12:06:52Z"
+  },
+  "Q875276": {
+   "aliases": [
+    "propositional satisfiability problem",
+    "SATISFIABILITY",
+    "SAT"
+   ],
+   "description": "problem of determining if a Boolean formula could be made true",
+   "enwiki": "Boolean satisfiability problem",
+   "id": "Q875276",
+   "label": "boolean satisfiability problem",
+   "lastrevid": 2572851062,
+   "modified": "2026-11-20T21:13:56Z"
+  },
+  "Q897659": {
+   "aliases": [
+    "BB",
+    "branch-and-bound"
+   ],
+   "description": "algorithm for optimization problems",
+   "enwiki": "Branch and bound",
+   "id": "Q897659",
+   "label": "branch and bound",
+   "lastrevid": 2569625825,
+   "modified": "2026-11-15T07:47:29Z"
+  },
+  "Q9197353": {
+   "aliases": [
+    "Hamiltonian circuit"
+   ],
+   "description": "Hamiltonian path that is a cycle",
+   "enwiki": "Hamiltonian cycle",
+   "id": "Q9197353",
+   "label": "Hamiltonian cycle",
+   "lastrevid": 2463625379,
+   "modified": "2026-02-15T10:36:38Z"
+  }
+ }
+}

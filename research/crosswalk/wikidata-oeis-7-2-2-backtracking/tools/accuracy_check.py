@@ -1,47 +1,54 @@
 #!/usr/bin/env python3
-"""Re-verify a seeded sample of written Wikidata facets by a fresh query (one request).
+"""Accuracy check (frozen rule): re-fetch a seeded sample of written facets and compare.
 
-For each sampled (concept, QID) read from the concept record: re-fetch the item's English label and
-enwiki sitelink by QID, and check the record's wikidata facet evidence names that label and, where
-the record has a Wikipedia facet on the sitelinked article, that the article matches.
-Usage: accuracy_check.py REPO_ROOT data/placements.tsv SEED N
+Usage: accuracy_check.py REPO_ROOT data/placements.tsv N SEED > data/accuracy-check.tsv
+For each sampled placement: fetch Special:EntityData/<QID>.json afresh, and confirm that the
+record's wikidata facet carries the placement's match, that its evidence quotes the fetched English
+label, and that the fetched enwiki sitelink is the record's Wikipedia facet (when the item has one).
+Also re-fetches the OEIS entries written (A023052, A005188) and confirms name and the term 153.
 """
 import csv
 import json
 import random
 import sys
+import time
 import tomllib
-import urllib.parse
 import urllib.request
 
-EP = "https://query.wikidata.org/sparql"
+sys.path.insert(0, __file__.rsplit("/", 1)[0])
+from lookup_pages import entity, retry  # noqa: E402
+
+UA = "kf-crosswalk/0.1 (research inventory; low volume)"
 
 
-def main(root, ppath, seed, n):
+def main(root, ppath, n, seed):
     rows = list(csv.DictReader(open(ppath), delimiter="\t"))
     sample = random.Random(int(seed)).sample(rows, int(n))
-    qids = sorted({r["qid"] for r in sample})
-    sparql = """SELECT ?item ?label ?enwiki WHERE { VALUES ?item { %s }
-      ?item rdfs:label ?label FILTER(lang(?label)='en')
-      OPTIONAL { ?enwiki schema:about ?item; schema:isPartOf <https://en.wikipedia.org/> } }""" % " ".join(
-        "wd:" + q for q in qids)
-    url = EP + "?" + urllib.parse.urlencode({"query": sparql, "format": "json"})
-    res = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "kf-crosswalk/0.1"}), timeout=60))
-    got = {}
-    for b in res["results"]["bindings"]:
-        got[b["item"]["value"].rsplit("/", 1)[1]] = (b["label"]["value"], urllib.parse.unquote(
-            b.get("enwiki", {}).get("value", "").rsplit("/wiki/", 1)[-1]) if "enwiki" in b else "")
+    w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    w.writerow(["concept", "qid", "fetched_label", "fetched_enwiki", "label_in_evidence", "match_ok", "enwiki_facet_ok"])
     ok = 0
     for r in sample:
+        e = retry(entity, r["qid"])
         rec = tomllib.load(open(f"{root}/inventory/concepts/{r['concept']}.toml", "rb"))
-        fs = [f for f in rec["facets"] if f["scheme"] == "wikidata" and f["code"] == r["qid"]]
-        label, art = got.get(r["qid"], ("", ""))
-        wp = [f["code"].split("#")[0] for f in rec["facets"] if f["scheme"] == "wikipedia"]
-        good = (len(fs) == 1 and fs[0]["match"] == r["match"] and f"'{label}'" in fs[0]["evidence"]
-                and (not art or f"en:{art}" in wp or r["concept"] == "multiset-combination"))
-        ok += good
-        print(f"{r['concept']}\t{r['qid']}\t{label}\t{('en:' + art) if art else 'no enwiki'}\t{'ok' if good else 'MISMATCH'}")
-    print(f"{ok}/{len(sample)} agree", file=sys.stderr)
+        f = [x for x in rec["facets"] if x["scheme"] == "wikidata" and x["code"] == r["qid"]][0]
+        wp = {x["code"].split("#")[0] for x in rec["facets"] if x["scheme"] == "wikipedia"}
+        art = "en:" + e["enwiki"].replace(" ", "_")
+        a, b, c = f"'{e['label']}'" in f["evidence"], f["match"] == r["match"], (not e["enwiki"]) or art in wp
+        ok += a and b and c
+        w.writerow([r["concept"], r["qid"], e["label"], e["enwiki"], a, b, c])
+        time.sleep(3)
+    for A in ("A023052", "A005188"):
+        url = f"https://oeis.org/search?q=id:{A}&fmt=json"
+        res = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60))
+        res = res if isinstance(res, list) else res.get("results", [])
+        h = res[0]
+        rec = tomllib.load(open(f"{root}/inventory/concepts/perfect-digital-invariant.toml", "rb"))
+        f = [x for x in rec["facets"] if x["scheme"] == "oeis" and x["code"] == A][0]
+        a = h["name"] in f["evidence"] and "153" in h["data"].split(",")
+        ok += a
+        w.writerow(["perfect-digital-invariant", A, h["name"][:60], "", a, True, True])
+        time.sleep(5)
+    print(f"{ok}/{int(n) + 2} agree; {time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())}", file=sys.stderr)
 
 
 if __name__ == "__main__":

@@ -20,7 +20,9 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "68Q27", match = "broadMatch", standing = "provisional", evidence = "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; Knuth calls preprocessing 'kernelization' (p.44)" },
-  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q388260", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: preprocessing for exact covering" },
+  { scheme = "wikipedia", code = "en:Exact_cover", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: preprocessing for exact covering" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none. Knuth's program DLX-PRE ('A preprocessor for DLX data', March 2017) (sources/registry.tsv:programs.html; research/inventory/initial-research-surface/data/programs-oracle.tsv) is plausibly its implementation; the programs page does not say so, so no relation is recorded.

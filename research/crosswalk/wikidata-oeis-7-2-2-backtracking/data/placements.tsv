@@ -1,0 +1,69 @@
+concept	qid	match	basis	cue	note
+algorithm-7-2-2-2c	Q17008878	closeMatch	mirror		item of the record's en:Conflict-driven_clause_learning facet (closeMatch)
+algorithm-7-2-2-2d	Q2030088	closeMatch	mirror		item of the record's en:DPLL_algorithm facet (closeMatch)
+algorithm-7-2-2-2w	Q7961996	closeMatch	mirror		item of the record's en:WalkSAT facet (closeMatch)
+bidirected-graph	Q4904180	exactMatch	mirror		item of the record's en:Bidirected_graph facet (exactMatch)
+bombe	Q480476	exactMatch	mirror		item of the record's en:Bombe facet (exactMatch)
+cegar	Q127513779	exactMatch	mirror		item of the record's en:Counterexample-guided_abstraction_refinement facet (exactMatch)
+color-coding	Q5148529	exactMatch	mirror		item of the record's en:Color-coding facet (exactMatch); the record notes that the subsection body is not yet written, so the match rests on the heading alone
+enigma-machine	Q150758	exactMatch	mirror		item of the record's en:Enigma_machine facet (exactMatch)
+n-queens-problem	Q623317	closeMatch	mirror		item of the record's en:Eight_queens_puzzle facet (closeMatch)
+perfect-digital-invariant	Q85792806	exactMatch	mirror		item of the record's en:Perfect_digital_invariant facet (exactMatch)
+satisfiability-problem	Q875276	exactMatch	mirror		item of the record's en:Boolean_satisfiability_problem facet (exactMatch)
+word-rectangle	Q2940408	broadMatch	mirror		item of the record's en:Word_square facet (broadMatch)
+conflict-driven-clause-learning	Q17008878	exactMatch	new	Conflict-driven clause learning	the item is CDCL, the record's concept
+dpll-procedure	Q2030088	exactMatch	new	Davis-Putnam-Logemann-Loveland	the item is the DPLL algorithm, the record's concept
+two-sat	Q4596967	exactMatch	new	2-satisfiability	the item is 2-satisfiability, the record's concept
+implication-digraph	Q17098063	exactMatch	new	binary implication graph	the item is the implication graph of 2-CNF clauses, the record's concept
+unit-propagation	Q1307834	exactMatch	new	Unit propagation	the item is unit propagation, the record's concept
+resolution-rule	Q1051925	exactMatch	new	inference rule	the item is resolution as a rule of inference, the record's concept
+lookahead-sat-solving	Q6674930	closeMatch	new	Lookahead	the item is look-ahead in backtracking (predicting a branch's effect); the record is its SAT form
+discrete-dissection	Q5282744	closeMatch	new	reassemble	the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form
+perfect-digital-invariant	Q777616	relatedMatch	new	narcissistic number	the record lists narcissistic number as an alias, but the item fixes the power to the number of digits, a special case of the record's notion
+pure-literal	Q14235582	broadMatch	new	A literal	a pure literal is a literal (the record's definition)
+algorithm-7-2-2b	Q798554	broadMatch	new	backtrack	Algorithm B is Knuth's basic form of backtracking
+algorithm-7-2-2w	Q798554	broadMatch	new	backtracking	Walker's organisation of backtracking
+algorithm-7-2-2l	Q798554	broadMatch	new	implements:backtracking	a backtrack program (relation implements:backtracking)
+algorithm-7-2-2c	Q798554	broadMatch	new	implements:backtracking	a backtrack program (relation implements:backtracking)
+algorithm-7-2-2-2a	Q798554	broadMatch	new	Backtracking over	SAT by plain backtracking
+algorithm-7-2-2-2l	Q2030088	broadMatch	new	A DPLL solver	the record calls Algorithm L a DPLL solver
+algorithm-7-2-2-2x	Q6674930	broadMatch	new	lookahead	Algorithm X is Algorithm L's look-ahead procedure
+algorithm-7-2-2-2y	Q6674930	broadMatch	new	lookahead	a second level of look-ahead
+algorithm-7-2-2-1n	Q380679	broadMatch	new	dynamic program	the record describes Algorithm N as a dynamic program over item sets
+algorithm-7-2-2l	Q3503249	relatedMatch	new	Langford pairings	the algorithm visits all Langford pairings
+algorithm-7-2-2c	Q16769588	relatedMatch	new	commafree code	the algorithm finds commafree codes
+algorithm-7-2-2-2l	Q6674930	relatedMatch	new	lookahead	the record names its lookahead procedure
+algorithm-7-2-2-1c	Q6424025	relatedMatch	new	Algorithm X extended	Algorithm C extends Algorithm X (the item) to colours
+algorithm-7-2-2-1x-dollar	Q6424025	relatedMatch	new	variant of Algorithm X	the min-cost variant of Algorithm X (the item)
+algorithm-7-2-2-1p	Q388260	relatedMatch	new	exact covering	preprocessing for exact covering
+algorithm-7-2-2-1n	Q388260	relatedMatch	new	exact covers	counts exact covers
+algorithm-7-2-2-1m	Q2393251	relatedMatch	new	dancing links	dancing links for MCC problems
+algorithm-7-2-2-1c-dollar	Q2393251	relatedMatch	new	implements:dancing-links	relation implements:dancing-links
+algorithm-7-2-2-1z	Q8069463	relatedMatch	new	ZDD	its output is a ZDD of all solutions
+algorithm-7-2-2-9c	Q1517706	relatedMatch	new	stratified sampling	alias 'stratified sampling of a backtrack tree'
+theorem-7-2-2-1e	Q6424025	relatedMatch	new	analyses:algorithm-7-2-2-1x	bounds the search tree of Algorithm X (the item)
+lemma-7-2-2-1d	Q6424025	relatedMatch	new	analyses:algorithm-7-2-2-1x	concerns the MRV search tree of Algorithm X (the item)
+theorem-7-2-2-1s	Q388260	relatedMatch	new	exact cover	a theorem on solutions of exact cover problems
+xcc-problem	Q388260	relatedMatch	new	ordinary exact cover	XCC contains ordinary exact cover (the item is narrower)
+primary-and-secondary-items	Q388260	relatedMatch	new	exact cover	the item split of an exact cover problem
+factoring-an-exact-cover-problem	Q388260	relatedMatch	new	exact cover	necessary conditions for exact cover problems
+min-cost-exact-cover	Q388260	relatedMatch	new	Exact cover	exact cover with option costs
+mcc-problem	Q1192100	relatedMatch	new	set cover problem	MCC contains the classical set cover problem
+backtrack-tree	Q798554	relatedMatch	new	backtrack	the tree a backtrack program traverses
+progress-report	Q798554	relatedMatch	new	backtrack search	progress of a backtrack search
+reversible-memory-stack	Q798554	relatedMatch	new	backtracking	undoing state changes in backtracking
+clause-learning	Q4839679	relatedMatch	new	backjumping	alias 'backjumping'
+clause-purging	Q17008878	relatedMatch	new	applied-to:conflict-driven-clause-learning	relation applied-to:conflict-driven-clause-learning
+sat-restarts	Q17008878	relatedMatch	new	CDCL	restarts in CDCL
+algorithm-7-2-2-2i	Q1051925	relatedMatch	new	implements:resolution-rule	relation implements:resolution-rule
+resolution-refutation	Q1051925	relatedMatch	new	resolution steps	a refutation built from resolution steps (the item)
+theorem-7-2-2-2r	Q1051925	relatedMatch	new	requires:resolution-rule	relation requires:resolution-rule
+lemma-7-2-2-2b	Q1051925	relatedMatch	new	resolution	a bound on resolution refutations
+theorem-7-2-2-2b	Q188276	relatedMatch	new	pigeonhole	restricted pigeonhole clauses
+theorem-7-2-2-2b	Q776602	relatedMatch	new	expander	the restriction is to a bipartite expander
+theorem-7-2-2-2c	Q4596967	relatedMatch	new	2SAT	the threshold of random 2SAT
+theorem-7-2-2-2g	Q1307834	relatedMatch	new	unit propagation	the certificate is checkable by unit propagation
+rup-certificate	Q1307834	relatedMatch	new	unit propagation	reverse unit propagation
+random-k-sat	Q875276	relatedMatch	new	satisfiability	random instances of satisfiability
+sat-threshold	Q875276	relatedMatch	new	satisfiable	the threshold between satisfiable and unsatisfiable random k-SAT
+watched-literals	Q875276	relatedMatch	new	applied-to:satisfiability-problem	relation applied-to:satisfiability-problem
