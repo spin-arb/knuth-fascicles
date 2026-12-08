@@ -1,0 +1,110 @@
+page	section	kind	evidence
+466	1.1	A1	appc algorithm F
+468	1.2.1	A2	all1-pre.ps.gz:124 ~ all1-pre.ps.gz:25 (exercise 2)
+468	1.2.1	A2	all1-pre.ps.gz:125 ~ all1-pre.ps.gz:29 (exercise 9)
+470	1.2.2	A1	appc algorithm E
+471	1.2.3	A2	all1-pre.ps.gz:130 ~ all1-pre.ps.gz:38 (exercise 18)
+472	1.2.3	A3	err1.textxt:127 observed at base
+480	1.2.4	A2	all1-pre.ps.gz:135 ~ all1-pre.ps.gz:43 (exercise 50)
+485	1.2.6	A2	all1-pre.ps.gz:138 ~ all1-pre.ps.gz:60 (exercise 25)
+485	1.2.6	A2	err1.textxt:136 ~ err1.textxt:30 (exercise 25)
+486	1.2.6	A3	err1.textxt:137 observed at base
+493	1.2.7	A2	all1-pre.ps.gz:145 ~ all1-pre.ps.gz:63 (exercise 25)
+493	1.2.7	A3	err1.textxt:143 observed at base
+502	1.2.10	A2	err1.textxt:153 ~ err1.textxt:56 (exercise 21)
+503	1.2.11.2	A2	all1-pre.ps.gz:152 ~ all1-pre.ps.gz:87 (exercise 4)
+503	1.2.11.2	A2	all1-pre.ps.gz:150 ~ all1-pre.ps.gz:80 (exercise 1)
+504	1.2.11.2	A2	all1-pre.ps.gz:154 ~ all1-pre.ps.gz:89 (exercise 8)
+516	1.3.2	A1	appc program E
+517	1.3.2	A1	appc program E
+518	1.3.2	A1	appc program E
+527	1.3.3	A2	err1.textxt:165 ~ err1.textxt:81 (exercise 38)
+530	1.4.3.1	A1	appc amendment Program M (all1-pre.ps.gz:185)
+534	1.4.4	A1	appc algorithm A′
+534	1.4.4	A1	appc algorithm B′
+534	1.4.4	A1	appc algorithm R′
+535	2.1	A1	appc algorithm C
+535	2.1	A1	appc algorithm D
+535	2.1	A1	appc amendment Program B (all1-pre.ps.gz:185)
+541	2.2.2	A1	appc algorithm A
+546	2.2.3	A1	appc algorithm I
+546	2.2.3	A1	appc program I
+547	2.2.3	A2	all1-pre.ps.gz:162 ~ all1-pre.ps.gz:104 (exercise 13)
+548	2.2.3	A1	appc algorithm T
+548	2.2.3	A1	appc program T
+549	2.2.3	A1	appc algorithm A
+549	2.2.3	A1	appc algorithm B
+549	2.2.3	A1	appc program T
+550	2.2.3	A1	appc program A
+550	2.2.3	A1	appc algorithm B
+550	2.2.3	A1	appc program B
+551	2.2.3	A2	all1-pre.ps.gz:163 ~ all1-pre.ps.gz:105 (exercise 30)
+551	2.2.4	A2	all1-pre.ps.gz:164 ~ all1-pre.ps.gz:108 (exercise 4)
+552	2.2.4	A1	appc program M
+553	2.2.4	A1	appc program M
+554	2.2.5	A1	appc program E
+555	2.2.5	A1	appc program D
+555	2.2.5	A1	appc program E
+557	2.2.6	A1	appc algorithm G
+557	2.2.6	A1	appc program S
+558	2.2.6	A1	appc program S
+559	2.2.6	A1	appc program S
+565	2.3.1	A1	appc algorithm T′
+565	2.3.1	A3	err1.textxt:174 observed at base
+566	2.3.1	A1	appc algorithm F
+567	2.3.1	A1	appc program T
+567	2.3.1	A1	appc algorithm U
+567	2.3.1	A1	appc algorithm W
+568	2.3.1	A1	appc program U
+568	2.3.1	A1	appc algorithm W
+569	2.3.1	A1	appc algorithm R
+570	2.3.1	A1	appc algorithm C
+570	2.3.1	A1	appc algorithm L
+570	2.3.1	A1	appc algorithm X
+571	2.3.1	A1	appc algorithm A
+572	2.3.1	A1	appc program C
+573	2.3.1	A1	appc program C
+573	2.3.2	A1	appc program D
+574	2.3.2	A1	appc program D
+575	2.3.3	A1	appc algorithm L
+576	2.3.3	A1	appc algorithm T
+577	2.3.3	A1	appc algorithm G
+577	2.3.3	A1	appc algorithm P
+579	2.3.4.1	A2	err1.textxt:177 ~ err1.textxt:98 (exercise 11)
+581	2.3.4.2	A1	appc algorithm C
+581	2.3.4.2	A1	appc algorithm G
+590	2.3.4.4	A1	appc algorithm D
+596	2.3.4.5	A1	appc algorithm H
+601	2.3.5	A1	appc program E
+602	2.3.5	A1	appc program E
+602	2.3.5	A1	appc algorithm S
+603	2.3.5	A1	appc algorithm F
+603	2.3.5	A1	appc algorithm G
+603	2.3.5	A1	appc algorithm S
+604	2.3.5	A1	appc algorithm G
+605	2.3.5	A1	appc algorithm H
+605	2.3.5	A1	appc algorithm Z
+605	2.4	A1	appc algorithm A′
+605	2.4	A1	appc amendment Algorithm B' (all1-pre.ps.gz:186)
+605	2.4	A3	err1.textxt:184 observed at base
+606	2.4	A1	appc algorithm B′
+606	2.4	A1	appc algorithm C′
+606	2.4	A1	appc amendment Algorithm B'' (all1-pre.ps.gz:186)
+606	2.4	A3	err1.textxt:185 observed at base
+607	2.4	A1	appc algorithm C′
+607	2.5	A1	appc program A
+608	2.5	A1	appc algorithm A″
+608	2.5	A1	appc algorithm A*
+609	2.5	A1	appc algorithm A*
+609	2.5	A1	appc program A*
+610	2.5	A1	appc algorithm A*
+610	2.5	A1	appc program C
+611	2.5	A1	appc program R
+612	2.5	A1	appc program R
+612	2.5	A1	appc program S
+613	2.5	A1	appc algorithm G
+613	2.5	A1	appc program S
+613	2.5	A1	appc amendment Algorithm G (all1-pre.ps.gz:186)
+614	2.5	A1	appc program G
+614	2.5	A1	appc amendment Algorithm G (all1-pre.ps.gz:186)
+615	2.5	A1	appc program G
