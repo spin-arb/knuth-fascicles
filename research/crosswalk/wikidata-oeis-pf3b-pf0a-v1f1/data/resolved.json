@@ -1,0 +1,1382 @@
+{
+ "endpoints": [
+  "https://query.wikidata.org/sparql",
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T12:58:41Z",
+ "items": {
+  "Q1028355": {
+   "desc": "operation producing new graphs from old ones",
+   "enwiki": "Graph operations",
+   "label": "graph operation",
+   "p31": []
+  },
+  "Q1050972": {
+   "desc": "an assignment of colors to the edges of a graph so that no two edges that share an endpoint have the same color as each other",
+   "enwiki": "Edge coloring",
+   "label": "edge coloring",
+   "p31": []
+  },
+  "Q1055112": {
+   "desc": "model of computational complexity",
+   "enwiki": "Circuit complexity",
+   "label": "circuit complexity",
+   "p31": [
+    "Q11862829"
+   ]
+  },
+  "Q1057968": {
+   "desc": "mathematical group based upon a finite number of elements",
+   "enwiki": "Finite group",
+   "label": "finite group",
+   "p31": []
+  },
+  "Q1060343": {
+   "desc": "set of vertices in a graph, no two of which are adjacent",
+   "enwiki": "Independent set (graph theory)",
+   "label": "independent set",
+   "p31": []
+  },
+  "Q1062958": {
+   "desc": "q-analog of hypergeometric series",
+   "enwiki": "Basic hypergeometric series",
+   "label": "basic hypergeometric series",
+   "p31": [
+    "Q1434658"
+   ]
+  },
+  "Q1082910": {
+   "desc": "decomposition of an integer as a sum of positive integers",
+   "enwiki": "Integer partition",
+   "label": "integer partition",
+   "lastrevid": 2552845175,
+   "p31": []
+  },
+  "Q1096734": {
+   "desc": "problem of finding a minimal clique cover of a given graph",
+   "enwiki": "Clique cover",
+   "label": "clique cover problem",
+   "p31": [
+    "Q3435924"
+   ]
+  },
+  "Q1096862": {
+   "desc": "probability distribution",
+   "enwiki": "Gumbel distribution",
+   "label": "Gumbel distribution",
+   "p31": []
+  },
+  "Q1137726": {
+   "desc": "graph with oriented edges",
+   "enwiki": "Directed graph",
+   "label": "directed graph",
+   "p31": []
+  },
+  "Q1144915": {
+   "desc": "generalization of the way the alphabetical order of words is based on the alphabetical order of their component letters",
+   "enwiki": "Lexicographic order",
+   "label": "lexicographical order",
+   "p31": [
+    "Q1069998"
+   ]
+  },
+  "Q11515519": {
+   "desc": "a set of vertices that includes at least one endpoint of every edge in a graph",
+   "enwiki": "Vertex cover",
+   "label": "vertex cover",
+   "p31": []
+  },
+  "Q1210082": {
+   "desc": "class of algorithms",
+   "enwiki": "Tree traversal",
+   "label": "tree traversal",
+   "p31": []
+  },
+  "Q1238449": {
+   "desc": "special mathematical function",
+   "enwiki": "Polylogarithm",
+   "label": "polylogarithm",
+   "p31": []
+  },
+  "Q123879013": {
+   "desc": "subexponential bound in computational complexity",
+   "enwiki": "Quasi-polynomial growth",
+   "label": "Quasi-polynomial growth",
+   "p31": []
+  },
+  "Q1290753": {
+   "desc": "special function",
+   "enwiki": "Dilogarithm",
+   "label": "Spence's function",
+   "lastrevid": 2421384049,
+   "p31": []
+  },
+  "Q131476": {
+   "desc": "study of graphs, which are mathematical structures used to model pairwise relations between objects",
+   "enwiki": "Graph theory",
+   "label": "graph theory",
+   "p31": [
+    "Q1047113",
+    "Q1936384",
+    "Q2267705",
+    "Q4671286",
+    "Q11862829"
+   ]
+  },
+  "Q1320634": {
+   "desc": "directed graph in which each pair of vertices are the endpoints of one edge",
+   "enwiki": "Tournament (graph theory)",
+   "label": "tournament",
+   "p31": []
+  },
+  "Q1322057": {
+   "desc": "hypothetical RISC architecture designed by Donald Knuth",
+   "enwiki": "MMIX",
+   "label": "MMIX",
+   "p31": [
+    "Q189376",
+    "Q787114",
+    "Q23651349"
+   ]
+  },
+  "Q1333681": {
+   "desc": "primality test",
+   "enwiki": "Trial division",
+   "label": "Trial division",
+   "p31": [
+    "Q829546",
+    "Q97940647"
+   ]
+  },
+  "Q1339231": {
+   "desc": "computer software component",
+   "enwiki": "Coroutine",
+   "label": "coroutine",
+   "p31": []
+  },
+  "Q133978781": {
+   "desc": "Result from probability theory and combinatorics",
+   "enwiki": "Arctic circle theorem",
+   "label": "Arctic circle theorem",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q136480145": {
+   "desc": "operation that combines two graphs",
+   "enwiki": "Join (graph theory)",
+   "label": "graph join",
+   "p31": [
+    "Q1028355"
+   ]
+  },
+  "Q1378376": {
+   "desc": "concept in graph theory",
+   "enwiki": "Line graph",
+   "label": "line graph",
+   "p31": [
+    "Q657596",
+    "Q1028355",
+    "Q136032484"
+   ]
+  },
+  "Q141488": {
+   "desc": "mathematical structure made of vertices connected in pairs by edges",
+   "enwiki": "Graph (discrete mathematics)",
+   "label": "graph",
+   "p31": []
+  },
+  "Q1441456": {
+   "desc": "math function by Srinivasa Ramanujan",
+   "enwiki": "Ramanujan's sum",
+   "label": "Ramanujan's sum",
+   "p31": [
+    "Q11348",
+    "Q24034552"
+   ]
+  },
+  "Q15846551": {
+   "desc": "number of partitions of an integer, often used in number theory",
+   "enwiki": "Partition function (number theory)",
+   "label": "partition function",
+   "p31": [
+    "Q2297602",
+    "Q19856468"
+   ]
+  },
+  "Q15994781": {
+   "desc": "mathematical operation in graph theory",
+   "enwiki": "Tensor product of graphs",
+   "label": "tensor product of graphs",
+   "p31": [
+    "Q569347"
+   ]
+  },
+  "Q161519": {
+   "desc": "change of ordering in a (mathematical) set",
+   "enwiki": "Permutation",
+   "label": "permutation",
+   "p31": [
+    "Q7882311",
+    "Q19856468",
+    "Q24034552"
+   ]
+  },
+  "Q1617240": {
+   "desc": "probability distribution",
+   "enwiki": "Generalized extreme value distribution",
+   "label": "generalized extreme value distribution",
+   "p31": []
+  },
+  "Q165436": {
+   "desc": "any low-level programming language in which there is a very strong correspondence between the instructions in the language and the architecture's machine code instructions",
+   "enwiki": "Assembly language",
+   "label": "assembly language",
+   "p31": [
+    "Q9143"
+   ]
+  },
+  "Q17015268": {
+   "desc": "Theorem in graph theory",
+   "enwiki": "Gale–Ryser theorem",
+   "label": "Gale–Ryser theorem",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q17154715": {
+   "desc": "computer science concept",
+   "enwiki": "Optimal binary search tree",
+   "label": "Optimal binary search tree",
+   "p31": []
+  },
+  "Q17163411": {
+   "desc": "mathematical formula for the number of Young tableaux",
+   "enwiki": "Hook length formula",
+   "label": "hook length formula",
+   "p31": [
+    "Q65943",
+    "Q976981"
+   ]
+  },
+  "Q17165867": {
+   "desc": "Concept in combinatorics",
+   "enwiki": "Random permutation statistics",
+   "label": "Random permutation statistics",
+   "lastrevid": 2427908987,
+   "p31": []
+  },
+  "Q1718082": {
+   "desc": "graph whose vertices are or can be partitioned into multiple different independent sets",
+   "enwiki": "Multipartite graph",
+   "label": "multipartite graph",
+   "p31": [
+    "Q131934988"
+   ]
+  },
+  "Q174733": {
+   "desc": "graph whose vertices can be divided into two disjoint and independent sets",
+   "enwiki": "Bipartite graph",
+   "label": "bipartite graph",
+   "p31": [
+    "Q131934988"
+   ]
+  },
+  "Q181296": {
+   "desc": "group whose group operation is commutative",
+   "enwiki": "Abelian group",
+   "label": "abelian group",
+   "p31": [
+    "Q24034552"
+   ]
+  },
+  "Q18207665": {
+   "desc": "algorithm in graph theory",
+   "enwiki": "Havel–Hakimi algorithm",
+   "label": "Havel–Hakimi algorithm",
+   "p31": [
+    "Q30503704"
+   ]
+  },
+  "Q183065": {
+   "desc": "program that executes source code without a separate compilation step",
+   "enwiki": "Interpreter (computing)",
+   "label": "interpreter",
+   "p31": [
+    "Q17155032",
+    "Q123923525"
+   ]
+  },
+  "Q184410": {
+   "desc": "statement in mathematics",
+   "enwiki": "Four color theorem",
+   "label": "four color theorem",
+   "p31": [
+    "Q65943",
+    "Q1150675",
+    "Q9299950"
+   ]
+  },
+  "Q190686": {
+   "desc": "sequence of instructions that can be called from other points in a computer program",
+   "enwiki": "Function (computer programming)",
+   "label": "subroutine",
+   "p31": [
+    "Q66747126"
+   ]
+  },
+  "Q192726": {
+   "desc": "software that emulates an entire computer, often used to provide a different operating system or hardware architecture than the host system",
+   "enwiki": "Virtual machine",
+   "label": "virtual machine",
+   "p31": []
+  },
+  "Q202805": {
+   "desc": "way of selecting things out of a group where order does not matter",
+   "enwiki": "Combination",
+   "label": "combination",
+   "p31": [
+    "Q3737844",
+    "Q24034552"
+   ]
+  },
+  "Q202871": {
+   "desc": "software that enables one computer system (called the host) to behave like another computer system (called the guest)",
+   "enwiki": "Emulator",
+   "label": "emulator",
+   "p31": [
+    "Q17155032"
+   ]
+  },
+  "Q2165493": {
+   "desc": "chain of processing software elements",
+   "enwiki": "Pipeline (software)",
+   "label": "software pipeline",
+   "p31": [
+    "Q181156"
+   ]
+  },
+  "Q2166280": {
+   "desc": "a combinatorial object useful in representation theory",
+   "enwiki": "Young tableau",
+   "label": "Young tableau",
+   "lastrevid": 2540978888,
+   "p31": []
+  },
+  "Q220764": {
+   "desc": "signal to the processor emitted by hardware or software indicating an event that needs immediate attention",
+   "enwiki": "Interrupt",
+   "label": "interrupt",
+   "p31": []
+  },
+  "Q2208651": {
+   "desc": "set containing exactly one element from each member of a family of sets",
+   "enwiki": "Transversal (combinatorics)",
+   "label": "transversal",
+   "p31": []
+  },
+  "Q241015": {
+   "desc": "generalization of the Legendre symbol",
+   "enwiki": "Jacobi symbol",
+   "label": "Jacobi symbol",
+   "p31": [
+    "Q11348",
+    "Q24034552"
+   ]
+  },
+  "Q2589168": {
+   "desc": "node-link graph in which one central node is the only neighbor of all the other nodes",
+   "enwiki": "Star (graph theory)",
+   "label": "star graph",
+   "p31": []
+  },
+  "Q2642629": {
+   "desc": "undirected graph which is permitted to have multiple edges but no loops",
+   "enwiki": "Multigraph",
+   "label": "loopless multigraph",
+   "p31": []
+  },
+  "Q2723749": {
+   "desc": "the mathematical function ∏ₖ₌₁^∞ (1−𝑞ᵏ)",
+   "enwiki": "Euler function",
+   "label": "Euler function",
+   "p31": [
+    "Q207476"
+   ]
+  },
+  "Q282023": {
+   "desc": "theorem",
+   "enwiki": "Euler–Maclaurin formula",
+   "label": "Euler–Maclaurin formula",
+   "p31": [
+    "Q65943",
+    "Q976981"
+   ]
+  },
+  "Q3302331": {
+   "desc": "mathematical concept",
+   "enwiki": "Composition (combinatorics)",
+   "label": "composition",
+   "p31": []
+  },
+  "Q332772": {
+   "desc": "ordering of binary strings such that subsequent strings differ only in one bit",
+   "enwiki": "Gray code",
+   "label": "Gray code",
+   "p31": []
+  },
+  "Q3406279": {
+   "desc": "the computational problem of choosing as few coins as possible that add up to a given amount of money",
+   "enwiki": "Change-making problem",
+   "label": "change-making problem",
+   "p31": [
+    "Q3435924"
+   ]
+  },
+  "Q3406706": {
+   "desc": "operation in graph theory",
+   "enwiki": "Cartesian product of graphs",
+   "label": "Cartesian product of graphs",
+   "p31": [
+    "Q569347"
+   ]
+  },
+  "Q3491352": {
+   "desc": "type of mathematical generalization such that the original version is the limit as q approaches 1",
+   "enwiki": "Q-analog",
+   "label": "q-analog",
+   "p31": []
+  },
+  "Q3526714": {
+   "desc": "algorithm for quotient and remainder of integer division",
+   "enwiki": "Division algorithm",
+   "label": "division algorithm",
+   "p31": []
+  },
+  "Q380172": {
+   "desc": "tree data structure in which each node has at most two children",
+   "enwiki": "Binary tree",
+   "label": "binary tree",
+   "p31": [
+    "Q827335"
+   ]
+  },
+  "Q383444": {
+   "desc": "number of edges incident to a given vertex in a node-link graph",
+   "enwiki": "Degree (graph theory)",
+   "label": "degree",
+   "p31": [
+    "Q722659"
+   ]
+  },
+  "Q387743": {
+   "desc": "an equation that relates the Fourier series coefficients of the periodic summation of a function to values of the function's continuous Fourier transform",
+   "enwiki": "Poisson summation formula",
+   "label": "Poisson summation formula",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q401517": {
+   "desc": "CPU architecture feature to improve performance",
+   "enwiki": "Register window",
+   "label": "Register window",
+   "p31": [
+    "Q173212"
+   ]
+  },
+  "Q4218420": {
+   "desc": "generalization of polynomials",
+   "enwiki": "Quasi-polynomial",
+   "label": "Quasi-polynomial",
+   "p31": [
+    "Q24034552"
+   ]
+  },
+  "Q470877": {
+   "desc": "approximation for factorials",
+   "enwiki": "Stirling's approximation",
+   "label": "Stirling's approximation",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q4996296": {
+   "desc": "card game",
+   "enwiki": "Bulgarian solitaire",
+   "label": "Bulgarian solitaire",
+   "p31": []
+  },
+  "Q504843": {
+   "desc": "assignment of colors to elements of a graph subject to certain constraints",
+   "enwiki": "Graph coloring",
+   "label": "graph coloring",
+   "p31": [
+    "Q3435924"
+   ]
+  },
+  "Q507393": {
+   "desc": "mathematical identity found by Jacobi in 1829",
+   "enwiki": "Jacobi triple product",
+   "label": "Jacobi triple product",
+   "p31": [
+    "Q11345"
+   ]
+  },
+  "Q5150823": {
+   "desc": "an equivalence among combinatorial enumeration problems",
+   "enwiki": "Combinatorial class",
+   "label": "Combinatorial class",
+   "p31": []
+  },
+  "Q5150829": {
+   "desc": "concept in mathematics",
+   "enwiki": "Combinatorial number system",
+   "label": "Combinatorial number system",
+   "p31": []
+  },
+  "Q517378": {
+   "desc": "inequality applying to probability spaces",
+   "enwiki": "Boole's inequality",
+   "label": "Boole's inequality",
+   "p31": [
+    "Q65943",
+    "Q28113351"
+   ]
+  },
+  "Q527381": {
+   "desc": "calculations where numbers' precision is only limited by computer memory",
+   "enwiki": "Arbitrary-precision arithmetic",
+   "label": "arbitrary-precision arithmetic",
+   "p31": []
+  },
+  "Q5300179": {
+   "desc": "linked list in which each node references both its successor and its predecessor",
+   "enwiki": "Doubly linked list",
+   "label": "doubly linked list",
+   "p31": [
+    "Q7003418"
+   ]
+  },
+  "Q5316364": {
+   "desc": "in number theory, the largest square contained within an integer partition’s Ferrers diagram",
+   "enwiki": "Durfee square",
+   "label": "Durfee square",
+   "p31": [
+    "Q24034552"
+   ]
+  },
+  "Q5385323": {
+   "desc": "result in graph theory solving the graph realization problem",
+   "enwiki": "Erdős–Gallai theorem",
+   "label": "Erdős–Gallai theorem",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q5527834": {
+   "desc": "family of polynomials",
+   "enwiki": "Gaussian binomial coefficient",
+   "label": "Gaussian binomial coefficient",
+   "p31": [
+    "Q24034552"
+   ]
+  },
+  "Q5566491": {
+   "desc": "On the number of partitions of an integer into parts not divisible by another integer",
+   "enwiki": "Glaisher's theorem",
+   "label": "Glaisher's theorem",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q56318457": {
+   "desc": "calculation of the date of Easter",
+   "enwiki": "Date of Easter",
+   "label": "computus",
+   "p31": [
+    "Q8366"
+   ]
+  },
+  "Q569347": {
+   "desc": "binary operation on graphs",
+   "enwiki": "Graph product",
+   "label": "graph product",
+   "p31": []
+  },
+  "Q5699656": {
+   "desc": "Fourier expansion of a reciprocal square root",
+   "enwiki": "Heine's identity",
+   "label": "Heine's identity",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q592286": {
+   "desc": "proof technique in combinatorics that finds a bijection between the things to be counted and some easily countable things",
+   "enwiki": "Bijective proof",
+   "label": "bijective proof",
+   "p31": [
+    "Q105530558"
+   ]
+  },
+  "Q606934": {
+   "desc": "mathematical operation",
+   "enwiki": "Mellin transform",
+   "label": "Mellin transform",
+   "p31": [
+    "Q877802"
+   ]
+  },
+  "Q615342": {
+   "desc": "pair of orthogonal Latin squares of the same order such that no two cells contain the same ordered pair",
+   "enwiki": "Mutually orthogonal Latin squares",
+   "label": "Graeco-Latin square",
+   "lastrevid": 2524096746,
+   "p31": []
+  },
+  "Q619985": {
+   "desc": "theorem about how to expand a power of a sum in terms of powers of the terms in that sum. It is the generalization of the binomial theorem to polynomials",
+   "enwiki": "Multinomial theorem",
+   "label": "multinomial theorem",
+   "p31": [
+    "Q65943"
+   ]
+  },
+  "Q622328": {
+   "desc": "algorithm that computes the greatest common divisor of two integers using only arithmetic shifts, comparisons, and subtraction",
+   "enwiki": "Binary GCD algorithm",
+   "label": "binary GCD algorithm",
+   "p31": [
+    "Q8366"
+   ]
+  },
+  "Q623818": {
+   "desc": "data structure in tree form with 0, 1, or 2 children per node, sorted for fast lookup",
+   "enwiki": "Binary search tree",
+   "label": "binary search tree",
+   "p31": [
+    "Q175263"
+   ]
+  },
+  "Q6537715": {
+   "desc": "graph in graph theory",
+   "enwiki": "Lexicographic product of graphs",
+   "label": "lexicographic product of graphs",
+   "p31": [
+    "Q569347"
+   ]
+  },
+  "Q6738350": {
+   "desc": "mathematical measure of a permutation, in combinatorics",
+   "enwiki": "Major index",
+   "label": "major index",
+   "p31": [
+    "Q188211"
+   ]
+  },
+  "Q679367": {
+   "desc": "square array with symbols that each occur once per row and column",
+   "enwiki": "Latin square",
+   "label": "Latin square",
+   "p31": []
+  },
+  "Q681101": {
+   "desc": "type of shift register in computing",
+   "enwiki": "Linear-feedback shift register",
+   "label": "linear feedback shift register",
+   "p31": [
+    "Q746165"
+   ]
+  },
+  "Q6884002": {
+   "desc": "positional numeral system in which positions have different numerical bases",
+   "enwiki": "Mixed radix",
+   "label": "mixed radix numerical system",
+   "p31": []
+  },
+  "Q7201015": {
+   "desc": "mathematical concept",
+   "enwiki": "Plane partition",
+   "label": "Plane partition",
+   "p31": [
+    "Q24034552"
+   ]
+  },
+  "Q727035": {
+   "desc": "square matrix used to represent a graph or network",
+   "enwiki": "Adjacency matrix",
+   "label": "adjacency matrix",
+   "p31": []
+  },
+  "Q7288989": {
+   "desc": "some remarkable congruences for the partition function",
+   "enwiki": "Ramanujan's congruences",
+   "label": "Ramanujan's congruences",
+   "p31": [
+    "Q24034552"
+   ]
+  },
+  "Q7293214": {
+   "desc": "at least two definitions in number theory",
+   "enwiki": "Rank of a partition",
+   "label": "Rank of a partition",
+   "p31": [
+    "Q21484471"
+   ]
+  },
+  "Q739925": {
+   "desc": "collection of some of the subsets of a set; collection of any sets whatsoever",
+   "enwiki": "Family of sets",
+   "label": "family of sets",
+   "p31": []
+  },
+  "Q746165": {
+   "desc": "cascade of flip-flops sharing the same clock, in which the output of each flip-flop is connected to the input of the next flip-flop in the chain, resulting in a circuit that shifts by one position the bit array stored in it",
+   "enwiki": "Shift register",
+   "label": "shift register",
+   "p31": []
+  },
+  "Q759895": {
+   "desc": "low-level scheme specifying how functions receive parameters and return values in a programming language implementation",
+   "enwiki": "Calling convention",
+   "label": "calling convention",
+   "p31": []
+  },
+  "Q759899": {
+   "desc": "stack data structure that stores information about the active subroutines of a computer program",
+   "enwiki": "Call stack",
+   "label": "call stack",
+   "p31": [
+    "Q2308577"
+   ]
+  },
+  "Q761631": {
+   "desc": "subset of the vertices of a node-link graph that are all adjacent to each other",
+   "enwiki": "Clique (graph theory)",
+   "label": "clique",
+   "p31": []
+  },
+  "Q7624582": {
+   "desc": "binary operation in graph theory",
+   "enwiki": "Strong product of graphs",
+   "label": "strong product of graphs",
+   "p31": [
+    "Q569347"
+   ]
+  },
+  "Q7857666": {
+   "desc": "systematic classification of 12 related enumerative problems concerning two finite sets",
+   "enwiki": "Twelvefold way",
+   "label": "Twelvefold way",
+   "p31": [
+    "Q5962346",
+    "Q93465857"
+   ]
+  },
+  "Q837479": {
+   "desc": "model of computation",
+   "enwiki": "Boolean circuit",
+   "label": "Boolean circuit",
+   "p31": [
+    "Q2651576"
+   ]
+  },
+  "Q840247": {
+   "desc": "generalized undirected graph in which generalized edges connect one, two, or more nodes",
+   "enwiki": "Hypergraph",
+   "label": "hypergraph",
+   "p31": []
+  },
+  "Q849335": {
+   "desc": "counting technique in combinatorics",
+   "enwiki": "Inclusion–exclusion principle",
+   "label": "inclusion–exclusion principle",
+   "p31": [
+    "Q63985084"
+   ]
+  },
+  "Q860609": {
+   "desc": "formal power series with coefficients that encode information about a sequence",
+   "enwiki": "Generating function",
+   "label": "generating function",
+   "p31": []
+  },
+  "Q864377": {
+   "desc": "set (in mathematics) with repetitions allowed",
+   "enwiki": "Multiset",
+   "label": "multiset",
+   "p31": []
+  },
+  "Q902252": {
+   "desc": "graph with same nodes but exactly those edges which are missing in the original graph",
+   "enwiki": "Complement graph",
+   "label": "complement graph",
+   "p31": [
+    "Q657596",
+    "Q846862",
+    "Q1028355"
+   ]
+  },
+  "Q905896": {
+   "desc": "polynomial equation with integer solutions",
+   "enwiki": "Diophantine equation",
+   "label": "Diophantine equation",
+   "p31": []
+  },
+  "Q913598": {
+   "desc": "every vertex of first set attached to every vertex of second set",
+   "enwiki": "Complete bipartite graph",
+   "label": "complete bipartite graph",
+   "p31": []
+  },
+  "Q915474": {
+   "desc": "arithmetic function related to the divisors of an integer",
+   "enwiki": "Divisor function",
+   "label": "divisor function",
+   "p31": []
+  },
+  "Q930173": {
+   "desc": "theorem",
+   "enwiki": "Muirhead's inequality",
+   "label": "Muirhead's inequality",
+   "p31": [
+    "Q65943",
+    "Q165309"
+   ]
+  },
+  "Q939272": {
+   "desc": "matrix that shows the relationship between two classes of objects",
+   "enwiki": "Incidence matrix",
+   "label": "incidence matrix",
+   "p31": [
+    "Q722659"
+   ]
+  },
+  "Q958394": {
+   "desc": "graphs formed by a hypercube's edges and vertices",
+   "enwiki": "Hypercube graph",
+   "label": "hypercube graph",
+   "p31": []
+  },
+  "Q965866": {
+   "desc": "word game",
+   "enwiki": "Word ladder",
+   "label": "Word ladder",
+   "p31": [
+    "Q11410"
+   ]
+  }
+ },
+ "titles": {
+  "Abelian group": {
+   "item": "Q181296",
+   "via": "sitelink"
+  },
+  "Adjacency matrix": {
+   "item": "Q727035",
+   "via": "sitelink"
+  },
+  "Arbitrary-precision arithmetic": {
+   "item": "Q527381",
+   "via": "sitelink"
+  },
+  "Arctic circle theorem": {
+   "item": "Q133978781",
+   "via": "sitelink"
+  },
+  "Assembly language": {
+   "item": "Q165436",
+   "via": "sitelink"
+  },
+  "Basic hypergeometric series": {
+   "item": "Q1062958",
+   "via": "sitelink"
+  },
+  "Bijective proof": {
+   "item": "Q592286",
+   "via": "sitelink"
+  },
+  "Binary GCD algorithm": {
+   "item": "Q622328",
+   "via": "sitelink"
+  },
+  "Binary partition": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Binary search tree": {
+   "item": "Q623818",
+   "via": "sitelink"
+  },
+  "Binary tree": {
+   "item": "Q380172",
+   "via": "sitelink"
+  },
+  "Bipartite graph": {
+   "item": "Q174733",
+   "via": "sitelink"
+  },
+  "Boole's inequality": {
+   "item": "Q517378",
+   "via": "sitelink"
+  },
+  "Boolean circuit": {
+   "item": "Q837479",
+   "via": "sitelink"
+  },
+  "Bulgarian solitaire": {
+   "item": "Q4996296",
+   "via": "sitelink"
+  },
+  "Call stack": {
+   "item": "Q759899",
+   "via": "sitelink"
+  },
+  "Calling convention": {
+   "item": "Q759895",
+   "via": "sitelink"
+  },
+  "Cartesian product of graphs": {
+   "item": "Q3406706",
+   "via": "sitelink"
+  },
+  "Change-making problem": {
+   "item": "Q3406279",
+   "via": "sitelink"
+  },
+  "Circuit complexity": {
+   "item": "Q1055112",
+   "via": "sitelink"
+  },
+  "Clique (graph theory)": {
+   "item": "Q761631",
+   "via": "sitelink"
+  },
+  "Clique cover": {
+   "item": "Q1096734",
+   "via": "sitelink"
+  },
+  "Combination": {
+   "item": "Q202805",
+   "via": "sitelink"
+  },
+  "Combinatorial Gray code": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Combinatorial class": {
+   "item": "Q5150823",
+   "via": "sitelink"
+  },
+  "Combinatorial number system": {
+   "item": "Q5150829",
+   "via": "sitelink"
+  },
+  "Complement graph": {
+   "item": "Q902252",
+   "via": "sitelink"
+  },
+  "Complete bipartite graph": {
+   "item": "Q913598",
+   "via": "sitelink"
+  },
+  "Composition (combinatorics)": {
+   "item": "Q3302331",
+   "via": "sitelink"
+  },
+  "Computus": {
+   "item": "Q56318457",
+   "via": "ItemByTitle"
+  },
+  "Coroutine": {
+   "item": "Q1339231",
+   "via": "sitelink"
+  },
+  "Date of Easter": {
+   "item": "Q56318457",
+   "via": "sitelink"
+  },
+  "Degree (graph theory)": {
+   "item": "Q383444",
+   "via": "sitelink"
+  },
+  "Diophantine equation": {
+   "item": "Q905896",
+   "via": "sitelink"
+  },
+  "Directed graph": {
+   "item": "Q1137726",
+   "via": "sitelink"
+  },
+  "Division algorithm": {
+   "item": "Q3526714",
+   "via": "sitelink"
+  },
+  "Divisor function": {
+   "item": "Q915474",
+   "via": "sitelink"
+  },
+  "Doubly linked list": {
+   "item": "Q5300179",
+   "via": "sitelink"
+  },
+  "Durfee square": {
+   "item": "Q5316364",
+   "via": "sitelink"
+  },
+  "Edge coloring": {
+   "item": "Q1050972",
+   "via": "sitelink"
+  },
+  "Ehrlich's algorithm": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Emulator": {
+   "item": "Q202871",
+   "via": "sitelink"
+  },
+  "Erdős–Gallai theorem": {
+   "item": "Q5385323",
+   "via": "sitelink"
+  },
+  "Euler function": {
+   "item": "Q2723749",
+   "via": "sitelink"
+  },
+  "Euler–Maclaurin formula": {
+   "item": "Q282023",
+   "via": "sitelink"
+  },
+  "Family of sets": {
+   "item": "Q739925",
+   "via": "sitelink"
+  },
+  "Finite group": {
+   "item": "Q1057968",
+   "via": "sitelink"
+  },
+  "Four color theorem": {
+   "item": "Q184410",
+   "via": "sitelink"
+  },
+  "Function (computer programming)": {
+   "item": "Q190686",
+   "via": "sitelink"
+  },
+  "Gale–Ryser theorem": {
+   "item": "Q17015268",
+   "via": "sitelink"
+  },
+  "Gaussian binomial coefficient": {
+   "item": "Q5527834",
+   "via": "sitelink"
+  },
+  "Generalized extreme value distribution": {
+   "item": "Q1617240",
+   "via": "sitelink"
+  },
+  "Generating function": {
+   "item": "Q860609",
+   "via": "sitelink"
+  },
+  "Glaisher's theorem": {
+   "item": "Q5566491",
+   "via": "sitelink"
+  },
+  "Graeco-Latin square": {
+   "item": "Q615342",
+   "via": "ItemByTitle"
+  },
+  "Graph (discrete mathematics)": {
+   "item": "Q141488",
+   "via": "sitelink"
+  },
+  "Graph coloring": {
+   "item": "Q504843",
+   "via": "sitelink"
+  },
+  "Graph operations": {
+   "item": "Q1028355",
+   "via": "sitelink"
+  },
+  "Graph product": {
+   "item": "Q569347",
+   "via": "sitelink"
+  },
+  "Graph theory": {
+   "item": "Q131476",
+   "via": "sitelink"
+  },
+  "Gray code": {
+   "item": "Q332772",
+   "via": "sitelink"
+  },
+  "Gumbel distribution": {
+   "item": "Q1096862",
+   "via": "sitelink"
+  },
+  "Havel–Hakimi algorithm": {
+   "item": "Q18207665",
+   "via": "sitelink"
+  },
+  "Heine's identity": {
+   "item": "Q5699656",
+   "via": "sitelink"
+  },
+  "Hook length formula": {
+   "item": "Q17163411",
+   "via": "sitelink"
+  },
+  "Hypercube graph": {
+   "item": "Q958394",
+   "via": "sitelink"
+  },
+  "Hypergraph": {
+   "item": "Q840247",
+   "via": "sitelink"
+  },
+  "Incidence matrix": {
+   "item": "Q939272",
+   "via": "sitelink"
+  },
+  "Inclusion–exclusion principle": {
+   "item": "Q849335",
+   "via": "sitelink"
+  },
+  "Independent set (graph theory)": {
+   "item": "Q1060343",
+   "via": "sitelink"
+  },
+  "Interpreter (computing)": {
+   "item": "Q183065",
+   "via": "sitelink"
+  },
+  "Interrupt": {
+   "item": "Q220764",
+   "via": "sitelink"
+  },
+  "Jacobi symbol": {
+   "item": "Q241015",
+   "via": "sitelink"
+  },
+  "Jacobi triple product": {
+   "item": "Q507393",
+   "via": "sitelink"
+  },
+  "Join (graph theory)": {
+   "item": "Q136480145",
+   "via": "sitelink"
+  },
+  "Landau's theorem": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Latin square": {
+   "item": "Q679367",
+   "via": "sitelink"
+  },
+  "Lexicographic order": {
+   "item": "Q1144915",
+   "via": "sitelink"
+  },
+  "Lexicographic product of graphs": {
+   "item": "Q6537715",
+   "via": "sitelink"
+  },
+  "Line graph": {
+   "item": "Q1378376",
+   "via": "sitelink"
+  },
+  "Linear-feedback shift register": {
+   "item": "Q681101",
+   "via": "sitelink"
+  },
+  "MMIX": {
+   "item": "Q1322057",
+   "via": "sitelink"
+  },
+  "Major index": {
+   "item": "Q6738350",
+   "via": "sitelink"
+  },
+  "Mellin transform": {
+   "item": "Q606934",
+   "via": "sitelink"
+  },
+  "Mixed radix": {
+   "item": "Q6884002",
+   "via": "sitelink"
+  },
+  "Muirhead's inequality": {
+   "item": "Q930173",
+   "via": "sitelink"
+  },
+  "Multigraph": {
+   "item": "Q2642629",
+   "via": "sitelink"
+  },
+  "Multinomial theorem": {
+   "item": "Q619985",
+   "via": "sitelink"
+  },
+  "Multipartite graph": {
+   "item": "Q1718082",
+   "via": "sitelink"
+  },
+  "Multiset": {
+   "item": "Q864377",
+   "via": "sitelink"
+  },
+  "Optimal binary search tree": {
+   "item": "Q17154715",
+   "via": "sitelink"
+  },
+  "P-partition": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Partition (number theory)": {
+   "item": "Q1082910",
+   "via": "ItemByTitle"
+  },
+  "Partition function (number theory)": {
+   "item": "Q15846551",
+   "via": "sitelink"
+  },
+  "Perfect partition": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Permutation": {
+   "item": "Q161519",
+   "via": "sitelink"
+  },
+  "Permutation statistic": {
+   "item": "Q17165867",
+   "via": "ItemByTitle"
+  },
+  "Pipeline (software)": {
+   "item": "Q2165493",
+   "via": "sitelink"
+  },
+  "Plane partition": {
+   "item": "Q7201015",
+   "via": "sitelink"
+  },
+  "Poisson summation formula": {
+   "item": "Q387743",
+   "via": "sitelink"
+  },
+  "Polylogarithm": {
+   "item": "Q1238449",
+   "via": "sitelink"
+  },
+  "Q-analog": {
+   "item": "Q3491352",
+   "via": "sitelink"
+  },
+  "Q-binomial theorem": {
+   "item": "Q5527834",
+   "via": "ItemByTitle"
+  },
+  "Quasi-polynomial": {
+   "item": "Q4218420",
+   "via": "sitelink"
+  },
+  "Quasi-polynomial growth": {
+   "item": "Q123879013",
+   "via": "sitelink"
+  },
+  "Ramanujan's congruences": {
+   "item": "Q7288989",
+   "via": "sitelink"
+  },
+  "Ramanujan's sum": {
+   "item": "Q1441456",
+   "via": "sitelink"
+  },
+  "Rank of a partition": {
+   "item": "Q7293214",
+   "via": "sitelink"
+  },
+  "Ranking (combinatorics)": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Register window": {
+   "item": "Q401517",
+   "via": "sitelink"
+  },
+  "Shift register": {
+   "item": "Q746165",
+   "via": "sitelink"
+  },
+  "Spence's function": {
+   "item": "Q1290753",
+   "via": "ItemByTitle"
+  },
+  "Stanford GraphBase": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Star (graph theory)": {
+   "item": "Q2589168",
+   "via": "sitelink"
+  },
+  "Stirling's approximation": {
+   "item": "Q470877",
+   "via": "sitelink"
+  },
+  "Strict partition": {
+   "item": "",
+   "via": "ItemByTitle"
+  },
+  "Strong product of graphs": {
+   "item": "Q7624582",
+   "via": "sitelink"
+  },
+  "Tensor product of graphs": {
+   "item": "Q15994781",
+   "via": "sitelink"
+  },
+  "Tournament (graph theory)": {
+   "item": "Q1320634",
+   "via": "sitelink"
+  },
+  "Transversal (combinatorics)": {
+   "item": "Q2208651",
+   "via": "sitelink"
+  },
+  "Tree traversal": {
+   "item": "Q1210082",
+   "via": "sitelink"
+  },
+  "Trial division": {
+   "item": "Q1333681",
+   "via": "sitelink"
+  },
+  "Twelvefold way": {
+   "item": "Q7857666",
+   "via": "sitelink"
+  },
+  "Vertex cover": {
+   "item": "Q11515519",
+   "via": "sitelink"
+  },
+  "Virtual machine": {
+   "item": "Q192726",
+   "via": "sitelink"
+  },
+  "Word ladder": {
+   "item": "Q965866",
+   "via": "sitelink"
+  },
+  "Young diagram": {
+   "item": "Q2166280",
+   "via": "ItemByTitle"
+  }
+ }
+}

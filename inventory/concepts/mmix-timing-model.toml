@@ -15,5 +15,7 @@ relations = []
 facets = [
   { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
   { scheme = "msc2020", code = "68M20", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Performance evaluation, queueing, and scheduling in the context of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "wikidata", code = "Q1322057", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: MMIX's running-time model" },
+  { scheme = "wikipedia", code = "en:MMIX", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: MMIX's running-time model" }
 ]
 merged_into = ""

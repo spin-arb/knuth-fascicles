@@ -1,0 +1,31 @@
+concept	qid	fetched_label	fetched_enwiki	label_in_evidence	match_ok	enwiki_facet_ok
+theorem-7-2-1-4s	Q332772	Gray code	Gray code	True	True	True
+hypergraph	Q739925	family of sets	Family of sets	True	True	True
+algorithm-7-2-1-3l	Q202805	combination	Combination	True	True	True
+dilogarithm	Q1290753	Spence's function	Dilogarithm	True	True	True
+theorem-7-2-1-4e	Q1096862	Gumbel distribution	Gumbel distribution	True	True	True
+graph-algebra	Q7624582	strong product of graphs	Strong product of graphs	True	True	True
+mellin-transform	Q606934	Mellin transform	Mellin transform	True	True	True
+mmix-simulator	Q1322057	MMIX	MMIX	True	True	True
+theorem-7-2-1-3n	Q202805	combination	Combination	True	True	True
+multiset-permutation	Q161519	permutation	Permutation	True	True	True
+landau-tournament-theorem	Q1994695	majorization	Majorization	True	True	True
+finite-abelian-group	Q1057968	finite group	Finite group	True	True	True
+distinct-part-partition	Q1082910	integer partition	Integer partition	True	True	True
+bipartite-graph	Q2589168	star graph	Star (graph theory)	True	True	True
+bipartite-graph	Q174733	bipartite graph	Bipartite graph	True	True	True
+lemma-7m	Q1994695	majorization	Majorization	True	True	True
+quasi-polynomial	Q4218420	Quasi-polynomial	Quasi-polynomial	True	True	True
+graph-algebra	Q136480145	graph join	Join (graph theory)	True	True	True
+twelvefold-way	Q7857666	Twelvefold way	Twelvefold way	True	True	True
+durfee-square	Q5316364	Durfee square	Durfee square	True	True	True
+distinct-part-partition	A000009	Expansion of Product_{m >= 1} (1 + x^m); number of partition		True	True	True
+euler-distinct-odd-partition-theorem	A000009	Expansion of Product_{m >= 1} (1 + x^m); number of partition		True	True	True
+self-conjugate-partition	A000700	Expansion of Product_{k>=0} (1 + x^(2k+1)); number of partit		True	True	True
+binary-partition	A018819	Binary partition function: number of partitions of n into po		True	True	True
+perfect-partition	A002033	Number of perfect partitions of n.		True	True	True
+jacobi-cube-identity	A010816	Expansion of Product_{k>=1} (1 - x^k)^3.		True	True	True
+sum-of-divisors-function	A000203	a(n) = sigma(n), the sum of the divisors of n. Also called s		True	True	True
+graphical-degree-sequence	A004251	Number of graphical partitions (degree-vectors for simple gr		True	True	True
+landau-tournament-theorem	A000571	Number of different score sequences that are possible in an 		True	True	True
+sum-product-equation	A033179	Numbers k such that exactly one multiset of k positive integ		True	True	True

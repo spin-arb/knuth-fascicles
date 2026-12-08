@@ -1,0 +1,10 @@
+distinct-part-partition	q(n) = [z^n] prod_k (1+z^k)	0	1,1,1,2,2,3,4,5,6,8,10,12,15,18,22,27,32,38,46,54,64,76,89,104,122,142,165,192,222,256,296
+euler-distinct-odd-partition-theorem	partitions into odd parts = [z^n] 1/prod_k (1-z^(2k-1))	0	1,1,1,2,2,3,4,5,6,8,10,12,15,18,22,27,32,38,46,54,64,76,89,104,122,142,165,192,222,256,296
+self-conjugate-partition	[z^n] prod_k (1+z^(2k-1))	0	1,1,0,1,1,1,1,1,2,2,2,2,3,3,3,4,5,5,5,6,7,8,8,9,11,12,12,14,16,17,18
+binary-partition	[z^n] 1/prod_j (1-z^(2^j))	0	1,1,2,2,4,4,6,6,10,10,14,14,20,20,26,26,36,36,46,46,60,60,74,74,94,94,114,114,140,140,166
+perfect-partition	ordered factorizations of n+1 (into factors >= 2)	0	1,1,1,2,1,3,1,4,2,3,1,8,1,3,3,8,1,8,1,8,3,3,1,20,2,3,4,8,1,13,1
+jacobi-cube-identity	[z^n] prod_k (1-z^k)^3	0	1,-3,0,5,0,0,-7,0,0,0,9,0,0,0,0,-11,0,0,0,0,0,13,0,0,0,0,0,0,-15,0,0
+sum-of-divisors-function	sigma(n)	1	1,3,4,7,6,12,8,15,13,18,12,28,14,24,24,31,18,39,20,42,32,36,24,60,31,42,40,56,30,72
+graphical-degree-sequence	graphical nonincreasing d_1..d_n, 0 <= d_k < n (Erdos-Gallai)	0	1,1,2,4,11,31,102,342,1213,4361
+landau-tournament-theorem	score vectors of m-player tournaments (Landau's criterion)	0	1,1,1,2,4,9,22,59,167,490,1486
+#check graphical-degree-sequence: sequences n=1..9 minus 9 all-zero = 33089 ; graphical minus 9 = 6058

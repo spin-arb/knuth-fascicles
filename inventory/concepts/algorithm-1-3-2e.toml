@@ -19,5 +19,7 @@ relations = [
 facets = [
   { scheme = "msc2020", code = "01A40", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'History of mathematics in the 15th and 16th centuries, Renaissance'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
   { scheme = "msc2020", code = "00A08", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "wikidata", code = "Q56318457", match = "broadMatch", standing = "provisional", evidence = "Wikidata item 'computus' (calculation of the date of Easter), enwiki sitelink en:Date_of_Easter, fetched from Special:EntityData rev 2572640902 2026-12-08T13:16:53Z (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); match strength is a classification judgement: computus, the calculation of the date of Easter, of which Algorithm E is one realisation" },
+  { scheme = "wikipedia", code = "en:Date_of_Easter", match = "broadMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q56318457 (research/crosswalk/wikidata-oeis-pf3b-pf0a-v1f1/data/items-20261208.json); same match as the item: computus, the calculation of the date of Easter, of which Algorithm E is one realisation" }
 ]
 merged_into = ""
