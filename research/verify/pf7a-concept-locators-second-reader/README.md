@@ -77,15 +77,16 @@ equal to the registry pin.
 - **A, draft reading.** All 7 item locators (Algorithm N; Theorems D, F, I; Lemmas N, R;
   Definition V): the heading stands on the draft page that the printed unit gives for the item, and
   that page is among the record's listed pages. All 13 section locators: the subject occurs on at
-  least one listed page. 3 of 63 listed section pages lack the frozen terms; each was read by eye
+  least one listed page. 3 of 48 listed section pages lack the frozen terms; each was read by eye
   and carries the subject in other words: p.42 of csp-log-encoding names it "Log" in the timing
   ranking ("Log (8.1)"), p.74 of generalized-arc-consistency uses the abbreviation "DC" throughout
   (an alias the frozen term list omitted), p.57 of constraint-satisfaction-problem is the CSP
   solver's domain-representation discussion with no literal "CSP" on the page. None is a misplaced
   locator.
-- **B, local page identity.** 66 err4f7 keys fall within one page of the sampled spans with a usable
-  old text: 66 found on the same-numbered draft page, **0 found only on a neighbouring page**, 23
-  others uninformative (old text not on the draft page or not usable). This re-derives the pf7a =
+- **B, local page identity.** 32 distinct err4f7 keys fall within one page of a sampled span (90
+  row-key comparisons): 24 keys (67 comparisons) find their old text on the same-numbered draft page,
+  **0 only on a neighbouring page**, 8 keys (23 comparisons) are uninformative (old text not on the
+  draft page or too short to use). This re-derives the pf7a =
   v4f7 identity at the sampled pages from err4f7 alone, without anchors-v4f7.tsv. Two rows,
   theorem-7-2-2-3d (pp.97-98) and sparse-set (pp.59-60), have no err4f7 key with an old text within
   one page; their identity rests on the section-wide identity (identity not locally tested). Some
