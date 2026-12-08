@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "99dbf5b89ecd4d2342c1a19ab436d17c16f15447",
+ "generated_from": "8f8b6a975302f6bb06bf9898958d5feaa63877f3",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -148196,15 +148196,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-103: a polynomial-time algorithm for NU-closed CSPs; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-103: a polynomial-time algorithm for NU-closed CSPs; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.99, 102-103: Algorithm N solves any CSP preserved by a k-ary NU polymorphism and, for fixed k, runs in polynomial time (p.99; step N5 performed O(n^(k-1)) times per constraint, p.103): an algorithm with its complexity analysis; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.102: a CSP solver; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.102: a CSP solver; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.102: an online solver taking f-invariant constraints one at a time and maintaining a compact stub of all solutions: a constraint-solving method; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -148387,15 +148387,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.106: polynomial-delay enumeration of CSP solutions; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.106: polynomial-delay enumeration of CSP solutions; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.106: visits every solution in lexicographic order with polynomial-time delay between visits, given polynomial operations for fixing a variable; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.106: enumerating solutions of a CSP; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.106: enumerating solutions of a CSP; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.106: enumerates the solutions of a CSP (steps V1-V4); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -155454,15 +155454,15 @@
      "scheme": "msc2020",
      "code": "08A40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.94-95: clones of operations on a set; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.94-95: clones of operations on a set; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Operations and polynomials in algebraic structures, primal algebras' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.94-95: the clone of a set of operations O is the set of operations expressible as terms over O (p.94); Post's clones on {0,1} (p.95): clone theory sits in this class; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "08A70",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.95-96: clones and relational clones in CSP complexity; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.95-96: clones and relational clones in CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.95-96: Pol(Gamma) is always a clone and closed sets of relations are relational clones, used for CSP tractability (pp.95-96): a secondary, computer-science placement; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -156280,15 +156280,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.84-85: a tractable binary constraint language; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.84-85: a tractable binary constraint language; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.84-85: CRC constraints are solved without backtracking after path consistency (Theorem R, p.85) and their CSPs 'can be solved in polynomial time' (p.85); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: a family of constraints for CSP solving; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: a family of constraints for CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.85: a binary constraint family (rows and columns convex, 1s kingwise connected) for which CSPs are tractable; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -157489,15 +157489,15 @@
      "scheme": "msc2020",
      "code": "08A70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.87-90: computing polymorphisms and gadgets of constraint languages; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.87-90: computing polymorphisms and gadgets of constraint languages; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.87-90: the indicator problem I_k(Gamma) is a CSP whose solutions are the k-ary polymorphisms of Gamma and which yields gadgets (pp.87-88): universal algebra applied to computing; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.87: a CSP constructed from a constraint language; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.87: a CSP constructed from a constraint language; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.87: 'the problem of finding all polymorphisms for a given CSP is itself a CSP, called the indicator problem'; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -157774,22 +157774,22 @@
      "scheme": "msc2020",
      "code": "08A70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.86-88: operations preserving relations, the universal-algebra tool for CSP complexity; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.86-88: operations preserving relations, the universal-algebra tool for CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.86-88: operations preserving the relations of a CSP, which 'give us a key to understanding why CSPs can sometimes be solved efficiently' (p.86); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "08A40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.86: k-ary operations on a finite domain; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.86: k-ary operations on a finite domain; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Operations and polynomials in algebraic structures, primal algebras' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.86, 95: a polymorphism is a k-ary operation on D (p.86) and Pol(Gamma) is a clone (p.95); relatedMatch is a defensible conservative call, broadMatch also defensible (the record clone-of-operations takes 08A40 as broadMatch); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.86: polymorphisms of constraint languages; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.86: polymorphisms of constraint languages; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.86: polymorphisms of a CSP: every constraint of the CSP is preserved; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -161228,15 +161228,15 @@
      "scheme": "msc2020",
      "code": "06A15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.92-93: polarities, closures and the Galois correspondence of closed sets; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.92-93: polarities, closures and the Galois correspondence of closed sets; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Galois correspondences, closure operators (in relation to ordered sets)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.92-93: polarities between subsets of A and B induced by a relation, closures, and the order-reversing correspondence 'called a Galois connection' (p.93); the class also covers closure operators, so it is broader; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "08A70",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.95: the Pol-Inv correspondence used for CSP complexity; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.95: the Pol-Inv correspondence used for CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.95: the Pol-Inv polarity ('relation x is preserved by operation y') pairs closed sets of relations with clones in the CSP theory; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -162944,15 +162944,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.80-82: a constraint language whose CSPs are solvable in linear time; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.80-82: a constraint language whose CSPs are solvable in linear time; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.80-82: CSPs of implicational constraints are solved or proved unsatisfiable in linear time (Theorem I, p.80; linear-time analysis p.82); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: a family of binary constraints for CSP solving; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: a family of binary constraints for CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.80: a family of binary constraints (complete, correspondence, two-fan; '0/1/all'); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -164444,8 +164444,8 @@
      "scheme": "msc2020",
      "code": "08A70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.104: generating Maltsev-closed relations from forkings; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.104: generating Maltsev-closed relations from forkings; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.104: if R has a Maltsev polymorphism, any subset with the same forkings is a seed of R; used for the compact Maltsev stubs of CSP solving (pp.104-105); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -164529,8 +164529,8 @@
      "scheme": "msc2020",
      "code": "08A70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-101: generating relations from small seeds under a polymorphism; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-101: generating relations from small seeds under a polymorphism; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.99-101: if R has a k-ary NU polymorphism, any subset with the same (k-1)-wise projections is a seed (p.99); basis of stubs and Algorithm N (pp.100-102); match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -164583,8 +164583,8 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a polynomial-time solvability lemma for a CSP class; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a polynomial-time solvability lemma for a CSP class; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.84: path consistent row convex binary CSPs have a global solution 'found in O(n^2) steps'; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -165555,15 +165555,15 @@
      "scheme": "msc2020",
      "code": "08B05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.103: Mal'tsev identities; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.103: Mal'tsev identities; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Equational logic, Mal'tsev conditions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.103: a ternary operation with f(x,x,y) = y = f(y,x,x) (198): the Mal'tsev identities that name this class; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "08A70",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.103-105: Maltsev polymorphisms in CSP solving; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.103-105: Maltsev polymorphisms in CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.103-105: Maltsev polymorphisms give compact stubs and Algorithm M for CSPs; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -166012,22 +166012,22 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.82-83: a tractable constraint language solved backtrack-free in polynomial time; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.82-83: a tractable constraint language solved backtrack-free in polynomial time; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.82-83: CSPs of max-closed constraints are solved backtrack-free by weak domain filtering (143), with running time 'clearly polynomial in the size of the input' (p.83); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "06A12",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Semilattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.83: the generalisation to semilattice-closed relations; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Semilattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.83: the generalisation to semilattice-closed relations; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Semilattices' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.83: the generalisation from total order to a partial order with least upper bounds, 'called a semilattice' (p.83; semilattice-closed CSPs p.84): secondary; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.82: a family of constraints for CSP solving; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.82: a family of constraints for CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.82: a family of constraints on ordered domains closed under componentwise max; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -168738,15 +168738,15 @@
      "scheme": "msc2020",
      "code": "08B05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.97-98: near-unanimity, Taylor and Maroti identities as Mal'tsev-type conditions; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.97-98: near-unanimity, Taylor and Maroti identities as Mal'tsev-type conditions; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Equational logic, Mal'tsev conditions' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.97-98: NU, WNU and lax WNU operators are defined by identities (182), (183), alongside lax Taylor terms and lax Maroti pairs (p.98): Mal'tsev-type conditions; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "08A70",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: polymorphism conditions for CSP tractability; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: polymorphism conditions for CSP tractability; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: LWNU polymorphisms are the tractability criterion of Theorem D; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -170799,15 +170799,15 @@
      "scheme": "msc2020",
      "code": "68T20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a consistency technique for pruning CSP search; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a consistency technique for pruning CSP search; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.84: a consistency condition and filtering procedure ('analogous to Algorithm D') for binary CSPs, stronger than domain consistency; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: constraint propagation; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: constraint propagation; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.84: constraint propagation on binary relations between every pair of variables; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -171995,15 +171995,15 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.90-91: NP-completeness of CSPs over relation sets with only projection polymorphisms; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.90-91: NP-completeness of CSPs over relation sets with only projection polymorphisms; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.90-91: a set of relations whose only polymorphisms are projections gives a universal gadget, so 'the family of all CSPs based on S is NP-complete' (p.90; also p.91 for the ternary shortcut); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "08A70",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.90: universal-algebraic criterion for hardness; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.90: universal-algebraic criterion for hardness; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.90: defined through polymorphisms and indicator problems: a universal-algebraic criterion for hardness; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -181302,22 +181302,22 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.96-98: P versus NP-complete dichotomy for constraint languages; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.96-98: P versus NP-complete dichotomy for constraint languages; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.96-97: CSPs over Gamma are solvable by a known polynomial-time algorithm if Gamma has an LWNU polymorphism, otherwise NP-complete (p.97), after Ladner's NP-intermediate problems and Schaefer's dichotomy (p.97); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "08A70",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: universal-algebraic characterisation of tractability; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: universal-algebraic characterisation of tractability; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: the NP-complete half 'follows from advanced theories of universal algebra'; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.97: complexity classification of constraint languages; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.97: complexity classification of constraint languages; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: a complexity classification of constraint languages; relatedMatch, since the theorem's subject is complexity rather than constraint programming as such; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -181377,15 +181377,15 @@
      "scheme": "msc2020",
      "code": "08A40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.91-92: a finite test for an operation clone to be trivial (projections only); match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.91-92: a finite test for an operation clone to be trivial (projections only); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Operations and polynomials in algebraic structures, primal algebras' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.91-92: potency (Pol(Gamma) is the clone of projections) is decided by the d-ary indicator problem alone; the proof works with essential arity of operations (p.91) and exercise 420 (p.92); match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.91: deciding NP-hardness of a constraint language; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.91: deciding NP-hardness of a constraint language; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.91: potency implies NP-completeness (p.91); the theorem gives one finite test for it; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -181472,15 +181472,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.80-82: a linear-time decision procedure for a CSP class; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.80-82: a linear-time decision procedure for a CSP class; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.80-82: 'Every CSP whose constraints all are implicational can be solved or proved unsatisfiable in linear time' (p.80), with the running-time argument on p.82; match judged agree (match strength remains a classification judgement)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003790.10003795",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: solving a class of constraint problems; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: solving a class of constraint problems; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.80-81: solving implicational CSPs by domain refinement, an implication digraph and Tarjan's strong components; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -181527,8 +181527,8 @@
      "scheme": "msc2020",
      "code": "06A15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.93: the correspondence theorem for Galois connections; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.93: the correspondence theorem for Galois connections; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Galois correspondences, closure operators (in relation to ordered sets)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.93: one-to-one inclusion-reversing correspondence between closed subsets of A and of B, 'called a Galois connection'; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -181594,8 +181594,8 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.85: tractability of CRC constraint networks; match strength is a classification judgement, no second reader yet"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.85: tractability of CRC constraint networks; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.85: after path consistency, satisfiable CRC CSPs meet Lemma R's hypotheses, so a solution follows without backtracking in polynomial time; match judged agree (match strength remains a classification judgement)"
     }
    ],
    "merged_into": "",
@@ -229561,6 +229561,32 @@
     "research/crosswalk/pf7a-facets-second-reader/tools/probe.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf7a-facets-second-reader/"
+  },
+  {
+   "path": "research/crosswalk/pf7a-tractable-csp-facets-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--pf7a-tractable-csp-facets-second-reader: log",
+   "log": "research/crosswalk/pf7a-tractable-csp-facets-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "All 40 MSC2020 and ACM CCS facets on the 21 concept records for pf7a 7.2.2.3 pp.79-106 (tractable CSP families, polymorphisms, clones, Galois connections, dichotomy theorem, NU and Maltsev operations, Algorithms N and V) verify against the pinned authority files, and all 40 match strengths agree on reading the cited pages; they are now observed.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; data/recheck-after-write.tsv; data/probe.txt",
+     "assumes": "observed facet = code checked in the authority's own file plus the placement agreed by a second reader who read the cited page; the match strength stays a classification judgement"
+    },
+    {
+     "kind": "observation",
+     "finding": "With this reading every provisional facet on a pre-fascicle-defined concept has had a second reader; the remaining ten (pf8a, pf5b, pf1a, pf1b, pf2a) carry a one-reader correction or an unresolved dispute.",
+     "evidence": "census of inventory/concepts/*.toml at this branch (standing = provisional, defined_in prefix pf*)",
+     "assumes": "second-read = a participant other than the placer recorded a reading in the facet evidence"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/pf7a-tractable-csp-facets-second-reader/tools/apply.py",
+    "research/crosswalk/pf7a-tractable-csp-facets-second-reader/tools/check.py",
+    "research/crosswalk/pf7a-tractable-csp-facets-second-reader/tools/probe.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf7a-tractable-csp-facets-second-reader/"
   },
   {
    "path": "research/crosswalk/pf8a-second-reader/",

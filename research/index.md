@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 124 investigations: their recorded findings (574), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 125 investigations: their recorded findings (576), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 124
-- **Recorded findings**: 574
-- **Tool files**: 333
+- **Investigations**: 125
+- **Recorded findings**: 576
+- **Tool files**: 336
 - **Cited by concept records**: 47
 
 ## classification-crosswalk
@@ -31,6 +31,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf5c-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf5c-facets-second-reader/) | 3 observation, 2 gap | 3 | – |
 | [LOG: pf6a MSC2020 / ACM CCS 2012 second reading](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf6a-msc-ccs-second-reading/) | 3 observation, 3 correction | 3 | – |
 | [pf7a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf7a-facets-second-reader/) | 3 observation | 3 | – |
+| [pf7a-tractable-csp-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf7a-tractable-csp-facets-second-reader/) | 2 observation | 3 | – |
 | [pf8a-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf8a-second-reader/) | 1 observation, 1 counterexample, 1 operation | 3 | – |
 | [prefascicle-corrections-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-corrections-second-reader/) | 5 observation, 1 negative | 2 | 12 |
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | 3 observation, 1 obstruction | 4 | 102 |
