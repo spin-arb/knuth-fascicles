@@ -29,6 +29,7 @@ The count of partitions of n with exactly m parts, Knuth's bracket notation intr
 | → specialises | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | (observed) | pf3b p.9: summing over m gives p(n) |
 | ← required by | [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4h/) | (observed) | pf3b p.2 |
 | ← counted by | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | (observed) | pf3b p.9 |
+| ← specialised by | [Optimally balanced partition](https://spin-arb.github.io/knuth-fascicles/concepts/optimally-balanced-partition/) | (observed) | pf3b:7.2.1.4 p.17 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): one distinguished partition into m parts |
 | ← required by | [Theorem 7.2.1.4E (Erdos-Lehner distribution of the number of parts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4e/) | (observed) | pf3b pp.9-10 |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

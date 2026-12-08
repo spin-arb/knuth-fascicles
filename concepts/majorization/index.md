@@ -95,8 +95,12 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → applied-to | [Graphical degree sequence](https://spin-arb.github.io/knuth-fascicles/concepts/graphical-degree-sequence/) | (observed) | pf0a:7 p.30, Lemma M ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 | → requires | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | (observed) | pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ... |
 | → requires | [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/) | (observed) | pf3b p.59, answer 54(b),(d): conjugation reverses the order and gives the join |
+| ← required by | [Gale-Ryser theorem](https://spin-arb.github.io/knuth-fascicles/concepts/gale-ryser-theorem/) | (observed) | pf3b:7.2.1.4 p.24 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): the condition |
 | ← required by | [Graphical degree sequence](https://spin-arb.github.io/knuth-fascicles/concepts/graphical-degree-sequence/) | (observed) | pf0a:7 p.30 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
+| ← required by | [Landau's theorem on tournament score vectors](https://spin-arb.github.io/knuth-fascicles/concepts/landau-tournament-theorem/) | (observed) | pf3b:7.2.1.4 p.23 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): stated as an interval in the majorization order |
 | ← required by | [Lemma 7M (majorized degree sequences stay graphical)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7m/) | (observed) | pf0a:7 p.30 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
+| ← required by | [Muirhead's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/muirhead-inequality/) | (observed) | pf3b:7.2.1.4 p.24 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): the condition |
+| ← required by | [Optimally balanced partition](https://spin-arb.github.io/knuth-fascicles/concepts/optimally-balanced-partition/) | (observed) | pf3b:7.2.1.4 p.23 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): it is the minimum in the dominance order |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

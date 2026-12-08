@@ -52,7 +52,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → solves | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | (observed) | pf5c:7.2.2.1 exercise 40, pp.63-64 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): counts its solutions |
 | → attributed-to | `person:i-rivin` (no concept record yet) | (observed) | pf5c:7.2.2.1 answer 40, p.128 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): printed as 'I. Rivin, R. Zabih, and J. Lamping' for the n queens case |
-| → implements | `bitwise-operations` (no concept record yet) | (observed) | pf5c:7.2.2.1 pp.63-64 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): sets as n-bit vectors, AND/OR tests |
+| → implements | [Bitwise Boolean operations on integers](https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/) | (observed) | pf5c:7.2.2.1 pp.63-64 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): sets as n-bit vectors, AND/OR tests |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

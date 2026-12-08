@@ -51,6 +51,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/)
 - [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/)
 - [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/)
+- [Doubly linked list](https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/)
 - [Focus pointers](https://spin-arb.github.io/knuth-fascicles/concepts/focus-pointers/)
 - [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/)
 - [Gray binary code](https://spin-arb.github.io/knuth-fascicles/concepts/gray-binary-code/)

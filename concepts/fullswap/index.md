@@ -23,7 +23,7 @@ Knuth's term for a fixed-point-free involution (a permutation made only of 2-cyc
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
-| → specialises | `involution` (no concept record yet) | (observed) | read on pf9b ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz), sha256 d8ebee21…) p.1: a permutation is a fullswap iff it is a derangement as well as an involution (second reading 2026-12-08, [`research/crosswalk/pf0b-pf9b-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0b-pf9b-facets-second-reader); first reading: pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings) |
+| → specialises | [Involution](https://spin-arb.github.io/knuth-fascicles/concepts/involution/) | (observed) | read on pf9b ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz), sha256 d8ebee21…) p.1: a permutation is a fullswap iff it is a derangement as well as an involution (second reading 2026-12-08, [`research/crosswalk/pf0b-pf9b-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0b-pf9b-facets-second-reader); first reading: pf9b p.1 margin index hints: fullswap; 2-cycles; derangement; involution; perfect matchings) |
 | ← required by | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/concepts/enigma-machine/) | (observed) | pf9b:7.2.2.8 p.1 ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

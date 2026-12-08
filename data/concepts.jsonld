@@ -7531,7 +7531,7 @@
      "@type": "kf:Relation",
      "kf:relation": "implements",
      "kf:target": {
-      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-operations/"
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bitwise-boolean-operations/"
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5c:7.2.2.1 pp.63-64 (sources/registry.tsv:fasc5c.ps.gz): sets as n-bit vectors, AND/OR tests"
@@ -15441,6 +15441,57 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/basic-hypergeometric-series/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "basic-hypergeometric-series",
+   "skos:prefLabel": "Basic hypergeometric series (Heine's identity)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "q-hypergeometric series",
+    "Heine's four-parameter identity"
+   ],
+   "skos:scopeNote": "Series whose term ratio is a rational function of z^k; in 7.2.1.4 Knuth meets one through Heine's four-parameter identity (1847), exercise 19, which contains the Durfee-square identity of answer 16 as the case x = y = 0. Knuth does not use the series' name; it is our classification.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "33D15",
+     "kf:label": "Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names basic hypergeometric functions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/basic-hypergeometric-series/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Exercise 19 (Heine 1847): prod_m (1 - wxz^m)(1 - wyz^m)/((1 - wz^m)(1 - wxyz^m)) = sum_k w^k (x-1)(x-z)...(x-z^(k-1)) (y-1)(y-z)...(y-z^(k-1)) z^k / ((1-z)...(1-z^k)(1-wz)...(1-wz^k)).",
+     "kf:at": "pf3b:p19",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.19"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/basic-hypergeometric-series/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Answer 19: sum a two-index series once over k with exercise 17(c) and once over l, then specialise the parameters (Crelle 34, 1847).",
+     "kf:at": "pf3b:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.54"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/basic-ram/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -17555,6 +17606,134 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "binary-partition",
+   "skos:prefLabel": "Binary partition",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "partition into powers of 2"
+   ],
+   "skos:scopeNote": "A partition of n all of whose parts are powers of 2; exercise 64 asks for a loopless Gray path through them in which each step replaces 2^k + 2^k by 2^(k+1) or back, and answer 64 gives the recursive rule of Colthurst and Kleber.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P81",
+     "kf:label": "Elementary theory of partitions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-partition/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 64: partitions of n into powers of 2.",
+     "kf:at": "pf3b:p24",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.24"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-partition/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 64: B(n) = B(n-1)^R 1, 2B(n/2) (2B the doubled parts, empty for odd n) is a Gray path from omega_(n-1) 1 to omega_n, where omega_n has q parts 2^k for n = 2^k q; B(8) runs 11111111, 2111111, ..., 44, 8.",
+     "kf:at": "pf3b:p62",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.62"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-partition/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Construction due to T. Colthurst and M. Kleber; Euler considered the number of such partitions.",
+     "kf:at": "pf3b:p63",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.63"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-tree-traversal/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "binary-tree-traversal",
+   "skos:prefLabel": "Tree traversal order (preorder of a binary tree)",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "preorder",
+    "tree traversal"
+   ],
+   "skos:scopeNote": "Visiting the nodes of a binary tree in a fixed order (preorder, inorder, postorder) as in Section 2.3.1; in 7.2.1.4 two binary trees contain all partitions, and preorder of the second gives lexicographic order.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C05",
+     "kf:label": "Trees",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: trees"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:label": "Data structures",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: tree structures"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-tree-traversal/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Exercise 10: (a) a binary tree containing every partition of every integer and (b) one containing all partitions of a given n.",
+     "kf:at": "pf3b:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binary-tree-traversal/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 10: in (b) the partitions into m parts sit on level n - m in lexicographic order, and preorder of the whole tree gives lexicographic order.",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -18517,6 +18696,65 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.6 margin index hints: Bombe; involution; Turing; Welchman"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bonferroni-inequalities/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bonferroni-inequalities",
+   "skos:prefLabel": "Bonferroni inequalities",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "bracketing property of inclusion-exclusion"
+   ],
+   "skos:scopeNote": "Partial sums of the inclusion-exclusion formula alternately overestimate and underestimate: stopping after an odd term gives at most the true count, after an even term at least it.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: probabilistic inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A20",
+     "kf:label": "Combinatorial inequalities",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bonferroni-inequalities/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 37: an object with q properties is counted sum_{j<=r} (-1)^j C(q,j) = (-1)^r C(q-1,r) times by the partial sum ending at term r, at most [q = 0] for odd r and at least for even r; the generalised principle of exercise 1.3.3-26 brackets likewise.",
+     "kf:at": "pf3b:p57",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.57"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bonferroni-inequalities/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "C. Bonferroni, Pubblicazioni del R. Istituto Superiore di Scienze Economiche e Commerciali di Firenze 8 (1936).",
+     "kf:at": "pf3b:p57",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.57"
     }
    ]
   },
@@ -19674,6 +19912,58 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/branch-and-bound/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "branch-and-bound",
+   "skos:prefLabel": "Branch and bound",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "branch-and-bound"
+   ],
+   "skos:scopeNote": "Backtrack search for a least-cost solution that discards a partial solution as soon as a lower bound on the cost of every completion reaches the current cutoff. The name is a classification: Knuth's text in 7.2.2.1 describes the cutoff and lower bounds of Algorithm C$ without using it.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C57",
+     "kf:label": "Polyhedral combinatorics, branch-and-bound, branch-and-cut",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names branch-and-bound; basis pf5c pp.53-54"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/branch-and-bound/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Algorithm C$ branches on an item as Algorithm C does, keeps a cutoff T (the K-th least cost so far), and abandons a branch when the cost so far plus a problem-specific lower bound on any completion is at least T (pp.53-54).",
+     "kf:at": "pf5c:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.54"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf5c:7.2.2.1 p.54 (sources/registry.tsv:fasc5c.ps.gz): the cutoff is applied inside a backtrack search"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -19949,6 +20239,82 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "judgement: SWAR is the byte-field case of broadword thinking (pp.19-21); second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader, p.20, p.21: kept provisional: p.21 introduces 'broadword' for n-bit computation on wide words and p.20 names SWAR; neither page states one as a generalisation of the other"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bulgarian-solitaire/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "bulgarian-solitaire",
+   "skos:prefLabel": "Bulgarian solitaire",
+   "kf:type": "puzzle",
+   "skos:scopeNote": "A process on partitions: remove one card from each pile and form a new pile from them; every start ends in a cycle, and for triangular n = 1 + ... + m it reaches the fixed staircase m(m-1)...1 in at most m(m-1) steps.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: acts on integer partitions"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:label": "Recreational mathematics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a card game"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bulgarian-solitaire/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 70: n cards in piles; each step takes one card from every pile to form a new pile, mapping partitions of n to partitions of n.",
+     "kf:at": "pf3b:p25",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.25"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bulgarian-solitaire/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 70: since the map is on a finite set the process reaches a cycle; many steps act as a cyclic shift of each northeast-southwest diagonal of the Ferrers diagram.",
+     "kf:at": "pf3b:p64",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.64"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/bulgarian-solitaire/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 71: when n = 1 + ... + m the start (m-1)(m-1)(m-2)...211 is at distance m(m-1) from the cyclic state, the maximum (Igusa 1985, Etienne 1991); Griggs and Ho conjectured a general maximum, verified for n <= 100.",
+     "kf:at": "pf3b:p65",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.65"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "exemplifies",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.25 (sources/registry.tsv:fasc3b.ps.gz): a dynamical system on partitions of n"
     }
    ]
   },
@@ -26821,6 +27187,66 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dilogarithm/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "dilogarithm",
+   "skos:prefLabel": "Dilogarithm Li2(x)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "Li2",
+    "Euler's dilogarithm"
+   ],
+   "skos:scopeNote": "Li2(x) = x/1^2 + x^2/2^2 + x^3/3^2 + ...; it appears in the asymptotics of ln P(e^-t) and in Vershik's limit shapes, with the reflection identity Li2(x) + Li2(1-x) = zeta(2) - ln x ln(1-x).",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "33B30",
+     "kf:label": "Higher logarithm functions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Higher logarithm functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: higher logarithm functions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dilogarithm/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 25 hint: Li2(x) = sum x^k/k^2 satisfies Li2(x) + Li2(1-x) = zeta(2) - (ln x) ln(1-x).",
+     "kf:at": "pf3b:p20",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.20"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dilogarithm/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 25: Euler's summation formula leaves the sum as Li2(e^-t)/t plus lower-order terms.",
+     "kf:at": "pf3b:p55",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.55"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dilogarithm/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 42: Vershik's limit-shape constant c involves sqrt(Li2(t)).",
+     "kf:at": "pf3b:p58",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.58"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/directed-graph/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -27040,6 +27466,86 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.19 margin index hints: bipartite matching"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "distinct-part-partition",
+   "skos:prefLabel": "Partition into distinct parts",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "strict partition",
+    "q(n)"
+   ],
+   "skos:scopeNote": "A partition of n whose parts are all different, a_1 > a_2 > ...; their number q(n) has generating function prod (1 + z^k), equal by Euler to the number of partitions into odd parts.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P81",
+     "kf:label": "Elementary theory of partitions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary theory of partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Exercise 21: q(n), the number of partitions of n into distinct parts, can be computed from p(0), ..., p(n).",
+     "kf:at": "pf3b:p19",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.19"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Exercise 12 (Euler 1750): partitions of n into distinct parts are equinumerous with partitions into odd parts; 5 = 4+1 = 3+2 against 5 = 3+1+1 = 1+1+1+1+1.",
+     "kf:at": "pf3b:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 40 (Cauchy): partitions into m distinct parts less than l are counted by z^(m(m+1)/2) (l choose m)_z.",
+     "kf:at": "pf3b:p57",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.57"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement: a partition with the extra condition that parts differ"
     }
    ]
   },
@@ -27421,6 +27927,95 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "doubly-linked-list",
+   "skos:prefLabel": "Doubly linked list",
+   "kf:type": "data-structure",
+   "skos:altLabel": [
+    "two-way linked list"
+   ],
+   "skos:scopeNote": "A list whose nodes each carry links to both predecessor and successor (LLINK and RLINK), so a node can be removed or reinserted in constant time given only its address; Knuth's 'old standby' from Section 2.2.5, the substrate of dancing links.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3a:7.2.1.3",
+    "pf4a:7.2.1.6",
+    "pf5c:7.2.2.1",
+    "pf7a:7.2.2.3"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:label": "Data structures",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a pointer data structure (pf5c p.1, pf7a p.58)"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Each node X has predecessor LLINK(X) and successor RLINK(X); deleting X sets RLINK(LLINK(X)) to RLINK(X) and LLINK(RLINK(X)) to LLINK(X), and the point of 7.2.2.1 is that X's own links can then restore it.",
+     "kf:at": "pf5c:p1",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.1"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Arc lists of a graph made doubly linked so that arcs can be deleted and restored; arc number v-1 is the header node of vertex v's list.",
+     "kf:at": "pf4a:p24",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc4a.ps.gz p.24"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/#construction-2",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Combinations represented indirectly in a doubly linked list with arrays l[0..n] and r[0..n] to speed up a generation step.",
+     "kf:at": "pf3a:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3a.ps.gz p.27"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/#construction-3",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "For CSP domains it is one of three natural representations, with bit vectors and sparse sets; Knuth calls it 'our old standby from Section 2.2.5'.",
+     "kf:at": "pf7a:p58",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc7a.ps.gz p.58"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "A sequentially accessed DOM array is more cache-friendly than a doubly linked list.",
+     "kf:at": "pf7a:p60",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc7a.ps.gz p.60"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/#limitation-2",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Sparse-set arrays can do many of the jobs of doubly linked lists without more space, which motivates dancing cells.",
+     "kf:at": "pf7a:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc7a.ps.gz p.61"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dpll-procedure/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -27570,6 +28165,136 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf6a p.32 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-rectangle/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "durfee-rectangle",
+   "skos:prefLabel": "Durfee rectangle",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "A rectangular analogue of the Durfee square that appears in the analysis of Sylvester's correspondence; its size t enters the formula pairing distinct-parts partitions with gaps against odd-parts partitions.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-rectangle/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 14: in Sylvester's correspondence the parameter t is essentially the size of a 'Durfee rectangle'.",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-square/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.52 (sources/registry.tsv:fasc3b.ps.gz): named by analogy with the Durfee square"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-square/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "durfee-square",
+   "skos:prefLabel": "Durfee square",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "trace of a partition (its side)"
+   ],
+   "skos:scopeNote": "The largest square of dots contained in a Ferrers diagram, named after W. P. Durfee (1882); its side k, the largest index with a_k >= k, is the partition's trace. Cutting it out leaves two partitions with parts at most k.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-square/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "The largest square subarray of the Ferrers diagram; 8887211 has a 4 x 4 Durfee square (Fig. 28(a)).",
+     "kf:at": "pf3b:p3",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.3"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-square/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "It has k^2 dots, where k is the largest subscript with a_k >= k; Knuth calls k the trace.",
+     "kf:at": "pf3b:p4",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.4"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-square/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 16: removing the square leaves two independent partitions with largest part at most k, giving prod 1/(1 - w z^m) = sum_k w^k z^(k^2) / ((1-z)...(1-z^k)(1-wz)...(1-wz^k)).",
+     "kf:at": "pf3b:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.53"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/durfee-square/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Named after W. P. Durfee, Johns Hopkins University Circular 2 (December 1882).",
+     "kf:at": "pf3b:p3",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.3"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.3 (sources/registry.tsv:fasc3b.ps.gz): a square inside the diagram"
     }
    ]
   },
@@ -27770,6 +28495,67 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5b:7.2.2 pp.10-11 (sources/registry.tsv:fasc5b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dyson-rank/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "dyson-rank",
+   "skos:prefLabel": "Dyson's rank of a partition",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "rank of a partition"
+   ],
+   "skos:scopeNote": "The largest part minus the number of parts; Dyson conjectured that it splits the partitions of 5n+4 (and 7n+5) into five (seven) equal classes, explaining Ramanujan's congruences combinatorially, as Atkin and Swinnerton-Dyer proved.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P83",
+     "kf:label": "Partitions; congruences and congruential restrictions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statistic on partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dyson-rank/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 24: Atkin and Swinnerton-Dyer (1953) showed that the partitions of 5n+4 (7n+5) fall into equal classes by (largest part - number of parts) mod 5 (mod 7), as conjectured by F. Dyson; a slightly more complicated statistic gives p(n) mod 11 = 0 when n mod 11 = 6 (Garvan 1988).",
+     "kf:at": "pf3b:p55",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.55"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-congruences/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.55 (sources/registry.tsv:fasc3b.ps.gz): it explains them"
     }
    ]
   },
@@ -28056,6 +28842,144 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf9b p.7 margin index hints: equivalence algorithm; union-find algorithm"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/euler-distinct-odd-partition-theorem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "euler-distinct-odd-partition-theorem",
+   "skos:prefLabel": "Euler's theorem on distinct and odd parts",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "distinct parts equals odd parts"
+   ],
+   "skos:scopeNote": "The number of partitions of n into distinct parts equals the number into odd parts (Euler 1750); Franklin's and Sylvester's refinements, exercises 13-14, give bijections that refine it.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P84",
+     "kf:label": "Partition identities; identities of Rogers-Ramanujan type",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A19",
+     "kf:label": "Combinatorial identities, bijective combinatorics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: it has bijective proofs (exercises 13-14)"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/euler-distinct-odd-partition-theorem/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Exercise 12: the counts agree for every n; for n = 5 both are 3.",
+     "kf:at": "pf3b:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/euler-distinct-odd-partition-theorem/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Answer 12: write (1+z^k) = (1-z^2k)/(1-z^k) and cancel, or multiply instances of (1+z)(1+z^2)(1+z^4)... = 1/(1-z) with z replaced by odd powers.",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/euler-distinct-odd-partition-theorem/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Novi Commentarii Academiae Scientiarum Petropolitanae 3 (1750).",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.18 (sources/registry.tsv:fasc3b.ps.gz): one side of the identity"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/euler-summation-formula/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "euler-summation-formula",
+   "skos:prefLabel": "Euler's summation formula",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Euler-Maclaurin summation formula"
+   ],
+   "skos:scopeNote": "Approximates sum f(k) by the integral of f plus correction terms involving Bernoulli numbers and derivatives of f (Section 1.2.11.2); Knuth uses it, or Mellin transforms, to sharpen the estimate of ln P(e^-t).",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65B15",
+     "kf:label": "Euler-Maclaurin formula in numerical analysis",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Euler-Maclaurin formula in numerical analysis' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names it"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "41A60",
+     "kf:label": "Asymptotic approximations, asymptotic expansions (steepest descent, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotics"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/euler-summation-formula/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Better estimates of ln P(e^-t) follow from Euler's summation formula (Section 1.2.11.2) or Mellin transforms (Section 5.2.2), exercise 25.",
+     "kf:at": "pf3b:p6",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.6"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/euler-summation-formula/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 25(a): it gives Li2(e^-t)/t + (1/2) ln(1/(1 - e^-t)) + O(1) for the relevant sum.",
+     "kf:at": "pf3b:p55",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.55"
     }
    ]
   },
@@ -28683,9 +29607,6 @@
    "skos:notation": "ferrers-diagram",
    "skos:prefLabel": "Ferrers diagram",
    "kf:type": "notation",
-   "skos:altLabel": [
-    "Durfee square (largest square subarray)"
-   ],
    "skos:scopeNote": "The array of n dots with a_j dots in row j that pictures a partition, named after N. M. Ferrers (1853); its largest square subarray is the Durfee square, after W. P. Durfee (1882) (pf3b p.3, Fig. 28). Replacing dots by boxes gives the tableau shape behind the rim representation (p.4).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
@@ -28752,6 +29673,67 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf3b p.3"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/finite-abelian-group/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "finite-abelian-group",
+   "skos:prefLabel": "Finite abelian group",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "commutative group"
+   ],
+   "skos:scopeNote": "Every commutative group of order m is a discrete torus T(m1,...,mn) with m = m1...mn and each m_j a multiple of m_(j+1); the groups of order m are therefore counted by p(e1)...p(er) for m = p1^e1...pr^er, and exercise 65 generates them with Gray codes for partitions.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "20K01",
+     "kf:label": "Finite abelian groups",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Finite abelian groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: finite abelian groups"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/finite-abelian-group/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Exercise 65: representation as a discrete torus with the addition of 7.2.1.3-(66); for m = 360 there are six such groups.",
+     "kf:at": "pf3b:p24",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.24"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/finite-abelian-group/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 65: with m = p1^e1...pr^er the number of factorizations is p(e1)...p(er), and a reflected Gray code for r-tuples combined with partition Gray codes visits them.",
+     "kf:at": "pf3b:p63",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.63"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.63 (sources/registry.tsv:fasc3b.ps.gz): classified by partitions of the exponents"
     }
    ]
   },
@@ -28866,6 +29848,66 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): the integer-valued case of the general tail bound"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fisher-tippett-distribution/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "fisher-tippett-distribution",
+   "skos:prefLabel": "Fisher-Tippett (Gumbel) distribution",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "Gumbel distribution",
+    "double exponential distribution"
+   ],
+   "skos:scopeNote": "The extreme-value distribution F(x) = e^(-e^((a-x)/b)); the Erdos-Lehner limit law (43) for the number of parts of a random partition of n (Theorem 7.2.1.4E) has this form, with variance exactly 1 in Knuth's normalisation.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G70",
+     "kf:label": "Extreme value theory; extremal stochastic processes",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Extreme value theory; extremal stochastic processes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: extreme value theory"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60C05",
+     "kf:label": "Combinatorial probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a limit law for random partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fisher-tippett-distribution/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 35: the Erdos-Lehner distribution (43) of Theorem E is of this type; with C = pi/sqrt(6) its mode is (1/C) ln(1/C), about -0.194, its median about 0.092, its mean (gamma - ln C)/C, about 0.256, and its variance zeta(2)/C^2 = 1 exactly; the distribution e^(-e^((a-x)/b)) is commonly called Fisher-Tippett.",
+     "kf:at": "pf3b:p57",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.57"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fisher-tippett-distribution/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "R. A. Fisher and L. H. C. Tippett, Proc. Cambridge Phil. Soc. 24 (1928); Knuth's index lists Gumbel under 'see Fisher'.",
+     "kf:at": "pf3b:p57",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.57"
     }
    ]
   },
@@ -30125,6 +31167,91 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gale-ryser-theorem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "gale-ryser-theorem",
+   "skos:prefLabel": "Gale-Ryser theorem",
+   "kf:type": "theorem",
+   "skos:scopeNote": "A 0-1 matrix with row sums r = r1 r2 ... and column sums c = c1 c2 ... exists if and only if r is majorized by the conjugate of c; exercise 57.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B20",
+     "kf:label": "Combinatorial aspects of matrices (incidence, Hadamard, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of matrices (incidence, Hadamard, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial aspects of matrices"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gale-ryser-theorem/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Exercise 57: row-sum partition rho and column-sum partition kappa of n are realisable by a 0-1 matrix iff rho is majorized by kappa^T.",
+     "kf:at": "pf3b:p24",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.24"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gale-ryser-theorem/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Answer 57: necessity by counting 1s in the first k rows; sufficiency by moving a 1 from a row to one with fewer 1s along covering steps.",
+     "kf:at": "pf3b:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.61"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gale-ryser-theorem/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "D. Gale, Pacific J. Math. 7 (1957); H. J. Ryser, Canadian J. Math. 9 (1957).",
+     "kf:at": "pf3b:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.61"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/majorization/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.24 (sources/registry.tsv:fasc3b.ps.gz): the condition"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.24 (sources/registry.tsv:fasc3b.ps.gz): kappa^T"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/galois-connection/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -30240,6 +31367,68 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf7a p.93: the name 'Galois connection', Trans. Amer. Math. Soc. 55 (1944) (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gaussian-binomial-coefficient/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "gaussian-binomial-coefficient",
+   "skos:prefLabel": "z-nomial (Gaussian binomial) coefficient",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "q-nomial coefficient",
+    "Gaussian polynomial",
+    "q-binomial coefficient"
+   ],
+   "skos:scopeNote": "The polynomial (n choose k)_z = (1-z^n)...(1-z^(n-k+1)) / ((1-z)...(1-z^k)), the generating function of partitions fitting in a k x (n-k) box; it reduces to the binomial coefficient at z = 1.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4",
+    "pf3b:7.2.1.5"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A30",
+     "kf:label": "\\(q\\)-calculus and related topics",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11B65",
+     "kf:label": "Binomial coefficients; factorials; \\(q\\)-identities",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: binomial coefficients and q-identities"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gaussian-binomial-coefficient/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 38: partitions with exactly m parts and largest part l have generating function z^(l+m-1) times the z-nomial coefficient (l+m-2 choose m-1)_z.",
+     "kf:at": "pf3b:p57",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.57"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/gaussian-binomial-coefficient/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "In 7.2.1.5 (answer on rook placements) q-nomial coefficients in y count free cells, giving y^((m-r)(n-r)) m!_y n!_y / ((m-r)!_y (n-r)!_y r!_y).",
+     "kf:at": "pf3b:p73",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.73"
     }
    ]
   },
@@ -30411,6 +31600,66 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf7a p.51 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/generating-function/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "generating-function",
+   "skos:prefLabel": "Generating function",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "ordinary generating function",
+    "power series generating function"
+   ],
+   "skos:scopeNote": "Encode a sequence a_0, a_1, ... as the power series sum a_n z^n and count by manipulating series; the chief tool of 7.2.1.4, from Euler's P(z) = prod 1/(1 - z^k) to the multivariate series of the exercises. Knuth treats the technique itself in Section 1.2.9.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:label": "Exact enumeration problems, generating functions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names generating functions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/generating-function/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Euler counted partitions of various kinds through their generating functions in papers of 1741 and later.",
+     "kf:at": "pf3b:p5",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.5"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/generating-function/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Partitions of n: sum p(n) z^n = 1/((1-z)(1-z^2)(1-z^3)...) = P(z), equation (17).",
+     "kf:at": "pf3b:p5",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.5"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/generating-function/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Answer 12 proves Euler's distinct-parts/odd-parts theorem by cancelling factors in (1+z)(1+z^2)(1+z^3)... = 1/((1-z)(1-z^3)(1-z^5)...).",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
     }
    ]
   },
@@ -31929,6 +33178,137 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hardy-ramanujan-rademacher-formula/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "hardy-ramanujan-rademacher-formula",
+   "skos:prefLabel": "Hardy-Ramanujan-Rademacher formula",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Rademacher's series for p(n)"
+   ],
+   "skos:scopeNote": "A convergent series for p(n) whose k-th term involves a modified Bessel function I_{3/2} and coefficients A_k(n); Hardy and Ramanujan found its asymptotic form (1918) and Rademacher made it convergent (1937). Equation (32) of 7.2.1.4.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P82",
+     "kf:label": "Analytic theory of partitions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analytic theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: analytic theory of partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hardy-ramanujan-rademacher-formula/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "p(n) = (2 pi / (24n - 1)^(3/4)) sum_{k>=1} (A_k(n)/k) I_{3/2}((pi/k) sqrt((2/3)(n - 1/24))), equation (32), with A_k(n) given by (34).",
+     "kf:at": "pf3b:p8",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.8"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hardy-ramanujan-rademacher-formula/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Odlyzko observed that for large n it is a near-optimal way to compute p(n) exactly.",
+     "kf:at": "pf3b:p9",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.9"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hardy-ramanujan-rademacher-formula/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "G. H. Hardy and S. Ramanujan, Proc. London Math. Soc. (2) 17 (1918); H. Rademacher, 43 (1937).",
+     "kf:at": "pf3b:p8",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.8"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.8 (sources/registry.tsv:fasc3b.ps.gz): the asymptotics rest on the behaviour of P(z) near z = 1"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/heap/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "heap",
+   "skos:prefLabel": "Heap (heap-ordered array)",
+   "kf:type": "data-structure",
+   "skos:altLabel": [
+    "heap ordered array",
+    "binary heap"
+   ],
+   "skos:scopeNote": "An array a[1..n] kept so that each entry is at least as large as its two children, a[floor(j/2)] >= a[j], giving an implicit binary tree with the maximum at the root; Knuth refers to Section 5.2.3 and Algorithm 5.2.3H for it and reuses it as a cost cutoff in Algorithm 7.2.2.1C$.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf1a:7.1.3",
+    "pf5c:7.2.2.1"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P05",
+     "kf:label": "Data structures",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an implicit tree data structure (pf1a p.32)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P10",
+     "kf:label": "Searching and sorting",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the structure of heapsort and of priority selection (pf5c p.53 cites Algorithm 5.2.3H)"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/heap/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Heap order: BEST[floor(j/2)] >= BEST[j] for 1 <= floor(j/2) < j <= K (citing Eq. 5.2.3); BEST[1] is then the largest of the K least costs, and a new smaller cost is sifted in as in Algorithm 5.2.3H.",
+     "kf:at": "pf5c:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.53"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/heap/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "An example of an implicit data structure: node j's parent is node floor(j/2), so no pointers are stored; the heap with n = 1 is rooted at node 1, in contrast with the sideways heap whose leaves are the odd numbers.",
+     "kf:at": "pf1a:p32",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc1a.ps.gz p.32"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -32319,6 +33699,67 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Azuma 1967"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hook/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "hook",
+   "skos:prefLabel": "Hook (of a Ferrers diagram)",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "hooks"
+   ],
+   "skos:scopeNote": "An L-shaped set of cells consisting of a diagonal cell with the cells to its right and below it; a self-conjugate diagram splits into disjoint hooks of distinct odd sizes, and Sylvester's correspondence centres the dots of odd parts into hooks.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a part of a partition's diagram"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hook/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 15: a self-conjugate partition of trace k splits into k hooks, giving a partition of n into k distinct odd parts.",
+     "kf:at": "pf3b:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.53"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hook/#construction-2",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 14: Sylvester's correspondence centres the dots of a partition into odd parts and divides them into disjoint hooks to read off a partition into distinct parts.",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.53 (sources/registry.tsv:fasc3b.ps.gz): hooks are taken in the diagram"
     }
    ]
   },
@@ -33412,6 +34853,81 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-composition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "integer-composition",
+   "skos:prefLabel": "Composition of an integer",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "composition",
+    "ordered partition of n"
+   ],
+   "skos:scopeNote": "An ordered sum n = p_1 + ... + p_m of positive integers; there are C(n-1, m-1) compositions into m parts, each a reordering of a partition, and an (s,t)-combination is equivalent to a composition of n+1 into t+1 parts.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+   ],
+   "kf:definedInRecord": [
+    "pf3a:7.2.1.3"
+   ],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: compositions are classified with partitions of integers"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-composition/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Equation (9): an (s,t)-combination is equivalent to a composition n+1 = p_t + ... + p_1 + p_0 with all p_j >= 1.",
+     "kf:at": "pf3a:p2",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3a.ps.gz p.2"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-composition/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Exercise 33: there are exactly C(n-1, m-1) compositions of n into m parts (citing Eq. 7.2.1.3-(9)).",
+     "kf:at": "pf3b:p20",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.20"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-composition/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 33: a partition into m parts corresponds to at most m! compositions, giving C(n-1,m-1) <= m! times the number of partitions into m parts, and ln p(n) >= 2 sqrt(n) - ln n - 1/2 ln 2 roughly via Stirling.",
+     "kf:at": "pf3b:p56",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.56"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/combination/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3a:7.2.1.3 p.2 (sources/registry.tsv:fasc3a.ps.gz): equivalent to an (s,t)-combination"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -33620,6 +35136,256 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/involution/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "involution",
+   "skos:prefLabel": "Involution",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "permutation of order 2 (or the identity)",
+    "self-inverse permutation"
+   ],
+   "skos:scopeNote": "A permutation equal to its own inverse, so it consists of fixed points and 2-cycles; a fixed-point-free one is Knuth's fullswap. Knuth refers to Sections 1.3.3 and 5.1.4 for it; in 7.2.2.8 Enigma's plugboard is one.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:label": "Permutations, words, matrices",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a class of permutations (pf9b p.1)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "20B30",
+     "kf:label": "Symmetric groups",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Symmetric groups' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elements of order at most 2 in the symmetric group"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/involution/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "A permutation of order 2; with no fixed points as well (a derangement) it is a fullswap, and fullswaps correspond to perfect matchings.",
+     "kf:at": "pf9b:p1",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc9b.ps.gz p.1"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/involution/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Enigma's plugboard permutation interchanged up to 13 pairs of letters and fixed the rest, so x maps to y exactly when y maps to x and one variable can stand for both in the satisfiability encoding.",
+     "kf:at": "pf9b:p6",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc9b.ps.gz p.6"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-cube-identity/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "jacobi-cube-identity",
+   "skos:prefLabel": "Jacobi's identity for prod (1 - z^k)^3",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Jacobi's cube identity"
+   ],
+   "skos:scopeNote": "prod_{k>=1} (1 - z^k)^3 = 1 - 3z + 5z^3 - 7z^6 + 9z^10 - ... = sum_n (-1)^n (2n+1) z^(n(n+1)/2), another formula of Jacobi's, derived from the triple product identity.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P84",
+     "kf:label": "Partition identities; identities of Rogers-Ramanujan type",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11F20",
+     "kf:label": "Dedekind eta function, Dedekind sums",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Dedekind eta function, Dedekind sums' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the product is the cube of the Dedekind eta function up to a power of z"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-cube-identity/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Exercise 23: prod (1 - z^k)^3 = sum_{n>=0} (-1)^n (2n+1) z^(n(n+1)/2).",
+     "kf:at": "pf3b:p20",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.20"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-cube-identity/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Answer 23: set u = w, v = z/w in (19), divide by 1 - w, and let w tend to 1 (legitimate for |z| < 1 and w near 1).",
+     "kf:at": "pf3b:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.54"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-triple-product/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.20 (sources/registry.tsv:fasc3b.ps.gz): derived from (19)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-symbol/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "jacobi-symbol",
+   "skos:prefLabel": "Jacobi symbol",
+   "kf:type": "notation",
+   "skos:altLabel": [
+    "(a/m)"
+   ],
+   "skos:scopeNote": "The generalisation (a/m) of the Legendre symbol to odd m, multiplicative in m (exercise 4.5.4-23); Lehmer used it to give explicit formulas for the Hardy-Ramanujan-Rademacher coefficients A_k(n) at prime powers k.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A15",
+     "kf:label": "Power residues, reciprocity",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Power residues, reciprocity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: power residues and reciprocity"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-symbol/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 28: Lehmer's explicit formulas for A_{p^e}(n) (p = 2, 3 and p >= 5) are written with the Jacobi symbol of exercise 4.5.4-23 and a sine or cosine of 4 pi m / p^e.",
+     "kf:at": "pf3b:p56",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.56"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-triple-product/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "jacobi-triple-product",
+   "skos:prefLabel": "Jacobi's triple product identity",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "triple product identity"
+   ],
+   "skos:scopeNote": "prod_k (1 - u^k v^(k-1))(1 - u^(k-1) v^k)(1 - u^k v^k) = sum_n (-1)^n u^C(n,2) v^C(n+1,2) (equation (19)); setting u = z, v = z^2 gives Euler's pentagonal number theorem.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P84",
+     "kf:label": "Partition identities; identities of Rogers-Ramanujan type",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a partition identity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11F27",
+     "kf:label": "Theta series; Weil representation; theta correspondences",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Theta series; Weil representation; theta correspondences' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: theta series"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A30",
+     "kf:label": "\\(q\\)-calculus and related topics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-triple-product/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Equation (19), summed over all integers n; with u = z and v = z^2 the left side becomes prod (1 - z^(3k-2))(1 - z^(3k-1))(1 - z^(3k)), see exercise 5.1.1-20.",
+     "kf:at": "pf3b:p6",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.6"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-triple-product/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Jacobi's proof is in section 66 of Fundamenta Nova Theoriae Functionum Ellipticarum (1829).",
+     "kf:at": "pf3b:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.54"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.6 (sources/registry.tsv:fasc3b.ps.gz): Euler's identity is the case u = z, v = z^2"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -33733,6 +35499,73 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Acta Mathematica 30 (1906)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/joint-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "joint-partition",
+   "skos:prefLabel": "Joint partition",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "A pair (a_1 >= ... >= a_r; b_1 > ... > b_s) of an ordinary and a distinct-parts partition whose parts sum to n together; drawn as a merged Ferrers diagram with marked corners, conjugation maps joint partitions to joint partitions and yields the z-nomial theorem.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/joint-partition/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 17: sequences a_1 >= ... >= a_r and b_1 > ... > b_s of positive integers with total n; s = 0 gives an ordinary partition and r = 0 a partition into distinct parts.",
+     "kf:at": "pf3b:p19",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.19"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/joint-partition/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 17(a): sum over joint partitions of u^(r+s) v^s z^n is prod (1 + uvz^k) / prod (1 - uz^k).",
+     "kf:at": "pf3b:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.53"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/joint-partition/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 17(b): merge the parts in one diagram (a_i above b_j when a_i >= b_j) and mark the last dot of each b_j; marks fall only in corners, so the transpose is again a joint partition; (8,8,5; 9,7,5,2) transposes to (7,6,6,4,3; 7,6,4,1).",
+     "kf:at": "pf3b:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.53"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.19 (sources/registry.tsv:fasc3b.ps.gz): the b's form one"
     }
    ]
   },
@@ -34637,6 +36470,67 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "sources/registry.tsv:testu01-uknuth.c lines 464-493,657-681; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: ran_start and ranf_start call the array routines for warm-up (uknuth.c 491-493, 678-680 read)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/landau-tournament-theorem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "landau-tournament-theorem",
+   "skos:prefLabel": "Landau's theorem on tournament score vectors",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "score sequences of tournaments"
+   ],
+   "skos:scopeNote": "A partition of C(m,2) is the score vector of a round-robin tournament among m players exactly when it lies, in majorization, between the most balanced scores and (m-1)(m-2)...1 0; so all score vectors can be generated by exercise 56's interval algorithm.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C20",
+     "kf:label": "Directed graphs (digraphs), tournaments",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names tournaments"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a condition on partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/landau-tournament-theorem/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Exercise 56 note: by H. G. Landau (Bull. Math. Biophysics 15, 1953) the possible score vectors of a round-robin tournament are the partitions of C(m,2) lying in a majorization interval whose top is (m-1)(m-2)...21.",
+     "kf:at": "pf3b:p23",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.23"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/majorization/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.23 (sources/registry.tsv:fasc3b.ps.gz): stated as an interval in the majorization order"
     }
    ]
   },
@@ -36244,6 +38138,88 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/limit-shape/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "limit-shape",
+   "skos:prefLabel": "Limit shape of a random partition",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Temperley's curve",
+    "limiting shape"
+   ],
+   "skos:scopeNote": "Scaled by sqrt(n), the Ferrers diagram of a uniformly random partition of n concentrates near the curve e^(-Cx) + e^(-Cy) = 1, C = pi/sqrt(6) (Temperley's curve, (49)); other constraints give other shapes, such as (50) for m parts and Vershik's for doubly bounded partitions.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60C05",
+     "kf:label": "Combinatorial probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial probability"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/limit-shape/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Superimposing all partitions of n as boxes, the occupied cells approach a limiting curve; most parts of a large random partition satisfy e^(-Ck/sqrt n) + e^(-C a_k/sqrt n) = 1 approximately, equation (49) (Fig. 30), with a rigorous treatment by later authors.",
+     "kf:at": "pf3b:p12",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.12"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/limit-shape/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "For partitions with a fixed number m of parts the limiting shape is different, (50) (Fig. 31).",
+     "kf:at": "pf3b:p12",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.12"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/limit-shape/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 42: Vershik's formula for at most theta sqrt(n) parts each at most phi sqrt(n), with a constant c fixed by area n; c = 0 gives a straight line.",
+     "kf:at": "pf3b:p58",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.58"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.12 (sources/registry.tsv:fasc3b.ps.gz): a shape of diagrams"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/literal-block-distance/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -37107,6 +39083,48 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1a p.12 eq. (65) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/major-index/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "major-index",
+   "skos:prefLabel": "Index (major index) of a permutation",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "major index",
+    "ind"
+   ],
+   "skos:scopeNote": "The sum of the positions j at which a permutation has a descent x_j > x_(j+1); Knuth calls it the index (Section 5.1.1). It is the exponent in the generating function of P-partitions.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:label": "Permutations, words, matrices",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a permutation statistic"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/major-index/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Answer 66: t is the index of x1...xm (Section 5.1.1), the sum of the positions of its descents; for 314592687, t = 1 + 5 + 8 = 14.",
+     "kf:at": "pf3b:p63",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.63"
     }
    ]
   },
@@ -39001,6 +41019,62 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mellin-transform/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mellin-transform",
+   "skos:prefLabel": "Mellin transform",
+   "kf:type": "technique",
+   "skos:scopeNote": "The integral transform f*(s) = integral_0^infinity f(t) t^(s-1) dt, which turns harmonic sums into products and, by residues, gives asymptotic expansions (Section 5.2.2); Knuth applies it to ln P(e^-t).",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "44A15",
+     "kf:label": "Special integral transforms (Legendre, Hilbert, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Special integral transforms (Legendre, Hilbert, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: special integral transforms"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "41A60",
+     "kf:label": "Asymptotic approximations, asymptotic expansions (steepest descent, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: used for asymptotic expansions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mellin-transform/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Exercise 25(b): estimate ln P(e^-t) by Mellin transforms, with the dilogarithm as hint.",
+     "kf:at": "pf3b:p20",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.20"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mellin-transform/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Named with Euler's summation formula as the route to sharper estimates (Section 5.2.2).",
+     "kf:at": "pf3b:p6",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.6"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/memo-cache/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -39878,6 +41952,47 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf2a p.18 = v4f2 p.18 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-number-system/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mixed-radix-number-system",
+   "skos:prefLabel": "Mixed-radix notation",
+   "kf:type": "notation",
+   "skos:altLabel": [
+    "mixed radix number system"
+   ],
+   "skos:scopeNote": "Writing a number with digits a_j in positions of radices m_j, worth a_1 m_2 m_3 ... + ...; the digits range over 0 <= a_j < m_j and every number below the product has one representation. It underlies perfect partitions and mixed-radix generation.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A63",
+     "kf:label": "Radix representation; digital problems",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Radix representation; digital problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: radix representation"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-number-system/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 67: the perfect partition built from n+1 = q1...qr corresponds 'in an obvious way' to mixed-radix notation with radices q1, ..., qr.",
+     "kf:at": "pf3b:p64",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.64"
     }
    ]
   },
@@ -41584,6 +43699,85 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/muirhead-inequality/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "muirhead-inequality",
+   "skos:prefLabel": "Muirhead's inequality",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "symmetrical means inequality"
+   ],
+   "skos:scopeNote": "For partitions alpha and beta of n with m parts, the symmetric mean of x^alpha is at least that of x^beta for all nonnegative x exactly when alpha majorizes beta; Muirhead's 1903 paper is the earliest known appearance of majorization.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "26D15",
+     "kf:label": "Inequalities for sums, series and integrals",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities for sums, series and integrals' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: inequalities for sums"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A20",
+     "kf:label": "Combinatorial inequalities",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial inequalities"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/muirhead-inequality/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Exercise 58 (symmetrical means): (1/m!) sum over permutations of x_p1^a1...x_pm^am >= the same with b's, for all x >= 0, iff alpha majorizes beta.",
+     "kf:at": "pf3b:p24",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.24"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/muirhead-inequality/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Answer 58: necessity by setting x_1 = ... = x_k = x, the rest 1, and letting x grow; sufficiency by checking one covering step, where the difference is a nonnegative sum.",
+     "kf:at": "pf3b:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.61"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/muirhead-inequality/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "R. F. Muirhead, Proc. Edinburgh Math. Soc. 21 (1903); an equivalent definition by M. O. Lorenz (1905).",
+     "kf:at": "pf3b:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.61"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/majorization/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.24 (sources/registry.tsv:fasc3b.ps.gz): the condition"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multilinear-representation/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -42114,6 +44308,71 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf3b p.38: the other extreme case"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiset-permutation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "multiset-permutation",
+   "skos:prefLabel": "Permutation of a multiset",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "multiset permutation",
+    "permutations of {n1*x1,...,nt*xt}"
+   ],
+   "skos:scopeNote": "An arrangement in a row of all the elements of a multiset, equal elements being indistinguishable; Algorithm 7.2.1.2L visits them in lexicographic order. (s,t)-combinations as bit strings and partitions of n via the rim are both permutations of a two-letter multiset.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf2b:7.2.1.2"
+   ],
+   "kf:occursInRecord": [
+    "pf3a:7.2.1.3",
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:label": "Permutations, words, matrices",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: permutations and words (pf2b p.1)"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiset-permutation/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Algorithm L takes a1 <= ... <= an and visits all permutations of the multiset {a1,...,an} in lexicographic order; for {1,2,2,3} there are 12 of them, beginning 1223, 1232, 1322.",
+     "kf:at": "pf2b:p1",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc2b.ps.gz p.1"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiset-permutation/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "(s,t)-combinations in bit-string form are exactly the permutations of the multiset {s*0, t*1}, so Algorithm L generates them.",
+     "kf:at": "pf3a:p4",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3a.ps.gz p.4"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/multiset-permutation/#construction-2",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Partitions of n correspond one-to-one to the permutations of {n*0, n*1} with exactly n inversions (the rim's bit string).",
+     "kf:at": "pf3b:p5",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.5"
     }
    ]
   },
@@ -43969,6 +46228,87 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimally-balanced-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "optimally-balanced-partition",
+   "skos:prefLabel": "Optimally balanced partition",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "balanced partition"
+   ],
+   "skos:scopeNote": "The partition of n into m parts whose parts differ by at most 1, namely ceil(n/m) ... floor(n/m); it is unique, the smallest partition into m parts in the majorization order, and maximises the product of the parts.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimally-balanced-partition/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 3: a_1 + ... + a_m is optimally balanced if |a_i - a_j| <= 1 for all i, j; there is exactly one such partition for each n and m.",
+     "kf:at": "pf3b:p17",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.17"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimally-balanced-partition/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 68: the largest product of m parts summing to n is attained only by the optimally balanced partition.",
+     "kf:at": "pf3b:p64",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.64"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimally-balanced-partition/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Exercise 56 uses ceil(n/m)...floor(n/m) as the bottom of a majorization interval.",
+     "kf:at": "pf3b:p23",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.23"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.17 (sources/registry.tsv:fasc3b.ps.gz): one distinguished partition into m parts"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/majorization/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.23 (sources/registry.tsv:fasc3b.ps.gz): it is the minimum in the dominance order"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -44892,6 +47232,85 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/p-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "p-partition",
+   "skos:prefLabel": "P-partition",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "partition satisfying a partial order"
+   ],
+   "skos:scopeNote": "A nonnegative composition a_1...a_m of n satisfying inequalities a_j >= a_k prescribed by a partial order P (MacMahon's 'up-down' example); by stable sorting each falls under exactly one topological permutation, so their generating function is sum z^(index of the permutation) / ((1-z)...(1-z^m)).",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06A07",
+     "kf:label": "Combinatorics of partially ordered sets",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorics of partially ordered sets"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/p-partition/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 66: compositions of n obeying a given partial order; MacMahon split the solutions of an up-down system into five nonoverlapping types.",
+     "kf:at": "pf3b:p24",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.24"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/p-partition/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 66: stably sorting a solution gives a unique topological permutation (an output of Algorithm 7.2.1.2V); strict inequalities fall at its descents, and the generating function is sum over those permutations of z^(index) / ((1-z)(1-z^2)...(1-z^m)).",
+     "kf:at": "pf3b:p63",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.63"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2v/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.63 (sources/registry.tsv:fasc3b.ps.gz): enumerates the topological permutations"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/major-index/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.63 (sources/registry.tsv:fasc3b.ps.gz): the exponent"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -45258,6 +47677,86 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf0c p.17 (sources/registry.tsv:fasc0c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/partition-bijection/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "partition-bijection",
+   "skos:prefLabel": "Bijective proof of a partition identity",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "partition bijection",
+    "combinatorial proof of a partition identity"
+   ],
+   "skos:scopeNote": "Prove that two classes of partitions are equinumerous by an explicit one-to-one correspondence, usually drawn on Ferrers diagrams; exercises 13-18 give Franklin's, Sylvester's and Zeilberger's, and Knuth points to Pak's survey.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A19",
+     "kf:label": "Combinatorial identities, bijective combinatorics",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: bijective combinatorics"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/partition-bijection/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Exercise 13 (Franklin 1882): partitions with exactly k parts repeated more than once correspond to partitions with exactly k even parts; k = 0 is Euler's theorem.",
+     "kf:at": "pf3b:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/partition-bijection/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 13 maps c_1*1 + c_2*2 + ... using the binary digits of the multiplicities.",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/partition-bijection/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Igor Pak, 'Partition bijections, a survey' (cited as to appear in The Ramanujan Journal).",
+     "kf:at": "pf3b:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.53"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement: bijections between partition classes"
     }
    ]
   },
@@ -46174,6 +48673,134 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-matching-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "perfect-matching-problem",
+   "skos:prefLabel": "Perfect matching problem",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "perfect matching",
+    "X2C problem"
+   ],
+   "skos:scopeNote": "Find a set of edges of a graph that contains every vertex exactly once; it is the exact cover problem whose options all have size 2 (X2C). Knuth defers efficient algorithms to Section 7.5.5.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf5c:7.2.2.1",
+    "pf9b:7.2.2.8"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C70",
+     "kf:label": "Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names matching (pf5c p.38)"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-matching-problem/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "X2C: every option has two items, viewed as the edge between them; a solution is a perfect matching, a set of edges containing each vertex exactly once.",
+     "kf:at": "pf5c:p38",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.38"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-matching-problem/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "The complete graph K_2q has (2q-1)(2q-3)...(3)(1) = (2q)!/(2^q q!) perfect matchings; K_8 has 105.",
+     "kf:at": "pf5c:p38",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.38"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-matching-problem/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Fullswaps (fixed-point-free involutions) correspond to perfect matchings.",
+     "kf:at": "pf9b:p1",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc9b.ps.gz p.1"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "perfect-partition",
+   "skos:prefLabel": "Perfect partition",
+   "kf:type": "mathematical-object",
+   "skos:scopeNote": "A multiset of positive integers summing to n with exactly n+1 submultisets, which are then partitions of 0, 1, ..., n each exactly once (MacMahon 1886); they correspond to ordered factorizations of n+1, as in mixed-radix notation.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P81",
+     "kf:label": "Elementary theory of partitions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-partition/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 67: {1,1,1,1,1}, {2,2,1} and {3,1,1} are perfect partitions of 5.",
+     "kf:at": "pf3b:p25",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.25"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-partition/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "Answer 67: for n+1 = q1 q2 ... qr with every q_j >= 2, the multiset {(q1-1)*1, (q2-1)*q1, ..., (qr-1)*q1...q(r-1)} is perfect, and all perfect partitions arise so; the order of the factors matters; ",
+     "kf:at": "pf3b:p64",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.64"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-number-system/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.64 (sources/registry.tsv:fasc3b.ps.gz): the correspondence is mixed-radix notation"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -46726,6 +49353,65 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "research/errata/err4f2/authorities/authorities.tsv row msc2020 05A05 'Permutations, words, matrices'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/poisson-summation-formula/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "poisson-summation-formula",
+   "skos:prefLabel": "Poisson summation formula",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Poisson's formula"
+   ],
+   "skos:scopeNote": "sum_n f(n) equals sum_m of the Fourier transform of f at m, under conditions on f; Knuth uses it to prove Dedekind's functional equation for P(z) (Theorem 7.2.1.4D) and in exercises 26-27.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "42A38",
+     "kf:label": "Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a statement about Fourier transforms"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/poisson-summation-formula/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Stated with two alternative sufficient conditions on f; the function (27) built from ln P(e^-t) satisfies both, which proves Theorem D.",
+     "kf:at": "pf3b:p7",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.7"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/poisson-summation-formula/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Knuth notes it is not a panacea for every summation problem.",
+     "kf:at": "pf3b:p7",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.7"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/poisson-summation-formula/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "S. D. Poisson, Journal de l'Ecole Royale Polytechnique 12 (1823).",
+     "kf:at": "pf3b:p7",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.7"
     }
    ]
   },
@@ -48482,6 +51168,65 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/quasi-polynomial/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "quasi-polynomial",
+   "skos:prefLabel": "Quasi-polynomial",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "periodic polynomial"
+   ],
+   "skos:scopeNote": "A function of n that agrees with one polynomial on each residue class modulo some period; the number of partitions of n into k parts is one, with leading term n^(k-1)/(k!(k-1)!). Knuth describes the property without using the name, which is our classification.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:label": "Exact enumeration problems, generating functions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the form of an enumeration formula"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P81",
+     "kf:label": "Elementary theory of partitions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions into a fixed number of parts"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/quasi-polynomial/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 31: for 0 <= r < k! there is a polynomial f_{k,r}(n) = n^(k-1)/(k!(k-1)!) + O(n^(k-2)) with the count of partitions of n into k parts equal to f_{k, n mod k!}(n) (Hall); equivalently a sum of roots of unity times polynomials in n.",
+     "kf:at": "pf3b:p56",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.56"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/quasi-polynomial/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Exercise 31 (De Morgan 1843): the counts for 2 and 3 parts are floor(n/2) and floor((n^2+6)/12).",
+     "kf:at": "pf3b:p20",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.20"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/quite-surely/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -48593,6 +51338,136 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5a:mpr p.12 (sources/registry.tsv:fasc5a.ps.gz): q.s. is a stronger form of a.s."
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-1psi1-summation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "ramanujan-1psi1-summation",
+   "skos:prefLabel": "Ramanujan's 1psi1 summation",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Ramanujan's remarkable formula with many parameters"
+   ],
+   "skos:scopeNote": "Ramanujan's bilateral identity expressing sum_n w^n prod_k (1 - b z^(k+n))/(1 - a z^(k+n)) as a ratio of infinite products; Knuth quotes it in his own words from Hardy's Ramanujan (12.12.2) as reachable by extending Zeilberger's bijection. The name 1psi1 is our classification.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "33D15",
+     "kf:label": "Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Basic hypergeometric functions in one variable, \\({}_r\\phi_s\\)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a basic hypergeometric series identity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A30",
+     "kf:label": "\\(q\\)-calculus and related topics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: q-calculus"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-1psi1-summation/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 18: extensions of the bijection give a combinatorial proof of the identity in the form Hardy gives as Eq. (12.12.2) of Ramanujan (1940).",
+     "kf:at": "pf3b:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.54"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-1psi1-summation/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "References: G. H. Hardy, Ramanujan (1940); D. Zeilberger, European J. Combinatorics 8 (1987); A. J. Yee.",
+     "kf:at": "pf3b:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.54"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-congruences/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "ramanujan-congruences",
+   "skos:prefLabel": "Ramanujan's congruences for p(n)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "p(5n+4) = 0 (mod 5)",
+    "p(7n+5) = 0 (mod 7)"
+   ],
+   "skos:scopeNote": "p(n) is a multiple of 5 when n mod 5 = 4 and of 7 when n mod 7 = 5 (Ramanujan 1919); the proof in exercise 24 uses Jacobi's cube identity and B(z)^p = B(z^p) mod p.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P83",
+     "kf:label": "Partitions; congruences and congruential restrictions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Partitions; congruences and congruential restrictions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partition congruences"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-congruences/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Exercise 24: with A(z) = prod (1 - z^k)^4, [z^n] A(z) and [z^n] A(z) B(z)^5 are multiples of 5 when n mod 5 = 4, hence so is p(n).",
+     "kf:at": "pf3b:p20",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.20"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-congruences/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 24: Ramanujan's formulas p(5n+4)/5 = [z^n] P(z)^6/P(z^5) and an analogous one for p(7n+5)/7.",
+     "kf:at": "pf3b:p55",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.55"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ramanujan-congruences/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Proc. Cambridge Philos. Soc. 19 (1919); Atkin and Swinnerton-Dyer (1953) proved Dyson's rank conjecture.",
+     "kf:at": "pf3b:p55",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.55"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-cube-identity/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.55 (sources/registry.tsv:fasc3b.ps.gz): used in part (a)"
     }
    ]
   },
@@ -48905,6 +51780,85 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf4a pp.12-15 (sources/registry.tsv:fasc4a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/random-generation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "random-generation",
+   "skos:prefLabel": "Random generation of combinatorial objects",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "uniform random sampling"
+   ],
+   "skos:scopeNote": "Produce one object of a class uniformly at random, typically by choosing parts with probabilities proportional to counts; for partitions Knuth gives Nijenhuis and Wilf's algorithm on the part-count representation, using a table of p(0..n).",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a randomized algorithm"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to integer partitions in 7.2.1.4"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/random-generation/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Exercise 47 (Nijenhuis and Wilf 1975): with p(0..n) tabulated, the algorithm builds the part counts c1...cn of a random partition step by step; answer 47 shows a pair (j, k) is chosen with probability k p(m - jk)/(m p(m)).",
+     "kf:at": "pf3b:p21",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.21"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/random-generation/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 47: by induction on n each partition arises with probability 1/p(n).",
+     "kf:at": "pf3b:p58",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.58"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/random-generation/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Answer 48: average running time of order n^(3/2); a more precise analysis is called desirable.",
+     "kf:at": "pf3b:p58",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.58"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement: exercise 47 samples partitions"
     }
    ]
   },
@@ -49517,6 +52471,77 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1a answer 150 (via Cartesian tree) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ranking-and-unranking/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "ranking-and-unranking",
+   "skos:prefLabel": "Ranking and unranking",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "unranking",
+    "rank of an object in a generation order"
+   ],
+   "skos:scopeNote": "Map an object to its position in a generation order (ranking) or a position back to its object (unranking) by counting how many objects precede it, so the millionth item can be found without generating the first 999,999.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R05",
+     "kf:label": "Combinatorics in computer science",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: combinatorial algorithms"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: applied to partitions in 7.2.1.4"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ranking-and-unranking/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Exercises 52-53: the millionth partition generated by Algorithm P for n = 64 and by Algorithm H for m = 32, n = 100, from hints that write p(64) - 1000000 and 999999 as sums of doubly bounded partition counts.",
+     "kf:at": "pf3b:p22",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.22"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ranking-and-unranking/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Answer 52: in lexicographic order count the partitions with a_1 below a candidate, then with a_2 below a candidate, and so on; the answer for n = 64 is 14 11 9 6 4 3 2 1^15.",
+     "kf:at": "pf3b:p59",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.59"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement: exercises 52-53 rank partitions"
     }
    ]
   },
@@ -50643,6 +53668,77 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/restricted-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "restricted-partition",
+   "skos:prefLabel": "Partition with restricted parts",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "partition into parts from a given set",
+    "making change"
+   ],
+   "skos:scopeNote": "A partition whose parts come from a prescribed set, possibly with a bound on each multiplicity; its generating function is the product of the corresponding factors, as in counting the ways to make change.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11P81",
+     "kf:label": "Elementary theory of partitions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: elementary partition theory"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/restricted-partition/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Answer 11: one euro can be paid with coins of 1, 2, 5, 10, 20, 50 and 100 cents in 4563 ways, the coefficient of z^100 in 1/((1-z)(1-z^2)(1-z^5)...(1-z^100)); with at most two of each coin, in 7 ways.",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/restricted-partition/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "In prod_k (1 + z^k + z^2k)(1 + z^2k + z^4k)(1 + z^5k + z^10k) the coefficient of z^(10n) is 2^(n+1) - 1 and that of z^(10n-1) is 2^n (citing Polya 1956).",
+     "kf:at": "pf3b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.52"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "classification judgement: parts limited to a set"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reversible-memory-stack/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -51026,6 +54122,79 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1a p.8-9 (x & -x then identify the bit) (sources/registry.tsv:fasc1a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rim-representation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "rim-representation",
+   "skos:prefLabel": "Rim representation of a partition",
+   "kf:type": "notation",
+   "skos:altLabel": [
+    "rim",
+    "(p1...pt; q1...qt) form"
+   ],
+   "skos:scopeNote": "Represent a partition by the boundary path of its Ferrers diagram drawn as boxes, a bit string with n 0s and n 1s and exactly n inversions; grouping the runs gives the compact form (p1...pt; q1...qt) when the partition has t distinct parts.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a representation of integer partitions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rim-representation/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Replace the dots of the Ferrers diagram by boxes (a tableau shape as in 5.1.4) and walk the rim; down steps are 0s, right steps are 1s.",
+     "kf:at": "pf3b:p4",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.4"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rim-representation/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "The rim's bit string has exactly n inversions, and every permutation of {n*0, n*1} with n inversions arises from one partition of n.",
+     "kf:at": "pf3b:p5",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.5"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/rim-representation/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 8: conjugation reverses and complements the bit string, so it swaps and reverses the p's and q's.",
+     "kf:at": "pf3b:p51",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.51"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.4 (sources/registry.tsv:fasc3b.ps.gz): the rim is the boundary of the diagram"
     }
    ]
   },
@@ -52382,6 +55551,76 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/self-conjugate-partition/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "self-conjugate-partition",
+   "skos:prefLabel": "Self-conjugate partition",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "symmetric partition"
+   ],
+   "skos:scopeNote": "A partition equal to its conjugate, alpha = alpha^T, so its Ferrers diagram is symmetric about the diagonal; those of trace k correspond to partitions into k distinct odd parts (hooks), giving the generating function (1+z)(1+z^3)(1+z^5)...",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A17",
+     "kf:label": "Combinatorial aspects of partitions of integers",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: partitions of integers"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/self-conjugate-partition/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 15 (Sylvester): partitions with alpha = alpha^T.",
+     "kf:at": "pf3b:p18",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.18"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/self-conjugate-partition/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 15: generating function (1+z)(1+z^3)(1+z^5)... = 1 + z/(1-z^2) + z^4/((1-z^2)(1-z^4)) + z^9/((1-z^2)(1-z^4)(1-z^6)) + ...",
+     "kf:at": "pf3b:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.53"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.18 (sources/registry.tsv:fasc3b.ps.gz): defined by conjugation"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hook/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.53 (sources/registry.tsv:fasc3b.ps.gz): split into hooks"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -52657,6 +55896,57 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf4a pp.25-27 (sources/registry.tsv:fasc4a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/set-cover-problem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "set-cover-problem",
+   "skos:prefLabel": "Set cover problem",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "cover problem",
+    "covering problem"
+   ],
+   "skos:scopeNote": "Choose options so that every item is covered at least once (usually as few or as cheap options as possible). In 7.2.2.1 it is the special case of MCC with multiplicity interval [1..M] and no secondary items, the 'cover problem' Knuth assigns to Section 7.2.2.6.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf5c:7.2.2.1"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05B40",
+     "kf:label": "Combinatorial aspects of packing and covering",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: packing and covering (pf5c p.29)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "90C27",
+     "kf:label": "Combinatorial optimization",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the optimisation version"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/set-cover-problem/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "MCC with u_j = 1 and v_j = M for every primary item and no secondary items is the classical cover problem: every item covered at least once.",
+     "kf:at": "pf5c:p29",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.29"
     }
    ]
   },
@@ -54458,6 +57748,66 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/stirling-approximation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "stirling-approximation",
+   "skos:prefLabel": "Stirling's approximation",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Stirling's formula"
+   ],
+   "skos:scopeNote": "n! ~ sqrt(2 pi n) (n/e)^n (1 + 1/(12n) + 1/(288n^2) - ...), derived in Section 1.2.11.2; used in 7.2.1.4 to turn a composition bound into a lower bound on p(n) and in 7.2.1.5 in the asymptotics of Bell numbers.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4",
+    "pf3b:7.2.1.5"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "41A60",
+     "kf:label": "Asymptotic approximations, asymptotic expansions (steepest descent, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Asymptotic approximations, asymptotic expansions (steepest descent, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an asymptotic expansion"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "33B15",
+     "kf:label": "Gamma, beta and polygamma functions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Gamma, beta and polygamma functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: of the gamma function"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/stirling-approximation/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Answer 33: with m = floor(sqrt(n)) Stirling's approximation turns the composition bound into ln p(n) >= 2 sqrt(n) - ln n - 1/2 ln 2 approximately.",
+     "kf:at": "pf3b:p56",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.56"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/stirling-approximation/#example-2",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "7.2.1.5 equation (21): an asymptotic series obtained by the saddle point method agrees with Stirling's approximation, derived differently in 1.2.11.2-(19).",
+     "kf:at": "pf3b:p31",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.31"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -55714,6 +59064,127 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf5c:7.2.2.1 p.10 (sources/registry.tsv:fasc5c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sum-of-divisors-function/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "sum-of-divisors-function",
+   "skos:prefLabel": "Sum of divisors sigma(n)",
+   "kf:type": "sequence",
+   "skos:altLabel": [
+    "sigma(n)",
+    "divisor sum"
+   ],
+   "skos:scopeNote": "sigma(n), the sum of the positive divisors of n; despite its irregular growth it satisfies almost the same pentagonal recurrence as p(n) (Euler), with n itself taking the place of p(0) in the exceptional terms.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11A25",
+     "kf:label": "Arithmetic functions; related numbers; inversion formulas",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Arithmetic functions; related numbers; inversion formulas' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: an arithmetic function"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sum-of-divisors-function/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 22: sigma(n) = n + 1 when n is prime and can be much larger than n when n is highly composite.",
+     "kf:at": "pf3b:p19",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.19"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sum-of-divisors-function/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 22: sum sigma(n) z^n = z d/dz ln P(z) = (z + 2z^2 - 5z^5 - 7z^7 + ...)/(1 - z - z^2 + z^5 + z^7 - ...), whence the recurrence sigma(n) = sigma(n-1) + sigma(n-2) - sigma(n-5) - sigma(n-7) + ...",
+     "kf:at": "pf3b:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.54"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sum-of-divisors-function/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Euler, Bibliotheque Impartiale 3 (1751).",
+     "kf:at": "pf3b:p54",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.54"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.54 (sources/registry.tsv:fasc3b.ps.gz): the recurrence comes from Euler's product"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sum-product-equation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "sum-product-equation",
+   "skos:prefLabel": "Equal sum and product equation",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "x1 + ... + xn = x1...xn"
+   ],
+   "skos:scopeNote": "Solve x1 + ... + xn = x1 x2 ... xn in positive integers x1 >= ... >= xn; (n, 2, 1, ..., 1) always works, and exercise 69 finds every n < 10^9 for which it is the only solution: 2, 3, 4, 6, 24, 114, 174 and 444.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11D72",
+     "kf:label": "Diophantine equations in many variables",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Diophantine equations in many variables' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a Diophantine equation in many variables"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sum-product-equation/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 69: n = 5 has the three solutions 5,2,1,1,1; 3,3,1,1,1; 2,2,2,1,1.",
+     "kf:at": "pf3b:p25",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.25"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sum-product-equation/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Answer 69: a sieve with a bound N = 2^30 leaves exactly 2, 3, 4, 6, 24, 114, 174 and 444, after trying 32766, 1486539, 254887, 1511, 937, 478 and 4 candidate sequences in successive groups (citing E. Trost).",
+     "kf:at": "pf3b:p64",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.64"
     }
    ]
   },
@@ -64517,6 +67988,87 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/twelvefold-way/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "twelvefold-way",
+   "skos:prefLabel": "The Twelvefold Way",
+   "kf:type": "problem",
+   "skos:altLabel": [
+    "12-fold way"
+   ],
+   "skos:scopeNote": "Stanley's 2 x 2 x 3 array of counting problems for placing n balls into m urns: balls labelled or not, urns labelled or not, and at most one, at least one or any number of balls per urn; Knuth opens 7.2.1.4 with it (Table 1) and notes that the five entries left after earlier sections all involve partitions.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+   ],
+   "kf:definedInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:label": "Exact enumeration problems, generating functions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: exact enumeration"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A10",
+     "kf:label": "Factorials, binomial coefficients, combinatorial functions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Factorials, binomial coefficients, combinatorial functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the closed forms are factorial and binomial expressions"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/twelvefold-way/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Table 1: the twelve cases, with entries such as n-tuples of m things, n-combinations, n-multicombinations, compositions of n into m parts, set partitions and integer partitions.",
+     "kf:at": "pf3b:p0",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.0"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/twelvefold-way/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "From R. P. Stanley, Enumerative Combinatorics (1986).",
+     "kf:at": "pf3b:p0",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.0"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/twelvefold-way/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Exercise 1 asks for the total count in each of the twelve problems; n-tuples of m things number m^n.",
+     "kf:at": "pf3b:p17",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.17"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf3b:7.2.1.4 p.1 (sources/registry.tsv:fasc3b.ps.gz): the five remaining entries all involve partitions"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -66642,6 +70194,66 @@
      },
      "kf:standing": "provisional",
      "kf:evidence": "pf4b:7.2.1.7 p.2: it encodes Pingala's code names (3) (sources/registry.tsv:fasc4b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/z-nomial-theorem/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "z-nomial-theorem",
+   "skos:prefLabel": "z-nomial (q-binomial) theorem",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "q-nomial theorem",
+    "q-binomial theorem"
+   ],
+   "skos:scopeNote": "The q-analogue of the binomial theorem, expanding a finite product prod (1 + x z^k) as a sum of z-nomial (Gaussian) coefficients; Knuth's form is answer 1.2.6-58, and in 7.2.1.4 it is reached through joint partitions and used for Cauchy's distinct-parts count.",
+   "kf:definedIn": [],
+   "kf:definedInRecord": [],
+   "kf:occursInRecord": [
+    "pf3b:7.2.1.4"
+   ],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A30",
+     "kf:label": "\\(q\\)-calculus and related topics",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label '\\(q\\)-calculus and related topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: a q-identity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11B65",
+     "kf:label": "Binomial coefficients; factorials; \\(q\\)-identities",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Binomial coefficients; factorials; \\(q\\)-identities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader (research/inventory/missing-concept-records); basis: the authority's label names q-identities"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/z-nomial-theorem/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Answer 17(c): counting joint partitions with t parts in two ways yields a form of the general z-nomial theorem of answer 1.2.6-58.",
+     "kf:at": "pf3b:p53",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.53"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/z-nomial-theorem/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Answer 40: partitions into m distinct parts all less than l have generating function z^(m(m+1)/2) times the z-nomial coefficient (l choose m)_z, 'essentially the z-nomial theorem'.",
+     "kf:at": "pf3b:p57",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc3b.ps.gz p.57"
     }
    ]
   },

@@ -27,6 +27,12 @@ Visits all permutations consistent with a given relation, that is all topologica
 
 ## Neighbourhood
 
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| ← required by | [P-partition](https://spin-arb.github.io/knuth-fascicles/concepts/p-partition/) | (observed) | pf3b:7.2.1.4 p.63 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): enumerates the topological permutations |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
 ## Exercises
 
 Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.

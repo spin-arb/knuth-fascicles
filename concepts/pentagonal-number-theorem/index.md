@@ -26,7 +26,9 @@ Euler's identity that prod (1 - z^k) has only coefficients 0 and +-1, at the gen
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
+| ← generalised by | [Jacobi's triple product identity](https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-triple-product/) | (observed) | pf3b:7.2.1.4 p.6 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): Euler's identity is the case u = z, v = z^2 |
 | ← required by | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | (observed) | pf3b p.6: the recurrence (20) for p(n) follows from Euler's identity (18) |
+| ← required by | [Sum of divisors sigma(n)](https://spin-arb.github.io/knuth-fascicles/concepts/sum-of-divisors-function/) | (observed) | pf3b:7.2.1.4 p.54 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): the recurrence comes from Euler's product |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

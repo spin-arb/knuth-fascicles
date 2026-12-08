@@ -1,0 +1,59 @@
+# Binary partition
+
+> A partition of n all of whose parts are powers of 2; exercise 64 asks for a loopless Gray path through them in which each step replaces 2^k + 2^k by 2^(k+1) or back, and answer 64 gives the recursive rule of Colthurst and Kleber.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/concepts/binary-partition/
+
+Concept `binary-partition`, type mathematical-object.
+
+# Binary partition
+
+A partition of n all of whose parts are powers of 2; exercise 64 asks for a loopless Gray path through them in which each step replaces 2^k + 2^k by 2^(k+1) or back, and answer 64 gives the recursive rule of Colthurst and Kleber.
+
+- **Record**: `binary-partition` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/binary-partition.toml))
+- **Type**: mathematical-object
+- **Aliases**: partition into powers of 2
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) [§7.2.1.4](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), p. 24 (draft pagination); observed): Exercise 64: partitions of n into powers of 2.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.24
+
+### How it works
+
+- **construction** ([pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/), p. 62 (draft pagination); observed): Answer 64: B(n) = B(n-1)^R 1, 2B(n/2) (2B the doubled parts, empty for odd n) is a Gray path from omega_(n-1) 1 to omega_n, where omega_n has q parts 2^k for n = 2^k q; B(8) runs 11111111, 2111111, ..., 44, 8.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.62
+
+### History
+
+- **history** ([pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/), p. 63 (draft pagination); observed): Construction due to T. Colthurst and M. Kleber; Euler considered the number of such partitions.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.63
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 64](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-64-about) | concerns | design | (observed) |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A17`](https://zbmath.org/classification/?q=cc%3A05A17) Combinatorial aspects of partitions of integers | broader external class | (provisional) | code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: partitions of integers |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`11P81`](https://zbmath.org/classification/?q=cc%3A11P81) Elementary theory of partitions | related | (provisional) | code and label 'Elementary theory of partitions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: elementary partition theory |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

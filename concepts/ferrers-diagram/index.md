@@ -12,7 +12,6 @@ The array of n dots with a_j dots in row j that pictures a partition, named afte
 
 - **Record**: `ferrers-diagram` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/ferrers-diagram.toml))
 - **Type**: notation
-- **Aliases**: Durfee square (largest square subarray)
 
 ## Where it is treated
 
@@ -28,6 +27,10 @@ The array of n dots with a_j dots in row j that pictures a partition, named afte
 |---|---|---|---|
 | → requires | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | (observed) | pf3b p.3 |
 | ← required by | [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/) | (observed) | pf3b p.4 |
+| ← required by | [Durfee square](https://spin-arb.github.io/knuth-fascicles/concepts/durfee-square/) | (observed) | pf3b:7.2.1.4 p.3 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): a square inside the diagram |
+| ← required by | [Hook (of a Ferrers diagram)](https://spin-arb.github.io/knuth-fascicles/concepts/hook/) | (observed) | pf3b:7.2.1.4 p.53 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): hooks are taken in the diagram |
+| ← required by | [Limit shape of a random partition](https://spin-arb.github.io/knuth-fascicles/concepts/limit-shape/) | (observed) | pf3b:7.2.1.4 p.12 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): a shape of diagrams |
+| ← required by | [Rim representation of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/rim-representation/) | (observed) | pf3b:7.2.1.4 p.4 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): the rim is the boundary of the diagram |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

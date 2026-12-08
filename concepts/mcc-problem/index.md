@@ -55,7 +55,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → generalises | [Exact covering with colors (XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/) | (observed) | pf5c:7.2.2.1 p.29 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
-| → generalises | `set-cover-problem` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.29 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): u_j = 1, v_j = M without secondary items is the cover problem of 7.2.2.6 |
+| → generalises | [Set cover problem](https://spin-arb.github.io/knuth-fascicles/concepts/set-cover-problem/) | (observed) | pf5c:7.2.2.1 p.29 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): u_j = 1, v_j = M without secondary items is the cover problem of 7.2.2.6 |
 | ← solved by | [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/) | (observed) | pf5c:7.2.2.1 p.33 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 | ← approached by | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | (observed) | pf5c:7.2.2.1 pp.31-34 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 | ← approached by | [Sparse-set MCC solving (Algorithm F)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-sparse-set-method/) | (observed) | pf7a pp.76-78 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |

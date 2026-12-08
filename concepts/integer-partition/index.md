@@ -33,11 +33,19 @@ A way to write n as a sum of positive integers without regard to order, formally
 | → counts | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/) | (observed) | pf3b p.9 |
 | ← required by | [Algorithm 7.2.1.4P (Partitions in reverse lexicographic order)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4p/) | (observed) | pf3b p.2 |
 | ← solved by | [Boscovich's partition generation](https://spin-arb.github.io/knuth-fascicles/concepts/boscovich-partition-algorithm/) | (observed) | pf4b:7.2.1.7 p.21: generates all partitions of n ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
+| ← exemplified by | [Bulgarian solitaire](https://spin-arb.github.io/knuth-fascicles/concepts/bulgarian-solitaire/) | (observed) | pf3b:7.2.1.4 p.25 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): a dynamical system on partitions of n |
+| ← specialised by | [Partition into distinct parts](https://spin-arb.github.io/knuth-fascicles/concepts/distinct-part-partition/) | (provisional) | classification judgement: a partition with the extra condition that parts differ |
 | ← required by | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | (observed) | pf3b p.3 |
+| ← required by | [Finite abelian group](https://spin-arb.github.io/knuth-fascicles/concepts/finite-abelian-group/) | (observed) | pf3b:7.2.1.4 p.63 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): classified by partitions of the exponents |
 | ← required by | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | (observed) | pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ... |
 | ← generalised by | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/) | (observed) | pf3b p.38: partitions of n are partitions of a multiset of n equal elements |
+| ← approached by | [Bijective proof of a partition identity](https://spin-arb.github.io/knuth-fascicles/concepts/partition-bijection/) | (provisional) | classification judgement: bijections between partition classes |
 | ← required by | [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/) | (observed) | pf3b p.15 |
+| ← approached by | [Random generation of combinatorial objects](https://spin-arb.github.io/knuth-fascicles/concepts/random-generation/) | (provisional) | classification judgement: exercise 47 samples partitions |
+| ← approached by | [Ranking and unranking](https://spin-arb.github.io/knuth-fascicles/concepts/ranking-and-unranking/) | (provisional) | classification judgement: exercises 52-53 rank partitions |
+| ← specialised by | [Partition with restricted parts](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-partition/) | (provisional) | classification judgement: parts limited to a set |
 | ← required by | [Theorem 7.2.1.4C (Cauchy's formula for doubly bounded partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4c/) | (observed) | pf3b p.13 |
+| ← required by | [The Twelvefold Way](https://spin-arb.github.io/knuth-fascicles/concepts/twelvefold-way/) | (observed) | pf3b:7.2.1.4 p.1 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): the five remaining entries all involve partitions |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

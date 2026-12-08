@@ -70,7 +70,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
-| → generalises | `perfect-matching-problem` (no concept record yet) | (observed) | pf5c:7.2.2.1 p.38 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): X2C is perfect matching |
+| → generalises | [Perfect matching problem](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-matching-problem/) | (observed) | pf5c:7.2.2.1 p.38 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): X2C is perfect matching |
 | → generalises | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | (observed) | pf5c:7.2.2.1 p.39 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): 2D matching (2DM) is the X2C case with options 'X_j Y_k' |
 | → specialises | [Exact covering with colors (XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/) | (observed) | pf5c:7.2.2.1 p.24 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): ordinary exact cover is a special case of XCC |
 | → requires | [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/) | (observed) | pf5c:7.2.2.1 p.7 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |

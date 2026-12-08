@@ -30,11 +30,12 @@ A choice of t of n things, written (s,t)-combination with s = n - t to stress th
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
-| → specialises | `multiset-permutation` (no concept record yet) | (observed) | pf3a p.4: (s,t)-combinations as bit strings are the permutations of the multiset {s*0, t*1} |
+| → specialises | [Permutation of a multiset](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-permutation/) | (observed) | pf3a p.4: (s,t)-combinations as bit strings are the permutations of the multiset {s*0, t*1} |
 | → specialises | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-combination/) | (observed) | pf3a p.16: combinations of a multiset generalise those of a set |
 | ← required by | [Algorithm 7.2.1.3L (Lexicographic combinations)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-3l/) | (observed) | pf3a p.4 |
 | ← required by | [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/) | (observed) | pf3a p.6: level-t paths of T_n are the t-combinations |
 | ← required by | [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/) | (observed) | pf3a p.6: the representation is read off a t-combination |
+| ← required by | [Composition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-composition/) | (observed) | pf3a:7.2.1.3 p.2 ([fasc3a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3a-ps-gz)): equivalent to an (s,t)-combination |
 | ← exemplified by | [Llull's combinatorial art (ars combinatoria)](https://spin-arb.github.io/knuth-fascicles/concepts/llull-combinatorial-art/) | (observed) | pf4b:7.2.1.7 p.8: systematic contemplation of all pairs and triples ([fasc4b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4b-ps-gz)) |
 | ← generalised by | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-combination/) | (observed) | pf3a p.16 |
 | ← required by | [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/) | (observed) | pf3a pp.9-15 |

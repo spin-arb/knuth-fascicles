@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 153 investigations: their recorded findings (683), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 154 investigations: their recorded findings (686), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 153
-- **Recorded findings**: 683
-- **Tool files**: 421
+- **Investigations**: 154
+- **Recorded findings**: 686
+- **Tool files**: 424
 - **Cited by concept records**: 59
 
 ## classification-crosswalk
@@ -106,6 +106,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f0-draft-align](https://spin-arb.github.io/knuth-fascicles/research/inventory/err4f0-draft-align/) | 4 observation, 1 operation | 3 | – |
 | [exercise-content-7-2-2: what the 7.2.2 exercises establish](https://spin-arb.github.io/knuth-fascicles/research/inventory/exercise-content-7-2-2/) | 2 observation, 1 operation | – | – |
 | [initial-research-surface](https://spin-arb.github.io/knuth-fascicles/research/inventory/initial-research-surface/) | 23 observation, 5 operation, 4 oracle, 4 counterexample, 3 conjecture, 2 obstruction, 1 unknown | 5 | 6 |
+| [missing-concept-records: create the concept records other records already point to](https://spin-arb.github.io/knuth-fascicles/research/inventory/missing-concept-records/) | 3 observation | 3 | – |
 | [nim-field-operative](https://spin-arb.github.io/knuth-fascicles/research/inventory/nim-field-operative/) | 1 observation, 1 obstruction, 1 operation, 1 conjecture | 1 | 2 |
 | [pf0a-combinatorial-intro](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-combinatorial-intro/) | 5 observation | 1 | – |
 | [pf0a-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-concepts/) | 5 observation, 1 handoff | 3 | 11 |

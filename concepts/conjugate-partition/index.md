@@ -28,7 +28,9 @@ The partition obtained by transposing the rows and columns of a Ferrers diagram,
 |---|---|---|---|
 | → requires | [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/) | (observed) | pf3b p.4 |
 | ← required by | [Algorithm 7.2.1.4H (Partitions into m parts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-4h/) | (observed) | pf3b p.4: its behaviour is explained by conjugation |
+| ← required by | [Gale-Ryser theorem](https://spin-arb.github.io/knuth-fascicles/concepts/gale-ryser-theorem/) | (observed) | pf3b:7.2.1.4 p.24 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): kappa^T |
 | ← required by | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | (observed) | pf3b p.59, answer 54(b),(d): conjugation reverses the order and gives the join |
+| ← required by | [Self-conjugate partition](https://spin-arb.github.io/knuth-fascicles/concepts/self-conjugate-partition/) | (observed) | pf3b:7.2.1.4 p.18 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): defined by conjugation |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

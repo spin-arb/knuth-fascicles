@@ -29,6 +29,7 @@ The partition generating function satisfies a functional relation (31) expressin
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → requires | [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/) | (observed) | pf3b p.8 |
+| ← required by | [Hardy-Ramanujan-Rademacher formula](https://spin-arb.github.io/knuth-fascicles/concepts/hardy-ramanujan-rademacher-formula/) | (observed) | pf3b:7.2.1.4 p.8 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz)): the asymptotics rest on the behaviour of P(z) near z = 1 |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

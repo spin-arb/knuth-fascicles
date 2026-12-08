@@ -39,6 +39,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Cayley graph](https://spin-arb.github.io/knuth-fascicles/concepts/cayley-graph/)
 - [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/)
 - [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/)
+- [Permutation of a multiset](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-permutation/)
 - [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/)
 - [Sims table](https://spin-arb.github.io/knuth-fascicles/concepts/sims-table/)
 - [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/)
