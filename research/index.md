@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 141 investigations: their recorded findings (636), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 142 investigations: their recorded findings (640), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 141
-- **Recorded findings**: 636
-- **Tool files**: 385
-- **Cited by concept records**: 52
+- **Investigations**: 142
+- **Recorded findings**: 640
+- **Tool files**: 395
+- **Cited by concept records**: 53
 
 ## classification-crosswalk
 
@@ -42,6 +42,7 @@ The canonical records cite the investigations that established them. Each invest
 | [prefascicle-facets-second-reader: second reading of the remaining pre-fascicle facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-facets-second-reader/) | 3 observation, 1 obstruction | 4 | 102 |
 | [printed-facets-second-reader: second reading of the facets on printed-work concepts](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/printed-facets-second-reader/) | 3 observation, 1 counterexample, 1 obstruction | 2 | 87 |
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
+| [wikidata-oeis-7-1-boolean](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-1-boolean/) | 4 observation | 10 | 70 |
 | [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | 5 observation, 1 obstruction | 7 | 64 |
 
 ## errata-resolution

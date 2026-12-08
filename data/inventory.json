@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "736848e7664887805a4cb8ce795360ddf3645f98",
+ "generated_from": "8d37b3ae390239af60519cc35af5d0c42b2059d7",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -141543,6 +141543,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Classical propositional logic' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1239194",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Horn-satisfiability' (computational problem), enwiki sitelink en:Horn-satisfiability, fetched from Special:EntityData rev 2307714118 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's text names Horn satisfiability (Dowling and Gallier); computing the core of definite Horn clauses decides it"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Horn-satisfiability",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1239194 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's text names Horn satisfiability (Dowling and Gallier); computing the core of definite Horn clauses decides it"
     }
    ],
    "merged_into": "",
@@ -141611,6 +141625,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.56: answer 30 discusses the average running time (nearly proportional to the output) and that the output may be huge; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q948116",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'consensus theorem' (theorem), enwiki sitelink en:Consensus_theorem, fetched from Special:EntityData rev 2036776270 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the algorithm iterates consensus of subcubes, the operation of the consensus theorem"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Consensus_theorem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q948116 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the algorithm iterates consensus of subcubes, the operation of the consensus theorem"
     }
    ],
    "merged_into": "",
@@ -141708,6 +141736,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Structural characterization of families of graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Structural characterization of families of graphs' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3115592",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'median graph' (graph with a unique median for each three vertices), enwiki sitelink en:Median_graph, fetched from Special:EntityData rev 2541737359 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: labels the vertices of a median graph; the item is the graph class, not the algorithm"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Median_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3115592 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: labels the vertices of a median graph; the item is the graph class, not the algorithm"
     }
    ],
    "merged_into": "",
@@ -141858,6 +141900,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.22: Algorithm B computes lambda x = floor(lg x) with n-bit broadword steps (scale down, replicate into fields, compare all fields, compress), an algorithm whose cost in steps is the point; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q581168",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary logarithm' (mathematical function), enwiki sitelink en:Binary_logarithm, fetched from Special:EntityData rev 2519354821 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: computes floor(lg x), the binary logarithm"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_logarithm",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q581168 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: computes floor(lg x), the binary logarithm"
     }
    ],
    "merged_into": "",
@@ -141933,6 +141989,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.27: Algorithm R computes the set of vertices reachable from Q in a simple digraph given by successor sets, a graph algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1361526",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'reachability' (whether one vertex can be reached from another in a graph), enwiki sitelink en:Reachability, fetched from Special:EntityData rev 2534816986 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: computes reachability in a digraph with bit-set words"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Reachability",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1361526 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: computes reachability in a digraph with bit-set words"
     }
    ],
    "merged_into": "",
@@ -141997,6 +142067,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Computing methodologies → Computer graphics → Rendering → Rasterization' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.46: Algorithm T decides how to digitize a portion of a conic section by creating horizontal and vertical pixel edges, i.e. rasterizes a curve; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: concept 'Computing methodologies → Computer graphics → Rendering → Rasterization' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q124255",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'conic section' (curve obtained by intersecting a cone and a plane), enwiki sitelink en:Conic_section, fetched from Special:EntityData rev 2578776115 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: traces an arc of an integer conic; the item is the curve, not the algorithm"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Conic_section",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q124255 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: traces an arc of an integer conic; the item is the curve, not the algorithm"
     }
    ],
    "merged_into": "",
@@ -142187,6 +142271,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: an algorithm on a BDD; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: an algorithm on a BDD; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -142291,6 +142389,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Mathematics of computing → Discrete mathematics → Combinatorics → Enumeration' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7490283",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Sharp-SAT' (Problem in computer science), enwiki sitelink en:♯SAT, fetched from Special:EntityData rev 2517644585 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: counts the solutions of f(x) = 1 from a BDD, the #SAT problem for a BDD-represented function"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:♯SAT",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7490283 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: counts the solutions of f(x) = 1 from a BDD, the #SAT problem for a BDD-represented function"
     }
    ],
    "merged_into": "",
@@ -142396,6 +142508,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Electronic design automation → Logic synthesis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Hardware → Electronic design automation → Logic synthesis' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: reorders the variables of a BDD base; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: reorders the variables of a BDD base; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -142487,6 +142613,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: reduces an ordered decision diagram to the BDD; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: reduces an ordered decision diagram to the BDD; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -142591,6 +142731,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: synthesises BDDs; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: synthesises BDDs; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -142654,6 +142808,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the unique-table lookup of a BDD package; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the unique-table lookup of a BDD package; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -152211,6 +152379,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD base is a shared, multi-rooted BDD; the item is binary decision diagrams in general"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD base is a shared, multi-rooted BDD; the item is binary decision diagrams in general"
     }
    ],
    "merged_into": "",
@@ -152402,6 +152584,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Electronic design automation → Logic synthesis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Hardware → Electronic design automation → Logic synthesis' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: an operation on a BDD base; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: an operation on a BDD base; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -152493,6 +152689,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the product construction of BDDs; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the product construction of BDDs; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -152584,6 +152794,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a statistic of a BDD; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a statistic of a BDD; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -152780,6 +153004,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Dynamic programming' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the apply recursion on a BDD base; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the apply recursion on a BDD base; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -153987,6 +154225,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.13: 'Bit permutation in general': the delta-swap methods extend to any permutation of the bits of a register, with masks from a permutation network; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Permutations and combinations' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4418086",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Clos network' (kind of multistage circuit-switching network), enwiki sitelink en:Clos_network, fetched from Special:EntityData rev 2571852225 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: masks read off a Benes network; enwiki 'Beneš network' redirects to the Clos network article (data/wikidata-pages-lookup.json)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Clos_network",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4418086 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: masks read off a Benes network; enwiki 'Beneš network' redirects to the Clos network article (data/wikidata-pages-lookup.json)"
     }
    ],
    "merged_into": "",
@@ -154440,6 +154692,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.26, p.29: the bounds are on combinational complexity, the circuit-complexity measure of chains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1055112",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'circuit complexity' (model of computational complexity), enwiki sitelink en:Circuit_complexity, fetched from Special:EntityData rev 2573652777 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: lower bounds on combinational (circuit) complexity are a topic of circuit complexity"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Circuit_complexity",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1055112 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: lower bounds on combinational (circuit) complexity are a topic of circuit complexity"
     }
    ],
    "merged_into": "",
@@ -154585,6 +154851,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under ' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A008840.json); terms compared in data/oeis_match-output.txt; match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under the symmetric group.' re-read in the OEIS JSON fetched 2026-12-08 (digest in research/crosswalk/prefascicle-facets-second-reader/data/pins.sha256); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q942353",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Boolean function' (any mathematical function with Boolean arguments and result), enwiki sitelink en:Boolean_function, fetched from Special:EntityData rev 2547076852 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: counts Boolean functions by class; the item is the general notion"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Boolean_function",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q942353 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: counts Boolean functions by class; the item is the general notion"
     }
    ],
    "merged_into": "",
@@ -154702,6 +154982,62 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Switching theory, applications of Boolean algebras to circuits and networks' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q903789",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'disjunctive normal form' (proposition formula of a special form), enwiki sitelink en:Disjunctive_normal_form, fetched from Special:EntityData rev 2498364203 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record covers both DNF and CNF; the item is the DNF half (narrower than the record)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Disjunctive_normal_form",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q903789 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record covers both DNF and CNF; the item is the DNF half (narrower than the record)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q846564",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'conjunctive normal form' (concept in Boolean logic), enwiki sitelink en:Conjunctive_normal_form, fetched from Special:EntityData rev 2543129215 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record covers both DNF and CNF; the item is the CNF half (narrower than the record)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Conjunctive_normal_form",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q846564 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record covers both DNF and CNF; the item is the CNF half (narrower than the record)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2719417",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'canonical normal form' (concept in Boolean algebra), enwiki sitelink en:Canonical_normal_form, fetched from Special:EntityData rev 2557689808 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's full DNF of minterms and full CNF of minclauses are the canonical normal forms of the item"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Canonical_normal_form",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2719417 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's full DNF of minterms and full CNF of minclauses are the canonical normal forms of the item"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q16843005",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Blake canonical form' (Canonical form of Boolean function), enwiki sitelink en:Blake_canonical_form, fetched from Special:EntityData rev 1620155198 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's disjunctive prime form (the OR of all prime implicants) is the item's Blake canonical form"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Blake_canonical_form",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q16843005 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's disjunctive prime form (the OR of all prime implicants) is the item's Blake canonical form"
     }
    ],
    "merged_into": "",
@@ -154779,6 +155115,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Mathematical analysis → Mathematical optimization → Mixed discrete-continuous optimization → Integer programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Mathematics of computing → Mathematical analysis → Mathematical optimization → Mixed discrete-continuous optimization → Integer programming' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree with a note: linear Boolean programming is 0-1 integer programming, so broadMatch would also be defensible (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6042592",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'integer programming' (mathematical optimization problem in which variables are restricted to be integers), enwiki sitelink en:Integer_programming, fetched from Special:EntityData rev 2433850618 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's alias names 0-1 programming, a case of integer programming"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Integer_programming",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6042592 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias names 0-1 programming, a case of integer programming"
     }
    ],
    "merged_into": "",
@@ -155039,6 +155389,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.48, p.49: 'Branchless computation': replacing conditional branches by conditional-set instructions and masks, motivated by pipelined machines; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Mathematical problems of computer architecture' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4956394",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'branch predication' (form of conditionals in computer programming), enwiki sitelink en:Predication_(computer_architecture), fetched from Special:EntityData rev 2565975500 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's alias names predication by masks; the item is the architectural mechanism"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Predication_(computer_architecture)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4956394 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias names predication by masks; the item is the architectural mechanism"
     }
    ],
    "merged_into": "",
@@ -157541,6 +157905,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.9: Corollary Q characterises the disjunctive prime form of a monotone Boolean function; a statement inside the Boolean-functions class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q16843005",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Blake canonical form' (Canonical form of Boolean function), enwiki sitelink en:Blake_canonical_form, fetched from Special:EntityData rev 1620155198 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the corollary's subject, the disjunctive prime form, is the item's Blake canonical form"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Blake_canonical_form",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q16843005 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the corollary's subject, the disjunctive prime form, is the item's Blake canonical form"
     }
    ],
    "merged_into": "",
@@ -157629,6 +158007,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.25: Corollary L: computing floor(lg x) needs Omega(log log n) non-shift broadword steps, a lower bound; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q581168",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary logarithm' (mathematical function), enwiki sitelink en:Binary_logarithm, fetched from Special:EntityData rev 2519354821 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a lower bound for computing floor(lg x), the binary logarithm"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_logarithm",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q581168 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lower bound for computing floor(lg x), the binary logarithm"
     }
    ],
    "merged_into": "",
@@ -157811,6 +158203,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "OEIS A007341 name read 2026-12-04: 'Number of spanning trees in n X n grid.'; draft values among its terms: 192 (pf1b p.9, p.54); 126231322912498539682594816 (pf1b p.10, coefficient of z^63) (research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): entry name 'Number of spanning trees in n X n grid.' re-read in the OEIS JSON fetched 2026-12-08 (digest in research/crosswalk/prefascicle-facets-second-reader/data/pins.sha256); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD property of connectedness functions; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD property of connectedness functions; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -157863,6 +158269,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-base size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-base size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -161394,6 +161814,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q8069463",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Zero-suppressed decision diagram' (kind of binary decision diagram), enwiki sitelink en:Zero-suppressed_decision_diagram, fetched from Special:EntityData rev 2568977732 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the operations ZDDs implement; the item is the ZDD"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Zero-suppressed_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q8069463 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the operations ZDDs implement; the item is the ZDD"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q739925",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'family of sets' (collection of some of the subsets of a set; collection of any sets whatsoever), enwiki sitelink en:Family_of_sets, fetched from Special:EntityData rev 2577728869 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: operations on families of sets; the item is families of sets"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Family_of_sets",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q739925 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: operations on families of sets; the item is families of sets"
     }
    ],
    "merged_into": "",
@@ -162184,6 +162632,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.22: Fredman and Willard's constant-step broadword computation of floor(lg x), with its step count analysed; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5510283",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'fusion tree' (type of tree data structure that implements an associative array on w-bit integers), enwiki sitelink en:Fusion_tree, fetched from Special:EntityData rev 2562948526 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's alias names the fusion-tree MSB computation; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Fusion_tree",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5510283 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias names the fusion-tree MSB computation; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -162780,6 +163242,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.54: Gosper's hack: the next larger integer with the same number of 1 bits, stepping through combinations; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5628905",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'HAKMEM' (technical report), enwiki sitelink en:HAKMEM, fetched from Special:EntityData rev 1702525914 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's alias names HAKMEM 175; the item is the report"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:HAKMEM",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5628905 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias names HAKMEM 175; the item is the report"
     }
    ],
    "merged_into": "",
@@ -164150,6 +164626,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "entry name 'Number of ACI algebras (or semilattices) on n generators with no annihilator.' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A102896.json); terms compared in data/oeis_match-output.txt; match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): entry name 'Number of ACI algebras (or semilattices) on n generators with no annihilator.' re-read in the OEIS JSON fetched 2026-12-08 (digest in research/crosswalk/prefascicle-facets-second-reader/data/pins.sha256); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q933932",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Horn clause' (clause (a disjunction of literals) with at most one positive, i.e. unnegated, literal), enwiki sitelink en:Horn_clause, fetched from Special:EntityData rev 2515888953 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record covers Horn clauses and the functions they define; the item is Horn clauses"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Horn_clause",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q933932 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record covers Horn clauses and the functions they define; the item is Horn clauses"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A102897",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "entry name 'Number of ACI algebras (or semilattices) on n generators.' (offset 0,1) read in the OEIS JSON fetched 2026-12-08T05:18:04Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 3 counts of Horn functions of n variables, n = 0..6 (pf0b p.33), are A102897(0..6), 'ACI algebras (semilattices) on n generators'; A193675's name ('Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions') identifies A102897's objects with Horn functions; counts instances of the concept; match strength is a classification judgement"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A193675",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "entry name 'Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions, under permutation of variables.' (offset 0,1) read in the OEIS JSON fetched 2026-12-08T05:18:04Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 4 counts of Horn functions up to permutation of variables, n = 0..6 (pf0b p.33), are A193675(0..6), whose name says 'inequivalent Horn functions, under permutation of variables'; counts instances of the concept; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -165555,6 +166059,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "entry name 'Number of inequivalent Krom functions on n variables (or 2SAT instances) under permutat...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-krom-perm.json (oeis.org JSON, sha256 4cba7234bdf8…, 2026-12-07): entry counts Krom functions up to permutation of variables (pf0b p.33 Table 4); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4596967",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item '2-satisfiability' (theoretical computer science problem), enwiki sitelink en:2-satisfiability, fetched from Special:EntityData rev 2565954515 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record names 2SAT; Krom functions are the functions 2-satisfiability instances define"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:2-satisfiability",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4596967 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record names 2SAT; Krom functions are the functions 2-satisfiability instances define"
     }
    ],
    "merged_into": "",
@@ -165988,6 +166506,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.19: Lemma M: intervals [u..v] of a median algebra (a ternary finitary algebra) are ideals, and x is in [u..v] iff x = <uxv>; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6806108",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'median algebra' (algebraic triple product generalising the algebraic properties of the majority function), enwiki sitelink en:Median_algebra, fetched from Special:EntityData rev 2573647136 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a lemma about intervals of a median algebra"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Median_algebra",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6806108 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lemma about intervals of a median algebra"
     }
    ],
    "merged_into": "",
@@ -168057,6 +168589,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: bounds BDD sizes over orderings; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: bounds BDD sizes over orderings; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -168662,6 +169208,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Boolean functions' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6806108",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'median algebra' (algebraic triple product generalising the algebraic properties of the majority function), enwiki sitelink en:Median_algebra, fetched from Special:EntityData rev 2573647136 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the item is median algebras"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Median_algebra",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6806108 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the item is median algebras"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1053304",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'majority function' (boolean function), enwiki sitelink en:Majority_function, fetched from Special:EntityData rev 2574347421 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the ternary median of bits is the 3-input majority function"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Majority_function",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1053304 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the ternary median of bits is the 3-input majority function"
     }
    ],
    "merged_into": "",
@@ -168761,6 +169335,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Finitary algebras' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3115592",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'median graph' (graph with a unique median for each three vertices), enwiki sitelink en:Median_graph, fetched from Special:EntityData rev 2541737359 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the item is median graphs"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Median_graph",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3115592 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the item is median graphs"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7140363",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'partial cube' (graph isometric to a subgraph of a hypercube), enwiki sitelink en:Partial_cube, fetched from Special:EntityData rev 2407070449 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: median graphs are partial cubes; the record names partial cubes"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Partial_cube",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7140363 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: median graphs are partial cubes; the record names partial cubes"
     }
    ],
    "merged_into": "",
@@ -169507,6 +170109,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'General theory of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1322057",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the item is Knuth's MMIX architecture"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:MMIX",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the item is Knuth's MMIX architecture"
     }
    ],
    "merged_into": "",
@@ -170451,6 +171067,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Finite fields (field-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.50: XOR and MXOR directly implement addition and multiplication in a finite field of 2^k elements, k <= 8 (exercise 1.3.1-37); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Finite fields (field-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1322057",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'MMIX' (hypothetical RISC architecture designed by Donald Knuth), enwiki sitelink en:MMIX, fetched from Special:EntityData rev 2498131275 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: MOR and MXOR are MMIX instructions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:MMIX",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1322057 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: MOR and MXOR are MMIX instructions"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1994977",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'logical matrix' (matrix with entries from the Boolean domain B = {0, 1}), enwiki sitelink en:Logical_matrix, fetched from Special:EntityData rev 2564111986 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the instructions multiply 8x8 Boolean (logical) matrices"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Logical_matrix",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1994977 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the instructions multiply 8x8 Boolean (logical) matrices"
     }
    ],
    "merged_into": "",
@@ -170707,6 +171351,48 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.6: the mod-2 sum-of-monomials form is the ring-sum (Reed-Muller) expansion used in switching theory; associative, not hierarchical; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4370006",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Zhegalkin polynomial' (Closely related to ANF), enwiki sitelink en:Zhegalkin_polynomial, fetched from Special:EntityData rev 2467724642 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the item is the Zhegalkin polynomial, the record's alias"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Zhegalkin_polynomial",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4370006 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the item is the Zhegalkin polynomial, the record's alias"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2154043",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'algebraic normal form' (algebraic normal form, closely related to Zhegalkin polynomial), enwiki sitelink en:Algebraic_normal_form, fetched from Special:EntityData rev 2307461753 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's alias; the item is described as closely related to the Zhegalkin polynomial"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Algebraic_normal_form",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2154043 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias; the item is described as closely related to the Zhegalkin polynomial"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7306612",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Reed-Muller expansion' (no English description), enwiki sitelink en:Reed–Muller_expansion, fetched from Special:EntityData rev 2467732498 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's alias names the Reed-Muller expansion"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Reed–Muller_expansion",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7306612 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias names the Reed-Muller expansion"
     }
    ],
    "merged_into": "",
@@ -174163,6 +174849,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.13: permutation networks (Duguid-Le Corre, Slepian-Benes) supplying the delta-swap masks for any bit permutation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4418086",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Clos network' (kind of multistage circuit-switching network), enwiki sitelink en:Clos_network, fetched from Special:EntityData rev 2571852225 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the Duguid-Le Corre/Benes network is a special case of a Clos network; enwiki 'Beneš network' redirects to the Clos network article"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Clos_network",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4418086 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the Duguid-Le Corre/Benes network is a special case of a Clos network; enwiki 'Beneš network' redirects to the Clos network article"
     }
    ],
    "merged_into": "",
@@ -174234,6 +174934,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Computing methodologies → Computer graphics → Image manipulation → Image processing' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.39, p.40: Boolean algebra on bitmaps with one-pixel shifts X^N, X^W, X^E, X^S, expressing local image operations such as 'custering'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: concept 'Computing methodologies → Computer graphics → Image manipulation → Image processing' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1992074",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bit array' (array data structure that compactly stores bits), enwiki sitelink en:Bit_array, fetched from Special:EntityData rev 2574363751 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: operations on whole bitmaps; the item is bit arrays (bitmaps)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bit_array",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1992074 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: operations on whole bitmaps; the item is bit arrays (bitmaps)"
     }
    ],
    "merged_into": "",
@@ -175554,6 +176268,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): concept and path 'Mathematics of computing → Probability and statistics → Probabilistic representations → Decision diagrams' re-read in the pinned acm_ccs2012-1626988337597.xml (sha256 49f791172553…, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a QDD is the unreduced-level variant of a BDD, not a subclass of it"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a QDD is the unreduced-level variant of a BDD, not a subclass of it"
     }
    ],
    "merged_into": "",
@@ -178460,6 +179188,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under ' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A008840.json); terms compared in data/oeis_match-output.txt; match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): entry name 'Number of monotone self-dual Boolean functions of n variables that are inequivalent under the symmetric group.' re-read in the OEIS JSON fetched 2026-12-08 (digest in research/crosswalk/prefascicle-facets-second-reader/data/pins.sha256); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q942353",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Boolean function' (any mathematical function with Boolean arguments and result), enwiki sitelink en:Boolean_function, fetched from Special:EntityData rev 2547076852 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: self-dual functions are a class of Boolean functions; no item for self-dual Boolean functions was found"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Boolean_function",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q942353 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: self-dual functions are a class of Boolean functions; no item for self-dual Boolean functions was found"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A001206",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "entry name 'Number of self-dual monotone Boolean functions of n variables.' (offset 0,3) read in the OEIS JSON fetched 2026-12-08T05:18:04Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 3 'both' counts of monotone self-dual functions, n = 0..6 (pf0b p.33), are A001206(0..6), 'Number of self-dual monotone Boolean functions of n variables'; counts a subclass of the concept; match strength is a classification judgement"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A001146",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "entry name 'a(n) = 2^(2^n).' (offset 0,1) read in the OEIS JSON fetched 2026-12-08T05:18:04Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's count 2^(2^(n-1)) of self-dual functions of n variables (Table 3, n = 1..6: 2, 4, 16, 256, 65536, 4294967296; pf0b p.18) is A001146(n-1) = 2^(2^(n-1)); index shift by one (the record's n = 0 value 0 has no counterpart); counts instances of the concept; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -179120,6 +179876,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.32, p.33: the sideways heap, an implicit binary tree on the positive integers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q16707838",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'implicit data structure' (data structure that stores very little information other than the main or required data), enwiki sitelink en:Implicit_data_structure, fetched from Special:EntityData rev 2575710166 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: an implicit tree; the item is implicit data structures in general"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Implicit_data_structure",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q16707838 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: an implicit tree; the item is implicit data structures in general"
     }
    ],
    "merged_into": "",
@@ -180213,6 +180983,34 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.8: a combinatorial object of the n-cube used for computing with Boolean functions; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1291626",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'implicant' (\"covering\" of one or more minterms in a sum of products of a boolean function in Boolean logic), enwiki sitelink en:Implicant, fetched from Special:EntityData rev 2575377021 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: an implicant is a subcube inside the true points; the item is implicants"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Implicant",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1291626 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: an implicant is a subcube inside the true points; the item is implicants"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q958394",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'hypercube graph' (graphs formed by a hypercube's edges and vertices), enwiki sitelink en:Hypercube_graph, fetched from Special:EntityData rev 2453756862 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: subcubes of the n-cube; the item is the hypercube graph"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Hypercube_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q958394 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: subcubes of the n-cube; the item is the hypercube graph"
     }
    ],
    "merged_into": "",
@@ -181114,6 +181912,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q942353",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Boolean function' (any mathematical function with Boolean arguments and result), enwiki sitelink en:Boolean_function, fetched from Special:EntityData rev 2547076852 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: sweet functions are a class of monotone Boolean functions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Boolean_function",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q942353 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: sweet functions are a class of monotone Boolean functions"
     }
    ],
    "merged_into": "",
@@ -181191,6 +182003,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Switching theory, applications of Boolean algebras to circuits and networks' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2343145",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Symmetric Boolean function' (no English description), enwiki sitelink en:Symmetric_Boolean_function, fetched from Special:EntityData rev 2573643337 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the item is symmetric Boolean functions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Symmetric_Boolean_function",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2343145 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the item is symmetric Boolean functions"
     }
    ],
    "merged_into": "",
@@ -181520,6 +182346,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Distance in graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Distance in graphs' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3115592",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'median graph' (graph with a unique median for each three vertices), enwiki sitelink en:Median_graph, fetched from Special:EntityData rev 2541737359 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: convex hulls in a median graph"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Median_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3115592 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: convex hulls in a median graph"
     }
    ],
    "merged_into": "",
@@ -181684,6 +182524,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.20: the theorem concerns finite median algebras and the graph they define; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3115592",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'median graph' (graph with a unique median for each three vertices), enwiki sitelink en:Median_graph, fetched from Special:EntityData rev 2541737359 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: identifies finite median algebras with connected median graphs"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Median_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3115592 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: identifies finite median algebras with connected median graphs"
     }
    ],
    "merged_into": "",
@@ -181746,6 +182600,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Boolean functions' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q933932",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Horn clause' (clause (a disjunction of literals) with at most one positive, i.e. unnegated, literal), enwiki sitelink en:Horn_clause, fetched from Special:EntityData rev 2515888953 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a characterisation of conjunctions of Horn clauses"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Horn_clause",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q933932 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a characterisation of conjunctions of Horn clauses"
     }
    ],
    "merged_into": "",
@@ -181834,6 +182702,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Directed graphs (digraphs), tournaments' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4596967",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item '2-satisfiability' (theoretical computer science problem), enwiki sitelink en:2-satisfiability, fetched from Special:EntityData rev 2565954515 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: decides 2SAT by strong components (the item's article gives the same method)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:2-satisfiability",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4596967 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: decides 2SAT by strong components (the item's article gives the same method)"
     }
    ],
    "merged_into": "",
@@ -181983,6 +182865,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.9: Theorem Q: the shortest DNF of a monotone Boolean function is its disjunctive prime form (Quine 1953); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q16843005",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Blake canonical form' (Canonical form of Boolean function), enwiki sitelink en:Blake_canonical_form, fetched from Special:EntityData rev 1620155198 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the theorem's subject, the disjunctive prime form, is the item's Blake canonical form"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Blake_canonical_form",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q16843005 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the theorem's subject, the disjunctive prime form, is the item's Blake canonical form"
     }
    ],
    "merged_into": "",
@@ -182051,6 +182947,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): code and label 'Boolean functions' re-read in the pinned MSC_2020.csv (sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7430892",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Schaefer's dichotomy theorem' (theorem about the theory of NP-completeness by Thomas J. Schaefer), enwiki sitelink en:Schaefer's_dichotomy_theorem, fetched from Special:EntityData rev 2217366491 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record attributes the characterisation to Schaefer; the item is Schaefer's dichotomy theorem, which builds on it"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Schaefer's_dichotomy_theorem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q7430892 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record attributes the characterisation to Schaefer; the item is Schaefer's dichotomy theorem, which builds on it"
     }
    ],
    "merged_into": "",
@@ -182333,6 +183243,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.27: Theorem P': a lower bound on the steps a basic RAM needs to reverse bits; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4918660",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bit-reversal permutation' (permutation that reverses binary numbers), enwiki sitelink en:Bit-reversal_permutation, fetched from Special:EntityData rev 2188827419 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a lower bound for bit reversal; the item is the bit-reversal permutation"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bit-reversal_permutation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4918660 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lower bound for bit reversal; the item is the bit-reversal permutation"
     }
    ],
    "merged_into": "",
@@ -182387,6 +183311,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.25: Theorem P: bit reversal needs Omega(log n) non-shift broadword steps, a lower bound; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4918660",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bit-reversal permutation' (permutation that reverses binary numbers), enwiki sitelink en:Bit-reversal_permutation, fetched from Special:EntityData rev 2188827419 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a lower bound for bit reversal; the item is the bit-reversal permutation"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Bit-reversal_permutation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4918660 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lower bound for bit reversal; the item is the bit-reversal permutation"
     }
    ],
    "merged_into": "",
@@ -182447,6 +183385,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.26: Theorem R': a lower bound on the steps a basic RAM needs for the ruler function; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q111940079",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'ruler function' (two closely related integers functions), enwiki sitelink en:Ruler_function, fetched from Special:EntityData rev 2306947427 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a lower bound for the ruler function"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Ruler_function",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q111940079 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lower bound for the ruler function"
     }
    ],
    "merged_into": "",
@@ -182508,6 +183460,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.25: Theorem R: the ruler function needs Omega(log log n) non-shift broadword steps, a lower bound; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q111940079",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'ruler function' (two closely related integers functions), enwiki sitelink en:Ruler_function, fetched from Special:EntityData rev 2306947427 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a lower bound for the ruler function"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Ruler_function",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q111940079 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lower bound for the ruler function"
     }
    ],
    "merged_into": "",
@@ -182640,6 +183606,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -182713,6 +183693,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -182773,6 +183767,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -182842,6 +183850,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -182909,6 +183931,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -182961,6 +183997,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: characterises functions whose BDD equals a ZDD; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: characterises functions whose BDD equals a ZDD; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -183034,6 +184084,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -183094,6 +184158,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q25305410",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Read-once function' (special type of Boolean function), enwiki sitelink en:Read-once_function, fetched from Special:EntityData rev 2568979653 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: optimal BDD orderings for read-once functions; the item is read-once functions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Read-once_function",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q25305410 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: optimal BDD orderings for read-once functions; the item is read-once functions"
     }
    ],
    "merged_into": "",
@@ -183189,6 +184267,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -183248,6 +184340,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q864155",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'binary decision diagram' (data structure), enwiki sitelink en:Binary_decision_diagram, fetched from Special:EntityData rev 2575499174 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a BDD-size bound; the item is the data structure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Binary_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-size bound; the item is the data structure"
     }
    ],
    "merged_into": "",
@@ -186159,6 +187265,27 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "entry name 'Number of threshold functions of n or fewer variables.' read in the OEIS JSON response of 2026-12-06 (research/inventory/pf0b-boolean-basics/data/oeis/A000609.json); terms compared in data/oeis_match-output.txt; match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): entry name 'Number of threshold functions of n or fewer variables.' re-read in the OEIS JSON fetched 2026-12-08 (digest in research/crosswalk/prefascicle-facets-second-reader/data/pins.sha256); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1064600",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'linear separability' (geometric property of a pair of sets of points in Euclidean geometry), enwiki sitelink en:Linear_separability, fetched from Special:EntityData rev 2541588226 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the record's alias names linearly separable Boolean functions; the item is the geometric property"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Linear_separability",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1064600 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the record's alias names linearly separable Boolean functions; the item is the geometric property"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A001529",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "entry name 'Number of NPN-equivalence classes of threshold functions of n or fewer variables.' (offset 0,2) read in the OEIS JSON fetched 2026-12-08T05:18:04Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 5 counts of threshold functions up to complementation and permutation, n = 0..6 (pf0b p.33), are A001529(0..6), 'NPN-equivalence classes of threshold functions of n or fewer variables'; counts instances of the concept; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -186756,6 +187883,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q219079",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'truth table' (Mathematical table used in logic), enwiki sitelink en:Truth_table, fetched from Special:EntityData rev 2520270791 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: a bead is a kind of truth table string; the item is truth tables"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Truth_table",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q219079 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a bead is a kind of truth table string; the item is truth tables"
     }
    ],
    "merged_into": "",
@@ -188340,6 +189481,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q8069463",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Zero-suppressed decision diagram' (kind of binary decision diagram), enwiki sitelink en:Zero-suppressed_decision_diagram, fetched from Special:EntityData rev 2568977732 2026-12-08T05:24:30Z (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); match strength is a classification judgement: the ZDD analogue of a bead; the item is the ZDD"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Zero-suppressed_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q8069463 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the ZDD analogue of a bead; the item is the ZDD"
     }
    ],
    "merged_into": "",
@@ -241266,6 +242421,51 @@
     "research/crosswalk/wikidata-7-2-1-generation/tools/write_facets.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/"
+  },
+  {
+   "path": "research/crosswalk/wikidata-oeis-7-1-boolean/",
+   "programme": "classification-crosswalk",
+   "title": "wikidata-oeis-7-1-boolean: investigation log (append-only)",
+   "log": "research/crosswalk/wikidata-oeis-7-1-boolean/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Of 101 Section 7.1 (7.1.1-7.1.4) concept records without a Wikidata facet, 70 now have one (80 facets: 5 exactMatch, 2 closeMatch, 5 broadMatch, 68 relatedMatch) with matching enwiki facets; 31 have no fitting or licensed item",
+     "evidence": "research/crosswalk/wikidata-oeis-7-1-boolean/data/placements.tsv; data/items-20261208.json; data/accuracy-check.tsv",
+     "assumptions": "match strengths are classification judgements (provisional); search by enwiki title only"
+    },
+    {
+     "kind": "observation",
+     "statement": "Knuth's Table 3/4 counts of Horn functions are OEIS A102897 and A193675; monotone self-dual functions A001206; self-dual functions 2^(2^(n-1)) = A001146(n-1); threshold functions up to NPN equivalence A001529",
+     "evidence": "research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-compare-output.txt; data/oeis-ids-20261208.json",
+     "assumptions": "terms n = 0..6 only, as printed in pf0b p.33"
+    },
+    {
+     "kind": "observation",
+     "statement": "Threshold functions up to permutation of variables (2, 4, 10, 34, 178, 1720, 590440, pf0b Table 4) returned no OEIS hit on 2026-12-08",
+     "evidence": "research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-20261208.json",
+     "assumptions": "OEIS search by terms; absence is not proof the sequence is unlisted under other terms"
+    },
+    {
+     "kind": "observation",
+     "statement": "On 2026-12-08 enwiki has no article titled Self-dual function, Threshold function, Canalizing function or Hidden weighted bit function; Beneš network redirects to Clos network",
+     "evidence": "research/crosswalk/wikidata-oeis-7-1-boolean/data/wikidata-pages-lookup.json",
+     "assumptions": "Special:ItemByTitle resolution only"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/accuracy_check.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/check_cues.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/items.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/lookup.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/lookup_pages.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/oeis.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/oeis_compare.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/select_family.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/write_facets.py",
+    "research/crosswalk/wikidata-oeis-7-1-boolean/tools/write_oeis.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-1-boolean/"
   },
   {
    "path": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/",

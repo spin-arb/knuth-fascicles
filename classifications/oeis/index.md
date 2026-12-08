@@ -146,6 +146,14 @@ Authority entry: [https://oeis.org/A001037](https://oeis.org/A001037)
 |---|---|---|---|---|
 | [Prime string](https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/) | mathematical-object | related | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) row A001037; counts binary Lyndon words (its comments); the binary case only; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (OEIS entry JSON fetched 2026-12-08, digest in [`research/crosswalk/printed-facets-second-reader/data/pins.sha256`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/pins.sha256)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
+## A001146
+
+Authority entry: [https://oeis.org/A001146](https://oeis.org/A001146)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/) | mathematical-object | related | (provisional) | entry name 'a(n) = 2^(2^n).' (offset 0,1) read in the OEIS JSON fetched 2026-12-08T05:18:04Z ([`research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json)); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's count 2^(2^(n-1)) of self-dual functions of n variables (Table 3, n = 1..6: 2, 4, 16, 256, 65536, 4294967296; pf0b p.18) is A001146(n-1) = 2^(2^(n-1)); index shift by one (the record's n = 0 value 0 has no counterpart); counts instances of the concept; match strength is a classification judgement |
+
 ## A001147
 
 Authority entry: [https://oeis.org/A001147](https://oeis.org/A001147)
@@ -153,6 +161,14 @@ Authority entry: [https://oeis.org/A001147](https://oeis.org/A001147)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Fullswap](https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/) | mathematical-object | related | (observed) | OEIS A001147 name read 2026-12-07: 'Double factorial of odd numbers: a(n) = (2*n-1)!! = 1*3*5*...*(2*n-1).' ([`research/crosswalk/facetless-first-placements/data/oeis/A001147.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/oeis/A001147.json)); pf9b p.1 counts the fullswaps on 26 letters as 25*23*...*3*1 = 7,905,853,580,625; A001147 = (2n-1)!! lists 7905853580625 as a(13) (data/oeis/A001147.json), so A001147(n) counts fullswaps on 2n letters; second reading 2026-12-07 ([`research/crosswalk/oeis-facets-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-facets-second-reader/README.md)): 7,905,853,580,625 read on pf9b p.1 (fasc9b.ps.gz digest matches the registry) and equal to A001147(13) in the oeisdata record |
+
+## A001206
+
+Authority entry: [https://oeis.org/A001206](https://oeis.org/A001206)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/) | mathematical-object | related | (provisional) | entry name 'Number of self-dual monotone Boolean functions of n variables.' (offset 0,3) read in the OEIS JSON fetched 2026-12-08T05:18:04Z ([`research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json)); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 3 'both' counts of monotone self-dual functions, n = 0..6 (pf0b p.33), are A001206(0..6), 'Number of self-dual monotone Boolean functions of n variables'; counts a subclass of the concept; match strength is a classification judgement |
 
 ## A001318
 
@@ -177,6 +193,14 @@ Authority entry: [https://oeis.org/A001511](https://oeis.org/A001511)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Ruler function rho x](https://spin-arb.github.io/knuth-fascicles/concepts/ruler-function/) | mathematical-object | close match | (observed) | OEIS A001511 name 'The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.' read 2026-12-08 (oeis.org JSON); basis read on pf1a ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz), sha256 9c86bfde…) p.8: the ruler function rho x, the number of trailing zeros of x; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf1a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader)); first reading: OEIS A001511 name read 2026-12-04: 'The ruler function: exponent of the highest power of 2 dividing 2n. Equivalently, the 2-adic valuation of 2n.'; match strength is a judgement |
+
+## A001529
+
+Authority entry: [https://oeis.org/A001529](https://oeis.org/A001529)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | mathematical-object | related | (provisional) | entry name 'Number of NPN-equivalence classes of threshold functions of n or fewer variables.' (offset 0,2) read in the OEIS JSON fetched 2026-12-08T05:18:04Z ([`research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json)); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 5 counts of threshold functions up to complementation and permutation, n = 0..6 (pf0b p.33), are A001529(0..6), 'NPN-equivalence classes of threshold functions of n or fewer variables'; counts instances of the concept; match strength is a classification judgement |
 
 ## A001532
 
@@ -478,6 +502,14 @@ Authority entry: [https://oeis.org/A102896](https://oeis.org/A102896)
 |---|---|---|---|---|
 | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | mathematical-object | related | (observed) | entry name 'Number of ACI algebras (or semilattices) on n generators with no annihilator.' read in the OEIS JSON response of 2026-12-06 ([`research/inventory/pf0b-boolean-basics/data/oeis/A102896.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A102896.json)); terms compared in data/oeis_match-output.txt; match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): entry name 'Number of ACI algebras (or semilattices) on n generators with no annihilator.' re-read in the OEIS JSON fetched 2026-12-08 (digest in [`research/crosswalk/prefascicle-facets-second-reader/data/pins.sha256`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/pins.sha256)); match judged agree ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
 
+## A102897
+
+Authority entry: [https://oeis.org/A102897](https://oeis.org/A102897)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | mathematical-object | related | (provisional) | entry name 'Number of ACI algebras (or semilattices) on n generators.' (offset 0,1) read in the OEIS JSON fetched 2026-12-08T05:18:04Z ([`research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json)); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 3 counts of Horn functions of n variables, n = 0..6 (pf0b p.33), are A102897(0..6), 'ACI algebras (semilattices) on n generators'; A193675's name ('Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions') identifies A102897's objects with Horn functions; counts instances of the concept; match strength is a classification judgement |
+
 ## A107739
 
 Authority entry: [https://oeis.org/A107739](https://oeis.org/A107739)
@@ -551,6 +583,14 @@ Authority entry: [https://oeis.org/A182105](https://oeis.org/A182105)
 |---|---|---|---|---|
 | [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/concepts/sat-restarts/) | technique | related | (observed) | entry name 'Number of elements merged by bottom-up merge sort.'; quoted terms compared with the entry data in [`research/crosswalk/oeis-named-sequences/data/oeis/id-A182105.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-named-sequences/data/oeis/id-A182105.json) (oeis.org JSON, sha256 864152db302f…, 2026-12-07): entry is the reluctant doubling (Luby) sequence: its references cite pre-fascicle 6A Section 7.2.2.2 eq. (97) and Fascicle 6 eq. (130), and its links Luby, Sinclair and Zuckerman 1993; match strength is a classification judgement |
 | [Reluctant doubling (Luby-Sinclair-Zuckerman restart sequence)](https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/) | sequence | exact match | (provisional) | OEIS A182105 read 2026-12-08 ([`research/inventory/concepts-satisfiability-monte-carlo/data/oeis-A182105.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-satisfiability-monte-carlo/data/oeis-A182105.json)): data 1,1,2,1,1,2,4,1,1,2,1,1,2,4,8,...; its references cite TAOCP 7.2.2.2 eq. (130) (Fascicle 6 p.80; Volume 4B p.264) and Luby, Sinclair and Zuckerman (1993); the same terms as eq. (130) on pf6a p.80. Note: its reference to Pre-Fascicle 6A gives eq. (97), not (130) as printed in the pinned draft |
+
+## A193675
+
+Authority entry: [https://oeis.org/A193675](https://oeis.org/A193675)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | mathematical-object | related | (provisional) | entry name 'Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions, under permutation of variables.' (offset 0,1) read in the OEIS JSON fetched 2026-12-08T05:18:04Z ([`research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-1-boolean/data/oeis-ids-20261208.json)); terms compared mechanically by tools/oeis_compare.py (data/oeis-compare-output.txt): the record's Table 4 counts of Horn functions up to permutation of variables, n = 0..6 (pf0b p.33), are A193675(0..6), whose name says 'inequivalent Horn functions, under permutation of variables'; counts instances of the concept; match strength is a classification judgement |
 
 ## A194847
 
