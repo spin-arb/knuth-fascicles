@@ -1,6 +1,6 @@
 # errata-resolution--all2-pre-resolution: log
 
-## 2026-12-08 10:45Z, frozen before any entry body is read for annotation or any row built
+## 2026-12-08 10:20Z, frozen before any entry body is read for annotation or any row built
 
 **Question.** Resolve every entry of Knuth's archival list `all2-pre.ps.gz` ("Errata to Volume 2
 (after 2010)": the notes he kept in his copy of the third edition from the 26th printing of 2011
