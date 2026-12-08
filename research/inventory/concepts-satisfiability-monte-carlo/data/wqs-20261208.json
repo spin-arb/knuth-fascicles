@@ -1,0 +1,268 @@
+{
+  "head" : {
+    "vars" : [ "title", "item", "itemLabel", "desc" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q205243"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "multiplicative function in number theory"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Möbius function"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Möbius function"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q831721"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "lemma proving that a set of events with limited dependence has positive probability of all happening together"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lovász local lemma"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lovász local lemma"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q856741"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mathematical formalization of a path that consists of a succession of random steps"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Random walk"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "random walk"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q918099"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "combinatorics theorem that any edge labeling of a sufficiently large complete graph contains monochromatic cliques"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ramsey's theorem"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ramsey's theorem"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1060343"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "set of vertices in a graph, no two of which are adjacent"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Independent set (graph theory)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "independent set"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1241487"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "randomized algorithm guaranteed to eventually produce correct or optimal results"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Las Vegas algorithm"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Las Vegas algorithm"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3321292"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "generalization of strings in computer science"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Trace monoid"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "trace monoid"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3333679"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "nonconstructive method for mathematical proofs"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Probabilistic method"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "probabilistic method"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4060686"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algorithm"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Belief propagation"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "belief propagation"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4724359"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "On constructing objects that obey a system of constraints with limited dependence"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Algorithmic Lovász local lemma"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algorithmic Lovász local lemma"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5691503"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algebraic structure with a ternary operation"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Heap (mathematics)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "heap"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6664524"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "method for solving problems in constraint satisfaction"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Local search (constraint satisfaction)"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "local search"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7961996"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "local search algorithm solving boolean satisfiability"
+      },
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "WalkSAT"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "WalkSAT"
+      }
+    } ]
+  }
+}

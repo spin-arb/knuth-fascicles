@@ -1,0 +1,22 @@
+id = "corollary-7-2-2-2w"
+label = "Corollary 7.2.2.2W (repeated random walks on 3SAT)"
+aliases = ["Corollary W (7.2.2.2)"]
+type = "theorem"
+summary = """K(4/3)^n independent runs of Algorithm P with N = 2n succeed on satisfiable ternary clauses with probability above 1 - e^(-K/2)."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "When Algorithm P is applied K(4/3)^n times with N = 2n to a satisfiable set of ternary clauses, its success probability exceeds 1 - e^(-K/2).", at = "pf6a:p79", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79" },
+  { kind = "proof", text = "Exercise 297 extracts more from eq. (129) than the proof of Theorem U does.", at = "pf6a:p79", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79" },
+  { kind = "example", text = "With K = 100, failure on a satisfiable instance has probability below 10^-21, so repeated failure is strong evidence of unsatisfiability.", at = "pf6a:p79", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79" }
+]
+relations = [
+  { rel = "analyses", to = "algorithm-7-2-2-2p", standing = "observed", evidence = "pf6a p.79 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "generalises", to = "theorem-7-2-2-2u", standing = "provisional", evidence = "judgement: the corollary sharpens Theorem U's single-run bound into a bound for repeated runs (pf6a p.79)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68W20", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10010061.10010065", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures → Random walks and Markov chains' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
+]
+merged_into = ""

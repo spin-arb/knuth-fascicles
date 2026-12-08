@@ -1,0 +1,26 @@
+id = "theorem-7-2-2-2u"
+label = "Theorem 7.2.2.2U (random walk on satisfiable 3SAT)"
+aliases = ["Theorem U (7.2.2.2)", "Schoening's theorem"]
+type = "theorem"
+summary = """On satisfiable clauses of length at most 3, a run of Algorithm P with N = n succeeds with probability Omega((3/4)^n / n)."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If the clauses are satisfiable and each has at most three literals, Algorithm P succeeds with probability Omega((3/4)^n/n) after at most n flips.", at = "pf6a:p78", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.78" },
+  { kind = "proof", text = "Complement variables so that 0...0 is a solution (every clause then has a negative literal); X_t = number of 1s after t flips. Dominate X_t by a walk Y_t that steps down only when the flipped literal is the lowest-subscript negative one (penalising shorter clauses further), so X_t <= Y_t and Pr(X_t = 0) >= Pr(Y_t = 0), with Pr(down) = 1/3, Pr(up) = 2/3 while Y_t > 0.", at = "pf6a:p78", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.78" },
+  { kind = "formula", text = "Walks from Y_0 = q to a first zero after p ups and p+q downs are counted by the ballot number C_{p,p+q-1} = (q/(2p+q)) binom(2p+q, p) (eq. (128), from Eq. 7.2.1.6-(23)); hence the probability f(p,q) = 2^-n binom(n,q) (q/(2p+q)) binom(2p+q,p) (1/3)^(p+q) (2/3)^p (eq. (129)).", at = "pf6a:p78", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.78" },
+  { kind = "proof", text = "Each (p,q) gives a lower bound; exercise 296 obtains Theorem U by taking p = q close to n/3.", at = "pf6a:p79", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79" },
+  { kind = "cost", text = "Repeating Algorithm P K n (4/3)^n times, for large enough K, almost surely finds a solution of satisfiable ternary clauses.", at = "pf6a:p79", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79" },
+  { kind = "history", text = "U. Schoning, Algorithmica 32 (2002), 615-623, found that the walk does surprisingly well on 3SAT.", at = "pf6a:p78", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.78" }
+]
+relations = [
+  { rel = "analyses", to = "algorithm-7-2-2-2p", standing = "observed", evidence = "pf6a p.78 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "ballot-number", standing = "observed", evidence = "pf6a p.78 (eq. (128)) (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60G50", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Sums of independent random variables; random walks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10010061.10010065", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures → Random walks and Markov chains' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
+]
+merged_into = ""

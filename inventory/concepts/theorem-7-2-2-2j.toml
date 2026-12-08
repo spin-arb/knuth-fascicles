@@ -1,0 +1,23 @@
+id = "theorem-7-2-2-2j"
+label = "Theorem 7.2.2.2J (Shearer's degree bound for the Local Lemma)"
+aliases = ["Theorem J (7.2.2.2)", "symmetric Local Lemma"]
+type = "theorem"
+summary = """If every vertex of G has degree at most d > 1, then (p,...,p) is in R(G) for p <= (d-1)^(d-1)/d^d."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If every vertex of G has degree <= d, where d > 1, then (p,...,p) is in R(G) whenever p <= (d-1)^(d-1)/d^d.", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "proof", text = "An inductive argument (exercise 317).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "formula", text = "The condition holds whenever p <= 1/(ed) (exercise 319).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "history", text = "J. B. Shearer, Combinatorica 5 (1985), 241-245, who also determined the exact extent of R(G) for every graph (Theorem S).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" }
+]
+relations = [
+  { rel = "specialises", to = "lemma-7-2-2-2l", standing = "observed", evidence = "pf6a p.82 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05D40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C69", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q831721", match = "narrowMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: enwiki article 'Lovász local lemma' is about Q831721 ('Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the symmetric degree form of the lemma" },
+  { scheme = "wikipedia", code = "en:Lovász local lemma", match = "narrowMatch", standing = "provisional", evidence = "enwiki sitelink of Q831721 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the symmetric degree form of the lemma" }
+]
+merged_into = ""

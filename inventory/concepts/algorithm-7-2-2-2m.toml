@@ -1,0 +1,31 @@
+id = "algorithm-7-2-2-2m"
+label = "Algorithm 7.2.2.2M (Local resampling)"
+aliases = ["Algorithm M (7.2.2.2)", "Moser-Tardos algorithm", "algorithmic Local Lemma"]
+type = "algorithm"
+summary = """Moser and Tardos's constructive Local Lemma: while some bad event holds, resample the variables it depends on."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Input: events A1...Am, each a function of the variables {xk : k in Xi_j} for a given subset Xi_j of {1,...,n}, and probabilities pi_k. Output: x1...xn making no event true; it may loop forever.", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "method", text = "M1-M3: set each xk to 1 with probability pi_k independently; while some event Aj is true (chosen in any way), resample every xk with k in Xi_j; stop when no event holds. Binary variables are only a convenience: any independent discrete distributions work.", at = "pf6a:p83", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.83" },
+  { kind = "assumption", text = "Each Ai holds with probability <= pi under the given distribution (for the event 'x3 != x5', pi >= pi_3(1-pi_5) + (1-pi_3)pi_5), and (133) holds for a graph G with i -- j whenever Xi_i ∩ Xi_j is nonempty; a lopsidependency graph may need fewer edges (exercise 351).", at = "pf6a:p83", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.83" },
+  { kind = "example", text = "Two case studies with m = 6 events A-F on n = 7 fair bits, Aj depending on two adjacent bits and true with probability 1/4: Case 1 bad when the pair is '10' (solutions: sorted bit strings), Case 2 when it is '11' (no two consecutive 1s). The resampling sequence BCEBAFDC is an empilement (150) and equals EFBCDBCA as a trace if each variable has its own random stream.", at = "pf6a:p88", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.88" },
+  { kind = "cost", text = "Case 1 runs much faster than Case 2 although each diagram has the same probability (1/2)^7 (1/4)^8: in Case 2 competing true events make any particular diagram less likely. Worst-case bounds come from situations like Case 1; an empilement occurs with probability at most the product of the events' bounds (using the FKG inequality for positively correlated events in one layer).", at = "pf6a:p89", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.89" },
+  { kind = "formula", text = "When p is in R(G) the running time is maximized by events B1...Bm with the extreme distribution (148), for which sum_N Pr(N resamplings) z^N = M*_G(1)/M*_G(z) with M*_G(z) = M_G(p1 z,...,pm z) (eqs. (149), (151)).", at = "pf6a:p89", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.89" },
+  { kind = "history", text = "R. Moser and G. Tardos, JACM 57 (2010), 11:1-11:15: the Local Lemma's patterns can be computed efficiently by an algorithm analogous to WalkSAT.", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" }
+]
+relations = [
+  { rel = "solves", to = "lemma-7-2-2-2l", standing = "provisional", evidence = "judgement: the algorithm constructs the outcome whose existence Lemma L asserts (pf6a p.82-83); recorded with solves as the nearest relation" },
+  { rel = "variant-of", to = "algorithm-7-2-2-2w", standing = "provisional", evidence = "judgement: the text calls it analogous to WalkSAT (p.82)" },
+  { rel = "requires", to = "trace-monoid", standing = "observed", evidence = "pf6a p.83, 88 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "fkg-inequality", standing = "observed", evidence = "pf6a p.89 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05D40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003648.10003671", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10010061", match = "relatedMatch", standing = "provisional", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q4724359", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: enwiki article 'Algorithmic Lovász local lemma' is about Q4724359 ('algorithmic Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the Moser-Tardos resampling algorithm, credited on p.82" },
+  { scheme = "wikipedia", code = "en:Algorithmic Lovász local lemma", match = "exactMatch", standing = "provisional", evidence = "enwiki sitelink of Q4724359 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the Moser-Tardos resampling algorithm, credited on p.82" }
+]
+merged_into = ""

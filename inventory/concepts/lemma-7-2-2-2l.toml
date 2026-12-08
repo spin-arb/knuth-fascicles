@@ -1,0 +1,29 @@
+id = "lemma-7-2-2-2l"
+label = "Lemma 7.2.2.2L (the Local Lemma)"
+aliases = ["Lemma L (7.2.2.2)", "Lovasz Local Lemma", "lopsided Local Lemma", "LLL"]
+type = "theorem"
+summary = """If each bad event has small probability given the avoidance of any set of events it is not adjacent to in a graph G, all bad events can be avoided simultaneously when the bounds lie in R(G)."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Let A1...Am be events, G a graph on {1,...,m}, and p1...pm numbers with Pr(Ai | ~Aj1 ∩ ... ∩ ~Ajk) <= pi whenever k >= 0 and i is adjacent to none of j1...jk (eq. (133)). Then Pr(~A1 ∩ ... ∩ ~Am) > 0 whenever (p1,...,pm) lies in a set R(G).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "definition", text = "The Aj are 'bad' events; G is a lopsidependency graph. Lovasz's original dependency graph required equality '= pi' in (133).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "formula", text = "For G = K_m, R(G) = {p >= 0 : p1 + ... + pm < 1}, the smallest possible; for the empty graph, R(G) = {0 <= pj < 1}, the largest. Adding an edge shrinks R(G); R(G) is closed under decreasing coordinates.", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "definition", text = "Exact form: R(G) is the set of nonnegative vectors (p1,...,pm) with M_G(p'1,...,p'm) > 0 for all 0 <= p'j <= pj, where M_G is the Mobius polynomial of G; consistent with Lemma L by Theorem S.", at = "pf6a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.87" },
+  { kind = "definition", text = "The slack delta of p with respect to G: 1 + delta is the smallest real root of M_G(p1 z,...,pm z) = 0. p is in R(G) iff the slack is positive, and then (1+eps)p stays in R(G) for eps < delta.", at = "pf6a:p88", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.88" },
+  { kind = "proof", text = "By Pringsheim's theorem (exercise 348) the series 1/M_G(pz), with nonnegative coefficients summing traces of length n, converges for z < 1 + delta.", at = "pf6a:p88", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.88" },
+  { kind = "history", text = "Introduced by L. Lovasz early in the 1970s; first published as a lemma on pp.616-617 of Erdos and Lovasz, Infinite and Finite Sets, Colloq. Math. Soc. Janos Bolyai 10 (1975), 609-627; the lopsided form is due to P. Erdos and J. Spencer, Discrete Applied Math. 30 (1991), 151-154.", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" }
+]
+relations = [
+  { rel = "generalises", to = "probabilistic-method", standing = "provisional", evidence = "judgement: the Local Lemma extends the positive-probability argument of p.81 to dependent events" },
+  { rel = "requires", to = "conditional-probability", standing = "observed", evidence = "pf6a p.82 (eq. (133)) (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "mobius-polynomial-of-graph", standing = "observed", evidence = "pf6a p.87 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05D40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003646", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Extremal graph theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q831721", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: enwiki article 'Lovász local lemma' is about Q831721 ('Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the lemma as stated on p.82 in its lopsided form" },
+  { scheme = "wikipedia", code = "en:Lovász local lemma", match = "exactMatch", standing = "provisional", evidence = "enwiki sitelink of Q831721 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the lemma as stated on p.82 in its lopsided form" }
+]
+merged_into = ""

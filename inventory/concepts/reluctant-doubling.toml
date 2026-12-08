@@ -1,0 +1,26 @@
+id = "reluctant-doubling"
+label = "Reluctant doubling (Luby-Sinclair-Zuckerman restart sequence)"
+aliases = ["Luby sequence", "reluctant doubling sequence"]
+type = "sequence"
+summary = """The sequence 1,1,2,1,1,2,4,... of powers of 2 used as a universal restart schedule for randomized algorithms with unknown best cutoff."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "S1, S2, ... = 1, 1, 2, 1, 1, 2, 4, 1, 1, 2, 1, 1, 2, 4, 8, 1, ... (eq. (130)); every term is a power of 2.", at = "pf6a:p80", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.80" },
+  { kind = "formula", text = "S(n+1) = 2 S(n) if the value S(n) has already occurred an even number of times, otherwise S(n+1) = 1. Generator: (u1,v1) = (1,1); (u(n+1), v(n+1)) = (un & -un = vn ? (un + 1, 1) : (un, 2vn)) (eq. (131)), and S(n) = v(n); the pairs run (1,1), (2,1), (2,2), (3,1), (4,1), (4,2), (4,4), (5,1), ...", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" },
+  { kind = "method", text = "Run the randomized algorithm (e.g. Algorithm W) with N = cS1, cS2, cS3, ... until success, where c is a constant, ideally a best guess at the optimum cutoff N*.", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" },
+  { kind = "theorem", text = "The expected running time X obtained this way exceeds the optimum by at most a factor O(log X) (exercise 308); other sequences share the property and are sometimes better (exercise 311).", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" },
+  { kind = "history", text = "M. Luby, A. Sinclair and D. Zuckerman, Information Proc. Letters 47 (1993), 173-180.", at = "pf6a:p80", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.80" },
+  { kind = "data", text = "The same sequence schedules the agility-threshold checks of literal flushing in Algorithm C (exercise 293).", at = "pf6a:p77", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.77" }
+]
+relations = [
+  { rel = "applied-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a p.81 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "sat-restarts", standing = "provisional", evidence = "judgement: the p.77 use inside the flushing schedule of Algorithm C ties it to the restart machinery recorded there" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W20", match = "broadMatch", standing = "provisional", evidence = "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68W40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003648.10003671", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "oeis", code = "A182105", match = "exactMatch", standing = "provisional", evidence = "OEIS A182105 read 2026-12-08 (research/inventory/concepts-satisfiability-monte-carlo/data/oeis-A182105.json): data 1,1,2,1,1,2,4,1,1,2,1,1,2,4,8,...; its references cite TAOCP 7.2.2.2 eq. (130) (Fascicle 6 p.80; Volume 4B p.264) and Luby, Sinclair and Zuckerman (1993); the same terms as eq. (130) on pf6a p.80. Note: its reference to Pre-Fascicle 6A gives eq. (97), not (130) as printed in the pinned draft" }
+]
+merged_into = ""
