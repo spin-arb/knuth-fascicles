@@ -19,7 +19,7 @@ relations = [
   { rel = "applied-to", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.2-5 (sources/registry.tsv:fasc5c.ps.gz); also programs.html entry DLX1 (sources/registry.tsv:programs.html)" },
   { rel = "applied-to", to = "xcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.24-26 (sources/registry.tsv:fasc5c.ps.gz)" },
   { rel = "applied-to", to = "mcc-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.31-34 (sources/registry.tsv:fasc5c.ps.gz)" },
-  { rel = "applied-to", to = "discrete-dissection", standing = "provisional", evidence = "pf9b p.20 margin index hints: dancing links" },
+  { rel = "applied-to", to = "discrete-dissection", standing = "observed", evidence = "read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.20: the five dissection cases that need it use a rudimentary bipartite matching algorithm, such as dancing links (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf9b p.20 margin index hints: dancing links)" },
   { rel = "requires", to = "doubly-linked-list", standing = "observed", evidence = "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): builds on the deletion operation of Eq. 2.2.5" },
   { rel = "applied-to", to = "backtracking", standing = "observed", evidence = "pf5c:7.2.2.1 p.1 (sources/registry.tsv:fasc5c.ps.gz): motivation is that backtrack algorithms must undo their changes" },
   { rel = "attributed-to", to = "person:h-hitotumatu", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): Hitotumatu and Noshita, IPL 8 (1979)" },

@@ -18,7 +18,7 @@ relations = [
   { rel = "requires", to = "primary-and-secondary-items", standing = "observed", evidence = "pf5c:7.2.2.1 p.43 (sources/registry.tsv:fasc5c.ps.gz): a new secondary item excludes one half of a bipair" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+  { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "observed", evidence = "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.43: bipairs: two pairs of disjoint options covering the same items, so one half can be exchanged for the other in any exact cover; a property of combinatorial covers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

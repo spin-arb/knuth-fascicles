@@ -1,0 +1,24 @@
+PASS  ground truths agree: Fermat-power multiplier == mex table for x, y < 64  
+PASS  printed p.72 values: 2(x)2=3, 2(x)4=8, 4(x)4=6, 2(x)8=12, 4(x)8=11, 8(x)8=13  
+PASS  nim-multiplication#3 half-word recursion (with 1-bit base F(x)F = 3) vs both ground truths  
+PASS  nim-multiplication#3 multiplication by a byte constant acts bytewise (300 random x, c)  
+PASS  field laws on 300 random 64-bit triples  
+PASS  exercise 10: 2^(2^n) (x) y = 2^(2^n) y for y < 2^(2^n), n <= 5 (random)  
+PASS  answer 10 printed Q_1, Q_2, Q_3 = R_2 reproduced by the printed recursion  
+PASS  nim-multiplication#6 row-vector reading reproduces x(x)2^n for all n < 32; column reading holds at n=1 and fails from n=2  column reading per n=1..5: [True, False, False, False, False]
+PASS  nim-multiplication#8 byte i of printed q_j equals 2^i (x) 2^j (all j = 1..7, i = 0..7)  
+PASS  nim-multiplication#8 recipe 'byte i = 2^i (x) c' gives x (x) c for all 256 c (20 random x each)  
+PASS  nim-multiplication#11 answer 12: x' < F and the two expressions agree for every 0 < x < 2^16 (F = 2^8)  
+PASS  nim-multiplication#11 x (x) (1/x) = 1 for all 0 < x < 2^16  
+PASS  nim-multiplication#11 x (x) (1/x) = 1 on 500 random 64-bit x  
+PASS  nim-multiplication#11 1/x = x^(2^64-2) for 60 random x  
+PASS  nim#5 exercise 13 characterisation inductively consistent, k=4, piles < 16 (replacement values < 16)  losing=256, inconsistent=0
+PASS  nim#5 exercise 13 characterisation inductively consistent, k=5, piles < 8 (replacement values < 16)  losing=256, inconsistent=0
+PASS  cap check: from 3000 random k=4 positions with piles < 16, no move that sets a pile to 16..63 reaches a losing position  0
+PASS  nim#5 printed example: from (7,5,0,5) the only winning move is to (7,5,6,3)  
+PASS  nim#6 (k,F)=(4,16): |P| = F^(k-2), closed under nim sum and scaling, min distance 3  |P|=256 dmin(sampled)=3
+PASS  nim#6 (k,F)=(5,16): |P| = F^(k-2), closed under nim sum and scaling, min distance 3  |P|=4096 dmin(sampled)=3
+PASS  nim#6 (k,F)=(5,4): |P| = F^(k-2), closed under nim sum and scaling, min distance 3  |P|=64 dmin(sampled)=3
+PASS  nim#6 k=6, F=4: every losing position with piles < 4 has a_6 = 0  |P|=64
+
+22 of 22 checks pass
