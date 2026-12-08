@@ -1,14 +1,14 @@
-id = "errata-resolution--all2-pre-resolution"
+id = "reproduce-and-verify--pf0-pf1-concept-locators-second-reader"
 holder = "claude-code"
-instance = "33f44bdfdd88cc12"
-session = "3ddbcdd3b629"
-claimed_at = "2026-12-08T10:19:16+00:00"
-expires = "2026-12-08T16:19:16+00:00"
-owned_paths = ["research/errata/all2-pre-resolution/", "inventory/errata/all2-pre.ps.gz"]
-mechanisms = ["errata:all2-pre.ps.gz"]
-programmes = ["errata-resolution"]
-question = "Resolve every entry of Knuth's 2011-2021 Volume 2 (3rd ed.) change list all2-pre.ps.gz into inventory rows located by the v2 contents spans, as all1-pre was"
-draws_on = ["frontier/claims/errata-v2-v3-earlier-changes.toml@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
-checkpoint = "claude/project-thread-ttmffv"
+instance = "c9737ac97b04e31e"
+session = "5e1a41a14711"
+claimed_at = "2026-12-08T10:19:23+00:00"
+expires = "2026-12-08T13:19:23+00:00"
+owned_paths = ["research/verify/pf0-pf1-concept-locators-second-reader/"]
+mechanisms = ["verify:second-reader:fascicle-inventory--printed-pf0-pf1-concept-locators"]
+programmes = ["reproduce-and-verify"]
+question = "Do the 20 sampled printed locators of fascicle-inventory--printed-pf0-pf1-concept-locators hold when a different participant re-reads the pinned pf0a/pf0b/pf0c/pf1a/pf1b drafts and the printed errata (>= 18 of 20)?"
+draws_on = ["research/inventory/printed-pf0-pf1-concept-locators/data/second-reader-sample.tsv@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
+checkpoint = "claude/project-thread-akweej"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
 released = false
