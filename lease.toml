@@ -1,0 +1,14 @@
+id = "fascicle-inventory--pf0a-concepts"
+holder = "claude-code"
+instance = "a6f02972acd0d69f"
+session = "1237fd4c67da"
+claimed_at = "2026-12-08T01:09:56+00:00"
+expires = "2026-12-08T07:09:56+00:00"
+owned_paths = ["research/inventory/pf0a-concepts/", "research/inventory/pf0a-concepts"]
+mechanisms = ["pf0a:7:defines"]
+programmes = ["fascicle-inventory"]
+question = "Which concepts does pre-fascicle 0a (Section 7 draft) define that the inventory has not recorded, and what located content, relations and facets do they carry?"
+draws_on = ["research/inventory/pf0a-combinatorial-intro@2e90db28414205ac372cd984073774c6fd1d373b"]
+checkpoint = "claude/project-thread-y8nfc6"
+base = "2e90db28414205ac372cd984073774c6fd1d373b"
+released = false
