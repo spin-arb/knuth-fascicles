@@ -7,4 +7,4 @@ expires = "2026-12-08T07:16:08+00:00"
 owned_paths = []
 mechanisms = ["verify:contested-placements"]
 base = "90ef992d55a3625fdd6cafe0ac7bea434217166a"
-released = false
+released = true
