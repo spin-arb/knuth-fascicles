@@ -1,0 +1,67 @@
+# Melding of BDDs
+
+> The product of two decision diagrams: the meld of nodes (v,l,h) and (v',l',h') branches on min(v, v') and melds the corresponding children; the melded diagram represents the ordered pair (f, g), and mapping its four sinks to constants and reducing yields any binary Boolean combination of f and g.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/concepts/bdd-melding/
+
+Concept `bdd-melding`, type technique.
+
+# Melding of BDDs
+
+The product of two decision diagrams: the meld of nodes (v,l,h) and (v',l',h') branches on min(v, v') and melds the corresponding children; the melded diagram represents the ordered pair (f, g), and mapping its four sinks to constants and reducing yields any binary Boolean combination of f and g.
+
+- **Record**: `bdd-melding` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/bdd-melding.toml))
+- **Type**: technique
+- **Aliases**: meld, product of BDDs, apply operation (product construction)
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/7.1.4/), p. 16 (draft pagination); observed): For nodes alpha = (v,l,h), alpha' = (v',l',h') not both sinks: alpha meld alpha' = (v, l meld l', h meld h') if v = v'; (v, l meld alpha', h meld alpha') if v \< v'; (v', alpha meld l', alpha meld h') if v \> v' (eq. (37)).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz) p.16
+
+### How it works
+
+- **method** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/7.1.4/), p. 17 (draft pagination); observed): Naive synthesis: tabulate all B(f)B(g) melds, relabel the four sinks, reduce with Algorithm R; generating only melds reachable from the root brings time to O(B(f meld g)), but space stays B(f)B(g), and BDD work fails by 'spaceout' more often than by timeout.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz) p.17
+
+### Results
+
+- **theorem** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/7.1.4/), p. 17 (draft pagination); observed): Nodes of f meld g are beads of the ordered pair of truth tables (one above the other); the four sinks are the pairs 00, 01, 10, 11 (eq. (39)). Replacing them by FALSE, FALSE, FALSE, TRUE and reducing gives f AND g; by FALSE, TRUE, TRUE, FALSE gives f XOR g; every binary combination has at most B(f meld g) nodes.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz) p.17
+- **formula** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/7.1.4/), p. 17 (draft pagination); observed): B(f meld g) \<= B(f) B(g); in practice usually nearer B(f) + B(g) (exercise 60 gives a sharper bound; exercises 59(b) and 63 show quadratic growth).
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz) p.17
+- **formula** ([pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/) [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/7.1.4/), p. 23 (draft pagination); observed): Recursive form: with v = min(fv, gv) and f = (xv ? fl : fh), g = (xv ? gl : gh), f op g = (xv ? fl op gl : fh op gh) (eqs. (52)-(53)); fl, fh here are taken with respect to the common v, not f's own first variable.
+  Evidence: [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz) p.23
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/pf1b/7.1.4/) |
+| defines (unit record) | v4f1 [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/works/v4f1/7.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/concepts/binary-decision-diagram/) | (observed) | pf1b p.16 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz)) |
+| → requires | [Algorithm R (Reduction to a BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/concepts/algorithm-7-1-4r/) | (observed) | pf1b p.17 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz)) |
+| ← implemented by | [Algorithm S (Breadth-first synthesis of BDDs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/concepts/algorithm-7-1-4s/) | (observed) | pf1b p.19 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz)) |
+| ← implemented by | [Top-down BDD synthesis with memoization (AND(f, g) and its kin)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/concepts/bdd-synthesis-recursion/) | (observed) | pf1b p.23 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz)) |
+| ← required by | [Theorem J- (jump-down can square a BDD base)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/concepts/theorem-7-1-4j-minus/) | (observed) | pf1b p.40 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/sources/#src-fasc1b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/classifications/msc2020/) | [`68P05`](https://zbmath.org/classification/?q=cc%3A68P05) Data structures | related | (observed) | code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 ([`research/crosswalk/pf1b-msc-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1b-msc-second-reader)): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/classifications/msc2020/) | [`06E30`](https://zbmath.org/classification/?q=cc%3A06E30) Boolean functions | related | (observed) | code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 ([`research/crosswalk/pf1b-msc-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1b-msc-second-reader)): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-114/classifications/acm-ccs-2012/) | `10010147.10010148.10010149.10010160` | related | (provisional) | concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Boolean algebra algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
