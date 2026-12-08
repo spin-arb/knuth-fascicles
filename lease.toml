@@ -11,4 +11,4 @@ question = "Resolve every entry of the archival list all1-pre.ps.gz (Volume 1 3r
 draws_on = ["research/errata/v1-v3-contents-units/@fe398aa2b7d9b1ef6c67d9691fded8a3999920e3", "research/errata/all4a-pre-resolution/@fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"]
 checkpoint = "claude/project-thread-e9qpe3"
 base = "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"
-released = false
+released = true
