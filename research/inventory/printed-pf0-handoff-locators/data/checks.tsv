@@ -1,0 +1,6 @@
+check	concept	subject	comparison	result
+b	langford-pairs	all4a-pre.ps.gz:232	p.515 unit v4a:7 (observed): In answer 8, Skolem's variant of the problem becomes the problem of exercise 2.	agree
+b	two-sat	all4a-pre.ps.gz:269	p.544 unit v4a:7.1.1 (observed): Answer 54 is replaced by a short argument that a strong component containing x and not-x is closed under complementation.	agree
+b	implication-digraph	all4a-pre.ps.gz:269	p.544 unit v4a:7.1.1 (observed): Answer 54 is replaced by a short argument that a strong component containing x and not-x is closed under complementation.	agree
+b	langford-pairs	all4a-pre.ps.gz:14	p.3 unit v4a:7 (observed): Display (4), a long letter sequence used as an opening example, is replaced by a corrected sequence.	agree
+b	langford-pairs	all4a-pre.ps.gz:51	p.36 unit v4a:7 (observed): Exercise 5's condition is reworded: exactly k entries that are not k appear between the two k's (instead of saying the two k's are k positio	agree

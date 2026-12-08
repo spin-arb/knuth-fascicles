@@ -16,7 +16,7 @@ theorems = []
 figures = []
 tables = []
 exercises = { count = "unknown", ranges = [] }
-defines = ["algorithm-7b", "algorithm-7h", "bipartite-graph", "corollary-7h", "directed-graph", "graph", "graph-algebra", "graph-coloring", "graphical-degree-sequence", "hamiltonian-cycle-problem", "hypergraph", "independent-set", "lemma-7m", "orthogonal-latin-squares", "sgb-word-graph", "stanford-graphbase", "theorem-7b"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
+defines = ["algorithm-7b", "algorithm-7h", "bipartite-graph", "corollary-7h", "directed-graph", "graph", "graph-algebra", "graph-coloring", "graphical-degree-sequence", "hamiltonian-cycle-problem", "hypergraph", "independent-set", "lemma-7m", "orthogonal-latin-squares", "sgb-word-graph", "stanford-graphbase", "theorem-7b", "langford-pairs"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"
