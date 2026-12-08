@@ -11,4 +11,4 @@ question = "Do the computed claims of Fascicle 2's Section 7.2.1.1 de Bruijn and
 draws_on = ["d2f746dcf23423cd70998537467d6ff57df191f0:research/inventory/debruijn-operative-readback"]
 checkpoint = "claude/project-thread-oeu8xn"
 base = "d2f746dcf23423cd70998537467d6ff57df191f0"
-released = false
+released = true
