@@ -11,4 +11,4 @@ question = "Carry the 59 concept records that name only draft units although a p
 draws_on = ["research/inventory/printed-7-2-1-concept-locators@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb", "research/inventory/printed-pf5-pf6-concept-locators@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb", "research/inventory/printed-pf0-pf1-concept-locators@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb", "research/inventory/printed-pf7a-concept-locators@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb", "research/synthesis/coverage-feda89@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"]
 checkpoint = "claude/project-thread-ayj41j"
 base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
-released = false
+released = true
