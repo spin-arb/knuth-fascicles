@@ -6,13 +6,13 @@ summary = """Algorithms that maintain a partition of a set under merging of bloc
 defined_in = []
 occurs_in = ["pf9b:7.2.2.8", "pf12a:7.4.1.1"]
 relations = [
-  { rel = "applied-to", to = "enigma-machine", standing = "provisional", evidence = "pf9b p.7 margin index hints: union-find algorithm" },
+  { rel = "applied-to", to = "enigma-machine", standing = "observed", evidence = "read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.7: an equivalence (union-find) algorithm such as Algorithm 2.3.3E deduces all consequences of the plugboard equivalences in the Enigma toy problem (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader; first reading: pf9b p.7 margin index hints: union-find algorithm)" },
   { rel = "applied-to", to = "connected-component", standing = "observed", evidence = "pf12a:7.4.1.1 p.1 (sources/registry.tsv:fasc12a.ps.gz): Algorithm 2.3.3E regarded as an algorithm to determine the connected components of a graph given as individual equivalences" }
 ]
 facets = [
   { scheme = "wikidata", code = "Q1259393", match = "closeMatch", standing = "observed", evidence = "Wikidata Q1259393 rev 2575457396 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'disjoint-set data structure', description 'data structure that keeps track of a set of elements partitioned into a number of disjoint (nonoverlapping) subsets'; the item is the data structure; Knuth's record is the family of algorithms operating on it" },
   { scheme = "wikipedia", code = "en:Disjoint-set_data_structure", match = "closeMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1259393 (rev 2575457396), title resolved by the Wikipedia API on 2026-12-04" },
-  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68P05 Data structures" }
+  { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "observed", evidence = "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.1: Section 7.4.1.1 'Union-find algorithms' opens with connectedness; pf9b p.7 names Algorithm 2.3.3E 'also known as a union-find algorithm' as deducing all consequences of simple equivalences; a disjoint-set data structure, inside Data structures; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
