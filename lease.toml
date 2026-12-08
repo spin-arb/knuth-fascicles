@@ -10,4 +10,4 @@ programmes = ["fascicle-inventory"]
 question = "Concept records that name a pf5b/pf5c/pf6a draft unit but locate no content there, so #178 left their v4f5/v4f6/v4b counterparts unknown (16 decisions; langford-pairs is held by the pf0 handoff). Read those drafts for each concept, record located content items, and carry them to the printed units by the #178 rule, or state why there is none."
 checkpoint = "claude/project-thread-wf1wyy"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
-released = false
+released = true
