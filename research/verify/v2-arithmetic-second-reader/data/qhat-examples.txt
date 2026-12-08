@@ -1,0 +1,2 @@
+b=10 n=2 u=189 digits(u, high first)=[1, 8, 9] v=19 digits(v)=[1, 9] u<b*v:True q=9 r=18 h=18 (h-q=9) H=9 (H-q=0) R=u-H*v=18 -> 18 v_(n-1)=1 v_1=1 (b-1)/2=4.5 normalized=False
+b=3 n=3 u=45 digits(u, high first)=[1, 2, 0, 0] v=16 digits(v)=[1, 2, 1] u<b*v:True q=2 r=13 h=5 (h-q=3) H=3 (H-q=1) R=u-H*v=-3 -> 13 v_(n-1)=1 v_1=2 (b-1)/2=1.0 normalized=True
