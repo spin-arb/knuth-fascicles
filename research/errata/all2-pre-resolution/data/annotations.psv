@@ -1,0 +1,165 @@
+5|@p|typo|none|A misspelling of "background" on the back flap of the dust jacket (the list's page 0) is corrected.
+6|@p|wording|none|A remark just before the author's signature in the preface now says nobody else noticed, rather than nobody.
+7|@p|exercise|none|In the notes on the exercises, the example of a rating changes from 45 to 40.
+8|@p|new-text|none|The notes on the exercises add that ratings of 46 and above mark open research problems, graded by how many different attacks they have resisted.
+9|@p|exercise|none|Exercise 3 of the notes on the exercises is rerated as mathematical, M34 instead of 34 (paired with the p.538 change to its answer on the same day).
+10|ex-1|wording|none|Exercise 1 of Section 3.1 (ways to get a random digit without a computer) changes one option's wording from the digit a friend names to that digit; the head is printed out of page order, between pages xi and xiii.
+11|@p|cross-ref|none|The contents give Section 4.5.4 a new starting page, 380 instead of 379 (the new exercise 4.5.3-52 pushes it a page later).
+12|p|wording|none|The tail of a quoted remark about randomness on p.3 (ending with rap music and noise) is cut short.
+13|p|wording|none|A sentence about when the overflow toggle is on after program (2) is turned around so that the condition on the result comes first.
+14|thm-A|wording|none|The argument after Theorem A (maximum period of a linear congruential sequence) is now headed Proof.
+15|p|math|none|The period-related integer lambda is now defined as the smallest positive integer with the property, in two places.
+16|thm-C|math|none|Theorem C gains an opening hypothesis that p is a prime.
+17|p|math|none|Just before display (4) on potency, the integer s is the least positive integer with the property.
+18|p|wording|none|Two lines after (14), "overhead" becomes "additional overhead".
+19|ex-19|exercise|none|Exercise 19 of Section 3.2.2 is rerated M40 (was M41), and a phrase says the sequence is specified by the first two columns of a table rather than the first.
+20|ex-38|new-exercise|none|A new exercise 38 (after H. Nakazawa, 2004): multiplicative congruential sequences with unbounded moduli are universal, approximating any periodic b-ary sequence within 1/b.
+21|p|wording|none|A test is described as the one that has become traditional rather than the one that has proved most important.
+22|p|math|none|The threshold for rejecting V in an example is given exactly as 64/15 (about 4.27) in two places.
+23|p|wording|none|The statistics introduced on p.50 are called supremum statistics.
+24|p|math|none|The region of integration after (20) is a (k-1)-dimensional ball, not the interior of a hypersphere.
+25|p|new-text|none|A new paragraph with a new display (23) reports G. Valiant and P. Valiant's 2017 finding that a modified statistic with p_s^(2/3) in the denominator beats the chi-square statistic.
+26|p|wording|none|The old equation number (23) at the bottom of p.56 is deleted, since the new display takes that number.
+27|p|wording|none|Four lines after (14), "consists of" becomes "amounts to".
+28|p|bibliography|none|An exercise on p.117 is rerated HM48 (was HM47) and credited to I. Borosh and H. Niederreiter jointly.
+29|p|wording|none|Beta variate becomes beta deviate in a heading.
+30|p|wording|none|The t-distribution heading names it Student's t-distribution.
+31|p|math|none|The heading for a random point on an n-sphere now says a random point on the surface of an n-dimensional ball.
+32|p|math|none|n-sphere becomes n-ball on line 1 of p.136.
+33|p|wording|none|Beta variate becomes beta deviate on p.136.
+34|p|notation|none|A collection X1, ..., Xt is described as a sequence (X1, X2, ..., Xt) rather than a set.
+35|p|cross-ref|none|A cross-reference on p.151 points to exercise 4 instead of exercise 5.
+36|p|math|none|The sequences discussed at the top of p.153 are called 2^j-ary sequences rather than integer sequences.
+37|p|wording|none|A claim is softened to say there is no usable factoring algorithm.
+38|ex-39|exercise|none|Exercise 39 of Section 3.5 is rerated HM42 (was HM45).
+39|p|wording|none|The C code on p.185 (and possibly p.186) is introduced with a colon-ended sentence and followed by a note that X has type long.
+40|p|program|none|In the displayed C program, ran_start(310952) becomes ran_start(310952L) twice.
+41|p|history|none|A Knuth quotation from the 1969 first edition (almost all good programs contain a random-number generator) is inserted before Section 3.6's exercises.
+42|p|bibliography|none|An Italian title in the history of positional notation is corrected (di calcolo for del calcolo).
+43|p|wording|none|"sand and/or pebbles" becomes "sand or pebbles" in early counting history.
+44|p|history|none|A claim that some people never used sexagesimals is softened to say they used them only rarely.
+45|p|bibliography|none|Napier's Rabdologia is cited correctly: part three of the book, not an appendix, with its title spelled Rabdologiae.
+46|p|history|none|An editor's name is corrected to C. I. Gerhardt.
+47|p|math|none|A remark about shifting right is made precise: in the latter representation it does not always divide.
+48|p|history|none|A number system is attributed to C.-A. Laisant (1888) in place of the claim that it was known in 13th-century India.
+49|p?|math|none|An example of large and small numbers is updated to the 2019 exact SI values of Avogadro's number and Planck's constant; bare lines on the shared start page p.214.
+50|eq-3!|math|none|Display (3), the floating-point representations of Avogadro's number and Planck's constant, gets the 2019 values; the equation is 4.2.1's floating-point notation, which decides the shared page.
+51|p|new-text|none|A parenthetical adds that the stated laws of floating-point arithmetic assume no overflow or underflow.
+52|p|new-text|none|A passage explains that before 2019 the two physical constants were not known to eight significant digits, so less precise representations would have been appropriate.
+53|p|math|none|Two floating-point constants at the bottom of p.238 are corrected to the new representations.
+54|p|math|none|The interval representations of N and h at the bottom of p.240 are replaced with the 2019 values.
+55|p|math|none|The interval products and quotients of N and h on p.241 lines 2-3 are replaced.
+56|ex-7|math|floating-point-rounding|Exercise 7 of Section 4.2.2 has a misprinted expression corrected (paired with the change to answer 7 on p.614 on the same day).
+57|ex-32|new-exercise|floating-point-rounding|A new exercise 32 asks for which pairs (a, b) round-to-even equals the sum of a floor and a ceiling expression for all x (paired with new answer 32 on p.617, same day).
+58|p|bibliography|none|An abbreviation in a citation gains its period (Dept. of).
+59|p|math|none|A timing figure is corrected from 235 M to 23.5 M.
+60|p|new-text|none|A new paragraph before part 3) cites N. Moller and T. Granlund (2011) for tuned division methods on modern machines.
+61|p|history|none|The digit-record remark on computing pi is updated to Yee and Iwao's 2019 record of 31,415,926,535,897 digits, obtained with the Chudnovsky formula and exercise 39.
+62|p|history|none|Sun Tsu's dating is made a range, after A.D. 280 and before A.D. 473.
+63|p|history|none|The Chinese remainder history adds Ch'in's name for the method (ta-yen-shu) and that he allowed moduli with common factors.
+64|p|math|none|A lexicographic comparison on p.290 compares (u1, ..., ur) with (v1, ..., vr) primed correctly.
+65|ex-13|math|none|Line 4 of exercise 13 of Section 4.3.2 changes 2^18 to 2^18 - 1.
+66|p|bibliography|none|The citation of a 1962 Doklady paper is reworded to give the English translation correctly.
+67|p|history|none|A date in the history of fast multiplication is moved earlier, before 1960 instead of before 1962.
+68|p|math|none|A column heading in a table on p.308 becomes 2v-hat-s instead of v-hat-s.
+69|p|new-text|none|A new paragraph reports Harvey and van der Hoeven's 2019 O(n log n) multiplication on ordinary Turing machines.
+70|p|bibliography|none|A Supercomputing '88 citation gives the publisher and volume correctly.
+71|p|new-text|none|The bottom 19 lines of p.323 are replaced by a hand method for converting octal integers to decimal by repeated doubling with a radix point, with a worked example.
+72|p|math|none|A check-sum example on p.324 is recomputed to match the new worked example.
+73|p|new-text|none|Lines 15-34 of p.324 are replaced by the reverse hand method from decimal to octal, with a worked example and a note that digits 8 and 9 may appear during the octal arithmetic.
+74|p|bibliography|none|A new paragraph before the exercises of Section 4.4 cites Granlund and Montgomery (1994) for converting binary integers to decimal without division.
+75|ex-11|exercise|none|Exercise 11 of Section 4.4 is replaced by a conversion of an octal number to decimal and back (paired with the replaced answer 11 on p.637, same day).
+76|ex-19|exercise|none|Exercise 19 of Section 4.4 is marked as recommended.
+77|p|history|none|An age is changed from 2250 years to 2300 years.
+78|p|wording|none|A comparison with Algorithm A after Fig. 9 adds that the extra steps are elementary.
+79|p|history|none|An origin traced to northern India is attributed specifically to the Aryabhatiya of Aryabhata (c. 500).
+80|eq-58|math|none|Display (58) multiplies the Bernoulli number by (-1)^k, following the 2021 change of sign convention for B_1.
+81|eq-61|new-text|binary-gcd-algorithm|The paragraph containing (61) is replaced: Vallee's rigorous analysis of binary gcd led her to conjecture the formula (61) linking two constants, and Ian D. Morris later proved it, validating Brent's model.
+82|ex-31|exercise|binary-gcd-algorithm|Exercise 31 is replaced by a research problem (HM46): prove or disprove the wild conjecture in answer 25.
+83|ex-34|exercise|binary-gcd-algorithm|Exercise 34 is replaced (HM44): rigorously prove that Brent's model describes binary gcd asymptotically (paired with the replaced answer 34 on p.645, same day).
+84|p|math|none|A line of a proof on p.367 is replaced with a corrected pair of inequalities on r_n.
+85|p|math|none|A line of the same proof on p.367 concludes the limit of r_n/n correctly.
+86|ex-43|exercise|none|In the 2019 printings only, the first two lines of exercise 43 of Section 4.5.3 (Matula's mediant rounding) were dropped when exercise 52 was added; they are restored.
+87|4.5.3:ex-52!|new-exercise|none|A new exercise 52 (A. Ostrowski, 1922) on unique representation of integers in the number system built from continuants, generalising the Fibonacci number system (paired with new answer 52 on p.657, same day); exercises close Section 4.5.3, deciding the shared page.
+88|eq-5|math|none|Display (5), an approximation to the prime counting function in terms of the logarithmic integral, is replaced.
+89|p|wording|none|"consists of searching" becomes "searches" (improvement).
+90|p|math|none|The range of the x_i in a cryptographic example is stated as 0 <= x_i < N.
+91|p|math|none|Each secret component is recovered as (x_i mod N)^d mod N = x_i, rather than a single cube.
+92|p|history|none|The Mersenne prime 2^57885161-1 (2013, 17,425,170 digits) is added to list (26) and to the remarks.
+93|p|history|none|The Mersenne prime 2^74207281-1 (2016, 22,338,618 digits) is added to list (26) and to the remarks.
+94|p|history|none|The 50th and 51st Mersenne primes, exponents 77232017 and 82589933, are added, the latter with more than 24 million digits.
+95|ex-47|exercise|none|Lines 3-9 of exercise 47 of Section 4.5.4 replace the challenge number with a new hexadecimal pair (paired with new answer 47 on p.671, same day, saying the old 211-digit number was cracked in 2012).
+96|p|history|none|Pedro Nunez is introduced as the Portuguese mathematician.
+97|p|history|none|Simon Stevin is introduced as the Flemish mathematician.
+98|p|history|none|A determinant identity is credited to F. Chio (1853) and rediscovered by Dodgson, rather than derived by Dodgson from Jacobi.
+99|p|bibliography|none|A citation of an electronic journal paper gains its page range.
+100|p|math|none|Line 5 of p.453 is replaced by a corrected degree bound involving the sets D_j.
+101|p|new-text|none|A sentence adds Mark van Hoeij's 2002 method for applying LLL when the heuristics fail, with running time depending on r rather than n.
+102|p|cross-ref|none|A reference to equation (33) becomes (39).
+103|p|history|none|The addition-chain discussion adds Thurber's hand computations and Neill Clift's 2011 computer result that l(2^n - 1) = n - 1 + l(n) for n up to 64.
+104|p|bibliography|none|A German title is capitalised (Deutschen).
+105|ex-11|math|none|Line 2 of exercise 11 of Section 4.6.3 says all a_i in the chain rather than all i.
+106|p|wording|none|Six lines after (9), "savings" becomes "change".
+107|p|wording|none|Lines 17-19 of p.496 warn that the polynomials obtained as the parameters range over real values may not include every polynomial the original chain represents.
+108|p|history|none|The fast matrix multiplication remark is updated: Coppersmith and Winograd's improvement leads to O(n^2.373), and the best lower bound is 3n^2 - O(n^2/log n) (exercise 12).
+109|ex-68|exercise|none|Exercise 68 of Section 4.6.4 is rerated M46 (was M45).
+110|ex-73|exercise|none|Exercise 73 of Section 4.6.4 adds a question about how big the determinants can be.
+111|p?|history|none|A Maupertuis quotation (1730) calling series a game for the English is appended on p.537; the page lies in Section 4.7's span but may be the answers' opening page.
+112|p?|history|none|A Chesterton quotation about infinite series (1907) is appended on p.537, with the same placement doubt.
+113|answers:p|answer|none|Answer 3 to the notes on the exercises adds that a second sum of fourth powers equals 844962^4 (paired with exercise 3's rerating on p.xi, same day).
+114|answers:p|math|none|Answer 14 on p.547 defines the integer as the least positive one with the property; the section (3.2.1.1 or 3.2.1.2) is not decided.
+115|3.2.1.2:ans-11|wording|none|Answer 11 says maximum order rather than maximum period.
+116|answers:p|math|none|A subscript in a recurrence on p.551 is corrected (Y_n rather than Y_{n+1}); section not decided.
+117|3.2.2:ans-11|math|none|A subscripted term A_{n+p} in answer 11 is corrected.
+118|3.2.2:ans-20|answer|none|A new answer 20 gives a 64-bit choice of CONTENTS(A) from the bits of pi.
+119|3.2.2:ans-38!|answer|none|New answer 38: Nakazawa's note shows b X_n = m x_n + X_{n+1} for all n.
+120|answers:p|cross-ref|none|An answer on p.564 refers to the text preceding Eq. 3.3.1-(24) instead of following Eq. 3.3.1-(23), after the new display (23); section not decided.
+121|3.3.3:p|math|none|Three formulas on the top half of p.569 change for the new sign convention of B_1.
+122|3.3.4:p|bibliography|none|A journal volume of an 1848 citation changes from 5 to 13.
+123|3.3.4:ans-31|bibliography|none|Answer 31 adds Kontorovich's 2013 survey of later work.
+124|3.3.4:ans-31|bibliography|none|A BIT citation in answer 31 is corrected to volume 23 (1983), pp.65-74.
+125|3.4.2:ans-8|math|none|A ratio in answer 8 is written with explicit parentheses, ((N-j-k)/(N-j)).
+126|4.1:ans-24|bibliography|none|A journal citation in answer 24 is corrected to volume 37, pages 213-229.
+127|4.2.1:ans-1|answer|none|Answer 1 is replaced with the 2019 values of Avogadro's number and Planck's constant in base-100 floating point.
+128|4.2.2:ans-7!|math|floating-point-rounding|The last line of answer 7 is corrected to match the changed exercise 7 (same day).
+129|4.2.2:ans-15|math|floating-point-rounding|Lines 3-4 of answer 15 restate the claim about numbers v with (v rounded-times v) rounded-divided-by v differing from v.
+130|4.2.2:p|typo|none|A subscripted term on line -2 of p.615 is corrected.
+131|4.2.2:ans-29|notation|none|Answer 29 drops a hat from h twice.
+132|4.2.2:ans-32!|answer|floating-point-rounding|New answer 32 (J. Ziegler Hunts, 2014): a = 1/2 and b mod 1 = 1/4.
+133|4.2.3:ans-5|cross-ref|none|Answer 5 refers to line 23 instead of line 22.
+134|4.2.3:ans-7|typo|none|A decimal constant in answer 7 is printed with its leading point.
+135|4.2.3:ans-8|typo|none|"better then" becomes "better than" in answer 8.
+136|4.3.1:ans-25|program|none|Line 008 of the MIX code in answer 25 uses TEMP, and a related expression gains its subscript.
+137|4.3.1:ans-26|program|none|Lines 110-111 of the MIX code in answer 26 use DEC1, j-1 and J1NN.
+138|4.3.3:ans-14|math|none|A formula in answer 14 is corrected and a remark adds that overlapping bit sequences must be added before reducing mod 2^q - 1.
+139|4.3.3:ans-4|math|none|An interpolation expression in answer 4 is divided by 2j.
+140|4.3.3:ans-15|history|none|Answer 15 credits Fischer and Stockmeyer's O(n (log n)^2 log log n) multitape construction and van der Hoeven's 2014 improvement.
+141|4.3.3:ans-16|math|none|Answer 16 adds the value K(-2) = 2, noting the cavalier treatment of convergence.
+142|4.4:ans-3|typo|none|A name in answer 3 is printed Jon L White without the period.
+143|4.4:ans-11!|answer|none|Answer 11 is replaced by the two worked conversions for the new exercise 11.
+144|4.5.2:ans-27|math|none|Answer 27 uses (-1)^l B_l under the new Bernoulli sign convention.
+145|4.5.2:ans-34!|answer|binary-gcd-algorithm|Answer 34 is replaced: Ian D. Morris (2016) resolved the problem with dynamical-systems methods, so binary gcd has been analysed rigorously in two ways.
+146|4.5.2:ans-36|history|none|Answer 36 adds a citation of Brocard (1880) and notes the representation's diverse applications.
+147|4.5.2:p|typo|binary-gcd-algorithm|"simulated odd operand" becomes "simulated even operand" on line -2 of p.645.
+148|4.5.2:ans-39|math|binary-gcd-algorithm|Answer 39 (after Penk) adds the assumption that u and v are positive.
+149|4.5.2:ans-39|bibliography|binary-gcd-algorithm|A citation in answer 39 gives the journal's full title and page range.
+150|4.5.3:ans-40|history|none|Answer 40 credits Eisenstein, in an 1850 letter to Stern, with the sequence later developed by Stern.
+151|4.5.3:ans-52!|answer|none|New answer 52: induction, with references to Ostrowski's 1922 papers.
+152|4.5.4:p|math|none|Two constants in the top paragraph of p.658 are written with square roots of m in the corrected position.
+153|4.5.4:ans-25|math|none|A variable in answer 25 is corrected from n to x.
+154|4.5.4:ans-41|typo|none|A missing closing bracket is restored at the end of answer 41.
+155|4.5.4:ans-47!|answer|none|New answer 47: the earlier 211-digit challenge was factored in 2012 by Greg Childers and about 500 volunteers using elliptic-curve and number-field-sieve methods.
+156|answers:p|notation|none|A subscript in a set expression on p.675 line 4 is corrected; section (4.6 or 4.6.1) not decided.
+157|4.6.2:p|bibliography|none|Graeffe's name and the title Die Auflosung are corrected.
+158|4.6.3:ans-2|notation|none|Answer 2 writes L and K with the plain notations lambda n = floor(lg n) and nu n instead of lambda(n) and nu(n).
+159|4.6.4:p|history|none|The matrix-multiplication record is updated: 98 noncommutative multiplications (Sedoglavic and Smirnov, 2021), and the Landsberg-Massarenti-Raviolo lower bound giving 3n^2 - O(n^2/log n).
+160|4.6.4:p|typo|none|"one of the F's or S's" becomes "one of the F's or s's".
+161|4.6.4:ans-60|history|none|Answer 60 credits Sedoglavic and Smirnov instead of Makarov.
+162|4.6.4:ans-64|math|none|Lines 2-4 of answer 64 replace a polynomial identity for a fast bilinear algorithm.
+163|4.6.4:ans-67|history|none|The last paragraph of answer 67 is replaced: refinements give omega < 2.3729, with citations to 1990, 2015 and 2021 papers.
+164|p|table|none|Table 3's value of B_1 becomes +1/2.
+165|p|notation|none|Fourteen entries of the index to notations write the conditional as (R? x: y).
+166|p|notation|none|The Bernoulli-number entry of the index to notations uses 1 - e^(-z).
+167|p|index|none|Appendix C gains entries for Programs 4.3.1A', 4.3.1B and 4.5.2A' with their pages.
+168|p|index|none|Six Appendix C entries get corrected page lists (3.3.4S, 4.2.3D, 4.3.1D, 4.5.4F, 4.6.4C, 4.6.4W).
+169|p|index|none|Changes to the index of Volume 2 are collected, with new entries for the people and topics of the new material.

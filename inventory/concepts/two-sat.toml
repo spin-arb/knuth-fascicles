@@ -3,7 +3,7 @@ label = "2SAT"
 aliases = ["2-satisfiability", "2-CNF satisfiability"]
 type = "problem"
 summary = """Satisfiability with clauses of at most two literals: solvable through the implication digraph, with random threshold exactly one clause per variable."""
-defined_in = ["pf0b:7.1.1", "pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
+defined_in = ["pf0b:7.1.1", "pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2", "v4f0:7.1.1", "v4a:7.1.1"]
 occurs_in = ["pf7a:7.2.2.3"]
 content = [
   { kind = "definition", text = "Instances of SAT all of whose clauses have two literals; every instance corresponds to an implication digraph on the literals.", at = "pf6a:p52", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.52" },
@@ -27,3 +27,4 @@ facets = [
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
 # printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv
+# printed v4f0/v4f1/v4a locators added 2026-12-08 from the printed units' draft-item alignment or the draft-to-print page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf0-handoff-locators/data/locators.tsv

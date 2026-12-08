@@ -4,7 +4,7 @@ aliases = ["m x n word rectangle"]
 type = "puzzle"
 summary = """An m x n array of letters whose n rows are n-letter words and whose m columns are m-letter words from given dictionaries; Section 7.2.2's example of backtracking with very large domains (each column chosen from thousands of words), solved by testing row prefixes in a trie."""
 defined_in = ["pf5b:7.2.2", "v4f5:7.2.2", "v4b:7.2.2"]
-occurs_in = ["pf5c:7.2.2.1"]
+occurs_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 content = [
   { kind = "formula", text = "Encoding for 5 x 6: column l is the xl-th most common five-letter word, 1 <= xl <= 5757 (WORDS(5757) of the Stanford GraphBase), l = 1..6, so 5757^6 ~ 3.64e22 candidate sequences; Pl requires every row's first l letters to be a prefix of a six-letter word.", at = "pf5b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.8-9" },
   { kind = "construction", text = "Row words live in a trie with one 26-entry node per legitimate l-letter prefix (0 <= l <= n); for n = 6 the trie holds 15,727 words in 23,667 nodes. Entries of a node at depth n-1 give the rank of the completed word rather than a child node.", at = "pf5b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.8" },
@@ -17,6 +17,8 @@ content = [
   { kind = "data", text = "Symmetric word squares (rows equal columns): 541,968 of size 5 x 5 from WORDS(5757) with one compressed trie in about 120 megamems, six of them within WORDS(500); 27 also have words on both diagonals; there are 622,544 unsymmetric 5 x 5 squares. Over OSPD4, sizes 2 x 2 .. 8 x 8 give 717, 120386, 2784632, 6571160, 1117161, 13077, 6 symmetric squares and none larger.", at = "pf5b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz exercise 30 p.28; answer p.39" },
   { kind = "limitation", text = "Reversed ('colex') dictionaries shrink the tries (6-letter trie 6347 -> 5188 nodes, compressed 5-letter trie 63060 -> 56064) but slow the 6 x 5 search from 380 to 825 gigamems.", at = "pf5b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz exercise 33 p.28; answer p.40" },
   { kind = "history", text = "Word squares are ancient (the SATOR square, found at Pompeii, has fourfold symmetry); the first 6 x 6 appeared in Notes and Queries (1859, W. Winthrop); Dudeney built 7 x 7 squares from 1896; M. D. McIlroy first used computers (Word Ways 8, 1975), then double word squares (Word Ways 9, 1976).", at = "pf5b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz exercise 32 p.28; answer p.40" },
+  { kind = "method", text = "Algorithm C (exact covering with colors) readily generates the word rectangles of Section 7.2.2.", at = "pf5c:p27", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.27" },
+  { kind = "construction", text = "4 x 5 rectangles with at most eight distinct letters (columns from the 1000 most common four-letter words, rows from WORDS(2000)) as an MCC problem: row and column items with words' cells as colored secondary items, letter items #A..#Z and an item # of multiplicity 8; six solutions exist, and the nonsharp preference heuristic is needed to avoid binary branching on #A..#Z.", at = "pf5c:p30", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz pp.30-31" },
 ]
 relations = [
   { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "pf5b:7.2.2 pp.8-9 (sources/registry.tsv:fasc5b.ps.gz)" },
@@ -31,3 +33,4 @@ merged_into = ""
 # targets not (yet) recorded as concepts: none
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
 # printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv
+# draft content in pf5b/pf5c/pf6a read 2026-12-08 and carried to v4f5/v4f6/v4b by the #178 rule; readings and per-locator standing: research/inventory/printed-pf5-pf6-draft-unknowns/data/readings.tsv, research/inventory/printed-pf5-pf6-draft-unknowns/data/locators.tsv
