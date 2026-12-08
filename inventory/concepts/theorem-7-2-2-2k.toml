@@ -1,0 +1,24 @@
+id = "theorem-7-2-2-2k"
+label = "Theorem 7.2.2.2K (Kolipaka-Szegedy bound for local resampling)"
+aliases = ["Theorem K (7.2.2.2)", "Kolipaka-Szegedy theorem"]
+type = "theorem"
+summary = """Whenever p is in R(G), Algorithm M resamples each event a bounded expected number of times given by ratios of Mobius polynomials, at most m/slack in total."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If p is in R(G), Algorithm M resamples Xi_j at most E_j = p_j M_{G\\N[j]}(p1,...,pm)/M_G(p1,...,pm) times on average (eq. (152)); the expected total number of M3 steps is at most E1 + ... + Em <= m/delta, delta the slack of p.", at = "pf6a:p90", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.90" },
+  { kind = "proof", text = "The extreme distribution maximizes each resampling count; its generating function is M_G(p1,...,pm)/M_G(p1,...,pj z,...,pm) (eq. (153)); differentiating at z = 1 gives (152) because the denominator's derivative is p_j M_{G\\N[j]}(p). The m/delta bound is exercise 355.", at = "pf6a:p90", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.90" },
+  { kind = "assumption", text = "Theorem F treats 1/M*_G as a formal series; for p in R(G) it converges, with positive slack.", at = "pf6a:p90", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.90" },
+  { kind = "history", text = "K. Kolipaka and M. Szegedy, STOC 43 (2011), 235-243.", at = "pf6a:p90", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.90" }
+]
+relations = [
+  { rel = "analyses", to = "algorithm-7-2-2-2m", standing = "observed", evidence = "pf6a p.90 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "theorem-7-2-2-2f", standing = "observed", evidence = "pf6a p.90 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "generalises", to = "theorem-7-2-2-2m", standing = "observed", evidence = "pf6a p.83 (Theorem M is a corollary of this analysis, exercise 352) (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05D40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003648.10003671", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
+]
+merged_into = ""

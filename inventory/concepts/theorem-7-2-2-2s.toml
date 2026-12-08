@@ -1,0 +1,23 @@
+id = "theorem-7-2-2-2s"
+label = "Theorem 7.2.2.2S (Shearer's exact region for the Local Lemma)"
+aliases = ["Theorem S (7.2.2.2)", "Shearer's theorem"]
+type = "theorem"
+summary = """Under (133), membership of p in R(G) gives Pr(no bad event) >= M_G(p) > 0, and outside R(G) the bound is unattainable: some events meeting (133) with equality all occur together."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Under condition (133), (p1,...,pm) in R(G) implies Pr(~A1 ∩ ... ∩ ~Am) >= M_G(p1,...,pm) > 0 (eq. (146)). Conversely, if p is not in R(G), there are events B1...Bm with Pr(Bi | ~Bj1 ∩ ... ∩ ~Bjk) = pi whenever i is adjacent to none of j1...jk (eq. (147)) and Pr(~B1 ∩ ... ∩ ~Bm) = 0.", at = "pf6a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.87" },
+  { kind = "proof", text = "For p in R(G) there is a unique 'extreme' distribution of events B satisfying (147) with Pr(∩_{j in J} ~Aj) >= Pr(∩_{j in J} ~Bj) = M_G(p1[1 in J],...,pm[m in J]) for every J (eq. (148), exercise 344); in it Pr(Bi ∩ Bj) = 0 whenever i -- j. Exercise 345 proves the converse.", at = "pf6a:p87", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.87" },
+  { kind = "history", text = "J. B. Shearer (Combinatorica 5 (1985), 241-245) determined the exact maximum extent of R(G) for all graphs; the characterization is attributed to him again on p.87.", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" }
+]
+relations = [
+  { rel = "generalises", to = "theorem-7-2-2-2l", standing = "provisional", evidence = "judgement: Theorem S gives the exact region that Theorem L's local condition only bounds (pf6a p.82, 87)" },
+  { rel = "requires", to = "mobius-polynomial-of-graph", standing = "observed", evidence = "pf6a p.87 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "specialises", to = "lemma-7-2-2-2l", standing = "provisional", evidence = "judgement: Theorem S settles Lemma L's set R(G) exactly (pf6a p.87)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05D40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05C31", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Graph polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" }
+]
+merged_into = ""

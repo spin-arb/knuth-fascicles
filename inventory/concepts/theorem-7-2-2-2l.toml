@@ -1,0 +1,22 @@
+id = "theorem-7-2-2-2l"
+label = "Theorem 7.2.2.2L (Lovasz's local condition)"
+aliases = ["Theorem L (7.2.2.2)", "asymmetric Local Lemma"]
+type = "theorem"
+summary = """A probability vector is in R(G) when pi = theta_i times the product of (1 - theta_j) over neighbours j, for some 0 <= theta < 1."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "(p1,...,pm) is in R(G) when there are numbers 0 <= theta_1,...,theta_m < 1 with pi = theta_i * prod_{j -- i in G} (1 - theta_j) (eq. (134)).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "proof", text = "Exercise 344(e) proves Pr(~A1 ∩ ... ∩ ~Am) >= (1 - theta_1)...(1 - theta_m).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
+  { kind = "history", text = "Lovasz's local condition; see J. Spencer, Discrete Math. 20 (1977), 69-76.", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" }
+]
+relations = [
+  { rel = "specialises", to = "lemma-7-2-2-2l", standing = "observed", evidence = "pf6a p.82 (a sufficient condition for membership in R(G)) (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05D40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "60C05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q831721", match = "narrowMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: enwiki article 'Lovász local lemma' is about Q831721 ('Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the asymmetric form is one statement of the lemma the article covers" },
+  { scheme = "wikipedia", code = "en:Lovász local lemma", match = "narrowMatch", standing = "provisional", evidence = "enwiki sitelink of Q831721 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the asymmetric form is one statement of the lemma the article covers" }
+]
+merged_into = ""

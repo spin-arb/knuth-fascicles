@@ -1,0 +1,24 @@
+id = "probabilistic-method"
+label = "Probabilistic method"
+aliases = ["Erdos's probabilistic method"]
+type = "technique"
+summary = """Prove that a combinatorial object exists by showing that a random one has the desired property with positive probability."""
+defined_in = ["pf6a:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "If Pr(X) > 0 in some probability space, X holds in at least one case; a nonconstructive existence technique pioneered by P. Erdos.", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" },
+  { kind = "example", text = "Erdos (Bull. Amer. Math. Soc. 53 (1947), 292-294): some n-vertex graph G has neither G nor its complement containing a k-clique whenever binom(n,k) < 2^(k(k-1)/2 - 1) (eq. (132)); in a uniform random graph a fixed k-set is a clique of G or of its complement with probability 2/2^(k(k-1)/2).", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" },
+  { kind = "cost", text = "The argument is turned into a search: at most 1/(1 - binom(n,k) 2^(1-k(k-1)/2)) random trials on average, if all binom(n,k) subgraphs can be tested.", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" },
+  { kind = "limitation", text = "Dependencies between events (overlapping cliques) complicate the probabilities; the Local Lemma handles dependencies that are localized.", at = "pf6a:p81", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.81" }
+]
+relations = [
+  { rel = "requires", to = "probability-space", standing = "observed", evidence = "pf6a p.81 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05D40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05D10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Ramsey theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003646", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Extremal graph theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q3333679", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: enwiki article 'Probabilistic method' is about Q3333679 ('probabilistic method') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the same technique, credited to Erdos on p.81" },
+  { scheme = "wikipedia", code = "en:Probabilistic method", match = "exactMatch", standing = "provisional", evidence = "enwiki sitelink of Q3333679 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the same technique, credited to Erdos on p.81" }
+]
+merged_into = ""
