@@ -1,0 +1,10 @@
+n	Bmin	Bmax	optimal_orderings	seconds
+1	4	4	2	0.0
+2	8	9	8	0.0
+3	14	24	20	0.0
+4	31	71	112	0.0
+5	63	207	240	0.1
+robdd all orderings n=1: min 4 max 4 minimisers 2
+robdd all orderings n=2: min 8 max 9 minimisers 8
+robdd all orderings n=3: min 14 max 24 minimisers 20
+robdd all orderings n=4: min 31 max 71 minimisers 112

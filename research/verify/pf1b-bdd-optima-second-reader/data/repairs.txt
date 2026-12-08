@@ -1,0 +1,5 @@
+T2 8x8 best: printed 9700; 120 transpositions tried; attaining the printed size: none
+  range over transpositions: min 9757, max 23592
+T2 12x12 worst: printed 4224195; 276 transpositions tried; attaining the printed size: swap printed entries x11,x23
+  range over transpositions: min 3243860, max 4224195
+T2 8x8 best with second operand row reversed: 9700; with first operand row reversed: 10922
