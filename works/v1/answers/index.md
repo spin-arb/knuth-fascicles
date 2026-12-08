@@ -20,6 +20,8 @@ Same section number in other works: v2 [§answers Answers to Exercises](https://
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:120`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-120) Page 465 new quotation (to follow the one by Lehmer) (18 Aug 2013) | amendment | 2013-08-18 | v1:p465 | history | A Lewis Carroll quotation on trees growing head-downwards, from Symbolic Logic (1896), is added to the epigraphs before the Answers. | (provisional) |
+| [`all1-pre.ps.gz:177`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-177) Page 598 last line of answer 3 (28 Dec 2017) | amendment | 2017-12-28 | v1:p598 | cross-ref | The last line of answer 3 on p.598 points to exercises 7.2.1.6-26 through 34. | (observed) |
 | [`err1.textxt:120`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-120) 1.465 date of the Sherlock Holmes quote (23.07.07) | amendment | 2023-07-07 | v1:p465 | history | The date of the Sherlock Holmes quotation heading the answers is corrected. | (provisional) |
 | [`err1.textxt:121`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-121) 1.465 line 6 of the Lewis Carroll quote (24.09.22) | bug | 2024-09-22 | v1:p465 | typo | The Lewis Carroll quotation's genealogical-tree title puts the word Tree in quotation marks. | (provisional) |
 | [`err1.textxt:122`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-122) 1.466 new answer for Notes on the Exercises  (23.11.24) | amendment | 2023-11-24 | v1:p466 | new-text | A new answer is added for exercise 2 of the Notes on the Exercises. | (observed) |

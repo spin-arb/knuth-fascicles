@@ -15,4 +15,11 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 1, §1.4.2, p
 
 Title, parent and printed span from the Volume 1 contents pages (scan pinned as v1-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:95`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-95) Page 196 line -4 (28 Feb 2018) | improvement | 2018-02-28 | v1:p196:l-4 | program | The ALF field of a MIX line on p.196 gets its trailing blanks shown. | (observed) |
+| [`all1-pre.ps.gz:96`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-96) Page 197 lines 25--26 (28 Feb 2018) | bug | 2018-02-28 | v1:p197:l25 | program | A program comment says that rI4 as well as rI1 may be changed. | (observed) |
+
 ← [§1.4.1 Subroutines](@works/v1/1.4.1/) · [v1 contents](@works/v1/#contents) · [§1.4.3 Interpretive Routines](@works/v1/1.4.3/) →

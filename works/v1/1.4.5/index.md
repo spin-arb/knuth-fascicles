@@ -19,6 +19,8 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:98`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-98) Page 229 line 11 (06 Feb 2011) | bug | 2011-02-06 | v1:p229:l11 | bibliography | A title in a citation of the history section is spelled Mechanisation. | (provisional) |
+| [`all1-pre.ps.gz:99`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-99) Page 229 lines 25--29 (19 Dec 2015) | amendment | 2015-12-19 | v1:p229:l25 | bibliography | The citations of B. E. Carpenter and of H. D. Huskey's mention of reversion storage are reordered. | (provisional) |
 | [`err1.textxt:83`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-83) 1.229 line $-14$ (23.03.29) | bug | 2023-03-29 | v1:p229 | bibliography | A publisher's city is corrected from Reading, Mass. to Cambridge, Mass. | (provisional) |
 | [`err1.textxt:84`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-84) 1.231 line $-5$ (24.05.22) | improvement | 2024-05-22 | v1:p231 | wording | The name of the programming language is typeset in ordinary lowercase as Fortran. | (observed) |
 

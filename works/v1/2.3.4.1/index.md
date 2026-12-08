@@ -36,8 +36,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:114`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-114) Page 364 near the top (20 Jan 2020) | amendment | 2020-01-20 | v1:p364 | math | Near the top of p.364 the vertex sequences of two paths, and of their combination, are written out correctly. | (observed) |
+| [`all1-pre.ps.gz:170`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-170) Page 578 last line of answer 6 (11 Nov 2021) | amendment | 2021-11-11 | v1:2.3.4.1:ans-6 | cross-ref | A reference in answer 6 becomes Section 7.4.1.2. | (provisional) |
+| [`all1-pre.ps.gz:171`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-171) Page 579 line -8 of answer 8 (18 Jul 2021) | amendment | 2021-07-18 | v1:2.3.4.1:ans-8 | answer | Answer 8 adds that the unit flow in edge e0 need not be measured. | (provisional) |
 | [`err1.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-98) 1.371 line 1 of exercise 11 (23.11.17) | amendment | 2023-11-17 | v1:2.3.4.1:ex-11 | exercise | A parenthetical citation to Prim is deleted from exercise 11. | (observed) |
 | [`err1.textxt:99`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-99) 1.371 line $-4$ of exercise 11 (23.07.07) | improvement | 2023-07-07 | v1:2.3.4.1:ex-11 | wording | Minimal cost tree becomes minimum cost tree. | (observed) |
-| [`err1.textxt:177`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-177) 1.579 new paragraph at end of answer 11 (23.11.17) | amendment | 2023-11-17 | v1:2.3.4.1:ans-11 | bibliography | A reference paragraph citing Jarnik and Prim is added at the end of answer 11. | (provisional) |
+| [`err1.textxt:177`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-177) 1.579 new paragraph at end of answer 11 (23.11.17) | amendment | 2023-11-17 | v1:2.3.4.1:ans-11 | bibliography | A reference paragraph citing Jarnik and Prim is added at the end of answer 11. | (observed) |
 
 ← [§2.3.4 Basic Mathematical Properties of Trees](@works/v1/2.3.4/) · [v1 contents](@works/v1/#contents) · [§2.3.4.2 Oriented trees](@works/v1/2.3.4.2/) →

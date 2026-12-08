@@ -19,6 +19,7 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title u
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:117`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-117) Page 407 lines 12--17 (25 May 2017) | amendment | 2017-05-25 | v1:p407:l12 | history | The paragraph on the many occurrences of Catalan numbers now cites Stanley's book Catalan Numbers (2015, 214 interpretations) with Igor Pak's historical appendix. | (observed) |
 | [`err1.textxt:106`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-106) 1.406 line $-6$ (23.07.07) | bug | 2023-07-07 | v1:p406 | bibliography | A citation's page reference is replaced by the article-number form 7:3 to 7:33. | (provisional) |
 | [`err1.textxt:107`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-107) 1.408 line 2 of exercise 2 (23.07.07) | bug | 2023-07-07 | v1:2.3.4.6:ex-2 | exercise | Exercise 2 now specifies a convex r-sided polygon. | (observed) |
 

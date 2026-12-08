@@ -42,6 +42,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:174`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-174) Page 588 line 3 of answer 4 (05 Jan 2020) | amendment | 2020-01-05 | v1:2.3.4.4:ans-4 | cross-ref | Answer 4 adds a pointer to exercise 7.2.2.2-348. | (provisional) |
+| [`all1-pre.ps.gz:175`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-175) Page 589 last line of answer 6 (25 Feb 2018) | amendment | 2018-02-25 | v1:2.3.4.4:ans-6 | answer | Answer 6 adds that a count also enumerates oriented trees with n leaves and in-degree 2 at the other nodes. | (provisional) |
+| [`all1-pre.ps.gz:176`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-176) Page 589 in answer 7 (05 Jan 2020) | amendment | 2020-01-05 | v1:2.3.4.4:ans-7 | math | Answer 7 adds the equation that the constant alpha (about 2.4833) satisfies. | (provisional) |
 | [`err1.textxt:104`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-104) 1.387 line $-5$ (24.05.20) | improvement | 2024-05-20 | v1:p387 | wording | The text now says the subtrees contain a centroid of the whole free tree. | (observed) |
 | [`err1.textxt:105`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-105) 1.388 line 4 after {\eq(7)} (23.01.15) | amendment | 2023-01-15 | v1:p388 | math | An inequality is extended to state that s_j is the maximum of the s_i. | (observed) |
 

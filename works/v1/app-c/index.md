@@ -20,6 +20,8 @@ Same section number in other works: v2 [§app-c Index to Algorithms and Theorems
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:185`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-185) Page 628 new entries for Appendix C (17 Apr 2011) | amendment | 2011-04-17 | v1:p628 | index | Appendix C gains entries for Programs 1.2.10M, 1.4.3.1M, 2.1A, 2.1B and 2.3.1S with their pages. | (observed) |
+| [`all1-pre.ps.gz:186`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-186) Page 629 in Appendix C (17 Apr 2011) | bug | 2011-04-17 | v1:p629 | index | Appendix C's pages for Algorithms 2.4B' and 2.4B'' and for Algorithm 2.5G are corrected. | (observed) |
 | [`err1.textxt:188`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-188) 1.629 page numbers for Algorithms {2.3.5H and 2.3.5Z} (23.07.07) | bug | 2023-07-07 | v1:p629 | index | Page numbers listed for Algorithms 2.3.5H and 2.3.5Z change from 605 to 604. | (observed) |
 
 ← [§app-b Index to Notations](@works/v1/app-b/) · [v1 contents](@works/v1/#contents) · [§index Index and Glossary](@works/v1/index/) →

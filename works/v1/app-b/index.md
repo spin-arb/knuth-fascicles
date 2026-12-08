@@ -20,6 +20,8 @@ Same section number in other works: v2 [§app-b Index to Notations](https://spin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:183`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-183) Page 624 through page 626 (07 Apr 2012) | amendment | 2012-04-07 | v1:p624 | notation | Eleven entries of the index to notations write the conditional expression as (R? x: y). | (observed) |
+| [`all1-pre.ps.gz:184`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-184) Page 626 Bernoulli number entry (21 Mar 2021) | amendment | 2021-03-21 | v1:p626 | notation | The Bernoulli-number entry of the index to notations uses 1-e^(-z) in place of e^z-1. | (observed) |
 | [`err1.textxt:187`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-187) 1.625 add a definition of multinomial coefficient (24.05.20) | amendment | 2024-05-20 | v1:p625 | notation | A definition of the multinomial coefficient is added to the table of notations. | (observed) |
 | [`err1.textxt:189`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-189) 1.623 and continuing through page 627 (25.09.07) | amendment | 2025-09-07 | v1:p623 | cross-ref | The Where defined column of the notation table now marks section references with the section sign. | (observed) |
 

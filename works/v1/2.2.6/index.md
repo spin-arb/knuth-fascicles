@@ -39,6 +39,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:110`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-110) Page 303 in the line before (13) (29 Aug 2011) | amendment | 2011-08-29 | v1:p303 | history | A citation of M. H. Doolittle (1878) is added for the transformation before (13). | (observed) |
 | [`err1.textxt:92`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-92) 1.300 line 1 (23.07.07) | improvement | 2023-07-07 | v1:p300 | wording | Adds the condition c equals 1 before the reference to formulas (5) and (6). | (observed) |
 
 ← [§2.2.5 Doubly Linked Lists](@works/v1/2.2.5/) · [v1 contents](@works/v1/#contents) · [§2.3 Trees](@works/v1/2.3/) →

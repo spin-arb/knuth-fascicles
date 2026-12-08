@@ -16,4 +16,10 @@ Title, parent and printed span from the Volume 1 contents pages (scan pinned as 
 
 Same section number in other works: v2 [§app-a Tables of Numerical Quantities](https://spin-arb.github.io/knuth-fascicles/works/v2/app-a/), v3 [§app-a Tables of Numerical Quantities](https://spin-arb.github.io/knuth-fascicles/works/v3/app-a/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:182`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-182) Page 621 in Table 3 (the value of B ) (21 Mar 2021) | amendment | 2021-03-21 | v1:p621 | table | Table 3's value of B_1 becomes +1/2. | (observed) |
+
 ← [§answers Answers to Exercises](@works/v1/answers/) · [v1 contents](@works/v1/#contents) · [§app-b Index to Notations](@works/v1/app-b/) →

@@ -53,6 +53,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:118`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-118) Page 442 line 8 (28 Mar 2021) | amendment | 2021-03-28 | v1:p442:l8 | wording | A method is said to use just one of something. | (observed) |
+| [`all1-pre.ps.gz:119`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-119) Page 443 bottom line (28 Mar 2021) | amendment | 2021-03-28 | v1:p443 | new-text | The bottom line of p.443 adds that the user must know k from context because a reserved block has no KVAL field. | (observed) |
+| [`all1-pre.ps.gz:179`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-179) Page 611 line 5 (25 Jul 2014) | bug | 2014-07-25 | v1:p611:l5 | algorithm | An inner loop is named A2.5* instead of A3*. | (observed) |
+| [`all1-pre.ps.gz:180`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-180) Page 613 last line of answer 28 (14 Apr 2014) | bug | 2014-04-14 | v1:2.5:ans-28 | program | The last line of answer 28 assigns to AVAILF[k] instead of AVAIL[k]. | (observed) |
+| [`all1-pre.ps.gz:181`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-181) Page 614 line -2 of answer 33 (28 Dec 2017) | improvement | 2017-12-28 | v1:2.5:ans-33 | bibliography | Answer 33 gives the initials of J. Cohen and A. Nicolau. | (observed) |
 | [`err1.textxt:186`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-186) 1.616 last line of answer 40 (23.07.07) | bug | 2023-07-07 | v1:2.5:ans-40 | bibliography | A page range changes from 96-97 to 96-99. | (provisional) |
 
 ← [§2.4 Multilinked Structures](@works/v1/2.4/) · [v1 contents](@works/v1/#contents) · [§2.6 History and Bibliography](@works/v1/2.6/) →

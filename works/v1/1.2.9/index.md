@@ -19,6 +19,9 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:68`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-68) Page 91 replacement for (29) (21 Mar 2021) | amendment | 2021-03-21 | v1:1.2.9:eq-29 | math | Display (29), the generating function involving Bernoulli numbers, is rewritten in the new sign convention z/(1-e^(-z)). | (observed) |
+| [`all1-pre.ps.gz:147`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-147) Page 498 line -2 of answer 21 (09 May 2021) | bug | 2021-05-09 | v1:1.2.9:ans-21 | bibliography | A reference in answer 21 is to the second edition (Blackie, 1951) rather than a 1956 Dover printing. | (provisional) |
+| [`all1-pre.ps.gz:148`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-148) Page 499 last line of answer 23 (09 May 2021) | bug | 2021-05-09 | v1:1.2.9:ans-23 | bibliography | A volume number in answer 23 changes from 27 to 17 (1965). | (provisional) |
 | [`err1.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-42) 1.88 line $-10$ (22.08.09) | amendment | 2022-08-09 | v1:p88 | wording | Simplest example becomes simplest nontrivial example. | (observed) |
 | [`err1.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-43) 1.92 replacement for {\eq(33)} (24.01.14) | amendment | 2024-01-14 | v1:1.2.9:eq-33 | math | Equation (33), defining the complete symmetric functions, is replaced by a version with explicit index ordering and h_0 = 1. | (observed) |
 | [`err1.textxt:44`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-44) 1.93 replacement for {\eq(39)} (23.03.12) | bug | 2023-03-12 | v1:1.2.9:eq-39 | math | Equation (39), the recurrence for the h_m in terms of power sums, is replaced by a corrected statement valid for m at least 1. | (observed) |

@@ -33,6 +33,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:106`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-106) Page 275 line 7 (06 Sep 2012) | improvement | 2012-09-06 | v1:p275:l7 | wording | A list is said to need, not merely have, a certain property. | (observed) |
+| [`all1-pre.ps.gz:107`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-107) Page 275 replacement for lines 10--13 (16 Aug 2021) | amendment | 2021-08-16 | v1:p275 | new-text | Lines 10-13 of p.275 are rewritten: a fixed list head loses the pointer to the right end, so a mobile list head is proposed (exercise 4). | (observed) |
+| [`all1-pre.ps.gz:108`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-108) Page 278 replacement for exercise 4 (16 Aug 2021) | amendment | 2021-08-16 | v1:2.2.4:ex-4 | exercise | Exercise 4 is replaced by a new one (X. Xie, 2021) on output-restricted deque operations with a mobile list head. | (observed) |
+| [`all1-pre.ps.gz:164`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-164) Page 551 replacement for answer 4 (17 Aug 2021) | amendment | 2021-08-17 | v1:2.2.4:ans-4 | answer | Answer 4 is replaced by operations for the new exercise 4's mobile list head. | (observed) |
+| [`all1-pre.ps.gz:165`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-165) Page 552 in answer 12 (30 Jun 2012) | bug | 2012-06-30 | v1:2.2.4:ans-12 | answer | Two numbers in answer 12 are corrected (29p becomes 27p, and a fraction becomes 78%). | (observed) |
 | [`err1.textxt:88`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-88) 1.276 line 1 of step A4 (22.12.01) | bug | 2022-12-01 | v1:2.2.4:alg-A | algorithm | In step A4 the order of assigning Q and LINK(Q1) is swapped. | (observed) |
 | [`err1.textxt:89`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-89) 1.277 top of page (24.09.20) | amendment | 2024-09-20 | v1:p277 | figure | Figure 10 is moved from page 279 to the top of this page. | (observed) |
 

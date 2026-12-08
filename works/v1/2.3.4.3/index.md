@@ -31,6 +31,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:116`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-116) Page 385 replacement for line 5 (12 Aug 2017) | amendment | 2017-08-12 | v1:p385 | math | Line 5 of p.385 replaces the four-letter names of four tile types, renaming B to epsilon in later lines. | (observed) |
+| [`all1-pre.ps.gz:172`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-172) Page 587 replacement for top eight lines (12 Aug 2017) | amendment | 2017-08-12 | v1:p587 | math | The top eight lines of p.587 replace the display of tile types on the main diagonal. | (provisional) |
+| [`all1-pre.ps.gz:173`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-173) Page 587 line 12 (22 Jun 2019) | amendment | 2019-06-22 | v1:p587:l12 | cross-ref | Line 12 of p.587 adds that six of the 92 tile types can be omitted, citing exercise 7.2.2.1-121. | (provisional) |
 | [`err1.textxt:178`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-178) 1.586 in lines 3 and 4 of answer 4 (23.07.07) | amendment | 2023-07-07 | v1:2.3.4.3:ans-4 | wording | Solution becomes tiling in answer 4. | (provisional) |
 | [`err1.textxt:179`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-179) 1.587 replacing the the last lines of answer 5 (23.01.31) | amendment | 2023-01-31 | v1:2.3.4.3:ans-5 | history | Replaces the final remarks with the Jeandel-Rao result of an eleven-tile four-colour aperiodic set, shown optimal. | (provisional) |
 

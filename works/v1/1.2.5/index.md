@@ -31,6 +31,9 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:44`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-44) Page 47 replacement for displayed formula (7) (22 Jan 2019) | amendment | 2019-01-22 | v1:1.2.5:eq-7 | math | Stirling's approximation (7) is displayed afresh in two forms, one with exponent n+1/2. | (observed) |
+| [`all1-pre.ps.gz:45`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-45) Page 50 line -5 (15 Jun 2014) | bug | 2014-06-15 | v1:p50:l-5 | bibliography | An Italian academy name in a citation is corrected to delle Scienze. | (observed) |
+| [`all1-pre.ps.gz:46`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-46) Page 52 last line of exercise 24 (22 Jun 2020) | amendment | 2020-06-22 | v1:1.2.5:ex-24 | exercise | The last line of exercise 24 restricts a ratio k/(k-1) to k > 1. | (observed) |
 | [`err1.textxt:132`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-132) 1.481 in answer 16 (25.08.22) | amendment | 2025-08-22 | v1:1.2.5:ans-16 | math | Answer 16 adds that the other factor is unbounded. | (provisional) |
 | [`err1.textxt:133`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-133) 1.481 line $-2$ of answer 20 (23.01.19) | bug | 2023-01-19 | v1:1.2.5:ans-20 | wording | Less than becomes at most. | (provisional) |
 

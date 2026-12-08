@@ -23,4 +23,10 @@ Title, parent and printed span from the Volume 1 contents pages (scan pinned as 
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | section 1.2 |
 | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) | section 1.2 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:21`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-21) Page 11 lines 3--4 (06 May 2015) | improvement | 2015-05-06 | v1:p11:l3 | wording | The pointer at the start of the mathematical preliminaries to a fuller treatment elsewhere is reworded as a more leisurely presentation of the material and related concepts. | (provisional) |
+
 ← [§1.1 Algorithms](@works/v1/1.1/) · [v1 contents](@works/v1/#contents) · [§1.2.1 Mathematical Induction](@works/v1/1.2.1/) →

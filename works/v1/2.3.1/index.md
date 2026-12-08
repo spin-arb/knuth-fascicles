@@ -59,6 +59,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:111`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-111) Page 331 rating of exercise 14 (15 Aug 2012) | amendment | 2012-08-15 | v1:2.3.1:ex-14 | exercise | Exercise 14 is re-rated from 22 to 20. | (observed) |
+| [`all1-pre.ps.gz:166`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-166) Page 570 new sentence to follow line 1 of answer 30 (08 Oct 2013) | amendment | 2013-10-08 | v1:2.3.1:ans-30 | answer | A new sentence in answer 30 identifies LOC(T) with HEAD and the first node in symmetric order. | (observed) |
+| [`all1-pre.ps.gz:167`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-167) Page 570 line -3 of answer 30 (08 Oct 2013) | improvement | 2013-10-08 | v1:2.3.1:ans-30 | cross-ref | Answer 30 refers to Algorithm U in answer 21 instead of the algorithm of exercise 21. | (observed) |
 | [`err1.textxt:94`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-94) 1.330 third line of the quotation (24.05.22) | bug | 2024-05-22 | v1:p330 | typo | Word order in the third line of the chapter or section quotation is corrected. | (observed) |
 | [`err1.textxt:174`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-174) 1.565 line 4 of answer 13 (23.07.07) | bug | 2023-07-07 | v1:2.3.1:ans-13 | algorithm | Go on to T6 becomes go on to T6 prime, naming the primed variant of the algorithm. | (observed) |
 

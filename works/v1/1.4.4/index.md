@@ -34,4 +34,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Program B](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.4/#prog-B) | – | 223 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 | [Program R](https://spin-arb.github.io/knuth-fascicles/works/v1/1.4.4/#prog-R) | – | 223 | (observed) | [1-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-1-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:97`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-97) Page 221 line -13 (in 32nd to 40th printings only) (08 May 2019) | bug | 2019-05-08 | v1:p221:l-13 | cross-ref | In the 32nd to 40th printings only, a figure reference reads Fig. 24 where Fig. 27 is meant. | (observed) |
+
 ← [§1.4.3.2 Trace routines](@works/v1/1.4.3.2/) · [v1 contents](@works/v1/#contents) · [§1.4.5 History and Bibliography](@works/v1/1.4.5/) →

@@ -36,6 +36,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:42`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-42) Page 45 line 2 of exercise 48 (14 May 2020) | amendment | 2020-05-14 | v1:1.2.4:ex-48 | exercise | Exercise 48 restricts a ceiling identity to n different from 0. | (observed) |
+| [`all1-pre.ps.gz:43`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-43) Page 45 new exercise (03 Jun 2021) | amendment | 2021-06-03 | v1:1.2.4:ex-50 | new-exercise | New exercise 50 [M20] asks whether a ceiling and floor relation with pi, noticed by J. H. Quick for 1000 and 3142, holds for all integers. | (observed) |
+| [`all1-pre.ps.gz:134`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-134) Page 476 replacement for answer 4 (22 Dec 2013) | amendment | 2013-12-22 | v1:1.2.4:ans-4 | answer | Answer 4 is replaced by a two-line proof using parts (e) and (f). | (provisional) |
+| [`all1-pre.ps.gz:135`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-135) Page 480 new answer (03 Jun 2021) | amendment | 2021-06-03 | v1:1.2.4:ans-50 | answer | A new answer 50 says no, by a counterexample, and states one-sided implications depending on whether alpha is at least or at most 1. | (observed) |
 | [`err1.textxt:19`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-19) 1.40 just after {\eq(5)} (25.08.08) | amendment | 2025-08-08 | v1:p40 | math | Adds a sentence deriving x = y + qz from congruence by property (c) of mod. | (observed) |
 | [`err1.textxt:130`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-130) 1.478 line $-3$ of answer 37 (26.05.12) | improvement | 2026-05-12 | v1:1.2.4:ans-37 | wording | This formula would becomes the value of this sum of ceilings would. | (provisional) |
 | [`err1.textxt:131`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-131) 1.479 line 4 (26.04.05) | bug | 2026-04-05 | v1:p479 | bibliography | A stray page-number prefix in a citation is removed. | (provisional) |

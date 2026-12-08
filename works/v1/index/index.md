@@ -20,6 +20,7 @@ Same section number in other works: v2 [§index Index and Glossary](https://spin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:187`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-187) Page 630 and following (01 Jan 2011) | amendment | 2011-01-01 | v1:p630 | index | A collection of corrections and new entries for the index, occasioned by the new material. | (observed) |
 | [`err1.textxt:190`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-190) 1.630 and following (22.02.01) | amendment | 2022-02-01 | v1:p630 | index | A collected list of index changes for the volume, with new and amended entries, is given for this and later pages. | (observed) |
 
 ← [§app-c Index to Algorithms and Theorems](@works/v1/app-c/) · [v1 contents](@works/v1/#contents) · [§1 Basic Concepts](@works/v1/1/) →

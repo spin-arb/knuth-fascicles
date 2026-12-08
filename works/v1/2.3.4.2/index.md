@@ -47,6 +47,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:115`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-115) Page 374 line -2 (22 Aug 2019) | bug | 2019-08-22 | v1:p374:l-2 | bibliography | A J. London Math. Soc. citation becomes series (2), volume 21, 1946. | (observed) |
 | [`err1.textxt:100`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-100) 1.374 line $-2$ (26.04.05) | bug | 2026-04-05 | v1:p374 | bibliography | A volume reference in a citation loses a stray prefix. | (observed) |
 | [`err1.textxt:101`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-101) 1.376 line 5 (26.01.15) | improvement | 2026-01-15 | v1:p376 | wording | A definition is completed to say the following three conditions hold for all V other than R. | (observed) |
 | [`err1.textxt:102`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-102) 1.376 line 21 (26.01.15) | improvement | 2026-01-15 | v1:p376 | wording | A semicolon after graph becomes an exclamation point. | (observed) |

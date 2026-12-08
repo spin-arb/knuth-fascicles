@@ -26,6 +26,8 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title f
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-pre.ps.gz:90`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-90) Page 144 line 2 (29 Nov 2011) | amendment | 2011-11-29 | v1:p144:l2 | wording | Line 2 of p.144 adds that the overflow toggle is cleared when the machine is started. | (provisional) |
+| [`all1-pre.ps.gz:155`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-pre-ps-gz-155) Page 509 new answer 23 (28 Feb 2018) | amendment | 2018-02-28 | v1:1.3.1:ans-23 | program | A new answer 23 gives two short MIX programs, by R. D. Dixon and George Wahid. | (provisional) |
 | [`err1.textxt:71`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-71) 1.135 line 15 (23.12.20) | improvement | 2023-12-20 | v1:p135 | wording | Clarifies that the instructions in question are those for rX and the index registers. | (observed) |
 | [`err1.textxt:72`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-72) 1.142 line 2 of exercise 18 (23.12.16) | improvement | 2023-12-16 | v1:1.3.1:ex-18 | exercise | Exercise 18 now lists registers, memory and other aspects of MIX's state instead of registers, toggles and memory. | (observed) |
 
