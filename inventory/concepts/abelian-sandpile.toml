@@ -3,7 +3,7 @@ label = "Abelian sandpile on a digraph"
 aliases = ["sandpile model", "chip firing"]
 type = "mathematical-object"
 summary = """Grains on the vertices of a digraph with a sink V0; any vertex holding at least its out-degree topples, sending one grain along each out-arc; avalanches terminate in a stable state independent of toppling order, and the recurrent states are counted by oriented spanning trees."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Exercise 103: vertices V0..Vn, e_ij arcs, out-degree d_i; if x_i >= d_i for some i >= 1, subtract d_i and add e_ij to each x_j; V0 never topples. A state with all x_i < d_i is stable; a stable state is recurrent if it is the result of stabilising some x with all x_i >= d_i.", at = "pf4a:p42", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.42; exercise 103 p.42" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Abelian sandpile model", match = "exactMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q4666685 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Abelian sandpile model' is an article, not a redirect, with wikibase_item=Q4666685 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

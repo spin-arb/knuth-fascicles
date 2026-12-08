@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6S (All spanning trees)"
 aliases = ["Algorithm S (7.2.1.6)", "Smith's algorithm"]
 type = "algorithm"
 summary = """Visits all spanning trees of a connected multigraph in revolving-door order (each differs from its predecessor by one edge out, one in), implementing Feussner's contract/delete recursion on doubly linked arc lists with dancing-links deletion and a bridge test (M. J. Smith 1999)."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-S", "v4a:7.2.1.6:alg-S"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: a connected loopless multigraph as doubly linked arc lists (each edge two mated arcs a, a XOR 1 with tip, name, next, prev and an undelete link; header node v-1 per vertex; degrees d_v). Output: every spanning tree a1...a_{n-1} once, each obtained from the previous by deleting one edge x and inserting e.", at = "pf4a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.24; pp.23-25" },
@@ -32,3 +32,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Spanning_tree", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q831672 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: visits all spanning trees of a connected multigraph; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Spanning tree' is an article, not a redirect, with wikibase_item=Q831672 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-1.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

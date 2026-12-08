@@ -3,7 +3,7 @@ label = "Christmas tree pattern"
 aliases = ["symmetric chain decomposition of the Boolean lattice (de Bruijn, van Ebbenhorst Tengbergen, Kruyswijk)"]
 type = "mathematical-object"
 summary = """An arrangement of all 2^n bit strings into binom(n,floor(n/2)) centred rows (saturated chains) and n+1 columns (by weight), built by a two-rows-from-one growth rule; it proves Sperner's theorem, underlies Hansel's monotone-function learner, and is described exactly by free parentheses."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "construction", text = "Order 1 is the single row 0 1. Each row s1 s2 ... ss of order n yields two rows of order n+1: s2 0 ... ss 0 (omitted when s = 1) and s1 0, s1 1, s2 1, ..., ss 1.", at = "pf4a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.17; eqs. (35)-(36); R: n <= 10" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Sperner's_theorem", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q2226786 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: the pattern proves Sperner's theorem; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Sperner's theorem' is an article, not a redirect, with wikibase_item=Q2226786 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-1.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "King Wen ordering of the I Ching hexagrams"
 aliases = ["King Wen sequence", "Wen Wang order of the 64 hexagrams", "I Ching (Yijing) hexagram order"]
 type = "historical-note"
 summary = """The traditional order of the 64 hexagrams (binary 6-tuples of yin and yang lines) in the I Ching, Knuth's opening example of an ancient list of binary n-tuples: arranged in reflection or complement pairs but otherwise unsystematic, in contrast to Shao Yung's lexicographic order of about A.D. 1060 and Yang Hsiung's ranked ternary tetragrams."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Each of the 2^6 = 64 chapters of the I Ching is symbolized by a hexagram of six lines, each yin (broken) or yang (solid); the traditional sequence (1) is named after King Wen (c. 1100 B.C.), though no evidence dates such a list before the third century B.C. Hexagram 1 is pure yang, 2 pure yin, 64 alternates with yang on top.", at = "pf4b:p0", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.0 (display (1)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 64 distinct 6-bit values and the stated forms of hexagrams 1, 2 and 64 checked against OEIS A102241's data" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "oeis", code = "A102241", match = "exactMatch", standing = "observed", evidence = "OEIS A102241 name read 2026-12-08: 'Hexagrams of the Yi Jing [or I Ching] interpreted in base 10, with the top line = 2^5 (most significant bit) and the bottom line as 2^0 (least significant bit).' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); its terms are the hexagrams in the popular (King Wen) book order and it cites TAOCP Volume 4A Section 7.2.1.7; the pairing rule of pf4b p.0 holds on all 64 terms (research/inventory/pf4b-history-concepts/data/recompute.txt)" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

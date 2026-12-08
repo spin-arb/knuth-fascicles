@@ -3,7 +3,7 @@ label = "Indecomposable set partition (complete rhyme scheme)"
 aliases = ["atomic set partition", "rhyme scheme", "complete indecomposable partition"]
 type = "mathematical-object"
 summary = """A partition of {1,...,n} that is not the union of a partition of {1,...,k} and one of {k+1,...,n} for any 0 < k < n; with no singleton blocks it is a 'complete' rhyme scheme that does not split into two poems. Counts 1, 1, 2, 6, 22, 92, 426, ... with generating function 1 - 1/B(z) in terms of the Bell numbers."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Exercises 25-26: a rhyme scheme for n lines is a set partition (lines in a block rhyme); complete means no singleton (every line rhymes with another, exercise 7.2.1.5-35), indecomposable means no split into a k-line and an (n-k)-line poem (exercise 7.2.1.2-100), and the single-block scheme is excluded as trivial.", at = "pf4b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.27 (exercises 25-26)" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "oeis", code = "A098742", match = "relatedMatch", standing = "observed", evidence = "OEIS A098742 name read 2026-12-08: 'Number of indecomposable set partitions of [1..n] without singletons.' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); a'_n of answer 26 (0, 1, 1, 3, 9, 33, 135), the complete indecomposable subclass; terms agree with the brute force to n = 9" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

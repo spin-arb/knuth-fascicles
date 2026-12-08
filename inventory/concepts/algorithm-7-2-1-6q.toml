@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6Q (Prepostorder successor in a triply linked forest)"
 aliases = ["Algorithm Q (7.2.1.6)"]
 type = "algorithm"
 summary = """Computes the prepostorder successor of a node and its level in a forest with PARENT, CHILD and SIB links in a bounded number of steps, so a full traversal is loopless."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-Q", "v4a:7.2.1.6:alg-Q"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Given node P at known level L, returns its prepostorder successor Q and updates L; at the last node returns null and L = -1.", at = "pf4a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.30" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633.10003634", match = "relatedMatch", standing = "observed", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Trees' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07: concept id and prefLabel path re-read in the pinned file (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked) and the match judged agree (research/crosswalk/pf4a-facets-confirm/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

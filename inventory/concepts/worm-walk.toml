@@ -3,7 +3,7 @@ label = "Worm walk (depth sequence) of a forest"
 aliases = ["outline of a forest", "Dyck path"]
 type = "mathematical-object"
 summary = """The sequence w0...w2n of a worm's depth while it crawls round a forest (+1 at each '(', -1 at each ')'); its plot is the forest's outline, a lattice path that tends to a Brownian excursion, and its statistics give the shape of a random forest."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "w0 = 0, w_m = w_{m-1} + 1 if a_m = '(' and w_{m-1} - 1 if a_m = ')'; nested iff all w_m >= 0 and w_2n = 0. Example (1)-(2) has w = 0121012321234345432321232343210. The outline is the path through (m, w_m).", at = "pf4a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.13; exercise 10 p.31" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Lattice path", match = "broadMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q18888837 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Lattice path' is an article, not a redirect, with wikibase_item=Q18888837 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

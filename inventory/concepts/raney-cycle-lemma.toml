@@ -3,7 +3,7 @@ label = "Raney's cycle lemma"
 aliases = ["cycle lemma"]
 type = "theorem"
 summary = """If b1...bN are nonnegative integers with f = N - (b1+...+bN) > 0, exactly f cyclic shifts are valid preorder degree sequences of forests; this gives combinatorial proofs of Catalan formulas and a way to generate random forests with a prescribed degree distribution."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "For nonnegative b1...bN with f = N - b1 - ... - bN > 0, exactly f of the cyclic shifts b_{j+1}...b_N b_1...b_j are preorder degree sequences of forests (the property of exercise 20).", at = "pf4a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.38; exercise 61 p.38" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Catalan_number", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q270513 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: gives combinatorial proofs of Catalan formulas; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Catalan number' is an article, not a redirect, with wikibase_item=Q270513 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

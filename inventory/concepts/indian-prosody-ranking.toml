@@ -3,7 +3,7 @@ label = "Ranking and unranking of poetic meters (Indian prosody)"
 aliases = ["Pingala's prastara", "uddishta and nashta", "Chandahsastra enumeration", "Kedara's listing of meters"]
 type = "historical-note"
 summary = """Pingala's Chandahsastra (before A.D. 400) gave procedures to find the index of any n-syllable pattern of short and long syllables and the pattern of any index, the earliest known ranking and unranking of binary n-tuples; Kedara (8th century) gave a step-by-step listing procedure, possibly the first explicit algorithm for combinatorial generation."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "history", text = "Sanskrit syllables are short or long; Vedic verses have n syllables per line (n <= 8 typically), so prosodists classified all 2^n patterns. Pingala's Chandahsastra (written before A.D. 400, date uncertain) explained how to rank a pattern and unrank an index, going beyond Yang Hsiung's ranking-only scheme; his methods were also related to exponentiation (Algorithm 4.6.3A).", at = "pf4b:p1", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.1 (pp.1-2)" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "msc2020", code = "05-03", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.1: ranking and unranking of binary n-tuples in antiquity; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

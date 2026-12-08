@@ -1,0 +1,109 @@
+concept	list	draft_locator	work	printed_locator	standing	basis
+abelian-sandpile	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p42 inside observed zone 7.2.1.6:text (offset +2) -> printed p.44
+abelian-sandpile	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p42 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.482
+algorithm-7-2-1-6b	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-B	provisional	item alignment pf4a:7.2.1.6:alg-B -> v4f4:7.2.1.6:alg-B printed p.6 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6b	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-B	provisional	item alignment pf4a:7.2.1.6:alg-B -> v4a:7.2.1.6:alg-B printed p.444 (inside segment 7.2.1.6:text:1 (offset +440, observed, 4 anchors))
+algorithm-7-2-1-6f	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-F	observed	item alignment pf4a:7.2.1.6:alg-F -> v4f4:7.2.1.6:alg-F printed p.98-99 (errata err4f4.textxt:54)
+algorithm-7-2-1-6f	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-F	provisional	item alignment pf4a:7.2.1.6:alg-F -> v4a:7.2.1.6:alg-F printed p.803-804 (inside segment 7.2.1.6:answers:1 (offset +735, observed, 16 anchors))
+algorithm-7-2-1-6h	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-H	provisional	item alignment pf4a:7.2.1.6:alg-H -> v4f4:7.2.1.6:alg-H printed p.22 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6h	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-H	provisional	item alignment pf4a:7.2.1.6:alg-H -> v4a:7.2.1.6:alg-H printed p.460-461 (between 7.2.1.6:text:2 and 7.2.1.6:text:3; exact page unknown)
+algorithm-7-2-1-6k	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-K	provisional	item alignment pf4a:7.2.1.6:alg-K -> v4f4:7.2.1.6:alg-K printed p.79-80 (zone offset +30 (observed zone 7.2.1.6:answers))
+algorithm-7-2-1-6k	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-K	provisional	item alignment pf4a:7.2.1.6:alg-K -> v4a:7.2.1.6:alg-K printed p.784-785 (inside segment 7.2.1.6:answers:1 (offset +735, observed, 16 anchors))
+algorithm-7-2-1-6l	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-L	provisional	item alignment pf4a:7.2.1.6:alg-L -> v4f4:7.2.1.6:alg-L printed p.10 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6l	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-L	observed	item alignment pf4a:7.2.1.6:alg-L -> v4a:7.2.1.6:alg-L printed p.448 (errata name it on p.448 (segment 7.2.1.6:text:1) (all4a-pre.ps.gz:201))
+algorithm-7-2-1-6m	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-M	provisional	item alignment pf4a:7.2.1.6:alg-M -> v4f4:7.2.1.6:alg-M printed p.80 (zone offset +30 (observed zone 7.2.1.6:answers))
+algorithm-7-2-1-6m	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-M	provisional	item alignment pf4a:7.2.1.6:alg-M -> v4a:7.2.1.6:alg-M printed p.785 (inside segment 7.2.1.6:answers:1 (offset +735, observed, 16 anchors))
+algorithm-7-2-1-6n	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-N	provisional	item alignment pf4a:7.2.1.6:alg-N -> v4f4:7.2.1.6:alg-N printed p.8 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6n	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-N	provisional	item alignment pf4a:7.2.1.6:alg-N -> v4a:7.2.1.6:alg-N printed p.446 (inside segment 7.2.1.6:text:1 (offset +440, observed, 4 anchors))
+algorithm-7-2-1-6o	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-O	provisional	item alignment pf4a:7.2.1.6:alg-O -> v4f4:7.2.1.6:alg-O printed p.24 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6o	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-O	provisional	item alignment pf4a:7.2.1.6:alg-O -> v4a:7.2.1.6:alg-O printed p.462-463 (between 7.2.1.6:text:2 and 7.2.1.6:text:3; exact page unknown)
+algorithm-7-2-1-6p	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-P	observed	item alignment pf4a:7.2.1.6:alg-P -> v4f4:7.2.1.6:alg-P printed p.5 (errata err4f4.textxt:9)
+algorithm-7-2-1-6p	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-P	provisional	item alignment pf4a:7.2.1.6:alg-P -> v4a:7.2.1.6:alg-P printed p.443 (inside segment 7.2.1.6:text:1 (offset +440, observed, 4 anchors))
+algorithm-7-2-1-6q	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-Q	provisional	item alignment pf4a:7.2.1.6:alg-Q -> v4f4:7.2.1.6:alg-Q printed p.32-33 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6q	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-Q	provisional	item alignment pf4a:7.2.1.6:alg-Q -> v4a:7.2.1.6:alg-Q printed p.470-471 (inside segment 7.2.1.6:text:3 (offset +440, observed, 10 anchors))
+algorithm-7-2-1-6r	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-R	provisional	item alignment pf4a:7.2.1.6:alg-R -> v4f4:7.2.1.6:alg-R printed p.19 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6r	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-R	provisional	item alignment pf4a:7.2.1.6:alg-R -> v4a:7.2.1.6:alg-R printed p.457-458 (between 7.2.1.6:text:2 and 7.2.1.6:text:3; exact page unknown)
+algorithm-7-2-1-6s	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-S	provisional	item alignment pf4a:7.2.1.6:alg-S -> v4f4:7.2.1.6:alg-S printed p.26-27 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6s	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-S	observed	item alignment pf4a:7.2.1.6:alg-S -> v4a:7.2.1.6:alg-S printed p.464 (errata name it on p.464 (segment 7.2.1.6:text:3) (err4a.textxt:42, all4a-pre.ps.gz:207))
+algorithm-7-2-1-6t	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-T	provisional	item alignment pf4a:7.2.1.6:alg-T -> v4f4:7.2.1.6:alg-T printed p.79 (zone offset +30 (observed zone 7.2.1.6:answers))
+algorithm-7-2-1-6t	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-T	provisional	item alignment pf4a:7.2.1.6:alg-T -> v4a:7.2.1.6:alg-T printed p.784 (inside segment 7.2.1.6:answers:1 (offset +735, observed, 16 anchors))
+algorithm-7-2-1-6u	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-U	provisional	item alignment pf4a:7.2.1.6:alg-U -> v4f4:7.2.1.6:alg-U printed p.14 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6u	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-U	provisional	item alignment pf4a:7.2.1.6:alg-U -> v4a:7.2.1.6:alg-U printed p.452-453 (between 7.2.1.6:text:1 and 7.2.1.6:text:2; exact page unknown)
+algorithm-7-2-1-6w	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-W	provisional	item alignment pf4a:7.2.1.6:alg-W -> v4f4:7.2.1.6:alg-W printed p.15 (zone offset +2 (observed zone 7.2.1.6:text))
+algorithm-7-2-1-6w	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-W	provisional	item alignment pf4a:7.2.1.6:alg-W -> v4a:7.2.1.6:alg-W printed p.453-454 (between 7.2.1.6:text:1 and 7.2.1.6:text:2; exact page unknown)
+algorithm-7-2-1-6x	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-X	provisional	item alignment pf4a:7.2.1.6:alg-X -> v4f4:7.2.1.6:alg-X printed p.95 (zone offset +30 (observed zone 7.2.1.6:answers))
+algorithm-7-2-1-6x	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-X	provisional	item alignment pf4a:7.2.1.6:alg-X -> v4a:7.2.1.6:alg-X printed p.800 (inside segment 7.2.1.6:answers:1 (offset +735, observed, 16 anchors))
+algorithm-7-2-1-6z	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:alg-Z	provisional	item alignment pf4a:7.2.1.6:alg-Z -> v4f4:7.2.1.6:alg-Z printed p.76 (zone offset +30 (observed zone 7.2.1.6:answers))
+algorithm-7-2-1-6z	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:alg-Z	provisional	item alignment pf4a:7.2.1.6:alg-Z -> v4a:7.2.1.6:alg-Z printed p.781 (between section start and 7.2.1.6:answers:1; exact page unknown)
+algorithm-7-2-1-7n	defined_in	pf4b:7.2.1.7:alg-N	v4f4	v4f4:7.2.1.7:alg-N	provisional	item alignment pf4b:7.2.1.7:alg-N -> v4f4:7.2.1.7:alg-N printed p.108 (zone offset +78 (observed zone 7.2.1.7:answers))
+algorithm-7-2-1-7n	defined_in	pf4b:7.2.1.7:alg-N	v4a	v4a:7.2.1.7:alg-N	provisional	item alignment pf4b:7.2.1.7:alg-N -> v4a:7.2.1.7:alg-N printed p.813 (inside segment 7.2.1.7:answers:1 (offset +783, observed, 4 anchors))
+ballot-number	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p11 inside observed zone 7.2.1.6:text (offset +2) -> printed p.13
+ballot-number	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p36 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.476
+boscovich-partition-algorithm	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p20 inside observed zone 7.2.1.7:text (offset +48) -> printed p.68
+boscovich-partition-algorithm	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p33 inside observed segment 7.2.1.7:answers:1 (offset +783) -> printed p.816
+catalan-number	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p10 inside observed zone 7.2.1.6:text (offset +2) -> printed p.12
+catalan-number	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p36 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.476
+christmas-tree-pattern	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p17 inside observed zone 7.2.1.6:text (offset +2) -> printed p.19
+christmas-tree-pattern	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p40 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.480
+decorated-binary-tree	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p16 inside observed zone 7.2.1.6:text (offset +2) -> printed p.18
+decorated-binary-tree	defined_in	pf4a:7.2.1.6	v4a		unknown	no named-item alignment and none of the content pages [16] lies in an observed v4a zone/segment
+forest-binary-tree-correspondence	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p1 inside observed zone 7.2.1.6:text (offset +2) -> printed p.3
+forest-binary-tree-correspondence	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p1 inside observed segment 7.2.1.6:text:1 (offset +440) -> printed p.441
+genji-ko	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p17 inside observed zone 7.2.1.7:text (offset +48) -> printed p.65
+genji-ko	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p32 inside observed segment 7.2.1.7:answers:1 (offset +783) -> printed p.815
+hindenburg-combinatorial-school	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p21 inside observed zone 7.2.1.7:text (offset +48) -> printed p.69
+hindenburg-combinatorial-school	defined_in	pf4b:7.2.1.7	v4a		unknown	no named-item alignment and none of the content pages [21, 22] lies in an observed v4a zone/segment
+indecomposable-set-partition	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p27 inside observed zone 7.2.1.7:text (offset +48) -> printed p.75
+indecomposable-set-partition	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p32 inside observed segment 7.2.1.7:answers:1 (offset +783) -> printed p.815
+indian-prosody-ranking	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p1 inside observed zone 7.2.1.7:text (offset +48) -> printed p.49
+indian-prosody-ranking	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p1 inside observed segment 7.2.1.7:text:1 (offset +486) -> printed p.487
+king-wen-ordering	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p0 inside observed zone 7.2.1.7:text (offset +48) -> printed p.48
+king-wen-ordering	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p0 inside observed segment 7.2.1.7:text:1 (offset +486) -> printed p.486
+kreweras-lattice	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p33 inside observed zone 7.2.1.6:text (offset +2) -> printed p.35
+kreweras-lattice	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p33 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.473
+llull-combinatorial-art	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p8 inside observed zone 7.2.1.7:text (offset +48) -> printed p.56
+llull-combinatorial-art	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p8 inside observed segment 7.2.1.7:text:1 (offset +486) -> printed p.494
+ludus-clericalis	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p7 inside observed zone 7.2.1.7:text (offset +48) -> printed p.55
+ludus-clericalis	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p7 inside observed segment 7.2.1.7:text:1 (offset +486) -> printed p.493
+matrix-tree-theorem	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p42 inside observed zone 7.2.1.6:text (offset +2) -> printed p.44
+matrix-tree-theorem	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p42 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.482
+monotone-boolean-function	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p20 inside observed zone 7.2.1.6:text (offset +2) -> printed p.22
+monotone-boolean-function	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p40 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.480
+morse-code-sequence	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p2 inside observed zone 7.2.1.7:text (offset +48) -> printed p.50
+morse-code-sequence	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p2 inside observed segment 7.2.1.7:text:1 (offset +486) -> printed p.488
+nested-parentheses	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p1 inside observed zone 7.2.1.6:text (offset +2) -> printed p.3
+nested-parentheses	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p1 inside observed segment 7.2.1.6:text:1 (offset +440) -> printed p.441
+oriented-forest	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p21 inside observed zone 7.2.1.6:text (offset +2) -> printed p.23
+oriented-forest	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p40 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.480
+prepostorder	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p29 inside observed zone 7.2.1.6:text (offset +2) -> printed p.31
+prepostorder	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p29 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.469
+random-binary-tree	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p12 inside observed zone 7.2.1.6:text (offset +2) -> printed p.14
+random-binary-tree	defined_in	pf4a:7.2.1.6	v4a		unknown	no named-item alignment and none of the content pages [12, 15] lies in an observed v4a zone/segment
+raney-cycle-lemma	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p38 inside observed zone 7.2.1.6:text (offset +2) -> printed p.40
+raney-cycle-lemma	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p38 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.478
+schroder-tree	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p39 inside observed zone 7.2.1.6:text (offset +2) -> printed p.41
+schroder-tree	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p39 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.479
+seki-permutation-rule	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p6 inside observed zone 7.2.1.7:text (offset +48) -> printed p.54
+seki-permutation-rule	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p6 inside observed segment 7.2.1.7:text:1 (offset +486) -> printed p.492
+series-parallel-graph	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p25 inside observed zone 7.2.1.6:text (offset +2) -> printed p.27
+series-parallel-graph	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p25 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.465
+spanning-tree	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p22 inside observed zone 7.2.1.6:text (offset +2) -> printed p.24
+spanning-tree	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p28 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.468
+sperners-theorem	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p19 inside observed zone 7.2.1.6:text (offset +2) -> printed p.21
+sperners-theorem	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p40 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.480
+stanley-lattice	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p34 inside observed zone 7.2.1.6:text (offset +2) -> printed p.36
+stanley-lattice	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p34 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.474
+tamari-lattice	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p34 inside observed zone 7.2.1.6:text (offset +2) -> printed p.36
+tamari-lattice	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p34 inside observed segment 7.2.1.6:text:3 (offset +440) -> printed p.474
+theorem-7-2-1-6s	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6:thm-S	observed	item alignment pf4a:7.2.1.6:thm-S -> v4f4:7.2.1.6:thm-S printed p.32 (errata err4f4.textxt:22)
+theorem-7-2-1-6s	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6:thm-S	provisional	item alignment pf4a:7.2.1.6:thm-S -> v4a:7.2.1.6:thm-S printed p.470 (inside segment 7.2.1.6:text:3 (offset +440, observed, 10 anchors))
+tot-tibi-problem	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p15 inside observed zone 7.2.1.7:text (offset +48) -> printed p.63
+tot-tibi-problem	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p31 inside observed segment 7.2.1.7:answers:1 (offset +783) -> printed p.814
+tree-rotation	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p7 inside observed zone 7.2.1.6:text (offset +2) -> printed p.9
+tree-rotation	defined_in	pf4a:7.2.1.6	v4a	v4a:7.2.1.6	provisional	content at pf4a:p7 inside observed segment 7.2.1.6:text:1 (offset +440) -> printed p.447
+wallis-factorization-algorithm	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p19 inside observed zone 7.2.1.7:text (offset +48) -> printed p.67
+wallis-factorization-algorithm	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p32 inside observed segment 7.2.1.7:answers:1 (offset +783) -> printed p.815
+worm-walk	defined_in	pf4a:7.2.1.6	v4f4	v4f4:7.2.1.6	provisional	content at pf4a:p13 inside observed zone 7.2.1.6:text (offset +2) -> printed p.15
+worm-walk	defined_in	pf4a:7.2.1.6	v4a		unknown	no named-item alignment and none of the content pages [13, 14] lies in an observed v4a zone/segment
+yamatarajabhanasalagam	defined_in	pf4b:7.2.1.7	v4f4	v4f4:7.2.1.7	provisional	content at pf4b:p3 inside observed zone 7.2.1.7:text (offset +48) -> printed p.51
+yamatarajabhanasalagam	defined_in	pf4b:7.2.1.7	v4a	v4a:7.2.1.7	provisional	content at pf4b:p3 inside observed segment 7.2.1.7:text:1 (offset +486) -> printed p.489

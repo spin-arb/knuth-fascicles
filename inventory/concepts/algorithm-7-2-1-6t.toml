@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.6T (Ternary tree preorder codes, answer 20)"
 aliases = ["Algorithm T (7.2.1.6, answer 20)"]
 type = "algorithm"
 summary = """Answer to exercise 20(b): Algorithm P adapted to list the preorder degree sequences b1...b_{3n+1} of all ternary trees with n internal nodes; Zaks notes index codes z with z_{k-1} < z_k <= 3k-2 are simpler still."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6:alg-T", "v4a:7.2.1.6:alg-T"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Exercise 20(a), generalising Lemma 2.3.1P: a sequence is the preorder degree sequence of an extended tree iff its running count of 'slots' stays positive until the end (proved by induction).", at = "pf4a:p49", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.49; answer 20 p.49" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Ternary tree", match = "relatedMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q7263850 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Ternary tree' is an article, not a redirect, with wikibase_item=Q7263850 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-1.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

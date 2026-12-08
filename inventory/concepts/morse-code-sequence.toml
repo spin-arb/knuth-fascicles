@@ -3,7 +3,7 @@ label = "Morse code sequence (meters of m beats)"
 aliases = ["m-beat rhythm", "Fibonacci meter", "Pingala-Hemachandra rhythms", "matra-vrtta"]
 type = "mathematical-object"
 summary = """A sequence of short (one-beat) and long (two-beat) symbols with a fixed total number m of beats; there are F(m+1) of them. Indian prosodists listed, ranked and unranked them, finding the Fibonacci numbers; Hindenburg's school later generated them as the terms of continuants."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Treating a short syllable as one beat and a long syllable as two, the patterns with exactly m beats are Morse code sequences of length m; there are F(m+1) of them (exercise 4.5.3-32), 21 for m = 7, listed as (2). Their study led Indian prosodists to the Fibonacci numbers.", at = "pf4b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.2 (display (2)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: count F(m+1) for m = 1..15" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "01A32", match = "relatedMatch", standing = "provisional", evidence = "code and label 'History of Indian mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.1-2: Indian prosody as the source of the concept; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

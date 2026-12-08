@@ -3,7 +3,7 @@ label = "Rotation of binary trees"
 aliases = ["left rotation", "right rotation"]
 type = "technique"
 summary = """The local restructuring (A(alpha,beta),gamma) <-> (alpha,B(beta,gamma)) of a binary tree, which changes three links, preserves symmetric order (forest postorder), corresponds to one application of the associative law, and is the step of Algorithm L's Gray code and the covering relation of the Tamari lattice."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Left rotation at A, whose right child is B: B takes A's place, A becomes B's left child and B's former left subtree beta becomes A's right subtree; in the forest, node A becomes the leftmost child of its right sibling. Right rotation is the inverse: the leftmost child of B becomes its left sibling.", at = "pf4a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.7; eqs. (12)-(13)" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Tree rotation", match = "exactMatch", standing = "observed", evidence = "article title confirmed as a sitelink of Q541347 in research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Tree rotation' is an article, not a redirect, with wikibase_item=Q541347 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-1.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

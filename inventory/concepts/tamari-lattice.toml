@@ -3,7 +3,7 @@ label = "Tamari lattice of forests (and the associahedron)"
 aliases = ["associahedron", "rotation lattice"]
 type = "mathematical-object"
 summary = """Order n-node forests by F <= F' iff every node (in preorder) has at least as many descendants in F' as in F; this is a lattice whose meet is the componentwise minimum of scope coordinates and whose covering moves are rotations; its covering graph is the associahedron."""
-defined_in = ["pf4a:7.2.1.6"]
+defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
 occurs_in = []
 content = [
   { kind = "definition", text = "F <= F' iff s_j <= s'_j for 1 <= j <= n, where s_j counts the descendants of the jth node in preorder (scope coordinates, Table 2). Fig. 40 draws order 4 with depth codes and scope codes.", at = "pf4a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.34; exercise 27 p.34; Fig. 40" },
@@ -26,3 +26,4 @@ facets = [
   { scheme = "oeis", code = "A027686", match = "relatedMatch", standing = "observed", evidence = "entry name 'Number of ways to transform say (((((((ab)c)d)e)f)g)h) to (a(b(c(d(e(f(gh))))))) where ...'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/s-tamari-chains.json (oeis.org JSON, sha256 43098505f38d…, 2026-12-07): entry comment: number of maximal chains in the Tamari lattice T_n; entry cites 7.2.1.6 answer to exercise 34; the record quotes no index, so offset not compared; match strength is a classification judgement" }
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

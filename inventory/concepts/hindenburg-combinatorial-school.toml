@@ -3,7 +3,7 @@ label = "Hindenburg's combinatorial school"
 aliases = ["Hindenburg's Combinatorial School", "kombinatorische Schule"]
 type = "historical-note"
 summary = """C. F. Hindenburg and about a dozen followers (Leipzig, 1776-c.1800) who promoted combinatorial lists and formalism; they found Algorithm 7.2.1.4H, rediscovered Narayana's Algorithm 7.2.1.2L, and contributed Rothe's Morse-sequence successor and Klugel's permutation method (later Ord-Smith's), but little new mathematics, and gave combinatorics a bad name."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "history", text = "Hindenburg invented Algorithm 7.2.1.4H (partitions into m parts) and rediscovered Narayana's Algorithm 7.2.1.2L for multiset permutations; his 1776 booklet gave combinatorial meaning to decimal digits and ended with tables of 0000-9999.", at = "pf4b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.21 (pp.21-22)" },
@@ -18,3 +18,4 @@ facets = [
   { scheme = "msc2020", code = "05-03", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.21-22: a school of combinatorial analysis; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

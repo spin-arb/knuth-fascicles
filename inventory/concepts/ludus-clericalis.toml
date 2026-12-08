@@ -3,7 +3,7 @@ label = "Ludus Clericalis (Wibold's game of virtues)"
 aliases = ["Wibold's dice game", "game of 56 virtues"]
 type = "puzzle"
 summary = """Bishop Wibold of Cambrai's dice game (c. 965) assigning one of 56 virtues to each multiset of three dice; Knuth uses it for the early knowledge of the 56 = C(8,3) throws and asks for the expected number of throws until every virtue has appeared, a coupon-collector problem with unequal probabilities."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Each of the 56 unordered throws of three dice (combinations of 6 things 3 at a time with repetition, C(8,3)) names a virtue; players claim virtues as first thrown and the most virtuous wins; two virtues whose six dice total 21 combine. Balderic's chronicle about 150 years later records the table in lexicographic order.", at = "pf4b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.7 (pp.7-8); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 56 throws: 6 triples, 30 with one pair, 20 all different; pairs totalling 21 are complementary triples" },
@@ -18,3 +18,4 @@ facets = [
   { scheme = "msc2020", code = "01A35", match = "relatedMatch", standing = "provisional", evidence = "code and label 'History of mathematics in Late Antiquity and medieval Europe' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.7: a 10th-century game; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv

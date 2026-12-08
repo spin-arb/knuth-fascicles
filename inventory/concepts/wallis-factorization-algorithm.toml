@@ -3,7 +3,7 @@ label = "Wallis's algorithm for listing factorizations"
 aliases = ["Wallis's aliquot-parts listing", "factorizations of an integer (Wallis 1685)"]
 type = "algorithm"
 summary = """John Wallis's 1685 method for listing all factorizations of an integer, equivalently all partitions of a multiset of primes: order the divisors by number of prime factors and then colexicographically, take each divisor in decreasing order as first factor and recursively list the cofactor's factorizations whose first factor does not exceed it. With lexicographic divisor order it would be Algorithm 7.2.1.5M."""
-defined_in = ["pf4b:7.2.1.7"]
+defined_in = ["pf4b:7.2.1.7", "v4f4:7.2.1.7", "v4a:7.2.1.7"]
 occurs_in = []
 content = [
   { kind = "method", text = "Answer 28: rank the divisors of n (as prime words like cbbaaa) by number of prime factors, then colex; for each divisor d in decreasing rank make d the first factor and append every factorization of n/d whose first factor ranks <= d.", at = "pf4b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 28); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: this rule reproduces Wallis's 52 factorizations of a^3 b^2 c in exercise 28 in exactly his order" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "msc2020", code = "01A45", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: Wallis 1685; match strength is a classification judgement, not yet second-read" },
 ]
 merged_into = ""
+# printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv
