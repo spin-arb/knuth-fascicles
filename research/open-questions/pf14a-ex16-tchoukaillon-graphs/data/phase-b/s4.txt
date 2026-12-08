@@ -1,0 +1,4 @@
+4 REALISED score 4/4 evals 6 0.0s
+  target  [('H1', 2), (2, 2, 1), (3, 1, 1)]
+  rounds  [('H1', 2, None), (2, 2, 1), (3, 1, 1)]
+  edges   2-1 3-2 3-1 1-3 4-4 4-2 4-3
