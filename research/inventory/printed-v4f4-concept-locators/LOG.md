@@ -92,3 +92,9 @@ presence, so no section locator is raised to observed.
   these concepts (unit files were outside this investigation's paths).
 - `inventory/vocabularies/msc2020/README.md` still describes the 2026-12-04 regeneration (81 codes);
   outside this investigation's paths.
+
+## Integration (2026-12-08)
+
+PR #160 opened at 1b7fe45a56. Its first `frontier` check failed because the PR body did not begin
+with the `Claim:` line (class A, the change's own body); the body was corrected, and this entry is
+the commit that gives the check a fresh event.
