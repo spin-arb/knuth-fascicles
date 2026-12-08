@@ -1,14 +1,14 @@
-id = "reproduce-and-verify--pf0-pf1-concept-locators-second-reader"
+id = "errata-resolution--err1-2e-answer-pairing"
 holder = "claude-code"
-instance = "c9737ac97b04e31e"
-session = "5e1a41a14711"
-claimed_at = "2026-12-08T10:19:23+00:00"
-expires = "2026-12-08T13:19:23+00:00"
-owned_paths = ["research/verify/pf0-pf1-concept-locators-second-reader/"]
-mechanisms = ["verify:second-reader:fascicle-inventory--printed-pf0-pf1-concept-locators"]
-programmes = ["reproduce-and-verify"]
-question = "Do the 20 sampled printed locators of fascicle-inventory--printed-pf0-pf1-concept-locators hold when a different participant re-reads the pinned pf0a/pf0b/pf0c/pf1a/pf1b drafts and the printed errata (>= 18 of 20)?"
-draws_on = ["research/inventory/printed-pf0-pf1-concept-locators/data/second-reader-sample.tsv@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
-checkpoint = "claude/project-thread-akweej"
+instance = "433e1e7cad46f26b"
+session = "374dee51a9b1"
+claimed_at = "2026-12-08T10:21:20+00:00"
+expires = "2026-12-08T15:21:20+00:00"
+owned_paths = ["research/errata/err1-2e-answer-pairing/", "inventory/errata/err1-2e.ps.gz/"]
+mechanisms = ["errata:err1-2e.ps.gz:answers"]
+programmes = ["errata-resolution"]
+question = "Place the 211 v1e2:answers rows of err1-2e (Volume 1, 2nd edition) in the sections whose exercises they answer, by exercise-answer anchors and sandwiching as err2-2e-answer-pairing did, first seeking a free pagination of the 2nd edition that would also locate the text rows."
+draws_on = ["research/errata/err1-2e-resolution@3aa6db6ada7b328050efb1e2f779c8b125db8ba7", "research/errata/err2-2e-answer-pairing@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
+checkpoint = "claude/project-thread-oy46tt"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
 released = false
