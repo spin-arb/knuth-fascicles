@@ -1,0 +1,13 @@
+id = "open-questions--pf14a-ex16-tchoukaillon-graphs"
+holder = "claude-code"
+instance = "e69269c0cfe6631c"
+session = "aa2f55497f1f"
+claimed_at = "2026-12-08T11:57:17+00:00"
+expires = "2026-12-08T19:57:17+00:00"
+owned_paths = ["research/open-questions/pf14a-ex16-tchoukaillon-graphs/"]
+mechanisms = ["oq:pf14a:ex-16"]
+programmes = ["open-questions"]
+question = "pf14a exercise 16 [46]: does a Tchoukaillon graph (one that may drive Hopcroft-Karp Algorithm H to satisfy exercise 15(a)'s equal-length, minimum-SAP assumption every round) exist for every s? Formalise the condition, verify answer 15(d)'s s=16 example mechanically, establish free literature status, and search small s computationally."
+checkpoint = "claude/project-thread-lpvrb3"
+base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
+released = false
