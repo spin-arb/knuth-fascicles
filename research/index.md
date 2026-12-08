@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 164 investigations: their recorded findings (719), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 165 investigations: their recorded findings (723), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 164
-- **Recorded findings**: 719
-- **Tool files**: 445
+- **Investigations**: 165
+- **Recorded findings**: 723
+- **Tool files**: 446
 - **Cited by concept records**: 61
 
 ## classification-crosswalk
@@ -187,6 +187,7 @@ The canonical records cite the investigations that established them. Each invest
 | [ibwt-pointer-jumping-census](https://spin-arb.github.io/knuth-fascicles/research/verify/ibwt-pointer-jumping-census/) | 4 observation, 2 operation, 1 unknown | 2 | – |
 | [oeis-named-sequences-second-reader: second reading of the OEIS facets of #87](https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/) | 3 observation | 3 | – |
 | [optimum-bst-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/optimum-bst-second-reader/) | 2 observation | 1 | 3 |
+| [pf0-pf1-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0-pf1-concept-locators-second-reader/) | 2 observation, 1 counterexample, 1 method | 1 | – |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | 3 observation | 5 | 15 |
 | [pf0b-readbacks-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-readbacks-second-reader/) | 4 observation | 5 | 7 |
 | [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
