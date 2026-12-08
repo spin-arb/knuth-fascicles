@@ -4,7 +4,7 @@ aliases = ["partition satisfying a partial order"]
 type = "mathematical-object"
 summary = """A nonnegative composition a_1...a_m of n satisfying inequalities a_j >= a_k prescribed by a partial order P (MacMahon's 'up-down' example); by stable sorting each falls under exactly one topological permutation, so their generating function is sum z^(index of the permutation) / ((1-z)...(1-z^m))."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "definition", text = "Exercise 66: compositions of n obeying a given partial order; MacMahon split the solutions of an up-down system into five nonoverlapping types.", at = "pf3b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.24" },
   { kind = "theorem", text = "Answer 66: stably sorting a solution gives a unique topological permutation (an output of Algorithm 7.2.1.2V); strict inequalities fall at its descents, and the generating function is sum over those permutations of z^(index) / ((1-z)(1-z^2)...(1-z^m)).", at = "pf3b:p63", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.63" }
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

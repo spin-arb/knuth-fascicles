@@ -4,7 +4,7 @@ aliases = ["two-way linked list"]
 type = "data-structure"
 summary = """A list whose nodes each carry links to both predecessor and successor (LLINK and RLINK), so a node can be removed or reinserted in constant time given only its address; Knuth's 'old standby' from Section 2.2.5, the substrate of dancing links."""
 defined_in = []
-occurs_in = ["pf3a:7.2.1.3", "pf4a:7.2.1.6", "pf5c:7.2.2.1", "pf7a:7.2.2.3"]
+occurs_in = ["pf3a:7.2.1.3", "pf4a:7.2.1.6", "pf5c:7.2.2.1", "pf7a:7.2.2.3", "v4f3:7.2.1.3", "v4a:7.2.1.3", "v4f4:7.2.1.6", "v4a:7.2.1.6", "v4f5:7.2.2.1", "v4b:7.2.2.1", "v4f7:7.2.2.3"]
 content = [
   { kind = "definition", text = "Each node X has predecessor LLINK(X) and successor RLINK(X); deleting X sets RLINK(LLINK(X)) to RLINK(X) and LLINK(RLINK(X)) to LLINK(X), and the point of 7.2.2.1 is that X's own links can then restore it.", at = "pf5c:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.1" },
   { kind = "construction", text = "Arc lists of a graph made doubly linked so that arcs can be deleted and restored; arc number v-1 is the header node of vertex v's list.", at = "pf4a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.24" },
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

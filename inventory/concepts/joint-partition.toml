@@ -4,7 +4,7 @@ aliases = []
 type = "mathematical-object"
 summary = """A pair (a_1 >= ... >= a_r; b_1 > ... > b_s) of an ordinary and a distinct-parts partition whose parts sum to n together; drawn as a merged Ferrers diagram with marked corners, conjugation maps joint partitions to joint partitions and yields the z-nomial theorem."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "definition", text = "Exercise 17: sequences a_1 >= ... >= a_r and b_1 > ... > b_s of positive integers with total n; s = 0 gives an ordinary partition and r = 0 a partition into distinct parts.", at = "pf3b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.19" },
   { kind = "formula", text = "Answer 17(a): sum over joint partitions of u^(r+s) v^s z^n is prod (1 + uvz^k) / prod (1 - uz^k).", at = "pf3b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.53" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

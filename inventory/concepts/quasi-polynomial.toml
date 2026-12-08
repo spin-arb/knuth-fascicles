@@ -4,7 +4,7 @@ aliases = ["periodic polynomial"]
 type = "mathematical-object"
 summary = """A function of n that agrees with one polynomial on each residue class modulo some period; the number of partitions of n into k parts is one, with leading term n^(k-1)/(k!(k-1)!). Knuth describes the property without using the name, which is our classification."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "theorem", text = "Answer 31: for 0 <= r < k! there is a polynomial f_{k,r}(n) = n^(k-1)/(k!(k-1)!) + O(n^(k-2)) with the count of partitions of n into k parts equal to f_{k, n mod k!}(n) (Hall); equivalently a sum of roots of unity times polynomials in n.", at = "pf3b:p56", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.56" },
   { kind = "formula", text = "Exercise 31 (De Morgan 1843): the counts for 2 and 3 parts are floor(n/2) and floor((n^2+6)/12).", at = "pf3b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.20" }
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

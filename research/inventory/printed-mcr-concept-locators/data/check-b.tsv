@@ -1,0 +1,13 @@
+concept	printed_locator	carried_page	erratum	erratum_page	match	relation	erratum_summary
+bipartite-matching	v4f5:7.2.2.1	101	err4f5.textxt:62	126	concepts column	other page (errata p.126)	Exercise 49: the bipartite graph in the illustration should have an edge between u_7 and v_1.
+bulgarian-solitaire	v4f3:7.2.1.4	61	err4f3.textxt:172	124	names 'Bulgarian solitaire'	other page (errata p.124)	Records that the Bulgarian solitaire problem is said to come from Russia via Bulgaria and Sweden.
+bulgarian-solitaire	v4f3:7.2.1.4	61	err4f3.textxt:173	124	names 'Bulgarian solitaire'	other page (errata p.124)	New answer 72 for the Bulgarian solitaire exercise, with a Hopkins-Sellers reference; former 72 becomes 73.
+bulgarian-solitaire	v4f3:7.2.1.4	61	err4f3.textxt:81	61	names 'Bulgarian solitaire'	same page	New exercise 72 (Bulgarian solitaire: partitions with no predecessor); the old 72 becomes 73.
+generating-function	v4f3:7.2.1.4	41	err4f3.textxt:158	116	names 'Generating function'	other page (errata p.116)	New answer 40 (generating function via a q-binomial and theorem C).
+generating-function	v4f3:7.2.1.4	41	err4f3.textxt:50	43	names 'Generating function'	other page (errata p.43)	Replacement passage deriving the partition generating function via Poisson summation with an explicit Gaussian integral (27)-(29).
+generating-function	v4f3:7.2.1.4	41	err4f3.textxt:64	54	names 'Generating function'	other page (errata p.54)	Reformulates exercise 16 as asking for a generating function in two variables of partitions by trace.
+knights-tour	v4f2:7.2.1.2	72	err4f2.textxt:144	113	concepts column	other page (errata p.113)	Answer 76 (toroidal knight's tours): summation range k = 1..d-1 corrected to k = 0..d.
+knights-tour	v4f2:7.2.1.2	72	err4f2.textxt:65	72	concepts column	same page	Exercise 76 (northeasterly knight's tour on a torus): the step relation is a congruence, not an equality.
+set-cover-problem	v4f5:7.2.2.1	91	err4f5.textxt:163	293	names 'cover problem'	other page (errata p.293)	Lines 1-2 of page 293: 'exact problem' becomes 'exact cover problem'.
+strong-component	v4a:7.1.1	62	all4a-pre.ps.gz:269	544	names 'Strong component'	other page (errata p.544)	Answer 54 is replaced by a short argument that a strong component containing x and not-x is closed under complementation.
+strong-component	v4f7:7.2.2.3	81	err4f7.textxt:89	131	concepts column	other page (errata p.131)	Restates the conclusion of exercise 185: the strong component containing y_j contains neither x_i nor bottom.

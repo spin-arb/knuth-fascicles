@@ -4,7 +4,7 @@ aliases = []
 type = "puzzle"
 summary = """A Hamiltonian path or cycle in the graph of knight moves on a board; 7.2.2.4 treats its history, heuristics and censuses."""
 defined_in = ["pf8a:7.2.2.4"]
-occurs_in = ["pf8a:7.2.2.4:ex-160", "pf8a:7.2.2.4:ex-161", "pf8a:7.2.2.4:ex-210", "pf2b:7.2.1.2"]
+occurs_in = ["pf8a:7.2.2.4:ex-160", "pf8a:7.2.2.4:ex-161", "pf8a:7.2.2.4:ex-210", "pf2b:7.2.1.2", "v4f2:7.2.1.2", "v4a:7.2.1.2"]
 relations = [
   { rel = "exemplifies", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.3 (sources/registry.tsv:fasc8a.ps.gz) subsection 'Hamiltonian paths in antiquity' (from p.2): the knight's tour as a Hamiltonian cycle of the chessboard" },
   { rel = "exemplifies", to = "hamiltonian-cycle-problem", standing = "observed", evidence = "pf8a:7.2.2.4 p.18 (sources/registry.tsv:fasc8a.ps.gz) subsection 'A census of knight's tours'" }
@@ -18,3 +18,4 @@ facets = [
 merged_into = ""
 # targets not (yet) recorded as concepts: none
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

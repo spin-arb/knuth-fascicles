@@ -3,8 +3,8 @@ label = "Permutation of a multiset"
 aliases = ["multiset permutation", "permutations of {n1*x1,...,nt*xt}"]
 type = "mathematical-object"
 summary = """An arrangement in a row of all the elements of a multiset, equal elements being indistinguishable; Algorithm 7.2.1.2L visits them in lexicographic order. (s,t)-combinations as bit strings and partitions of n via the rim are both permutations of a two-letter multiset."""
-defined_in = ["pf2b:7.2.1.2"]
-occurs_in = ["pf3a:7.2.1.3", "pf3b:7.2.1.4"]
+defined_in = ["pf2b:7.2.1.2", "v4f2:7.2.1.2", "v4a:7.2.1.2"]
+occurs_in = ["pf3a:7.2.1.3", "pf3b:7.2.1.4", "v4f3:7.2.1.3", "v4a:7.2.1.3", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "definition", text = "Algorithm L takes a1 <= ... <= an and visits all permutations of the multiset {a1,...,an} in lexicographic order; for {1,2,2,3} there are 12 of them, beginning 1223, 1232, 1322.", at = "pf2b:p1", standing = "observed", evidence = "sources/registry.tsv:fasc2b.ps.gz p.1" },
   { kind = "construction", text = "(s,t)-combinations in bit-string form are exactly the permutations of the multiset {s*0, t*1}, so Algorithm L generates them.", at = "pf3a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc3a.ps.gz p.4" },
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv

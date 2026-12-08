@@ -4,7 +4,7 @@ aliases = ["Ramanujan's remarkable formula with many parameters"]
 type = "theorem"
 summary = """Ramanujan's bilateral identity expressing sum_n w^n prod_k (1 - b z^(k+n))/(1 - a z^(k+n)) as a ratio of infinite products; Knuth quotes it in his own words from Hardy's Ramanujan (12.12.2) as reachable by extending Zeilberger's bijection. The name 1psi1 is our classification."""
 defined_in = []
-occurs_in = ["pf3b:7.2.1.4"]
+occurs_in = ["pf3b:7.2.1.4", "v4f3:7.2.1.4", "v4a:7.2.1.4"]
 content = [
   { kind = "theorem", text = "Answer 18: extensions of the bijection give a combinatorial proof of the identity in the form Hardy gives as Eq. (12.12.2) of Ramanujan (1940).", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" },
   { kind = "history", text = "References: G. H. Hardy, Ramanujan (1940); D. Zeilberger, European J. Combinatorics 8 (1987); A. J. Yee.", at = "pf3b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc3b.ps.gz p.54" }
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # created 2026-12-08 by research/inventory/missing-concept-records (claim missing-concept-records); every content item read on the cited page of the pinned draft
+# printed locators added 2026-12-08 by carrying located draft pages through the integrated page alignments, not a reading of the printed text; standing and basis per locator: research/inventory/printed-mcr-concept-locators/data/locators.tsv
