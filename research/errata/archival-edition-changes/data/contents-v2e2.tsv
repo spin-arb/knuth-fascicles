@@ -1,0 +1,46 @@
+unit	start	title
+3	1	Random Numbers (chapter)
+3.1	1	Introduction
+3.2	9	Generating Uniform Random Numbers
+3.2.1	9	The Linear Congruential Method
+3.2.1.1	11	Choice of modulus
+3.2.1.2	15	Choice of multiplier
+3.2.1.3	22	Potency
+3.2.2	25	Other Methods
+3.3	38	Statistical Tests
+3.3.1	38	General Test Procedures for Studying Random Data
+3.3.2	59	Empirical Tests
+3.3.3	75	Theoretical Tests
+3.3.4	89	The Spectral Test
+3.4	114	Other Types of Random Quantities
+3.4.1	114	Numerical Distributions
+3.4.2	136	Random Sampling and Shuffling
+3.5	142	What Is a Random Sequence?
+3.6	170	Summary
+4	178	Arithmetic (chapter)
+4.1	179	Positional Number Systems
+4.2	198	Floating-Point Arithmetic
+4.2.1	198	Single-Precision Calculations
+4.2.2	213	Accuracy of Floating-Point Arithmetic
+4.2.3	230	Double-Precision Calculations
+4.2.4	238	Distribution of Floating-Point Numbers
+4.3	250	Multiple-Precision Arithmetic
+4.3.1	250	The Classical Algorithms
+4.3.2	268	Modular Arithmetic
+4.3.3	278	How Fast Can We Multiply?
+4.4	300	Radix Conversion
+4.5	313	Rational Arithmetic
+4.5.1	313	Fractions
+4.5.2	316	The Greatest Common Divisor
+4.5.3	339	Analysis of Euclid's Algorithm
+4.5.4	364	Factoring into Primes
+4.6	399	Polynomial Arithmetic
+4.6.1	401	Division of Polynomials
+4.6.2	420	Factorization of Polynomials
+4.6.3	441	Evaluation of Powers
+4.6.4	466	Evaluation of Polynomials
+4.7	506	Manipulation of Power Series
+answers	516	Answers to Exercises
+app-a	659	Tables of Numerical Quantities
+app-b	663	Index to Notations
+index	668	Index and Glossary
