@@ -51,7 +51,11 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | `pf5b:7.2.2:alg-C` (no unit record yet) |
+| defined | `v4f5:7.2.2:alg-C` (no unit record yet) |
+| defined | `v4b:7.2.2:alg-C` (no unit record yet) |
 | defines (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| defines (unit record) | v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/) |
+| defines (unit record) | v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
 
 ## Neighbourhood
 
@@ -85,6 +89,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
+| [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
 
 ## Classifications
 

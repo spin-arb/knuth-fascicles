@@ -50,6 +50,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
+| defined | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
+| defined | v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -60,6 +62,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← proved by | [Theorem 7.2.2.1S (strong solutions exist)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1s/) | (observed) | pf5c:7.2.2.1 p.44 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)): Theorem S justifies excluding one half of each canonical bipair |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
 
 ## Classifications
 

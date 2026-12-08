@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "aabbe6e36fee7f776072697e302685b5aa195e1f",
+ "generated_from": "f74459da3c0fcb5ae7bb41bb3f0b7ff28e81f837",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -30758,7 +30758,45 @@
     "sidecar": "inventory/units/v4b/mpr.exercises.tsv",
     "note": "draft pf5a has 131; err4b names exercises/answers up to 144; every one with a draft counterpart lies on the page the draft numbering predicts (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read; answers 133-144 (on 394-397) and exercise 135 (new, p.27) have no pf5a counterpart, so the printed MPR has at least 144 exercises"
    },
-   "defines": [],
+   "defines": [
+    "ace-now",
+    "almost-surely",
+    "cantelli-inequality",
+    "chebyshevs-inequality",
+    "combinatorial-nullstellensatz",
+    "conditional-expectation",
+    "conditional-expectation-inequality",
+    "conditional-probability",
+    "coupling-of-random-variables",
+    "doob-martingale",
+    "fair-sequence",
+    "first-moment-principle",
+    "fkg-inequality",
+    "four-functions-theorem",
+    "hoeffding-azuma-inequality",
+    "importance-sampling",
+    "jensens-inequality",
+    "k-wise-independence",
+    "kolmogorovs-inequality",
+    "markovs-inequality",
+    "martingale",
+    "maximal-inequality",
+    "method-of-bounded-differences",
+    "minwise-independent-permutations",
+    "nontransitive-dice",
+    "optional-stopping-principle",
+    "paley-zygmund-inequality",
+    "polya-urn-model",
+    "probability-space",
+    "quite-surely",
+    "random-variable",
+    "relative-entropy",
+    "second-moment-principle",
+    "stopping-rule",
+    "submartingale",
+    "union-inequality",
+    "wald-equation"
+   ],
    "uses": [],
    "cross_refs": [],
    "standing": "provisional",
@@ -30779,7 +30817,7 @@
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f5 _work record)",
     "programs": "draft programs are recorded on pf5a:mpr",
     "exercises": "range: draft numbering extended by err4b-named numbers; provisional",
-    "defines": "concepts are recorded against the draft unit pf5a:mpr; not restated here"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -32617,9 +32655,23 @@
    },
    "defines": [
     "algorithm-7-2-2b",
-    "backtracking"
+    "backtracking",
+    "algorithm-7-2-2c",
+    "algorithm-7-2-2e",
+    "algorithm-7-2-2l",
+    "algorithm-7-2-2w",
+    "backtrack-cost-estimation",
+    "backtrack-tree",
+    "commafree-code",
+    "dynamic-variable-ordering",
+    "n-queens-problem",
+    "reversible-memory-stack",
+    "theorem-7-2-2e",
+    "word-rectangle"
    ],
-   "uses": [],
+   "uses": [
+    "langford-pairs"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -32639,7 +32691,8 @@
     "fascicle_predecessor": "the printed fascicle unit this hardcover section reprints with corrections (taocp.html; v4f5 _work record)",
     "programs": "draft programs are recorded on pf5b:7.2.2",
     "exercises": "range: draft numbering extended by err4b-named numbers; provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -33886,7 +33939,26 @@
     "algorithm-7-2-2-1x",
     "algorithm-7-2-2-1z",
     "dancing-links",
-    "exact-cover-problem"
+    "exact-cover-problem",
+    "algorithm-7-2-2-1n",
+    "algorithm-7-2-2-1p",
+    "algorithm-7-2-2-1x-dollar",
+    "factoring-an-exact-cover-problem",
+    "lemma-7-2-2-1d",
+    "local-equivalence",
+    "mcc-problem",
+    "min-cost-exact-cover",
+    "mrv-heuristic",
+    "option-preprocessing",
+    "pentomino",
+    "polycube",
+    "polyomino",
+    "primary-and-secondary-items",
+    "progress-report",
+    "sudoku",
+    "theorem-7-2-2-1e",
+    "theorem-7-2-2-1s",
+    "xcc-problem"
    ],
    "uses": [],
    "cross_refs": [],
@@ -39817,7 +39889,49 @@
     "algorithm-7-2-2-2l",
     "algorithm-7-2-2-2s",
     "algorithm-7-2-2-2w",
-    "satisfiability-problem"
+    "satisfiability-problem",
+    "algorithm-7-2-2-2i",
+    "algorithm-7-2-2-2m",
+    "algorithm-7-2-2-2p",
+    "algorithm-7-2-2-2x",
+    "algorithm-7-2-2-2y",
+    "autarky",
+    "clause-learning",
+    "clause-purging",
+    "conflict-driven-clause-learning",
+    "corollary-7-2-2-2w",
+    "dpll-procedure",
+    "implication-digraph",
+    "lemma-7-2-2-2b",
+    "lemma-7-2-2-2l",
+    "literal-block-distance",
+    "lookahead-sat-solving",
+    "mobius-polynomial-of-graph",
+    "probabilistic-method",
+    "pure-literal",
+    "random-k-sat",
+    "reluctant-doubling",
+    "resolution-refutation",
+    "resolution-rule",
+    "rup-certificate",
+    "sat-restarts",
+    "sat-threshold",
+    "survey-propagation",
+    "theorem-7-2-2-2b",
+    "theorem-7-2-2-2c",
+    "theorem-7-2-2-2f",
+    "theorem-7-2-2-2g",
+    "theorem-7-2-2-2j",
+    "theorem-7-2-2-2k",
+    "theorem-7-2-2-2l",
+    "theorem-7-2-2-2m",
+    "theorem-7-2-2-2r",
+    "theorem-7-2-2-2s",
+    "theorem-7-2-2-2u",
+    "trace-monoid",
+    "two-sat",
+    "unit-propagation",
+    "watched-literals"
    ],
    "uses": [],
    "cross_refs": [],
@@ -62122,7 +62236,45 @@
     "sidecar": "inventory/units/v4f5/mpr.exercises.tsv",
     "note": "draft has 131; print has an answer 133 on p.205 (err4f5.textxt:96) and the errata add exercises 135 and 136 as new on p.27 (err4f5.textxt:17-18), so the first printing had 133 or 134; exercises 132-134 are not in the draft and their content is unknown"
    },
-   "defines": [],
+   "defines": [
+    "ace-now",
+    "almost-surely",
+    "cantelli-inequality",
+    "chebyshevs-inequality",
+    "combinatorial-nullstellensatz",
+    "conditional-expectation",
+    "conditional-expectation-inequality",
+    "conditional-probability",
+    "coupling-of-random-variables",
+    "doob-martingale",
+    "fair-sequence",
+    "first-moment-principle",
+    "fkg-inequality",
+    "four-functions-theorem",
+    "hoeffding-azuma-inequality",
+    "importance-sampling",
+    "jensens-inequality",
+    "k-wise-independence",
+    "kolmogorovs-inequality",
+    "markovs-inequality",
+    "martingale",
+    "maximal-inequality",
+    "method-of-bounded-differences",
+    "minwise-independent-permutations",
+    "nontransitive-dice",
+    "optional-stopping-principle",
+    "paley-zygmund-inequality",
+    "polya-urn-model",
+    "probability-space",
+    "quite-surely",
+    "random-variable",
+    "relative-entropy",
+    "second-moment-principle",
+    "stopping-rule",
+    "submartingale",
+    "union-inequality",
+    "wald-equation"
+   ],
    "uses": [],
    "cross_refs": [],
    "standing": "provisional",
@@ -62141,7 +62293,7 @@
     "incorporated_into": "provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names",
     "draft_predecessor": "alignment: research/inventory/v4f5-printed-units/data/item-alignment.tsv",
     "exercises": "ranges: draft numbering, provisional",
-    "defines": "concepts are recorded against the draft unit pf5a:mpr; not restated here"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -63622,9 +63774,23 @@
    },
    "defines": [
     "algorithm-7-2-2b",
-    "backtracking"
+    "backtracking",
+    "algorithm-7-2-2c",
+    "algorithm-7-2-2e",
+    "algorithm-7-2-2l",
+    "algorithm-7-2-2w",
+    "backtrack-cost-estimation",
+    "backtrack-tree",
+    "commafree-code",
+    "dynamic-variable-ordering",
+    "n-queens-problem",
+    "reversible-memory-stack",
+    "theorem-7-2-2e",
+    "word-rectangle"
    ],
-   "uses": [],
+   "uses": [
+    "langford-pairs"
+   ],
    "cross_refs": [],
    "standing": "provisional",
    "evidence": [
@@ -63642,7 +63808,8 @@
     "incorporated_into": "provisional; Fascicle 5 was folded into Volume 4B (2022); replacement figures in err4f5 already carry v4b names",
     "draft_predecessor": "alignment: research/inventory/v4f5-printed-units/data/item-alignment.tsv",
     "exercises": "ranges: draft numbering, provisional",
-    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
+    "defines": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)",
+    "uses": "derived from and checked against the concept records (research/inventory/unit-concept-backfill/)"
    },
    "exercise_rows": [
     {
@@ -64694,7 +64861,26 @@
     "note": "draft has 450; err4f5 names exercises up to 433 and answers up to 449, every one at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read"
    },
    "defines": [
-    "dancing-links"
+    "dancing-links",
+    "algorithm-7-2-2-1n",
+    "algorithm-7-2-2-1p",
+    "algorithm-7-2-2-1x-dollar",
+    "factoring-an-exact-cover-problem",
+    "lemma-7-2-2-1d",
+    "local-equivalence",
+    "mcc-problem",
+    "min-cost-exact-cover",
+    "mrv-heuristic",
+    "option-preprocessing",
+    "pentomino",
+    "polycube",
+    "polyomino",
+    "primary-and-secondary-items",
+    "progress-report",
+    "sudoku",
+    "theorem-7-2-2-1e",
+    "theorem-7-2-2-1s",
+    "xcc-problem"
    ],
    "uses": [],
    "cross_refs": [],
@@ -69839,7 +70025,49 @@
     "algorithm-7-2-2-2c",
     "algorithm-7-2-2-2w",
     "algorithm-7-2-2-2s",
-    "satisfiability-problem"
+    "satisfiability-problem",
+    "algorithm-7-2-2-2i",
+    "algorithm-7-2-2-2m",
+    "algorithm-7-2-2-2p",
+    "algorithm-7-2-2-2x",
+    "algorithm-7-2-2-2y",
+    "autarky",
+    "clause-learning",
+    "clause-purging",
+    "conflict-driven-clause-learning",
+    "corollary-7-2-2-2w",
+    "dpll-procedure",
+    "implication-digraph",
+    "lemma-7-2-2-2b",
+    "lemma-7-2-2-2l",
+    "literal-block-distance",
+    "lookahead-sat-solving",
+    "mobius-polynomial-of-graph",
+    "probabilistic-method",
+    "pure-literal",
+    "random-k-sat",
+    "reluctant-doubling",
+    "resolution-refutation",
+    "resolution-rule",
+    "rup-certificate",
+    "sat-restarts",
+    "sat-threshold",
+    "survey-propagation",
+    "theorem-7-2-2-2b",
+    "theorem-7-2-2-2c",
+    "theorem-7-2-2-2f",
+    "theorem-7-2-2-2g",
+    "theorem-7-2-2-2j",
+    "theorem-7-2-2-2k",
+    "theorem-7-2-2-2l",
+    "theorem-7-2-2-2m",
+    "theorem-7-2-2-2r",
+    "theorem-7-2-2-2s",
+    "theorem-7-2-2-2u",
+    "trace-monoid",
+    "two-sat",
+    "unit-propagation",
+    "watched-literals"
    ],
    "uses": [],
    "cross_refs": [
@@ -77192,7 +77420,8 @@
     "xcc-supports"
    ],
    "uses": [
-    "sparse-set"
+    "sparse-set",
+    "dynamic-variable-ordering"
    ],
    "cross_refs": [
     "algorithm 2.3.3E",
@@ -141730,7 +141959,9 @@
    "type": "puzzle",
    "summary": "Turn up a shuffled deck one card at a time, deciding before each card whether to stop; stopping wins $12 if the next card is an ace and loses $1 otherwise. The fraction of aces left is a martingale, so every strategy wins exactly $0 on average.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -146981,7 +147212,9 @@
    "type": "algorithm",
    "summary": "Algorithm N (exercise 40): count exact covers without listing them, by a dynamic program over n-bit item sets, merging partial covers that cover the same set; a bitwise alternative to dancing links.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:alg-N",
+    "v4b:7.2.2.1:alg-N"
    ],
    "occurs_in": [],
    "content": [
@@ -147097,7 +147330,9 @@
    "type": "algorithm",
    "summary": "Algorithm P: preprocess an XCC problem by repeatedly deleting options that block a primary item and items that a primary item forces, preserving the number of solutions.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:alg-P",
+    "v4b:7.2.2.1:alg-P"
    ],
    "occurs_in": [],
    "content": [
@@ -147207,7 +147442,9 @@
    "type": "algorithm",
    "summary": "Algorithm X$: the min-cost variant of Algorithm X, finding the K least-cost exact covers; its mechanism is that of Algorithm C$ without colours.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:alg-X$",
+    "v4b:7.2.2.1:alg-X$"
    ],
    "occurs_in": [],
    "content": [
@@ -148205,7 +148442,9 @@
    "type": "algorithm",
    "summary": "Extend a partial assignment literal by literal; when both values of the newest literal falsify clauses, learn their resolvent and back up to where it bites.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-I",
+    "v4b:7.2.2.2:alg-I"
    ],
    "occurs_in": [],
    "content": [
@@ -148530,7 +148769,9 @@
    "type": "algorithm",
    "summary": "Moser and Tardos's constructive Local Lemma: while some bad event holds, resample the variables it depends on.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-M",
+    "v4b:7.2.2.2:alg-M"
    ],
    "occurs_in": [],
    "content": [
@@ -148668,7 +148909,9 @@
    "type": "algorithm",
    "summary": "Stochastic local search for SAT: start from a random assignment and repeatedly flip a random literal of an unsatisfied clause, giving up after N flips.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-P",
+    "v4b:7.2.2.2:alg-P"
    ],
    "occurs_in": [],
    "content": [
@@ -149070,7 +149313,9 @@
    "type": "algorithm",
    "summary": "Algorithm L's per-node lookahead: preselect candidates by iterated scores, nest them in a forest, and explore each by propagation at graded truth degrees, forcing failed literals and scoring the rest.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-X",
+    "v4b:7.2.2.2:alg-X"
    ],
    "occurs_in": [],
    "content": [
@@ -149254,7 +149499,9 @@
    "type": "algorithm",
    "summary": "A second level of lookahead under the hypothesis l0, run only when l0's score exceeds a self-tuning trigger, to discover that l0 fails or implies new binary clauses.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-Y",
+    "v4b:7.2.2.2:alg-Y"
    ],
    "occurs_in": [],
    "content": [
@@ -150842,7 +151089,9 @@
    "type": "algorithm",
    "summary": "A backtrack that finds every commafree code of g four-letter words over an m-letter alphabet containing 0001 or 0010, branching on cyclic classes in dynamic order, colouring every word green (chosen), red (excluded) or blue (undecided), maintaining seven sequential prefix/suffix/class lists per word with inverse lists, a 'poison list' lookahead, and all state changes recorded on an UNDO stack with stamping.",
    "defined_in": [
-    "pf5b:7.2.2:alg-C"
+    "pf5b:7.2.2:alg-C",
+    "v4f5:7.2.2:alg-C",
+    "v4b:7.2.2:alg-C"
    ],
    "occurs_in": [],
    "content": [
@@ -150992,7 +151241,9 @@
    "type": "algorithm",
    "summary": "A single random root-to-leaf probe of a backtrack tree that returns S, an unbiased estimate of the tree's total cost: at each level it lists the d legal children, multiplies the running weight D by d, picks one child uniformly, and adds D times the next node's cost. It never backtracks.",
    "defined_in": [
-    "pf5b:7.2.2:alg-E"
+    "pf5b:7.2.2:alg-E",
+    "v4f5:7.2.2:alg-E",
+    "v4b:7.2.2:alg-E"
    ],
    "occurs_in": [
     "pf9c:7.2.2.9"
@@ -151130,7 +151381,9 @@
    "type": "algorithm",
    "summary": "A backtrack that visits all Langford pairings of order n in lexicographic order, keeping the still-unused values in a singly linked list p0 p1 ... pn and removing a value k by pj <- pk; on retreat the single assignment pj <- k restores it, because pk was untouched meanwhile. Knuth calls this the germ of dancing links.",
    "defined_in": [
-    "pf5b:7.2.2:alg-L"
+    "pf5b:7.2.2:alg-L",
+    "v4f5:7.2.2:alg-L",
+    "v4b:7.2.2:alg-L"
    ],
    "occurs_in": [],
    "content": [
@@ -151267,7 +151520,9 @@
    "type": "algorithm",
    "summary": "R. J. Walker's organisation of backtracking: on entering a node at level l it computes, all at once, the whole set Sl of values x in Dl for which Pl(x1,...,xl-1,x) holds, then repeatedly takes and removes the smallest element of Sl, instead of testing the elements of Dl one at a time.",
    "defined_in": [
-    "pf5b:7.2.2:alg-W"
+    "pf5b:7.2.2:alg-W",
+    "v4f5:7.2.2:alg-W",
+    "v4b:7.2.2:alg-W"
    ],
    "occurs_in": [],
    "content": [
@@ -151856,7 +152111,9 @@
    "type": "notation",
    "summary": "An event An depending on n holds almost surely when Pr(An) tends to 1 as n tends to infinity; MPR's asymptotic convention, abbreviated a.s. Finitely many a.s. events hold together a.s.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -152053,7 +152310,9 @@
    "type": "mathematical-object",
    "summary": "A set of literals that satisfies every clause it touches; it may be assumed true without loss of satisfiability.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -152130,7 +152389,9 @@
    "type": "technique",
    "summary": "Estimating, before or instead of a full search, the total cost of a backtrack tree (its size, the number of solutions, or any additive property) by following random root-to-leaf paths and weighting each node's cost by the product of the branching degrees above it; unbiased by Theorem 7.2.2E, practical by hand or machine (Algorithm 7.2.2E), and a design aid for choosing cutoffs and data structures.",
    "defined_in": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [
     "pf9c:7.2.2.9"
@@ -152359,7 +152620,9 @@
    "type": "mathematical-object",
    "summary": "The tree whose nodes are the prefixes x1...xl for which every cutoff Pk (k <= l) holds, with root the empty prefix and edges labelled by the value appended; its nodes are exactly the times a backtrack program enters a level, so its size and per-node cost determine the running time. The profile (p0, p1, ..., pn) counts nodes per level, and pn is the number of solutions.",
    "defined_in": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [
     "pf9c:7.2.2.9"
@@ -156672,7 +156935,9 @@
    "type": "theorem",
    "summary": "Pr(X >= E X + a) <= var(X)/(var(X) + a^2) for a >= 0: the one-sided sharpening of Chebyshev's bound, obtained from the second moment principle and known to Chebyshev in the sum form.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -157106,7 +157371,9 @@
    "type": "theorem",
    "summary": "Pr(|X - E X| >= r) <= var(X)/r^2: Markov's inequality with f(x) = (x - E X)^2. Kolmogorov's maximal inequality strengthens it for partial sums.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -157316,7 +157583,9 @@
    "type": "technique",
    "summary": "Turn each conflict into a new clause implied by the current ones, by resolving the conflict clause with the reasons of its latest literals until one literal of the current level remains.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -157435,7 +157704,9 @@
    "type": "technique",
    "summary": "Periodically discard about half of the learned clauses, keeping those with small literal block distance and, among ties, high clause activity.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -157770,7 +158041,9 @@
    "type": "theorem",
    "summary": "If a polynomial has a nonzero coefficient on a monomial x1^d1...xn^dn of top total degree, and each variable ranges over a set larger than its exponent, then the polynomial is nonzero at some point of the grid; MPR states it as a lower bound on the probability that a random grid point is a non-root.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -157903,7 +158176,9 @@
    "type": "mathematical-object",
    "summary": "A set of n-letter codewords such that in any concatenation of codewords no codeword occurs out of phase: equivalently, for codewords x1x2x3x4 and x5x6x7x8 none of the overlapping windows x2..x5, x3..x6, x4..x7 is a codeword. Section 7.2.2 uses the four-letter case as its main vehicle for lookahead, dynamic ordering, sequential lists and reversible memory.",
    "defined_in": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -158034,7 +158309,9 @@
    "type": "theorem",
    "summary": "For X a sum of binary random variables Xj, Pr(X > 0) >= sum over j of E Xj / E(X | Xj = 1); always at least the second moment bound, and often easier to evaluate, for example to bound reliability polynomials of monotone Boolean functions from their prime implicants.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -158123,7 +158400,9 @@
    "type": "mathematical-object",
    "summary": "Expectation restricted to the world where an event holds, E(X | A); and, given another random variable Y, the random variable E(X | Y) whose value at w averages X over the atomic events where Y takes the value Y(w). The identity E X = E(E(X | Y)) is MPR's workhorse and the base of the martingale definitions.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -158219,7 +158498,9 @@
    "type": "mathematical-object",
    "summary": "Pr(A | B) = Pr(A and B)/Pr(B), taken to be Pr(A) when Pr(B) = 0; it gives the probabilities in the world where B is true, and is what lets an analysis follow an algorithm into states with different probabilities.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [
     "pf6a:7.2.2.2"
@@ -158299,7 +158580,9 @@
    "type": "technique",
    "summary": "SAT solving by building a trail of decisions and forced literals, learning a clause from each conflict and backjumping, instead of exploring a backtrack tree.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -159285,7 +159568,9 @@
    "type": "theorem",
    "summary": "K(4/3)^n independent runs of Algorithm P with N = 2n succeed on satisfiable ternary clauses with probability above 1 - e^(-K/2).",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:cor-W",
+    "v4b:7.2.2.2:cor-W"
    ],
    "occurs_in": [],
    "content": [
@@ -159718,7 +160003,9 @@
    "type": "technique",
    "summary": "Redefining random variables from different probability spaces on one common space without changing their individual distributions, so they can be compared directly; the product space always works, but cleverer couplings use fewer events, make X <= Y whenever X is stochastically smaller, or maximise Pr(X = Y).",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -161986,7 +162273,9 @@
    "type": "mathematical-object",
    "summary": "Zn = E(Q | X0, ..., Xn) for any random variable Q and any sequence Xn, independent or not; it interpolates from E Q to Q as the inputs of an algorithm are revealed, so tail bounds on martingales become concentration bounds on algorithmic quantities.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -162147,7 +162436,9 @@
    "type": "technique",
    "summary": "Solve SAT by extending a partial assignment one literal at a time, setting forced literals before any two-way branch, and backtracking when a clause is falsified.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -162360,11 +162651,14 @@
    "type": "technique",
    "summary": "Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first.",
    "defined_in": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [
     "pf7a:7.2.2.3",
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f7:7.2.2.3"
    ],
    "content": [
     {
@@ -163040,7 +163334,9 @@
    "type": "technique",
    "summary": "Derive necessary conditions from weighted column sums of the exact cover matrix (every solution must hit each weighted total exactly), then prune options or add constraints; colouring arguments are special cases.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -163157,7 +163453,9 @@
    "type": "mathematical-object",
    "summary": "A sequence Yn with E(Y(n+1) | Y0, ..., Yn) = 0 (or with respect to auxiliary Xn); the unbiased increments of a martingale. Independent zero-mean variables are fair, and multiplying each term by any function of the past keeps it fair.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -163422,7 +163720,9 @@
    "type": "theorem",
    "summary": "For a random variable with nonnegative integer values, Pr(X > 0) <= E X: an expected count below 1 bounds the chance that anything is counted at all.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -163556,7 +163856,9 @@
    "type": "theorem",
    "summary": "For a distribution mu on subsets with mu(S) mu(T) <= mu(S union T) mu(S intersect T), any two set functions that both increase (or both decrease) under inclusion are nonnegatively correlated, and one increasing with one decreasing are nonpositively correlated. MPR names it the most significant expectation inequality for the book and proves it from the four functions theorem.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [
     "pf6a:7.2.2.2"
@@ -164063,7 +164365,9 @@
    "type": "theorem",
    "summary": "If four nonnegative sequences satisfy a_j b_k <= c_(j|k) d_(j&k) for all j, k (bitwise or and and of indices), then (sum a)(sum b) <= (sum c)(sum d). Proved by reduction to the two-element case and induction on bits; the source of the FKG inequality.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -166248,7 +166552,9 @@
    "type": "theorem",
    "summary": "If a fair sequence has each term confined to an interval [an, bn] given the past, then Pr(Y1 + ... + Yn >= x) <= exp(-2x^2 / sum (bk - ak)^2), and twice that for the absolute value; the exponential tail bound for martingales with bounded increments.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -166655,7 +166961,9 @@
    "summary": "The digraph on the 2n literals with arcs ~l -> l' and ~l' -> l for each binary clause (l OR l'); its strong components decide 2SAT.",
    "defined_in": [
     "pf0b:7.1.1",
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -166856,7 +167164,9 @@
    "type": "technique",
    "summary": "Estimating E f(Y) by sampling X from a convenient distribution x and averaging rho(Xj) f(Xj), where rho = y/x weights each sample by its importance; MPR shows that about 2^D(y||x) samples are needed: c^4 2^D(y||x) samples with c > 1 give a relatively accurate estimate, and fewer than 2^D(y||x) a poor one.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -167632,7 +167942,9 @@
    "type": "theorem",
    "summary": "f(E X) <= E f(X) for f convex on an interval containing the values of X; it reduces to the definition of convexity for a two-valued X.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -167770,7 +168082,9 @@
    "type": "mathematical-object",
    "summary": "Random variables are independent when their joint probabilities factor; a system is k-wise independent when every k of its variables are independent. (k+1)-wise independence implies k-wise but not conversely; events are independent when their indicator variables are.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -168020,7 +168334,9 @@
    "type": "theorem",
    "summary": "For sums of independent zero-mean variables with total variance sigma^2, all partial sums stay below t sigma in absolute value with probability at least 1 - 1/t^2; the maximal inequality applied to the squared partial-sum martingale, strengthening Chebyshev.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -168481,7 +168797,9 @@
    ],
    "occurs_in": [
     "pf5b:7.2.2",
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "content": [
     {
@@ -168951,7 +169269,9 @@
    "type": "theorem",
    "summary": "Lemma D: in the MRV search tree of two independent exact cover problems, every node pairs nodes of the two separate trees, at least one of which is dominant; so MRV stays focused when trees have few dominant nodes.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:lemma-D",
+    "v4b:7.2.2.1:lemma-D"
    ],
    "occurs_in": [],
    "content": [
@@ -169062,7 +169382,9 @@
    "type": "theorem",
    "summary": "Refutation length is at least exponential in the square of (refutation width - 1) over 8n, when the axioms are narrow.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:lemma-B",
+    "v4b:7.2.2.2:lemma-B"
    ],
    "occurs_in": [],
    "content": [
@@ -169141,7 +169463,9 @@
    "type": "theorem",
    "summary": "If each bad event has small probability given the avoidance of any set of events it is not adjacent to in a graph G, all bad events can be avoided simultaneously when the bounds lie in R(G).",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:lemma-L",
+    "v4b:7.2.2.2:lemma-L"
    ],
    "occurs_in": [],
    "content": [
@@ -169717,7 +170041,9 @@
    "type": "mathematical-object",
    "summary": "The number of trail levels a clause's literals occupy, split into levels with a true literal (p) and levels with only false ones (q); small values predict useful learned clauses.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -169883,7 +170209,9 @@
    "type": "technique",
    "summary": "When two pairs of disjoint options cover the same items (a bipair), every solution using one pair has a twin using the other; forbidding one half of each bipair, chosen consistently, removes redundant search without losing solvability.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -169966,7 +170294,9 @@
    "type": "technique",
    "summary": "Before branching, tentatively assert candidate literals and propagate, to find forced literals, conflicts and autarkies and to score how much each choice would simplify the problem.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -170704,7 +171034,9 @@
    "type": "theorem",
    "summary": "If f is nonnegative and at least s > 0 on a set S, then Pr(X in S) <= E f(X)/s; the general form of the basic tail bound of Section 1.2.10, from which Chebyshev's inequality and exponential (f = e^(ax)) bounds follow by choosing f.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -170782,7 +171114,9 @@
    "type": "mathematical-object",
    "summary": "A sequence of real random variables Z0, Z1, ... with E(Z(n+1) | Z0, ..., Zn) = Zn, or defined from auxiliary variables Xn with Zn a function of X0..Xn and E(Z(n+1) | X0, ..., Xn) = Zn. Equality of expectations that nonetheless yields tail inequalities, which is why MPR makes it central to the analysis of algorithms.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -171242,7 +171576,9 @@
    "type": "theorem",
    "summary": "For a nonnegative submartingale, Pr(max(Z0, ..., Zn) >= x) <= E Zn/x; it bounds the whole path by its endpoint. Kolmogorov's inequality is a special case.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -171326,7 +171662,9 @@
    "type": "problem",
    "summary": "Multiple covering with colors: each primary item must be covered a number of times within a prescribed interval [u..v], with colour-consistent secondary items. It contains XCC (u = v = 1) and the classical set cover problem.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -171910,7 +172248,9 @@
    "type": "technique",
    "summary": "If changing any one independent input of a function Q changes Q by at most cn, the Doob martingale of Q has bounded increments, so Hoeffding-Azuma gives Pr(Q - E Q >= x) <= exp(-2x^2/sum cn^2). It proves concentration even when E Q is unknown, as for bin packing.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -172021,7 +172361,9 @@
    "type": "problem",
    "summary": "Exact cover (or XCC) with a nonnegative cost per option, asking for the minimum-cost solution or the K cheapest; objectives such as products, cut sizes and balance are encoded as additive option costs.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -172287,7 +172629,9 @@
    "type": "mathematical-object",
    "summary": "A family of permutations of {1..n} in which every element of every subset is equally likely to map to the subset's minimum; a random member gives set sketches that collide with probability equal to the Jaccard index, the basis of minhash similarity estimation.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -173073,7 +173417,9 @@
    "type": "mathematical-object",
    "summary": "The signed sum of the independent sets of a graph, as products of their letters; its reciprocal is the sum of all traces for the graph.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -173702,7 +174048,9 @@
    "type": "technique",
    "summary": "MRV (minimum remaining values): branch on the active primary item with the fewest remaining options; Knuth's default choice rule in Algorithms X, C, M and their variants.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -174296,7 +174644,9 @@
    "type": "problem",
    "summary": "Place n queens on an n x n board with no two in the same row, column or diagonal; count or list the placements. Section 7.2.2's running example for backtracking, data structures, Walker's bitwise method and Monte Carlo tree-size estimation.",
    "defined_in": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [
     "pf5c:7.2.2.1",
@@ -175386,7 +175736,9 @@
    "type": "puzzle",
    "summary": "Three dice A, B, C with A beating B, B beating C and C beating A, each with probability 5/9 in MPR's first example; Fibonacci-sized dice approach the optimum 1/phi. Related exercises give Lake Wobegon dice (each likelier than not to beat the average) and a nontransitive Bingo.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -176015,7 +176367,9 @@
    "type": "technique",
    "summary": "Reduce an exact cover problem before searching, by deleting options that block a primary item and items forced by a primary item (Knuth's instance of kernelization), keeping the solution count.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -176104,7 +176458,9 @@
    "type": "theorem",
    "summary": "If a stopping rule always stops within m steps, the stopped martingale has E Z_N = E Z_0; for submartingales no bounded stopping rule increases the expected outcome. MPR's route to the maximal inequality.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -176568,7 +176924,9 @@
    "type": "theorem",
    "summary": "Pr(X >= x) >= (E X - x)^2/E X^2 for 0 <= x <= E X, a consequence of the second moment principle; answer 118 sharpens it and doubts the attribution.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -177262,7 +177620,9 @@
    "type": "puzzle",
    "summary": "The twelve pentominoes, Knuth's running benchmark for exact cover: named O..Z in Conway's scheme, packed into 6 x 10, 5 x 12, 4 x 15 and 3 x 20 boxes.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -178007,7 +178367,9 @@
    "type": "mathematical-object",
    "summary": "An urn starting with one red and one black ball; each step draws a ball at random and returns it with another of the same colour. All n+1 compositions at level n are equally likely, yet early imbalances persist; the red fraction is a martingale. Friedman's urn adds the opposite colour instead.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -178136,7 +178498,9 @@
    "type": "mathematical-object",
    "summary": "Solids of unit cubes joined face to face; packing them (Soma cube, bricks in boxes) is 3D exact cover with 24 rotations per piece, and the showcase for factoring.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -178266,7 +178630,9 @@
    "type": "mathematical-object",
    "summary": "Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is the classic geometric exact cover problem, with one item per piece and per cell and one option per placement.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [
     "pf5b:7.2.2"
@@ -178578,7 +178944,9 @@
    "type": "technique",
    "summary": "Splitting the items of an exact cover problem into primary (covered exactly once) and secondary (covered at most once) items; replaces slack options and is the hook for colours, symmetry breaking and many encodings.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -178900,7 +179268,9 @@
    "type": "technique",
    "summary": "Prove that a combinatorial object exists by showing that a random one has the desired property with positive probability.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -178991,7 +179361,9 @@
    "type": "mathematical-object",
    "summary": "A finite or countably infinite set of atomic events together with a probability for each, nonnegative and summing to 1; events are subsets and their probability is the sum over their atomic events. MPR's foundation for every probabilistic argument in Volume 4B.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [
     "pf6a:7.2.2.2"
@@ -179064,7 +179436,9 @@
    "type": "technique",
    "summary": "Periodic reports during a long backtrack search, with a one-number estimate of the fraction of the search tree already explored computed from the branch positions on the current path.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -179138,7 +179512,9 @@
    "type": "mathematical-object",
    "summary": "A literal whose complement occurs in no (active) clause; it can be set true without loss.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -179346,7 +179722,9 @@
    "type": "notation",
    "summary": "An event holds quite surely when the probability that it fails is superpolynomially small, O(n^-K) for every fixed K; Knuth's abbreviation q.s. Any polynomial number of q.s. events hold together q.s.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -179825,7 +180203,9 @@
    "type": "mathematical-object",
    "summary": "The probability model of m random k-clauses on n variables, studied through the chance of satisfiability, the number of solutions, and the stopping time at which satisfiability is lost.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -180029,7 +180409,9 @@
    "type": "mathematical-object",
    "summary": "A function assigning a value to every atomic event of a probability space; written in uppercase, its values in lowercase, with Pr(X = x) the total probability of the atomic events mapped to x.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -180489,7 +180871,9 @@
    "type": "mathematical-object",
    "summary": "For distributions x and y with density rho = y/x, D(y||x) = sum y(t) lg(y(t)/x(t)): the bits of information lost when X is used to approximate Y. Nonnegative; mutual information and conditional entropy are built from it, and it sets the sample size of importance sampling.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -180686,7 +181070,9 @@
    "type": "sequence",
    "summary": "The sequence 1,1,2,1,1,2,4,... of powers of 2 used as a universal restart schedule for randomized algorithms with unknown best cutoff.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -180792,7 +181178,9 @@
    "type": "mathematical-object",
    "summary": "A dag, tree or chain of resolution steps deriving the empty clause from the axioms; its size and width measure the inherent difficulty of unsatisfiable clause sets.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -180945,7 +181333,9 @@
    "type": "technique",
    "summary": "From (x OR A') and (~x OR A'') infer the resolvent (A' OR A''); the single rule behind refutation proofs, variable elimination and clause learning.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -181208,7 +181598,9 @@
    "type": "technique",
    "summary": "A general way to undo arbitrary state changes in backtracking when all mutable state lives in one array MEM: every assignment MEM[a] <- v first pushes (a, old MEM[a]) on an UNDO stack; returning to a remembered stack height u0 pops and restores. Stamping pushes each address at most once per round, making repeated assignments cheap.",
    "defined_in": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -181742,7 +182134,9 @@
    "type": "mathematical-object",
    "summary": "A sequence of clauses ending in the empty clause, each of which yields a contradiction by unit propagation when negated and added to the clauses before it; a compact, easily checked proof of UNSAT.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -181875,7 +182269,9 @@
    "type": "technique",
    "summary": "Periodically undo the trail down to the first level whose decision is no longer among the most active variables, gated by an agility measure; a partial restart that keeps useful work.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -181981,7 +182377,9 @@
    "type": "mathematical-object",
    "summary": "The clause density alpha_k at which random k-SAT abruptly turns from almost surely satisfiable to almost surely unsatisfiable.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -182374,7 +182772,9 @@
    "type": "theorem",
    "summary": "Pr(X > 0) >= (E X)^2/E(X^2): a lower bound on the probability that a count is positive, valid for real nonnegative X and even for X with negative values provided E X >= 0. It yields Cantelli's one-sided inequality and the Paley-Zygmund inequality.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -184259,7 +184659,9 @@
    "type": "mathematical-object",
    "summary": "A sequence of 0-1 functions Nn(x0, ..., x(n-1)), with N0 = 1, that once 0 stays 0; the stopping time N is the sum of the Nn evaluated on the observed sequence. Applying it to a martingale freezes the martingale once play stops.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -184621,7 +185023,9 @@
    "type": "mathematical-object",
    "summary": "E(Z(n+1) | Z0, ..., Zn) >= Zn (sub) or <= Zn (super); a martingale is both. Convex functions of martingales are submartingales, which makes them common.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -184986,7 +185390,9 @@
    "type": "puzzle",
    "summary": "Sudoku as an exact cover problem: 729 options over 324 items (cell, row-digit, column-digit, box-digit); Algorithm X with MRV performs the human 'naked single' and 'hidden single' deductions automatically.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [],
    "content": [
@@ -185305,7 +185711,9 @@
    "type": "technique",
    "summary": "A message-passing heuristic from statistical physics: clauses send literals 'surveys' of how urgently they need them true, literals answer with biases, and the resulting fields pick variables to fix.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -188775,7 +189183,9 @@
    "type": "theorem",
    "summary": "Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover problem explores O(4^{n/5}) search-tree nodes, and Omega(7^{n/8}) can occur.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:thm-E",
+    "v4b:7.2.2.1:thm-E"
    ],
    "occurs_in": [],
    "content": [
@@ -188899,7 +189309,9 @@
    "type": "theorem",
    "summary": "Theorem S: if an exact cover problem has a solution, it has one that avoids, for every canonical bipair, the half not containing the smallest option; so half of each bipair can be forbidden safely.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:thm-S",
+    "v4b:7.2.2.1:thm-S"
    ],
    "occurs_in": [],
    "content": [
@@ -188990,7 +189402,9 @@
    "type": "theorem",
    "summary": "For a bounded-degree bipartite expander G0, the pigeonhole clauses restricted to G0's edges have refutation width at least m/6000; with Lemma B this gives exponential refutation length and Haken's theorem.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-B",
+    "v4b:7.2.2.2:thm-B"
    ],
    "occurs_in": [],
    "content": [
@@ -189114,7 +189528,9 @@
    "type": "theorem",
    "summary": "Random 2SAT with floor(cn) clauses is almost surely satisfiable if c < 1 and almost surely unsatisfiable if c > 1.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-C",
+    "v4b:7.2.2.2:thm-C"
    ],
    "occurs_in": [],
    "content": [
@@ -189253,7 +189669,9 @@
    "type": "theorem",
    "summary": "For any graph G, the generating function of all traces equals the reciprocal of the Mobius series.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-F",
+    "v4b:7.2.2.2:thm-F"
    ],
    "occurs_in": [],
    "content": [
@@ -189342,7 +189760,9 @@
    "type": "theorem",
    "summary": "When Algorithm C reports unsatisfiability, the sequence of clauses it learned is a certificate checkable by unit propagation alone.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-G",
+    "v4b:7.2.2.2:thm-G"
    ],
    "occurs_in": [],
    "content": [
@@ -189445,7 +189865,9 @@
    "type": "theorem",
    "summary": "If every vertex of G has degree at most d > 1, then (p,...,p) is in R(G) for p <= (d-1)^(d-1)/d^d.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-J",
+    "v4b:7.2.2.2:thm-J"
    ],
    "occurs_in": [],
    "content": [
@@ -189529,7 +189951,9 @@
    "type": "theorem",
    "summary": "Whenever p is in R(G), Algorithm M resamples each event a bounded expected number of times given by ratios of Mobius polynomials, at most m/slack in total.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-K",
+    "v4b:7.2.2.2:thm-K"
    ],
    "occurs_in": [],
    "content": [
@@ -189618,7 +190042,9 @@
    "type": "theorem",
    "summary": "A probability vector is in R(G) when pi = theta_i times the product of (1 - theta_j) over neighbours j, for some 0 <= theta < 1.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-L",
+    "v4b:7.2.2.2:thm-L"
    ],
    "occurs_in": [],
    "content": [
@@ -189694,7 +190120,9 @@
    "type": "theorem",
    "summary": "Under Lovasz's local condition, Algorithm M resamples Aj at most theta_j/(1 - theta_j) times on average.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-M",
+    "v4b:7.2.2.2:thm-M"
    ],
    "occurs_in": [],
    "content": [
@@ -189762,7 +190190,9 @@
    "type": "theorem",
    "summary": "The clauses asserting a partial order on {1..m} without a maximal element need exponentially large refutation trees, although a cubic refutation dag exists.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-R",
+    "v4b:7.2.2.2:thm-R"
    ],
    "occurs_in": [],
    "content": [
@@ -189859,7 +190289,9 @@
    "type": "theorem",
    "summary": "Under (133), membership of p in R(G) gives Pr(no bad event) >= M_G(p) > 0, and outside R(G) the bound is unattainable: some events meeting (133) with equality all occur together.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-S",
+    "v4b:7.2.2.2:thm-S"
    ],
    "occurs_in": [],
    "content": [
@@ -189941,7 +190373,9 @@
    "type": "theorem",
    "summary": "On satisfiable clauses of length at most 3, a run of Algorithm P with N = n succeeds with probability Omega((3/4)^n / n).",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-U",
+    "v4b:7.2.2.2:thm-U"
    ],
    "occurs_in": [],
    "content": [
@@ -190557,7 +190991,11 @@
    "summary": "The expected value of c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))), along a path chosen by picking a uniformly random child at each node (Dk the branching degrees met), equals the total cost of the backtrack tree; with every cost 1 it is the number of nodes, E(1 + D1 + D1D2 + ...).",
    "defined_in": [
     "pf5b:7.2.2:thm-E",
-    "pf5b:7.2.2:cor-E"
+    "pf5b:7.2.2:cor-E",
+    "v4f5:7.2.2:thm-E",
+    "v4b:7.2.2:thm-E",
+    "v4f5:7.2.2:cor-E",
+    "v4b:7.2.2:cor-E"
    ],
    "occurs_in": [
     "pf9c:7.2.2.9"
@@ -191299,7 +191737,9 @@
    "type": "mathematical-object",
    "summary": "An equivalence class of strings under swapping adjacent letters that commute, the commutation being given by a graph of clashing letters; visualised by Viennot as a heap of pieces.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -191854,7 +192294,9 @@
    "summary": "Satisfiability with clauses of at most two literals: solvable through the implication digraph, with random threshold exactly one clause per variable.",
    "defined_in": [
     "pf0b:7.1.1",
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [
     "pf7a:7.2.2.3"
@@ -192019,7 +192461,9 @@
    "type": "theorem",
    "summary": "Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An); exercise 22 derives it from the basic identities, and the main text uses it to combine almost-sure events.",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -192166,7 +192610,9 @@
    "type": "technique",
    "summary": "Repeatedly assert the remaining literal of any clause whose other literals are all false, before branching.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -192309,7 +192755,9 @@
    "type": "theorem",
    "summary": "For independent nonnegative random variables with a common mean and any stopping rule, the expected stopped sum equals the expected number of terms times the mean: E S_N = (E N)(E X1).",
    "defined_in": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "occurs_in": [],
    "content": [
@@ -192535,7 +192983,9 @@
    "type": "data-structure",
    "summary": "Each clause watches one non-false literal; only the clauses watching a literal must be visited when it becomes false, and nothing is updated on backtracking.",
    "defined_in": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "occurs_in": [],
    "content": [
@@ -192706,7 +193156,9 @@
    "type": "puzzle",
    "summary": "An m x n array of letters whose n rows are n-letter words and whose m columns are m-letter words from given dictionaries; Section 7.2.2's example of backtracking with very large domains (each column chosen from thousands of words), solved by testing row prefixes in a trie.",
    "defined_in": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "occurs_in": [
     "pf5c:7.2.2.1"
@@ -192968,7 +193420,9 @@
    "type": "problem",
    "summary": "Exact covering with colors: an exact cover problem whose secondary items carry colours in each option, so several chosen options may share a secondary item provided they agree on its colour. It contains ordinary exact cover and every constraint satisfaction problem.",
    "defined_in": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "occurs_in": [
     "pf9c:7.2.2.9"
@@ -256178,6 +256632,34 @@
     "research/inventory/printed-7-2-1-concept-locators/tools/span_check.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/"
+  },
+  {
+   "path": "research/inventory/printed-pf5-pf6-concept-locators/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--printed-pf5-pf6-concept-locators",
+   "log": "research/inventory/printed-pf5-pf6-concept-locators/LOG.md",
+   "findings": [
+    {
+     "finding": "All 111 concept records keyed to the pf5a/pf5b/pf5c/pf6a drafts now name printed units: 70 v4f5, 42 v4f6 and 112 v4b locators (62 at item level, 7 of them observed through errata), plus v4f7:7.2.2.3 for dynamic-variable-ordering; none is found absent from print.",
+     "evidence": "data/locators.tsv; tools/locate.py; research/inventory/v4f5-printed-units/data/page-zones.tsv; research/inventory/v4b-printed-units/data/segments.tsv; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f6.tsv",
+     "standing": "provisional (items inherit the printed item's standing; section locators are draft positions carried by observed offsets, printed text not read)"
+    },
+    {
+     "finding": "16 draft occurrences have no printed counterpart recorded because the record locates no content item in that draft (e.g. langford-pairs in pf5c, conditional-probability and probability-space in pf6a); this is a gap in the concept records, not evidence of absence from print.",
+     "evidence": "data/locators.tsv rows with standing unknown",
+     "standing": "observed"
+    },
+    {
+     "finding": "No err4f5, err4f6, err4b or err4f7 key on the 225 locators' carried printed pages is worded as a deletion; the err4f6 index head 'Extended resolution' cites p.60, a carried page of resolution-refutation.",
+     "evidence": "data/checks.tsv rows c, d",
+     "standing": "observed"
+    }
+   ],
+   "tools": [
+    "research/inventory/printed-pf5-pf6-concept-locators/tools/checks.py",
+    "research/inventory/printed-pf5-pf6-concept-locators/tools/locate.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/"
   },
   {
    "path": "research/inventory/printed-pf7a-concept-locators/",

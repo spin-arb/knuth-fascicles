@@ -135,10 +135,14 @@
    ],
    "skos:scopeNote": "Turn up a shuffled deck one card at a time, deciding before each card whether to stop; stopping wins $12 if the next card is an ace and loses $1 otherwise. The fraction of aces left is a martingale, so every strategy wins exactly $0 on average.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -7393,10 +7397,14 @@
    ],
    "skos:scopeNote": "Algorithm N (exercise 40): count exact covers without listing them, by a dynamic program over n-bit item sets, merging partial covers that cover the same set; a bitwise alternative to dancing links.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:alg-N",
+    "v4b:7.2.2.1:alg-N"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -7552,10 +7560,14 @@
    ],
    "skos:scopeNote": "Algorithm P: preprocess an XCC problem by repeatedly deleting options that block a primary item and items that a primary item forces, preserving the number of solutions.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:alg-P",
+    "v4b:7.2.2.1:alg-P"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -7702,10 +7714,14 @@
    ],
    "skos:scopeNote": "Algorithm X$: the min-cost variant of Algorithm X, finding the K least-cost exact covers; its mechanism is that of Algorithm C$ without colours.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:alg-X$",
+    "v4b:7.2.2.1:alg-X$"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -9071,10 +9087,14 @@
    ],
    "skos:scopeNote": "Extend a partial assignment literal by literal; when both values of the newest literal falsify clauses, learn their resolvent and back up to where it bites.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-I",
+    "v4b:7.2.2.2:alg-I"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -9512,10 +9532,14 @@
    ],
    "skos:scopeNote": "Moser and Tardos's constructive Local Lemma: while some bad event holds, resample the variables it depends on.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-M",
+    "v4b:7.2.2.2:alg-M"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -9690,10 +9714,14 @@
    ],
    "skos:scopeNote": "Stochastic local search for SAT: start from a random assignment and repeatedly flip a random literal of an unsatisfied clause, giving up after N flips.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-P",
+    "v4b:7.2.2.2:alg-P"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -10219,10 +10247,14 @@
    "kf:type": "algorithm",
    "skos:scopeNote": "Algorithm L's per-node lookahead: preselect candidates by iterated scores, nest them in a forest, and explore each by propagation at graded truth degrees, forcing failed literals and scoring the rest.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-X",
+    "v4b:7.2.2.2:alg-X"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -10468,10 +10500,14 @@
    ],
    "skos:scopeNote": "A second level of lookahead under the hypothesis l0, run only when l0's score exceeds a self-tuning trigger, to discover that l0 fails or implies new binary clauses.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:alg-Y",
+    "v4b:7.2.2.2:alg-Y"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -12672,10 +12708,14 @@
    ],
    "skos:scopeNote": "A backtrack that finds every commafree code of g four-letter words over an m-letter alphabet containing 0001 or 0010, branching on cyclic classes in dynamic order, colouring every word green (chosen), red (excluded) or blue (undecided), maintaining seven sequential prefix/suffix/class lists per word with inverse lists, a 'poison list' lookahead, and all state changes recorded on an UNDO stack with stamping.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2:alg-C"
+    "pf5b:7.2.2:alg-C",
+    "v4f5:7.2.2:alg-C",
+    "v4b:7.2.2:alg-C"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -12877,10 +12917,14 @@
    ],
    "skos:scopeNote": "A single random root-to-leaf probe of a backtrack tree that returns S, an unbiased estimate of the tree's total cost: at each level it lists the d legal children, multiplies the running weight D by d, picks one child uniformly, and adds D times the next node's cost. It never backtracks.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2:alg-E"
+    "pf5b:7.2.2:alg-E",
+    "v4f5:7.2.2:alg-E",
+    "v4b:7.2.2:alg-E"
    ],
    "kf:occursInRecord": [
     "pf9c:7.2.2.9"
@@ -13065,10 +13109,14 @@
    ],
    "skos:scopeNote": "A backtrack that visits all Langford pairings of order n in lexicographic order, keeping the still-unused values in a singly linked list p0 p1 ... pn and removing a value k by pj <- pk; on retreat the single assignment pj <- k restores it, because pk was untouched meanwhile. Knuth calls this the germ of dancing links.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2:alg-L"
+    "pf5b:7.2.2:alg-L",
+    "v4f5:7.2.2:alg-L",
+    "v4b:7.2.2:alg-L"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -13252,10 +13300,14 @@
    ],
    "skos:scopeNote": "R. J. Walker's organisation of backtracking: on entering a node at level l it computes, all at once, the whole set Sl of values x in Dl for which Pl(x1,...,xl-1,x) holds, then repeatedly takes and removes the smallest element of Sl, instead of testing the elements of Dl one at a time.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2:alg-W"
+    "pf5b:7.2.2:alg-W",
+    "v4f5:7.2.2:alg-W",
+    "v4b:7.2.2:alg-W"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -14084,10 +14136,14 @@
    ],
    "skos:scopeNote": "An event An depending on n holds almost surely when Pr(An) tends to 1 as n tends to infinity; MPR's asymptotic convention, abbreviated a.s. Finitely many a.s. events hold together a.s.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -14357,10 +14413,14 @@
    "kf:type": "mathematical-object",
    "skos:scopeNote": "A set of literals that satisfies every clause it touches; it may be assumed true without loss of satisfiability.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -14462,10 +14522,14 @@
    ],
    "skos:scopeNote": "Estimating, before or instead of a full search, the total cost of a backtrack tree (its size, the number of solutions, or any additive property) by following random root-to-leaf paths and weighting each node's cost by the product of the branching degrees above it; unbiased by Theorem 7.2.2E, practical by hand or machine (Algorithm 7.2.2E), and a design aid for choosing cutoffs and data structures.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "kf:occursInRecord": [
     "pf9c:7.2.2.9"
@@ -14769,10 +14833,14 @@
    ],
    "skos:scopeNote": "The tree whose nodes are the prefixes x1...xl for which every cutoff Pk (k <= l) holds, with root the empty prefix and edges labelled by the value appended; its nodes are exactly the times a backtrack program enters a level, so its size and per-node cost determine the running time. The profile (p0, p1, ..., pn) counts nodes per level, and pn is the number of solutions.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "kf:occursInRecord": [
     "pf9c:7.2.2.9"
@@ -20556,10 +20624,14 @@
    ],
    "skos:scopeNote": "Pr(X >= E X + a) <= var(X)/(var(X) + a^2) for a >= 0: the one-sided sharpening of Chebyshev's bound, obtained from the second moment principle and known to Chebyshev in the sum form.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -21151,10 +21223,14 @@
    ],
    "skos:scopeNote": "Pr(|X - E X| >= r) <= var(X)/r^2: Markov's inequality with f(x) = (x - E X)^2. Kolmogorov's maximal inequality strengthens it for partial sums.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -21439,10 +21515,14 @@
    ],
    "skos:scopeNote": "Turn each conflict into a new clause implied by the current ones, by resolving the conflict clause with the reasons of its latest literals until one literal of the current level remains.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -21598,10 +21678,14 @@
    ],
    "skos:scopeNote": "Periodically discard about half of the learned clauses, keeping those with small literal block distance and, among ties, high clause activity.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -22053,10 +22137,14 @@
    ],
    "skos:scopeNote": "If a polynomial has a nonzero coefficient on a monomial x1^d1...xn^dn of top total degree, and each variable ranges over a set larger than its exponent, then the polynomial is nonzero at some point of the grid; MPR states it as a lower bound on the probability that a random grid point is a non-root.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -22240,10 +22328,14 @@
    ],
    "skos:scopeNote": "A set of n-letter codewords such that in any concatenation of codewords no codeword occurs out of phase: equivalently, for codewords x1x2x3x4 and x5x6x7x8 none of the overlapping windows x2..x5, x3..x6, x4..x7 is a codeword. Section 7.2.2 uses the four-letter case as its main vehicle for lookahead, dynamic ordering, sequential lists and reversible memory.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -22419,10 +22511,14 @@
    ],
    "skos:scopeNote": "For X a sum of binary random variables Xj, Pr(X > 0) >= sum over j of E Xj / E(X | Xj = 1); always at least the second moment bound, and often easier to evaluate, for example to bound reliability polynomials of monotone Boolean functions from their prime implicants.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -22543,10 +22639,14 @@
    ],
    "skos:scopeNote": "Expectation restricted to the world where an event holds, E(X | A); and, given another random variable Y, the random variable E(X | Y) whose value at w averages X over the atomic events where Y takes the value Y(w). The identity E X = E(E(X | Y)) is MPR's workhorse and the base of the martingale definitions.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -22677,10 +22777,14 @@
    ],
    "skos:scopeNote": "Pr(A | B) = Pr(A and B)/Pr(B), taken to be Pr(A) when Pr(B) = 0; it gives the probabilities in the world where B is true, and is what lets an analysis follow an algorithm into states with different probabilities.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [
     "pf6a:7.2.2.2"
@@ -22785,10 +22889,14 @@
    ],
    "skos:scopeNote": "SAT solving by building a trail of decisions and forced literals, learning a clause from each conflict and backjumping, instead of exploring a backtrack tree.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -24144,10 +24252,14 @@
    ],
    "skos:scopeNote": "K(4/3)^n independent runs of Algorithm P with N = 2n succeed on satisfiable ternary clauses with probability above 1 - e^(-K/2).",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:cor-W",
+    "v4b:7.2.2.2:cor-W"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -24737,10 +24849,14 @@
    ],
    "skos:scopeNote": "Redefining random variables from different probability spaces on one common space without changing their individual distributions, so they can be compared directly; the product space always works, but cleverer couplings use fewer events, make X <= Y whenever X is stochastically smaller, or maximise Pr(X = Y).",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -27818,10 +27934,14 @@
    "kf:type": "mathematical-object",
    "skos:scopeNote": "Zn = E(Q | X0, ..., Xn) for any random variable Q and any sequence Xn, independent or not; it interpolates from E Q to Q as the inputs of an algorithm are revealed, so tail bounds on martingales become concentration bounds on algorithmic quantities.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -28030,10 +28150,14 @@
    ],
    "skos:scopeNote": "Solve SAT by extending a partial assignment one literal at a time, setting forced literals before any two-way branch, and backtracking when a clause is falsified.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -28315,14 +28439,19 @@
    ],
    "skos:scopeNote": "Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "kf:occursInRecord": [
     "pf7a:7.2.2.3",
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f7:7.2.2.3"
    ],
    "skos:broadMatch": [
     "msc2020:68T20"
@@ -29231,10 +29360,14 @@
    ],
    "skos:scopeNote": "Derive necessary conditions from weighted column sums of the exact cover matrix (every solution must hit each weighted total exactly), then prune options or add constraints; colouring arguments are special cases.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -29391,10 +29524,14 @@
    ],
    "skos:scopeNote": "A sequence Yn with E(Y(n+1) | Y0, ..., Yn) = 0 (or with respect to auxiliary Xn); the unbiased increments of a martingale. Independent zero-mean variables are fair, and multiplying each term by any function of the past keeps it fair.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -29751,10 +29888,14 @@
    ],
    "skos:scopeNote": "For a random variable with nonnegative integer values, Pr(X > 0) <= E X: an expected count below 1 bounds the chance that anything is counted at all.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -29927,10 +30068,14 @@
    ],
    "skos:scopeNote": "For a distribution mu on subsets with mu(S) mu(T) <= mu(S union T) mu(S intersect T), any two set functions that both increase (or both decrease) under inclusion are nonnegatively correlated, and one increasing with one decreasing are nonpositively correlated. MPR names it the most significant expectation inequality for the book and proves it from the four functions theorem.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [
     "pf6a:7.2.2.2"
@@ -30619,10 +30764,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "If four nonnegative sequences satisfy a_j b_k <= c_(j|k) d_(j&k) for all j, k (bitwise or and and of indices), then (sum a)(sum b) <= (sum c)(sum d). Proved by reduction to the two-element case and induction on bits; the source of the FKG inequality.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -33546,10 +33695,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "If a fair sequence has each term confined to an interval [an, bn] given the past, then Pr(Y1 + ... + Yn >= x) <= exp(-2x^2 / sum (bk - ak)^2), and twice that for the absolute value; the exponential tail bound for martingales with bounded increments.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -34096,11 +34249,15 @@
    "skos:scopeNote": "The digraph on the 2n literals with arcs ~l -> l' and ~l' -> l for each binary clause (l OR l'); its strong components decide 2SAT.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "pf0b:7.1.1",
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -34370,10 +34527,14 @@
    "kf:type": "technique",
    "skos:scopeNote": "Estimating E f(Y) by sampling X from a convenient distribution x and averaging rho(Xj) f(Xj), where rho = y/x weights each sample by its importance; MPR shows that about 2^D(y||x) samples are needed: c^4 2^D(y||x) samples with c > 1 give a relatively accurate estimate, and fewer than 2^D(y||x) a poor one.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -35400,10 +35561,14 @@
    ],
    "skos:scopeNote": "f(E X) <= E f(X) for f convex on an interval containing the values of X; it reduces to the definition of convexity for a two-valued X.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -35585,10 +35750,14 @@
    ],
    "skos:scopeNote": "Random variables are independent when their joint probabilities factor; a system is k-wise independent when every k of its variables are independent. (k+1)-wise independence implies k-wise but not conversely; events are independent when their indicator variables are.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -35921,10 +36090,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "For sums of independent zero-mean variables with total variance sigma^2, all partial sums stay below t sigma in absolute value with probability at least 1 - 1/t^2; the maximal inequality applied to the squared partial-sum martingale, strengthening Chebyshev.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -36556,7 +36729,9 @@
    ],
    "kf:occursInRecord": [
     "pf5b:7.2.2",
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "skos:closeMatch": [
     "oeis:A014552"
@@ -37195,10 +37370,14 @@
    ],
    "skos:scopeNote": "Lemma D: in the MRV search tree of two independent exact cover problems, every node pairs nodes of the two separate trees, at least one of which is dominant; so MRV stays focused when trees have few dominant nodes.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:lemma-D",
+    "v4b:7.2.2.1:lemma-D"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -37346,10 +37525,14 @@
    ],
    "skos:scopeNote": "Refutation length is at least exponential in the square of (refutation width - 1) over 8n, when the axioms are narrow.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:lemma-B",
+    "v4b:7.2.2.2:lemma-B"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -37453,10 +37636,14 @@
    ],
    "skos:scopeNote": "If each bad event has small probability given the avoidance of any set of events it is not adjacent to in a graph G, all bad events can be avoided simultaneously when the bounds lie in R(G).",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:lemma-L",
+    "v4b:7.2.2.2:lemma-L"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -38235,10 +38422,14 @@
    ],
    "skos:scopeNote": "The number of trail levels a clause's literals occupy, split into levels with a true literal (p) and levels with only false ones (q); small values predict useful learned clauses.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -38455,10 +38646,14 @@
    ],
    "skos:scopeNote": "When two pairs of disjoint options cover the same items (a bipair), every solution using one pair has a twin using the other; forbidding one half of each bipair, chosen consistently, removes redundant search without losing solvability.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -38567,10 +38762,14 @@
    ],
    "skos:scopeNote": "Before branching, tentatively assert candidate literals and propagate, to find forced literals, conflicts and autarkies and to score how much each choice would simplify the problem.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -39561,10 +39760,14 @@
    ],
    "skos:scopeNote": "If f is nonnegative and at least s > 0 on a set S, then Pr(X in S) <= E f(X)/s; the general form of the basic tail bound of Section 1.2.10, from which Chebyshev's inequality and exponential (f = e^(ax)) bounds follow by choosing f.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -39667,10 +39870,14 @@
    ],
    "skos:scopeNote": "A sequence of real random variables Z0, Z1, ... with E(Z(n+1) | Z0, ..., Zn) = Zn, or defined from auxiliary variables Xn with Zn a function of X0..Xn and E(Z(n+1) | X0, ..., Xn) = Zn. Equality of expectations that nonetheless yields tail inequalities, which is why MPR makes it central to the analysis of algorithms.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -40294,10 +40501,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "For a nonnegative submartingale, Pr(max(Z0, ..., Zn) >= x) <= E Zn/x; it bounds the whole path by its endpoint. Kolmogorov's inequality is a special case.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -40412,10 +40623,14 @@
    ],
    "skos:scopeNote": "Multiple covering with colors: each primary item must be covered a number of times within a prescribed interval [u..v], with colour-consistent secondary items. It contains XCC (u = v = 1) and the classical set cover problem.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -41196,10 +41411,14 @@
    ],
    "skos:scopeNote": "If changing any one independent input of a function Q changes Q by at most cn, the Doob martingale of Q has bounded increments, so Hoeffding-Azuma gives Pr(Q - E Q >= x) <= exp(-2x^2/sum cn^2). It proves concentration even when E Q is unknown, as for bin packing.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -41351,10 +41570,14 @@
    ],
    "skos:scopeNote": "Exact cover (or XCC) with a nonnegative cost per option, asking for the minimum-cost solution or the K cheapest; objectives such as products, cut sizes and balance are encoded as additive option costs.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -41713,10 +41936,14 @@
    ],
    "skos:scopeNote": "A family of permutations of {1..n} in which every element of every subset is equally likely to map to the subset's minimum; a random member gives set sketches that collide with probability equal to the Jaccard index, the basis of minhash similarity estimation.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -42737,10 +42964,14 @@
    ],
    "skos:scopeNote": "The signed sum of the independent sets of a graph, as products of their letters; its reciprocal is the sum of all traces for the graph.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -43583,10 +43814,14 @@
    ],
    "skos:scopeNote": "MRV (minimum remaining values): branch on the active primary item with the fewest remaining options; Knuth's default choice rule in Algorithms X, C, M and their variants.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -44392,10 +44627,14 @@
    ],
    "skos:scopeNote": "Place n queens on an n x n board with no two in the same row, column or diagonal; count or list the placements. Section 7.2.2's running example for backtracking, data structures, Walker's bitwise method and Monte Carlo tree-size estimation.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "kf:occursInRecord": [
     "pf5c:7.2.2.1",
@@ -45892,10 +46131,14 @@
    ],
    "skos:scopeNote": "Three dice A, B, C with A beating B, B beating C and C beating A, each with probability 5/9 in MPR's first example; Fibonacci-sized dice approach the optimum 1/phi. Related exercises give Lake Wobegon dice (each likelier than not to beat the average) and a nontransitive Bingo.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -46713,10 +46956,14 @@
    ],
    "skos:scopeNote": "Reduce an exact cover problem before searching, by deleting options that block a primary item and items forced by a primary item (Knuth's instance of kernelization), keeping the solution count.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -46833,10 +47080,14 @@
    ],
    "skos:scopeNote": "If a stopping rule always stops within m steps, the stopped martingale has E Z_N = E Z_0; for submartingales no bounded stopping rule increases the expected outcome. MPR's route to the maximal inequality.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -47466,10 +47717,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "Pr(X >= x) >= (E X - x)^2/E X^2 for 0 <= x <= E X, a consequence of the second moment principle; answer 118 sharpens it and doubts the attribution.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -48433,10 +48688,14 @@
    ],
    "skos:scopeNote": "The twelve pentominoes, Knuth's running benchmark for exact cover: named O..Z in Conway's scheme, packed into 6 x 10, 5 x 12, 4 x 15 and 3 x 20 boxes.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -49430,10 +49689,14 @@
    ],
    "skos:scopeNote": "An urn starting with one red and one black ball; each step draws a ball at random and returns it with another of the same colour. All n+1 compositions at level n are equally likely, yet early imbalances persist; the red fraction is a martingale. Friedman's urn adds the opposite colour instead.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -49606,10 +49869,14 @@
    ],
    "skos:scopeNote": "Solids of unit cubes joined face to face; packing them (Soma cube, bricks in boxes) is 3D exact cover with 24 rotations per piece, and the showcase for factoring.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -49782,10 +50049,14 @@
    ],
    "skos:scopeNote": "Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is the classic geometric exact cover problem, with one item per piece and per cell and one option per placement.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [
     "pf5b:7.2.2"
@@ -50213,10 +50484,14 @@
    ],
    "skos:scopeNote": "Splitting the items of an exact cover problem into primary (covered exactly once) and secondary (covered at most once) items; replaces slack options and is the hook for colours, symmetry breaking and many encodings.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -50651,10 +50926,14 @@
    ],
    "skos:scopeNote": "Prove that a combinatorial object exists by showing that a random one has the desired property with positive probability.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -50766,10 +51045,14 @@
    ],
    "skos:scopeNote": "A finite or countably infinite set of atomic events together with a probability for each, nonnegative and summing to 1; events are subsets and their probability is the sum over their atomic events. MPR's foundation for every probabilistic argument in Volume 4B.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [
     "pf6a:7.2.2.2"
@@ -50863,10 +51146,14 @@
    ],
    "skos:scopeNote": "Periodic reports during a long backtrack search, with a one-number estimate of the fraction of the search tree already explored computed from the branch positions on the current path.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -50962,10 +51249,14 @@
    "kf:type": "mathematical-object",
    "skos:scopeNote": "A literal whose complement occurs in no (active) clause; it can be set true without loss.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -51241,10 +51532,14 @@
    ],
    "skos:scopeNote": "An event holds quite surely when the probability that it fails is superpolynomially small, O(n^-K) for every fixed K; Knuth's abbreviation q.s. Any polynomial number of q.s. events hold together q.s.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -51877,10 +52172,14 @@
    ],
    "skos:scopeNote": "The probability model of m random k-clauses on n variables, studied through the chance of satisfiability, the number of solutions, and the stopping time at which satisfiability is lost.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -52159,10 +52458,14 @@
    "kf:type": "mathematical-object",
    "skos:scopeNote": "A function assigning a value to every atomic event of a probability space; written in uppercase, its values in lowercase, with Pr(X = x) the total probability of the atomic events mapped to x.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -52787,10 +53090,14 @@
    ],
    "skos:scopeNote": "For distributions x and y with density rho = y/x, D(y||x) = sum y(t) lg(y(t)/x(t)): the bits of information lost when X is used to approximate Y. Nonnegative; mutual information and conditional entropy are built from it, and it sets the sample size of importance sampling.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -53057,10 +53364,14 @@
    ],
    "skos:scopeNote": "The sequence 1,1,2,1,1,2,4,... of powers of 2 used as a universal restart schedule for randomized algorithms with unknown best cutoff.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -53193,10 +53504,14 @@
    ],
    "skos:scopeNote": "A dag, tree or chain of resolution steps deriving the empty clause from the axioms; its size and width measure the inherent difficulty of unsatisfiable clause sets.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -53399,10 +53714,14 @@
    ],
    "skos:scopeNote": "From (x OR A') and (~x OR A'') infer the resolvent (A' OR A''); the single rule behind refutation proofs, variable elimination and clause learning.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -53755,10 +54074,14 @@
    ],
    "skos:scopeNote": "A general way to undo arbitrary state changes in backtracking when all mutable state lives in one array MEM: every assignment MEM[a] <- v first pushes (a, old MEM[a]) on an UNDO stack; returning to a remembered stack height u0 pops and restores. Stamping pushes each address at most once per round, making repeated assignments cheap.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -54485,10 +54808,14 @@
    ],
    "skos:scopeNote": "A sequence of clauses ending in the empty clause, each of which yields a contradiction by unit propagation when negated and added to the clauses before it; a compact, easily checked proof of UNSAT.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -54663,10 +54990,14 @@
    ],
    "skos:scopeNote": "Periodically undo the trail down to the first level whose decision is no longer among the most active variables, gated by an agility measure; a partial restart that keeps useful work.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -54803,10 +55134,14 @@
    ],
    "skos:scopeNote": "The clause density alpha_k at which random k-SAT abruptly turns from almost surely satisfiable to almost surely unsatisfiable.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -55344,10 +55679,14 @@
    ],
    "skos:scopeNote": "Pr(X > 0) >= (E X)^2/E(X^2): a lower bound on the probability that a count is positive, valid for real nonnegative X and even for X with negative values provided E X >= 0. It yields Cantelli's one-sided inequality and the Paley-Zygmund inequality.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -57910,10 +58249,14 @@
    "kf:type": "mathematical-object",
    "skos:scopeNote": "A sequence of 0-1 functions Nn(x0, ..., x(n-1)), with N0 = 1, that once 0 stays 0; the stopping time N is the sum of the Nn evaluated on the observed sequence. Applying it to a martingale freezes the martingale once play stops.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -58401,10 +58744,14 @@
    ],
    "skos:scopeNote": "E(Z(n+1) | Z0, ..., Zn) >= Zn (sub) or <= Zn (super); a martingale is both. Convex functions of martingales are submartingales, which makes them common.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -58884,10 +59231,14 @@
    ],
    "skos:scopeNote": "Sudoku as an exact cover problem: 729 options over 324 items (cell, row-digit, column-digit, box-digit); Algorithm X with MRV performs the human 'naked single' and 'hidden single' deductions automatically.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -59310,10 +59661,14 @@
    ],
    "skos:scopeNote": "A message-passing heuristic from statistical physics: clauses send literals 'surveys' of how urgently they need them true, literals answer with biases, and the resulting fields pick variables to fix.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -64113,10 +64468,14 @@
    ],
    "skos:scopeNote": "Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover problem explores O(4^{n/5}) search-tree nodes, and Omega(7^{n/8}) can occur.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:thm-E",
+    "v4b:7.2.2.1:thm-E"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -64281,10 +64640,14 @@
    ],
    "skos:scopeNote": "Theorem S: if an exact cover problem has a solution, it has one that avoids, for every canonical bipair, the half not containing the smallest option; so half of each bipair can be forbidden safely.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1:thm-S",
+    "v4b:7.2.2.1:thm-S"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -64404,10 +64767,14 @@
    ],
    "skos:scopeNote": "For a bounded-degree bipartite expander G0, the pigeonhole clauses restricted to G0's edges have refutation width at least m/6000; with Lemma B this gives exponential refutation length and Haken's theorem.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-B",
+    "v4b:7.2.2.2:thm-B"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -64573,10 +64940,14 @@
    ],
    "skos:scopeNote": "Random 2SAT with floor(cn) clauses is almost surely satisfiable if c < 1 and almost surely unsatisfiable if c > 1.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-C",
+    "v4b:7.2.2.2:thm-C"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -64762,10 +65133,14 @@
    ],
    "skos:scopeNote": "For any graph G, the generating function of all traces equals the reciprocal of the Mobius series.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-F",
+    "v4b:7.2.2.2:thm-F"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -64878,10 +65253,14 @@
    ],
    "skos:scopeNote": "When Algorithm C reports unsatisfiability, the sequence of clauses it learned is a certificate checkable by unit propagation alone.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-G",
+    "v4b:7.2.2.2:thm-G"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -65018,10 +65397,14 @@
    ],
    "skos:scopeNote": "If every vertex of G has degree at most d > 1, then (p,...,p) is in R(G) for p <= (d-1)^(d-1)/d^d.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-J",
+    "v4b:7.2.2.2:thm-J"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -65125,10 +65508,14 @@
    ],
    "skos:scopeNote": "Whenever p is in R(G), Algorithm M resamples each event a bounded expected number of times given by ratios of Mobius polynomials, at most m/slack in total.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-K",
+    "v4b:7.2.2.2:thm-K"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -65242,10 +65629,14 @@
    ],
    "skos:scopeNote": "A probability vector is in R(G) when pi = theta_i times the product of (1 - theta_j) over neighbours j, for some 0 <= theta < 1.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-L",
+    "v4b:7.2.2.2:thm-L"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -65339,10 +65730,14 @@
    ],
    "skos:scopeNote": "Under Lovasz's local condition, Algorithm M resamples Aj at most theta_j/(1 - theta_j) times on average.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-M",
+    "v4b:7.2.2.2:thm-M"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -65428,10 +65823,14 @@
    ],
    "skos:scopeNote": "The clauses asserting a partial order on {1..m} without a maximal element need exponentially large refutation trees, although a cubic refutation dag exists.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-R",
+    "v4b:7.2.2.2:thm-R"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -65560,10 +65959,14 @@
    ],
    "skos:scopeNote": "Under (133), membership of p in R(G) gives Pr(no bad event) >= M_G(p) > 0, and outside R(G) the bound is unattainable: some events meeting (133) with equality all occur together.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-S",
+    "v4b:7.2.2.2:thm-S"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -65669,10 +66072,14 @@
    ],
    "skos:scopeNote": "On satisfiable clauses of length at most 3, a run of Algorithm P with N = n succeeds with probability Omega((3/4)^n / n).",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2:thm-U",
+    "v4b:7.2.2.2:thm-U"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -66514,11 +66921,19 @@
    "skos:scopeNote": "The expected value of c() + D1(c(X1) + D2(c(X1X2) + D3(c(X1X2X3) + ...))), along a path chosen by picking a uniformly random child at each node (Dk the branching degrees met), equals the total cost of the backtrack tree; with every cost 1 it is the number of nodes, E(1 + D1 + D1D2 + ...).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/"
    ],
    "kf:definedInRecord": [
     "pf5b:7.2.2:thm-E",
-    "pf5b:7.2.2:cor-E"
+    "pf5b:7.2.2:cor-E",
+    "v4f5:7.2.2:thm-E",
+    "v4b:7.2.2:thm-E",
+    "v4f5:7.2.2:cor-E",
+    "v4b:7.2.2:cor-E"
    ],
    "kf:occursInRecord": [
     "pf9c:7.2.2.9"
@@ -67538,10 +67953,14 @@
    ],
    "skos:scopeNote": "An equivalence class of strings under swapping adjacent letters that commute, the commutation being given by a graph of clashing letters; visualised by Viennot as a heap of pieces.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "kf:mapping": [
@@ -68270,11 +68689,15 @@
    "skos:scopeNote": "Satisfiability with clauses of at most two literals: solvable through the implication digraph, with random threshold exactly one clause per variable.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
     "pf0b:7.1.1",
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [
     "pf7a:7.2.2.3"
@@ -68498,10 +68921,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An); exercise 22 derives it from the basic identities, and the main text uses it to combine almost-sure events.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -68706,10 +69133,14 @@
    ],
    "skos:scopeNote": "Repeatedly assert the remaining literal of any clause whose other literals are all false, before branching.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -68905,10 +69336,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "For independent nonnegative random variables with a common mean and any stopping rule, the expected stopped sum equals the expected number of terms times the mean: E S_N = (E N)(E X1).",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/"
    ],
    "kf:definedInRecord": [
-    "pf5a:mpr"
+    "pf5a:mpr",
+    "v4f5:mpr",
+    "v4b:mpr"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -69218,10 +69653,14 @@
    ],
    "skos:scopeNote": "Each clause watches one non-false literal; only the clauses watching a literal must be visited when it becomes false, and nothing is updated on backtracking.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -69456,10 +69895,14 @@
    ],
    "skos:scopeNote": "An m x n array of letters whose n rows are n-letter words and whose m columns are m-letter words from given dictionaries; Section 7.2.2's example of backtracking with very large domains (each column chosen from thousands of words), solved by testing row prefixes in a trie.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/"
    ],
    "kf:definedInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2",
+    "v4b:7.2.2"
    ],
    "kf:occursInRecord": [
     "pf5c:7.2.2.1"
@@ -69809,10 +70252,14 @@
    ],
    "skos:scopeNote": "Exact covering with colors: an exact cover problem whose secondary items carry colours in each option, so several chosen options may share a secondary item provided they agree on its colour. It contains ordinary exact cover and every constraint satisfaction problem.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/"
    ],
    "kf:definedInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [
     "pf9c:7.2.2.9"
