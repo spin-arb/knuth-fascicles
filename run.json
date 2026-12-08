@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T08:33:31Z",
   "mode": "swarm",
-  "reason": "5 peers departed (#169-#171, #173, #174; #172 admitted centrally); native archives=0; verified terminal retirements=5; outstanding custody=1 (missing-concept-records)",
+  "reason": "all 6 peers departed (#169-#176; #172 admitted centrally after refused PR creation, incident 17d34d; implementation b491442 handed off); native archives=0; verified terminal retirements=6; outstanding custody=0",
   "requested": 6,
   "started": 6,
   "started_at": "2026-12-08T06:33:31Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 6,
-  "updated_at": "2026-12-08T07:04:11Z"
+  "updated_at": "2026-12-08T07:15:10Z"
 }
