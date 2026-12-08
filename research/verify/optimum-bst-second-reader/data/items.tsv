@@ -1,0 +1,29 @@
+key	kind	at	evidence_head
+optimum-binary-search-tree#0	definition	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-binary-search-tree#1	assumption	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-binary-search-tree#2	limitation	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-binary-search-tree#3	example	unknown	research/inventory/v3-optimum-bst/check.py and check-results.json (independent f
+optimum-binary-search-tree#5	formula	v3:p711	research/inventory/v3-optimum-bst/check.py and check-results.json (independent f
+optimum-binary-search-tree#6	limitation	v3:p711	sources/knuth/errata/err3.textxt p.711; inventory/units/v3/6.2.2.toml only estab
+optimum-bst-dynamic-programming#0	contract	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming#1	formula	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming#2	proof	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming#3	method	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming#4	invariant	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming#5	construction	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming#6	cost	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming#7	method	unknown	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-dynamic-programming#8	limitation	unknown	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming:rel0	solves->optimum-binary-search-tree	-	sources/registry.tsv:erickson-dynamic-programming-2019.pdf, section 3.9, printed
+optimum-bst-dynamic-programming:rel1	uses->optimum-bst-monotone-roots	-	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-monotone-roots#0	theorem	unknown	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-monotone-roots#1	cost	unknown	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-monotone-roots#2	assumption	unknown	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-monotone-roots#3	proof	unknown	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-monotone-roots#4	proof	unknown	research/inventory/v3-optimum-bst/monotonicity-proof.md, Quadrangle inequality; 
+optimum-bst-monotone-roots#5	proof	unknown	research/inventory/v3-optimum-bst/monotonicity-proof.md, Largest roots are monot
+optimum-bst-monotone-roots#6	limitation	unknown	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-monotone-roots#7	example	unknown	research/inventory/v3-optimum-bst/check.py and check-results.json (independent f
+optimum-bst-monotone-roots#8	limitation	unknown	research/inventory/v3-optimum-bst/check.py and check-results.json (independent f
+optimum-bst-monotone-roots:rel0	analyses->optimum-bst-dynamic-programming	-	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
+optimum-bst-monotone-roots:rel1	applied-to->optimum-binary-search-tree	-	sources/registry.tsv:cp-knuth-optimization.md, Conditions / Algorithm / Complexi
