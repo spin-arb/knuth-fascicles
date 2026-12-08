@@ -11,4 +11,4 @@ question = "Carry the pf0a/pf0b locators of two-sat, langford-pairs and implicat
 draws_on = ["research/inventory/printed-pf0-pf1-concept-locators@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
 checkpoint = "claude/project-thread-rbsmjg"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
-released = false
+released = true
