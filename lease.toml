@@ -11,4 +11,4 @@ question = "Which of the 50 concept records defined in pf7a (7.2.2.3, constraint
 draws_on = ["research/crosswalk/wikidata-oeis-7-2-2-backtracking@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"]
 checkpoint = "claude/project-thread-dpoivt"
 base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
-released = false
+released = true
