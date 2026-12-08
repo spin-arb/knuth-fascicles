@@ -1,0 +1,29 @@
+key	verdict	standing_after	evidence
+optimum-binary-search-tree#0	agrees	provisional	A1 (cost = sum w_i(depth_i+1) equals the recurrence on every interval); Erickson p.117 (input, frequencies) and p.118 (OptCost recurrence) read; depth form is our derivation
+optimum-binary-search-tree#1	agrees	provisional	C5 (W=0: every tree costs 0); Erickson pp.117-118 read; normalisation is our derivation
+optimum-binary-search-tree#2	agrees	provisional	Erickson pp.117-120 read: input is key frequencies only, no gap weights
+optimum-binary-search-tree#3	agrees	provisional	C1 (19, unique root 2; best endpoint-rooted 21; 5 trees)
+optimum-binary-search-tree#5	agrees	provisional	A5 (n=0..6, w in {0,1,2}), B5 (200 random rational vectors n=7..8): brute-force maximum = endpoint recurrence; err3.textxt lines 573-582 re-read
+optimum-binary-search-tree#6	agrees	provisional	err3.textxt lines 573-582 re-read (no section, weights, proof or algorithm); inventory/units/v3/6.2.2.toml read (index-sheet items only)
+optimum-bst-dynamic-programming#0	agrees	provisional	Erickson pp.117-118 read; A1
+optimum-bst-dynamic-programming#1	agrees	provisional	Erickson p.118 recurrence read (F[i,k] + min over i<=r<=k, 0 if i>k); A1; recording R(i,j) is not in Erickson (who computes cost only), as the item's wording allows
+optimum-bst-dynamic-programming#2	agrees	provisional	A1 (minimum over roots = minimum over all trees, every interval); own optimal-substructure argument
+optimum-bst-dynamic-programming#3	agrees	provisional	Erickson p.119 (diagonal order) and p.120 (row bottom-up, column left-to-right orders) read; p.118 InitF W(i,k)=W(i,k-1)+f[k] read
+optimum-bst-dynamic-programming#4	agrees	provisional	Erickson p.119 dependency statement and diagram read
+optimum-bst-dynamic-programming#5	agrees	provisional	C4 (500 random, n<=12: exactly n nodes, cost E(1,n))
+optimum-bst-dynamic-programming#6	agrees	provisional	C3 (identity for n=0..199); Erickson p.120 O(n^2) space, O(n^3) time read
+optimum-bst-dynamic-programming#7	agrees	provisional	A3, B4 (restricted upward scan with replace-on-tie = cubic DP cost and largest root); cp-knuth-optimization.md Algorithm and code (`mn >=` keeps the largest k) read
+optimum-bst-dynamic-programming#8	agrees	provisional	3-appc.ps.gz (fetched afresh, sha256 c61b47da... checked) gives 'Algorithm 6.2.2K, 439' with no title; Erickson names no TAOCP item
+optimum-bst-monotone-roots#0	agrees	provisional	A2, B3; cp-knuth-optimization.md Conditions (opt = maximum minimizing k) and On practice (optimal BST named, inequality 'can still' be proved, no proof given) read
+optimum-bst-monotone-roots#1	agrees	provisional	A4 (per-length candidate count equals R(m+1,n)-R(1,l-1)+m exactly, every vector of A); cp Complexity read (its sum omits the +1 per state; the item's form includes it)
+optimum-bst-monotone-roots#2	agrees	provisional	cp-knuth-optimization.md Conditions (monotonicity and QI of C) and Proof (dp(i,i)=0 assumed) read
+optimum-bst-monotone-roots#3	agrees	provisional	cp-knuth-optimization.md Proof of correctness read (Lemma from Yao by induction on d-a; p<=q extension argument; symmetric upper bound)
+optimum-bst-monotone-roots#4	agrees	provisional	B1 (all a<=b<=c+1<=d+1 incl. empty, 22384 weight vectors to n=14); A7 (restriction never raises a depth); own check of the four-case induction after my result
+optimum-bst-monotone-roots#5	agrees	provisional	B2 (right extension nondecreasing, left extension nonincreasing for p<q); own derivation of both bounds written before reading the first reading's proof, same argument
+optimum-bst-monotone-roots#6	agrees	provisional	cp On practice read (names optimal BST, no specialisation proof); split recurrence min over i<=k<j vs BST min over i<=r<=j with root removed, read in cp and Erickson
+optimum-bst-monotone-roots#7	agrees	provisional	C2
+optimum-bst-monotone-roots#8	agrees	provisional	A1-A6: 1093 vectors, 107725 complete-tree scores, 19956 interval roots reproduced exactly (INFO lines); my A1 also scores every sub-interval (241257)
+optimum-bst-monotone-roots:rel0	agrees	provisional	analyses -> optimum-bst-dynamic-programming: cp Complexity read
+optimum-bst-monotone-roots:rel1	agrees	provisional	applied-to -> optimum-binary-search-tree: cp On practice read
+optimum-bst-dynamic-programming:rel0	agrees	provisional	solves -> optimum-binary-search-tree: Erickson 3.9 pp.117-120 read; A1
+optimum-bst-dynamic-programming:rel1	agrees	provisional	uses -> optimum-bst-monotone-roots: cp Algorithm read; A3

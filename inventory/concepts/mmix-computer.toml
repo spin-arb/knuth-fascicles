@@ -1,0 +1,25 @@
+id = "mmix-computer"
+label = "MMIX (Knuth's 64-bit RISC computer)"
+aliases = ["MMIX", "the 2009", "MMIX architecture"]
+type = "machine"
+summary = """The mythical 64-bit RISC machine that replaces MIX in TAOCP: 2^64 bytes of virtual memory, 256 general-purpose and 32 special registers, and 256 opcodes in a few uniform OP X Y Z formats, each instruction either moving data between memory and a register or working only on registers."""
+defined_in = ["v1f1:1.3´", "v1f1:1.3.1´"]
+occurs_in = ["v1f1:1.3.2´", "v1f1:1.4.1´", "v1f1:1.4.2´", "v1f1:1.4.3´", "pf1a:7.1.3"]
+content = [
+  { kind = "definition", text = "Its identifying number 2009 is the equal-weight average of the numbers of 14 real machines on which MMIX could be simulated (their sum is 28126; 28126/14 = 2009), and is also MMIX read as a Roman numeral.", at = "v1f1:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.2, eq. (1); 28126/14 = 2009 recomputed (research/inventory/v1f1-concepts/data/checks-run.txt)" },
+  { kind = "definition", text = "Data units: byte (8 bits), wyde (2 bytes), tetrabyte or tetra (4 bytes), octabyte or octa (8 bytes); unsigned and two's complement signed ranges for each (a signed octa covers -2^63 .. 2^63-1). Hexadecimal constants are marked with #; ASCII, Latin-1 and Unicode (UCS-2) character codes are introduced alongside.", at = "v1f1:p4", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.3-4" },
+  { kind = "definition", text = "Memory M[0..2^64-1] of bytes; M2[x], M4[x], M8[x] name the aligned wyde, tetra and octa containing byte M[x] (the low lg t bits of x are ignored), and addresses are taken mod 2^64. Registers $0..$255 hold octabytes; 32 special registers rA..rZ, rBB, rTT, rWW, rXX, rYY, rZZ (Fig. 13; Table 2 gives their code numbers, which are saved by SAVE and which may be PUT).", at = "v1f1:p4", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.4-5 (Fig. 13), p.21 (Table 2)" },
+  { kind = "definition", text = "An instruction is a tetrabyte OP X Y Z; with two operands the second is the 16-bit YZ, and a few take the 24-bit XYZ. Each mnemonic like ADD names a register-operand opcode and its immediate twin (ADDI), and JMP/JMPB etc. distinguish forward and backward relative addresses, so the 256 opcodes have unique names (Table 1).", at = "v1f1:p5", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.5, 19-20 (Table 1)" },
+  { kind = "method", text = "Instruction families described in turn: loads and stores of each size (signed, unsigned, high-tetra, address), integer and floating arithmetic with rD/rH/rR for wide dividends, products and remainders, conditional sets and zero-or-sets, bitwise and bytewise operations (including MOR and MXOR, the 8x8 bit-matrix products), immediate wyde constants, jumps and (probable) branches, register-stack calls, system hints (PRELD, PREGO, SYNCID, CSWAP etc.), trips and traps, GET/PUT for special registers, and the no-op SWYM.", at = "v1f1:p6", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.6-21" },
+  { kind = "assumption", text = "Probable-branch opcodes (PB...) let the programmer predict a branch taken more than half the time; the cost model charges 1 oop for a correctly predicted branch and 3 for a mispredicted one.", at = "v1f1:p16", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.16, p.22" },
+  { kind = "limitation", text = "MMIX versus reality: unlike commercial machines of 2000 it ignores low-order address bits on M8 accesses, gives true floor quotients and remainders for negative operands and a 128-bit dividend, has efficient FINT/FREM, MOR/MXOR, 256 registers and a more flexible register stack; each advantage has a cost, the design goal being simplicity, cleanness and consistency without much loss of speed or realism.", at = "v1f1:p23", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.23" },
+  { kind = "history", text = "Software for running MMIX programs, including the assembler, a simple simulator and a pipeline meta-simulator, is published in the book MMIXware (Lecture Notes in Computer Science 1750, 1999), cited throughout as 'the MMIXware document'.", at = "v1f1:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.2, p.22" },
+]
+relations = [
+  { rel = "requires", to = "mmix-timing-model", standing = "observed", evidence = "v1f1:1.3.1´ pp.21-23 and Table 1 attach a running time to every opcode (sources/registry.tsv:fasc1.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68M07", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Mathematical problems of computer architecture'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "68M01", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'General theory of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

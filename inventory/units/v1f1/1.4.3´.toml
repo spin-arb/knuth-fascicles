@@ -22,8 +22,8 @@ tables = [
   { id = "v1f1:1.4.3´:table-1", label = "Master information table for simulator control", page = "88" }
 ]
 exercises = { count = 22, ranges = ["1-22"], numbering_gaps = 0, recommended = 9, sets = [{ set = 1, page = "91", first = 1 }], sidecar = "inventory/units/v1f1/1.4.3´.exercises.tsv" }
-defines = []  # concept records not yet written for this work (see the investigation findings)
-uses = []
+defines = ["interpretive-routine", "mmix-simulator"]
+uses = ["mmix-computer", "mmix-register-stack", "mmix-interrupts", "mmix-timing-model", "subroutine", "mmixal"]
 cross_refs = ["chapter 10", "chapter 8", "program 1.3.2´P", "section 1.3.1´", "section 1.3.2´", "section 1.4.1´", "section 2.2.5", "section 6.1", "table 1.3.1´-1", "table 1.3.1´-2"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]

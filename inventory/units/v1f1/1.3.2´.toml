@@ -34,8 +34,8 @@ figures = [
 ]
 tables = []
 exercises = { count = 35, ranges = ["1-35"], numbering_gaps = 0, recommended = 12, sets = [{ set = 1, page = "43", first = 1 }, { set = 2, page = "45", first = 17 }], sidecar = "inventory/units/v1f1/1.3.2´.exercises.tsv" }
-defines = []  # concept records not yet written for this work (see the investigation findings)
-uses = []
+defines = ["mmixal", "algorithm-1-3-2p", "algorithm-1-3-2e"]
+uses = ["mmix-computer", "mmix-timing-model", "mmix-interrupts", "subroutine", "mmix-register-stack"]
 cross_refs = ["algorithm 1.2.10M", "chapter 1", "chapter 15", "chapter 7", "equation 1.3.1´-7", "section 1.2.10", "section 1.2.7", "section 1.3.1´", "section 4.4"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]

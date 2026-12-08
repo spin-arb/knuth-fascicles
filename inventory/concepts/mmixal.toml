@@ -1,0 +1,23 @@
+id = "mmixal"
+label = "MMIXAL (the MMIX assembly language)"
+aliases = ["MMIX Assembly Language", "MMIX symbolic language", ".mms / .mmo files"]
+type = "notation"
+summary = """The symbolic language in which TAOCP writes MMIX programs: lines with LABEL, OP and EXPR fields, symbols equivalent to pure octabytes or register numbers, pseudo-operations (IS, LOC, GREG, BYTE, WYDE, TETRA, OCTA, PREFIX, LOCAL, BSPEC/ESPEC), local symbols nH/nB/nF, and octabyte expressions."""
+defined_in = ["v1f1:1.3.2´"]
+occurs_in = ["v1f1:1.4.1´", "v1f1:1.4.2´", "v1f1:1.4.3´"]
+content = [
+  { kind = "example", text = "Introduced through Program M (maximum of X[1..n], Algorithm 1.2.10M, with a Times column giving the profile and a cost of n mu + (5n + 4A + 5) upsilon), Program H ('Hello, world' via TRAP Fputs) and Program P (500 primes).", at = "v1f1:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.28-34" },
+  { kind = "definition", text = "Pseudo-operations give information to the assembler rather than instructions: IS sets a symbol's equivalent, LOC the current location @, GREG allocates global registers downward from $254 (a nonzero value makes it a constant usable as a base address, so 'LDA t,BUF+4' assembles relative to it), BYTE/WYDE/TETRA/OCTA assemble data.", at = "v1f1:p30", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.30-35" },
+  { kind = "definition", text = "Local symbols: a digit d with H in the label field defines dH repeatedly; dB in an expression means the nearest preceding dH and dF the nearest following one, never the current line; ten such symbols d = 0..9. Attributed to M. E. Conway's 1958 UNIVAC I assembler.", at = "v1f1:p35", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.35" },
+  { kind = "definition", text = "Expressions over unsigned octabytes: unary + - ~ $ (registerization); strong binary * / // (fractional division, floor(2^64 x/y) when x < y) % << >> &; weak binary + - | ^; equal-strength operators associate to the left. Future references (like 2F) cannot be combined with anything.", at = "v1f1:p38", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.38" },
+  { kind = "assumption", text = "Run-time environment: user space #0..#7fff... is split into text, data (#2000...), pool (#4000..., command-line arguments) and stack (#6000..., the register stack) segments of 2^61 bytes, kernel space above; the text segment is treated as read-only; text and data start zero and doubly assembled bytes are XORed. A program starts at Main with $0 = argc and $1 = argv.", at = "v1f1:p36", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.31, 36" },
+  { kind = "construction", text = "PREFIX makes structured private symbols: every symbol not beginning with ':' gets the current prefix (initially ':'), so PREFIX Foo: then PREFIX Bar: makes y mean :Foo:Bar:y; LOCAL $n warns if GREG allocations would make $n global; BSPEC...ESPEC pass linkage information to the object file.", at = "v1f1:p61", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.61-62" },
+  { kind = "method", text = "Primitive input/output by 'SET $255,arg; TRAP 0,function,handle': ten functions (Fopen with modes TextRead, TextWrite, BinaryRead, BinaryWrite, BinaryReadWrite; Fclose; Fread; Fgets; Fgetws; Fwrite; Fputs; Fputws; Fseek; Ftell) on one-byte handles, with StdIn, StdOut, StdErr = 0, 1, 2 preopened; a negative result in $255 signals an error.", at = "v1f1:p40", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.40-43" },
+]
+relations = [
+  { rel = "requires", to = "mmix-computer", standing = "observed", evidence = "v1f1:1.3.2´ p.28 (sources/registry.tsv:fasc1.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68N15", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Theory of programming languages'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""
