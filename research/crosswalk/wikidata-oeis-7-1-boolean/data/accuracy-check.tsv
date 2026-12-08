@@ -1,0 +1,18 @@
+concept	qid	fetched_label	fetched_enwiki	label_in_evidence	match_ok	enwiki_facet_ok
+theorem-7-1-3p-prime	Q4918660	bit-reversal permutation	Bit-reversal permutation	True	True	True
+boolean-complexity-lower-bounds	Q1055112	circuit complexity	Circuit complexity	True	True	True
+algorithm-7-1-3r	Q1361526	reachability	Reachability	True	True	True
+theorem-7-1-4b	Q864155	binary decision diagram	Binary decision diagram	True	True	True
+multilinear-representation	Q4370006	Zhegalkin polynomial	Zhegalkin polynomial	True	True	True
+lemma-7-1-1m	Q6806108	median algebra	Median algebra	True	True	True
+bdd-profile	Q864155	binary decision diagram	Binary decision diagram	True	True	True
+zead	Q8069463	Zero-suppressed decision diagram	Zero-suppressed decision diagram	True	True	True
+fredman-willard-msb	Q5510283	fusion tree	Fusion tree	True	True	True
+theorem-7-1-1q	Q16843005	Blake canonical form	Blake canonical form	True	True	True
+corollary-7-1-1q	Q16843005	Blake canonical form	Blake canonical form	True	True	True
+theorem-7-1-1k	Q4596967	2-satisfiability	2-satisfiability	True	True	True
+horn-function	A102897	Number of ACI algebras (or semilattices) on n generators.		True	True	True
+horn-function	A193675	Number of nonisomorphic systems enumerated by A102897; that 		True	True	True
+self-dual-boolean-function	A001206	Number of self-dual monotone Boolean functions of n variable		True	True	True
+self-dual-boolean-function	A001146	a(n) = 2^(2^n).		True	True	True
+threshold-function	A001529	Number of NPN-equivalence classes of threshold functions of 		True	True	True

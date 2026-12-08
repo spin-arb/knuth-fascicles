@@ -1,0 +1,81 @@
+concept	qid	match	basis	cue	note
+algorithm-7-1-1c	Q1239194	relatedMatch	new	Horn satisfiability	the record's text names Horn satisfiability (Dowling and Gallier); computing the core of definite Horn clauses decides it
+algorithm-7-1-1e	Q948116	relatedMatch	new	consensus	the algorithm iterates consensus of subcubes, the operation of the consensus theorem
+algorithm-7-1-1h	Q3115592	relatedMatch	new	median graph	labels the vertices of a median graph; the item is the graph class, not the algorithm
+algorithm-7-1-3b	Q581168	relatedMatch	new	lg x	computes floor(lg x), the binary logarithm
+algorithm-7-1-3r	Q1361526	relatedMatch	new	Reachability	computes reachability in a digraph with bit-set words
+algorithm-7-1-3t	Q124255	relatedMatch	new	conic	traces an arc of an integer conic; the item is the curve, not the algorithm
+algorithm-7-1-4b	Q864155	relatedMatch	new	BDD	an algorithm on a BDD; the item is the data structure
+algorithm-7-1-4c	Q7490283	relatedMatch	new	#SAT	counts the solutions of f(x) = 1 from a BDD, the #SAT problem for a BDD-represented function
+algorithm-7-1-4j	Q864155	relatedMatch	new	BDD	reorders the variables of a BDD base; the item is the data structure
+algorithm-7-1-4r	Q864155	relatedMatch	new	BDD	reduces an ordered decision diagram to the BDD; the item is the data structure
+algorithm-7-1-4s	Q864155	relatedMatch	new	BDD	synthesises BDDs; the item is the data structure
+algorithm-7-1-4u	Q864155	relatedMatch	new	BDD	the unique-table lookup of a BDD package; the item is the data structure
+bdd-base	Q864155	broadMatch	new	BDD	a BDD base is a shared, multi-rooted BDD; the item is binary decision diagrams in general
+bdd-level-swap	Q864155	relatedMatch	new	BDD	an operation on a BDD base; the item is the data structure
+bdd-melding	Q864155	relatedMatch	new	BDD	the product construction of BDDs; the item is the data structure
+bdd-profile	Q864155	relatedMatch	new	BDD	a statistic of a BDD; the item is the data structure
+bdd-synthesis-recursion	Q864155	relatedMatch	new	BDD	the apply recursion on a BDD base; the item is the data structure
+quasi-bdd	Q864155	relatedMatch	new	BDD	a QDD is the unreduced-level variant of a BDD, not a subclass of it
+master-profile-chart	Q864155	relatedMatch	new	BDD	bounds BDD sizes over orderings; the item is the data structure
+bit-permutation-by-delta-swaps	Q4418086	relatedMatch	new	Benes	masks read off a Benes network; enwiki 'Beneš network' redirects to the Clos network article (data/wikidata-pages-lookup.json)
+permutation-network	Q4418086	broadMatch	new	Benes	the Duguid-Le Corre/Benes network is a special case of a Clos network; enwiki 'Beneš network' redirects to the Clos network article
+boolean-complexity-lower-bounds	Q1055112	broadMatch	new	combinational complexity	lower bounds on combinational (circuit) complexity are a topic of circuit complexity
+boolean-function-classification	Q942353	relatedMatch	new	functions	counts Boolean functions by class; the item is the general notion
+boolean-normal-forms	Q903789	relatedMatch	new	DNF	the record covers both DNF and CNF; the item is the DNF half (narrower than the record)
+boolean-normal-forms	Q846564	relatedMatch	new	CNF	the record covers both DNF and CNF; the item is the CNF half (narrower than the record)
+boolean-normal-forms	Q2719417	relatedMatch	new	minterms	the record's full DNF of minterms and full CNF of minclauses are the canonical normal forms of the item
+boolean-normal-forms	Q16843005	relatedMatch	new	disjunctive prime form	the record's disjunctive prime form (the OR of all prime implicants) is the item's Blake canonical form
+boolean-programming-problem	Q6042592	relatedMatch	new	0-1 programming	the record's alias names 0-1 programming, a case of integer programming
+branchless-computation	Q4956394	relatedMatch	new	predication	the record's alias names predication by masks; the item is the architectural mechanism
+fredman-willard-msb	Q5510283	relatedMatch	new	fusion	the record's alias names the fusion-tree MSB computation; the item is the data structure
+gospers-hack	Q5628905	relatedMatch	new	HAKMEM	the record's alias names HAKMEM 175; the item is the report
+horn-function	Q933932	closeMatch	new	Horn clause	the record covers Horn clauses and the functions they define; the item is Horn clauses
+krom-function	Q4596967	relatedMatch	new	2SAT	the record names 2SAT; Krom functions are the functions 2-satisfiability instances define
+theorem-7-1-1k	Q4596967	relatedMatch	new	2SAT	decides 2SAT by strong components (the item's article gives the same method)
+theorem-7-1-1h	Q933932	relatedMatch	new	Horn clause	a characterisation of conjunctions of Horn clauses
+theorem-7-1-1s	Q7430892	relatedMatch	new	Schaefer	the record attributes the characterisation to Schaefer; the item is Schaefer's dichotomy theorem, which builds on it
+median-algebra	Q6806108	exactMatch	new	median algebra	the item is median algebras
+median-algebra	Q1053304	relatedMatch	new	majority	the ternary median of bits is the 3-input majority function
+median-graph	Q3115592	exactMatch	new	median graph	the item is median graphs
+median-graph	Q7140363	relatedMatch	new	partial cube	median graphs are partial cubes; the record names partial cubes
+lemma-7-1-1m	Q6806108	relatedMatch	new	median algebra	a lemma about intervals of a median algebra
+theorem-7-1-1g	Q3115592	relatedMatch	new	median graph	identifies finite median algebras with connected median graphs
+theorem-7-1-1c	Q3115592	relatedMatch	new	median graph	convex hulls in a median graph
+mmix-computer	Q1322057	exactMatch	new	MMIX	the item is Knuth's MMIX architecture
+mor-mxor-instructions	Q1322057	relatedMatch	new	MMIX	MOR and MXOR are MMIX instructions
+mor-mxor-instructions	Q1994977	relatedMatch	new	Boolean matri	the instructions multiply 8x8 Boolean (logical) matrices
+multilinear-representation	Q4370006	exactMatch	new	Zhegalkin polynomial	the item is the Zhegalkin polynomial, the record's alias
+multilinear-representation	Q2154043	closeMatch	new	algebraic normal form	the record's alias; the item is described as closely related to the Zhegalkin polynomial
+multilinear-representation	Q7306612	relatedMatch	new	Reed-Muller	the record's alias names the Reed-Muller expansion
+self-dual-boolean-function	Q942353	broadMatch	new	Boolean function	self-dual functions are a class of Boolean functions; no item for self-dual Boolean functions was found
+sweet-boolean-function	Q942353	broadMatch	new	Boolean function	sweet functions are a class of monotone Boolean functions
+symmetric-boolean-function	Q2343145	exactMatch	new	Symmetric Boolean function	the item is symmetric Boolean functions
+threshold-function	Q1064600	relatedMatch	new	linearly separable	the record's alias names linearly separable Boolean functions; the item is the geometric property
+truth-table-bead	Q219079	relatedMatch	new	truth table	a bead is a kind of truth table string; the item is truth tables
+subcube	Q1291626	relatedMatch	new	implicant	an implicant is a subcube inside the true points; the item is implicants
+subcube	Q958394	relatedMatch	new	n-cube	subcubes of the n-cube; the item is the hypercube graph
+sideways-heap	Q16707838	relatedMatch	new	implicit	an implicit tree; the item is implicit data structures in general
+zead	Q8069463	relatedMatch	new	ZDD	the ZDD analogue of a bead; the item is the ZDD
+family-algebra	Q8069463	relatedMatch	new	ZDD	the operations ZDDs implement; the item is the ZDD
+family-algebra	Q739925	relatedMatch	new	families	operations on families of sets; the item is families of sets
+pixel-algebra	Q1992074	relatedMatch	new	bitmap	operations on whole bitmaps; the item is bit arrays (bitmaps)
+corollary-7-1-3l	Q581168	relatedMatch	new	lg x	a lower bound for computing floor(lg x), the binary logarithm
+theorem-7-1-3r	Q111940079	relatedMatch	new	ruler function	a lower bound for the ruler function
+theorem-7-1-3r-prime	Q111940079	relatedMatch	new	ruler function	a lower bound for the ruler function
+theorem-7-1-3p	Q4918660	relatedMatch	new	reversal	a lower bound for bit reversal; the item is the bit-reversal permutation
+theorem-7-1-3p-prime	Q4918660	relatedMatch	new	reversal	a lower bound for bit reversal; the item is the bit-reversal permutation
+theorem-7-1-1q	Q16843005	relatedMatch	new	disjunctive prime form	the theorem's subject, the disjunctive prime form, is the item's Blake canonical form
+corollary-7-1-1q	Q16843005	relatedMatch	new	disjunctive prime form	the corollary's subject, the disjunctive prime form, is the item's Blake canonical form
+theorem-7-1-4b	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+theorem-7-1-4j-minus	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+theorem-7-1-4j-plus	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+theorem-7-1-4k	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+theorem-7-1-4m	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+theorem-7-1-4s	Q864155	relatedMatch	new	BDD	characterises functions whose BDD equals a ZDD; the item is the data structure
+theorem-7-1-4u	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+theorem-7-1-4w	Q25305410	relatedMatch	new	read-once	optimal BDD orderings for read-once functions; the item is read-once functions
+theorem-7-1-4x	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+theorem-7-1-4y	Q864155	relatedMatch	new	BDD	a BDD-size bound; the item is the data structure
+corollary-7-1-4s	Q864155	relatedMatch	new	BDD	a BDD property of connectedness functions; the item is the data structure
+corollary-7-1-4y	Q864155	relatedMatch	new	BDD	a BDD-base size bound; the item is the data structure
