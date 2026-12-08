@@ -1,0 +1,31 @@
+AGREE	Langford L_3 (p.2)	computed=1	printed=1
+AGREE	Langford L_4 (p.2)	computed=1	printed=1
+AGREE	Langford L_5 (p.2)	computed=0	printed=0
+AGREE	Langford L_6 (p.2)	computed=0	printed=0
+AGREE	Langford L_7 (p.2)	computed=26	printed=26
+AGREE	Langford L_8 (p.2)	computed=150	printed=150
+AGREE	Langford L_11 (p.2)	computed=17792	printed=17792
+AGREE	transversals of L (p.6)	computed=808	printed=808
+AGREE	transversals through leftmost-column k, k=0..9 (p.6)	computed=(79, 96, 76, 87, 70, 84, 83, 75, 95, 63)	printed=(79, 96, 76, 87, 70, 84, 83, 75, 95, 63)
+AGREE	example transversal 0859734216 is one (p.6)	computed=True	printed=True
+AGREE	orthogonal mates of L (p.7)	computed=1	printed=1
+AGREE	the mate M as printed in (7) (p.7)	computed=['0285947361', '1749365028', '2564870193', '3690458217', '4817536902', '5178029436', '6902713845', '7351204689', '8023691754', '9436182570']	printed=['0285947361', '1749365028', '2564870193', '3690458217', '4817536902', '5178029436', '6902713845', '7351204689', '8023691754', '9436182570']
+AGREE	Algorithm B success == no odd cycle (Theorem B), all 33867 labelled graphs n<=6	computed=0	printed=0
+AGREE	Fig.2 (n, edges, girth) for P5,C5,K5,3-cube,Petersen (pp.14-15)	computed=[(5, 4, 'inf'), (5, 5, 5), (5, 10, 3), (8, 12, 4), (10, 15, 5)]	printed=[(5, 4, 'inf'), (5, 5, 5), (5, 10, 3), (8, 12, 4), (10, 15, 5)]
+AGREE	automorphisms of 3-cube, Petersen (p.15)	computed=(48, 120)	printed=(48, 120)
+AGREE	A^2 for multigraph (26) (p.20)	computed=[[5, 2, 2], [2, 5, 8], [2, 8, 20]]	printed=[[5, 2, 2], [2, 5, 8], [2, 8, 20]]
+AGREE	A^3 for multigraph (26) (p.20)	computed=[[12, 9, 12], [9, 18, 42], [12, 42, 96]]	printed=[[12, 9, 12], [9, 18, 42], [12, 42, 96]]
+AGREE	distinct adjacency matrices of (26) under relabelling (p.20)	computed=6	printed=6
+AGREE	L(K_3) degree set (p.26)	computed={2}	printed={2}
+AGREE	L(K_4) degree set (p.26)	computed={4}	printed={4}
+AGREE	L(K_5) degree set (p.26)	computed={6}	printed={6}
+AGREE	L(K_6) degree set (p.26)	computed={8}	printed={8}
+AGREE	L(K_7) degree set (p.26)	computed={10}	printed={10}
+AGREE	edge [001] = {010,100,110} (p.32)	computed=['010', '100', '110']	printed=['010', '100', '110']
+AGREE	hypergraph (56) 3-uniform and 3-regular	computed=({3}, {3})	printed=({3}, {3})
+AGREE	cycles of length 3 in hypergraph (56) (p.33)	computed=28	printed=28
+AGREE	k=3 product adjacency rule 'cart' (p.28) vs iterated binary product	computed=0	printed=0
+AGREE	k=3 product adjacency rule 'direct' (p.28) vs iterated binary product	computed=0	printed=0
+AGREE	k=3 product adjacency rule 'strong' (p.28) vs iterated binary product	computed=0	printed=0
+AGREE	k=3 product adjacency rule 'odd' (p.28) vs iterated binary product	computed=0	printed=0
+agree 30 of 30

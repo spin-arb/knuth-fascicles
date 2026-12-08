@@ -1,0 +1,19 @@
+id = "corollary-7h"
+label = "Corollary 7H (Algorithm H succeeds on every graphical sequence)"
+aliases = ["Corollary H (Section 7)"]
+type = "theorem"
+summary = """Algorithm 7H never fails on a graphical sequence: the reduced sequence it leaves is majorized by the reduced sequence of any graph realising the input, so Lemma 7M keeps it graphical and induction on n finishes."""
+defined_in = ["pf0a:7:cor-H"]
+occurs_in = ["pf0a:7:alg-H"]
+content = [
+  { kind = "theorem", text = "Algorithm H succeeds whenever d1...dn is graphical.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
+  { kind = "proof", text = "Removing vertex n from any realisation lowers dn of the other entries; H3-H4 lower the largest dn entries, giving a sequence majorized by every such reduction, hence graphical by Lemma M; induct on n.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30-31" },
+]
+relations = [
+  { rel = "proves", to = "algorithm-7h", standing = "observed", evidence = "pf0a:7 pp.30-31 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "requires", to = "lemma-7m", standing = "observed", evidence = "pf0a:7 pp.30-31 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

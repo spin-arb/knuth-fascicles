@@ -1,0 +1,21 @@
+id = "theorem-7b"
+label = "Theorem 7B (a graph is bipartite iff it has no odd cycle)"
+aliases = ["Theorem B (Section 7)", "Konig's bipartite criterion"]
+type = "theorem"
+summary = """A graph is bipartite exactly when it contains no cycle of odd length (Konig 1916). The constructive half colours vertices greedily from arbitrary seeds, giving each newly reached neighbour the opposite colour; Algorithm 7B turns this proof into a procedure."""
+defined_in = ["pf0a:7:thm-B"]
+occurs_in = ["pf0a:7:alg-B", "pf0a:7:ex-48"]
+content = [
+  { kind = "theorem", text = "G is bipartite if and only if G has no cycle of odd length.", at = "pf0a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.17" },
+  { kind = "proof", text = "Necessity: subgraphs of k-partite graphs are k-partite and C_n is bipartite only for even n. Sufficiency: repeatedly colour an uncoloured vertex 0 when no coloured vertex has an uncoloured neighbour, otherwise give such a neighbour the colour opposite to its coloured neighbour; exercise 48 shows the result is valid when no odd cycle exists.", at = "pf0a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.17" },
+  { kind = "data", text = "Checked: Algorithm 7B as printed succeeds exactly on the graphs without odd cycles among all 33,867 labelled graphs of order at most 6, and every colouring it returns is proper.", at = "pf0a:p17", standing = "observed", evidence = "research/inventory/pf0a-concepts/data/checks-run.txt" },
+]
+relations = [
+  { rel = "proves", to = "bipartite-graph", standing = "observed", evidence = "pf0a:7 p.17 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "attributed-to", to = "person:denes-konig", standing = "observed", evidence = "pf0a:7 p.17 cites D. Konig, Math. Annalen 77 (1916) (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C15", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C38", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Paths and cycles'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

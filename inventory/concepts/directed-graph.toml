@@ -1,0 +1,25 @@
+id = "directed-graph"
+label = "Directed graph (digraph)"
+aliases = ["digraph", "D = (V, A)", "multidigraph", "walk in a digraph", "adjacency matrix"]
+type = "mathematical-object"
+summary = """A set of vertices with a multiset of ordered pairs (arcs), loops and parallel arcs allowed; simple if the arcs form a set. Section 7 defines in- and out-degree, sources and sinks, the transitive tournament, oriented path and cycle, the complete digraph J_n, walks and directed distance, and the adjacency matrix whose k-th power counts walks of length k."""
+defined_in = ["pf0a:7"]
+occurs_in = ["pf0a:7:fig-3"]
+content = [
+  { kind = "definition", text = "D = (V, A): A is a multiset of ordered pairs (u,v), u -> v; tip = final vertex; out-degree d+(v), in-degree d-(v); in-degree 0 is a source, out-degree 0 a sink; the out-degrees and in-degrees each sum to the number of arcs.", at = "pf0a:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.18" },
+  { kind = "definition", text = "Directed analogues of K_n, P_n, C_n: the transitive tournament, the oriented path, the oriented cycle; the complete digraph J_n has all n^2 arcs including loops.", at = "pf0a:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.18" },
+  { kind = "definition", text = "Walk = sequence of consecutive arcs (tip of one = initial vertex of the next); oriented path if its vertices are distinct, oriented cycle if distinct except the ends; directed distance may be asymmetric but obeys the triangle inequality.", at = "pf0a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.19" },
+  { kind = "definition", text = "A graph is a digraph with each edge replaced by a pair of opposite arcs (its mates); degrees and distances are preserved. Connectivity of a digraph treats arcs as edges.", at = "pf0a:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.18-19" },
+  { kind = "example", text = "Fig. 3: the berth-alibi digraph of order 17 and size 18 from Murder on the Orient Express, with six connected components.", at = "pf0a:p18", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz pp.18-19 (read, not recomputed)" },
+  { kind = "definition", text = "Adjacency matrix A = (a_uv), a_uv = number of arcs u -> v; relabelling vertices gives P A P^T for a permutation matrix P.", at = "pf0a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.19-20" },
+  { kind = "theorem", text = "(A^k)_uv is the number of walks of length k from u to v.", at = "pf0a:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.20" },
+  { kind = "data", text = "For the multigraph (26) with A = (2 1 0 / 1 0 2 / 0 2 4): A^2 = (5 2 2 / 2 5 8 / 2 8 20), A^3 = (12 9 12 / 9 18 42 / 12 42 96), and exactly 6 matrices arise under relabelling.", at = "pf0a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz pp.19-20; recomputed in research/inventory/pf0a-concepts/data/checks-run.txt" },
+]
+relations = [
+  { rel = "generalises", to = "graph", standing = "observed", evidence = "pf0a:7 p.19: every graph is a digraph with paired arcs (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C20", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Directed graphs (digraphs), tournaments'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C50", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Graphs and linear algebra (matrices, eigenvalues, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

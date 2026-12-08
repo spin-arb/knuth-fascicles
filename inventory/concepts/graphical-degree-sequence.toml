@@ -1,0 +1,21 @@
+id = "graphical-degree-sequence"
+label = "Graphical degree sequence"
+aliases = ["graphic sequence", "degree sequence", "Havel's method"]
+type = "problem"
+summary = """A sequence d1 >= ... >= dn of nonnegative integers is graphical if some graph on {1..n} gives vertex k degree dk. Section 7 decides and constructs by Havel's 1955 method (Algorithm 7H), justified by majorization (Lemma 7M, Corollary 7H), and points to an O(n) test in exercise 105."""
+defined_in = ["pf0a:7"]
+occurs_in = ["pf0a:7:alg-H", "pf0a:7:lemma-M", "pf0a:7:cor-H", "pf0a:7:ex-103", "pf0a:7:ex-105"]
+content = [
+  { kind = "definition", text = "d1 ... dn (nonincreasing) is graphical if some simple graph on {1..n} has deg(k) = dk; necessary: d1 < n and the sum even; 3311 shows these do not suffice.", at = "pf0a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.29" },
+  { kind = "method", text = "Havel's tableau: row k has dk slots; column counts c_j = #{k : dk >= j}; vertex n is joined to the dn vertices of highest remaining degree, taking the lowest row of each top block so the slots keep a tableau shape; recurse on n-1.", at = "pf0a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.29-30" },
+  { kind = "example", text = "55544322: the first steps create 8-3, 8-2, then 7-1, 7-5, then 6-4, 6-3, 6-2, leaving 43333 with c1...c4 = 5551.", at = "pf0a:p29", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz pp.29-30; reproduced by research/inventory/pf0a-concepts/tools/alg_h.py (data/alg-h-run.txt)" },
+  { kind = "data", text = "Checked: the printed Algorithm H succeeds exactly on the sequences satisfying the Erdos-Gallai inequalities, over all 33,089 nonincreasing sequences with n <= 9 (6,058 graphical).", at = "pf0a:p30", standing = "observed", evidence = "research/inventory/pf0a-concepts/data/alg-h-run.txt (Erdos-Gallai is our independent oracle, not cited by the text)" },
+]
+relations = [
+  { rel = "requires", to = "majorization", standing = "observed", evidence = "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "requires", to = "graph", standing = "observed", evidence = "pf0a:7 p.29 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

@@ -1,0 +1,22 @@
+id = "independent-set"
+label = "Independent sets, vertex covers and cliques"
+aliases = ["stable set", "vertex cover", "independence number alpha(H)", "stability number", "clique number omega(G)", "clique cover", "minimal vs minimum"]
+type = "mathematical-object"
+summary = """In a graph or hypergraph, a cover meets every edge and an independent set contains no edge; the two are complements of each other (Berge). Section 7 defines minimal versus minimum and maximal versus maximum, the independence number alpha, the chromatic number chi and the clique number omega with omega(G) = alpha of the complement, and sets up exact covers."""
+defined_in = ["pf0a:7"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "U covers H if every edge meets U; W is independent (stable) if no edge lies inside W; U covers iff V \\ U is independent (Berge 1957). In the incidence matrix a cover is a set of rows whose sum is nonzero in every column; in a graph an independent set is a set of mutually orthogonal rows.", at = "pf0a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.34" },
+  { kind = "definition", text = "Minimal/maximal mean no single-element change improves (local); minimum/maximum mean globally best. The text adopts this '-al' versus '-um' convention throughout.", at = "pf0a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.34-35" },
+  { kind = "example", text = "On the 49-vertex US graph (17): a minimal cover of 38 with a maximal independent set of 11 (61), against a minimum cover of 30 and a maximum independent set of 19 (62).", at = "pf0a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.34 (read, not recomputed: the adjacency of (17) was not transcribed)" },
+  { kind = "definition", text = "alpha(H) = max size of an independent set (63); chi(H) = min k with H k-colorable (64), the least number of independent sets covering V; omega(G) = max clique size (65), and omega(G) = alpha(complement of G) (66).", at = "pf0a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.35" },
+  { kind = "limitation", text = "Maximum independent set is NP-complete (Section 7.9), but minimum vertex cover is easy in bipartite graphs and in duals of graphs (Section 7.5.1), and maximum matching is a maximum independent set of the line graph (Section 7.5.5).", at = "pf0a:p35", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.35" },
+]
+relations = [
+  { rel = "applied-to", to = "hypergraph", standing = "observed", evidence = "pf0a:7 pp.34-35 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "requires", to = "graph-coloring", standing = "observed", evidence = "pf0a:7 p.35 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C69", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

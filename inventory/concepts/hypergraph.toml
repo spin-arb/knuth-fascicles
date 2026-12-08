@@ -1,0 +1,22 @@
+id = "hypergraph"
+label = "Hypergraph"
+aliases = ["set system", "family of sets", "r-uniform hypergraph", "triple system", "incidence matrix", "dual hypergraph"]
+type = "mathematical-object"
+summary = """A vertex set with edges that are arbitrary subsets. Section 7 shows its many equivalent guises: a family of sets, a 0-1 incidence matrix, a bipartite incidence graph, and (without repeated edges) a Boolean function, and defines uniformity, induced subhypergraphs, complements, colourings, connectivity, cycles and the dual."""
+defined_in = ["pf0a:7"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "H = (V, E) with edges arbitrary subsets of V; r-uniform if every edge has r vertices (2-uniform = graph); K_n^(r) has all C(n,r) r-subsets; a 3-uniform hypergraph is a triple system.", at = "pf0a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.32" },
+  { kind = "definition", text = "Induced subhypergraph H|U keeps the edges inside U; the complement of an r-uniform H takes the other r-subsets; a k-colouring has no monochromatic edge.", at = "pf0a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.32" },
+  { kind = "definition", text = "Incidence matrix B with b_ve = [v in e]; incidence bigraph on V union E; H is connected iff that bigraph is; a cycle of length k in H is a cycle of length 2k in it; the dual H^T transposes B (the dual of an r-regular graph is r-uniform).", at = "pf0a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.32-33" },
+  { kind = "example", text = "Vertices the seven nonzero binary triples, edges [b] = {v : v.b = 0 mod 2}: a 3-uniform, 3-regular hypergraph (56) with 28 cycles of length 3; equivalently a Boolean formula (60).", at = "pf0a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz pp.32-33; uniformity, regularity, edge [001] and the 28 cycles recomputed in research/inventory/pf0a-concepts/data/checks-run.txt" },
+  { kind = "definition", text = "Without repeated edges, H is described by the Boolean function h(x) = [{j : xj = 1} in E] (59).", at = "pf0a:p33", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.33" },
+]
+relations = [
+  { rel = "generalises", to = "graph", standing = "observed", evidence = "pf0a:7 p.32 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "requires", to = "bipartite-graph", standing = "observed", evidence = "pf0a:7 p.33 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C65", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

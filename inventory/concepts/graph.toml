@@ -1,0 +1,31 @@
+id = "graph"
+label = "Graph (simple undirected graph)"
+aliases = ["undirected graph", "G = (V, E)", "order and size of a graph"]
+type = "mathematical-object"
+summary = """A finite set of vertices with a set of edges, each an unordered pair of distinct vertices. Section 7 fixes the book's graph vocabulary: adjacency, subgraphs (spanning, induced), isomorphism and automorphisms, order and size, the families K_n, P_n, C_n, degree and regularity, planarity, Hamiltonian paths, girth, distance, diameter, connectivity and components, free and Steiner trees, and multigraphs."""
+defined_in = ["pf0a:7"]
+occurs_in = ["pf0a:7:fig-2", "pf12a:7.4"]
+content = [
+  { kind = "definition", text = "G = (V, E) with E a set of 2-element subsets of V; u -- v means {u,v} in E (neighbours, adjacent); no vertex is adjacent to itself. Finite unless stated.", at = "pf0a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.13" },
+  { kind = "definition", text = "Subgraph (V' in V, E' in E); spanning if V' = V; induced if E' holds every edge of G inside V', written G|V'; G\\v and G\\e delete a vertex or an edge.", at = "pf0a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.13" },
+  { kind = "definition", text = "Order n = |V|, size e = |E|. K_n has all n(n-1)/2 edges, P_n the n-1 edges v -- v+1, C_n the n edges v -- (v mod n)+1 (a graph only for n = 0 or n >= 3).", at = "pf0a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.13" },
+  { kind = "definition", text = "Isomorphism: a bijection of vertex sets preserving adjacency both ways; an automorphism is an isomorphism of G with itself. Symmetry can speed an algorithm by up to the number of automorphisms.", at = "pf0a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.13-15" },
+  { kind = "data", text = "Fig. 2: P5, C5, K5, the 3-cube, the Petersen graph and Chvatal's graph have 5, 5, 5, 8, 10, 12 vertices and 4, 5, 10, 12, 15, 24 edges; girths are infinite, 5, 3, 4, 5, 4; the 3-cube has 48 automorphisms and the Petersen graph 120.", at = "pf0a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz pp.14-15; all values except Chvatal's graph recomputed in research/inventory/pf0a-concepts/data/checks-run.txt" },
+  { kind = "definition", text = "Degree of a vertex = number of neighbours; regular if all degrees agree (degree 3: cubic or trivalent); planar if it can be drawn without crossings (K5 cannot, exercise 46).", at = "pf0a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.14" },
+  { kind = "definition", text = "Hamiltonian path/cycle = spanning path/cycle; a graph is Hamiltonian if it has a Hamiltonian cycle. Girth = length of a shortest cycle (infinite if acyclic). The Petersen graph is the smallest 3-regular graph neither planar nor Hamiltonian.", at = "pf0a:p15", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.15" },
+  { kind = "theorem", text = "A graph of minimum degree k and girth 5 has at least k^2 + 1 vertices, with equality only for k = 2 (C5), 3 (Petersen), 7, or possibly 57 (exercises 63, 65).", at = "pf0a:p15", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.15; exercises 63, 65 (not checked here)" },
+  { kind = "definition", text = "Distance d(u,v) = length of a shortest path (infinite if none), symmetric and satisfying the triangle inequality (18); diameter = max distance; connected iff the diameter is finite; connected components partition the vertices.", at = "pf0a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.16" },
+  { kind = "definition", text = "Generalised distance d(v1,...,vk) = fewest edges of a connected subgraph containing all vi; an optimal subgraph is a free tree, called a Steiner tree (Steiner 1835; earlier solved by Heinen 1834, extended by Gauss 1836).", at = "pf0a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.16-17" },
+  { kind = "definition", text = "Multigraph: edges form a multiset of pairs, loops {v,v} allowed; a loop adds 2 to its vertex's degree.", at = "pf0a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.19" },
+  { kind = "data", text = "There are more than 2^(n(n-1)/2)/n! graphs of order n for n > 1, and almost all need Omega(n^2) bits; real graphs are usually sparse, which favours linked over matrix representations.", at = "pf0a:p20", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.20 (read, not recomputed)" },
+]
+relations = [
+  { rel = "generalises", to = "bipartite-graph", standing = "observed", evidence = "pf0a:7 pp.13, 17: bipartite graphs are the 2-colorable graphs (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "specialises", to = "hypergraph", standing = "observed", evidence = "pf0a:7 p.32: a 2-uniform hypergraph is an ordinary graph (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C12", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Distance in graphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C40", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Connectivity'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "68R10", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""
