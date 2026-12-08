@@ -1,0 +1,13 @@
+draft	target	offset	errata_row	key	old_text	found_on_draft	result
+pf0a	v4f0	+0	err4f0.textxt:254	v4f0.8 -> draft p.8	Annals of Math		uninformative
+pf0a	v4f0	+0	err4f0.textxt:259	v4f0.8 -> draft p.8	coding and cryptography	8	agree
+pf0b	v4a	+46	err4a.textxt:272	v4a.48 -> draft p.2	Looking Glass	2	agree
+pf0b	v4f0	+46	err4f0.textxt:354	v4f0.49 -> draft p.3	Notation(s	2,3	agree
+pf0b	v4f0	+46	err4f0.textxt:358	v4f0.49 -> draft p.3	Left projection	3	agree
+pf0b	v4f0	+46	err4f0.textxt:358	v4f0.49 -> draft p.3	Right projection	3	agree
+pf0b	v4f0	+46	err4f0.textxt:363	v4f0.52 -> draft p.6	multilinear representation	6	agree
+pf0b	v4f0	+46	err4f0.textxt:368	v4f0.55 -> draft p.9	a best disjunctive normal form		uninformative
+pf0b	v4f0	+46	err4f0.textxt:372	v4f0.55 -> draft p.9	NP-complete	9	agree
+pf0b	v4f0	+46	err4f0.textxt:376	v4f0.56 -> draft p.10	truth tables	10	agree
+pf0b	v4f0	+46	err4f0.textxt:380	v4f0.60 -> draft p.14	in a paper	14	agree
+pf0b	v4f0	+46	err4f0.textxt:401	v4f0.63 -> draft p.17	if that was our preference	17	agree

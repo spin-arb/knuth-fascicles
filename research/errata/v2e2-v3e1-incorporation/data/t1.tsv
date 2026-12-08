@@ -1,0 +1,10 @@
+row	introduces	section_basis	next_edition_appendix_c	outcome	note
+err2-2e.ps.gz:164	Definition P, Lemmas P1-P4, Algorithm L, Theorems G and P (new subsection F, Pseudorandom numbers)	recorded unit v2e2:3.5	2-appc p.735: Definition 3.5P 171, Lemmas 3.5P1-P4 171-172, Algorithm 3.5L 173, Theorem 3.5G 174, Theorem 3.5P 175	listed	all seven items, on consecutive pages of one subsection
+err2-2e.ps.gz:639	answer 42's algorithm, steps L1-L5 (Lenstra, divisors in a residue class)	recorded unit v2e2:4.5.4 (answer-pairing anchor)	2-appc p.736: Algorithm 4.5.4L 667-668 (answer pages)	listed	
+err2-2e.ps.gz:706	answer 8's algorithm, steps G1-G3	recorded unit v2e2:4.7	2-appc p.736: Algorithm 4.7G 720	listed	decided by err2-2e-answer-pairing; counted, not changed
+err2-2e.ps.gz:288	steps C1-C5 inside new exercise 37 (Brent-Kung binary gcd)	recorded unit v2e2:4.5.2	not identifiable: exercise steps carry no Appendix C name; Algorithm 4.5.2C (p.341) is text, not this exercise	indeterminate	
+err3-1e.ps.gz:57	Theorem H (hook formula, Frame-Robinson-Thrall)	topic only (recorded unit v3e1, work level)	3-appc p.757: Theorem 5.1.4H 60	listed	
+err3-1e.ps.gz:72	new exercise 35's algorithm, steps G (Hillman-Grassl)	topic only (recorded unit v3e1)	3-appc p.757: Algorithm 5.1.4G 69	listed	
+err3-1e.ps.gz:87	Theorem I (Incerpi-Sedgewick increments)	recorded unit v3e1:5 (chapter); Knuth's rows 100 and 518 name it Theorem 5.2.1I	3-appc p.757: Theorem 5.2.1I 92	listed	
+err3-1e.ps.gz:500	new answer 35's algorithm, steps H1-H4 (inverse Hillman-Grassl)	topic only (recorded unit v3e1:answers)	3-appc p.757: Algorithm 5.1.4H 612	listed	
+err3-1e.ps.gz:632	new answer 42's algorithm, steps U1-U6 (Andersson's two-way-branching tree search), step U6 'same as step T5 of Algorithm T'	topic only (recorded unit v3e1:answers; Algorithm T of tree insertion is 6.2.2T)	3-appc p.758 lists no Algorithm 6.2.2U (6.2.2: Algorithms D, G, K, T; Subroutine C); Algorithm 6.2.1U p.414 is uniform binary search in the text	absent	either not carried into the 2nd edition as a lettered algorithm, or Appendix C omits it; no free source decides which
