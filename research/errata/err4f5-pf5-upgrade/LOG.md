@@ -43,3 +43,33 @@ record plainly about the material.
 `software/validate/validate.py` 0 new problems; vendored file digest unchanged.
 
 **Budget.** This session, lease to 03:28Z; no paid services.
+
+## Attempt 1 (00:40-01:20Z): independent reading of the 44 rows
+
+Pins: fasc5a.ps.gz 81293c62..., fasc5b.ps.gz 0e8695be..., fasc5c.ps.gz 1d0cb9e9..., err4f5.textxt
+e7a1b178... (all equal to sources/registry.tsv). Converted with Ghostscript pdfwrite (installed
+for this session) and pdftotext -layout/-raw. Each TeX entry was read by printed key; its printed
+page was mapped with `tools/draftpage.py` (zone offsets from v4f5-printed-units, all observed) and
+the mapped page read in the layout text, with page images (pdftoppm) wherever equation numbers,
+tables or pictures mattered: the text layer prints every equation number as "()", and ligatures
+(fi) break plain phrase search, which is why err4f5-resolution's `draftfind.py` missed several
+replaced readings that are in fact present ("Further simpliﬁcations now arise", "ﬁnd a subset").
+
+Result (`data/verdicts.tsv`, one row per erratum with the rule applied and what was read):
+- 31 raised to `observed`: 25 by the replaced reading found on the mapped page (rule b), 6 by the
+  named item printed there (rule a: eq. (23), display (9), Table 2, answer 421, Fig. A-5 twice, and
+  the answer-416 picture slot on the puzzles-in-the-answers page, one folio from the mapped page).
+  Every one lies on the mapped folio except :31 (folios 22-23 for a pages-48-49 entry), :204
+  (answer 421 spans 242-243; the head says "originally page 347" = 243) and :213 (254 for 255).
+- 13 stay `provisional`, each for a stated reason: no draft counterpart for the printed copyright
+  page (:5), preface (:6), contents (:7), the combined index (:215) or MPR exercises/answers 132-134
+  (:16, :96; pf5a stops at 131); post-print material with no anchor in any draft (:17, :18, :97,
+  :216, :217); printed p.360 maps to the draft index (:214); and a picture replacement whose printed
+  line cannot be read off the draft's tiling pictures (:143).
+- One concept added: :59 is about Langford pairings minimising Sigma_1 and Sigma_2 (draft folio 48
+  says so), so it links `langford-pairs` beside the existing `factoring-an-exact-cover-problem`.
+- No unit, item, nature or summary needed correction on re-reading.
+
+Checks: `tools/check.py` re-reads every verdict against the vendored TeX (page) and the zone table
+(draft and folio within 1 of the mapped page for rules a and b): 44 verdicts, 0 problems; vendored
+digest unchanged; `software/validate/validate.py` 0 problems.

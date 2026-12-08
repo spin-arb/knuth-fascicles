@@ -1,0 +1,45 @@
+id	rule	draft	draft_folio	read	standing	changed
+err4f5.textxt:5	none	pf5a	front	draft copyright page has no publisher permissions URL (pf5a pdf p.2); printed copyright page has no draft counterpart	provisional	none
+err4f5.textxt:6	none	pf5a	front	"phrase ""will solve the"" absent from the pf5a/pf5b/pf5c prefaces (only hit is pf5c folio 80 body text, not the preface); v4f5 preface has no draft counterpart"	provisional	none
+err4f5.textxt:7	none	-	-	new contents entry for Breaking News (new material, no anchor in any draft)	provisional	none
+err4f5.textxt:8	b	pf5a	4	"line -7 of folio 4 reads ""and X = y with probability q"" (definition of convexity reduces to Jensen)"	observed	standing
+err4f5.textxt:9	b	pf5a	11	"line -6 of folio 11 ends ""lim Pr(complement A_n) = 0."" after the a.s. definition; the amended ""=0."" is there"	observed	standing
+err4f5.textxt:16	none	pf5a	26	pf5a MPR exercises end at 131 on folio 26; printed exercises 132-134 (the unimodality exercise at printed p.26 bottom) are not in the draft; p_{k-1} <= p_k >= p_{k-1} not found anywhere in pf5a	provisional	none
+err4f5.textxt:17	none	pf5a	26	new exercise 135 (post-print); anchor exercise 134 not in draft	provisional	none
+err4f5.textxt:18	none	pf5a	26	new exercise 136 (post-print); anchor not in draft	provisional	none
+err4f5.textxt:23	a	pf5b	13	"display numbered (23) (the souped-up delete with MEM[IHEAD+y] <- P) printed on folio 13, followed by the two lines ""Later on, after backtracking ..."" (page image)"	observed	standing
+err4f5.textxt:25	b	pf5b	14	"line 5 after Table 1 caption: ""locations P1OFF + m^4 + p1(alpha), ..., CLOFF + m^4 + cl(alpha)."" (text layer and page image)"	observed	standing
+err4f5.textxt:27	b	pf5b	18	"step C6, line 2: ""c <- C[l], f <- f - 1."""	observed	standing
+err4f5.textxt:28	b	pf5b	21	"""It uses an auxiliary array y1 y2 ... whose size should be >= max(|D1|,...)"""	observed	standing
+err4f5.textxt:31	b	pf5b	22-23	"estimate Q_N defined on folio 22 and used on folio 23 (""this statistic Q_N"")"	observed	standing
+err4f5.textxt:40	b	pf5c	2	"line 2 before display (5): ""the problem is to find a subset of rows whose sum is exactly 1"" (page image confirms (5))"	observed	standing
+err4f5.textxt:41	a	pf5c	3	"three-bullet display (9); third bullet begins ""For each just-deleted option O that involves i"" (page image)"	observed	standing
+err4f5.textxt:43	b	pf5c	4	"cover(i): ""Set p <- DLINK(i). (Here p, l, and r are local variables.)"""	observed	standing
+err4f5.textxt:46	b	pf5c	22	"displayed string ""4 000 011 111 121 4-"""	observed	standing
+err4f5.textxt:49	b	pf5c	25	Table 2 on folio 25 has the row label LEN(x) (no TOP(x)) (page image)	observed	standing
+err4f5.textxt:50	a	pf5c	25	Table 2 on folio 25; its nodes 0-6 block has no COLOR(x) row, consistent with the addition (page image)	observed	standing
+err4f5.textxt:51	b	pf5c	26	"display (55) purify(p), first line ""Set c <- COLOR(p), i <- TOP(p), q <- DLINK(i)."" (page image)"	observed	standing
+err4f5.textxt:55	b	pf5c	34	"step M7: ""(This loop uncovers ..."""	observed	standing
+err4f5.textxt:58	b	pf5c	45	"""... to just a g and a f. Further simplifications now arise."""	observed	standing
+err4f5.textxt:59	b	pf5c	48	"""which also happens to minimize both Sigma1 and Sigma2."" in the Langford-pairing discussion"	observed	standing;concepts=factoring-an-exact-cover-problem,langford-pairs
+err4f5.textxt:96	none	pf5a	49-50	pf5a MPR answers end at 131 (folio 50); answer 133 has no draft counterpart	provisional	none
+err4f5.textxt:97	none	-	-	new answer pointer 135, 136 (post-print); no anchor in draft	provisional	none
+err4f5.textxt:115	b	pf5b	52	"answer replacing steps R2 and R5: ""R2'. [Enter level l]. If p >= L, visit the solution ..."""	observed	standing
+err4f5.textxt:116	b	pf5b	53	"""h(w,z) = (1+3wz^2+2w^2z^3+z^2z^4+w^3z^4)^8 ..."" (z^2 z^4 term present)"	observed	standing
+err4f5.textxt:126	b	pf5c	133	SUDOKU answer picture at the foot of folio 133 (Appendix-style puzzle grids for answer 65); its top row reads S K O . D U (page image)	observed	standing
+err4f5.textxt:137	b	pf5c	141	"top of folio 141: ""c1 ... c'n"" (line 1) and ""The items w' at the right"" (line 3)"	observed	standing
+err4f5.textxt:143	none	pf5c	149	folio 149 ends with answer 120(b) and its tiling pictures; which picture line is printed line -3 cannot be read from the draft	provisional	none
+err4f5.textxt:163	b	pf5c	189	"lines 1-2: ""defines the items of the exact / problem"""	observed	standing
+err4f5.textxt:167	b	pf5c	197	"line 6: ""Even more packings are possible with the container [inline picture],"" (inline picture present)"	observed	standing
+err4f5.textxt:173	b	pf5c	202	"4th line after the first display: ""symmetric shape shown. (e) Now there are two possibilities"" (part (e) runs on)"	observed	standing
+err4f5.textxt:175	b	pf5c	208	"polyabolo table: ""236 . 2 solutions"" for the convex shape (3x11;2,2,1,1) (the example the note cites)"	observed	standing
+err4f5.textxt:188	b	pf5c	222	"part (d) of the answer: display after ""Here's how to make it with {a,a,c,d,u,u}, ...:"" holds the a/c/d, C/c, u arrays that the entry replaces"	observed	standing
+err4f5.textxt:197	b	pf5c	232	lines 5 and 8 of folio 232 are the two rows of symmetry-type illustrations (i)-(x) (page image)	observed	standing
+err4f5.textxt:204	a	pf5c	242-243	"answer 421 begins on folio 242 and ends on 243 (= original page 347) with ""... 89 (March 2000)."""	observed	standing
+err4f5.textxt:208	a	pf5c	245	"Fig. A-5, ""A gallery of interesting 6x6 masyu puzzles"", on folio 245"	observed	standing
+err4f5.textxt:209	a	pf5c	245	Fig. A-5 on folio 245 (reference to (xviii)-(xxiv) on folio 244)	observed	standing
+err4f5.textxt:213	a	pf5c	254	"puzzles-in-the-answers page carries a picture captioned ""(see answer 416)"" on folio 254 (mapped 255, within 1)"	observed	standing
+err4f5.textxt:214	none	pf5c	255-256	draft puzzle pages end on folio 255 (answers 424-449, no picture for 431); mapped folio 256 is the index, so printed p.360 has no draft counterpart	provisional	none
+err4f5.textxt:215	none	pf5c	256-	printed index merges three drafts; no draft counterpart for the combined index	provisional	none
+err4f5.textxt:216	none	-	-	Breaking News section (post-print, 2021)	provisional	none
+err4f5.textxt:217	none	-	-	Breaking News answer 136 (post-print)	provisional	none
