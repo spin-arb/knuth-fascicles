@@ -1,0 +1,25 @@
+# §app-b Index to Notations · v3
+
+> Section app-b, Index to Notations, in Volume 3 (v3) of The Art of Computer Programming: its recorded locators, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-156/works/v3/app-b/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §app-b, pp. 752-756. Inventory record v3:app-b: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-156/works/v3/app-b/
+
+- **Record**: `v3:app-b` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v3/app-b.toml))
+- **Pages**: pp. 752–756
+- **Edition**: v3 2nd ed. (1998), pagination as in the scanned contents
+- **Standing**: (observed)
+- **Evidence**: [v3-contents-scan](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-156/sources/#src-v3-contents-scan)
+
+Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
+
+Same section number in other works: v1 [§app-b Index to Notations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-156/works/v1/app-b/), v2 [§app-b Index to Notations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-156/works/v2/app-b/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err3.textxt:58`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-156/errata/#err3-textxt-58) 3.752 and continuing through page 756 (25.09.07) | amendment | 2025-09-07 | v3:p752 | index | The Where-defined column of Appendix C (Index to Algorithms and Theorems), pages 752-756, is converted to section-sign form (1.1 becomes section 1.1). | (observed) |
+
+← [§app-a Tables of Numerical Quantities](@works/v3/app-a/) · [v3 contents](@works/v3/#contents) · [§app-c Index to Algorithms and Theorems](@works/v3/app-c/) →
