@@ -1,0 +1,20 @@
+id = "ludus-clericalis"
+label = "Ludus Clericalis (Wibold's game of virtues)"
+aliases = ["Wibold's dice game", "game of 56 virtues"]
+type = "puzzle"
+summary = """Bishop Wibold of Cambrai's dice game (c. 965) assigning one of 56 virtues to each multiset of three dice; Knuth uses it for the early knowledge of the 56 = C(8,3) throws and asks for the expected number of throws until every virtue has appeared, a coupon-collector problem with unequal probabilities."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Each of the 56 unordered throws of three dice (combinations of 6 things 3 at a time with repetition, C(8,3)) names a virtue; players claim virtues as first thrown and the most virtuous wins; two virtues whose six dice total 21 combine. Balderic's chronicle about 150 years later records the table in lexicographic order.", at = "pf4b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.7 (pp.7-8); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 56 throws: 6 triples, 30 with one pair, 20 all different; pairs totalling 21 are complementary triples" },
+  { kind = "data", text = "Exercise 10: equal chances would give 56 H56 ~ 258.2 throws, but the three kinds occur with probabilities 1/216, 1/72 and 1/36, so the expected number of throws to see all 56 is the integral from 0 to infinity of 1 - (1 - e^(-t/216))^6 (1 - e^(-t/72))^30 (1 - e^(-t/36))^20 dt ~ 546.6, about 42% of the bound 216 H216.", at = "pf4b:p29", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.29 (answer 10); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 56 H56 = 258.24, integral 546.56, ratio 0.425" },
+  { kind = "history", text = "Another medieval manuscript ordered the 56 throws ad hoc (12); Lydgate's 'Chaunce of the Dyse' (early 1400s) indexes 56 verses in decreasing lexicographic order.", at = "pf4b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.8 (display (12))" },
+]
+relations = [
+  { rel = "exemplifies", to = "multiset-combination", standing = "observed", evidence = "pf4b:7.2.1.7 p.7: the 56 throws are the 3-combinations of 6 with repetition (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "60C05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.29: expected waiting time to collect all 56 throws; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "01A35", match = "relatedMatch", standing = "provisional", evidence = "code and label 'History of mathematics in Late Antiquity and medieval Europe' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.7: a 10th-century game; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""

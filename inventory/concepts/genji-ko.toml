@@ -1,0 +1,24 @@
+id = "genji-ko"
+label = "Genji-ko diagrams (set partitions of five)"
+aliases = ["genji-ko", "Genji incense game", "genji-mon"]
+type = "historical-note"
+summary = """A Japanese incense game (from about 1500) whose 52 outcomes are the set partitions of five scents, each drawn as a diagram of five vertical bars joined by horizontals and named after a chapter of the Tale of Genji; the earliest known systematic use of set partitions. The 42 diagrams without crossings correspond to Catalan objects."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Five incense packets burned in turn; guests guess which are the same, i.e. which of the Bell(5) = 52 partitions of {1,...,5} was chosen. Each partition is a diagram of five vertical lines, blocks joined across the top (Fig. 47, read right to left: 12|345, 124|35, 1|24|35). Each of the 52 is named after a chapter of the Tale of Genji (25), in no logical order.", at = "pf4b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.17 (Fig. 47, display (25)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: Bell(5) = 52" },
+  { kind = "theorem", text = "The 42 genji-ko diagrams of (25) with no intersecting lines correspond to the 5-node binary trees and forests (noncrossing partitions are Catalan-counted, C5 = 42), a fact learned only in the 20th century.", at = "pf4b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.23; recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 42 noncrossing partitions of {1..5}" },
+  { kind = "history", text = "Japanese followers: Matsunaga found the Bell-number recurrence (26) and counts by block sizes; Arima's Shuki Sanpo (1769) solves Bell(n) = 678570 for n = 11; Saka (1782) found the recurrence (27) for Stirling subset numbers and tabulated n <= 11; Honda's recursive listing is exercise 24.", at = "pf4b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.18 (pp.18); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: Bell(11) = 678570" },
+  { kind = "example", text = "Exercise 27 asks how many partitions have a diagram with at most one crossing; the answer notes the diagrams must be made precise (all lines of a block of equal height) and that noncrossing ones number C_n.", at = "pf4b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 27)" },
+]
+relations = [
+  { rel = "exemplifies", to = "set-partition", standing = "observed", evidence = "pf4b:7.2.1.7 p.17: the 52 partitions of a 5-set (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "counts", to = "bell-number", standing = "provisional", evidence = "pf4b:7.2.1.7 p.17: 52 = Bell(5) outcomes (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "exemplifies", to = "catalan-number", standing = "observed", evidence = "pf4b:7.2.1.7 p.23: the 42 noncrossing diagrams (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "01A27", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of Japanese mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.17-18: the game, its diagrams and the Japanese work it inspired; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "05A18", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.17: diagrams of all set partitions of {1..5}; match strength is a classification judgement, not yet second-read" },
+  { scheme = "oeis", code = "A016098", match = "relatedMatch", standing = "observed", evidence = "OEIS A016098 name read 2026-12-08: 'Number of crossing set partitions of {1,2,...,n}.' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); its comments cite the genji-ko chapter heads for Bell(5) = 52 and their crossing cases; pf4b p.23 counts the 42 noncrossing ones, the complement (52 - 42 = 10 crossing)" },
+]
+merged_into = ""

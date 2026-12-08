@@ -1,0 +1,23 @@
+id = "boscovich-partition-algorithm"
+label = "Boscovich's partition generation"
+aliases = ["Boscovich's algorithm (1747)", "partitions with parts in a set S"]
+type = "algorithm"
+summary = """R. J. Boscovich's 1747 method, the first published direct (successor-step) algorithm for integer partitions, visiting them in exactly the reverse of Algorithm 7.2.1.4P's order; his 1748 sequels restricted parts to a set S and generated partitions into m parts."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "history", text = "Giornale de' Letterati (Rome, 1747): for n = 6 the outputs (32) run 111111, 11112, 1122, 222, 1113, 123, 33, 114, 24, 15, 6, precisely the reverse of Algorithm 7.2.1.4P's order, which Knuth preferred as slightly easier and faster.", at = "pf4b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.21 (display (32)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: (32) is the reverse of decreasing lexicographic order" },
+  { kind = "history", text = "1748 sequels: partitions with parts in a given set S (for raising sparse multinomials to powers; he required gcd(S) = 1, though the method can fail when 1 is not in S), and partitions of n into m parts, a task done slightly better by Hindenburg's Algorithm 7.2.1.4H.", at = "pf4b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.21" },
+  { kind = "method", text = "Answer 32, parts in {1, 7, 10}: write the current partition as a.10 + b.7 + c.1, starting from c = n; if c >= 7 trade seven 1s for a 7; else if c + 7b >= 10 add a 10 and keep only 1s for the rest (c + 7b - 10 of them); else stop. For n = 20 this lists 20x1, 7+13x1, 2x7+6x1, 10+10x1, 10+7+3x1, 2x10.", at = "pf4b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.33 (answer 32); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the six partitions for n = 20 agree; the rule visits every partition of n into {1, 7, 10} exactly once for n = 1..299" },
+  { kind = "history", text = "Predecessors listed partitions only by building on lists of smaller cases: de Moivre (1697) in increasing colex order (30), Montmort (1708) in increasing lexicographic order (31), the reverse of Algorithm 7.2.1.4P.", at = "pf4b:p20", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.20 (displays (30), (31); answer 31); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: (30) is increasing colex and (31) is the reverse of decreasing lexicographic order" },
+]
+relations = [
+  { rel = "solves", to = "integer-partition", standing = "observed", evidence = "pf4b:7.2.1.7 p.21: generates all partitions of n (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-1-4p", standing = "observed", evidence = "pf4b:7.2.1.7 p.21: visits the same partitions in exactly the reverse order (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "attributed-to", to = "person:roger-joseph-boscovich", standing = "observed", evidence = "pf4b:7.2.1.7 p.21: Giornale de' Letterati 1747-1748 (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05A17", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.21: generation of integer partitions; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "01A50", match = "relatedMatch", standing = "provisional", evidence = "code and label 'History of mathematics in the 18th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.21: 1747-1748; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""

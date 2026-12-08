@@ -1,0 +1,24 @@
+id = "wallis-factorization-algorithm"
+label = "Wallis's algorithm for listing factorizations"
+aliases = ["Wallis's aliquot-parts listing", "factorizations of an integer (Wallis 1685)"]
+type = "algorithm"
+summary = """John Wallis's 1685 method for listing all factorizations of an integer, equivalently all partitions of a multiset of primes: order the divisors by number of prime factors and then colexicographically, take each divisor in decreasing order as first factor and recursively list the cofactor's factorizations whose first factor does not exceed it. With lexicographic divisor order it would be Algorithm 7.2.1.5M."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "method", text = "Answer 28: rank the divisors of n (as prime words like cbbaaa) by number of prime factors, then colex; for each divisor d in decreasing rank make d the first factor and append every factorization of n/d whose first factor ranks <= d.", at = "pf4b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.32 (answer 28); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: this rule reproduces Wallis's 52 factorizations of a^3 b^2 c in exercise 28 in exactly his order" },
+  { kind = "data", text = "For a^3 b^2 c Wallis listed 52 factorizations, starting cbbaaa, cbbaa.a and ending c.b.b.a.a.a.", at = "pf4b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.27 (exercise 28); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 52 distinct factorizations, equal in number and order to the rule's output" },
+  { kind = "history", text = "With the divisors in lexicographic order the procedure is Algorithm 7.2.1.5M on multiplicities (1, 2, 3); Wallis's ranking tends to follow numerical order when a, b, c are of similar size, exactly so for (a, b, c) = (7, 11, 13); generating the divisors amounts to generating multiset combinations (bounded compositions).", at = "pf4b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.33 (answer 28); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the divisor ranking is increasing numerically for (a, b, c) = (7, 11, 13)" },
+  { kind = "history", text = "Factorizations of p^3 q^2 r are the partitions of the multiset {p,p,p,q,q,r}; Wallis's generality kept him from the special cases (prime powers: integer partitions; squarefree: set partitions) and so from partition numbers, Bell numbers and Stirling numbers.", at = "pf4b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.19" },
+]
+relations = [
+  { rel = "solves", to = "multiset-partition", standing = "observed", evidence = "pf4b:7.2.1.7 p.19: lists all factorizations, equivalent to multiset partitions (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "variant-of", to = "algorithm-7-2-1-5m", standing = "observed", evidence = "pf4b:7.2.1.7 p.33: equivalent to Algorithm 7.2.1.5M under lexicographic divisor order (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "attributed-to", to = "person:john-wallis", standing = "observed", evidence = "pf4b:7.2.1.7 p.19: Discourse of Combinations (1685), chapter 3 (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05A18", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: multiset partitions, of which set partitions are the squarefree case; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "05A17", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: prime-power case gives integer partitions; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "01A45", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: Wallis 1685; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""

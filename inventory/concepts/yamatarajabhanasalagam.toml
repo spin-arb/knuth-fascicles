@@ -1,0 +1,20 @@
+id = "yamatarajabhanasalagam"
+label = "yamatarajabhanasalagam (mnemonic de Bruijn cycle)"
+aliases = ["yamatarajabhanasalagam", "Pingala's ganas mnemonic"]
+type = "historical-note"
+summary = """A ten-syllable Sanskrit nonsense word whose syllable quantities, short and long, contain every three-syllable meter exactly once, each just after its code name; traced at least to C. P. Brown's Sanskrit Prosody (1869), it is the earliest known appearance of a binary de Bruijn sequence."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "construction", text = "The quantities of ya ma ta ra ja bha na sa la gam are S L L L S L S S S L (S short, L long); its eight windows of three consecutive syllables are the eight 3-syllable meters, and the window starting at each of the first eight syllables is the meter that syllable names in (3).", at = "pf4b:p3", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.3 (display (4), page image read); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the quantity string is forced by the code names of (3) and its 8 windows are all distinct; read also on the page image of p.3" },
+  { kind = "history", text = "Origin obscure; Subhash Kak traced it at least to C. P. Brown's Sanskrit Prosody (1869), p.28, so it is the earliest known appearance of a de Bruijn cycle encoding binary n-tuples.", at = "pf4b:p3", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.3" },
+]
+relations = [
+  { rel = "exemplifies", to = "de-bruijn-cycle", standing = "observed", evidence = "pf4b:7.2.1.7 p.3: a linear de Bruijn sequence of order 3 over {short, long} (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "requires", to = "indian-prosody-ranking", standing = "provisional", evidence = "pf4b:7.2.1.7 p.2: it encodes Pingala's code names (3) (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "01A32", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of Indian mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.3: a Sanskrit mnemonic; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "68R15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.3: a word containing every 3-letter binary word once; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""

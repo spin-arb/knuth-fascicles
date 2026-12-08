@@ -1,0 +1,24 @@
+id = "tot-tibi-problem"
+label = "The tot-tibi problem (Proteus verse enumeration)"
+aliases = ["Bauhuis's verse", "Proteus verses", "permutable poetry", "scannable permutations of 'Tot tibi sunt dotes'"]
+type = "puzzle"
+summary = """How many of the 8! orderings of the words of Bauhuis's Latin hexameter 'Tot tibi sunt dotes, Virgo, quot sidera caelo' still scan as a hexameter? Prestet, Wallis, Leibniz, Whitworth and Hartley gave 2196, 3276, 3096, 2580 and 2880; James Bernoulli's 3312, found by what is now the backtrack method, is correct."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Words and quantities (23): tot, sunt, quot long; dotes, caelo long-long; sidera long-short-short; tibi short-short or short-long; Virgo long-long or long-short. A hexameter (22) is four feet each dactyl (long-short-short) or spondee (long-long), a dactyl, then a spondee or trochee: 32 patterns.", at = "pf4b:p15", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.15 (displays (22)-(23))" },
+  { kind = "data", text = "Exactly 3312 permutations scan (answer 21): 2304 with tibi short-short and Virgo long-long and 432 with tibi short-long and Virgo long-short, when the fifth foot does not start inside a word, plus 576 where it starts in the middle of caelo, dotes or Virgo.", at = "pf4b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.31 (answer 21); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: brute force over all 40320 orders gives 3312, split 2736 = 2304 + 432 with no word broken at the fifth foot and 576 with one" },
+  { kind = "history", text = "Puteanus (1617) printed 1022 permutations (one per star in Ptolemy's catalogue; actually 1020 distinct), 139 of them with tibi short-long (verses 329 and 1022 of display (20)); Prestet 2196 (1675) then 3276 (1689); Wallis 3096 (1685); an anonymous reviewer, almost certainly Leibniz, 2580 (1686); Whitworth and Hartley 2880 (1902); Bernoulli 3312 (1692 lecture, proof in Ars Conjectandi 1713).", at = "pf4b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.16 (pp.14-17; answers 19, 22); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: all seven verses of (20) and the original (19) scan; only 329 and 1022 need tibi short-long" },
+  { kind = "method", text = "Bernoulli succeeded by an exhaustive, carefully indented case analysis that is the backtrack method; the problem is a special case of exact cover (Section 7.2.2).", at = "pf4b:p17", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.17" },
+  { kind = "example", text = "Exercise 20: the 1617 Dresden verse 'Dant tria jam Dresdae ...' (Kleppis) has 24480 scannable permutations, against Leibniz's 45870.", at = "pf4b:p31", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.31 (answer 20); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 24480 by brute force, under our own assignment of syllable quantities (Dant, jam, ceu, sol, dat long; tria short-short; Dresdae, lucem long-long; lumina long-short-short), which the draft does not print" },
+]
+relations = [
+  { rel = "exemplifies", to = "backtracking", standing = "observed", evidence = "pf4b:7.2.1.7 p.17: Bernoulli's derivation adhered to the backtrack method (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "reduces-to", to = "exact-cover-problem", standing = "observed", evidence = "pf4b:7.2.1.7 p.17: readily solved as a special case of exact cover (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "attributed-to", to = "person:james-bernoulli", standing = "observed", evidence = "pf4b:7.2.1.7 p.16: first correct count, 3312 (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05A05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.15: counting permutations of eight words subject to a metrical pattern; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "01A45", match = "relatedMatch", standing = "provisional", evidence = "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.14-17: 1617-1713 attempts; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""
