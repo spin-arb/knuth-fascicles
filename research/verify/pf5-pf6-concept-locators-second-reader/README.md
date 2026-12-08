@@ -58,3 +58,43 @@ with both readings. No record is changed (a reading of the draft is not a readin
 page). A negative control measures how often each row's terms occur on the draft's other text pages.
 
 **Budget.** This session, lease to 2026-12-08T12:01Z; one fetch per draft; no paid source.
+
+## Result (2026-12-08)
+
+**The stop test is met: 20 of 20 sampled locators agree** (`data/verdicts.tsv`; 127 per-assertion
+rows in `data/results.tsv`). No amendment to the frozen rule was needed. All four draft digests equal
+their registry pins (fasc5a `81293c62...`, fasc5b `0e8695be...`, fasc5c `1d0cb9e9...`, fasc6a
+`a2004921...`). Folios located by the frozen rule (`data/folios.tsv`): pf5a pp.2-55, pf5b pp.2-58,
+pf5c pp.1-270, pf6a 308 of pp.1-310, each at one constant form-feed shift (5, 4, 5, 7).
+
+- **A, draft reading.** Both item locators: "Algorithm I" stands on draft p.61 and "Lemma L" on draft
+  p.82, the pages the pf6a unit gives for the aligned draft items, equal to the printed v4f6 item
+  pages and among the listed pages. All 18 section locators: the subject occurs on at least one listed
+  draft page. 3 of 50 listed section pages lack the frozen terms; each was read by eye and carries the
+  subject in other words: pf5c p.13 classifies the Sudoku items "as secondary, leaving only pij as
+  primary"; pf5a p.11 uses the union bound Pr(A ∪ B) ≤ Pr(A) + Pr(B) without naming it; pf5b p.32 is
+  exercise 70 (random self-avoiding paths "as in Algorithm E", whose expected product is the number of
+  paths), the estimator under another name. None is a misplaced locator.
+- **B, local offset.** 45 distinct errata keys (err4f5, err4f6, err4b) fall within one printed page of
+  a sampled span, giving 53 row-key comparisons: 32 find the old text on the draft page that the row's
+  offset predicts, **0 only on a neighbouring page**, 21 are uninformative. Every distinct offset in
+  the sample is confirmed locally by at least one row: v4f5 MPR +0 (err4f5 at 4f5.4, 4f5.24), v4f5
+  7.2.2 +26 (4f5.48, 4f5.51), v4f5 7.2.2.1 +62 (4f5.78 to 4f5.102), v4b MPR +0 (4b.21), v4b 7.2.2.1
+  +64 (4b.88 to 4b.111), v4b 7.2.2.2 +184 (4b.214, 4b.215), v4f6 identity (4f6.51). Ten rows have no
+  informative key within one page (the two items, five MPR rows on +0, sat-restarts and both
+  resolution-refutation rows); their offset rests on the confirmation of the same offset elsewhere in
+  the sample and on the author's observed zone tables. Some agreeing old texts are short ("random bit",
+  "solutions", "Exercises"), so B checks against drift, not the exact line.
+- **C, record integrity.** In all 20 records the printed locator stands in the same list as the draft
+  locator it mirrors (all in `defined_in`).
+- **Control** (`data/control.tsv`). Most terms occur on 2-10% of the draft's unlisted pages; loose
+  ones are pentomino 20%, fair 23%, primary/secondary items 38%, polyomino ("omino") 36% and Pólya's
+  urn ("urn", which also matches "return", "turn") 38%. For those rows the listed pages were read by
+  eye: pf5c pp.15-18, 42 name polyominoes, pentominoes, tetrominoes; pp.16, 17, 46 name pentominoes;
+  pp.6-8, 24 name primary and secondary items; pf5a p.6 introduces "Pólya's famous urn model" and
+  p.19 carries exercises on it; p.7 defines "fair with respect to the sequence".
+
+**Standing.** Unchanged. The printed volumes are not read here; the reading confirms the draft pages
+and the offsets at them, which is what the provisional standings already claim.
+
+**Not done.** The other 205 locators of the 225 were outside the sample and are not re-read here.
