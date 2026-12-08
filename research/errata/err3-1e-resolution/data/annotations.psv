@@ -1,0 +1,705 @@
+4|@p|new-text|none|The preface's explanation of exercise ratings gains a remark: the rating modulo 5 measures the amount of detailed work, so a lower-rated exercise can take longer while a higher-rated one needs more creativity.
+5|@p|exercise|none|The Notes on the Exercises' sample exercise 3 is rerated from a research problem to a higher-mathematics rating below the research level.
+6|@p|new-text|none|A new epigraph for the foot of the page, a nineteenth-century horse-book remark on daily exercise.
+7|@p|new-text|none|Plan: the next edition is to have new sections on randomized data structures (6.2.5) and persistent data structures (6.6).
+8|p|new-text|none|A forward reference to Section 5.3.1 is qualified: it holds for records in random order sorted by pairwise comparisons.
+9|p|wording|none|The closing remark about the problems faced is reworded to refer to the old days when computers had little random-access memory.
+10|p|typo|none|A lowercase roman is capitalised.
+11|p|typo|none|Two misspelt names in a data list are corrected (Madeln capitalised; Weiner to Wiener).
+12|p|wording|none|A list of anagrams gains RECTA.
+13|p|history|none|The line before (8) is replaced to credit the simple form to O. Rodriguez (1839), with reference.
+14|p|notation|none|A remark that no simple direct proof is evident is dropped, and the notation J for the index of a permutation becomes ind, also in (14) and (15).
+15|p|new-text|none|The proof of MacMahon's index theorem is replaced by a stable-sorting correspondence with a worked example, followed by the Foata-Schutzenberger result that inversions and index are equidistributed jointly (pointing to a new exercise).
+16|ex-9|wording|involution|Exercise 9 says involution, defined as a permutation that is its own inverse.
+17|ex-19|exercise|none|Exercise 19 is replaced: C. Meyer's problem expressing the inversions of the multiples-of-m-mod-n permutation by Dedekind sums.
+18|ex-20|typo|none|A Latin title in exercise 20 is corrected (Ellipticarum).
+19|ex-21|new-exercise|none|New exercise 21 (G. D. Knott): a permutation is obtainable with a stack exactly when a stated inequality holds for its inversion-table quantities.
+20|ex-22|new-exercise|none|New exercise 22: a cyclic inversion-like statistic determines the permutation and sums to its index.
+21|ex-23|new-exercise|none|New exercise 23 (Russian roulette): a probabilistic variant of Josephus's elimination whose death-order probability depends only on n, p and an index of the dual permutation.
+22|ex-24|new-exercise|none|New exercises 24 and 25: a generalized index equidistributed with inversions, and the Foata-Schutzenberger bijection taking index to inversions (and a second one exchanging them).
+23|ex-26|new-exercise|none|New exercise 26: the correlation coefficient between inversions and index of a random permutation.
+24|ex-27|new-exercise|none|New exercises 27 and 28: Floyd's total displacement bounded by inversions, and subadditivity of inversions under products.
+25|p|new-text|none|A footnote on the term permutation (sometimes jokingly misspelt) is added after (2).
+26|p|history|none|The history of counting permutations is revised: the Hebrew Book of Formation is dated about 400 A.D., the Sefer Yetzirah citation corrected, and a modern translation (Kaplan, 1993) cited.
+27|p|typo|none|An Indian title (Anuyogadvara) is respelt with its diacritics.
+28|p|typo|none|A number is corrected (45885 to 45855).
+29|p|bibliography|none|Wallis's 1685 work is cited as the Discourse of Combinations, published with his Treatise of Algebra.
+30|p|typo|none|A missing closing parenthesis after a year is added.
+31|p|history|none|A theorem is said to have been proved constructively by Foata, with the 1964 Comptes Rendus reference.
+32|ex-15|typo|multiset-permutation|In exercise 15 a sum of multiplicities equals n, not m.
+33|p|typo|none|A subscript in a determinant is corrected (a_mn to a_mm).
+34|ex-21|new-exercise|multiset-permutation|New exercises 21-23 on multiset permutations: counting with bounded descents, a correspondence and weighted sums over two-line forms, and DNA strands recombined at random differ more often in an even number of places.
+35|ex-24|new-exercise|multiset-permutation|New exercise 24: sorting two-line arrays with respect to a relation on pairs, generalizing the intercalation-product factorization (Theorem A).
+36|p|notation|none|An important notational change begins: Eulerian numbers are defined by descents rather than runs (angle-bracket notation), with the recurrence, boundary conditions and the symmetry rule rewritten.
+37|eq-8|history|none|Identity (8) is restated and credited to Li Shan-Lan (1867), with a reference to Martzloff's history of Chinese mathematics.
+38|p|math|none|A step before (10) is changed to use the symmetry rule (7) under the new Eulerian convention.
+39|eq-11|math|none|Worpitzky-type identity (11) is rewritten in the new Eulerian-number convention.
+40|p|math|none|The consequences of (11) at x = 1 and x = 2 are rewritten in the new convention, with the new formula (12).
+41|eq-13|math|none|The explicit formula (13) for Eulerian numbers is rewritten in the new convention.
+42|eq-14|math|none|The generating function (14) is rewritten in the new convention.
+43|table-1|table|none|Table 1 of Eulerian numbers is shifted one column to the left to match the new convention.
+44|p|math|none|The super generating function (19) and its closed form (20) are rewritten in the new convention.
+45|eq-23|math|none|Formula (23) is rewritten in the new convention.
+46|eq-24|math|none|Formula (24) and the following lines are rewritten, identifying L_k as a coefficient of the generating function from (19).
+47|ex-2|math|none|In exercise 2's displayed formulas the Eulerian-number indices are shifted for the new convention.
+48|ex-6|math|none|In exercise 6's displayed formula an index changes from j to j+1.
+49|ex-11|typo|none|In exercise 11 a lowercase p becomes uppercase P (twice).
+50|ex-18|exercise|none|Exercise 18 is replaced: among sequences with b_j at most n-j, count those with k descents and those with k distinct elements.
+51|p|math|none|A ceiling of a sum of uniform variables becomes a floor.
+52|ex-26|new-exercise|none|New exercise 26: repeated application of the operator z d/dz to 1/(1-z) expressed with Eulerian numbers.
+53|ex-27|new-exercise|none|New exercise 27: Eulerian numbers count increasing forests on n labelled nodes by number of leaves.
+54|p|bibliography|none|A reference on tableaux (Rutherford, 1948/1968) is replaced by Sagan's The Symmetric Group (1991).
+55|p|math|none|In (6) the condition gains the case a = b = 0, and in (7) if becomes if and only if.
+56|p|typo|none|Commas are inserted between the arguments of a min.
+57|p|history|none|The hook-length formula is stated as Theorem H and credited to Frame, Robinson and Thrall (1954), with reference.
+58|p|new-text|none|A remark that all known proofs of the hook formula are indirect is replaced by pointers to new exercises giving simple combinatorial proofs of Theorem H.
+59|p|math|none|A count is made precise: n S's and n X's.
+60|p|math|none|A condition is reversed: the number of X's never exceeds the number of S's.
+61|p|history|none|A remark is replaced by D. Rotem's 1975 direct correspondence between such permutations and binary trees.
+62|p|new-text|none|The initial values of the sequence (involution counts) are listed.
+63|eq-41|math|involution|The summation in (41) is corrected (its upper limit and form).
+64|p|math|involution|A claim that the sum has no closed form is softened: none, unless a Hermite polynomial value is regarded as simple.
+65|p|math|none|The derivation following (50)-(51) is rewritten with an explicit error bound on the tail approximation.
+66|p|math|none|A note is added that the O terms after (53) should strictly carry an extra factor in the exponent, which would vanish with more accurate intermediate steps.
+67|p|history|none|A new paragraph names the method used for (53) as Laplace's (1782), called trading tails in Concrete Mathematics.
+68|ex-20|exercise|none|Exercise 20 says tree instead of binary tree, and its closing example (a hook-length product of 11!) is replaced.
+69|ex-28|exercise|none|Exercise 28 is replaced: prove the average longest increasing subsequence of a random permutation is asymptotically 2 sqrt(n).
+70|ex-32|new-exercise|none|New exercises 32-33: t_n as the expectation of a power of a normal deviate, and Mitchell's 1881 divisibility question.
+71|ex-34|new-exercise|none|New exercise 34 (Nakayama, 1940): a shape with a hook of length ab has one of length a.
+72|ex-35|new-exercise|none|New exercises 35-37: the Hillman-Grassl algorithm for reverse plane partitions, Stanley's hook generating function, and MacMahon's generating function for plane partitions.
+73|ex-38|new-exercise|none|New exercise 38 (Greene, Nijenhuis and Wilf): the random hook walk proving the hook formula and generating uniform random tableaux.
+74|ex-39|new-exercise|none|New exercise 39: the shape of a randomly grown Young tableau is close to a stated profile with high probability.
+75|ex-40|new-exercise|none|The former exercise 5.2.1-39 (on page 105) is to move here as exercise 40, followed by new exercises 41-43 on sorting genomes by reversal flips (examples, an n+1 bound, average case).
+76|p|new-text|none|Plan: the literature on tableaux since 1968 is to be cited only after the group-theoretic parts of Volume 4 are written.
+77|p|typo|none|An argument changes from n to N.
+78|p|typo|none|A name is respelt Feurzeig.
+79|p|notation|none|Plan: the diminishing-increment sort is to be called Shellsort, still Algorithm D since Algorithm S is taken.
+80|p|notation|none|Change of notation for the increments: they become h_(t-1), ..., h_0 with h_0 = 1, and the algorithm and program text are adjusted.
+81|p|notation|none|Change of notation for the increments continues (program, text and formula numbers).
+82|p|notation|none|Change of notation for the increments continues.
+83|p|notation|none|Change of notation for the increments continues.
+84|p|notation|none|Change of notation for the increments continues.
+85|p|new-text|none|A passage is rewritten: the average-case analysis for general increments with more than three passes has defeated everyone so far, and the worst case is also unclear; approximate maxima are derived for special increment forms.
+86|p|notation|none|Change of notation for the increments continues.
+87|p|new-text|none|A long insertion on increment choice: Pratt's sequence, the Incerpi-Sedgewick construction (increments as gcds of predecessors), new formulas (8)-(10) and Theorem I bounding the running time.
+88|p|notation|none|Change of notation for the increments continues.
+89|p|new-text|none|Description of the empirical tests behind the table is rewritten (ten thousand random files of 1000 elements, standard deviations).
+90|table-6|table|none|Major rewrite of the empirical comparison of increment sequences: new Table 6 including Incerpi-Sedgewick and Sedgewick sequences, Sedgewick's O(N^(4/3)) worst case, the cost trade-off of passes, and Weiss's empirical N^(5/4) moves.
+91|p|cross-ref|none|Equations (9)-(15) of the section are renumbered (13)-(19) to make room for the new formulas.
+92|p|bibliography|none|Two co-authors' names are reordered and one respelt (Tarter and Kronmal).
+93|p|math|none|A sign in an expression in M is corrected.
+94|p|notation|none|Change of notation for the increments continues (powers-of-two increments and subscripts lowered by one).
+95|ex-20|exercise|none|Exercise 20 is rerated from M20 to M22.
+96|ex-21|exercise|none|Exercise 21 is replaced: the generable-integer (Frobenius) problem for two coprime increments and its consequence for files both h-ordered and k-ordered.
+97|ex-27|exercise|none|Exercise 27 is replaced by Poonen's lower bound on the worst-case running time of the diminishing-increment sort for any increment sequence.
+98|ex-29|exercise|none|Exercise 29 is restated in the new increment notation (empirical best increments for N = 1000).
+99|p|exercise|none|An exercise gains a request to discuss corresponding improvements to Program S.
+100|ex-39|new-exercise|none|Exercise 39, whose former text moved to page 72, is replaced by an exercise bounding sums of the inversion sequence and proving Theorem I.
+101|ex-40|exercise|none|Exercise 40 is replaced: average-case analysis of three-pass diminishing-increment sorting with increments h, g, 1 (moves per pass).
+102|p|algorithm|none|A sentence appended to step B2 says what happens when BOUND equals 1.
+103|p|typo|none|A misspelling of between is corrected.
+104|p|algorithm|none|Redundant moves of the record field are removed from two lines of an algorithm description.
+105|prog-05|program|none|The same redundant move is removed from program line 05.
+106|p|program|none|An arrow in a program comment (line 15) becomes an assignment arrow.
+107|p|bibliography|none|A publication reference is completed with year and pages.
+108|p|cross-ref|none|A forward reference to Section 6.2.2 becomes a reference to exercise 6.2.2-8, for the case M = 1.
+109|p|program|none|A described instruction pair becomes a single instruction.
+110|p|bibliography|none|A new paragraph cites Sedgewick's analyses of optimized quicksort variants and Bentley and McIlroy's tuned version (1993).
+111|p|program|none|An arrow in a program comment (line 38) becomes an assignment arrow.
+112|p|new-text|none|Yihsiao Wang's suggestion of using the mean of three keys as partition threshold is added, with its asymptotic comparison count.
+113|eq-37|math|none|A fraction in (37) is corrected.
+114|p|math|none|Two error terms after (42) are corrected.
+115|p|bibliography|none|A citation lists the four authors of the Bateman manuscript project volumes by name.
+116|p|math|none|Two lines after (45) correct a bound and add the condition that N and N' are much larger than M.
+117|eq-46|math|none|An error term O(n^-M), for arbitrarily large M, is added to (46).
+118|p|math|none|A displayed numerical bound is corrected.
+119|p|new-text|none|Plan: pages 132-134 and their exercises to be revised as an introduction to Mellin transforms, with an identity showing the new error term is essential and exercise 54 brought into the text.
+120|ex-16|exercise|none|Exercise 16 is rerated from a research problem (HM46) to HM42.
+121|p|exercise|none|Plan: exercises 41 and 42 to be replaced by something more interesting.
+122|ex-46|math|none|Integral limits in exercise 46 are corrected.
+123|ex-51|wording|none|A reference in exercise 51 to an equation is reworded to name the quantity in (35).
+124|ex-52|math|none|A binomial coefficient in exercise 52 is corrected.
+125|ex-58|new-exercise|none|New exercise 58: a tail bound on the probability that quicksort (Algorithm Q) makes many more comparisons than its mean.
+126|p|wording|none|A step's choice of index is made precise: the largest possible i.
+127|p|typo|none|A register name is corrected (rI5).
+128|p|math|none|Two numerical constants in the heapsort timing are corrected.
+129|p|math|heap|A condition becomes if and only if at least one.
+130|p|bibliography|heap|Plan: newer priority-queue methods to be discussed (binomial queues, pagodas, pairing, skew, Fibonacci and relaxed heaps, calendar queues, Fishspear), with references; leftist trees called obsolete.
+131|p|math|heap|The asymptotic formulas for two heapsort statistics are replaced by sharper ones.
+132|p|history|heap|The heapsort constants are said to lack theoretical explanation except leading terms, established by Schaffer and Sedgewick, with Schaffer's min and max.
+133|ex-6|typo|none|In exercise 6 n becomes N twice.
+134|ex-7|exercise|none|Exercise 7 is rerated from M46 to M41.
+135|p|typo|none|A subscript a_i becomes a_1.
+136|ex-30|exercise|heap|Exercise 30 is replaced by Schaffer and Sedgewick's count of heaps with a given number of promotions, giving heapsort's average promotions.
+137|ex-34|exercise|heap|Exercise 34 is rerated and its open question replaced by terms of the sequence and an asymptotic form to be shown.
+138|ex-35|algorithm|heap|A step in exercise 35 may swap left and right subtrees.
+139|ex-38|new-exercise|heap|New exercise 38: heapsort's promotions are at least half N lg N.
+140|ex-39|new-exercise|heap|New exercise 39: the expected distance of the kth-largest element from the root of a random heap.
+141|table-2|typo|none|A number in the bottom line of Table 2 is corrected (179 to 170).
+142|prog-21|program|none|A register in program line 21 is corrected.
+143|p|math|none|An expression in M and b is corrected.
+144|p|new-text|none|Plan: these comments to be simplified when MMIX replaces MIX.
+145|p|wording|none|A sentence about a sorting method's weakness is rewritten: it spends too much time on very small piles, whereas Algorithm R is efficient.
+146|p|typo|none|A tabulated value is corrected (18.0 to 18.1).
+147|ex-16|new-exercise|none|New exercise 16: sort strings over an m-letter alphabet in time linear in m, n and the total length.
+148|p|cross-ref|none|Plan: a cross-reference to exercise 4.5.2-27 must become 4.5.2-36, the number in Volume 2's 3rd edition.
+149|p|history|none|A name is corrected to P. Czen.
+150|p|history|none|The same name is corrected again (Czen).
+151|p|math|none|The binary value of 14! is corrected.
+152|p|typo|none|A possessive is corrected (Wells's).
+153|fig-36|figure|none|Plan: Fig. 36's data is thought to come from a buggy program and will be replaced.
+154|p|history|none|An open question is answered: Manacher (1979) proved infinitely many n for which the method is not optimal.
+155|p|history|none|The smallest known nonoptimum case is n = 47, by Monting's merging method (1981).
+156|p|bibliography|none|An unpublished memorandum is identified as IBM's.
+157|ex-35|new-exercise|none|New exercise 35 (Kislitsyn, 1968): the 1/3-2/3 conjecture for linear extensions, posed as an open problem.
+158|eq-4|math|none|A binomial in (4) is corrected.
+159|p|new-text|none|Lines on constructing lower bounds are revised to speak of adversaries and constrained adversaries.
+160|p|wording|none|Terminology change: pronouncements become outcomes and oracles become adversaries.
+161|p|wording|none|Terminology change continues: oracle becomes adversary, strategies and answered questions reworded as comparison outcomes.
+162|p|wording|none|Terminology change continues: oracle becomes adversary, and the definition of a lower-bound function is reworded.
+163|table-1|wording|none|Table 1's caption says ADVERSARY instead of ORACLE.
+164|p|wording|none|Oracle becomes adversary in four lines.
+165|p|history|none|A closing remark is replaced by Stockmeyer and Yao's 1980 theorem that the adversary bounds give the merging values M(m, m+d) in general for m large relative to d.
+166|p|history|none|Improved merging algorithms are cited (Hwang and Deutsch, Manacher, and Christen's forward-testing-backward-insertion, optimal in a stated range).
+167|ex-4|exercise|none|Exercise 4 is rerated from M44 to M42.
+168|ex-10|wording|none|Oracle becomes adversary in exercise 10.
+169|ex-11|math|none|A condition in exercise 11 is corrected to two equalities.
+170|ex-14|exercise|none|Exercise 14 is replaced by F. K. Hwang's explicit sequence establishing the exact values of M(3, n).
+171|ex-22|exercise|none|Exercise 22 is rerated from M50 to M43.
+172|ex-23|wording|none|Oracle becomes adversary in exercise 23.
+173|ex-24|new-exercise|none|New exercise 24: searching a matrix with sorted rows and columns needs exactly M(m, n) comparisons.
+174|p|typo|none|A Polish name (Slupecki) gains its diacritic.
+175|p|wording|none|Oracle becomes adversary, with a pointer back to Section 5.3.2.
+176|p|wording|none|Oracle becomes adversary in several lines.
+177|p|history|none|The lines before Table 1 of selection values are replaced: computer-proved optimal values (Gasarch, Kelly and Pugh, 1996), Kirkpatrick's lower bound (12) and upper bound (13) for V_3, Eusterbrock's counterexample, and the Bent-John bounds (14)-(15).
+178|table-1|table|none|Table 1 gets a new caption, values of V_t(n) for small n.
+179|table-1|table|none|Two entries in the bottom line of Table 1 drop from 17 to 16, with a footnote citing Noshita (1976).
+180|p|history|none|Median-finding history is updated: Schonhage, Paterson and Pippenger's 3n upper bound, with a pointer to exercise 27 for lower bounds.
+181|p|bibliography|none|A further publication of a 1968 result (RAIRO, 1972) is cited.
+182|p|math|none|Floyd and Rivest's refined selection algorithm is stated with its bound (16).
+183|p|new-text|none|The paragraph before the exercises is updated: an equation number changes and a pointer to an elegant lower bound in exercise 25 replaces the remark that no satisfactory bounds were known.
+184|p|new-text|none|A new paragraph: A. C. Yao's theorem on finding a permutation consistent with a partial order (sorting and selection as special cases).
+185|ex-3|exercise|none|Exercises 3 and 4 are replaced: strict monotonicity of V_t and W_t, and the Fussenegger-Gabow bound.
+186|ex-14|exercise|none|Exercise 14 is reworded (Sobel): U_t(n), finding the t largest without ordering them.
+187|p|wording|none|A suitable oracle becomes an adversary.
+188|ex-21|exercise|none|Exercise 21 is replaced: the Ramanan-Hyafil bound for W_t with equality infinitely often.
+189|ex-22|exercise|none|Exercise 22 is replaced: Kirkpatrick's improvement by one of the upper bound for V_3 in a range of n, using knockout trees.
+190|ex-24|exercise|none|Exercise 24 is replaced: the Floyd-Rivest average selection bound with a hint.
+191|ex-25|new-exercise|none|New exercise 25 (Cunto and Munro): a lower bound on average selection cost.
+192|ex-26|new-exercise|none|New exercise 26 (Schonhage, 1974): recursive adversary lower bounds for U_t, giving optimality of several table entries.
+193|ex-27|new-exercise|none|New exercise 27: a randomized adversary for selection, proving the Bent-John lower bound (14).
+194|p|wording|none|Terminology change: homogeneous comparison sequences are called oblivious, here and in a caption.
+195|p|math|none|Two subscripts are corrected.
+196|eq-11|math|none|A value in (11) is corrected from 46 to 45.
+197|p|bibliography|none|A North-Holland reference is corrected (1973, pages).
+198|p|history|permutation-network|A new paragraph: the 13-element sorting network found in 1995 by Hughes Juille with a simulated evolutionary process.
+199|fig-49|figure|permutation-network|Fig. 49 gains a diagram of that 13-element network (45 modules, delay 10).
+200|p|math|none|A list of values loses an entry.
+201|p|history|none|Sorting-network records updated: Van Voorhis's 256-element network, and the Ajtai-Komlos-Szemeredi O(n log n) networks, impractical but asymptotically tight.
+202|p|math|none|A range of n is corrected (8 to 10).
+203|p|history|none|Results on merging networks added: Miltersen-Paterson-Tarui lower bound settling the asymptotics, and Yao and Yao's exact value for m = 2.
+204|p|new-text|none|Lines on merging delay are replaced: bitonic merging is optimal in stages, with a lower-bound argument via dependence on inputs.
+205|p|bibliography|none|A to-appear reference becomes a 1975 Illinois thesis, and Pippenger's selection-network bound (1991) is added.
+206|p|math|none|The alternating pattern of plus and minus signs in a step is corrected.
+207|ex-44|exercise|none|Exercises 44, 47 and 48 are rerated below the research level.
+208|ex-46|exercise|none|Exercise 46 is replaced: Aigner's result that ceil(lg(m+n)) stages are needed to merge, so bitonic merging has optimum delay.
+209|ex-49|exercise|none|Exercise 49 is replaced: the even-odd merge achieves optimum delay with no more comparisons than bitonic merging.
+210|ex-51|exercise|none|Exercise 51 is replaced: for any unsorted 0-1 vector there is a network sorting everything else but it.
+211|ex-63|new-exercise|permutation-network|New exercise 63: a primitive comparator network that sorts one alternating input has a middle third that sorts everything.
+212|ex-64|new-exercise|permutation-network|New exercises 64-65: random adjacent comparators until a bubble-sort configuration appears (a quadratic bound with high probability), and random comparators until a sorting network appears (expected length, open).
+213|ex-66|new-exercise|permutation-network|New exercise 66: a bijection between staircase Young tableaux and primitive sorting networks, so the hook formula counts them.
+214|ex-67|new-exercise|none|The former exercise 49 becomes new exercise 67, an open question comparing two network-delay functions.
+215|p|history|none|A remark that replacement selection with blocks had not been analysed is replaced by Espelid's snowplow extension (1976) and its approximate run-length formula.
+216|p|wording|none|String becomes run.
+217|table-2|bibliography|none|A new paragraph before Table 2 cites Ting and Wang (1977) on combining delayed run reconstitution with natural selection.
+218|p|math|none|A constant is corrected in its last digit.
+219|p|math|none|An exponent in a run-length expression is corrected.
+220|p|typo|none|A misprint (beings) becomes begins.
+221|p|exercise|none|A hint pointing to Theorem 4.5.3L is deleted.
+222|p|typo|none|A missing closing bracket is added.
+223|p|new-text|none|Plan: the tape-sorting material of Sections 5.4.2-5.4.8 to be substantially shortened to make room for more relevant material.
+224|table-4|bibliography|none|A to-appear JACM reference becomes SICOMP 6 (1977).
+225|p|math|none|Several numbers at the top of the page are corrected (25 to 27, 143r to 145r).
+226|ex-31|new-exercise|none|New exercise 31 (R. Kemp): ordered trees with all leaves at depth d are counted by generalized Fibonacci numbers, with a bijection to ordered partitions.
+227|p|math|none|A range bound becomes strict.
+228|p|algorithm|none|A jump to step C5 is made conditional on m > 0.
+229|p|algorithm|none|In step C7 a register list is corrected.
+230|ex-16|math|none|A modulus in exercise 16 is corrected (T-1 to T-2).
+231|p|algorithm|none|Two sentences of step B1 are transposed.
+232|p|wording|none|Initial strings becomes initial runs.
+233|p|wording|none|A remark about patents on sorting methods is replaced by a hope that inventors keep making their ideas freely available.
+234|p|typo|none|An array index is corrected (L[p] to L[m]).
+235|p|cross-ref|none|A table reference is corrected (Table 5.4.2-5 to 5.4.2-6).
+236|fig-p341|figure|none|The foldout illustration of tape activity: blank bars in four lines of the bottom example should carry forward-reading diagonal marks.
+237|p|typo|none|Two dates in an example are corrected.
+238|p|math|none|A decimal value is corrected (.127 to .125).
+239|p|math|none|The tapes named in an example are corrected.
+240|p|typo|none|An article is inserted.
+241|ex-3|wording|none|In exercise 3 polyphase merge becomes polyphase radix sort.
+242|p|typo|none|A misprint (is for in) is corrected.
+243|p|typo|none|An apostrophe is moved (moments').
+244|eq-3|typo|none|Summation signs in (3) are set too high.
+245|p|wording|none|T3 is spelt out as Track 3.
+246|p|typo|none|A misspelling of artificially is corrected.
+247|p|typo|none|A title is set in the correct type.
+248|eq-8|math|none|A subscript in equation (8) is corrected (B22 to B12).
+249|p|math|none|A minimum's range and a factor are corrected.
+250|ex-2|notation|none|Lowercase p subscripts in exercise 2's first display become capital P.
+251|ex-19|new-exercise|none|New exercise 19 (Floyd): improved lower bounds for the Theorem F problem, counting configurations sortable after s stops.
+252|table-1|table|none|The summary table's entries for straight insertion are corrected (length, space, average and maximum times, sample timings).
+253|table-1|table|none|The summary table's entries for the diminishing-increment sort are updated (space, average N^(7/6) form, maximum N^(4/3), sample timing, footnote references).
+254|table-1|table|none|The summary table's entries for merge exchange are corrected.
+255|table-1|table|none|The summary table's average for median-of-3 quicksort and its footnote are corrected.
+256|table-1|table|none|Straight selection is marked not stable.
+257|table-1|table|heap|The summary table's heapsort entries are corrected (average and maximum).
+258|p|history|none|John K. Gore's 1894 card-sorting patent, starting with the tens column, is cited.
+259|p|bibliography|none|The early source of least-significant-digit-first sorting is identified as Feindler's 1929 book on the Hollerith method.
+260|p|history|none|A new paragraph: Zuse's 1945 Plankalkul program for straight insertion, unpublished until 1972.
+261|p|bibliography|none|A report reference gains its IEEE Transactions publication (1985).
+262|p|typo|none|Near-optional becomes near-optimal.
+263|p|history|none|The bibliography's compilation is credited also to R. L. Rivest.
+264|p|wording|none|Soundex is described as its contemporary form.
+265|p|algorithm|none|The Soundex rules are amended (letters separated only by h or w), with added example names and codes.
+266|p|wording|none|A baseball team in an example is changed.
+267|fig-1|figure|none|In Fig. 1 the downward branch from box S2 is labelled with an equals sign.
+268|fig-1|wording|none|Fig. 1's caption adds house-to-house search.
+269|eq-8|history|none|Zipf is said to have popularized rather than formulated the law, with his books cited.
+270|p|bibliography|none|A citation lists Booth's co-authors by name.
+271|p|wording|none|A parenthetical remark on Zipf and income is deleted.
+272|eq-15|history|none|Lines after (14) are replaced: a better fit with slightly negative exponent and new mean (15), Pareto's income distribution and Gini's correction, and Yule's distribution (16).
+273|p|math|none|The ratio of a heuristic to optimal search cost is at most pi/2, best possible (Chung, Hajela and Seymour, 1988).
+274|p|bibliography|none|A cross-reference is removed from a citation sentence.
+275|p|history|none|Self-organizing lists: a reference supplied (1976); move-to-front converges faster than transposition (Bitner), and is within a factor of four of any algorithm (Bentley, McGeoch, Sleator and Tarjan, 1985).
+276|p|wording|none|Running time becomes average running time, twice.
+277|table-1|bibliography|none|Table 1's caption gains two further references.
+278|ex-9|exercise|none|Exercise 9 is replaced: whether the mean comparisons formula holds for distributions (11) and (16).
+279|ex-19|math|none|A condition in exercise 19 becomes i not equal to j.
+280|prog-B|program|none|The annotation of Program B line 08 notes that rX changes too.
+281|p|wording|none|A sentence on variances is reworded in terms of successful and unsuccessful searches.
+282|p|typo|none|A missing if is inserted.
+283|p|math|none|A condition and a floor expression are corrected.
+284|eq-9|math|none|Formula (9) for the running time of a search is replaced, with the unsuccessful-search cost.
+285|p|new-text|none|Interpolation search: two new paragraphs on its lg lg N behaviour and why it pays only for large, possibly external tables.
+286|p|history|none|The account of an early table of values is corrected (more than 100 pairs, the start of a list of about 500), with a corrected display and count.
+287|p|bibliography|none|A CACM reference is replaced by its reprint in Selected Papers on Computer Science (1996), Chapter 11.
+288|p|history|none|Remarks on Cawdrey's dictionary are toned down: its alphabetical order in the last part is fairly good.
+289|p|history|none|D. H. Lehmer (1960) is credited with the first binary search correct for all N, followed by Bottenbruch (1962).
+290|p|new-text|none|The trade-off of Bottenbruch's binary search is explained (one more iteration on success, faster loop) and its finding the rightmost duplicate noted.
+291|p|history|none|Binary trees like Fibonacci trees are traced to Axel Thue (1910), with a new exercise.
+292|p|history|none|A remark on early experiments is replaced by noting that a correct average analysis of interpolation search came much later (exercise 22).
+293|ex-22|exercise|none|Exercise 22 is replaced: Yao and Yao's lg lg N average for interpolation search, and its optimality.
+294|p|wording|none|A claim is restricted to successful searches.
+295|ex-27|math|none|A summation range in exercise 27 is corrected.
+296|ex-28|new-exercise|none|New exercise 28: Thue trees defined by a binary operator, their leaf counts as Fibonacci numbers and a composition law under an axiom.
+297|ex-29|new-exercise|involution|New exercises 29-30 (Feldman): searching keys sorted up to an involution fixing even positions, and involution coding to hide data in the arrangement of keys.
+298|p|wording|none|A remark on an empty-tree case explains that the operations are trivial when ROOT is null.
+299|p|wording|none|A symbolic relation between C and C' is spelt out as equality of distributions.
+300|p|cross-ref|none|A reference to Algorithm L becomes Algorithm T.
+301|p|math|none|A term is subtracted in an expression for N C_N.
+302|p|algorithm|none|A worked example of the link update in a deletion step is added.
+303|p|history|none|Empirical results on random deletions and insertions: Eppinger's steady state worse than random trees, Culberson and Munro's conjecture, and Eppinger's symmetric alternation improving path length.
+304|p|history|none|Combining the idea with Eppinger's symmetric deletion gives a steady state about 86 percent of the insertion-only path length.
+305|fig-16|figure|optimum-binary-search-tree|Fig. 16 gets part labels a) and b), and some circles become squares in the upper tree.
+306|p|math|optimum-binary-search-tree|Comparison counts in the text are corrected (4.75 to 4.15, and two others).
+307|p|new-text|optimum-binary-search-tree|The weight-balancing root heuristic is described with its weakness, and Paul J. Bayer's theorem that it stays near optimal (exercise 36).
+308|fig-17|figure|optimum-binary-search-tree|The axis labels of Fig. 17 should run from 4.0 to 4.9.
+309|p|history|optimum-binary-search-tree|Fredman's O(n) construction of nearly optimum trees (1975) is cited, with Mehlhorn's book.
+310|p|algorithm|optimum-binary-search-tree|Plan: simplify the Hu-Tucker presentation, perhaps switching to the Garsia-Wachs algorithm.
+311|p|new-text|optimum-binary-search-tree|Plan: mention entropy explicitly so that new exercise 36 is a natural generalization.
+312|eq-26|new-text|optimum-binary-search-tree|New paragraph: Kleitman and Saks's sawtooth-order bound (26) on optimum weighted path length, improving Theorem G without knowing the weight order.
+313|p|bibliography|optimum-binary-search-tree|References to the Garsia-Wachs algorithm, Kingston's proof and Hu-Morgenthaler's linear-time cases are added.
+314|ex-6|exercise|none|Exercise 6 asks about the distribution itself.
+315|ex-7|exercise|none|Exercise 7 is rerated and clarified.
+316|ex-10|history|none|Exercise 10 is credited to R. W. Floyd.
+317|ex-23|math|none|A value in exercise 23 is corrected.
+318|ex-30|exercise|optimum-binary-search-tree|Exercise 30 is replaced: the quadrangle inequality for optimum tree costs.
+319|ex-33|exercise|none|Exercise 33 gains a remark (Sheil and Pratt) on trees whose nodes make either an equality or a less-than test.
+320|ex-36|exercise|optimum-binary-search-tree|Exercise 36 is replaced: Bayer's entropy bounds for optimum binary search trees.
+321|ex-40|exercise|none|Exercise 40 is rerated from M50 to 48.
+322|ex-42|new-exercise|none|New exercises 42-43: tree search with two-way branching, and its average comparisons.
+323|ex-44|new-exercise|random-binary-tree|New exercise 44: the average height of a random binary search tree.
+324|p|cross-ref|none|A pointer to exercise 21 is inserted.
+325|ex-41|new-exercise|none|New exercise 41: a rigorous analysis of the steady state under random insertions and deletions (research problem).
+326|p|math|none|A Fibonacci value is corrected (F_28 - 1 = 317810).
+327|p|new-text|none|The bottom line is replaced, explaining that node B's balance factor was zero before insertion.
+328|fig-22|figure|none|Fig. 22's flowchart: arrows reversed, labels deleted and Leaf found inserted.
+329|p|math|none|A comparison sign is corrected.
+330|p|algorithm|none|Step A10 says subtree root instead of root.
+331|p|new-text|none|The balancing method is said to work also for threaded trees.
+332|p|math|none|A constant is corrected in its last digits.
+333|p|history|none|Floyd's argument that the coefficient of lg N is unlikely to be exactly 1, with empirical 1.01 lg N + 0.1.
+334|table-1|math|none|The .143 probabilities in Table 1 are exactly 1/7, and single and double rotations are compared.
+335|table-1|table|none|New data for Table 1 (path lengths and rotation probabilities).
+336|p|math|none|Empirical sums in the text are corrected to match the new table.
+337|p|math|none|Empirical formulas are revised (1.01 lg N + 0.1 and others).
+338|p|notation|none|R(P) becomes RANK(P).
+339|p|algorithm|none|A go-to C10 is added.
+340|p|typo|none|A spacing in B(P_k) is corrected.
+341|p|new-text|none|A replacement paragraph introduces alternatives to balanced trees, starting with Foster's HB(k) trees.
+342|p|bibliography|none|An unpublished result is referenced to Aho, Hopcroft and Ullman (1974), Chapter 4.
+343|p|history|none|Plan: a long survey before the exercises of red-black and (a,b)-trees, biased trees, splay trees and treaps (with Aragon and Seidel's random priorities), and the plan for a new Section 6.2.5 on randomized structures including skip lists.
+344|ex-8|math|none|A limit expression in exercise 8 is corrected.
+345|ex-9|exercise|none|Exercise 9 is rerated from M47 to HM44.
+346|ex-10|exercise|none|Exercise 10 is replaced (R. C. Richards): a balanced tree's shape is determined by its balance factors in symmetric order.
+347|ex-11|exercise|none|Exercise 11 is replaced (Mark R. Brown): each of six external-node types has average count (n+1)/14 in a random balanced tree.
+348|ex-16|wording|none|Exercise 16 names both nodes E and F.
+349|ex-30|wording|none|The last line of exercise 30 is clarified.
+350|ex-31|new-exercise|none|New exercise 31 (Fredman, 1975): a list representation with O(log m) insertion at position m.
+351|p|new-text|none|A quotation from 1 Samuel (choosing Saul by lot, tribe by tribe) is inserted before Section 6.2.4.
+352|p|wording|none|Several clarifications: key for node, internal nodes, and the count of nodes while building a tree of N keys.
+353|p|history|none|New paragraphs: Andrew Yao's ln 2 storage utilization for B-trees, and Samadi's concurrent B-tree access without deadlock.
+354|ex-5|exercise|none|Exercise 5 is clarified (key length a multiple of 5 characters; which key moves up on overflow).
+355|p|history|none|The trie concept is traced to Axel Thue's 1912 paper on square-free strings, before trie memory for computers.
+356|p|new-text|none|Turba's suggestion of one search structure per key length (1982) is added.
+357|p|new-text|none|A remark is added that alphabetic order of keys no longer matches symmetric order in a digital search tree.
+358|fig-33|figure|none|Fig. 33 is replaced (Patricia example with a new bit string and tree), and BUILT. becomes BUILT? in several places.
+359|p|algorithm|none|The worked Patricia search for THE is rewritten.
+360|ex-4|exercise|none|Plan: the trie in exercise 4 can be packed into 49 spaces (48 impossible); deferred until the section's examples are redone in ASCII.
+361|ex-29|exercise|none|Exercise 29 is rerated from M46 to HM40.
+362|p|math|none|A statement gains the hypothesis n at least 2.
+363|ex-39|exercise|none|Exercise 39 is rerated from M47 to M43.
+364|p|history|none|The birthday paradox is said to have been discussed informally in the 1930s, origin obscure (Good, 1950).
+365|p|bibliography|none|Sprugnoli's papers on suitable techniques are cited.
+366|p|math|none|A symbol is corrected.
+367|p|cross-ref|none|An equation number is removed.
+368|p|cross-ref|none|An equation is renumbered (9) to (8).
+369|eq-9|new-text|none|A new paragraph introduces Carter and Wegman's universal hashing by sums of independent table lookups (9).
+370|p|wording|none|A reference to division and multiplication methods is generalised to methods.
+371|p|new-text|none|A replacement line points to a precise formula in exercise 34.
+372|p|algorithm|none|A collision example is resolved by Ferguson's suggestion of searching a short list.
+373|p|math|none|The analysis of coalesced chaining is corrected: a new equation, tag bits reducing unsuccessful probes (18'), and a preference for an auxiliary overflow area (exercise 43).
+374|p|algorithm|none|Step L2 is replaced (test for empty, then compare).
+375|p|math|none|A timing constant is corrected.
+376|prog-13|program|none|A program comment says nonempty.
+377|p|typo|none|A broken word is corrected.
+378|fig-42|figure|none|Refinements: a sign fix in (30), timing of Program D and its modification, and data for redrawing Fig. 42.
+379|p|bibliography|none|Mallach's refinements of Brent's variation and Gonnet and Munro's results are cited.
+380|p|wording|none|Similar becomes weaker.
+381|p|new-text|none|A new paragraph on deletion without relocation: reference counts or periodic cleanup of deleted cells (Gunji and Goto, 1980).
+382|p|math|none|Double hashing is said to be asymptotically equivalent to uniform hashing (exercise 70).
+383|p|math|none|A convention f(0,0) = 1 is added.
+384|p|cross-ref|none|Pointers to variance exercises 28, 67 and 68 are added.
+385|p|math|none|A digit string is corrected.
+386|p|typo|none|A comma is moved.
+387|p|history|none|The optimality conjecture is attributed to Ullman, with Andrew Yao's asymptotic proof (1985).
+388|p|math|none|A sum is corrected by a factor of 2.
+389|table-3|table|none|Two values in Table 3 are corrected (the head prints page 585, out of order between pages 534 and 537).
+390|table-4|table|none|A value in Table 4 is corrected (the head prints page 586, out of order between pages 534 and 537).
+391|p|typo|none|Access becomes accesses.
+392|fig-44|figure|none|Data for correcting curves S and SO in Fig. 44(a).
+393|p|history|none|The first correct analyses of linear probing (Konheim and Weiss 1966; Podderugin 1968) are cited.
+394|p|history|none|A date is generalised to the late 1960s.
+395|p|history|none|The first published use of the word hashing is traced to Hellerman's 1967 book.
+396|p|bibliography|none|Vitter and Chen's book on coalesced hashing (1987) is cited.
+397|p|history|none|Plan: survey of hashing since the 1st edition: Litwin's linear hashing and extendible hashing, and dynamic perfect hashing with O(1) worst-case access.
+398|ex-10|exercise|none|Exercise 10 is rerated (M48 to M38) and changed from a conjecture to a proof.
+399|ex-14|exercise|none|Exercise 14 is restated with a two-bit TAG field scheme combining a scatter table and list memory.
+400|p|wording|none|The method is named quadratic probing.
+401|ex-23|exercise|none|Exercise 23 is rerated from 23 to 33.
+402|p|history|none|An attribution to John Riordan is deleted.
+403|ex-34|exercise|none|Exercise 34 is rerated and its part (c) replaced with parts (c)-(d) on probes under three chaining layouts; exercises 35-36 restated accordingly.
+404|ex-37|exercise|none|Exercise 37 is reworded: the variance of successful-search probes in separate chaining.
+405|ex-38|cross-ref|none|A reference to exercise 5.2.1-11 becomes equation 5.2.1-(15).
+406|ex-39|exercise|none|Exercise 39 is reworded: a recurrence for list-length counts under Algorithm C and its relation to unsuccessful search.
+407|ex-40|exercise|none|Exercise 40 is reworded: the variance of unsuccessful-search probes by Algorithm C.
+408|ex-43|exercise|none|Exercise 43 is rerated from M42 to HM44.
+409|ex-45|exercise|none|Exercise 45 is rerated from M48 to M43.
+410|ex-49|exercise|none|Exercise 49 also asks to derive formulas (57) and (58).
+411|ex-56|exercise|none|Exercise 56 is rerated (M48 to HM43) and asks for the asymptotic probes in a full bucketed table.
+412|p|exercise|none|An exercise's question is restated with an explicit conjectured expansion.
+413|ex-62|exercise|none|Exercise 62 is reworded: are optimum single hashing schemes always cyclic (true for M at most 5)?
+414|ex-63|exercise|none|Exercise 63 explains that the quantity is the mean time to failure of marking cells deleted.
+415|ex-64|exercise|none|Exercise 64 is rerated from M46 to M41.
+416|ex-66|exercise|none|Exercise 66 is marked as especially recommended.
+417|ex-67|new-exercise|none|New exercises 67-68 on linear probing displacements: minimizing their sum of squares, and the variance of successful search.
+418|ex-69|new-exercise|none|New exercise 69 (Andrew Yao): a lower bound for all cyclic single-hashing schemes.
+419|ex-70|new-exercise|none|New exercise 70: double hashing is asymptotically as good as uniform hashing for insertion.
+420|ex-71|new-exercise|none|New exercises 71-75 on universal hashing: universal families, Carter-Wegman constructions, independence properties of (9), and variable-length keys.
+421|ex-76|new-exercise|none|New exercise 76: a tree of universal hash functions compresses 256-bit keys with collision probability below 2^-14.
+422|p|new-text|none|Another epigraph (Grant Allen, 1889, on making a hash of names) is to be placed above the existing one.
+423|p|wording|none|A passage between two sentences is deleted.
+424|p|bibliography|none|References are completed (Acta Informatica 4, 1974; CACM 18, 1975).
+425|p|new-text|none|Plan: drop post-office trees, give more attention to k-d trees, and discuss Burkhard's search procedure and its analysis.
+426|fig-46|figure|none|In Fig. 46 the three rightmost notches move one place left.
+427|p|math|none|A superimposed code is corrected.
+428|eq-5|math|none|The numbers in (5) are replaced by corrected values.
+429|p|history|none|Kautz and Singleton's nonrandom codes avoiding false drops are cited (exercise 16).
+430|p|bibliography|none|A thesis citation is replaced by SICOMP 5 (1976).
+431|p|wording|none|An example pattern query and its matches are corrected.
+432|eq-7|math|none|The mapping (7) is replaced.
+433|p|math|none|The list of locations searched is corrected.
+434|p|new-text|none|Brouwer's 1997 scheme compressing 8 bits to 5 (a new table of 32 classes) replaces a passage, with a pointer to a generalization in exercise 17.
+435|p|wording|none|Specified becomes unspecified.
+436|eq-11|math|none|The sets in (11) and a following example are corrected.
+437|p|new-text|none|Plan: include McCreight's priority search trees in the next edition.
+438|p|bibliography|none|A volume number is corrected.
+439|ex-8|exercise|none|Exercise 8's opening is replaced (Rivest's minimum-count recurrence for partial-match queries).
+440|p|math|none|An argument is corrected.
+441|p|typo|none|A misprint (or for on) is corrected.
+442|ex-11|typo|none|A misprint (is for in) is corrected in exercise 11.
+443|ex-16|new-exercise|none|New exercise 16 (Kautz and Singleton): Steiner triple systems give superimposed codes without false drops.
+444|ex-17|new-exercise|none|New exercise 17: associative block designs ABD(m, n), necessary conditions, parity, and constructions.
+445|ex-18|new-exercise|none|New exercises 18-19: analysis of the 8-to-5 design, and finding all small associative block designs.
+446|p|new-text|none|Plan: a new Section 6.6 on persistent data structures, with early references.
+447|ans-3|answer|none|The answer to the sample exercise 3 of the Notes on the Exercises (Fermat's equation) cites LeVeque, Ribenboim and Wiles's 1995 proof.
+448|ans-16|answer|none|The coding of answer 16 is simplified: punctuation characters map to digits instead of MIX codes.
+449|p|answer|none|Discrete logarithms: the Silver-Pohlig-Hellman digit-by-digit method and Pollard's random-mapping method are described, with a pointer to faster methods.
+450|ans-19|cross-ref|none|Answer 19 refers to exercises 17 and 18 instead of 16 and 17.
+451|ans-19|answer|none|A paragraph after answer 19 extends the algorithm to bounded maximum sums of pairs from sorted files.
+452|p|answer|none|Further anagram words (STELA, LATES) are added to an answer.
+453|ans-22|bibliography|none|Answer 22 says free trees and cites Hopcroft and Tarjan (1972) instead of Scoins.
+454|p|math|none|Log n becomes log N, twice.
+455|ans-7|math|none|Answer 7's construction is corrected.
+456|ans-7|history|none|Answer 7 adds the history of the two inversion tables (Rodriguez 1839, Netto 1901).
+457|p|history|none|The permutation polytope of Fig. 1 is named the permutahedron after Guilbaud and Rosenstiehl.
+458|p|typo|none|A number is set correctly.
+459|ans-12|bibliography|none|Answer 12 cites Guilbaud and Rosenstiehl (1963) instead of Berge.
+460|ans-13|math|none|Answer 13 gains a further term.
+461|ans-14|bibliography|none|Answer 14 cites Knuth and Paterson on finite versions of Euler's infinite sum.
+462|ans-16|answer|none|Answer 16 gains notes relating its identities to the q-nomial theorem and deriving a q-exponential identity.
+463|ans-17|answer|none|Answer 17 is replaced by a new table of inversion tables.
+464|p|bibliography|none|A to-appear reference becomes Zolnowski, Discrete Math. 9 (1974).
+465|ans-19|answer|none|Answer 19 is replaced: the inversions of the multiples permutation computed via Dedekind sums.
+466|ans-20|answer|none|Answer 20 gains a short proof of Jacobi's triple product identity from the q-nomial theorem.
+467|ans-22|answer|none|New answer 22: reconstruction from the h-table and the index identity (Guo-Niu Han).
+468|ans-23|answer|none|New answer 23: the Russian-roulette death-order probability and the least likely order (Treadway and Rawlings).
+469|ans-24|answer|none|New answers 24-25: the generalized index proof and the Foata-Schutzenberger bijection with worked values.
+470|ans-26|answer|none|New answer 26 (Zeilberger): the correlation of inversions and index is 9/(2n+5).
+471|ans-27|answer|none|New answers 27-28: total displacement between inv and 2 inv, and the subadditivity of inversions.
+472|ans-16|history|multiset-permutation|Answer 16's attribution is corrected to F. Franklin (1882), with MacMahon's multiset formula (1916).
+473|ans-18|cross-ref|none|Answer 18's references and notation are corrected (5.1.1-25, equation 5.1.1-(14), subscripts, ind).
+474|ans-20|math|none|A sign in answer 20's formula is corrected.
+475|ans-20|bibliography|none|A note after answer 20 cites Zeilberger's succinct combinatorial proofs (1985).
+476|ans-21|answer|multiset-permutation|New answers 21-23: counts with bounded descents, the correspondence and weighted sums for multiset permutations, and the DNA parity result.
+477|ans-24|answer|multiset-permutation|New answer 24: sorting two-line arrays with respect to a relation (Guo-Niu Han).
+478|ans-3|answer|none|Answer 3's derivation is replaced, expressing the result with Bernoulli or tangent numbers.
+479|ans-4|math|none|An Eulerian number index in answer 4 is corrected.
+480|ans-5|answer|none|Answer 5 is replaced: Eulerian numbers modulo p.
+481|ans-8|bibliography|none|Answer 8 cites de Bruijn's O(n^2) algorithm counting permutations with given run lengths.
+482|ans-9|math|none|A sentence of answer 9 is replaced in the new Eulerian convention.
+483|ans-11|math|none|An index in answer 11 is corrected.
+484|ans-15|math|none|Answer 15 adds one to a count.
+485|ans-18|answer|none|Answer 18 is replaced: descents of inversion tables and distinct-element counts (Dumont).
+486|ans-19|answer|none|Answer 19's indices are shifted and Riordan's book on rook placements cited.
+487|p|typo|none|A variable is corrected (r to t).
+488|ans-25|wording|none|Answer 25 speaks of descents instead of runs.
+489|ans-26|answer|none|New answer 26: an example of the operator applied to 1/(1-z).
+490|ans-27|answer|none|New answer 27: a bijection from permutations with k descents to increasing forests with k+1 leaves (Stanley).
+491|ans-18|math|none|A symbol in answer 18 is corrected.
+492|ans-19|answer|none|Answer 19 is simplified and gains a note on Feit's determinant for skew shapes.
+493|ans-20|history|none|A note after answer 20 relates inversions of tree labelings to permutations (Bjorner and Wachs).
+494|ans-22|math|none|Answer 22's conditions and notation are corrected, with the initial values of the sequence.
+495|ans-25|math|none|A display in answer 25 is corrected.
+496|p|math|none|The bottom line's argument is corrected.
+497|ans-28|answer|none|New answer 28: the longest increasing subsequence result of Vershik-Kerov and Logan-Shepp, with Talagrand's and Odlyzko-Rains's variance findings.
+498|ans-32|answer|none|New answers 32-33: the normal-moment identity, and Mitchell's result via Schur functions.
+499|ans-34|answer|none|New answer 34: proof of Nakayama's hook result, with history.
+500|ans-35|answer|none|New answers 35-37: the inverse Hillman-Grassl algorithm, Stanley's generating function and asymptotics, and MacMahon's plane-partition generating function.
+501|ans-38|answer|none|New answer 38: proof of the hook-walk probabilities and the random tableau generator.
+502|ans-39|answer|none|New answer 39: the growth process is equivalent to one analysed by Rost (1981).
+503|ans-40|answer|none|The former answer 39 moves here as answer 40 with its reference completed; new answer 41 analyses sorting the Lobelia genome by flips via cycle counting, with later algorithms (Hannenhalli-Pevzner, Kaplan-Shamir-Tarjan).
+504|ans-14|math|none|A line of answer 14 is replaced by a double-sum identity.
+505|ans-14|cross-ref|none|Answer 14 notes a further derivation via the identity in answer 5.2.2-16.
+506|ans-15|answer|none|Answer 15's last line is replaced, relating its generating function to partitions with gaps of at least 2.
+507|ans-18|math|none|Two formulas in answer 18 are corrected.
+508|ans-21|answer|none|Answer 21's opening is replaced by a proof of the symmetry of generable integers.
+509|ans-24|bibliography|none|Answer 24 cites Erkio's heuristics and Weiss and Sedgewick's improvements on Pratt's construction.
+510|p|math|none|The inversion counts of 3- and 2-ordered permutations are replaced, with the two sorting orders compared.
+511|ans-27|answer|none|New answer 27: references for Poonen's bound (with Plaxton and Suel, and Cypher's stronger bound).
+512|ans-28|answer|none|Answer 28's increment sequence is replaced.
+513|ans-29|answer|none|Answer 29's empirical figures are updated, with the best known average running time.
+514|p|program|none|An operand sign in a program line is corrected.
+515|ans-33|program|none|Register comments in answer 33's program are corrected.
+516|p|program|none|A faster straight-insertion program (Halperin, using MOVE and a sentinel) replaces two lines.
+517|ans-37|answer|none|Answer 37's derivation of the mean and variance via a double generating function is replaced.
+518|ans-39|answer|none|Answer 39 (former text moved to page 594) is replaced by a proof for the Incerpi-Sedgewick increments using the prime number theorem, and of Theorem I.
+519|ans-40|answer|none|New answer 40: Yao's analysis of three-pass sorting and the Janson-Knuth result.
+520|ans-2|cross-ref|none|An addendum to answer 2 notes that Algorithm 5.2.3S makes exactly the stated number of exchanges.
+521|ans-11|answer|none|Answer 11 is completed for larger N, with Sedgewick's maximum-exchange result.
+522|ans-12|program|none|Answer 12 is replaced by Panny's program for Batcher's method avoiding AND, with timing analysis.
+523|ans-16|answer|none|Answer 16 is replaced: Sedgewick's lattice-path count and asymptotic formula for exchanges in the final merge.
+524|ans-19|answer|none|Answer 19 is replaced: subfiles may be processed in any order, but a queue can grow much larger than a stack.
+525|ans-20|math|none|A floor expression in answer 20 gains a max with 0.
+526|p|math|none|A display for C_N(z) is corrected.
+527|p|typo|none|Punctuation is corrected.
+528|ans-24|answer|none|A publisher's mixup: a line of answer 24 belongs to answer 29, whose lines are given correctly.
+529|ans-31|typo|none|Step becomes stop in answer 31.
+530|ans-31|bibliography|none|Answer 31 cites Dromey's early stopping of partitioning (1986).
+531|ans-32|answer|none|Answer 32 gains a second solution via common ancestors in random binary search trees (Raman).
+532|p|math|none|Two clobbered lines at the bottom of the page are restored.
+533|ans-44|math|none|Answer 44's formulas are corrected.
+534|ans-48|math|none|Integral limits in answer 48 are corrected.
+535|p|math|none|A sign exponent is corrected.
+536|p|math|none|A constant is corrected (1.521 to 1.504).
+537|ans-56|math|none|A sign in answer 56 is corrected.
+538|ans-56|math|none|A fraction in answer 56 is corrected.
+539|p|bibliography|none|A constant is refined to 2.116N with a reference.
+540|ans-58|answer|none|New answer 58: a special case of Karp's theorem.
+541|ans-1|answer|none|Answer 1 gives a counterexample.
+542|ans-7|answer|none|Answer 7 is replaced by a reference to A. C. Yao's report on straight selection.
+543|p|answer|none|Lines on the sieve of Eratosthenes are replaced, pointing to more efficient implementations in Section 7.1.
+544|ans-18|answer|none|Answer 18 is corrected (records for keys, MIX instruction) and cites Wegener.
+545|ans-27|math|none|A summation in answer 27 is corrected.
+546|ans-28|bibliography|none|Answer 28 cites Okoma on t-ary heaps.
+547|ans-30|answer|heap|New answer 30: the Schaffer-Sedgewick proof on heaps by number of promotions.
+548|ans-31|history|heap|Answer 31 credits J. Edighoffer (1981) and defines the twin heap.
+549|ans-31|history|heap|Answer 31 notes van Leeuwen and Wood's interval heap.
+550|ans-34|answer|none|Answer 34 is replaced: Kemp's generating function for leftist trees and Trabb Pardo's functional equation.
+551|ans-38|answer|heap|New answer 38: proof of the heapsort promotion lower bound, with references to near-extremal permutations.
+552|ans-39|answer|heap|New answer 39: expected depth of the kth-largest element via digital search tree theory (Poblete).
+553|ans-18|answer|none|Answer 18 is corrected in history and details of stable merging, with a pointer to answer 5.5-3.
+554|p|math|none|A generating function's arguments are corrected.
+555|ans-16|answer|none|New answer 16: left-to-right radix refinement for sorting strings (Paige and Tarjan), with the Aho-Hopcroft-Ullman alternative.
+556|ans-1|answer|none|Answer 1 is corrected: interchange left and right subtrees at every internal node.
+557|p|math|none|A count is expressed with Eulerian numbers via ascents.
+558|p|history|none|A result is credited first to MacMahon (1891), then Touchard.
+559|ans-6|answer|none|Answer 6 adds Paterson's comparison bound for keys with multiplicities.
+560|p|math|none|A derivation about leaf levels is corrected.
+561|ans-35|answer|none|New answer 35: Kislitsyn's source and Felsner and Trotter's survey and partial result on the 1/3-2/3 problem.
+562|ans-4|answer|none|New answer 4: no (Christen).
+563|ans-13|bibliography|none|Page numbers in answer 13 are corrected.
+564|ans-14|answer|none|New answer 14: reference, and Schulte Monting's solution for M(4, n).
+565|ans-22|answer|none|New answer 22: Tanner's fractile insertion bound.
+566|p|wording|none|Oracle becomes adversary in several answer lines.
+567|ans-24|answer|none|New answer 24: searching a sorted matrix is as hard as merging (Linial and Saks, after Shearer).
+568|ans-4|answer|none|Answer 4 is replaced by a leaf-counting proof.
+569|ans-6|math|none|A ceiling is added in answer 6.
+570|ans-9|answer|none|Answer 9 notes the procedure is not optimum for V_3(5).
+571|ans-9|figure|none|The leaves of answer 9's tree diagram are corrected.
+572|ans-14|answer|none|Answer 14 notes what Kirkpatrick actually proved and John's improved bound.
+573|ans-21|answer|none|Answer 21 is replaced: the Ramanan-Hyafil algorithm with two knockout trees and its optimality range.
+574|ans-22|answer|none|New answer 22: when the knockout-tree procedure saves comparisons.
+575|ans-23|answer|none|New answer 23: Dor's and Dor-Zwick's bounds for median selection.
+576|ans-24|answer|none|New answer 24: proof of the Floyd-Rivest average bound.
+577|ans-25|answer|none|New answer 25: the Cunto-Munro charging argument and Yao and Yao's matching lower bound.
+578|ans-26|answer|none|New answer 26: the adversary constructions for U_t.
+579|ans-27|answer|none|New answer 27: the randomized adversary proof (Bent and John), with later bounds by Dor and Zwick.
+580|ans-1|answer|none|Answer 1 explains why the change is valid.
+581|ans-4|history|none|Answer 4 adds Parberry's exhaustive computation of two network delay values.
+582|ans-9|answer|none|Answer 9 adds a value and asks for two more.
+583|ans-12|math|none|A sequence in answer 12 is reversed.
+584|ans-26|cross-ref|none|Answer 26 adds a pointer to exercise 51.
+585|ans-36|bibliography|none|A to-appear reference in answer 36 gets pages.
+586|ans-37|math|none|A bound in answer 37 is corrected.
+587|ans-37|bibliography|none|Answer 37 names Kautz, Levitt and Waksman.
+588|ans-38|answer|none|Answer 38 adds Baudet and Stevenson's parallel sorting method.
+589|ans-43|history|none|Answer 43's attribution and recurrence for permutation networks are revised (Goldstein and Leibholz).
+590|ans-44|answer|none|New answer 44: Ajtai-Komlos-Szemeredi result on m-sorters.
+591|ans-46|answer|none|New answer 46: Grinberg's adversary proof of the merging delay bound.
+592|ans-47|answer|none|New answer 47: Plaxton and Suel's lower bound on delay.
+593|p|history|none|A note that such identities follow from Lukasiewicz's multivalued logic axioms (Rose and Rosser).
+594|ans-49|answer|none|New answer 49: analysis of even-odd merging.
+595|ans-51|answer|none|New answer 51: an inductive construction of the network (Chung and Ravikumar), with an open question.
+596|p|math|none|A comparison becomes strict.
+597|ans-61|answer|none|New answer 61: Kalai's announced but unpublished proof.
+598|ans-62|bibliography|none|Answer 62 cites the reprint of the thesis in IEEE Transactions (1985).
+599|ans-63|answer|none|New answer 63: the middle-third argument, with notes linking primitive networks to Young tableaux.
+600|ans-64|answer|none|New answer 64: via Rost's construction, and Stanley and Fomin's nonuniform result.
+601|ans-66|answer|none|New answer 66: the Edelman-Greene insertion bijection between primitive sorting networks and staircase tableaux, with references.
+602|ans-10|answer|none|A note after answer 10 on uninitialized KEY values.
+603|ans-27|history|none|A note before answer 27 credits the formula to Appell (1880) and gives a generating function.
+604|ans-7|answer|none|Answer 7's opening is replaced by a convergent series.
+605|ans-31|answer|none|New answer 31: Kemp's trees counted by generalized Fibonacci numbers, with the correspondence.
+606|ans-2|typo|none|A label in answer 2 is corrected.
+607|p|algorithm|none|The order of two actions is corrected.
+608|ans-8|typo|none|Miniscule becomes minuscule.
+609|ans-10|answer|none|New answer 10: a reference.
+610|ans-19|answer|none|New answer 19: the counting proof of Floyd's lower bound.
+611|ans-3|answer|none|The answer to exercise 5.5-3 (stable merging in place) is corrected, with later results by Huang-Langston and Symvonis.
+612|ans-9|answer|none|Answer 9 is replaced with the asymptotic means for distributions (11) and (16).
+613|ans-11|answer|none|A note after answer 11: Hendricks's steady-state probabilities and Bitner's transient analysis of move-to-front.
+614|ans-19|math|none|Answer 19 assumes d(i,i) = 0.
+615|ans-19|typo|none|et. al. becomes et al.
+616|p|typo|none|A name is respelt Straus.
+617|ans-18|math|none|Two formulas in answer 18 are corrected.
+618|ans-22|answer|none|New answer 22: references and empirical behaviour of interpolation search.
+619|ans-28|answer|none|New answer 28: Thue's 1910 source; leaf counts are Lucas numbers and the composition law is proved by induction.
+620|ans-29|answer|involution|New answers 29-30: binary search with keys sorted up to an involution, and involution coding (Fiat, Munro, Naor and others).
+621|ans-2|algorithm|none|Answer 2's threaded-tree changes are completed (RTAG tests, step T4).
+622|ans-4|math|none|An expression in answer 4 is corrected.
+623|ans-7|answer|none|Answer 7's derivation is replaced by a direct probability argument.
+624|ans-7|bibliography|none|Answer 7 cites Guibas (1975).
+625|ans-15|typo|none|A subscript in answer 15 is corrected.
+626|ans-23|figure|none|A node label in answer 23's tree is corrected.
+627|ans-27|math|none|Answer 27's argument from the displayed paths is corrected.
+628|ans-30|answer|none|New answer 30: reference to Wessner (1976).
+629|ans-33|answer|none|New answer 33: references to Itai and Spuler.
+630|ans-36|answer|none|Answer 36 is replaced by a reference to Altenkamp and Mehlhorn's multiway generalization.
+631|ans-41|answer|none|New answer 41: the steady-state problem, with the hard small cases (Jonassen-Knuth, Baeza-Yates).
+632|ans-42|answer|none|New answers 42-43: Andersson's two-way-branching tree search (Algorithm U) and its average comparisons.
+633|ans-44|answer|random-binary-tree|New answer 44: history of random binary search tree height, ending with Devroye and Reed's average height and variance.
+634|ans-2|math|none|A balance-factor expression in answer 2 is corrected.
+635|ans-4|answer|none|Answer 4 gains a paragraph: Fibonacci trees minimize a path-length measure, bounding path lengths of balanced trees, with a near-extremal construction.
+636|ans-7|math|none|A floor expression in answer 7 is corrected.
+637|ans-8|math|none|Answer 8's recurrence and its solution are corrected.
+638|ans-9|answer|none|New answer 9: Odlyzko's asymptotic count of balanced trees.
+639|ans-10|answer|none|New answer 10: a recursive procedure rebuilding a balanced tree from its balance factors.
+640|ans-11|answer|none|New answer 11: Brown's fringe analysis, with Mehlhorn's extension and Baeza-Yates's survey.
+641|ans-16|answer|none|Answer 16 is replaced with a deletion example and the resulting tree.
+642|ans-19|figure|none|A rectangle in answer 19's figure is extended.
+643|ans-20|answer|none|Answer 20's last line is replaced: Raiha and Zweben's O(log N) insertion algorithm.
+644|ans-29|answer|none|New answer 29: Andrew Yao's partial solution on 2-3 tree node counts.
+645|ans-30|wording|none|A phrase in answer 30 is corrected (subtree rooted at that node).
+646|ans-30|bibliography|none|Answer 30 cites Brent's improved method (1989).
+647|ans-31|answer|none|New answer 31: a list structure with O(log m) insertion, and later solutions (Brown and Tarjan).
+648|ans-5|answer|none|Answer 5 gives two interpretations and values, citing McCreight.
+649|ans-7|answer|none|An addendum to answer 7: variable-length keys can force a parent to split.
+650|p|math|none|Two expressions near the top of the page are corrected.
+651|ans-4|answer|none|Answer 4 gains paragraphs on Maly's trie compression and the first-fit bound for packing sparse tables (Tarjan and Yao).
+652|ans-11|answer|none|New answer 11: deleting from a Patricia-like tree needs a terminal descendant replacement.
+653|ans-12|answer|none|Answer 12 refers to the algorithm of the previous exercise and corrects a number.
+654|p|math|none|An argument is corrected (n to N).
+655|ans-29|answer|none|New answer 29: Flajolet and Sedgewick's node counts.
+656|ans-34|math|none|Answer 34's asymptotic derivation is corrected in several lines.
+657|ans-39|answer|none|New answer 39: reference to Miyakawa and others.
+658|ans-1|math|none|A number in answer 1 is corrected (38 to 37).
+659|ans-4|answer|none|Answer 4's opening is replaced with the generalized birthday computation.
+660|ans-8|bibliography|none|Answer 8 cites Ramshaw's generalization of the Fibonacci number system.
+661|ans-10|answer|none|New answer 10: Liang's proof.
+662|p|history|none|A suggestion is credited to Allen Newell.
+663|ans-14|answer|none|Answer 14 is extended: the AVAIL operation under the TAG conventions, the search loop, and Vitter's coalesced variant.
+664|ans-23|answer|none|Answer 23 is replaced: Vitter's deletion scheme for coalesced hashing.
+665|p|math|none|A convention 0/0 = 1 is added.
+666|ans-29|bibliography|none|A remark is trimmed at the end of answer 29.
+667|ans-31|answer|none|Answer 31 gains a third bijection for parking functions via trees, with Kreweras's tree-inversion connection and consequences for connected graphs.
+668|p|bibliography|none|A to-appear remark is deleted.
+669|ans-33|answer|none|A note after answer 33: Gonnet and Munro's Poisson transform derivation.
+670|ans-34|answer|none|Answer 34 is extended to the three data structures of the revised exercise.
+671|ans-35|answer|none|Answer 35 is replaced for the three data structures.
+672|ans-36|answer|none|Answer 36 is replaced for structures (i) and (ii).
+673|ans-37|answer|none|Answer 37 is replaced by the variance computation, with a note on notions of variance.
+674|ans-39|answer|none|Answer 39's opening is replaced by Vitter's recurrence approach.
+675|ans-40|math|none|An index in answer 40 is corrected.
+676|ans-43|answer|none|New answer 43: Vitter's optimal address-region fraction for coalesced hashing with a cellar.
+677|p|new-text|none|Plan: hint at Paterson's better methods (Greene and Knuth's book) in the next edition.
+678|ans-45|answer|none|New answer 45: yes (Guibas).
+679|ans-50|answer|none|Answer 50 is replaced by general recurrences for Q_r.
+680|ans-56|answer|none|New answer 56: Blake and Konheim, and Viola and Poblete's exact and asymptotic formula.
+681|ans-60|answer|none|New answer 60: preliminary results by Ajtai, Komlos and Szemeredi.
+682|ans-63|answer|none|A bracketed remark is deleted from answer 63.
+683|ans-62|answer|none|New answer 62: reference with best cyclic sequences for small M.
+684|ans-64|answer|none|New answer 64: the average number of moves.
+685|ans-66|bibliography|none|Answer 66 names ordered hashing and cites Literate Programming.
+686|ans-67|answer|none|New answer 67: optimum displacement order, Robin Hood hashing as a modification of Algorithm L, the average squared displacement, and last-come-first-served hashing.
+687|ans-69|answer|none|New answer 69: the tail-sum argument for Yao's lower bound.
+688|ans-70|answer|none|New answer 70: Lueker and Molodowitch's proof, and Siegel and Schmidt's sharper result for double hashing.
+689|ans-71|answer|none|New answers 71-75 on universal hashing: proofs, near-universal families modulo a prime, a counterexample on zeros, independence levels, and variable-length keys.
+690|ans-76|answer|none|New answer 76: the collision bound for the tree of hash functions (Wegman and Carter).
+691|ans-1|bibliography|none|Answer 1 cites Greene and Kleitman (1976).
+692|p|bibliography|none|A citation lists de Bruijn's co-authors by name.
+693|p|math|none|A false-drop probability is corrected by subtracting the probability of a true drop.
+694|p|typo|none|A missing parenthesis is added.
+695|ans-8|answer|none|New answer 8: proof of Rivest's recurrence and the minimizing sets.
+696|ans-10|history|none|A note at the end of answer 10: Steiner triple systems were found earlier by Kirkman and Plucker.
+697|ans-16|answer|none|New answer 16: codewords from triple systems.
+698|ans-17|answer|none|New answer 17: proofs and constructions for associative block designs (Rivest, Brouwer).
+699|ans-18|answer|none|New answers 18-19: search counts for the 8-to-5 design, and known existence results (La Poutre, van Lint).
+700|p|table|none|A table value for one degree of arc is corrected.
+701|p|new-text|none|The introduction to unnamed constants is replaced, pointing to where they are evaluated to 40 places.
+702|p|math|none|Formulas for harmonic numbers at fifths are replaced.
+703|p|cross-ref|none|The index to notations is to receive the corrections made to the corresponding pages of Volume 1.
+704|p|notation|none|A norm symbol is corrected to absolute value.
+705|p|notation|none|Index-to-notations entries for probability and expected value are added.
+706|p|index|none|Changes to the index: corrected, amended and new entries occasioned by the new material (also serving as an index to this list).
+707|p|index|none|A sentence at the foot of the index is deleted.
+708|@p|table|none|The endpapers are to be replaced by the new table from Volume 2's endpapers.
