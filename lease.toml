@@ -1,0 +1,13 @@
+id = "classification-crosswalk--prefascicle-corrections-second-reader"
+holder = "claude-code"
+instance = "8620f8bed570fb77"
+session = "a9b0cde5bd9e"
+claimed_at = "2026-12-08T02:27:23+00:00"
+expires = "2026-12-08T10:27:23+00:00"
+owned_paths = ["research/crosswalk/prefascicle-corrections-second-reader/", "inventory/concepts/algorithm-7-2-2-1p.toml", "inventory/concepts/algorithm-7-2-2-4e.toml", "inventory/concepts/algorithm-7-2-2-4h.toml", "inventory/concepts/algorithm-7-2-2-8p.toml", "inventory/concepts/algorithm-7-4-1-2t.toml", "inventory/concepts/boolean-complexity-lower-bounds.toml", "inventory/concepts/conflict-driven-clause-learning.toml", "inventory/concepts/cost-seven-s-box.toml", "inventory/concepts/delta-tree.toml", "inventory/concepts/dynamic-variable-ordering.toml", "inventory/concepts/family-algebra.toml", "inventory/concepts/knights-tour.toml", "inventory/concepts/langford-pairs.toml", "inventory/concepts/n-queens-problem.toml", "inventory/concepts/polycube.toml", "inventory/concepts/prime-implicant.toml", "inventory/concepts/reliability-polynomial.toml", "inventory/concepts/sat-threshold.toml", "inventory/concepts/satisfiability-problem.toml", "inventory/concepts/theorem-7-2-2e.toml", "inventory/concepts/two-adic-integers.toml", "inventory/concepts/word-rectangle.toml", "inventory/concepts/algorithm-7-2-1-2l.toml", "inventory/concepts/balanced-gray-code.toml", "inventory/concepts/monotonic-gray-code.toml", "inventory/concepts/conjugate-partition.toml"]
+mechanisms = ["facets:second-reading:prefascicle-corrections"]
+programmes = ["classification-crosswalk"]
+question = "Do the pre-fascicle facets that an earlier second reader corrected, added or left with an unchecked section anchor, and so kept provisional with one reader, hold when another participant re-checks each code in its pinned authority file or a fresh lookup and reads the draft pages, so that what checks out can move to observed?"
+checkpoint = "claude/project-thread-dumlpz"
+base = "2c55a1058ff2529df413ec6145ed3704f8e28df0"
+released = false
