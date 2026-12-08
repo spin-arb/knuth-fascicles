@@ -1,0 +1,41 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-2-2-3n	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
+algorithm-7-2-2-3n	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+algorithm-7-2-2-3v	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
+algorithm-7-2-2-3v	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+clone-of-operations	msc2020	08A40	broadMatch	yes	Operations and polynomials in algebraic structures, primal algebras
+clone-of-operations	msc2020	08A70	relatedMatch	yes	Applications of universal algebra in computer science
+connected-row-convex-constraint	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
+connected-row-convex-constraint	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+csp-indicator-problem	msc2020	08A70	broadMatch	yes	Applications of universal algebra in computer science
+csp-indicator-problem	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+csp-polymorphism	msc2020	08A70	broadMatch	yes	Applications of universal algebra in computer science
+csp-polymorphism	msc2020	08A40	relatedMatch	yes	Operations and polynomials in algebraic structures, primal algebras
+csp-polymorphism	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+galois-connection	msc2020	06A15	broadMatch	yes	Galois correspondences, closure operators (in relation to ordered sets)
+galois-connection	msc2020	08A70	relatedMatch	yes	Applications of universal algebra in computer science
+implicational-constraint	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
+implicational-constraint	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+lemma-7-2-2-3m	msc2020	08A70	broadMatch	yes	Applications of universal algebra in computer science
+lemma-7-2-2-3n	msc2020	08A70	broadMatch	yes	Applications of universal algebra in computer science
+lemma-7-2-2-3r	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
+maltsev-operation	msc2020	08B05	broadMatch	yes	Equational logic, Mal'tsev conditions
+maltsev-operation	msc2020	08A70	relatedMatch	yes	Applications of universal algebra in computer science
+max-closed-constraint	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
+max-closed-constraint	msc2020	06A12	relatedMatch	yes	Semilattices
+max-closed-constraint	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+near-unanimity-operation	msc2020	08B05	broadMatch	yes	Equational logic, Mal'tsev conditions
+near-unanimity-operation	msc2020	08A70	relatedMatch	yes	Applications of universal algebra in computer science
+path-consistency	msc2020	68T20	broadMatch	yes	Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)
+path-consistency	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+potent-relation-set	msc2020	68Q17	broadMatch	yes	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+potent-relation-set	msc2020	08A70	relatedMatch	yes	Applications of universal algebra in computer science
+theorem-7-2-2-3d	msc2020	68Q17	broadMatch	yes	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+theorem-7-2-2-3d	msc2020	08A70	relatedMatch	yes	Applications of universal algebra in computer science
+theorem-7-2-2-3d	acm-ccs-2012	10003752.10003790.10003795	relatedMatch	yes	Theory of computation → Logic → Constraint and logic programming
+theorem-7-2-2-3f	msc2020	08A40	broadMatch	yes	Operations and polynomials in algebraic structures, primal algebras
+theorem-7-2-2-3f	msc2020	68Q17	relatedMatch	yes	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+theorem-7-2-2-3i	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
+theorem-7-2-2-3i	acm-ccs-2012	10003752.10003790.10003795	broadMatch	yes	Theory of computation → Logic → Constraint and logic programming
+theorem-7-2-2-3p	msc2020	06A15	broadMatch	yes	Galois correspondences, closure operators (in relation to ordered sets)
+theorem-7-2-2-3r	msc2020	68Q25	broadMatch	yes	Analysis of algorithms and problem complexity
