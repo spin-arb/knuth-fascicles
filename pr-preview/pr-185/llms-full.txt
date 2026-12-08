@@ -94387,13 +94387,13 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 162 investigations: their recorded findings (711), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 163 investigations: their recorded findings (711), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 162
+- **Investigations**: 163
 - **Recorded findings**: 711
 - **Tool files**: 439
 - **Cited by concept records**: 61
@@ -94446,6 +94446,7 @@ The canonical records cite the investigations that established them. Each invest
 | [all4a-pre-resolution: Knuth's earliest Volume 4A errata (2011 to Feb 2022), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/all4a-pre-resolution/) | – | 2 | – |
 | [archival-edition-changes: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/archival-edition-changes/) | 4 observation | 1 | – |
 | [err1: every entry of Knuth's Volume 1 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1/) | 1 observation, 1 operation, 1 obstruction, 1 counterexample | 2 | – |
+| [err1-2e-resolution: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1-2e-resolution/) | – | – | – |
 | [err1f1: every entry of Knuth's Volume 1 Fascicle 1 (MMIX) errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1f1/) | 3 observation, 2 counterexample, 1 operation, 1 lead | 2 | – |
 | [err1f1-draft-images: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1f1-draft-images/) | 3 observation, 1 obstruction | 2 | – |
 | [err2: every entry of Knuth's Volume 2 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err2/) | 3 observation, 1 counterexample, 1 operation, 1 unknown | 2 | – |
@@ -96089,6 +96090,26 @@ Executable checks and constructions kept with the investigation; each runs from 
 
 - [`tools/build_rows.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1/tools/build_rows.py)
 - [`tools/entries.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1/tools/entries.py)
+
+
+---
+
+# err1-2e-resolution: log
+
+> Investigation research/errata/err1-2e-resolution/ of the knuth-fascicles inventory: 0 recorded findings, 0 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1-2e-resolution/
+
+Investigation `research/errata/err1-2e-resolution/`.
+
+# err1-2e-resolution: log
+
+- **Record**: [`research/errata/err1-2e-resolution/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/errata/err1-2e-resolution/)
+- **Programme**: `errata-resolution`
+- **Log**: [`research/errata/err1-2e-resolution/LOG.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err1-2e-resolution/LOG.md)
+- **Data files**: 0
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
 
 
 ---

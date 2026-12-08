@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "541a1ce3549c09e65244cfb5fcfb95b1a9e48e3f",
+ "generated_from": "02c9a8adfcb2ac7167a8282f74812a3c627b6907",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -278484,6 +278484,15 @@
     "research/errata/err1/tools/entries.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1/"
+  },
+  {
+   "path": "research/errata/err1-2e-resolution/",
+   "programme": "errata-resolution",
+   "title": "errata-resolution--err1-2e-resolution: log",
+   "log": "research/errata/err1-2e-resolution/LOG.md",
+   "findings": [],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1-2e-resolution/"
   },
   {
    "path": "research/errata/err1f1/",
