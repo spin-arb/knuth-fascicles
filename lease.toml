@@ -11,4 +11,4 @@ question = "Do the 40 provisional MSC2020 and ACM CCS facets on the 21 concept r
 draws_on = ["research/inventory/pf7a-tractable-csp@0c2eb45ebe95056a94d57d80521f98be6afffe2d"]
 checkpoint = "claude/project-thread-nvt3ii"
 base = "0c2eb45ebe95056a94d57d80521f98be6afffe2d"
-released = false
+released = true
