@@ -1,0 +1,67 @@
+id	page	location	draft	folio	draft_line	cue	verdict	item_before	item_after	standing_before	standing_after	read
+err4b.textxt:5	ix	lines 10 and 11	pf6a			Marijn	absent	v4b:pix:l10	v4b:pix:l10	observed	observed	4B preface not in any draft; pf6a preface (folio v) names Marijn Heule unbroken, other wording
+err4b.textxt:6	x	line $-3$				ν ?10 ?= ?2	absent	v4b:px:l-3	v4b:px:l-3	observed	observed	the nu/lambda/rho example of the 4B preface is in no draft
+err4b.textxt:7	xiv	running head	pf5a	vi			absent	v4b:pxiv	v4b:pxiv	provisional	provisional	the Digges/Kode Vicious epigraph page exists in pf5a (folio vi) but carries no running head to compare
+err4b.textxt:8	xiv	in the quote by Digges	pf5a	vi		aduice|thorow;	page	v4b:pxiv	v4b:pxiv	provisional	observed	pf5a prints the Digges epigraph on its own front page (folio vi) with both replaced spellings, aduice and thorow;
+err4b.textxt:9	xv	replacement for lines 11--13					no-draft	v4b:pxv:l11	v4b:pxv:l11	observed	observed	4B contents (xv) have no draft counterpart
+err4b.textxt:11	4	line 11	pf5a	4	11	707–716	confirmed	v4b:p4:l11	v4b:p4:l11	observed	observed	Markov citation page range on text line 11
+err4b.textxt:18	34	line 19	pf5b	6	18-19	^in 2016	confirmed	v4b:p34:l19	v4b:p34:l19	observed	observed	Q(27) sentence: found / in 2016 across lines 18-19
+err4b.textxt:19	37	line 17	pf5b	9	17	run though	confirmed	v4b:p37:l17	v4b:p37:l17	observed	observed	the slip run though on line 17
+err4b.textxt:21	43	line 2 after Table 2	pf5b	15	30	200 through 204	page	v4b:p43	v4b:p43	observed	observed	MEM locations 200 through 204 in the note under Table 2 (head counts from the table)
+err4b.textxt:24	50	line $-2$ before the footnote	pf5b	22	-6	they defend	confirmed	v4b:p50	v4b:p50	observed	observed	they defend on the second line above the footnote (the display counts as one line)
+err4b.textxt:28	68	line 2 after Table 1	pf5c	4	43	cover a given item	confirmed	v4b:p68	v4b:p68	observed	observed	second text line after Table 1 introduces cover(i)
+err4b.textxt:30	88	line $-10$	pf5c	24	-10	color of any other option	confirmed	v4b:p88:l-10	v4b:p88:l-10	observed	observed	XCC colour sentence on line -10
+err4b.textxt:31	90	near the top	pf5c	26	2-4	like cover\(i\)|like hide\(p\)	confirmed	v4b:p90	v4b:p90	observed	observed	cover'(i) and hide'(p) definitions on the second and third lines
+err4b.textxt:32	91	line $-6$	pf5c	27	-6	only 5\.2 G	confirmed	v4b:p91:l-6	v4b:p91:l-6	observed	observed	5.2 Gmu figure on line -6
+err4b.textxt:40	111	line 11	pf5c	47	11	30,286,432	confirmed	v4b:p111:l11	v4b:p111:l11	observed	observed	solution count 30,286,432 on line 11
+err4b.textxt:48	142	line 7	pf5c	78	7	the boundary of	confirmed	v4b:p142:l7	v4b:7.2.2.1:ex-141	observed	observed	boundary of simplex, in exercise 141 continued from folio 77
+err4b.textxt:68	181	line 3	pf5c	117	3	Hint: Use bitma	confirmed	v4b:p181:l3	v4b:7.2.2.1:ex-429	observed	observed	Hint: Use bitmaps in exercise 429 continued from folio 116
+err4b.textxt:69	187	line $-8$	pf6a	3	-8	deals only with clauses whose	confirmed	v4b:p187:l-8	v4b:p187:l-8	observed	observed	k-SAT clause-length sentence on line -8
+err4b.textxt:70	192	top line	pf6a	8	2	works well when	confirmed	v4b:p192:l1	v4b:p192:l1	observed	observed	Sinz cardinality encoding sentence on draft line 2 (one line of drift)
+err4b.textxt:72	193	line $-12$	pf6a	9	-12	34 \(1964\)	confirmed	v4b:p193:l-12	v4b:p193:l-12	observed	observed	citation volume 34 (1964) on line -12
+err4b.textxt:73	214	lines 26 and 27	pf6a	30	26-27	nonfalse literal|clause of size 1	confirmed	v4b:p214:l26	v4b:p214:l26	observed	observed	watched-literal swap and clause of size 1 on lines 26-27
+err4b.textxt:74	214	bottom line	pf6a	30	-1	Moreover, our new	confirmed	v4b:p214:l-1	v4b:p214:l-1	observed	observed	Moreover, our new algorithm on the bottom line
+err4b.textxt:75	215	line $-7$	pf6a	31	-7	advantage of unit clauses	confirmed	v4b:p215:l-7	v4b:p215:l-7	observed	observed	unit clauses on line -7
+err4b.textxt:76	247	lines $-19$, $-18$, $-17$	pf6a	63	-19..-17	new clause c|c itself|learn	confirmed	v4b:p247:l-19	v4b:p247:l-19	observed	observed	learned clause c named three times on lines -19 to -17
+err4b.textxt:77	252	bottom line	pf6a	68	-2	Rl0 ?.? ?c	confirmed	v4b:p252:l-1	v4b:p252:l-1	observed	observed	R(l0) <- c in step C9 of Algorithm C, line -2 (the draft bottom line is the step end)
+err4b.textxt:78	266	in the statement of Theorem J	pf6a	82		Theorem J	page	v4b:p266	v4b:p266	observed	observed	Theorem J statement with (p,...,p) in R(G) on lines 29-30
+err4b.textxt:79	280	line 19	pf6a	96	19	every literal in C except	confirmed	v4b:p280:l19	v4b:p280:l19	observed	observed	Transformation 3 (self-subsumption) on line 19
+err4b.textxt:80	281	line 7	pf6a	97	7	is certi	confirmed	v4b:p281:l7	v4b:p281:l7	observed	observed	unit clause (l) is certifiable on line 7
+err4b.textxt:81	283	near the top middle	pf6a	99	10-17	three distinct ways	confirmed	v4b:p283	v4b:p283	observed	observed	three distinct ways on line 10 and the list (a)-(d) on lines 13-17
+err4b.textxt:84	297	line 16	pf6a	113	16	5 \(1998\)	confirmed	v4b:p297:l16	v4b:p297:l16	observed	observed	KR proceedings volume 5 (1998) on line 16
+err4b.textxt:85	313	line $-18$	pf6a	129	-18	Socrates	confirmed	v4b:p313:l-18	v4b:p313:l-18	observed	observed	the syllogism display with its therefore sign on line -18
+err4b.textxt:104	397	line 3	pf5a	54		Theorem 10	no-draft	v4b:p397:l3	v4b:p397:l3	provisional	provisional	pf5a answers end at answer 131 (folio 50); folio 54 is the index, so 4B p.397 (answers to 144) has no counterpart; Theorem 10 is in no draft
+err4b.textxt:111	408	replacement for line 10	pf5b	46	10	It works!	confirmed	v4b:p408:l10	v4b:7.2.2:ans-58	observed	observed	line 10 ends answer 58 with LINK(w) <- S and S <- w (It works!), the line replaced
+err4b.textxt:112	410	line 10	pf5b	48	10	pages 28	confirmed	v4b:p410:l10	v4b:7.2.2:ans-66	observed	observed	Slocum and Botermans pages 28, line 10, in answer 66 (from folio 47)
+err4b.textxt:122	440	line 1	pf5c	144		Stong|to appear	absent	v4b:p440:l1	v4b:p440:l1	observed	observed	no Stong reference on folios 143-145
+err4b.textxt:123	442	line 2	pf5c	146	4	found in 29 G	confirmed	v4b:p442:l2	v4b:7.2.2.1:ans-109	observed	observed	found in ... Gmu on line 4 of answer 109; the draft number is 29, not the 20 the entry replaces
+err4b.textxt:127	444	line 4	pf5c	148	4	225 G	confirmed	v4b:p444:l4	v4b:7.2.2.1:ans-113	observed	observed	225 Gmu on line 4
+err4b.textxt:128	444	line 5	pf5c	148	5	C, E, T, R	confirmed	v4b:p444:l5	v4b:7.2.2.1:ans-113	observed	observed	block {C,E,T,R,U,Y} on line 5
+err4b.textxt:135	455	line 11	pf5c	159	11	modulo 2	confirmed	v4b:p455:l11	v4b:7.2.2.1:ans-143	observed	observed	q = x (modulo 2) on line 11
+err4b.textxt:137	457	line 22	pf5c	161	22	\(1893\)	confirmed	v4b:p457:l22	v4b:7.2.2.1:ans-147	observed	observed	(1893) on line 22
+err4b.textxt:138	457	line 22	pf5c	161	22	8-cube	confirmed	v4b:p457:l22	v4b:7.2.2.1:ans-147	observed	observed	8-cube on line 22
+err4b.textxt:140	460	line $-3$	pf5c	164	-3	Jepsen	confirmed	v4b:p460:l-3	v4b:7.2.2.1:ans-156	observed	observed	Jepsen and Ahearn on line -3
+err4b.textxt:149	465	line 1	pf5c	169	1	47691936	confirmed	v4b:p465:l1	v4b:7.2.2.1:ans-172	observed	observed	count 47691936 on line 1
+err4b.textxt:150	465	line 6	pf5c	169	6	6\.3 T	confirmed	v4b:p465:l6	v4b:7.2.2.1:ans-172	observed	observed	kings need 6.3 Tmu on line 6
+err4b.textxt:153	465	in Kautz reference on line $-6$ or $-7$	pf5c	169	-6..-5	177–180	confirmed	v4b:p465:l-6	v4b:7.2.2.1:ans-172	observed	observed	Kautz reference across lines -6 and -5, pages 177-180
+err4b.textxt:158	482	lines $-5$ and $-4$	pf5c	186	-5	9801068	confirmed	v4b:p482:l-5	v4b:7.2.2.1:ans-262	observed	observed	arXiv math/9801068 on line -5
+err4b.textxt:159	485	line 12	pf5c	189	12	essentially unity	confirmed	v4b:p485:l12	v4b:7.2.2.1:ans-266	observed	observed	essentially unity on line 12
+err4b.textxt:163	493	line 2	pf5c	197	2	1803	confirmed	v4b:p493:l2	v4b:7.2.2.1:ans-294	observed	observed	1803 really distinct on line 2
+err4b.textxt:171	500	line 6	pf5c	204	5	168 G	confirmed	v4b:p500:l6	v4b:7.2.2.1:ans-309	observed	observed	168 Gmu to 135 Gmu on draft line 5 (one line of drift)
+err4b.textxt:174	506	lines 3 and 4	pf5c	210	3	monmouth	confirmed	v4b:p506:l3	v4b:7.2.2.1:ans-323	observed	observed	userpages.monmouth.com URL on line 3
+err4b.textxt:199	547	replacements for two illustrations in the bottom line	pf5c	251	image:-1	\(γ \)	confirmed	v4b:p547:l-1	v4b:7.2.2.1:ans-445	observed	observed	page image of folio 251: the bottom line holds illustrations (alpha)-(epsilon) of answer 445; the text layer scatters their labels
+err4b.textxt:217	621	top line	pf6a	257	1	C ?1 , : : : , Ca	confirmed	v4b:p621:l1	v4b:7.2.2.2:ans-367	observed	observed	clauses C1,...,Ca on the top line, answer 367 continued from folio 256
+err4b.textxt:231	662	line 8					no-draft	v4b:p662:l8	v4b:p662:l8	observed	observed	Appendix B has no draft counterpart
+err4b.textxt:232	662	line 16					no-draft	v4b:p662:l16	v4b:p662:l16	observed	observed	Appendix B has no draft counterpart
+err4b.textxt:233	662	line $-4$					no-draft	v4b:p662:l-4	v4b:p662:l-4	observed	observed	Appendix B has no draft counterpart
+err4b.textxt:234	665	lines $-4$ and $-3$					no-draft	v4b:p665:l-4	v4b:p665:l-4	observed	observed	Appendix B has no draft counterpart
+err4b.textxt:235	668	in the Independent Set entry					no-draft	v4b:p668	v4b:p668	observed	observed	Appendix D has no draft counterpart
+err4b.textxt:236	668	in the Clique entry					no-draft	v4b:p668	v4b:p668	observed	observed	Appendix D has no draft counterpart
+err4b.textxt:237	671	line 3					no-draft	v4b:p671:l3	v4b:p671:l3	observed	observed	Appendix E has no draft counterpart
+err4b.textxt:238	671	new answer inserted at left of line 4					no-draft	v4b:p671:l4	v4b:p671:l4	observed	observed	Appendix E has no draft counterpart
+err4b.textxt:239	671	replacement for the answers re answer 173					no-draft	v4b:p671	v4b:p671	observed	observed	Appendix E has no draft counterpart
+err4b.textxt:240	672	solution to the puzzle in the new answer 403					no-draft	v4b:p672	v4b:p672	observed	observed	Appendix E has no draft counterpart
+err4b.textxt:241	672	rightmost solution for answer 408					no-draft	v4b:p672	v4b:p672	observed	observed	Appendix E has no draft counterpart
+err4b.textxt:242	673	sneak in a new answer near the bottom					no-draft	v4b:p673	v4b:p673	observed	observed	Appendix E has no draft counterpart
+err4b.textxt:243	674	and following					no-draft	v4b:p674	v4b:p674	observed	observed	the volume index has no draft counterpart (each draft indexes itself only)
+err4b.textxt:244	714	line $-6$				Dell Precision	no-draft	v4b:p714:l-6	v4b:p714:l-6	observed	observed	the volume index colophon is in no draft
