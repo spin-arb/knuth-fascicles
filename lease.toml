@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--v2-arithmetic-second-reader"
+holder = "claude-code"
+instance = "c4848f836f143511"
+session = "0ce465d5cae6"
+claimed_at = "2026-12-08T02:27:41+00:00"
+expires = "2026-12-08T06:27:41+00:00"
+owned_paths = ["research/verify/v2-arithmetic-second-reader/", "research/inventory/v2-arithmetic-second-reader/", "research/verify/v2-arithmetic-second-reader", "inventory/concepts/binary-gcd-algorithm.toml", "inventory/concepts/greatest-common-divisor.toml", "inventory/concepts/multiple-precision-division.toml", "inventory/concepts/leading-digit-quotient-estimate.toml", "inventory/concepts/two-leading-digit-quotient-estimate.toml", "inventory/concepts/theorem-4-3-1b.toml"]
+mechanisms = ["verify:v2:gcd-division-content"]
+programmes = ["reproduce-and-verify", "fascicle-inventory"]
+question = "Do the 31 provisional content items and relations of the six Volume 2 gcd and division-estimate concept records reproduce under an independent second reading (pinned Apache source re-read, err2 replacement cluster re-read, own exhaustive computation), and which can be raised to observed?"
+draws_on = ["research/inventory/v2-gcd-condensation@2c55a1058ff2529df413ec6145ed3704f8e28df0", "research/inventory/v2-division-estimates@2c55a1058ff2529df413ec6145ed3704f8e28df0"]
+checkpoint = "claude/project-thread-peh65u"
+base = "2c55a1058ff2529df413ec6145ed3704f8e28df0"
+released = false
