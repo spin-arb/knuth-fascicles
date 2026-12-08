@@ -1,0 +1,11 @@
+id = "errata-locator-repairs"
+holder = "claude-code"
+instance = "740491f59f2f52f4"
+session = "cc31c26b72e2"
+claimed_at = "2026-12-08T06:37:37+00:00"
+expires = "2026-12-08T14:37:37+00:00"
+owned_paths = []
+mechanisms = []
+base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
+released = false
+purpose = "consolidation"
