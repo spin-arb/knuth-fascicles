@@ -1,0 +1,22 @@
+id = "algorithm-7h"
+label = "Algorithm 7H (Graph generator for specified degrees)"
+aliases = ["Algorithm H (Section 7)", "Havel's algorithm", "Havel-Hakimi construction"]
+type = "algorithm"
+summary = """Given d1 >= ... >= dn, builds a graph on {1..n} with those degrees, or stops if the sequence is not graphical, by repeatedly joining the last vertex to the highest-degree vertices; column counts of the degree tableau let each edge be chosen in constant time."""
+defined_in = ["pf0a:7:alg-H"]
+occurs_in = ["pf0a:7:ex-103", "pf0a:7:ex-104"]
+content = [
+  { kind = "contract", text = "Input d1 >= ... >= dn >= d_{n+1} = 0. Output: edges giving vertex k exactly dk neighbours, or unsuccessful termination exactly when the sequence is not graphical (Corollary H). Auxiliary array c1 ... c_{d1}.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
+  { kind = "method", text = "H1 builds the column counts c_j; H2 takes n = c1 as the last vertex with positive degree, succeeding if none remain and failing if d1 >= n; H3-H4 run j from dn down to 1, each time taking the bottom row k of the current top-degree block, creating k -- n, lowering dk and the block's column count, and moving to the next block when the current one is exhausted.", at = "pf0a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.30" },
+  { kind = "cost", text = "Time roughly proportional to the number of edges, up to order n^2 (p.31).", at = "pf0a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.31" },
+  { kind = "data", text = "Implemented from steps H1-H4: reproduces the printed edges for 55544322 and agrees with the Erdos-Gallai test on all 33,089 sequences with n <= 9; one guard was needed when the block pointer reaches a row of degree 0 (no edge depends on it).", at = "pf0a:p30", standing = "observed", evidence = "research/inventory/pf0a-concepts/data/alg-h-run.txt; reading of H1-H4 from the p.30 render" },
+]
+relations = [
+  { rel = "solves", to = "graphical-degree-sequence", standing = "observed", evidence = "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "attributed-to", to = "person:vaclav-havel-mathematician", standing = "observed", evidence = "pf0a:7 p.29 cites V. Havel, Casopis pro Pestovani Matematiky 80 (1955) (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C85", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Graph algorithms (graph-theoretic aspects)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""

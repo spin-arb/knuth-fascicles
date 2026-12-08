@@ -1,0 +1,22 @@
+id = "bipartite-graph"
+label = "Bipartite graph"
+aliases = ["bigraph", "2-colorable graph", "complete bipartite graph K_{m,n}", "complete k-partite graph", "star graph"]
+type = "mathematical-object"
+summary = """A graph whose vertices split into two parts with every edge crossing between them; by Theorem 7B exactly the graphs with no odd cycle, and testable in linear time by Algorithm 7B. Section 7 also defines the complete bipartite and complete k-partite graphs and the star."""
+defined_in = ["pf0a:7"]
+occurs_in = ["pf0a:7:thm-B", "pf0a:7:alg-B"]
+content = [
+  { kind = "definition", text = "Bipartite (bigraph) = 2-partite: each edge has one endpoint in each part.", at = "pf0a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.17" },
+  { kind = "definition", text = "K_{m,n}: vertices 1..m+n with u -- v whenever u <= m < v; mn edges. Complete k-partite K_{n1,...,nk}: all edges between different parts. K_{1,n} is the star of order n+1, a free tree.", at = "pf0a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.17" },
+  { kind = "formula", text = "The direct sum K_m + K_n is isomorphic to the complement of K_{m,n} (38); more generally K_{n1} + ... + K_{nk} is the complement of K_{n1,...,nk} for k >= 2 (39), which fails for k = 1 because K_n does not denote a complete 1-partite graph, a notational inconsistency the text remarks on; K_n = K_{1,1,...,1} is complete n-partite (48).", at = "pf0a:p26", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz pp.26-27 (read on the page renders)" },
+  { kind = "definition", text = "A hypergraph is equivalent to a bipartite graph on V union E with v -- e when v is in e (its incidence bigraph).", at = "pf0a:p33", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.33" },
+]
+relations = [
+  { rel = "specialises", to = "graph-coloring", standing = "observed", evidence = "pf0a:7 p.17 (sources/registry.tsv:fasc0a.ps.gz)" },
+  { rel = "specialises", to = "graph", standing = "observed", evidence = "pf0a:7 p.17 (sources/registry.tsv:fasc0a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "05C15", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C38", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Paths and cycles'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""
