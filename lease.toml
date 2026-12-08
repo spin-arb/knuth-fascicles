@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--pf0b-readbacks-second-reader"
+holder = "claude-code"
+instance = "2684b21ebaac0f5b"
+session = "7f83483f17e9"
+claimed_at = "2026-12-08T03:10:28+00:00"
+expires = "2026-12-08T07:10:28+00:00"
+owned_paths = ["research/verify/pf0b-readbacks-second-reader/", "research/inventory/pf0b-readbacks-second-reader/", "inventory/concepts/algorithm-7-1-1c.toml", "inventory/concepts/horn-function.toml", "inventory/concepts/algorithm-7-1-1h.toml", "inventory/concepts/corollary-7-1-1c.toml", "inventory/concepts/median-graph.toml", "inventory/concepts/theorem-7-1-1f.toml", "inventory/concepts/threshold-function.toml"]
+mechanisms = ["verify:pf0b:readbacks"]
+programmes = ["reproduce-and-verify", "fascicle-inventory"]
+question = "Do the 7 provisional pf0b readback items left unattempted by the pf0b content second reading (Algorithm C on grammar (34)-(35), Algorithm H, Corollary C, median-graph examples, Theorem F construction, threshold (81)-(89)) reproduce under an independent implementation, and are their printed values read at the cited pages?"
+draws_on = ["research/verify/pf0b-content-second-reader@239fca856d451a80579ea37caff6824ffe9ce9df"]
+checkpoint = "claude/project-thread-qglmo3"
+base = "239fca856d451a80579ea37caff6824ffe9ce9df"
+released = false
