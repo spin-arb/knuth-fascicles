@@ -22,6 +22,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **definition** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 11 (draft pagination); observed): Each node keeps a frame recording the variable it branches on and the value chosen, together a 'move'. Variables are named by what they represent (for commafree codes, one variable per cyclic class, x0001 ... x1222 when m = 3) rather than by position.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.10-11
+- **definition** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/exercises/), p. 61 (draft pagination); observed): Exercise 9: branch on an item whose list length LEN(i) is minimum, ties going to the first such item; called the 'minimum remaining values' (MRV) heuristic. Exercise 10: MRV can mislead when short lists carry little information, so items named with a leading '#' are chosen only when LEN \<= 1 or nothing else remains.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.61 (exercises 9-10)
 - **assumption** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 11 (draft pagination); observed): Planning must cost less than it saves: dynamic ordering pays only with data structures that answer 'how many candidates remain for this variable?' cheaply and are cheap to update and downdate (motivating the sequential lists and reversible memory of the same section).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.11
 
@@ -37,9 +39,13 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.66
 - **method** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 68 (draft pagination); observed): FRB (failure rate based; H. Li, M. Yin and Z. Li, LIPIcs 210, 2021): each primary item keeps FR(i) (initially 0.5) and TRY(i) (initially 1); after trying to cover i, TRY increases and FR moves to FR/TRY on success or FR + (1 - FR)/TRY on failure, failure meaning another item lost its last option (eq. (123)); branch on minimum SIZE(i)/FR(i) (eq. (124)). It is dual to WTD, crediting the item tried rather than the item wiped out; after m tries FR is an odd multiple of 1/(2m+2), exact in floating point.
   Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.68
+- **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 5 (draft pagination); observed): Step X3 of Algorithm X leaves open which uncovered item to branch on, recommending the MRV heuristic of exercise 9.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.5 (step X3)
 
 ### Cost and measurements
 
+- **cost** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 8 (draft pagination); observed): Because step X3 takes the first item of minimum length, the order of primary items matters: all 16-queens solutions take 76 G mems in the natural order r1, c1, r2, c2, ... and 40 G mems in organ-pipe order, against 9 G mems for Algorithm 7.2.2W.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.8
 - **data** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 66 (draft pagination); observed): MRV's own cost is small: at most 8% of the running time in table (120) except Problem R; in Problem L about 33 G of 814.7 G is spent in step C2, and in C, O, U and W it is negligible, which invites spending more effort on the choice.
   Evidence: [fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz) p.66
 - **data** ([pf7a](https://spin-arb.github.io/knuth-fascicles/works/pf7a/) [§7.2.2.3](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/), p. 69 (draft pagination); observed): On fourteen benchmarks (table (125)) MRV (Algorithm C+) won 8, WTD 3 and FRB 3: e.g. Problem Y MRV 23.6 G, WTD 6.6 G, FRB 2.6 G; Problem J (24 independent copies of a small option set on which MRV has 'bad focus') MRV 50.3 G against 0.8 M for WTD and 1.9 M for FRB. FRB takes 11.0 G on queens-and-knights against 7.9 G for MRV.
@@ -67,6 +73,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
 | occurs | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 | occurs | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) |
+| occurs | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
+| occurs | v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -100,6 +108,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
+| [printed-pf5-pf6-draft-unknowns](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-draft-unknowns/) | `research/inventory/printed-pf5-pf6-draft-unknowns/` | 4  | 4 |
 | [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications

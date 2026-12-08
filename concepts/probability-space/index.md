@@ -22,9 +22,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **definition** ([pf5a](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) [§mpr](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/), p. 1 (draft pagination); observed): A set Omega of atomic events w with 0 \<= Pr(w) \<= 1 and sum Pr(w) = 1; an event A is a subset of Omega, with Pr(A) = sum over w in A of Pr(w) = sum over Omega of Pr(w)\[w in A\].
   Evidence: [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz) p.1
+- **assumption** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 82 (draft pagination); observed): Lemma L (the Local Lemma) is stated for events A1, ..., Am in some probability space, with a graph G on {1..m} and bounds (p1..pm).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.82
 
 ### How it works
 
+- **method** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 81 (draft pagination); observed): The probabilistic method: if Pr(X) \> 0 in some probability space then X holds in at least one case; Erdos's 1947 bound on graphs with neither G nor its complement containing a k-clique is the example.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.81
+- **method** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 89 (draft pagination); observed): Analysis of Algorithm M: equivalent traces may be identified in the probability space of the random events once each variable xk has its own stream of independent random numbers.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.89
 - **construction** ([pf5a](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) [§mpr](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/), p. 2 (draft pagination); observed): Conditioning on an event B with 0 \< Pr(B) \< 1 splits Omega into two new probability spaces, one where B always holds and one where it never does, with probabilities rescaled by Pr(B) and 1 - Pr(B); likened to the two branches of a tree.
   Evidence: [fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz) p.2
 
@@ -41,6 +47,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | v4f5 [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/) |
 | defined | v4b [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/) |
 | occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| occurs | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
+| occurs | v4b [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -63,6 +71,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [mpr-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-facets-second-reader/) | `research/crosswalk/mpr-facets-second-reader/` | 3 observation | 4 |
 | [mpr-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-first-placements/) | `research/crosswalk/mpr-first-placements/` | – | 1 |
 | [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
+| [printed-pf5-pf6-draft-unknowns](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-draft-unknowns/) | `research/inventory/printed-pf5-pf6-draft-unknowns/` | 4  | 4 |
 | [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications

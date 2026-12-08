@@ -22919,7 +22919,9 @@
     "v4b:mpr"
    ],
    "kf:occursInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "skos:broadMatch": [
     "msc2020:60A05",
@@ -22991,6 +22993,24 @@
      "kf:at": "pf5a:p14",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5a.ps.gz p.14 (exercise 14, headed with Thomas Bayes, 1763)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/#formula-3",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Lemma L's hypothesis (133) bounds a conditional probability: Pr(Ai), conditioned on the events Aj1 ... Ajk for any k >= 0 indices not adjacent to i in the lopsidependency graph G, is at most pi; the complement bars of (133) are not recoverable from the text layer, so their placement is not recorded here.",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82, display (133)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Answer 356(a) proves its hint by factoring Pr(AX | AY) into a product of conditional probabilities by the chain rule, cited as exercise MPR-14; the draft's index lists 'Chain rule for conditional probability, 254'.",
+     "kf:at": "pf6a:p254",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.254 (answer 356); index p.295"
     }
    ],
    "kf:relation": [
@@ -28641,7 +28661,9 @@
    "kf:occursInRecord": [
     "pf7a:7.2.2.3",
     "pf5c:7.2.2.1",
-    "v4f7:7.2.2.3"
+    "v4f7:7.2.2.3",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "skos:broadMatch": [
     "msc2020:68T20"
@@ -28776,6 +28798,33 @@
      "kf:at": "pf7a:p76",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc7a.ps.gz p.76"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/#method-6",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Step X3 of Algorithm X leaves open which uncovered item to branch on, recommending the MRV heuristic of exercise 9.",
+     "kf:at": "pf5c:p5",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.5 (step X3)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exercise 9: branch on an item whose list length LEN(i) is minimum, ties going to the first such item; called the 'minimum remaining values' (MRV) heuristic. Exercise 10: MRV can mislead when short lists carry little information, so items named with a leading '#' are chosen only when LEN <= 1 or nothing else remains.",
+     "kf:at": "pf5c:p61",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.61 (exercises 9-10)"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Because step X3 takes the first item of minimum length, the order of primary items matters: all 16-queens solutions take 76 G mems in the natural order r1, c1, r2, c2, ... and 40 G mems in organ-pipe order, against 9 G mems for Algorithm 7.2.2W.",
+     "kf:at": "pf5c:p8",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.8"
     }
    ],
    "kf:relation": [
@@ -30301,7 +30350,9 @@
     "v4b:mpr"
    ],
    "kf:occursInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "skos:broadMatch": [
     "msc2020:60E15"
@@ -30431,6 +30482,15 @@
      "kf:at": "pf5a:p5",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fkg-inequality/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Applied to Algorithm M: events in one layer of an empilement that share variables but are not lopsidependent are positively correlated, so the FKG inequality of exercise MPR-61, valid for the algorithm's Bernoulli-distributed variables, keeps the product of their bounds an upper bound on the empilement's probability; the draft's index lists 'FKG inequality, 89'.",
+     "kf:at": "pf6a:p89",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.89; index p.299"
     }
    ],
    "kf:relation": [
@@ -34549,13 +34609,17 @@
     "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
     "pf0b:7.1.1",
     "pf6a:7.2.2.2",
     "v4f6:7.2.2.2",
-    "v4b:7.2.2.2"
+    "v4b:7.2.2.2",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -37058,10 +37122,14 @@
    ],
    "skos:scopeNote": "Arrange two copies of each of 1..n in a row of 2n so that the two k's have exactly k entries between them. In 7.2.2 it is recast as a permutation problem on {1..n} union {-1..-n} and solved by Algorithm 7.2.2L, whose list-undo step is the germ of dancing links.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf5b:7.2.2",
@@ -45049,7 +45117,9 @@
    ],
    "kf:occursInRecord": [
     "pf5c:7.2.2.1",
-    "pf9c:7.2.2.9"
+    "pf9c:7.2.2.9",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "skos:exactMatch": [
     "oeis:A000170"
@@ -45252,6 +45322,24 @@
      "kf:at": "pf5b:p27",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 15 p.27; answer p.37"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/#construction-1",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "As exact cover: one option 'ri cj a(i+j) b(i-j)' per cell, row and column items primary and the diagonals at most once, first by slack options ('as', 'bd', 4n - 2 of them) and then by making the diagonal items secondary.",
+     "kf:at": "pf5c:p6",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz pp.6-7"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/#data-5",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "16 queens by Algorithm X: 14,772,512 solutions in 76 G mems (natural item order), 40 G mems (organ-pipe order), against 9 G mems for Algorithm 7.2.2W; making the 2 + 4l longest diagonals primary leaves 18,048 solutions for n = 16, l = 4 (2.7 G mems).",
+     "kf:at": "pf5c:p8",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.8"
     }
    ],
    "kf:relation": [
@@ -50529,7 +50617,8 @@
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [
-    "pf5b:7.2.2"
+    "pf5b:7.2.2",
+    "v4f5:7.2.2"
    ],
    "skos:relatedMatch": [
     "oeis:A000105",
@@ -50640,6 +50729,24 @@
      "kf:at": "pf5c:p42",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.42"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Exercise 75 asks for a backtrack algorithm listing the n-element connected subsets of a graph that contain a given vertex v, in a canonical breadth-first order; in the 3 x 3 grid exactly 21 connected five-element subsets contain the corner. The margin index terms are 'polyominoes' and 'pentominoes'; the draft's index lists 'Polyominoes, 34, 52'.",
+     "kf:at": "pf5b:p34",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz p.34 (exercise 75); index p.57"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/#data-3",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Answer 76: the connected n-element subsets of the n x n grid (n-omino placements) number 1, 4, 22, 113, 571, 2816, 13616, 64678, 302574 for n = 1..9; larger n are deferred to Section 7.2.3.",
+     "kf:at": "pf5b:p52",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz p.52 (answer 76); n = 1..6 recomputed by exhaustive enumeration in research/inventory/printed-pf5-pf6-draft-unknowns/data/checks-run.txt"
     }
    ],
    "kf:relation": [
@@ -51531,7 +51638,9 @@
     "v4b:mpr"
    ],
    "kf:occursInRecord": [
-    "pf6a:7.2.2.2"
+    "pf6a:7.2.2.2",
+    "v4f6:7.2.2.2",
+    "v4b:7.2.2.2"
    ],
    "skos:broadMatch": [
     "msc2020:60A05",
@@ -51603,6 +51712,33 @@
      "kf:at": "pf5a:p2",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5a.ps.gz p.2"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "The probabilistic method: if Pr(X) > 0 in some probability space then X holds in at least one case; Erdos's 1947 bound on graphs with neither G nor its complement containing a k-clique is the example.",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Lemma L (the Local Lemma) is stated for events A1, ..., Am in some probability space, with a graph G on {1..m} and bounds (p1..pm).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Analysis of Algorithm M: equivalent traces may be identified in the probability space of the random events once each variable xk has its own stream of independent random numbers.",
+     "kf:at": "pf6a:p89",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.89"
     }
    ]
   },
@@ -69372,13 +69508,17 @@
     "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
     "pf0b:7.1.1",
     "pf6a:7.2.2.2",
     "v4f6:7.2.2.2",
-    "v4b:7.2.2.2"
+    "v4b:7.2.2.2",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [
     "pf7a:7.2.2.3"
@@ -70588,7 +70728,9 @@
     "v4b:7.2.2"
    ],
    "kf:occursInRecord": [
-    "pf5c:7.2.2.1"
+    "pf5c:7.2.2.1",
+    "v4f5:7.2.2.1",
+    "v4b:7.2.2.1"
    ],
    "skos:broadMatch": [
     "msc2020:00A08",
@@ -70733,6 +70875,24 @@
      "kf:at": "pf5b:p28",
      "kf:standing": "observed",
      "kf:evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 32 p.28; answer p.40"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/#method-2",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Algorithm C (exact covering with colors) readily generates the word rectangles of Section 7.2.2.",
+     "kf:at": "pf5c:p27",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz p.27"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/#construction-2",
+     "@type": "kf:Statement",
+     "kf:kind": "construction",
+     "kf:text": "4 x 5 rectangles with at most eight distinct letters (columns from the 1000 most common four-letter words, rows from WORDS(2000)) as an MCC problem: row and column items with words' cells as colored secondary items, letter items #A..#Z and an item # of multiplicity 8; six solutions exist, and the nonsharp preference heuristic is needed to avoid binary branching on #A..#Z.",
+     "kf:at": "pf5c:p30",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc5c.ps.gz pp.30-31"
     }
    ],
    "kf:relation": [

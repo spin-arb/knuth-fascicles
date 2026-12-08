@@ -18,6 +18,11 @@ Place n queens on an n x n board with no two in the same row, column or diagonal
 
 Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
 
+### How it works
+
+- **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 6 (draft pagination); observed): As exact cover: one option 'ri cj a(i+j) b(i-j)' per cell, row and column items primary and the diagonals at most once, first by slack options ('as', 'bd', 4n - 2 of them) and then by making the diagonal items secondary.
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) pp.6-7
+
 ### Results
 
 - **theorem** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 27 (draft pagination); observed): Wraparound (toroidal) queens, where diagonals are taken modulo n, have a solution iff n is divisible by neither 2 nor 3. Necessity: summing xk + k, and then the squares of xk + k and xk - k, modulo n gives contradictions for n even and for 3 | n; sufficiency: xk = 2k mod n (1 \<= k \<= n, writing n for 0), and 3k mod n also works (Lucas 1882).
@@ -45,6 +50,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 6 p.27; answer p.36
 - **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 27 (draft pagination); observed): Queen bees (n x n honeycomb, no two in one line), a relaxation of n queens that drops one diagonal test: H(n) for n = 0..14 is 1, 1, 1, 3, 7, 23, 83, 405, 2113, 12657, 82297, 596483, 4698655, 40071743, 367854835 (Cavenagh and Wanless 2010).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 16 p.27; answer p.37
+- **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 8 (draft pagination); observed): 16 queens by Algorithm X: 14,772,512 solutions in 76 G mems (natural item order), 40 G mems (organ-pipe order), against 9 G mems for Algorithm 7.2.2W; making the 2 + 4l longest diagonals primary leaves 18,048 solutions for n = 16, l = 4 (2.7 G mems).
+  Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.8
 
 ### Limitations
 
@@ -65,6 +72,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | v4b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2/) |
 | occurs | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 | occurs | pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/) |
+| occurs | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
+| occurs | v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) |
 
 ## Neighbourhood
 
@@ -100,6 +109,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
 | [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
+| [printed-pf5-pf6-draft-unknowns](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-draft-unknowns/) | `research/inventory/printed-pf5-pf6-draft-unknowns/` | 4  | 4 |
 | [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications

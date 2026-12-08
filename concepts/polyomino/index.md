@@ -27,6 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 17 (draft pagination); observed): Symmetry of the board is removed by restricting the placements of one piece; placements isolating a region whose area is not a multiple of the piece size can be discarded beforehand.
   Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.17
+- **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 34 (draft pagination); observed): Exercise 75 asks for a backtrack algorithm listing the n-element connected subsets of a graph that contain a given vertex v, in a canonical breadth-first order; in the 3 x 3 grid exactly 21 connected five-element subsets contain the corner. The margin index terms are 'polyominoes' and 'pentominoes'; the draft's index lists 'Polyominoes, 34, 52'.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.34 (exercise 75); index p.57
 - **construction** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 16 (draft pagination); observed): Packing as exact cover: one primary item per piece and per board cell; one option per placement of a piece in any rotation or reflection, listing the piece and its cells (generated as in exercise 266).
   Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.16
 
@@ -36,6 +38,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.15
 - **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 42 (draft pagination); observed): 45 Y pentominoes tile a 15 x 15 square (first found by J. Haselgrove, 1973, when only even-area rectangles were known); 212 incongruent tilings.
   Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.42
+- **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, answers](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 52 (draft pagination); observed): Answer 76: the connected n-element subsets of the n x n grid (n-omino placements) number 1, 4, 22, 113, 571, 2816, 13616, 64678, 302574 for n = 1..9; larger n are deferred to Section 7.2.3.
+  Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.52 (answer 76); n = 1..6 recomputed by exhaustive enumeration in [`research/inventory/printed-pf5-pf6-draft-unknowns/data/checks-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/printed-pf5-pf6-draft-unknowns/data/checks-run.txt)
 
 ### Limitations
 
@@ -50,6 +54,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 | defined | v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) |
 | occurs | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| occurs | v4f5 [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2/) |
 
 ## Neighbourhood
 
@@ -80,6 +85,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [concepts-dancing-links](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-dancing-links/) | `research/inventory/concepts-dancing-links/` | 4 observation, 1 operation, 1 obstruction, 1 conjecture, 1 unknown | – |
 | [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
+| [printed-pf5-pf6-draft-unknowns](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-draft-unknowns/) | `research/inventory/printed-pf5-pf6-draft-unknowns/` | 4  | 4 |
 | [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications

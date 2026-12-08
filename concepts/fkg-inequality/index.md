@@ -18,6 +18,11 @@ For a distribution mu on subsets with mu(S) mu(T) <= mu(S union T) mu(S intersec
 
 Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
 
+### How it works
+
+- **method** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 89 (draft pagination); observed): Applied to Algorithm M: events in one layer of an empilement that share variables but are not lopsidependent are positively correlated, so the FKG inequality of exercise MPR-61, valid for the algorithm's Bernoulli-distributed variables, keeps the product of their bounds an upper bound on the empilement's probability; the draft's index lists 'FKG inequality, 89'.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.89; index p.299
+
 ### Results
 
 - **theorem** ([pf5a](https://spin-arb.github.io/knuth-fascicles/works/pf5a/) [§mpr, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/exercises/), p. 17 (draft pagination); observed): If mu(S) \>= 0, mu(S) mu(T) \<= mu(S union T) mu(S intersect T) for all S, T, and the union of the supported sets is finite, then f and g both monotone increasing under inclusion imply E(fg) \>= (E f)(E g); both decreasing gives the same; one increasing and one decreasing reverses it.
@@ -49,6 +54,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | v4f5 [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4f5/mpr/) |
 | defined | v4b [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/v4b/mpr/) |
 | occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| occurs | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
+| occurs | v4b [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -71,6 +78,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [mpr-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-facets-second-reader/) | `research/crosswalk/mpr-facets-second-reader/` | 3 observation | 4 |
 | [mpr-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-first-placements/) | `research/crosswalk/mpr-first-placements/` | – | 1 |
 | [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
+| [printed-pf5-pf6-draft-unknowns](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-draft-unknowns/) | `research/inventory/printed-pf5-pf6-draft-unknowns/` | 4  | 4 |
 | [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |
 
 ## Classifications

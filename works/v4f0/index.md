@@ -72,8 +72,10 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/)
 - [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/)
 - [Hypergraph](https://spin-arb.github.io/knuth-fascicles/concepts/hypergraph/)
+- [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/)
 - [Independent sets, vertex covers and cliques](https://spin-arb.github.io/knuth-fascicles/concepts/independent-set/)
 - [Krom clauses and Krom functions (2CNF)](https://spin-arb.github.io/knuth-fascicles/concepts/krom-function/)
+- [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/)
 - [Lemma M (intervals of a median algebra)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-1m/)
 - [Lemma 7M (majorized degree sequences stay graphical)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7m/)
 - [Median algebras and the median operation](https://spin-arb.github.io/knuth-fascicles/concepts/median-algebra/)
@@ -103,6 +105,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/)
 - [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/)
 - [Exact minimum cost via top-down, bottom-up and special chains](https://spin-arb.github.io/knuth-fascicles/concepts/top-down-bottom-up-chain-search/)
+- [2SAT](https://spin-arb.github.io/knuth-fascicles/concepts/two-sat/)
 
 ## Errata
 
