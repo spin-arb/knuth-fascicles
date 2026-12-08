@@ -11,4 +11,4 @@ question = "Does the sciencejournal.ai Lean 4 proof SB.sb3_hamiltonian_cycle (pr
 draws_on = ["research/open-questions/pf8a-ex225-sb-m3@fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"]
 checkpoint = "claude/project-thread-tgz1o0"
 base = "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"
-released = false
+released = true
