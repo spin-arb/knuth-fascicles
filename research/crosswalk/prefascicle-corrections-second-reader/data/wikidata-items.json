@@ -1,0 +1,88 @@
+{
+ "fetched": "2026-12-08",
+ "source": "https://www.wikidata.org/wiki/Special:EntityData/<QID>.json",
+ "items": {
+  "Q623317": {
+   "raw_sha256": "c702d3c94bd90512a2fb8f9b9ffd7f6404898455c93f6567c03482c009c88568",
+   "lastrevid": 2559598561,
+   "modified": "2026-10-21T22:41:30Z",
+   "label_en": "Eight queens puzzle",
+   "description_en": "mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other",
+   "aliases_en": [
+    "Eight queens problem",
+    "8 queens problem",
+    "8 queens puzzle",
+    "N queens puzzle",
+    "N queens problem"
+   ],
+   "enwiki": "Eight queens puzzle"
+  },
+  "Q2940408": {
+   "raw_sha256": "0c6921e34b8c63c6683aefe3a6883ddc88f4a7f4b1e9f60e97ca203df8da9d57",
+   "lastrevid": 2498781225,
+   "modified": "2026-05-28T15:40:04Z",
+   "label_en": "word square",
+   "description_en": "reads both horizonally and vertically",
+   "aliases_en": [],
+   "enwiki": "Word square"
+  },
+  "Q1291626": {
+   "raw_sha256": "01fcf0e0d0367d47697fd53c117ace06351e5f78127528cbf1d45d29e1cfd02e",
+   "lastrevid": 2575377021,
+   "modified": "2026-11-27T04:18:28Z",
+   "label_en": "implicant",
+   "description_en": "\"covering\" of one or more minterms in a sum of products of a boolean function in Boolean logic",
+   "aliases_en": [],
+   "enwiki": "Implicant"
+  },
+  "Q748364": {
+   "raw_sha256": "f7e3d3c8998ec8095039046fa67a950414f76998c5344aaa684abc3871a17152",
+   "lastrevid": 2552838991,
+   "modified": "2026-10-04T01:22:18Z",
+   "label_en": "substitution box",
+   "description_en": "basic component of symmetric key algorithms which performs substitution",
+   "aliases_en": [
+    "S-box"
+   ],
+   "enwiki": "S-box"
+  },
+  "Q12524": {
+   "raw_sha256": "a5e98f3c4126697696295a050399f5aceeec4833ed1b6cc56cc5a83a3ff024fc",
+   "lastrevid": 2542394819,
+   "modified": "2026-09-08T18:09:07Z",
+   "label_en": "knight's tour",
+   "description_en": "sequence of moves of a knight on a chessboard to visit each square exactly once",
+   "aliases_en": [],
+   "enwiki": "Knight's tour"
+  },
+  "Q9197353": {
+   "raw_sha256": "9c4b5e43baecf4791e77a8cea65ff8f2b457e960a4dbac9c08fb002a0aa0c023",
+   "lastrevid": 2463625379,
+   "modified": "2026-02-15T10:36:38Z",
+   "label_en": "Hamiltonian cycle",
+   "description_en": "Hamiltonian path that is a cycle",
+   "aliases_en": [
+    "Hamiltonian circuit"
+   ],
+   "enwiki": "Hamiltonian cycle"
+  },
+  "Q1539564": {
+   "raw_sha256": "1f878ca4227a3b2f86fbd14373cf645d162f8d2bb01f5963dc1aa60b43bca7a8",
+   "lastrevid": 2572547608,
+   "modified": "2026-11-20T10:02:00Z",
+   "label_en": "importance sampling",
+   "description_en": "distribution estimation technique",
+   "aliases_en": [],
+   "enwiki": "Importance sampling"
+  },
+  "Q3503249": {
+   "raw_sha256": "63dd2e0a6319f523b4d0c3eb81e54089cc3c10338548a248be40571aee160dfe",
+   "lastrevid": 2336042988,
+   "modified": "2025-04-08T22:08:54Z",
+   "label_en": "Langford pairing",
+   "description_en": "Sequence of integers",
+   "aliases_en": [],
+   "enwiki": "Langford pairing"
+  }
+ }
+}
