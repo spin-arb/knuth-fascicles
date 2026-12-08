@@ -1,0 +1,41 @@
+concept	scheme	code	match	verdict	new_match	page	note
+algorithm-7-2-2-3n	msc2020	68Q25	broadMatch	agree		pp.99, 102-103	Algorithm N solves any CSP preserved by a k-ary NU polymorphism and, for fixed k, runs in polynomial time (p.99; step N5 performed O(n^(k-1)) times per constraint, p.103): an algorithm with its complexity analysis
+algorithm-7-2-2-3n	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.102	an online solver taking f-invariant constraints one at a time and maintaining a compact stub of all solutions: a constraint-solving method
+algorithm-7-2-2-3v	msc2020	68Q25	broadMatch	agree		p.106	visits every solution in lexicographic order with polynomial-time delay between visits, given polynomial operations for fixing a variable
+algorithm-7-2-2-3v	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.106	enumerates the solutions of a CSP (steps V1-V4)
+clone-of-operations	msc2020	08A40	broadMatch	agree		pp.94-95	the clone of a set of operations O is the set of operations expressible as terms over O (p.94); Post's clones on {0,1} (p.95): clone theory sits in this class
+clone-of-operations	msc2020	08A70	relatedMatch	agree		pp.95-96	Pol(Gamma) is always a clone and closed sets of relations are relational clones, used for CSP tractability (pp.95-96): a secondary, computer-science placement
+connected-row-convex-constraint	msc2020	68Q25	broadMatch	agree		pp.84-85	CRC constraints are solved without backtracking after path consistency (Theorem R, p.85) and their CSPs 'can be solved in polynomial time' (p.85)
+connected-row-convex-constraint	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.85	a binary constraint family (rows and columns convex, 1s kingwise connected) for which CSPs are tractable
+csp-indicator-problem	msc2020	08A70	broadMatch	agree		pp.87-90	the indicator problem I_k(Gamma) is a CSP whose solutions are the k-ary polymorphisms of Gamma and which yields gadgets (pp.87-88): universal algebra applied to computing
+csp-indicator-problem	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.87	'the problem of finding all polymorphisms for a given CSP is itself a CSP, called the indicator problem'
+csp-polymorphism	msc2020	08A70	broadMatch	agree		pp.86-88	operations preserving the relations of a CSP, which 'give us a key to understanding why CSPs can sometimes be solved efficiently' (p.86)
+csp-polymorphism	msc2020	08A40	relatedMatch	agree		pp.86, 95	a polymorphism is a k-ary operation on D (p.86) and Pol(Gamma) is a clone (p.95); relatedMatch is a defensible conservative call, broadMatch also defensible (the record clone-of-operations takes 08A40 as broadMatch)
+csp-polymorphism	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.86	polymorphisms of a CSP: every constraint of the CSP is preserved
+galois-connection	msc2020	06A15	broadMatch	agree		pp.92-93	polarities between subsets of A and B induced by a relation, closures, and the order-reversing correspondence 'called a Galois connection' (p.93); the class also covers closure operators, so it is broader
+galois-connection	msc2020	08A70	relatedMatch	agree		p.95	the Pol-Inv polarity ('relation x is preserved by operation y') pairs closed sets of relations with clones in the CSP theory
+implicational-constraint	msc2020	68Q25	broadMatch	agree		pp.80-82	CSPs of implicational constraints are solved or proved unsatisfiable in linear time (Theorem I, p.80; linear-time analysis p.82)
+implicational-constraint	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.80	a family of binary constraints (complete, correspondence, two-fan; '0/1/all')
+lemma-7-2-2-3m	msc2020	08A70	broadMatch	agree		p.104	if R has a Maltsev polymorphism, any subset with the same forkings is a seed of R; used for the compact Maltsev stubs of CSP solving (pp.104-105)
+lemma-7-2-2-3n	msc2020	08A70	broadMatch	agree		pp.99-101	if R has a k-ary NU polymorphism, any subset with the same (k-1)-wise projections is a seed (p.99); basis of stubs and Algorithm N (pp.100-102)
+lemma-7-2-2-3r	msc2020	68Q25	broadMatch	agree		p.84	path consistent row convex binary CSPs have a global solution 'found in O(n^2) steps'
+maltsev-operation	msc2020	08B05	broadMatch	agree		p.103	a ternary operation with f(x,x,y) = y = f(y,x,x) (198): the Mal'tsev identities that name this class
+maltsev-operation	msc2020	08A70	relatedMatch	agree		pp.103-105	Maltsev polymorphisms give compact stubs and Algorithm M for CSPs
+max-closed-constraint	msc2020	68Q25	broadMatch	agree		pp.82-83	CSPs of max-closed constraints are solved backtrack-free by weak domain filtering (143), with running time 'clearly polynomial in the size of the input' (p.83)
+max-closed-constraint	msc2020	06A12	relatedMatch	agree		p.83	the generalisation from total order to a partial order with least upper bounds, 'called a semilattice' (p.83; semilattice-closed CSPs p.84): secondary
+max-closed-constraint	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.82	a family of constraints on ordered domains closed under componentwise max
+near-unanimity-operation	msc2020	08B05	broadMatch	agree		pp.97-98	NU, WNU and lax WNU operators are defined by identities (182), (183), alongside lax Taylor terms and lax Maroti pairs (p.98): Mal'tsev-type conditions
+near-unanimity-operation	msc2020	08A70	relatedMatch	agree		p.97	LWNU polymorphisms are the tractability criterion of Theorem D
+path-consistency	msc2020	68T20	broadMatch	agree		p.84	a consistency condition and filtering procedure ('analogous to Algorithm D') for binary CSPs, stronger than domain consistency
+path-consistency	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		p.84	constraint propagation on binary relations between every pair of variables
+potent-relation-set	msc2020	68Q17	broadMatch	agree		pp.90-91	a set of relations whose only polymorphisms are projections gives a universal gadget, so 'the family of all CSPs based on S is NP-complete' (p.90; also p.91 for the ternary shortcut)
+potent-relation-set	msc2020	08A70	relatedMatch	agree		p.90	defined through polymorphisms and indicator problems: a universal-algebraic criterion for hardness
+theorem-7-2-2-3d	msc2020	68Q17	broadMatch	agree		pp.96-97	CSPs over Gamma are solvable by a known polynomial-time algorithm if Gamma has an LWNU polymorphism, otherwise NP-complete (p.97), after Ladner's NP-intermediate problems and Schaefer's dichotomy (p.97)
+theorem-7-2-2-3d	msc2020	08A70	relatedMatch	agree		p.97	the NP-complete half 'follows from advanced theories of universal algebra'
+theorem-7-2-2-3d	acm-ccs-2012	10003752.10003790.10003795	relatedMatch	agree		p.97	a complexity classification of constraint languages; relatedMatch, since the theorem's subject is complexity rather than constraint programming as such
+theorem-7-2-2-3f	msc2020	08A40	broadMatch	agree		pp.91-92	potency (Pol(Gamma) is the clone of projections) is decided by the d-ary indicator problem alone; the proof works with essential arity of operations (p.91) and exercise 420 (p.92)
+theorem-7-2-2-3f	msc2020	68Q17	relatedMatch	agree		p.91	potency implies NP-completeness (p.91); the theorem gives one finite test for it
+theorem-7-2-2-3i	msc2020	68Q25	broadMatch	agree		pp.80-82	'Every CSP whose constraints all are implicational can be solved or proved unsatisfiable in linear time' (p.80), with the running-time argument on p.82
+theorem-7-2-2-3i	acm-ccs-2012	10003752.10003790.10003795	broadMatch	agree		pp.80-81	solving implicational CSPs by domain refinement, an implication digraph and Tarjan's strong components
+theorem-7-2-2-3p	msc2020	06A15	broadMatch	agree		p.93	one-to-one inclusion-reversing correspondence between closed subsets of A and of B, 'called a Galois connection'
+theorem-7-2-2-3r	msc2020	68Q25	broadMatch	agree		p.85	after path consistency, satisfiable CRC CSPs meet Lemma R's hypotheses, so a solution follows without backtracking in polynomial time
