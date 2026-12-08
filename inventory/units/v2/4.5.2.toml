@@ -5,7 +5,7 @@ title = "The Greatest Common Divisor"
 parent = "v2:4.5"
 pages = "333-356"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.5.2:alg-A", label = "Algorithm 4.5.2A", page = "337", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.5.2:alg-B", label = "Binary gcd (secondary identification of Algorithm 4.5.2B)", page = "338", standing = "provisional", evidence = "sources/registry.tsv:2-appc.ps.gz (observed Algorithm B page); sources/registry.tsv:apache-arithmetic-utils-509c72c lines 39-41 and 113-116 (secondary name correspondence)" },

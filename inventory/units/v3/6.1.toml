@@ -5,7 +5,7 @@ title = "Sequential Searching"
 parent = "v3:6"
 pages = "396-409"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:6.1:alg-Q", label = "Algorithm 6.1Q", page = "397", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:6.1:alg-S", label = "Algorithm 6.1S", page = "396", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },

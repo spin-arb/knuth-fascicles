@@ -29,6 +29,8 @@ from .refs import (
     units_by_section,
 )
 
+# incorporated_into values that are not unit locators (inventory/README.md, Lineage)
+LINEAGE_SENTINELS = {"unknown": "unknown", "none": "none (a hardcover volume)", "pending": "pending (announced, not yet published)"}
 KIND_LABEL = {"volume": "Volume", "fascicle": "Fascicle", "pre-fascicle": "Pre-fascicle", "other": "Work"}
 
 SCHEMES = {
@@ -278,7 +280,7 @@ class Site:
         self.incorporated_from = defaultdict(list)
         for u in inv.units.values():
             t = (u.get("incorporated_into") or "").strip()
-            if t and t != "unknown":
+            if t and t not in LINEAGE_SENTINELS:
                 self.incorporated_from[t].append(u)
 
     def page(self, *a, **k) -> Page:
@@ -536,7 +538,7 @@ class Site:
         seen = set()
         for u in w.units:
             t = (u.get("incorporated_into") or "").strip()
-            if t and t != "unknown":
+            if t and t not in LINEAGE_SENTINELS:
                 tw = t.split(":")[0]
                 key = ("into", tw)
                 if key in seen:
@@ -620,7 +622,7 @@ class Site:
             pairs.append(("Parent", self.unit_ref(pi, exclude=u.id)))
         inc = (u.get("incorporated_into") or "").strip()
         if inc:
-            v = self.unit_ref(inc, exclude=u.id) if inc != "unknown" else "unknown"
+            v = self.unit_ref(inc, exclude=u.id) if inc not in LINEAGE_SENTINELS else LINEAGE_SENTINELS[inc]
             if u.comments.get("incorporated_into"):
                 v += f" — {u.comments['incorporated_into']}"
             pairs.append(("Incorporated into", v))
@@ -1335,7 +1337,7 @@ class Site:
         seen = set()
         for u in self.inv.units.values():
             t = (u.get("incorporated_into") or "").strip()
-            if t and t != "unknown":
+            if t and t not in LINEAGE_SENTINELS:
                 k = (u.work, t.split(":")[0], "inc")
                 st = self.standing_of(u, "incorporated_into") or "observed"
                 edges.append({"from": u.work, "to": t.split(":")[0], "rel": f"§{u.section} incorporated into §{t.split(':', 1)[1]}", "basis": f"{self.ulink(u, True)}: {u.comments.get('incorporated_into', 'unit record')}", "standing": st, "kind": "incorporated"})

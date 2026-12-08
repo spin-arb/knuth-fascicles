@@ -7,7 +7,7 @@ pages = "0-56"
 exercise_pages = "57-78"
 answer_pages = "79-135"
 editions = ["pf1b pre-fascicle 1b, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2008)"]
-incorporated_into = "v4a:7.1.4"  # provisional; basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; Volume 4A and Fascicle 1 pagination not established
+incorporated_into = "v4f1:7.1.4"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f1:7.1.4 keys every subsection to this draft (draft = pf1b:7.1.4) and v4a:7.1.4 names v4f1:7.1.4 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.4: Binary decision diagrams' and section-number match; was v4a:7.1.4 before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "Section heading 7.1.4 and opening epigraph", page = "0", level = 1, evidence = "sources/registry.tsv:fasc1b.ps.gz p.0" },
   { title = "BDD virtues", page = "4", level = 1, evidence = "sources/registry.tsv:fasc1b.ps.gz run-in heading p.4" },

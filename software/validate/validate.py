@@ -36,6 +36,11 @@ person        a person registry row (inventory/vocabularies/people/people.tsv) i
               a relation misuses a person (attributed-to/named-after must target person:, and only
               they may)
 person-ref    a person: relation target has no row in the person registry
+lineage       a unit's incorporated_into breaks the lineage rule (inventory/README.md, Lineage):
+              'none' on a hardcover volume's unit and only there, otherwise 'pending', 'unknown'
+              or a unit locator with a record if its work is inventoried; a draft_predecessor or
+              fascicle_predecessor whose unit does not name this one back; an aligned_from that
+              is not a recorded pre-fascicle unit
 inverse       a unit's defines/uses and the concepts' defined_in/occurs_in disagree: a concept
               whose defined_in names the unit belongs in its defines, one whose occurs_in (only)
               names it in its uses, and every entry naming a concept record must be so backed
@@ -51,6 +56,8 @@ import tomllib
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+HARDCOVER_WORKS = {"v1", "v2", "v3", "v4a", "v4b"}
+LINEAGE_SENTINELS = {"none", "pending", "unknown"}
 REPO = HERE.parent.parent
 
 STANDINGS = {"observed", "provisional", "conjecture", "unknown"}
@@ -279,7 +286,11 @@ class Inventory:
             rep.add(path, "id", f"id '{d['id']}' should be '{d['work']}:{d['section']}'")
         self.register(self.units, d["id"], path)
         check_locator(path, d["parent"], "parent", rep, ("work", "unit"))
-        check_locator(path, d["incorporated_into"], "incorporated_into", rep, ("unit",))
+        if d["incorporated_into"] not in LINEAGE_SENTINELS:
+            if d["incorporated_into"] == "":
+                rep.add(path, "lineage", "incorporated_into '' is retired: 'none', 'pending', 'unknown' or a unit")
+            else:
+                check_locator(path, d["incorporated_into"], "incorporated_into", rep, ("unit",))
         for x in d["cross_refs"]:
             if not (isinstance(x, str) and RE_PRINTED_REF.match(x)):
                 check_locator(path, x, "cross_refs entry", rep)
@@ -483,11 +494,36 @@ class Inventory:
                 for c in d[key]:
                     self.concept_ref(path, c, key)
         self.inverse()
+        self.lineage()
         for path, n, row in self.errata_rows:
             self.unit_ref(path, row["unit"], f"line {n} unit")
             for c in filter(None, (x.strip() for x in row["concepts"].split(","))):
                 self.concept_ref(path, c, f"line {n} concepts")
 
+
+    def lineage(self) -> None:
+        """Draft -> printed fascicle -> hardcover links agree (inventory/README.md, Lineage)."""
+        by_id = {d["id"]: d for _, d in self.unit_records}
+        for path, d in self.unit_records:
+            uid, inc = d["id"], d["incorporated_into"]
+            hard = d["work"] in HARDCOVER_WORKS
+            if hard and inc != "none":
+                self.rep.add(path, "lineage", f"a hardcover volume's unit has incorporated_into '{inc}', not 'none'")
+            elif not hard and inc == "none":
+                self.rep.add(path, "lineage", "'none' is for hardcover volumes' units; use 'pending' or 'unknown'")
+            elif isinstance(inc, str) and inc not in LINEAGE_SENTINELS and locator_kind(inc) == "unit":
+                if inc.split(":")[0] in self.inventoried_works and inc not in self.units:
+                    self.rep.add(path, "lineage", f"incorporated_into '{inc}' has no record")
+            for key in ("draft_predecessor", "fascicle_predecessor"):
+                p = d.get(key)
+                if p is None:
+                    continue
+                back = by_id.get(p, {}).get("incorporated_into")
+                if back != uid:
+                    self.rep.add(path, "lineage", f"{key} '{p}' has incorporated_into '{back}', not '{uid}'")
+            a = d.get("aligned_from")
+            if a is not None and not (a in self.units and a.startswith("pf")):
+                self.rep.add(path, "lineage", f"aligned_from '{a}' is not a recorded pre-fascicle unit")
 
     def inverse(self) -> None:
         """Units' defines/uses agree with the concepts' defined_in/occurs_in, both ways."""

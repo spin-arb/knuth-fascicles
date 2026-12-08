@@ -5,7 +5,7 @@ title = "Depth-first search"
 parent = "v4f7:preface"
 pages = "vi-ix"  # roman preface pages as in the draft; err4f7 keys vi, viii, ix (and x, xi for 7.5.1) name these items or lines
 editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
-incorporated_into = "unknown"  # an excerpt printed ahead of its section; the section itself is planned for a later volume
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): an excerpt printed ahead of its section; 7.4.1.2 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed volume contains the section; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 aligned_from = "pf7a:7.4.1.2"  # the draft unit this printed unit is aligned to, page for page
 algorithms = [
   { id = "v4f7:7.4.1.2:alg-T", label = "Algorithm T (Strong components)", page = "viii-ix", steps = "see step list", draft_item = "pf7a:7.4.1.2:alg-T", standing = "provisional", evidence = "draft page of pf7a:7.4.1.2:alg-T under the page identity of research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv" }

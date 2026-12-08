@@ -5,7 +5,7 @@ title = "Tableaux and Involutions"
 parent = "v3:5.1"
 pages = "47-73"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.1.4:alg-D", label = "Algorithm 5.1.4D", page = "50", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:5.1.4:alg-G", label = "Algorithm 5.1.4G", page = "69", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },

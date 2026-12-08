@@ -7,7 +7,7 @@ pages = "1-22"
 exercise_pages = "22-28"
 answer_pages = "29-42"
 editions = ["pf9b draft of 05 November 2026"]
-incorporated_into = "unknown"  # a pre-fascicle precedes Volume 4C; not yet incorporated
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.2.2.8 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; Pre-Fascicle 9b is offered 'for alpha-testing'; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "The Enigma", page = "1" },
   { title = "The Bombes", page = "6" },

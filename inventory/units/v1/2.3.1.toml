@@ -5,7 +5,7 @@ title = "Traversing Binary Trees"
 parent = "v1:2.3"
 pages = "318-334"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v1:2.3.1:alg-A", label = "Algorithm 2.3.1A", page = "571", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
   { id = "v1:2.3.1:alg-C", label = "Algorithm 2.3.1C", page = "329-330,570", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },

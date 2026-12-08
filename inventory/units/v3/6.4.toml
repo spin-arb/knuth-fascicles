@@ -5,7 +5,7 @@ title = "Hashing"
 parent = "v3:6"
 pages = "513-559"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:6.4:alg-A", label = "Algorithm 6.4A", page = "729-730", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:6.4:alg-C", label = "Algorithm 6.4C", page = "521-522", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },

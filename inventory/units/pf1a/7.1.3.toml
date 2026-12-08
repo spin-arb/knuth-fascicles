@@ -7,7 +7,7 @@ pages = "1-51"
 exercise_pages = "52-70"
 answer_pages = "71-108"
 editions = ["pf1a pre-fascicle 1a, zeroth printing (revision 6), 22 December 2008 (copyright page; copyright 2006)"]
-incorporated_into = "v4a:7.1.3"  # provisional; basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; Volume 4A pagination not established
+incorporated_into = "v4f1:7.1.3"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f1:7.1.3 keys every subsection to this draft (draft = pf1a:7.1.3) and v4a:7.1.3 names v4f1:7.1.3 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.1.3: Bitwise tricks and techniques' and section-number match; was v4a:7.1.3 before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "Enriched arithmetic", page = "2", level = 1, evidence = "sources/registry.tsv:fasc1a.ps.gz run-in heading p.2" },
   { title = "Packing and unpacking", page = "4", level = 1, evidence = "sources/registry.tsv:fasc1a.ps.gz run-in heading p.4" },

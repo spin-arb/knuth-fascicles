@@ -5,7 +5,7 @@ title = "Path length"
 parent = "v1:2.3.4"
 pages = "399-406"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v1:2.3.4.5:alg-H", label = "Algorithm 2.3.4.5H", page = "596", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" }
 ]

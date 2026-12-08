@@ -5,7 +5,7 @@ title = "What Is a Random Sequence?"
 parent = "v2:3"
 pages = "149-184"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:3.5:alg-L", label = "Algorithm 3.5L", page = "173", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:3.5:alg-W", label = "Algorithm 3.5W", page = "164", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" }

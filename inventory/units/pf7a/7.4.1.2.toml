@@ -5,7 +5,7 @@ title = "Depth-first search"  # planned title; p.vi-vii: 'Section 7.4.1.2 (“De
 parent = "pf7a:7.4.1"
 pages = "vi-ix"  # preface pages of pf7a
 editions = ["pf7a alpha-test pre-fascicle dated December 5, 2024 (title page)"]
-incorporated_into = "unknown"  # a foretaste printed in the preface of a draft of 7.2.2.3
+incorporated_into = "v4f7:7.4.1.2"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f7:7.4.1.2 is aligned to this draft page for page (aligned_from; draft_item keys); earlier basis: a foretaste printed in the preface of a draft of 7.2.2.3; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 algorithms = [
   { id = "pf7a:7.4.1.2:alg-T", label = "Algorithm T (Strong components)", page = "viii-ix", steps = "see step list", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.viii-ix; Index to Algorithms and Theorems p.262" }
 ]

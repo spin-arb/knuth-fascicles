@@ -143,6 +143,9 @@ BREAKS = [
     ("person", "people", "", "person:r-tarjan\tRobert Tarjan\tQ92638\tobserved\tsame item twice\n"),
     ("person-ref", "concept", '"person:h-hitotumatu"', '"person:h-hitotsumatsu"'),
     ("concept-ref", "concept", 'to = "exact-cover-problem"', 'to = "mathworld:ExactCoverProblem"'),
+    ("lineage", "unit", 'incorporated_into = "v4b:7.2.2.1"', 'incorporated_into = "none"'),
+    ("lineage", "unit", 'incorporated_into = "v4b:7.2.2.1"', 'incorporated_into = ""'),
+    ("lineage", "unit", 'incorporated_into = "v4b:7.2.2.1"', 'incorporated_into = "v4b:7.2.2.1"\ndraft_predecessor = "pf5c:7.2.2.1"'),
     ("duplicate-id", "exercises", "", "v4f5:7.2.2.1:ex-1\t1\t70\tobserved\tsources/registry.tsv:x p.70\n"),
 ]
 

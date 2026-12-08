@@ -5,7 +5,7 @@ title = "The Classical Algorithms"
 parent = "v2:4.3"
 pages = "265-284"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.3.1:alg-A", label = "Algorithm 4.3.1A", page = "266", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.3.1:alg-A′", label = "Algorithm 4.3.1A′", page = "623", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },

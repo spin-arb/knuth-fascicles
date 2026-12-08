@@ -5,7 +5,7 @@ title = "Internal Sorting"
 parent = "v3:5"
 pages = "73-180"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.2:alg-B", label = "Algorithm 5.2B", page = "617", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },
   { id = "v3:5.2:alg-C", label = "Algorithm 5.2C", page = "76", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" },

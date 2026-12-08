@@ -5,7 +5,7 @@ title = "Manipulation of Power Series"
 parent = "v2:4"
 pages = "525-537"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.7:alg-G", label = "Algorithm 4.7G", page = "720", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.7:alg-L", label = "Algorithm 4.7L", page = "527-528", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },

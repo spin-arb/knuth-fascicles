@@ -5,7 +5,7 @@ title = "Front matter (title, copyright, contents and other roman pages)"
 parent = "v4a"
 pages = "unknown (roman pages i-iv and the contents, xv-xvi in the sample)"  # publisher's contents start pages (research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf); ends = next start minus 1
 editions = ["Volume 4A first edition (2011), as corrected through all4a-pre.ps.gz (to 2022) and err4a.textxt (since 2022); page keys from those errata heads and the publisher's contents"]
-incorporated_into = "unknown"
+incorporated_into = "none"
 subsections = []
 algorithms = []
 programs = []

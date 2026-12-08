@@ -5,7 +5,7 @@ title = "Networks for Sorting"
 parent = "v3:5.3"
 pages = "219-248"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v3:5.3.4:alg-T", label = "Algorithm 5.3.4T", page = "238", standing = "observed", evidence = "sources/registry.tsv:3-appc.ps.gz (Appendix C index)" }
 ]

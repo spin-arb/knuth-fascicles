@@ -8,7 +8,7 @@ exercise_pages = "31-45"
 answer_pages = "46-75"
 index_pages = "76-81"
 editions = ["pf4a pre-fascicle 4a, zeroth printing (revision 15), 28 October 2005 (title verso; copyright 2004)"]
-incorporated_into = "v4a:7.2.1.6"  # provisional; basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; Volume 4A pagination not established
+incorporated_into = "v4f4:7.2.1.6"  # provisional; immediate next stage (inventory/README.md, Lineage); basis: v4f4:7.2.1.6 names this draft as draft_predecessor and v4a:7.2.1.6 names v4f4:7.2.1.6 as fascicle_predecessor; earlier basis: title page 'A draft of Section 7.2.1.6: Generating all trees' and section-number match; was v4a:7.2.1.6 before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "7.2.1.6. Generating all trees", page = "0", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.0" },
   { title = "*Gray codes for trees", page = "6", level = 1, evidence = "sources/registry.tsv:fasc4a.ps.gz run-in heading p.6" },

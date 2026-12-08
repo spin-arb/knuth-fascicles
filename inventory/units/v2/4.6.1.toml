@@ -5,7 +5,7 @@ title = "Division of Polynomials"
 parent = "v2:4.6"
 pages = "420-439"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.6.1:alg-C", label = "Algorithm 4.6.1C", page = "428-429", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.6.1:alg-D", label = "Algorithm 4.6.1D", page = "421", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },

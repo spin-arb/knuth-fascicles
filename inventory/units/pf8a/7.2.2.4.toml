@@ -7,7 +7,7 @@ pages = "1-48"
 exercise_pages = "49-71"
 answer_pages = "72-125"
 editions = ["pf8a zeroth printing (revision -48), 08 May 2026"]
-incorporated_into = "unknown"  # a pre-fascicle precedes Volume 4C; not yet incorporated
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.2.2.4 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; Pre-Fascicle 8a is offered 'for alpha-testing'; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = [
   { title = "Hamiltonian paths in antiquity", page = "2" },
   { title = "A greedy heuristic", page = "6" },

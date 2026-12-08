@@ -5,7 +5,7 @@ title = "Evaluation of Polynomials"
 parent = "v2:4.6"
 pages = "485-525"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v2:4.6.4:alg-C", label = "Algorithm 4.6.4C", page = "713", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },
   { id = "v2:4.6.4:alg-D", label = "Algorithm 4.6.4D", page = "489", standing = "observed", evidence = "sources/registry.tsv:2-appc.ps.gz (Appendix C index)" },

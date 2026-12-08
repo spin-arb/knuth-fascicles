@@ -5,7 +5,7 @@ title = "Bipartite matching"
 parent = "v4f7:preface"
 pages = "ix-xi"  # roman preface pages as in the draft; err4f7 keys vi, viii, ix (and x, xi for 7.5.1) name these items or lines
 editions = ["v4f7 first printing, February 2025 (err4f7.textxt Breaking News heading, line 2624), xiv+281 pp. (taocp.html)"]
-incorporated_into = "unknown"  # an excerpt printed ahead of its section; the section itself is planned for a later volume
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): an excerpt printed ahead of its section; 7.5.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed volume contains the section; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 aligned_from = "pf7a:7.5.1"  # the draft unit this printed unit is aligned to, page for page
 algorithms = [
   { id = "v4f7:7.5.1:alg-H", label = "Algorithm H (Maximum bipartite matching)", page = "x-xi", steps = "see step list", draft_item = "pf7a:7.5.1:alg-H", standing = "observed", evidence = "sources/registry.tsv:err4f7.textxt keys err4f7.textxt:14, err4f7.textxt:15 name it on this printed page; research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv" }

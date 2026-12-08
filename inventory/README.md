@@ -59,7 +59,7 @@ Knuth's own names are primary keys wherever he gives them: "Algorithm 7.2.2.1X" 
 and the corresponding hardcover section are **different units** joined by an `incorporated_into`
 relation (Fascicles 0–4 became Volume 4A in 2011, 5–6 became 4B in 2022, 7 is the start of 4C),
 because pages, exercise numbers and wording changed between them, and errata are keyed to one or
-the other.
+the other. A pre-fascicle draft is a third unit, one stage earlier (see Lineage, below).
 
 ## Unit records: `units/<work>/<section>.toml`
 
@@ -95,6 +95,37 @@ one whose `occurs_in` but not `defined_in` names it is in its `uses`, and every 
 concept record is backed that way. The validator's `inverse` rule enforces this; after adding or
 moving a locator, `python3 -I research/inventory/unit-concept-backfill/tools/backfill.py --write`
 derives the other side (decided 8 December 2026; research/inventory/unit-concept-backfill/).
+
+### Lineage: draft, printed fascicle, hardcover
+
+The same section can have up to three unit records, one per stage: a pre-fascicle draft (`pf*`),
+a printed fascicle (`v4f*`, `v1f1`) and a hardcover volume (`v1`, `v2`, `v3`, `v4a`, `v4b`).
+
+- `incorporated_into` names the section's **immediate next published stage**: a draft names the
+  printed fascicle unit that published it (`pf5c:7.2.2.1` → `v4f5:7.2.2.1`), a printed fascicle
+  unit names the hardcover unit (`v4f5:7.2.2.1` → `v4b:7.2.2.1`). A draft names a hardcover unit
+  directly only when no printed fascicle carried the section. A work record names a work.
+- Its value is a unit locator, or one of three words that are not interchangeable:
+  `"none"` on every unit of a hardcover volume, the last stage the inventory models;
+  `"pending"` when Knuth has announced the later stage but not published it, with the pinned
+  source in a trailing comment (taocp.html's outline of the remaining subvolumes, its "MMIX will
+  also take the place of MIX in all subsequent editions"); `"unknown"` when not established (for
+  example a fascicle's preface or index, which no hardcover section reprints as such).
+- `draft_predecessor` (on a printed fascicle unit: its draft) and `fascicle_predecessor` (on a
+  hardcover unit: its printed fascicle unit) are optional inverses of `incorporated_into`;
+  where present, the unit they name must name this unit back.
+- `aligned_from` (optional) names the pre-fascicle unit whose pagination this record's page and
+  item locators were derived from. It is method provenance, not lineage, and may skip a stage
+  (`v4a:7.1.1` is aligned from `pf0b:7.1.1` through `v4f0:7.1.1`).
+
+The validator's `lineage` rule enforces the value set, the hardcover `"none"`, the inverses and
+`aligned_from`. Decided 8 December 2026 (research/ontology/unit-lineage/): 225 records migrated
+in the same change: `""` (v1-v3) and `"unknown"` (v4a, v4b) became `"none"` (185 records); 15 drafts that
+skipped their printed fascicle or said `"unknown"` although the printed unit names them
+(pf0b-pf4b, pf7a's two excerpts) now name the printed unit; v4f2:7.2 and v4f2:7.2.1 name their
+v4a units; 23 records of v4f7, v1f1 and pf8a-pf14a (their work records included) became `"pending"`. Migrated locator and `"pending"` lines say what they were (locators keep
+their earlier basis); research/ontology/unit-lineage/data/migration.tsv lists every old and new
+line. `""` is retired.
 
 ### Located exercises: `units/<work>/<section>.exercises.tsv`
 
@@ -259,7 +290,7 @@ the `ontology-design` programme when a real distinction is being lost.
 | `counts` | concept → sequence concept or `oeis:` id | the sequence enumerates instances of the concept |
 | `exemplifies` | puzzle/example → concept | an instance used to teach the concept |
 | `attributed-to` / `named-after` | concept → `person:` id | history and naming, from Knuth's historical notes; only these two relations take a person |
-| `incorporated-into` | unit → unit | fascicle section to hardcover section |
+| `incorporated-into` | unit → unit | a section's next published stage: draft to printed fascicle, fascicle to hardcover (Lineage) |
 | `corrects` | erratum → unit item | the erratum changes that item (see errata) |
 
 External mappings use the **SKOS mapping properties** (`exactMatch`, `closeMatch`, `broadMatch`,

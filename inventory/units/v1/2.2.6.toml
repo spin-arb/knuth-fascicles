@@ -5,7 +5,7 @@ title = "Arrays and Orthogonal Lists"
 parent = "v1:2.2"
 pages = "298-308"
 editions = ["unknown (the sheet is undated; registry Last-Modified 2011-01-07)"]
-incorporated_into = ""
+incorporated_into = "none"
 algorithms = [
   { id = "v1:2.2.6:alg-G", label = "Algorithm 2.2.6G", page = "557", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" },
   { id = "v1:2.2.6:alg-S", label = "Algorithm 2.2.6S", page = "304-305", standing = "observed", evidence = "sources/registry.tsv:1-appc.ps.gz (Appendix C index)" }

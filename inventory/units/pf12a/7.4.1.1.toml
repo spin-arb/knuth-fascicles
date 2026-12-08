@@ -7,7 +7,7 @@ pages = "1-2"
 exercise_pages = "2"
 answer_pages = "25"
 editions = ["pf12a zeroth printing (revision -76), 18 Sep 2026"]
-incorporated_into = "unknown"  # a pre-fascicle precedes its hardcover volume; not yet incorporated
+incorporated_into = "pending"  # observed: taocp.html (sources/registry.tsv, sha256 bf8700b1): 7.4.1.1 is in the outline of 'the remaining subvolumes, currently in preparation'; no printed fascicle contains it; was unknown before 2026-12-08 (research/ontology/unit-lineage)
 subsections = []
 algorithms = [
 
