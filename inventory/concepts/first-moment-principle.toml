@@ -13,5 +13,11 @@ content = [
 relations = [
   { rel = "specialises", to = "markovs-inequality", standing = "observed", evidence = "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): the integer-valued case of the general tail bound" },
 ]
-facets = []  # not yet placed; classification-crosswalk work
+facets = [
+  { scheme = "msc2020", code = "05D40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: the first moment method of the probabilistic method" },
+  { scheme = "msc2020", code = "60E15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: it is Markov's inequality at s = 1 for integer-valued X" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: used to bound combinatorial counts" },
+  { scheme = "wikidata", code = "Q3333679", match = "broadMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Probabilistic method' is about Q3333679 ('probabilistic method') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the probabilistic method, of which the first moment method is a basic tool; no item for the first moment method was found by title" },
+  { scheme = "wikipedia", code = "en:Probabilistic method", match = "broadMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q3333679 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet" }
+]
 merged_into = ""

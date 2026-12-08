@@ -20,5 +20,12 @@ relations = [
   { rel = "attributed-to", to = "person:p-w-kasteleyn", standing = "observed", evidence = "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)" },
   { rel = "attributed-to", to = "person:j-ginibre", standing = "observed", evidence = "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)" },
 ]
-facets = []  # not yet placed; classification-crosswalk work
+facets = [
+  { scheme = "msc2020", code = "60E15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a correlation inequality" },
+  { scheme = "msc2020", code = "06D99", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Distributive lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: stated on the distributive lattice of subsets" },
+  { scheme = "msc2020", code = "05D40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a standard tool of the probabilistic method" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a combinatorial correlation inequality" },
+  { scheme = "wikidata", code = "Q1784730", match = "exactMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'FKG inequality' is about Q1784730 ('FKG inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the same inequality" },
+  { scheme = "wikipedia", code = "en:FKG inequality", match = "exactMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q1784730 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet" }
+]
 merged_into = ""

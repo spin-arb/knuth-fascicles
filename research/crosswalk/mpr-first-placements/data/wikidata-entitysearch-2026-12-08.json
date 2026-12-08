@@ -1,0 +1,67 @@
+{
+  "head" : {
+    "vars" : [ "search", "item", "itemLabel", "itemDescription", "enwiki" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q591254"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Intransitive_dice"
+      },
+      "search" : {
+        "type" : "literal",
+        "value" : "Nontransitive dice"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "intransitive dice"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "game variations and descriptions of intransitive dice and their behaviour"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q591254"
+      },
+      "enwiki" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Intransitive_dice"
+      },
+      "search" : {
+        "type" : "literal",
+        "value" : "Intransitive dice"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "intransitive dice"
+      },
+      "itemDescription" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "game variations and descriptions of intransitive dice and their behaviour"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q64117603"
+      },
+      "search" : {
+        "type" : "literal",
+        "value" : "Combinatorial Nullstellensatz"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q64117603"
+      }
+    } ]
+  }
+}

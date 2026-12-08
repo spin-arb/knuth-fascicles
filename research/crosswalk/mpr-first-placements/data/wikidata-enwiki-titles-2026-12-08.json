@@ -1,0 +1,638 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "title" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "MinHash"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11091745"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "MinHash"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "McDiarmid's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113127691"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "McDiarmid's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Doob's martingale inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1242402"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Doob's martingale inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stopping time"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1288707"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "stopping time"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gibbs' inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1425564"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gibbs' inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Almost surely"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1434353"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "almost surely"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Importance sampling"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1539564"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "importance sampling"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hoeffding's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1622794"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hoeffding's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pairwise independence"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17104952"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pairwise independence"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kolmogorov's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1747439"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kolmogorov's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Random variable"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q176623"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "random variable"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Coupling (probability)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1784133"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "coupling"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "FKG inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1784730"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "FKG inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "With high probability"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19600404"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "with high probability"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Doob martingale"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1972209"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Doob martingale"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Optional stopping theorem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2027347"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "optional stopping theorem"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pólya urn model"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2120628"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pólya urn model"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Azuma's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2410467"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Azuma's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chebyshev's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q249514"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Chebyshev's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kullback–Leibler divergence"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q255166"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kullback–Leibler divergence"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paley–Zygmund inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2718608"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Paley–Zygmund inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conditional probability"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q327069"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "conditional probability"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Probabilistic method"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3333679"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "probabilistic method"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Urn problem"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36938"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "urn problem"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Martingale difference sequence"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3707378"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Martingale difference sequence"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cantelli's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3711841"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Cantelli's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ahlswede–Daykin inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4695203"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ahlswede–Daykin inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Concentration inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5158328"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "concentration inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Boole's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q517378"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Boole's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Coupling from the past"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5178037"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Coupling from the past"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jensen's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q518131"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jensen's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Martingale (probability theory)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q534112"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "martingale"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Probability space"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q623472"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "probability space"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Independence (probability theory)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q625303"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "independent events"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "K-independent hashing"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6322840"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "K-independent hashing"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Moment (mathematics)"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q638982"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "moment"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Optimal stopping"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7098950"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "optimal stopping"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Second moment method"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7443739"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "second moment method"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conditional expectation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q772232"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "conditional expectation"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Markov's inequality"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842436"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Markov's inequality"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jaccard index"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q865360"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jaccard index"
+      }
+    }, {
+      "title" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wald's equation"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q937458"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wald's equation"
+      }
+    } ]
+  }
+}

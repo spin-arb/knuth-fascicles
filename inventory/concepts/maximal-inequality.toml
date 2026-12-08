@@ -13,5 +13,11 @@ relations = [
   { rel = "requires", to = "submartingale", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): stated for nonnegative submartingales" },
   { rel = "requires", to = "optional-stopping-principle", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): proved by a stopping rule (exercise 86)" },
 ]
-facets = []  # not yet placed; classification-crosswalk work
+facets = [
+  { scheme = "msc2020", code = "60G42", match = "broadMatch", standing = "provisional", evidence = "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: Doob's maximal inequality for discrete-parameter submartingales" },
+  { scheme = "msc2020", code = "60E15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability" },
+  { scheme = "acm-ccs-2012", code = "10002950.10003648.10003700", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: an inequality about a stochastic process" },
+  { scheme = "wikidata", code = "Q1242402", match = "closeMatch", standing = "provisional", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Doob's martingale inequality' is about Q1242402 ('Doob's martingale inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's first inequality is this one for nonnegative submartingales; it states continuous-time forms too" },
+  { scheme = "wikipedia", code = "en:Doob's martingale inequality", match = "closeMatch", standing = "provisional", evidence = "article title confirmed as the enwiki sitelink of Q1242402 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet" }
+]
 merged_into = ""
