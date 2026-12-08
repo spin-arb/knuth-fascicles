@@ -1,0 +1,13 @@
+id = "reproduce-and-verify--v2-lagged-generators-second-reader"
+holder = "claude-code"
+instance = "b9ec56329c745dd5"
+session = "dc64b96c1bfe"
+claimed_at = "2026-12-08T01:30:35+00:00"
+expires = "2026-12-08T04:30:35+00:00"
+owned_paths = ["research/verify/v2-lagged-generators-second-reader/", "research/inventory/v2-lagged-generators-second-reader/", "inventory/concepts/ran-array-generator.toml", "inventory/concepts/subtractive-lagged-fibonacci-generator.toml", "inventory/concepts/lagged-generator-stream-separation.toml"]
+mechanisms = ["verify:v2:3.6:ran-array"]
+programmes = ["reproduce-and-verify", "fascicle-inventory"]
+question = "Do the 23 provisional content items of the three v2:3.6 lagged-generator concept records (ran-array-generator, subtractive-lagged-fibonacci-generator, lagged-generator-stream-separation) reproduce under an independent implementation and a second reading of the pinned TestU01 uknuth.c/.tex, cross-checked against Knuth's own current rng.c/rng-double.c check values?"
+checkpoint = "claude/project-thread-rj3alf"
+base = "3e60d9d9c37d263314b64a1d501841ff55b4ab2f"
+released = false
