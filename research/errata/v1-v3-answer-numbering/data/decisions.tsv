@@ -1,0 +1,615 @@
+volume	id	page	answer	old_unit	old_standing	unit	verdict	basis	pass
+v1	err1.textxt:122	466		v1:answers	observed		open	candidates 1,1.1,1.2,1.2.1	5
+v1	err1.textxt:123	467	9	v1:1.1	provisional		open	candidates 1.1,1.2	5
+v1	err1.textxt:124	469		v1:1.2.2	provisional		open	candidates 1.2.1,1.2.2	5
+v1	err1.textxt:125	471	1	v1:1.2.3	provisional	1.2.3	A agree	1.2.2 out by N (all1-pre.ps.gz:126 p.469 ans 8)	2
+v1	err1.textxt:126	472	25	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	err1.textxt:128	473	35	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	err1.textxt:129	474	44	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	err1.textxt:130	478	37	v1:1.2.4	provisional	1.2.4	A agree		2
+v1	err1.textxt:131	479		v1:1.2.4	provisional	1.2.4	A agree		2
+v1	err1.textxt:132	481	16	v1:1.2.5	provisional		open	candidates 1.2.5,1.2.6	5
+v1	err1.textxt:133	481	20	v1:1.2.5	provisional		open	candidates 1.2.5,1.2.6	5
+v1	err1.textxt:134	485	22	v1:1.2.6	provisional		open	candidates 1.2.5,1.2.6	5
+v1	err1.textxt:135	485	24	v1:1.2.6	provisional		open	candidates 1.2.5,1.2.6	5
+v1	err1.textxt:141	492	9	v1:1.2.7	provisional	1.2.7	A agree	1.2.6 out by N (err1.textxt:136 p.485 ans 25)	1
+v1	err1.textxt:142	492	20	v1:1.2.7	provisional	1.2.7	A agree	1.2.6 out by N (err1.textxt:136 p.485 ans 25)	1
+v1	err1.textxt:144	494	31	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	err1.textxt:145	495	37	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	err1.textxt:146	495	37	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	err1.textxt:147	497	11	v1:1.2.9	provisional	1.2.9	A agree		2
+v1	err1.textxt:148	497	17	v1:1.2.9	provisional	1.2.9	A agree		2
+v1	err1.textxt:149	498	21	v1:1.2.9	provisional	1.2.9	A agree		2
+v1	err1.textxt:150	499	24	v1:1.2.9	provisional	1.2.9	A agree	1.2.10 out by N (err1.textxt:153 p.502 ans 21)	1
+v1	err1.textxt:151	500	10	v1:1.2.10	provisional	1.2.10	A agree	1.2.9 out by N (err1.textxt:150 p.499 ans 24)	2
+v1	err1.textxt:152	500	11	v1:1.2.10	provisional	1.2.10	A agree	1.2.9 out by N (err1.textxt:150 p.499 ans 24)	2
+v1	err1.textxt:154	502	22	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	err1.textxt:155	502	22	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	err1.textxt:156	502	23	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	err1.textxt:157	503	2	v1:1.2.11.2	provisional		open	candidates 1.2.11,1.2.11.1,1.2.11.2	5
+v1	err1.textxt:158	503	3	v1:1.2.11.2	provisional		open	candidates 1.2.11,1.2.11.1,1.2.11.2	5
+v1	err1.textxt:159	504	7	v1:1.2.11.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	err1.textxt:160	518		v1:1.3.2	provisional		open	candidates 1.3.2,1.3.3	5
+v1	err1.textxt:161	520	19	v1:1.3.2	provisional	1.3.2	A-program-dependent	without Appendix C program anchors: 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	err1.textxt:166	533	14	v1:answers	observed		open	candidates 1.4.3.1,1.4.3.2,1.4.4	5
+v1	err1.textxt:167	536	4	v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	err1.textxt:168	537		v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	err1.textxt:169	537		v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	err1.textxt:170	538	5	v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	err1.textxt:171	542	12	v1:2.2.2	provisional	2.2.2	A agree		2
+v1	err1.textxt:172	554	6	v1:2.2.5	provisional	2.2.5	A-program-dependent	without Appendix C program anchors: 2.2.5,2.2.6	5
+v1	err1.textxt:173	562		v1:answers	observed	2.3	A place		3
+v1	err1.textxt:175	574		v1:answers	observed		open	candidates 2.3.2,2.3.3	5
+v1	err1.textxt:178	586	4	v1:2.3.4.3	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	err1.textxt:179	587	5	v1:2.3.4.3	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	err1.textxt:180	597		v1:2.3.4.5	provisional		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	err1.textxt:181	598		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	err1.textxt:182	598	3	v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	err1.textxt:183	600		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	err1.textxt:186	616	40	v1:2.5	provisional		open	candidates 2.5,2.6	5
+v1	all1-pre.ps.gz:121	466	6	v1:1.1	provisional		open	candidates 1,1.1,1.2	5
+v1	all1-pre.ps.gz:122	466	7	v1:1.1	provisional		open	candidates 1,1.1,1.2	5
+v1	all1-pre.ps.gz:123	467	8	v1:1.1	provisional		open	candidates 1.1,1.2	5
+v1	all1-pre.ps.gz:126	469	8	v1:1.2.2	provisional	1.2.2	A agree	1.2.1 out by N (all1-pre.ps.gz:125 p.468 ans 9)	1
+v1	all1-pre.ps.gz:127	469	9	v1:1.2.2	provisional		open	candidates 1.2.1,1.2.2	5
+v1	all1-pre.ps.gz:128	470	11	v1:1.2.2	provisional	1.2.2	A agree		2
+v1	all1-pre.ps.gz:129	470	28	v1:1.2.2	provisional	1.2.2	A agree		2
+v1	all1-pre.ps.gz:131	472	26	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	all1-pre.ps.gz:132	472	31	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	all1-pre.ps.gz:133	474	43	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	all1-pre.ps.gz:134	476	4	v1:1.2.4	provisional	1.2.4	A agree	1.2.3 out by N (err1.textxt:127 p.472 ans 30)	1
+v1	all1-pre.ps.gz:136	484	10	v1:1.2.6	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-pre.ps.gz:137	485	22	v1:1.2.6	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-pre.ps.gz:141	491	64	v1:1.2.6	provisional	1.2.6	A agree	1.2.7 out by N (err1.textxt:143 p.493 ans 25)	1
+v1	all1-pre.ps.gz:142	491	66	v1:1.2.6	provisional	1.2.6	A agree	1.2.7 out by N (err1.textxt:143 p.493 ans 25)	1
+v1	all1-pre.ps.gz:143	491	67	v1:1.2.6	provisional	1.2.6	A agree	1.2.7 out by N (err1.textxt:143 p.493 ans 25)	1
+v1	all1-pre.ps.gz:144	492	16	v1:1.2.7	provisional	1.2.7	A agree	1.2.6 out by N (err1.textxt:136 p.485 ans 25)	1
+v1	all1-pre.ps.gz:146	495	34	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	all1-pre.ps.gz:147	498	21	v1:1.2.9	provisional	1.2.9	A agree		2
+v1	all1-pre.ps.gz:148	499	23	v1:1.2.9	provisional	1.2.9	A agree	1.2.10 out by N (err1.textxt:153 p.502 ans 21)	1
+v1	all1-pre.ps.gz:149	500	6	v1:1.2.10	provisional	1.2.10	A agree	1.2.9 out by N (all1-prepre.ps.gz:431 p.496 ans 10)	1
+v1	all1-pre.ps.gz:151	503	3	v1:1.2.11.2	provisional		open	candidates 1.2.11,1.2.11.1,1.2.11.2	5
+v1	all1-pre.ps.gz:153	504		v1:1.2.11.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-pre.ps.gz:155	509	23	v1:1.3.1	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-pre.ps.gz:156	514		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-pre.ps.gz:157	514		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-pre.ps.gz:158	518		v1:1.3.2	provisional		open	candidates 1.3.2,1.3.3	5
+v1	all1-pre.ps.gz:159	540	14	v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1	5
+v1	all1-pre.ps.gz:160	545	3	v1:2.2.3	provisional	2.2.3	A agree	2.2.2 out by N (all1-prepre.ps.gz:517 p.543 ans 14)	2
+v1	all1-pre.ps.gz:161	546	9	v1:2.2.3	provisional	2.2.3	A agree	2.2.2 out by N (all1-prepre.ps.gz:517 p.543 ans 14)	2
+v1	all1-pre.ps.gz:170	578	6	v1:2.3.4.1	provisional		open	candidates 2.3.4,2.3.4.1	5
+v1	all1-pre.ps.gz:171	579	8	v1:2.3.4.1	provisional		open	candidates 2.3.4,2.3.4.1,2.3.4.2	5
+v1	all1-pre.ps.gz:172	587		v1:2.3.4.3	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-pre.ps.gz:173	587		v1:2.3.4.3	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-pre.ps.gz:174	588	4	v1:2.3.4.4	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	all1-pre.ps.gz:175	589	6	v1:2.3.4.4	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	all1-pre.ps.gz:176	589	7	v1:2.3.4.4	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	all1-pre.ps.gz:177	598	3	v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:380	466		v1:1.1	provisional		open	candidates 1,1.1,1.2,1.2.1	5
+v1	all1-prepre.ps.gz:381	467	9	v1:1.1	provisional		open	candidates 1.1,1.2	5
+v1	all1-prepre.ps.gz:382	468	2	v1:1.2.1	provisional		open	candidates 1.1,1.2,1.2.1	5
+v1	all1-prepre.ps.gz:383	468	8	v1:1.2.1	provisional		open	candidates 1.1,1.2,1.2.1	5
+v1	all1-prepre.ps.gz:384	468	10	v1:1.2.1	provisional		open	candidates 1.1,1.2,1.2.1	5
+v1	all1-prepre.ps.gz:385	469	15	v1:1.2.2	provisional	1.2.1	A correct	1.2.2 out by N (all1-pre.ps.gz:128 p.470 ans 11)	3
+v1	all1-prepre.ps.gz:386	470	25	v1:1.2.2	provisional	1.2.2	A agree		2
+v1	all1-prepre.ps.gz:387	470	28	v1:1.2.2	provisional	1.2.2	A agree		2
+v1	all1-prepre.ps.gz:388	471		v1:1.2.2	provisional		open	candidates 1.2.2,1.2.3	5
+v1	all1-prepre.ps.gz:391	471	19	v1:1.2.3	provisional	1.2.3	A agree	1.2.2 out by N (all1-pre.ps.gz:129 p.470 ans 28)	3
+v1	all1-prepre.ps.gz:392	472	33	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	all1-prepre.ps.gz:393	473		v1:1.2.3	provisional	1.2.3	A agree		3
+v1	all1-prepre.ps.gz:394	474	40	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	all1-prepre.ps.gz:395	475		v1:1.2.3	provisional		open	candidates 1.2.3,1.2.4	5
+v1	all1-prepre.ps.gz:396	475	45	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	all1-prepre.ps.gz:397	475	46	v1:1.2.3	provisional	1.2.3	A agree	1.2.4 out by N (all1-pre.ps.gz:134 p.476 ans 4)	2
+v1	all1-prepre.ps.gz:398	475		v1:1.2.3	provisional		open	candidates 1.2.3,1.2.4	5
+v1	all1-prepre.ps.gz:399	476	7	v1:1.2.4	provisional	1.2.4	A agree	1.2.3 out by N (err1.textxt:127 p.472 ans 30)	1
+v1	all1-prepre.ps.gz:400	477	34	v1:1.2.4	provisional	1.2.4	A agree		2
+v1	all1-prepre.ps.gz:401	478	37	v1:1.2.4	provisional	1.2.4	A agree		2
+v1	all1-prepre.ps.gz:402	478		v1:1.2.4	provisional	1.2.4	A agree		2
+v1	all1-prepre.ps.gz:403	479	42	v1:1.2.4	provisional	1.2.4	A agree		2
+v1	all1-prepre.ps.gz:404	480	13	v1:1.2.5	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-prepre.ps.gz:405	481	20	v1:1.2.5	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-prepre.ps.gz:406	483	25	v1:1.2.5	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-prepre.ps.gz:407	484	10	v1:1.2.6	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-prepre.ps.gz:408	485	21	v1:1.2.6	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-prepre.ps.gz:409	485	22	v1:1.2.6	provisional		open	candidates 1.2.5,1.2.6	5
+v1	all1-prepre.ps.gz:418	491		v1:1.2.6	provisional		open	candidates 1.2.6,1.2.7	5
+v1	all1-prepre.ps.gz:420	491	66	v1:1.2.6	provisional	1.2.6	A agree	1.2.7 out by N (err1.textxt:143 p.493 ans 25)	1
+v1	all1-prepre.ps.gz:421	493	12	v1:1.2.8	provisional	1.2.8	A agree	1.2.7 out by N (err1.textxt:142 p.492 ans 20); 1.2.9 out by N (all1-prepre.ps.gz:431 p.496 ans 10)	2
+v1	all1-prepre.ps.gz:422	493	14	v1:1.2.8	provisional	1.2.8	A agree	1.2.7 out by N (err1.textxt:142 p.492 ans 20); 1.2.9 out by N (all1-prepre.ps.gz:431 p.496 ans 10)	2
+v1	all1-prepre.ps.gz:423	493	19	v1:1.2.8	provisional	1.2.8	A agree	1.2.7 out by N (err1.textxt:142 p.492 ans 20); 1.2.9 out by N (all1-prepre.ps.gz:431 p.496 ans 10)	2
+v1	all1-prepre.ps.gz:424	494		v1:1.2.8	provisional	1.2.8	A agree		4
+v1	all1-prepre.ps.gz:425	495	34	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	all1-prepre.ps.gz:426	495	34	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	all1-prepre.ps.gz:427	495	35	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	all1-prepre.ps.gz:428	495	35	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	all1-prepre.ps.gz:429	495	36	v1:1.2.8	provisional	1.2.8	A agree	1.2.9 out by N (err1.textxt:147 p.497 ans 11)	3
+v1	all1-prepre.ps.gz:430	496	5	v1:1.2.9	provisional	1.2.9	A agree	1.2.8 out by N (all1-prepre.ps.gz:421 p.493 ans 12)	3
+v1	all1-prepre.ps.gz:432	498		v1:1.2.9	provisional	1.2.9	A agree		2
+v1	all1-prepre.ps.gz:433	498		v1:1.2.9	provisional	1.2.9	A agree		2
+v1	all1-prepre.ps.gz:434	498	21	v1:1.2.9	provisional	1.2.9	A agree		2
+v1	all1-prepre.ps.gz:435	498	23	v1:1.2.9	provisional	1.2.9	A agree	1.2.10 out by N (err1.textxt:153 p.502 ans 21)	1
+v1	all1-prepre.ps.gz:436	500	6	v1:1.2.10	provisional	1.2.10	A agree	1.2.9 out by N (all1-prepre.ps.gz:431 p.496 ans 10)	1
+v1	all1-prepre.ps.gz:437	500	6	v1:1.2.10	provisional	1.2.10	A agree	1.2.9 out by N (all1-prepre.ps.gz:431 p.496 ans 10)	1
+v1	all1-prepre.ps.gz:438	500	8	v1:1.2.10	provisional	1.2.10	A agree	1.2.9 out by N (all1-prepre.ps.gz:431 p.496 ans 10)	1
+v1	all1-prepre.ps.gz:439	501	13	v1:1.2.10	provisional	1.2.10	A agree		2
+v1	all1-prepre.ps.gz:440	501	14	v1:1.2.10	provisional	1.2.10	A agree		2
+v1	all1-prepre.ps.gz:441	501	15	v1:1.2.10	provisional	1.2.10	A agree		2
+v1	all1-prepre.ps.gz:442	502	21	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:443	502	21	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:444	502	21	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:445	502	22	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:446	502	22	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:447	502	23	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:448	502	23	v1:1.2.10	provisional		open	candidates 1.2.10,1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:449	503	8	v1:1.2.11.1	provisional		open	candidates 1.2.11,1.2.11.1,1.2.11.2	5
+v1	all1-prepre.ps.gz:450	503	9	v1:1.2.11.1	provisional	1.2.11.1	B agree	candidates 1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:451	503	9	v1:1.2.11.1	provisional	1.2.11.1	B agree	candidates 1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:452	503	12	v1:1.2.11.1	provisional	1.2.11.1	B agree	candidates 1.2.11,1.2.11.1	5
+v1	all1-prepre.ps.gz:453	503	1	v1:1.2.11.2	provisional		open	candidates 1.2.11,1.2.11.1,1.2.11.2	5
+v1	all1-prepre.ps.gz:454	504		v1:1.2.11.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:455	504	7	v1:1.2.11.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:458	504	9	v1:1.2.11.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:459	504	9	v1:1.2.11.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:460	505	9	v1:1.2.11.3	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:461	506		v1:1.2.11.3	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:462	506	11	v1:1.2.11.3	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:463	507	20	v1:1.2.11.3	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:464	507	6	v1:1.3.1	provisional		open	candidates 1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:465	507	7	v1:1.3.1	provisional		open	candidates 1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:466	508	14	v1:1.3.1	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:467	508	21	v1:1.3.1	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:468	509		v1:1.3.1	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:469	509		v1:1.3.1	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:470	509		v1:1.3.1	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:471	510		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:472	510		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:473	512		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:474	512		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:475	513		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:476	513		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:477	514		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:478	514		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:479	515		v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:480	515	12	v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:481	516	14	v1:1.3.2	provisional		open	candidates 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:482	518		v1:1.3.2	provisional		open	candidates 1.3.2,1.3.3	5
+v1	all1-prepre.ps.gz:483	519	17	v1:1.3.2	provisional	1.3.2	A-program-dependent	without Appendix C program anchors: 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:484	520	19	v1:1.3.2	provisional	1.3.2	A-program-dependent	without Appendix C program anchors: 1.2.11.2,1.2.11.3,1.3,1.3.1,1.3.2	5
+v1	all1-prepre.ps.gz:485	521		v1:1.3.2	provisional		open	candidates 1.3.2,1.3.3	5
+v1	all1-prepre.ps.gz:496	527	34	v1:1.3.3	provisional		open	candidates 1.3.3,1.4,1.4.1,1.4.2,1.4.3,1.4.3.1	5
+v1	all1-prepre.ps.gz:497	527	35	v1:1.3.3	provisional		open	candidates 1.3.3,1.4,1.4.1,1.4.2,1.4.3,1.4.3.1	5
+v1	all1-prepre.ps.gz:499	529	3	v1:1.4.2	provisional		open	candidates 1.4,1.4.1,1.4.2,1.4.3,1.4.3.1	5
+v1	all1-prepre.ps.gz:500	529		v1:1.4.2	provisional		open	candidates 1.3.3,1.4,1.4.1,1.4.2,1.4.3,1.4.3.1	5
+v1	all1-prepre.ps.gz:501	531	2	v1:1.4.3.1	provisional		open	candidates 1.4.3.1,1.4.3.2,1.4.4	5
+v1	all1-prepre.ps.gz:502	532	3	v1:1.4.4	provisional		open	candidates 1.4.3.1,1.4.3.2,1.4.4	5
+v1	all1-prepre.ps.gz:503	532	7	v1:1.4.4	provisional		open	candidates 1.4.3.1,1.4.3.2,1.4.4	5
+v1	all1-prepre.ps.gz:504	534	15	v1:1.4.4	provisional		open	candidates 1.4.3.1,1.4.3.2,1.4.4,1.4.5,2,2.1	5
+v1	all1-prepre.ps.gz:505	534	18	v1:1.4.4	provisional		open	candidates 1.4.3.1,1.4.3.2,1.4.4,1.4.5,2,2.1	5
+v1	all1-prepre.ps.gz:506	534	18	v1:1.4.4	provisional		open	candidates 1.4.3.1,1.4.3.2,1.4.4,1.4.5,2,2.1	5
+v1	all1-prepre.ps.gz:507	534	19	v1:1.4.4	provisional		open	candidates 1.4.3.1,1.4.3.2,1.4.4,1.4.5,2,2.1	5
+v1	all1-prepre.ps.gz:508	536	4	v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	all1-prepre.ps.gz:509	536		v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	all1-prepre.ps.gz:510	537		v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	all1-prepre.ps.gz:511	539	12	v1:2.2.1	provisional		open	candidates 2.1,2.2,2.2.1	5
+v1	all1-prepre.ps.gz:512	540	3	v1:2.2.2	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	all1-prepre.ps.gz:513	540	4	v1:2.2.2	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	all1-prepre.ps.gz:514	541		v1:2.2.2	provisional		open	candidates 2.1,2.2,2.2.1,2.2.2	5
+v1	all1-prepre.ps.gz:515	542	10	v1:2.2.2	provisional	2.2.2	A agree		2
+v1	all1-prepre.ps.gz:516	542	11	v1:2.2.2	provisional	2.2.2	A agree		2
+v1	all1-prepre.ps.gz:517	543	14	v1:2.2.2	provisional	2.2.2	A agree	2.2.3 out by N (all1-pre.ps.gz:162 p.547 ans 13)	1
+v1	all1-prepre.ps.gz:518	543	14	v1:2.2.2	provisional	2.2.2	A agree	2.2.3 out by N (all1-pre.ps.gz:162 p.547 ans 13)	1
+v1	all1-prepre.ps.gz:519	543		v1:2.2.2	provisional	2.2.2	A agree		2
+v1	all1-prepre.ps.gz:520	544		v1:2.2.2	provisional		open	candidates 2.2.2,2.2.3	5
+v1	all1-prepre.ps.gz:521	544	17	v1:2.2.2	provisional	2.2.2	A agree	2.2.3 out by N (all1-pre.ps.gz:162 p.547 ans 13)	1
+v1	all1-prepre.ps.gz:526	555	9	v1:2.2.5	provisional		open	candidates 2.2.5,2.2.6	5
+v1	all1-prepre.ps.gz:527	555	9	v1:2.2.5	provisional		open	candidates 2.2.5,2.2.6	5
+v1	all1-prepre.ps.gz:528	555	9	v1:2.2.5	provisional		open	candidates 2.2.5,2.2.6	5
+v1	all1-prepre.ps.gz:529	556	5	v1:2.2.6	provisional		open	candidates 2.2.5,2.2.6	5
+v1	all1-prepre.ps.gz:530	557		v1:2.2.6	provisional		open	candidates 2.2.5,2.2.6	5
+v1	all1-prepre.ps.gz:531	557	15	v1:2.2.6	provisional		open	candidates 2.2.5,2.2.6	5
+v1	all1-prepre.ps.gz:532	560	21	v1:2.2.6	provisional	2.2.6	A agree	2.3 out by N (all1-prepre.ps.gz:537 p.563 ans 17)	1
+v1	all1-prepre.ps.gz:533	561	6	v1:2.3	provisional	2.3	A agree	2.2.6 out by N (all1-prepre.ps.gz:532 p.560 ans 21)	2
+v1	all1-prepre.ps.gz:534	561		v1:2.3	provisional		open	candidates 2.2.6,2.3	5
+v1	all1-prepre.ps.gz:535	562		v1:2.3	provisional	2.3	A agree		3
+v1	all1-prepre.ps.gz:536	562	13	v1:2.3	provisional	2.3	A agree	2.2.6 out by N (all1-prepre.ps.gz:532 p.560 ans 21)	2
+v1	all1-prepre.ps.gz:538	564		v1:2.3	provisional		open	candidates 2.3,2.3.1	5
+v1	all1-prepre.ps.gz:539	564	5	v1:2.3.1	provisional	2.3.1	A agree	2.3 out by N (all1-prepre.ps.gz:537 p.563 ans 17)	1
+v1	all1-prepre.ps.gz:540	565	11	v1:2.3.1	provisional	2.3.1	A agree	2.3 out by N (all1-prepre.ps.gz:537 p.563 ans 17)	1
+v1	all1-prepre.ps.gz:541	565	12	v1:2.3.1	provisional	2.3.1	A agree	2.3 out by N (all1-prepre.ps.gz:537 p.563 ans 17)	1
+v1	all1-prepre.ps.gz:542	565	13	v1:2.3.1	provisional	2.3.1	A agree	2.3 out by N (all1-prepre.ps.gz:537 p.563 ans 17)	1
+v1	all1-prepre.ps.gz:543	565	13	v1:2.3.1	provisional	2.3.1	A agree	2.3 out by N (all1-prepre.ps.gz:537 p.563 ans 17)	1
+v1	all1-prepre.ps.gz:550	571	37	v1:2.3.1	provisional	2.3.1	A-program-dependent	without Appendix C program anchors: 2.3.1,2.3.2	5
+v1	all1-prepre.ps.gz:551	572	12	v1:2.3.2	provisional		contradiction	2.3.1 out by N (err1.textxt:174 p.565 ans 13) | without program anchors: 2.3.2	5
+v1	all1-prepre.ps.gz:552	575	2	v1:2.3.3	provisional		open	candidates 2.3.2,2.3.3	5
+v1	all1-prepre.ps.gz:553	577	17	v1:2.3.3	provisional		open	candidates 2.3.3,2.3.4	5
+v1	all1-prepre.ps.gz:554	577	18	v1:2.3.3	provisional		open	candidates 2.3.3,2.3.4	5
+v1	all1-prepre.ps.gz:555	579	8	v1:2.3.4.1	provisional		open	candidates 2.3.4,2.3.4.1,2.3.4.2	5
+v1	all1-prepre.ps.gz:556	579	11	v1:2.3.4.1	provisional		open	candidates 2.3.4,2.3.4.1,2.3.4.2	5
+v1	all1-prepre.ps.gz:557	580	13	v1:2.3.4.1	provisional		open	candidates 2.3.4.1,2.3.4.2	5
+v1	all1-prepre.ps.gz:558	581	15	v1:2.3.4.2	provisional		open	candidates 2.3.4.1,2.3.4.2	5
+v1	all1-prepre.ps.gz:559	581	16	v1:2.3.4.2	provisional		open	candidates 2.3.4.1,2.3.4.2	5
+v1	all1-prepre.ps.gz:560	581	17	v1:2.3.4.2	provisional		open	candidates 2.3.4.1,2.3.4.2	5
+v1	all1-prepre.ps.gz:561	581		v1:2.3.4.2	provisional		open	candidates 2.3.4.1,2.3.4.2	5
+v1	all1-prepre.ps.gz:563	583		v1:2.3.4.2	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:565	584		v1:2.3.4.2	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:566	584		v1:2.3.4.2	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:567	584		v1:2.3.4.2	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:568	585	27	v1:2.3.4.2	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:569	585	28	v1:2.3.4.2	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:570	586	4	v1:2.3.4.3	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:571	587		v1:2.3.4.3	provisional		open	candidates 2.3.4.2,2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:572	589	5	v1:2.3.4.4	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:573	589	6	v1:2.3.4.4	provisional		open	candidates 2.3.4.3,2.3.4.4	5
+v1	all1-prepre.ps.gz:574	590	16	v1:2.3.4.4	provisional		open	candidates 2.3.4.3,2.3.4.4,2.3.4.5	5
+v1	all1-prepre.ps.gz:575	592	29	v1:2.3.4.4	provisional		open	candidates 2.3.4.4,2.3.4.5	5
+v1	all1-prepre.ps.gz:576	592	29	v1:2.3.4.4	provisional		open	candidates 2.3.4.4,2.3.4.5	5
+v1	all1-prepre.ps.gz:577	593		v1:2.3.4.4	provisional		open	candidates 2.3.4.4,2.3.4.5	5
+v1	all1-prepre.ps.gz:578	593		v1:2.3.4.4	provisional		open	candidates 2.3.4.4,2.3.4.5	5
+v1	all1-prepre.ps.gz:579	594		v1:2.3.4.4	provisional		open	candidates 2.3.4.4,2.3.4.5	5
+v1	all1-prepre.ps.gz:580	596	15	v1:2.3.4.5	provisional		open	candidates 2.3.4.4,2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:581	596	16	v1:2.3.4.5	provisional		open	candidates 2.3.4.4,2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:582	596		v1:2.3.4.5	provisional		open	candidates 2.3.4.4,2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:583	597	1	v1:2.3.4.6	provisional		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:584	597	3	v1:2.3.4.6	provisional		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:585	598		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:586	598		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:587	598		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:588	598		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:589	598		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:590	598		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:591	600		v1:answers	observed		open	candidates 2.3.4.5,2.3.4.6,2.3.5	5
+v1	all1-prepre.ps.gz:595	607	6	v1:2.5	provisional	2.5	A agree	2.4 out by N (err1.textxt:185 p.606 ans 12)	1
+v2	err2.textxt:76	538		v2:answers	observed	3.1	B place	candidates 3,3.1	3
+v2	err2.textxt:77	539	6	v2:answers	observed	3.1	B place	candidates 3,3.1	3
+v2	err2.textxt:78	543	3	v2:answers	observed		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	err2.textxt:79	545	11	v2:answers	observed		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	err2.textxt:80	552	7	v2:answers	observed		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	err2.textxt:81	555	21	v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	err2.textxt:82	559	6	v2:3.3.1	provisional		open	candidates 3.2.2,3.3,3.3.1,3.3.2	3
+v2	err2.textxt:83	560	13	v2:3.3.1	provisional		open	candidates 3.3,3.3.1,3.3.2	3
+v2	err2.textxt:84	561	16	v2:3.3.1	provisional		open	candidates 3.3,3.3.1,3.3.2	3
+v2	err2.textxt:85	572		v2:3.3.2	provisional		open	candidates 3.3.2,3.3.3	3
+v2	err2.textxt:86	586	10	v2:answers	observed	3.4.1	B place	candidates 3.4,3.4.1	3
+v2	err2.textxt:90	628	39	v2:answers	observed	4.3.1	A place	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	err2.textxt:91	629		v2:answers	observed	4.3.1	A place		2
+v2	err2.textxt:92	645	34	v2:answers	observed		open	candidates 4.5.1,4.5.2	3
+v2	err2.textxt:93	649	14	v2:4.5.3	provisional	4.5.3	A agree	4.5.2 out by N (all2-pre.ps.gz:145 p.645 ans 34)	1
+v2	err2.textxt:94	650		v2:4.5.3	provisional	4.5.3	A agree		2
+v2	err2.textxt:95	651	16	v2:4.5.3	provisional	4.5.3	A agree	4.5.2 out by N (all2-pre.ps.gz:145 p.645 ans 34)	1
+v2	err2.textxt:99	673		v2:4.6.1	provisional		open	candidates 4.5.4,4.6,4.6.1	3
+v2	err2.textxt:102	686	26	v2:answers	observed	4.6.2	A place	4.6.3 out by N (all2-prepre.ps.gz:512 p.693 ans 15)	1
+v2	err2.textxt:103	693	15	v2:4.6.3	provisional	4.6.3	A agree		1
+v2	err2.textxt:104	697	39	v2:4.6.3	provisional	4.6.3	A agree		1
+v2	err2.textxt:105	698		v2:answers	observed		open	candidates 4.6.3,4.6.4	3
+v2	err2.textxt:106	698	41	v2:4.6.3	provisional	4.6.3	A agree	4.6.4 out by N (all2-prepre.ps.gz:520 p.699 ans 10)	1
+v2	err2.textxt:107	698	42	v2:4.6.3	provisional	4.6.3	A agree	4.6.4 out by N (all2-prepre.ps.gz:520 p.699 ans 10)	1
+v2	err2.textxt:108	700	12	v2:4.6.4	provisional	4.6.4	A agree		1
+v2	err2.textxt:109	715	62	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	err2.textxt:110	715	64	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	err2.textxt:111	725	29	v2:4.7	provisional	4.7	A agree		1
+v2	all2-pre.ps.gz:113	538	3	v2:answers	observed	3.1	B place	candidates 3,3.1	3
+v2	all2-pre.ps.gz:114	547	14	v2:answers	observed		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-pre.ps.gz:115	548	11	v2:3.2.1.2	provisional		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-pre.ps.gz:116	551		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-pre.ps.gz:117	554	11	v2:3.2.2	provisional		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-pre.ps.gz:118	555	20	v2:3.2.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-pre.ps.gz:120	564		v2:answers	observed	3.3.2	A place		1
+v2	all2-pre.ps.gz:121	569		v2:3.3.3	provisional	3.3.2	A correct		2
+v2	all2-pre.ps.gz:122	579		v2:3.3.4	provisional	3.3.4	A agree		1
+v2	all2-pre.ps.gz:123	584	31	v2:3.3.4	provisional	3.3.4	B agree	candidates 3.3.4,3.4	3
+v2	all2-pre.ps.gz:124	584	31	v2:3.3.4	provisional	3.3.4	B agree	candidates 3.3.4,3.4	3
+v2	all2-pre.ps.gz:125	591	8	v2:3.4.2	provisional	3.4.2	A agree	3.4.1 out by N (all2-prepre.ps.gz:388 p.588 ans 21)	1
+v2	all2-pre.ps.gz:126	608	24	v2:4.1	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-pre.ps.gz:127	611	1	v2:4.2.1	provisional	4.2.1	B agree	candidates 4.2,4.2.1	3
+v2	all2-pre.ps.gz:129	614	15	v2:4.2.2	provisional	4.2.2	A agree	4.2.1 out by N (all2-prepre.ps.gz:424 p.613 ans 16)	1
+v2	all2-pre.ps.gz:131	617	29	v2:4.2.2	provisional		open	candidates 4.2.2,4.2.3,4.2.4,4.3	3
+v2	all2-pre.ps.gz:133	618	5	v2:4.2.3	provisional		open	candidates 4.2.3,4.2.4,4.3,4.3.1	3
+v2	all2-pre.ps.gz:134	618	7	v2:4.2.3	provisional		open	candidates 4.2.3,4.2.4,4.3,4.3.1	3
+v2	all2-pre.ps.gz:135	619	8	v2:4.2.3	provisional		open	candidates 4.2.3,4.2.4,4.3	3
+v2	all2-pre.ps.gz:136	626	25	v2:4.3.1	provisional	4.3.1	A agree	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	all2-pre.ps.gz:137	626	26	v2:4.3.1	provisional	4.3.1	A agree	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	all2-pre.ps.gz:138	632	14	v2:4.3.3	provisional		open	candidates 4.3.2,4.3.3	3
+v2	all2-pre.ps.gz:139	633	4	v2:4.3.3	provisional		open	candidates 4.3.3,4.4	3
+v2	all2-pre.ps.gz:140	634	15	v2:4.3.3	provisional		open	candidates 4.3.2,4.3.3	3
+v2	all2-pre.ps.gz:141	634	16	v2:4.3.3	provisional		open	candidates 4.3.2,4.3.3	3
+v2	all2-pre.ps.gz:142	635	3	v2:4.4	provisional		open	candidates 4.3.3,4.4	3
+v2	all2-pre.ps.gz:144	643	27	v2:4.5.2	provisional		open	candidates 4.5.1,4.5.2	3
+v2	all2-pre.ps.gz:146	645	36	v2:4.5.2	provisional		open	candidates 4.5.1,4.5.2	3
+v2	all2-pre.ps.gz:147	645		v2:4.5.2	provisional		open	candidates 4.5.1,4.5.2	3
+v2	all2-pre.ps.gz:148	646	39	v2:4.5.2	provisional	4.5.2	A agree	4.5.3 out by N (err2.textxt:93 p.649 ans 14)	2
+v2	all2-pre.ps.gz:149	646	39	v2:4.5.2	provisional	4.5.2	A agree	4.5.3 out by N (err2.textxt:93 p.649 ans 14)	2
+v2	all2-pre.ps.gz:150	654	40	v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-pre.ps.gz:152	658		v2:4.5.4	provisional		open	candidates 4.5.3,4.5.4	3
+v2	all2-pre.ps.gz:156	675		v2:answers	observed		open	candidates 4.5.4,4.6,4.6.1	3
+v2	all2-pre.ps.gz:157	683		v2:4.6.2	provisional	4.6.2	A agree		2
+v2	all2-pre.ps.gz:158	691	2	v2:4.6.3	provisional	4.6.3	A agree	4.6.2 out by N (all2-prepre.ps.gz:502 p.681 ans 15)	1
+v2	all2-pre.ps.gz:161	714	60	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	all2-pre.ps.gz:162	715	64	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	all2-pre.ps.gz:163	717	67	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	all2-prepre.ps.gz:339	539		v2:3.1	provisional	3.1	B agree	candidates 3,3.1	3
+v2	all2-prepre.ps.gz:340	539		v2:3.1	provisional	3.1	B agree	candidates 3,3.1	3
+v2	all2-prepre.ps.gz:341	539	6	v2:3.1	provisional	3.1	B agree	candidates 3,3.1	3
+v2	all2-prepre.ps.gz:342	539		v2:3.1	provisional	3.1	B agree	candidates 3,3.1	3
+v2	all2-prepre.ps.gz:343	540		v2:3.1	provisional	3.1	B agree	candidates 3,3.1	3
+v2	all2-prepre.ps.gz:344	540		v2:3.1	provisional	3.1	B agree	candidates 3,3.1	3
+v2	all2-prepre.ps.gz:345	541	12	v2:3.1	provisional	3.1	B agree	candidates 3,3.1	3
+v2	all2-prepre.ps.gz:347	542	21	v2:3.1	provisional		open	candidates 3,3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:348	543	5	v2:answers	observed		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:349	546		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:350	546		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:351	546		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:352	546		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:353	546		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:354	547	14	v2:answers	observed		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:355	549		v2:3.2.1.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:356	549	16	v2:3.2.1.2	provisional		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:357	550		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:358	550		v2:answers	observed		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:359	551		v2:3.2.1.3	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:360	553		v2:3.2.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:361	555		v2:3.2.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:362	555	18	v2:3.2.2	provisional		open	candidates 3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:363	556		v2:3.2.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:364	557		v2:3.2.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:365	557	29	v2:3.2.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:366	557	30	v2:3.2.2	provisional		open	candidates 3.1,3.2,3.2.1,3.2.1.1,3.2.1.2,3.2.1.3,3.2.2	3
+v2	all2-prepre.ps.gz:370	566		v2:3.3.2	provisional	3.3.2	A agree		2
+v2	all2-prepre.ps.gz:371	569		v2:3.3.2	provisional	3.3.2	A agree		2
+v2	all2-prepre.ps.gz:372	569		v2:3.3.2	provisional	3.3.2	A agree		2
+v2	all2-prepre.ps.gz:373	570		v2:3.3.2	provisional	3.3.2	A agree		2
+v2	all2-prepre.ps.gz:374	571	32	v2:3.3.2	provisional	3.3.2	A agree	3.3.3 out by N (all2-prepre.ps.gz:375 p.572 ans 3)	1
+v2	all2-prepre.ps.gz:376	573	9	v2:3.3.3	provisional	3.3.3	A agree	3.3.4 out by N (all2-prepre.ps.gz:378 p.578 ans 8)	1
+v2	all2-prepre.ps.gz:377	577	3	v2:3.3.4	provisional	3.3.4	A agree	3.3.3 out by N (all2-prepre.ps.gz:376 p.573 ans 9)	2
+v2	all2-prepre.ps.gz:381	584	3	v2:3.4.1	provisional	3.4.1	B agree	candidates 3.4,3.4.1	3
+v2	all2-prepre.ps.gz:382	585		v2:3.4.1	provisional		open	candidates 3.3.4,3.4,3.4.1	3
+v2	all2-prepre.ps.gz:383	585		v2:3.4.1	provisional		open	candidates 3.3.4,3.4,3.4.1	3
+v2	all2-prepre.ps.gz:384	587	19	v2:3.4.1	provisional	3.4.1	B agree	candidates 3.4,3.4.1	3
+v2	all2-prepre.ps.gz:385	587	19	v2:3.4.1	provisional	3.4.1	B agree	candidates 3.4,3.4.1	3
+v2	all2-prepre.ps.gz:386	587		v2:3.4.1	provisional		open	candidates 3.3.4,3.4,3.4.1	3
+v2	all2-prepre.ps.gz:391	589	29	v2:3.4.1	provisional	3.4.1	A agree	3.4.2 out by N (all2-prepre.ps.gz:397 p.593 ans 19)	1
+v2	all2-prepre.ps.gz:392	590	31	v2:3.4.1	provisional	3.4.1	A agree	3.4.2 out by N (all2-prepre.ps.gz:397 p.593 ans 19)	1
+v2	all2-prepre.ps.gz:393	591		v2:answers	observed		open	candidates 3.4.1,3.4.2	3
+v2	all2-prepre.ps.gz:394	591	8	v2:3.4.2	provisional	3.4.2	A agree	3.4.1 out by N (all2-prepre.ps.gz:388 p.588 ans 21)	1
+v2	all2-prepre.ps.gz:395	592	13	v2:3.4.2	provisional	3.4.2	A agree	3.4.1 out by N (all2-prepre.ps.gz:388 p.588 ans 21)	1
+v2	all2-prepre.ps.gz:396	592	18	v2:3.4.2	provisional	3.4.2	A agree	3.4.1 out by N (all2-prepre.ps.gz:388 p.588 ans 21)	1
+v2	all2-prepre.ps.gz:398	593	6	v2:3.5	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:399	596		v2:3.5	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:400	599	7	v2:3.6	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:401	599	9	v2:3.6	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:402	601		v2:3.6	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:403	602		v2:3.6	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:404	602	11	v2:3.6	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:405	602	11	v2:3.6	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:406	603	12	v2:3.6	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:407	604	15	v2:3.6	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:408	604	15	v2:3.6	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:409	605	10	v2:4.1	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:410	605	12	v2:4.1	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:411	606	18	v2:4.1	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:412	606	18	v2:4.1	provisional		open	candidates 3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:413	607	21	v2:4.1	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:414	607	21	v2:4.1	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:415	608	24	v2:4.1	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:416	608	25	v2:4.1	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:417	608		v2:4.1	provisional		open	candidates 3.4.2,3.5,3.6,4,4.1	3
+v2	all2-prepre.ps.gz:418	610	31	v2:4.1	provisional	4.1	B agree	candidates 4.1,4.2	3
+v2	all2-prepre.ps.gz:419	611	34	v2:4.1	provisional	4.1	B agree	candidates 4.1,4.2	3
+v2	all2-prepre.ps.gz:420	611	34	v2:4.1	provisional	4.1	B agree	candidates 4.1,4.2	3
+v2	all2-prepre.ps.gz:421	611	1	v2:4.2.1	provisional	4.2.1	B agree	candidates 4.2,4.2.1	3
+v2	all2-prepre.ps.gz:422	611	5	v2:4.2.1	provisional	4.2.1	B agree	candidates 4.2,4.2.1	3
+v2	all2-prepre.ps.gz:423	612	12	v2:4.2.1	provisional	4.2.1	B agree	candidates 4.2,4.2.1	3
+v2	all2-prepre.ps.gz:425	613	19	v2:4.2.1	provisional	4.2.1	B agree	candidates 4.2,4.2.1	3
+v2	all2-prepre.ps.gz:426	614	14	v2:4.2.2	provisional	4.2.2	A agree	4.2.1 out by N (all2-prepre.ps.gz:424 p.613 ans 16)	1
+v2	all2-prepre.ps.gz:431	617	27	v2:4.2.2	provisional		open	candidates 4.2.2,4.2.3,4.2.4,4.3	3
+v2	all2-prepre.ps.gz:432	620		v2:4.2.4	provisional		open	candidates 4.2.2,4.2.3,4.2.4,4.3,4.3.1	3
+v2	all2-prepre.ps.gz:433	622	18	v2:4.2.4	provisional		open	candidates 4.2.3,4.2.4,4.3	3
+v2	all2-prepre.ps.gz:434	622	19	v2:4.2.4	provisional		open	candidates 4.2.3,4.2.4,4.3	3
+v2	all2-prepre.ps.gz:438	626	25	v2:4.3.1	provisional	4.3.1	A agree	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	all2-prepre.ps.gz:439	627		v2:4.3.1	provisional	4.3.1	A agree		2
+v2	all2-prepre.ps.gz:440	629	40	v2:4.3.1	provisional	4.3.1	A agree	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	all2-prepre.ps.gz:441	629	41	v2:4.3.1	provisional	4.3.1	A agree	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	all2-prepre.ps.gz:442	629	41	v2:4.3.1	provisional	4.3.1	A agree	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	all2-prepre.ps.gz:443	630	43	v2:4.3.1	provisional	4.3.1	A agree	4.3.2 out by N (all2-prepre.ps.gz:445 p.631 ans 5)	1
+v2	all2-prepre.ps.gz:444	631	5	v2:4.3.2	provisional		open	candidates 4.3.2,4.3.3,4.4	3
+v2	all2-prepre.ps.gz:446	632	14	v2:4.3.2	provisional		open	candidates 4.3.2,4.3.3	3
+v2	all2-prepre.ps.gz:447	632	1	v2:4.3.3	provisional		open	candidates 4.3.3,4.4	3
+v2	all2-prepre.ps.gz:448	635	1	v2:4.4	provisional		open	candidates 4.3.3,4.4	3
+v2	all2-prepre.ps.gz:450	638	18	v2:4.4	provisional		open	candidates 4.4,4.5,4.5.1,4.5.2	3
+v2	all2-prepre.ps.gz:452	641	10	v2:4.5.2	provisional		open	candidates 4.5.1,4.5.2	3
+v2	all2-prepre.ps.gz:453	641	14	v2:4.5.2	provisional		open	candidates 4.5.1,4.5.2	3
+v2	all2-prepre.ps.gz:454	642	17	v2:4.5.2	provisional		open	candidates 4.5.1,4.5.2	3
+v2	all2-prepre.ps.gz:457	645	36	v2:4.5.2	provisional		open	candidates 4.5.1,4.5.2	3
+v2	all2-prepre.ps.gz:458	646	39	v2:4.5.2	provisional	4.5.2	A agree	4.5.3 out by N (err2.textxt:93 p.649 ans 14)	2
+v2	all2-prepre.ps.gz:459	646	39	v2:4.5.2	provisional	4.5.2	A agree	4.5.3 out by N (err2.textxt:93 p.649 ans 14)	2
+v2	all2-prepre.ps.gz:460	647	7	v2:4.5.3	provisional	4.5.3	A agree	4.5.2 out by N (all2-pre.ps.gz:145 p.645 ans 34)	1
+v2	all2-prepre.ps.gz:461	649		v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:462	649	15	v2:4.5.3	provisional	4.5.3	A agree	4.5.2 out by N (all2-pre.ps.gz:145 p.645 ans 34)	1
+v2	all2-prepre.ps.gz:463	650		v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:464	650		v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:465	652	29	v2:4.5.3	provisional	4.5.3	A agree	4.5.2 out by N (all2-pre.ps.gz:145 p.645 ans 34)	1
+v2	all2-prepre.ps.gz:466	653	32	v2:4.5.3	provisional	4.5.3	A agree	4.5.2 out by N (all2-pre.ps.gz:145 p.645 ans 34)	1
+v2	all2-prepre.ps.gz:467	653	34	v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:468	653	35	v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:469	654	39	v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:470	655		v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:471	655		v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:472	656	45	v2:4.5.3	provisional	4.5.3	A agree		2
+v2	all2-prepre.ps.gz:473	657		v2:4.5.3	provisional		open	candidates 4.5.3,4.5.4	3
+v2	all2-prepre.ps.gz:474	658		v2:answers	observed		open	candidates 4.5.3,4.5.4	3
+v2	all2-prepre.ps.gz:475	658	8	v2:4.5.4	provisional	4.5.4	A agree	4.5.3 out by N (all2-pre.ps.gz:151 p.657 ans 52)	1
+v2	all2-prepre.ps.gz:476	658	8	v2:4.5.4	provisional	4.5.4	A agree	4.5.3 out by N (all2-pre.ps.gz:151 p.657 ans 52)	1
+v2	all2-prepre.ps.gz:495	671	46	v2:4.5.4	provisional		open	candidates 4.5.4,4.6	3
+v2	all2-prepre.ps.gz:496	676	18	v2:4.6.1	provisional		open	candidates 4.6,4.6.1	3
+v2	all2-prepre.ps.gz:497	676	18	v2:4.6.1	provisional		open	candidates 4.6,4.6.1	3
+v2	all2-prepre.ps.gz:498	677		v2:4.6.1	provisional		open	candidates 4.6.1,4.6.2	3
+v2	all2-prepre.ps.gz:499	677		v2:4.6.1	provisional		open	candidates 4.6.1,4.6.2	3
+v2	all2-prepre.ps.gz:504	682	20	v2:4.6.2	provisional	4.6.2	A agree	4.6.3 out by N (all2-prepre.ps.gz:512 p.693 ans 15)	1
+v2	all2-prepre.ps.gz:505	684	21	v2:4.6.2	provisional	4.6.2	A agree	4.6.3 out by N (all2-prepre.ps.gz:512 p.693 ans 15)	1
+v2	all2-prepre.ps.gz:506	684	22	v2:4.6.2	provisional	4.6.2	A agree	4.6.3 out by N (all2-prepre.ps.gz:512 p.693 ans 15)	1
+v2	all2-prepre.ps.gz:507	685		v2:4.6.2	provisional	4.6.2	A agree		2
+v2	all2-prepre.ps.gz:508	686	26	v2:4.6.2	provisional	4.6.2	A agree	4.6.3 out by N (all2-prepre.ps.gz:512 p.693 ans 15)	1
+v2	all2-prepre.ps.gz:509	688		v2:4.6.2	provisional		open	candidates 4.6.2,4.6.3	3
+v2	all2-prepre.ps.gz:510	688	32	v2:4.6.2	provisional	4.6.2	A agree	4.6.3 out by N (all2-prepre.ps.gz:512 p.693 ans 15)	1
+v2	all2-prepre.ps.gz:511	691	2	v2:4.6.3	provisional	4.6.3	A agree	4.6.2 out by N (all2-prepre.ps.gz:502 p.681 ans 15)	1
+v2	all2-prepre.ps.gz:531	714	60	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	all2-prepre.ps.gz:532	715	64	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	all2-prepre.ps.gz:533	715	66	v2:4.6.4	provisional	4.6.4	A agree	4.7 out by N (err2.textxt:111 p.725 ans 29)	2
+v2	all2-prepre.ps.gz:534	718		v2:4.6.4	provisional		open	candidates 4.6.4,4.7	3
+v2	all2-prepre.ps.gz:535	722	16	v2:4.7	provisional	4.7	A agree		1
+v2	all2-prepre.ps.gz:536	722	19	v2:4.7	provisional	4.7	A agree		1
+v2	all2-prepre.ps.gz:537	723	20	v2:4.7	provisional	4.7	A agree		1
+v2	all2-prepre.ps.gz:538	724	26	v2:4.7	provisional	4.7	A agree		1
+v3	err3.textxt:34	584	2	v3:answers	observed		open	candidates 5,5.1,5.1.1	3
+v3	err3.textxt:35	594	16	v3:answers	observed	5.1.1	A place		1
+v3	err3.textxt:36	594	20	v3:answers	observed	5.1.1	A place		1
+v3	err3.textxt:37	595		v3:answers	observed	5.1.1	A place		1
+v3	err3.textxt:38	610	22	v3:answers	observed	5.1.4	A place	5.1.3 out by N (all3-prepre.ps.gz:349 p.606 ans 23)	1
+v3	err3.textxt:39	612	33	v3:5.1.4	provisional	5.1.4	A agree		1
+v3	err3.textxt:40	615	45	v3:5.2	observed	5.1.4	A correct	5.2 out by N (all3-pre.ps.gz:104 p.617 ans 10)	1
+v3	err3.textxt:43	649	18	v3:answers	observed		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	err3.textxt:44	657	28	v3:5.3.1	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	err3.textxt:45	657	31	v3:5.3.1	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	err3.textxt:46	657	32	v3:5.3.1	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	err3.textxt:48	659	12	v3:answers	observed		open	candidates 5.3.2,5.3.3	3
+v3	err3.textxt:49	660	18	v3:answers	observed		open	candidates 5.3.2,5.3.3	3
+v3	err3.textxt:50	680	1	v3:answers	observed		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	err3.textxt:51	690	25	v3:answers	observed		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	err3.textxt:52	697	15	v3:answers	observed		open	candidates 5.4.6,5.4.7,5.4.8,5.4.9,5.5,6,6.1	3
+v3	err3.textxt:53	711	29	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	err3.textxt:54	713	44	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	err3.textxt:55	719	1	v3:answers	observed		open	candidates 6.2.4,6.3	3
+v3	err3.textxt:56	727	34	v3:answers	observed	6.3	A place		1
+v3	err3.textxt:57	736	43	v3:answers	observed	6.4	A place		1
+v3	all3-pre.ps.gz:88	585	8	v3:5	provisional	5	B agree	candidates 5,5.1	3
+v3	all3-pre.ps.gz:89	588		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-pre.ps.gz:90	589	19	v3:answers	observed	5	B place	candidates 5,5.1	3
+v3	all3-pre.ps.gz:91	593		v3:5.1.1	provisional	5.1.1	A agree		1
+v3	all3-pre.ps.gz:92	595	23	v3:5.1.1	provisional	5.1.1	A agree		1
+v3	all3-pre.ps.gz:93	597	28	v3:5.1.1	provisional	5.1.1	A agree	5.1.2 out by N (all3-pre.ps.gz:96 p.601 ans 22)	1
+v3	all3-pre.ps.gz:94	598	10	v3:5.1.2	provisional	5.1.2	A agree	5.1.1 out by N (all3-prepre.ps.gz:330 p.593 ans 13)	1
+v3	all3-pre.ps.gz:95	600	18	v3:5.1.2	provisional	5.1.2	A agree	5.1.1 out by N (all3-prepre.ps.gz:332 p.594 ans 20)	1
+v3	all3-pre.ps.gz:97	602	3	v3:5.1.3	provisional	5.1.3	A agree	5.1.2 out by N (all3-pre.ps.gz:96 p.601 ans 22)	1
+v3	all3-pre.ps.gz:98	602	3	v3:5.1.3	provisional	5.1.3	A agree	5.1.2 out by N (all3-pre.ps.gz:96 p.601 ans 22)	1
+v3	all3-pre.ps.gz:99	610	23	v3:5.1.4	provisional	5.1.4	A agree	5.1.3 out by N (all3-prepre.ps.gz:350 p.606 ans 25)	1
+v3	all3-pre.ps.gz:100	611	23	v3:5.1.4	provisional	5.1.4	A agree		1
+v3	all3-pre.ps.gz:101	611	30	v3:5.1.4	provisional	5.1.4	A agree		1
+v3	all3-pre.ps.gz:106	620	10	v3:5.2.1	provisional	5.2.1	A agree	5.2 out by N (all3-pre.ps.gz:105 p.618 ans 13)	1
+v3	all3-pre.ps.gz:108	629	12	v3:5.2.2	provisional	5.2.2	A agree	5.2.1 out by N (all3-pre.ps.gz:107 p.621 ans 16)	1
+v3	all3-pre.ps.gz:116	660	23	v3:5.3.2	provisional		open	candidates 5.3.2,5.3.3	3
+v3	all3-pre.ps.gz:117	664		v3:5.3.3	provisional		open	candidates 5.3.1,5.3.2,5.3.3,5.3.4	3
+v3	all3-pre.ps.gz:119	667	13	v3:5.3.4	provisional	5.3.4	A agree		1
+v3	all3-pre.ps.gz:120	668	24	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:121	669	27	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:122	669	32	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:123	669	35	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:124	670	38	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:125	677	11	v3:5.4.1	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:126	681	7	v3:5.4.2	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:127	687	7	v3:5.4.3	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-pre.ps.gz:129	720		v3:6.2.4	provisional		open	candidates 6.2.3,6.2.4,6.3	3
+v3	all3-pre.ps.gz:130	721	10	v3:6.2.4	provisional		open	candidates 6.2.4,6.3	3
+v3	all3-pre.ps.gz:131	723	10	v3:6.3	provisional	6.3	A-program-dependent	without Appendix C program anchors: 6.2.4,6.3	3
+v3	all3-pre.ps.gz:133	732	30	v3:6.4	provisional	6.4	A agree		1
+v3	all3-pre.ps.gz:134	734		v3:6.4	provisional	6.4	A agree		1
+v3	all3-prepre.ps.gz:312	584		v3:answers	observed		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:313	584		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:314	584		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:315	584		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:316	584		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:317	587	12	v3:5	provisional	5	B agree	candidates 5,5.1	3
+v3	all3-prepre.ps.gz:318	588		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:319	588		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:320	588		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:321	589	19	v3:5	provisional	5	B agree	candidates 5,5.1	3
+v3	all3-prepre.ps.gz:322	589	19	v3:5	provisional	5	B agree	candidates 5,5.1	3
+v3	all3-prepre.ps.gz:323	589	20	v3:5	provisional	5	B agree	candidates 5,5.1	3
+v3	all3-prepre.ps.gz:324	589	21	v3:5	provisional	5	B agree	candidates 5,5.1	3
+v3	all3-prepre.ps.gz:325	589		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:326	590		v3:5	provisional		open	candidates 5,5.1,5.1.1	3
+v3	all3-prepre.ps.gz:327	590	22	v3:5	provisional	5	B agree	candidates 5,5.1	3
+v3	all3-prepre.ps.gz:338	598	11	v3:5.1.2	provisional	5.1.2	A agree	5.1.1 out by N (all3-prepre.ps.gz:330 p.593 ans 13)	1
+v3	all3-prepre.ps.gz:339	599	14	v3:5.1.2	provisional	5.1.2	A agree	5.1.1 out by N (all3-prepre.ps.gz:332 p.594 ans 20)	1
+v3	all3-prepre.ps.gz:340	599	15	v3:5.1.2	provisional	5.1.2	A agree	5.1.1 out by N (all3-prepre.ps.gz:332 p.594 ans 20)	1
+v3	all3-prepre.ps.gz:341	602	2	v3:5.1.3	provisional	5.1.3	A agree	5.1.2 out by N (all3-pre.ps.gz:96 p.601 ans 22)	1
+v3	all3-prepre.ps.gz:342	603	11	v3:5.1.3	provisional	5.1.3	A agree	5.1.2 out by N (all3-pre.ps.gz:96 p.601 ans 22)	1
+v3	all3-prepre.ps.gz:343	603	11	v3:5.1.3	provisional	5.1.3	A agree	5.1.2 out by N (all3-pre.ps.gz:96 p.601 ans 22)	1
+v3	all3-prepre.ps.gz:353	609		v3:5.1.4	provisional		open	candidates 5.1.3,5.1.4	3
+v3	all3-prepre.ps.gz:354	610	23	v3:5.1.4	provisional	5.1.4	A agree	5.1.3 out by N (all3-prepre.ps.gz:350 p.606 ans 25)	1
+v3	all3-prepre.ps.gz:364	614	41	v3:5.1.4	provisional	5.1.4	A agree		1
+v3	all3-prepre.ps.gz:365	614		v3:5.1.4	provisional	5.1.4	A agree		1
+v3	all3-prepre.ps.gz:366	615		v3:5.2	provisional		open	candidates 5.1.4,5.2	3
+v3	all3-prepre.ps.gz:367	619	7	v3:5.2.1	provisional	5.2.1	A agree	5.2 out by N (all3-pre.ps.gz:104 p.617 ans 10)	1
+v3	all3-prepre.ps.gz:368	620	10	v3:5.2.1	provisional	5.2.1	A agree	5.2 out by N (all3-pre.ps.gz:105 p.618 ans 13)	1
+v3	all3-prepre.ps.gz:369	620		v3:5.2.1	provisional	5.2.1	A agree		2
+v3	all3-prepre.ps.gz:370	620	15	v3:5.2.1	provisional	5.2.1	A agree		2
+v3	all3-prepre.ps.gz:371	623	29	v3:5.2.1	provisional	5.2.1	A agree		1
+v3	all3-prepre.ps.gz:372	624	31	v3:5.2.1	provisional	5.2.1	A agree		1
+v3	all3-prepre.ps.gz:373	624	31	v3:5.2.1	provisional	5.2.1	A agree		1
+v3	all3-prepre.ps.gz:379	627	41	v3:5.2.1	provisional	5.2.1	A agree	5.2.2 out by N (all3-pre.ps.gz:109 p.630 ans 15)	1
+v3	all3-prepre.ps.gz:381	627		v3:5.2.1	provisional		open	candidates 5.2.1,5.2.2	3
+v3	all3-prepre.ps.gz:382	628	2	v3:5.2.2	provisional	5.2.2	A agree	5.2.1 out by N (all3-pre.ps.gz:107 p.621 ans 16)	1
+v3	all3-prepre.ps.gz:383	629	12	v3:5.2.2	provisional	5.2.2	A agree	5.2.1 out by N (all3-pre.ps.gz:107 p.621 ans 16)	1
+v3	all3-prepre.ps.gz:394	638	54	v3:5.2.2	provisional	5.2.2	A agree	5.2.3 out by N (err3.textxt:42 p.642 ans 16)	1
+v3	all3-prepre.ps.gz:395	638	55	v3:5.2.2	provisional	5.2.2	A agree	5.2.3 out by N (err3.textxt:42 p.642 ans 16)	1
+v3	all3-prepre.ps.gz:411	648	15	v3:5.2.4	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:412	648	15	v3:5.2.4	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:413	648	15	v3:5.2.4	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:414	650	5	v3:5.2.5	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:415	652	18	v3:5.2.5	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:416	653	3	v3:5.3.1	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:417	653	3	v3:5.3.1	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:418	655	7	v3:5.3.1	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:419	657		v3:5.3.1	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1	3
+v3	all3-prepre.ps.gz:421	658	1	v3:5.3.2	provisional		open	candidates 5.2.4,5.2.5,5.3,5.3.1,5.3.2,5.3.3,5.3.4	3
+v3	all3-prepre.ps.gz:422	664	23	v3:5.3.3	provisional		open	candidates 5.3.2,5.3.3	3
+v3	all3-prepre.ps.gz:423	666	7	v3:5.3.4	provisional		open	candidates 5.3.2,5.3.3,5.3.4	3
+v3	all3-prepre.ps.gz:425	669	31	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:426	669	32	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:427	669	32	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:428	669	32	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:429	669	35	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:430	670	37	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:431	670		v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:432	671	40	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:433	671	40	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:434	671	45	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:435	671	46	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:436	671	49	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:437	672		v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:438	676	66	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:439	676	67	v3:5.3.4	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:440	677	8	v3:5.4.1	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:441	677	9	v3:5.4.1	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:442	677	9	v3:5.4.1	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:443	677	10	v3:5.4.1	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:444	678	15	v3:5.4.1	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:445	681	6	v3:5.4.2	provisional		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:446	681		v3:5.4.2	provisional		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:447	685	5	v3:answers	observed		open	candidates 5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:448	688		v3:answers	observed		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:449	690	23	v3:answers	observed		open	candidates 5.3.4,5.4,5.4.1,5.4.2,5.4.3,5.4.4,5.4.5	3
+v3	all3-prepre.ps.gz:450	692		v3:5.4.6	provisional		open	candidates 5.4.5,5.4.6,5.4.7,5.4.8,5.4.9,5.5,6,6.1	3
+v3	all3-prepre.ps.gz:452	692	7	v3:5.4.6	provisional		open	candidates 5.4.5,5.4.6,5.4.7,5.4.8,5.4.9,5.5,6,6.1	3
+v3	all3-prepre.ps.gz:453	696	2	v3:answers	observed		open	candidates 5.4.7,5.4.8,5.4.9,5.5,6,6.1	3
+v3	all3-prepre.ps.gz:454	697	9	v3:answers	observed		open	candidates 5.4.6,5.4.7,5.4.8,5.4.9,5.5,6,6.1	3
+v3	all3-prepre.ps.gz:455	703	11	v3:6.1	provisional		open	candidates 6.1,6.2,6.2.1	3
+v3	all3-prepre.ps.gz:456	704	17	v3:6.1	provisional		open	candidates 6.1,6.2,6.2.1	3
+v3	all3-prepre.ps.gz:457	704	18	v3:6.1	provisional		open	candidates 6.1,6.2,6.2.1	3
+v3	all3-prepre.ps.gz:458	704	19	v3:6.1	provisional		open	candidates 6.1,6.2,6.2.1	3
+v3	all3-prepre.ps.gz:459	708	2	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	all3-prepre.ps.gz:460	711	32	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	all3-prepre.ps.gz:461	712	40	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	all3-prepre.ps.gz:462	712	42	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	all3-prepre.ps.gz:463	713	44	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	all3-prepre.ps.gz:464	713	49	v3:6.2.2	provisional		open	candidates 6.2.1,6.2.2	3
+v3	all3-prepre.ps.gz:465	715	9	v3:6.2.3	provisional	6.2.3	A agree	6.2.2 out by N (all3-pre.ps.gz:128 p.713 ans 50)	1
+v3	all3-prepre.ps.gz:466	715	11	v3:6.2.3	provisional	6.2.3	A agree	6.2.2 out by N (all3-pre.ps.gz:128 p.713 ans 50)	1
+v3	all3-prepre.ps.gz:467	718		v3:6.2.3	provisional		open	candidates 6.2.3,6.2.4,6.3	3
+v3	all3-prepre.ps.gz:468	722		v3:6.3	provisional		open	candidates 6.2.3,6.2.4,6.3	3
+v3	all3-prepre.ps.gz:469	722		v3:6.3	provisional		open	candidates 6.2.3,6.2.4,6.3	3
+v3	all3-prepre.ps.gz:483	744	1	v3:6.5	provisional	6.5	A agree	6.4 out by N (all3-prepre.ps.gz:475 p.732 ans 29)	1
+v3	all3-prepre.ps.gz:484	744	4	v3:6.5	provisional	6.5	A agree	6.4 out by N (all3-prepre.ps.gz:475 p.732 ans 29)	1
+v3	all3-prepre.ps.gz:485	745	10	v3:6.5	provisional	6.5	A agree	6.4 out by N (all3-prepre.ps.gz:475 p.732 ans 29)	1
+v3	all3-prepre.ps.gz:486	747	18	v3:6.5	provisional	6.5	A agree	6.4 out by N (all3-prepre.ps.gz:475 p.732 ans 29)	1
+v3	all3-prepre.ps.gz:487	747	18	v3:6.5	provisional	6.5	A agree	6.4 out by N (all3-prepre.ps.gz:475 p.732 ans 29)	1
