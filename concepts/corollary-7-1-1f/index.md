@@ -29,6 +29,9 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
+| defined | v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
+| defined | `v4a:7.1.1:cor-F` (no unit record yet) |
+| defines (unit record) | v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/) |
 
 ## Neighbourhood
 
@@ -37,6 +40,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → specialises | [Theorem F (median labels are retracts by comparator-inverter networks)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1f/) | (observed) | pf0b p.28 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-pf0-pf1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf0-pf1-concept-locators/) | `research/inventory/printed-pf0-pf1-concept-locators/` | 4  | 2 |
 
 ## Classifications
 

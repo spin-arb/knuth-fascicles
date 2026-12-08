@@ -30,6 +30,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | `pf0a:7:lemma-M` (no unit record yet) |
+| defined | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/) |
+| defined | v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/) |
 | occurs | `pf0a:7:cor-H` (no unit record yet) |
 | defines (unit record) | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 
@@ -42,6 +44,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← required by | [Corollary 7H (Algorithm H succeeds on every graphical sequence)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7h/) | (observed) | pf0a:7 pp.30-31 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [printed-pf0-pf1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf0-pf1-concept-locators/) | `research/inventory/printed-pf0-pf1-concept-locators/` | 4  | 2 |
 
 ## Classifications
 

@@ -42,6 +42,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | `pf0a:7:alg-B` (no unit record yet) |
+| defined | v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/) |
+| defined | v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/) |
 | occurs | `pf0a:7:ex-70` (no unit record yet) |
 | occurs | `pf0a:7:ex-71` (no unit record yet) |
 | occurs | `pf0a:7:ex-72` (no unit record yet) |
@@ -64,6 +66,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0a-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-concepts/) | `research/inventory/pf0a-concepts/` | 5 observation, 1 handoff | 3 |
+| [printed-pf0-pf1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf0-pf1-concept-locators/) | `research/inventory/printed-pf0-pf1-concept-locators/` | 4  | 2 |
 
 ## Classifications
 

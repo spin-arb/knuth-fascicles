@@ -502,10 +502,14 @@
    ],
    "skos:scopeNote": "Computes the core of a set of definite Horn clauses by counting the unasserted hypotheses of each clause and propagating newly true propositions from a stack through per-proposition lists of hypothesis occurrences.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:alg-C"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -651,10 +655,14 @@
    ],
    "skos:scopeNote": "Given subcubes whose union is V, outputs the maximal subcubes of V (the prime implicants of the function true on V) by taking consensuses of j-cubes for increasing j, never listing V's points.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:alg-E"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -764,10 +772,14 @@
    ],
    "skos:scopeNote": "Computes the 4-cycle equivalence classes of edges and the bit labels of all vertices of a median graph from a source vertex, by a recursive subroutine that peels off, for each edge r-s, the boundary of the s side with a breadth-first search and a union-find on edges.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:alg-H"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -912,10 +924,14 @@
    ],
    "skos:scopeNote": "Computes the minimum formula length L(f) of every normal n-variable truth table by building, for r = 0, 1, 2, ..., the list of functions of length r from all pairs g, h with L(g) + L(h) = r - 1 and the five normal operators.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2:alg-L"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -1010,11 +1026,13 @@
    "skos:scopeNote": "Brodal's multiplication-free broadword computation of floor(lg x) in O(log log n) steps: scale down, replicate into fields, test all candidate bit positions of the answer in parallel, compress the flags.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:alg-B",
+    "v4a:7.1.3:alg-B"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -1145,11 +1163,13 @@
    "skos:scopeNote": "Reachability with vertex sets as words: repeatedly take an unexamined reached vertex (the ruler function of R - X picks it) and OR in its successor set; time (mu+9)|R|+7 on MMIX for up to 64 vertices.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:alg-R",
+    "v4a:7.1.3:alg-R"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -1269,11 +1289,13 @@
    "skos:scopeNote": "Pitteway's three-register algorithm: trace the pixel edges of a monotone arc of an integer conic with one sign test and three additions per step.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:alg-T",
+    "v4a:7.1.3:alg-T"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -1376,11 +1398,13 @@
    "skos:scopeNote": "Schieber and Vishkin's constant-time nearest-common-ancestor queries after O(n) preprocessing, by mapping the forest into a sideways heap and combining a few bitwise operations on precomputed codes.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:alg-V",
+    "v4a:7.1.3:alg-V"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -1518,11 +1542,13 @@
    "skos:scopeNote": "Solves the linear Boolean programming problem on a BDD bottom-up: the best weight below each node is the better of its LO child and its HI child plus the branching variable's weight, with the positive weights of skipped variables added in; then reads off an optimal x top-down.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:alg-B",
+    "v4a:7.1.4:alg-B"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -1660,11 +1686,13 @@
    "skos:scopeNote": "Counts the solutions of f(x) = 1 from its BDD in sequential form, bottom-up: ck, the number of 1s in node k's bead, is the sum of its children's counts scaled by powers of 2 for skipped variables.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:alg-C",
+    "v4a:7.1.4:alg-C"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -1821,11 +1849,13 @@
    "skos:scopeNote": "Rudell's sifting step: move one variable through every position of the current order by adjacent swaps, remember the smallest BDD-base size seen, and return the variable there; applied once per variable it is the standard dynamic reordering heuristic.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:alg-J",
+    "v4a:7.1.4:alg-J"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -1981,11 +2011,13 @@
    "skos:scopeNote": "Reduces any ordered binary decision diagram of N nodes on n variables to the BDD in O(N + n) steps with one extra pointer field AUX per node and two sign bits, by a marking DFS and then level-by-level bucket sorting from the bottom up (after Sieling and Wegener 1993).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:alg-R",
+    "v4a:7.1.4:alg-R"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -2123,11 +2155,13 @@
    "skos:scopeNote": "Replaces the top two BDDs f, g on a sequential stack by the BDD of f op g for any of the 16 binary operators, building meld templates level by level with a small per-level hash table and then reducing them bottom-up in place, using about sixteen bytes per node of the meld.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:alg-S",
+    "v4a:7.1.4:alg-S"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -2283,11 +2317,13 @@
    "skos:scopeNote": "UNIQUE(v, p, q): returns p if p = q, else the existing node (xv ? p : q) found in xv's unique table, else a newly created and registered node; the primitive that keeps a BDD base reduced.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:alg-U",
+    "v4a:7.1.4:alg-U"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -13899,10 +13935,14 @@
    ],
    "skos:scopeNote": "Given a graph in SGB format, either 2-colours its vertices or stops when no 2-colouring exists, in O(m + n) time: it scans vertices from the top, seeds each uncoloured one with colour 0 and propagates opposite colours through a stack of coloured vertices whose neighbours remain to be examined, a variant of depth-first search.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7:alg-B"
+    "pf0a:7:alg-B",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:ex-70",
@@ -14028,10 +14068,14 @@
    ],
    "skos:scopeNote": "Given d1 >= ... >= dn, builds a graph on {1..n} with those degrees, or stops if the sequence is not graphical, by repeatedly joining the last vertex to the highest-degree vertices; column counts of the degree tableau let each edge be chosen in constant time.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7:alg-H"
+    "pf0a:7:alg-H",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:ex-103",
@@ -15575,11 +15619,13 @@
    "skos:scopeNote": "An idealised reduced-instruction-set machine with n-bit registers, 2^m memory words, variable shifts, branches and precomputed tables, under which the chain lower bounds still hold.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -15674,11 +15720,13 @@
    "skos:scopeNote": "A single reduced dag holding the BDDs of several functions f1..fm on the same variables, one node per bead occurring in any of their truth tables, with a root pointer Fj per function; equal subfunctions are the same node, so equality is a pointer test.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -15818,11 +15866,13 @@
    "skos:scopeNote": "Computing f(g1, ..., gn) from BDDs for f and the gj by recursing on f's top variable and combining the two results with MUX(gv, rl, rh); the general substitution operation, potentially expensive because intermediate results range over all variables.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -15955,11 +16005,13 @@
    "skos:scopeNote": "Interchanging the order of two adjacent variables in a BDD base by rewriting only the nodes on those two levels: solitary nodes move down, visible ones move up, tangled ones are transmogrified (extended truth table abcd becomes acbd), hidden ones die and newbies may appear; no pointer from outside the two levels changes.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -16097,11 +16149,13 @@
    "skos:scopeNote": "The product of two decision diagrams: the meld of nodes (v,l,h) and (v',l',h') branches on min(v, v') and melds the corresponding children; the melded diagram represents the ordered pair (f, g), and mapping its four sinks to constants and reducing yields any binary Boolean combination of f and g.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -16240,11 +16294,13 @@
    "skos:scopeNote": "The level counts of a BDD (b0..bn: nodes branching on x(k+1), then sinks) and of its QDD (q0..qn: distinct subtables of order n-k); each quasi-profile entry bounds the BDD size from below, and B and Q are within a factor of about (n+1)/2 of each other.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -16383,11 +16439,13 @@
    "skos:scopeNote": "Knuth's 'sweeping generalization': any algebra with two associative operators o and * where * distributes over o assigns a value to the fully elaborated truth table of f, and that value is computed bottom-up on the BDD; counting (+, x), maximum weight (max, +) and reliability are instances.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -16520,11 +16578,13 @@
    "skos:scopeNote": "The depth-first recursion that computes f op g in a BDD base by splitting on the first variable, with terminal cases, a memo cache to prevent exponential re-expansion and the unique table to keep the result reduced; it costs O(B(f)B(g)) and works on overlapping BDDs, unlike Algorithm S.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -16673,11 +16733,13 @@
    "skos:scopeNote": "Three-operand recursions on a BDD base, splitting all operands on v = min(fv, gv, hv): the multiplexer (f ? g : h) and the three-way AND, with three-pointer memos; cost O(B(f)B(g)B(h)).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -17270,10 +17332,14 @@
    ],
    "skos:scopeNote": "Computes all 2^n minterms of n variables by divide and conquer, t(n) = 2^n + t(ceil(n/2)) + t(floor(n/2)) = 2^n + O(2^(n/2)) gates, about one per minterm; it yields the multiplexer in 3n + O(sqrt n) steps.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -17508,11 +17574,13 @@
    "skos:scopeNote": "lambda x = floor(lg x), the position of the leftmost 1, computed by floating-point conversion, binary reduction, smearing or broadword methods; Lynch's test decides lambda x = lambda y in two operations.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -17903,10 +17971,14 @@
    ],
    "skos:scopeNote": "A graph whose vertices split into two parts with every edge crossing between them; by Theorem 7B exactly the graphs with no odd cycle, and testable in linear time by Algorithm 7B. Section 7 also defines the complete bipartite and complete k-partite graphs and the star.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:thm-B",
@@ -18120,11 +18192,13 @@
    "skos:scopeNote": "Gathering the bits selected by a mask into a contiguous field with d delta-shifts whose masks depend only on the selection mask (Steele).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -18207,11 +18281,13 @@
    "skos:scopeNote": "Applying an arbitrary function (not just a permutation) of bit positions to a word in O(d) steps: cyclic delta-shifts replicate bits to the needed counts, then a permutation finishes (Chung and Wong).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -18294,11 +18370,13 @@
    "skos:scopeNote": "Any permutation of the 2^d bits of a register is achieved by 2d-1 delta-swaps at distances 1, 2, ..., 2^(d-1), ..., 2, 1, with masks read off a Benes permutation network.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -18452,11 +18530,13 @@
    "skos:scopeNote": "Reversing the bits of a word by divide-and-conquer swaps with magic masks, by fewer delta-swaps, by two MMIX MOR instructions or by Schroeppel's multiplications; needs Omega(log n) broadword steps.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -18586,11 +18666,13 @@
    "skos:scopeNote": "AND, OR and XOR applied position by position to integers viewed as infinite two's-complement (2-adic) bit strings; every Boolean identity then holds for whole words, and complement links them to arithmetic by -x = ~x + 1.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [
     "pf0b:7.1.1",
@@ -18845,10 +18927,14 @@
    ],
    "skos:scopeNote": "A sequence of steps x_i = x_j(i) op_i x_k(i), each a binary Boolean operation on earlier steps; its length measures the cost C(f) of the last step, while shortest formulas (trees) give L(f) and least depth gives D(f). Section 7.1.2 computes all three exactly for every function of 4 and 5 variables.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:closeMatch": [
@@ -19034,10 +19120,14 @@
    ],
    "skos:scopeNote": "No explicit single-output family is known to need more than 3n + O(1) gates (Blum 1984), although almost all functions need 2^n/n; Red'kin's restriction method gives linear bounds, Stockmeyer and Meyer an astronomically large bound for a non-explicit logic function, and Razborov superpolynomial bounds for monotone chains.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -19152,10 +19242,14 @@
    ],
    "skos:scopeNote": "Counts of arbitrary, self-dual, monotone, monotone self-dual, Horn, Krom, threshold, symmetric and canalizing functions of n <= 6 variables, as functions, up to permutation of variables, and up to complementation and permutation; all printed values are reproducible exactly from the definitions.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -19373,10 +19467,14 @@
    ],
    "skos:scopeNote": "ORs of ANDs of literals (DNF) and ANDs of ORs (CNF); every function has a unique full DNF of minterms and full CNF of minclauses, and a unique disjunctive prime form (all prime implicants), while a shortest DNF may use fewer prime implicants and is NP-hard to find in general.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -19590,11 +19688,13 @@
    "skos:scopeNote": "Maximise w1x1 + ... + wnxn subject to f(x1..xn) = 1 for a Boolean constraint f; solved by Algorithm B in O(n + B(f)) once f's BDD is known, which realised the 1960s programme of Boolean methods in operations research.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:closeMatch": [
@@ -19722,11 +19822,13 @@
    "skos:scopeNote": "Existential and universal quantification of a variable (f0 OR f1, f0 AND f1), the Boolean difference f0 XOR f1 and the yes/no quantifiers, computed on BDDs; multiple existential quantification is Rudell's binary operation f E g with g a conjunction of the quantified variables, which yields Boolean matrix products and queries on implicit graphs.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -20047,11 +20149,13 @@
    "skos:scopeNote": "Replacing unpredictable conditional branches by masks or conditional-set instructions, e.g. a merge loop with one branch instead of four.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -20148,11 +20252,13 @@
    "skos:scopeNote": "Straight-line programs of bitwise, additive and constant-shift steps on 2-adic or n-bit numbers, with shift sets and bounds that track how information can move; the model for the section's lower bounds.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -20245,11 +20351,13 @@
    "skos:scopeNote": "Ramshaw's term for computing with n-bit words when n is a parameter, as distinct from width-independent 2-adic methods; the setting of the section's constant- and log-log-step algorithms and its lower bounds.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -20403,10 +20511,14 @@
    ],
    "skos:scopeNote": "Flags t_j = 128[x_j < y_j] (or [x_j <= y_j]) for all eight bytes of two words at once, by a median formula (2008 draft) or Juffa's 6-step average formula (2016); also bytewise max/min, Lamport's mixed test, and the borrow test h & (x - L) & ~x against a constant L, whose flags we characterise exactly.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
-    "pf1a:7.1.3"
+    "pf1a:7.1.3",
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -21048,11 +21160,13 @@
    "skos:scopeNote": "A bitmap whose pixels all update by one Boolean function of their 3x3 neighbourhood, evaluated with pixel algebra; Life, thinning and shrinking are instances.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -23528,10 +23642,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "In label coordinates the convex hull of v1..vm is the set of vertices that agree with the vj in every coordinate where all vj agree.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:cor-C"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -23600,10 +23718,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "If the median labels are closed under bitwise AND and OR, then after permuting coordinates a network of comparators alone realises the retraction.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:cor-F"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -23663,10 +23785,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "A DNF is the disjunctive prime form of a monotone function iff it has no complemented literals and no implicant contains another.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:cor-Q"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -23741,11 +23867,13 @@
    "skos:scopeNote": "No 2-adic chain computes x monus 1, or any function with an output bit depending on unboundedly many input bits.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:cor-I",
+    "v4a:7.1.3:cor-I"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -23800,11 +23928,13 @@
    "skos:scopeNote": "Computing floor(lg x) with n-bit broadword chains, n = d 2^d > 2, needs more than lg d steps that are not shifts.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:cor-L",
+    "v4a:7.1.3:cor-L"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -23886,11 +24016,13 @@
    "skos:scopeNote": "Multiplication by certain constants mod 2^n needs Omega(log n) broadword steps, because two such multiplications reverse sqrt(n) bits.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:cor-M",
+    "v4a:7.1.3:cor-M"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -23963,11 +24095,13 @@
    "skos:scopeNote": "An n-bit function has a shift-free broadword chain exactly when it respects congruence modulo every 2^p, p < n.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:cor-W",
+    "v4a:7.1.3:cor-W"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -24038,11 +24172,13 @@
    "skos:scopeNote": "The connectedness function of any graph (true iff the chosen edges connect all vertices) is sweet: its BDD is also the ZDD of its prime implicants, the spanning trees.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:cor-S",
+    "v4a:7.1.4:cor-S"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -24158,11 +24294,13 @@
    "skos:scopeNote": "For m <= n, the BDD base of all m + n bits of an m-bit by n-bit product has fewer than 3(m + n) 2^(m + (n+1)/2) nodes, far below the 2^(m+n)-order size typical of m + n random functions of m + n variables.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:cor-Y",
+    "v4a:7.1.4:cor-Y"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -24563,10 +24701,14 @@
    ],
    "skos:scopeNote": "Algorithm 7H never fails on a graphical sequence: the reduced sequence it leaves is majorized by the reduced sequence of any graph realising the input, so Lemma 7M keeps it graphical and induction on n finishes.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7:cor-H"
+    "pf0a:7:cor-H",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:alg-H"
@@ -24735,10 +24877,14 @@
    ],
    "skos:scopeNote": "Permutations of {0,1}^4 whose four coordinate functions each have the maximum 4-variable cost 7 (exercise 58); every balanced cost-7 function lies in one of three classes. Our exact count of such S-boxes up to equivalence does not reproduce the printed 9656.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -26076,11 +26222,13 @@
    "skos:scopeNote": "The 16-bit CRC remainder modulo x^16 + x^15 + x^2 + 1 over GF(2), computed a byte at a time with a table or eight bytes at a time with two MXOR matrix products.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -26988,11 +27136,13 @@
    "skos:scopeNote": "Exchanging every masked pair of bits a fixed distance delta apart with two shifts and four Boolean operations, by XORing in the pairwise differences.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -27380,10 +27530,14 @@
    ],
    "skos:scopeNote": "A set of vertices with a multiset of ordered pairs (arcs), loops and parallel arcs allowed; simple if the arcs form a set. Section 7 defines in- and out-degree, sources and sinks, the transitive tournament, oriented path and cycle, the complete digraph J_n, walks and directed distance, and the adjacency matrix whose k-th power counts walks of length k.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:fig-3"
@@ -28705,11 +28859,13 @@
    "skos:scopeNote": "Representing a digitized region by its horizontal edges, one bit vector per row, and recovering the filled bitmap as running XORs of those vectors.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -28802,11 +28958,13 @@
    "skos:scopeNote": "Big-endian versus little-endian placement of items in words and memory; the little-endian reading makes packed bit tables equal simple sums such as sum 2^k [2k+1 is prime].",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -29637,11 +29795,13 @@
    "skos:scopeNote": "Operations on finite families of finite sets that ZDDs implement: union, intersection, difference and symmetric difference (OR, AND, BUTNOT, XOR on ZDDs) and three new constructions, join {a union b}, meet {a intersect b} and delta {a xor b}, with the empty family, the unit family {emptyset} and the elementary families e_j.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -30496,10 +30656,14 @@
    ],
    "skos:scopeNote": "Extends Algorithm L to chains: each function carries an upper bound U(f) on its cost and a footprint, the bit vector of first steps that begin some chain of cost U(f); shared first steps let two subchains overlap, lowering the bound. For n = 4 it finds C(f) for every function; greedily fixing popular first steps synthesizes multi-output chains.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -30876,11 +31040,13 @@
    "skos:scopeNote": "A 29-step broadword computation of floor(lg x) for any width n = g^2, constant in n but impractical because five steps are multiplications.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -31002,10 +31168,14 @@
    ],
    "skos:scopeNote": "The two-bit sum of three bits costs 5 jointly (versus 4 + 2 separately); chained full adders add n-bit numbers in 5n - 3 steps, which Red'kin proved optimal, and a tree of full adders computes the sideways sum of n bits in s(n) < 5n steps.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -31217,10 +31387,14 @@
    ],
    "skos:scopeNote": "Writing f(x) = g(y, h(z)) for a partition (Y, Z) of the variables; it exists iff the 2^|Y| x 2^|Z| truth-table array has at most two distinct columns, and random probes yielding Horn-clause implications find candidate partitions in about O(n^2) steps.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -31954,11 +32128,13 @@
    "skos:scopeNote": "Seven operations giving the next larger integer with the same number of 1 bits, used to step through all m-element subsets of an n-set.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -32058,10 +32234,14 @@
    ],
    "skos:scopeNote": "Operations that build graphs from graphs, with matching operations on adjacency matrices: complement, line graph, union, direct sum (juxtaposition), join and directed join, and five products on ordered pairs (Cartesian, direct, strong, odd, lexicographic) that extend to k factors by a simple rule on how many coordinates are adjacent or equal.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:ex-82"
@@ -32175,10 +32355,14 @@
    ],
    "skos:scopeNote": "Assigning one of k colours to each vertex so that adjacent vertices differ; a graph is k-colorable (k-partite) if possible. The least such k is the chromatic number, equal to the least number of independent sets covering the vertices. Section 7 states the Four Color Theorem and defines edge colouring through the line graph.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf7a:7.2.2.3"
@@ -32347,10 +32531,14 @@
    ],
    "skos:scopeNote": "A finite set of vertices with a set of edges, each an unordered pair of distinct vertices. Section 7 fixes the book's graph vocabulary: adjacency, subgraphs (spanning, induced), isomorphism and automorphisms, order and size, the families K_n, P_n, C_n, degree and regularity, planarity, Hamiltonian paths, girth, distance, diameter, connectivity and components, free and Steiner trees, and multigraphs.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:fig-2",
@@ -32540,10 +32728,14 @@
    ],
    "skos:scopeNote": "A sequence d1 >= ... >= dn of nonnegative integers is graphical if some graph on {1..n} gives vertex k degree dk. Section 7 decides and constructs by Havel's 1955 method (Algorithm 7H), justified by majorization (Lemma 7M, Corollary 7H), and points to an O(n) test in exercise 105.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:alg-H",
@@ -33047,11 +33239,13 @@
    "skos:scopeNote": "A two-phase 3x3 cellular automaton (Guo and Hall) that strips black components down to skeletons while preserving their connectivity structure.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -33239,11 +33433,15 @@
    "skos:scopeNote": "Find, list or count paths or cycles that visit every vertex of a graph exactly once; the subject of Section 7.2.2.4.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
     "pf0a:7",
-    "pf8a:7.2.2.4"
+    "pf8a:7.2.2.4",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf4a:7.2.1.6"
@@ -33474,11 +33672,13 @@
    "skos:scopeNote": "Bryant's 'navel-gazing' multiplexer h_n(x) = x_{nu x} (with x0 = 0), whose BDD is exponential under every variable ordering (Theorem B) yet only about 2^(0.2029n) under the best known one; in the standard order B(h_n) grows like the plastic constant to the n.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -33933,10 +34133,14 @@
    ],
    "skos:scopeNote": "A Horn clause has at most one unnegated literal; a function is a conjunction of Horn clauses iff its set of true points is closed under bitwise AND; definite Horn functions have a least solution (the core), computable in linear time.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -34145,10 +34349,14 @@
    ],
    "skos:scopeNote": "A vertex set with edges that are arbitrary subsets. Section 7 shows its many equivalent guises: a family of sets, a 0-1 incidence matrix, a bipartite incidence graph, and (without repeated edges) a Boolean function, and defines uniformity, induced subhypergraphs, complements, colourings, connectivity, cycles and the dual.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -34799,10 +35007,14 @@
    ],
    "skos:scopeNote": "In a graph or hypergraph, a cover meets every edge and an independent set contains no edge; the two are complements of each other (Berge). Section 7 defines minimal versus minimum and maximal versus maximum, the independence number alpha, the chromatic number chi and the clique number omega with omega(G) = alpha of the complement, and sets up exact covers.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf6a:7.2.2.2"
@@ -36342,10 +36554,14 @@
    ],
    "skos:scopeNote": "A Krom clause is an OR of exactly two literals; a function is a conjunction of Krom clauses iff its true points are closed under bitwise median, so median sets and 2SAT solution sets coincide.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -37086,10 +37302,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "Every interval [u..v] of a median algebra is an ideal, and x lies in [u..v] iff x = <uxv>.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:lemma-M"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -37180,11 +37400,13 @@
    "skos:scopeNote": "In a 2-adic or broadword chain an output bit can depend on input bit q only if q <= p + max S_i, so high bits reach low bits only through right shifts.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:lemma-A",
+    "v4a:7.1.3:lemma-A"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -37266,11 +37488,13 @@
    "skos:scopeNote": "If certain shifted windows of the input are zero, at most B_r bit patterns appear in a given window of a broadword chain's output; the principal lower-bound tool.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:lemma-B",
+    "v4a:7.1.3:lemma-B"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -38182,10 +38406,14 @@
    ],
    "skos:scopeNote": "If a degree sequence is graphical, so is every partition of the same sum that it majorizes; proved by reducing to a single unit transfer between two entries and swapping one edge.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7:lemma-M"
+    "pf0a:7:lemma-M",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:cor-H"
@@ -38261,11 +38489,13 @@
    "skos:scopeNote": "A 2x2-rule cellular automaton that shrinks every component of a picture without merging components, erasing an M x N picture in at most M+N-1 steps.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -39100,11 +39330,13 @@
    "skos:scopeNote": "Łukasiewicz's logic of true, false and maybe, whose conjunction and disjunction become plain bitwise AND and OR under the code 0 -> 00, maybe -> 01, 1 -> 11.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -39196,11 +39428,13 @@
    "skos:scopeNote": "The 2-adic constants mu_k = -1/(2^(2^k)+1), alternating runs of 2^k zeros and ones, which drive every divide-and-conquer bit method of the section.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -40008,11 +40242,13 @@
    "skos:scopeNote": "The n-cube on subsets of the variables, each edge X -> X+{x} weighted by the number of subfunctions (over all settings of X) that depend on x; every root-to-top path is a variable ordering and its weight plus 2 is that ordering's BDD size, so a least-weight path gives Bmin(f).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -40925,10 +41161,14 @@
    ],
    "skos:scopeNote": "The ternary median <xyz> = (x AND y) OR (y AND z) OR (x AND z); a median algebra is any set with a ternary operation obeying the majority, commutative and associative laws, and then every identity true for bits is true in all median algebras.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [
     "pf7a:7.2.2.3"
@@ -41080,10 +41320,14 @@
    ],
    "skos:scopeNote": "Graphs in which any three vertices have exactly one vertex on shortest paths between each pair; they are exactly the graphs of finite median algebras, their vertices carry unique bit-vector labels (Hamming distance = graph distance), and they are the retracts of hypercubes.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -41306,11 +41550,13 @@
    "skos:scopeNote": "A direct-mapped, lossy hash table of results 'f op g = r' consulted by recursive BDD operations: each key is looked up in one slot only and collisions overwrite, which is safe because forgotten results can be recomputed while unique-table entries cannot be lost.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -41708,11 +41954,13 @@
    "skos:scopeNote": "mex S, the least nonnegative integer not in S; the Sprague-Grundy rule expresses nim sums of game values through it.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -41814,10 +42062,14 @@
    ],
    "skos:scopeNote": "Evaluating f by in-place register updates x_j <- x_j op x_k with no extra storage; the backward-computation principle builds all functions of minimum-memory cost r from those of cost r - 1 by substituting x_j op x_k for x_j in their truth tables.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -43269,11 +43521,13 @@
    "skos:scopeNote": "The Boolean function of 2^n variables that is true iff its argument is the truth table of a monotone function; its solutions number the Dedekind numbers, and it is built by Algorithm S from a three-way AND recursion.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -43463,11 +43717,13 @@
    "skos:scopeNote": "Moody and Hollis's bitwise method listing every maximal clique of a small graph from the rows of its reflexive adjacency matrix.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -43562,11 +43818,13 @@
    "skos:scopeNote": "MMIX instructions that multiply 8x8 bit matrices over (OR, AND) or GF(2), giving one-instruction byte tests, bit and byte permutations, fast shuffles and GF(2^k) arithmetic.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [
     "v1f1:1.3.1´"
@@ -44028,10 +44286,14 @@
    ],
    "skos:scopeNote": "Every Boolean function is uniquely a sum modulo 2 of some of the 2^n monomials x_{i1}...x_{ik}, obtained by repeatedly splitting f = g XOR (h AND xn) with g = f(...,0) and h = f(...,0) XOR f(...,1).",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -44296,11 +44558,13 @@
    "skos:scopeNote": "M_m(x1..xm, x(m+1)..xn) = x_{m+1+(x1..xm)_2}, n = m + 2^m: tiny BDD (2^(m+1) + 1 nodes) when the address bits come first, nearly worst-possible (2^(n-m+1) - 1) when they come last, the standard example of order sensitivity.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [
     "pf0c:7.1.2"
@@ -44879,11 +45143,13 @@
    "skos:scopeNote": "Katajainen and Vitale's priority queue on a sideways heap, whose branch nodes point to their largest leaf using rho j bits each, under two bits per item on average.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -45160,11 +45426,13 @@
    "skos:scopeNote": "Given two vertices of an oriented forest, find their deepest common ancestor (or report different trees); equivalent to range minimum queries.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -45258,11 +45526,13 @@
    "skos:scopeNote": "Every integer is uniquely a sum of non-consecutive negaFibonacci numbers F_{-k} = (-1)^(k-1) F_k; the resulting binary codes have 2-adic successor and predecessor formulas.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -45577,11 +45847,13 @@
    "skos:scopeNote": "Conway's recursive nim product, defined with mex and nim sums, which with nim addition makes the nonnegative integers a field with subfields of order 2^(2^n); computed by Fermat-power splitting, by Knuth's recursive GF(2) matrices Q_n or by one MXOR per power of two, with Lenstra's halving division and his criterion for when the nim and ordinary products agree.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -45796,11 +46068,13 @@
    "skos:scopeNote": "The bitwise exclusive or x ^ y of nonnegative integers, named for its role in Nim, where a position is lost exactly when the piles' nim sum is zero.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -45949,11 +46223,13 @@
    "skos:scopeNote": "The take-away game on several piles, won by the player to move exactly when the nim sum of the pile sizes is nonzero; its second-order extension is decided by two linear equations over Conway's field.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -47361,10 +47637,14 @@
    ],
    "skos:scopeNote": "Two n x n latin squares are orthogonal when superimposing them yields every ordered pair of symbols exactly once. Section 7 tells the story from Ozanam's card puzzle and Euler's 36 officers to Bose, Shrikhande and Parker, and uses Parker's transversal method to show how factoring a search into two exact-cover phases turns a product of costs into a sum.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:fig-1",
@@ -47578,11 +47858,13 @@
    "skos:scopeNote": "Storing several small integers in one word with shifts and masks, using x mod 2^n = x & (2^n - 1); packed fields compare, move and cache as single words.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -47844,10 +48126,14 @@
    ],
    "skos:scopeNote": "A truth table with asterisks where the output does not matter; its cost is the least cost over all completions. For n = 4 the full table of costs by number of don't-cares (Table 3) shows large but bounded savings.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -48391,11 +48677,13 @@
    "skos:scopeNote": "A fixed 20-step broadword method (Paterson and Knuth) marking every occurrence of 0 followed by r 1s, beating the obvious 2 ceil(lg r)+2 steps only for r > 512.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -48570,11 +48858,13 @@
    "skos:scopeNote": "The tiling of the hyperbolic plane by right-angled regular pentagons, whose five neighbours of each cell are reached by shifts and successor/predecessor steps on negaFibonacci codes.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -49076,11 +49366,13 @@
    "skos:scopeNote": "Interleaving the bits of two numbers (x zip y), useful for 2-dimensional data; done in d-1 delta-swaps on a 2^d-bit register, undone at half cost when one operand suffices.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -49218,11 +49510,13 @@
    "skos:scopeNote": "The recursive Duguid-Le Corre/Benes network of crossbars that realises every permutation of 2n lines, routed by following the even cycles that pair inputs with outputs.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -49441,11 +49735,13 @@
    "skos:scopeNote": "Whole-bitmap Boolean algebra with one-pixel shifts X^N, X^W, X^E, X^S, in which local pixel predicates such as edge detection ('custering') are single expressions.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -50623,12 +50919,18 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf0b:7.1.1",
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4f0:7.1.1",
+    "v4a:7.1.1",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -51358,11 +51660,13 @@
    "skos:scopeNote": "A reduced decision diagram in which every root-to-sink path tests all n variables in order: the root branches on x1, every level-k node points to two level-(k+1) nodes (LO = HI allowed), and no two nodes share (LO, HI); its nodes are the distinct subtables of the truth table.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -52685,11 +52989,13 @@
    "skos:scopeNote": "Find the position of the minimum of any subarray A_i..A_j; solvable with nearest-common-ancestor queries on a Cartesian tree after O(n) preprocessing.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -52864,11 +53170,13 @@
    "skos:scopeNote": "Finding every vertex reachable from a given set in a digraph, as in garbage-collection marking.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -52970,11 +53278,13 @@
    "skos:scopeNote": "A Boolean function given by a formula using each variable exactly once (x1 alone, or g(x1..xk) o h(x(k+1)..xn) for a binary operator o and read-once g, h); BDD sizes obey exact recurrences and an optimum variable order is found in O(n) steps.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -53222,11 +53532,13 @@
    "skos:scopeNote": "The unique multilinear integer polynomial F(x1..xn) agreeing with f on 0-1 inputs; evaluated at probabilities it is the probability that f = 1 when each xj is independently 1 with probability pj, and it is computed from the BDD bottom-up by Boole's law of development in O(B(f)) steps.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -54339,11 +54651,13 @@
    "skos:scopeNote": "Two-operation formulas such as x & (x-1) and x & -x that remove, extract or smear the rightmost 1 bit of any 2-adic integer, derived from the shapes of x, ~x, x-1 and -x.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -54625,11 +54939,13 @@
    "skos:scopeNote": "rho x, the number of trailing zeros of x (largest k with 2^k dividing x), with its recurrences, its link to sideways addition and three computation methods; needs Omega(log log n) broadword steps.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -55471,11 +55787,13 @@
    "skos:scopeNote": "Adding numbers whose bits are scattered under a mask among unrelated bits, by filling the gaps with 1s so that carries jump them: ((z & chi) + (z' | ~chi)) & chi.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -55974,10 +56292,14 @@
    ],
    "skos:scopeNote": "Functions with f(NOT x1, ..., NOT xn) = NOT f(x1, ..., xn); a monotone formula is self-dual iff AND and OR can be exchanged in it, and every monotone self-dual function is a composition of medians.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -56483,10 +56805,14 @@
    ],
    "skos:scopeNote": "Knuth's frozen list of 5757 common five-letter English words, ranked by frequency, and the Stanford GraphBase graphs on them in which two words are adjacent when they differ in exactly one position (Lewis Carroll's Doublets). Used throughout Volume 4 as realistic test data.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -56698,11 +57024,13 @@
    "skos:scopeNote": "A proposed instruction that stably separates the bits a mask marks from the rest; any bit permutation of 2^d bits is at most d of them.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [
     "pf1b:7.1.4",
@@ -56849,11 +57177,13 @@
    "skos:scopeNote": "nu x, the number of 1 bits (population count), computed by the Gillies-Miller divide-and-conquer with magic masks and one multiplication, or by Wegner's loop for sparse words.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [
     "pf0b:7.1.1",
@@ -56998,11 +57328,13 @@
    "skos:scopeNote": "Harel's implicit binary tree on the positive integers, with node j at height rho j and inorder equal to numeric order; parents, children, ancestors and nearest common ancestors come from a few bitwise operations.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -57800,11 +58132,13 @@
    "skos:scopeNote": "A quadratic Bezier spline: a closed chain of conic sections defined by on-curve points and control points, digitizable piece by piece with Algorithm T.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -57891,10 +58225,14 @@
    ],
    "skos:scopeNote": "Knuth's library of graph data and generators and its linked representation of digraphs: a sequential array of vertex nodes, each pointing to a singly linked list of arc nodes (TIP, NEXT), with standard and utility fields; undirected edges are pairs of mate arcs. The algorithms of Volume 4 are written against this representation.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7"
+    "pf0a:7",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:alg-B",
@@ -58614,10 +58952,14 @@
    ],
    "skos:scopeNote": "Strings over {0, 1, *} naming the points that agree with the fixed positions; an implicant of f is a subcube inside f's set of true points and a prime implicant is a maximal one; two subcubes have a consensus exactly when they clash in one coordinate.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -58854,11 +59196,13 @@
    "skos:scopeNote": "Visiting all subsets of a masked set in increasing order with x' = (x - chi) & chi, and all members of a subcube pattern with a similar two-operation step.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -59555,11 +59899,13 @@
    "skos:scopeNote": "The tree of a picture's black (kingwise) and white (rookwise) components, each surrounded by its parent, rooted at the background and computable one row at a time.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -59854,11 +60200,13 @@
    "skos:scopeNote": "SIMD within a register: arithmetic, averages and comparisons on all bytes of a word at once, with high-bit masks preventing carries from crossing fields.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -60014,11 +60362,13 @@
    "skos:scopeNote": "A monotone Boolean function whose BDD is identical to the ZDD of its prime implicants; characterised recursively by Theorem S, and including every graph's connectedness function (Corollary S).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -60112,10 +60462,14 @@
    ],
    "skos:scopeNote": "Functions of the sideways sum nu x alone, written S_{k1,...,kr}; they are threshold functions of threshold functions, with two-level majority formulas (Minnick) and Sasaki's median formula for parity.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -60406,11 +60760,13 @@
    "skos:scopeNote": "Choosing two-bit codes for three-valued data so that the needed operations become the cheapest Boolean functions; 60 possible codes reduce to nine equivalence classes.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -60609,10 +60965,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "The convex hull of v1..vm in a median graph is the set of all medians <v1 x v2 x ... x vm>, and x is in it iff x equals that median, which is also the point of the hull closest to x.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-C"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -60713,10 +61073,14 @@
    ],
    "skos:scopeNote": "For every set X of t-bit median labels there is a network of comparators and inverters on t lines that maps every t-bit input into X and fixes each element of X; it is built by enforcing the order relations between columns in a fixed topological sequence.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-F"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -60841,10 +61205,14 @@
    "kf:type": "theorem",
    "skos:scopeNote": "The graph (61) of a finite median algebra is connected, and x is in [u..v] iff x lies on a shortest path from u to v.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-G"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -60953,10 +61321,14 @@
    ],
    "skos:scopeNote": "A Boolean function is a conjunction of Horn clauses iff its set of true points is closed under bitwise AND.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-H"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -61058,10 +61430,14 @@
    ],
    "skos:scopeNote": "A CNF with two literals per clause is satisfiable iff no strong component of its implication digraph contains a variable and its complement.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-K"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -61197,10 +61573,14 @@
    ],
    "skos:scopeNote": "Every monotone self-dual Boolean function can be written using the median operation alone; the proof builds it by nesting medians over the prime implicants.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-P"
    ],
    "kf:occursInRecord": [
     "pf7a:7.2.2.3"
@@ -61322,10 +61702,14 @@
    ],
    "skos:scopeNote": "The shortest disjunctive normal form of a monotone Boolean function is its disjunctive prime form.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-Q"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -61426,10 +61810,14 @@
    ],
    "skos:scopeNote": "A Boolean function is a conjunction of Krom clauses iff its true points are closed under componentwise median.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-S"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -61541,10 +61929,14 @@
    ],
    "skos:scopeNote": "If f is a threshold function and g has the same number of true points and the same vector sum of true points, then g = f.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1:thm-T"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -61626,10 +62018,14 @@
    ],
    "skos:scopeNote": "The most expensive n-variable functions cost (2^n/n)(1 + Theta(lg n/n)): Theorem S gives the lower bound, and Lupanov's split of the truth table into a 2^k x 2^(n-k) array with l groups of rows gives the upper bound.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2:thm-L"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -61741,10 +62137,14 @@
    ],
    "skos:scopeNote": "Counting permuted chains shows that the number c(n, r) of functions of cost <= r satisfies (r-1)! c(n, r) <= 2^(2r+1) (n+r-1)^(2r); with r = floor(2^n/n) almost all functions need more.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2:thm-S"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -61847,11 +62247,13 @@
    "skos:scopeNote": "A basic n-bit RAM with modest memory needs at least (1/3) lg g steps to reverse g bits.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:thm-P-prime",
+    "v4a:7.1.3:thm-P-prime"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -61951,11 +62353,13 @@
    "skos:scopeNote": "Reversing g bits with n-bit broadword chains needs at least floor((1/3) lg g) steps that are not shifts, so bit permutation in general needs Omega(log n).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:thm-P",
+    "v4a:7.1.3:thm-P"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62046,11 +62450,13 @@
    "skos:scopeNote": "A basic n-bit RAM with memory n^(1-2^-e) needs at least lg lg n - e steps for the ruler function, as n grows.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:thm-R-prime",
+    "v4a:7.1.3:thm-R-prime"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62150,11 +62556,13 @@
    "skos:scopeNote": "Computing the ruler function with n-bit broadword chains, n = d 2^d, needs more than lg d steps that are not shifts.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3:thm-R",
+    "v4a:7.1.3:thm-R"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62251,11 +62659,13 @@
    "skos:scopeNote": "With the operands' bits interleaved, the middle bit of an n x n product has B(f) <= Q(f) < (19/7) 2^(ceil(6n/5)), via a QDD that remembers only three (n-k)-bit residues at level 2k.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-A",
+    "v4a:7.1.4:thm-A"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62344,11 +62754,13 @@
    "skos:scopeNote": "For every ordering pi, B(h_n^pi) > 2^floor(n/5): the hidden weighted bit function has no polynomial-size BDD.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-B",
+    "v4a:7.1.4:thm-B"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62455,11 +62867,13 @@
    "skos:scopeNote": "Moving the top variable down k - 1 levels leaves fewer than B^2 nodes, and nearly quadratic growth does occur; consequently a jump-up can shrink a base to about its square root while a jump-down cannot shrink it below about half.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-J-minus",
+    "v4a:7.1.4:thm-J-minus"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62575,11 +62989,13 @@
    "skos:scopeNote": "Moving one variable to the top of the order (k - 1 adjacent swaps) leaves a BDD base of m functions with fewer than m + 2B nodes, no worse than a single swap.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-J-plus",
+    "v4a:7.1.4:thm-J-plus"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62680,11 +63096,13 @@
    "skos:scopeNote": "For every ordering, the BDD of P_m (true iff an m x m 0-1 matrix is a permutation matrix) has more than m 2^(m-1) branch nodes; the bound is within a factor of 4 of the truth since B(P_m) < m 2^(m+1).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-K",
+    "v4a:7.1.4:thm-K"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62791,11 +63209,13 @@
    "skos:scopeNote": "If f is computed by modules M1..Mn in a row, module k reading xk with a_k wires forward and b_k wires backward to its neighbour, then B(f) <= sum over k of 2^(a_k 2^(b_k)); bounded wire counts give B(f) = O(n).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-M",
+    "v4a:7.1.4:thm-M"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62902,11 +63322,13 @@
    "skos:scopeNote": "A function depending on x1 is sweet iff its prime implicants are P union (x1 join Q) with P and Q sweet and independent of x1 and every member of P absorbed by some member of Q.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-S",
+    "v4a:7.1.4:thm-S"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -62994,11 +63416,13 @@
    "skos:scopeNote": "Every n-variable Boolean function has B(f) <= U_n = 2 + sum_{k<n} min(2^k, 2^(2^(n-k)) - 2^(2^(n-k-1))) = 2^(n - lambda(n - lambda n)) + 2^(2^(lambda(n - lambda n))) - 1, and the bound is attained for every n; U_n is between about 2^n/n and 2 x 2^n/n.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-U",
+    "v4a:7.1.4:thm-U"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -63114,11 +63538,13 @@
    "skos:scopeNote": "If f = g(x1..xk) o h(x(k+1)..xn) is read-once, some ordering minimises both B(f^pi) and B(f^pi, f-bar^pi) and places x1..xk entirely first or entirely last; with (112)-(113) this yields optimum orderings in O(n).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-W",
+    "v4a:7.1.4:thm-W"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -63216,11 +63642,13 @@
    "skos:scopeNote": "There is a constant multiplier a for which every BDD of the middle product bit Z_{n,a}(x) (the middle bit of x times a) has Bmin(Z_{n,a}) > (5/288) 2^(floor(n/2)) - 2; Theorem Y shows this is tight up to a constant factor.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-X",
+    "v4a:7.1.4:thm-X"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -63363,11 +63791,13 @@
    "skos:scopeNote": "For every constant (a_m..a1)_2 and every bit position p, the BDD and QDD of bit p of a x (x_n..x1)_2 have fewer than 3 x 2^(n/2) nodes; so Theorem X is tight up to a constant factor.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4:thm-Y",
+    "v4a:7.1.4:thm-Y"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -67270,10 +67700,14 @@
    ],
    "skos:scopeNote": "A graph is bipartite exactly when it contains no cycle of odd length (Konig 1916). The constructive half colours vertices greedily from arbitrary seeds, giving each newly reached neighbour the opposite colour; Algorithm 7B turns this proof into a procedure.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7/"
    ],
    "kf:definedInRecord": [
-    "pf0a:7:thm-B"
+    "pf0a:7:thm-B",
+    "v4f0:7",
+    "v4a:7"
    ],
    "kf:occursInRecord": [
     "pf0a:7:alg-B",
@@ -67373,10 +67807,14 @@
    ],
    "skos:scopeNote": "Functions [w1x1 + ... + wnxn >= t] with integer weights; with nonnegative weights they are majorities of a multiset of variables and constants, every one is determined by its Chow parameters, and they are counted for n <= 6 in Table 3.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/"
    ],
    "kf:definedInRecord": [
-    "pf0b:7.1.1"
+    "pf0b:7.1.1",
+    "v4f0:7.1.1",
+    "v4a:7.1.1"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -67597,10 +68035,14 @@
    ],
    "skos:scopeNote": "A chain of 18 inputs (X and O lamps for 9 cells) and 9 outputs choosing a move, built from win/block/fork/defend/legal-move predicates with a priority order; the naive rule set costs 396 gates but blunders, a corrected player needs 445.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -67711,10 +68153,14 @@
    ],
    "skos:scopeNote": "Every optimum chain is top-down (last step joins two disjoint subchains), bottom-up (first step used only once, so f is g with x_j op x_k substituted) or special; enumerating the few special chains with all operator assignments settles C(f) exactly.",
    "kf:definedIn": [
-    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/"
    ],
    "kf:definedInRecord": [
-    "pf0c:7.1.2"
+    "pf0c:7.1.2",
+    "v4f0:7.1.2",
+    "v4a:7.1.2"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -68311,11 +68757,13 @@
    "skos:scopeNote": "A truth table of order n (a binary string of length 2^n) that is not a square alpha alpha; every truth table is a power of a unique bead, its root, and a Boolean function's beads, the bead-valued subtables of its truth table, are exactly the nodes of its BDD.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -68503,11 +68951,13 @@
    "skos:scopeNote": "Infinite binary strings with leftward carries, the domain in which Section 7.1.3 defines its bitwise operators; a method is '2-adic' when it is correct at every precision.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -69033,11 +69483,13 @@
    "skos:scopeNote": "The dictionary from (V, LO, HI) to the node with that content, kept per variable in a BDD base, which enforces reducedness: a node is created only if its triple is new and LO != HI.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -70716,11 +71168,13 @@
    "skos:scopeNote": "The ZDD analogue of a bead: a binary string alpha beta with |alpha| = |beta| and beta nonzero, or of odd length; every binary string has a unique zead obtained by repeatedly dropping an all-zero right half, and the zeads met in a truth table are the nodes of its ZDD.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.4/"
    ],
    "kf:definedInRecord": [
     "pf1b:7.1.4",
-    "v4f1:7.1.4"
+    "v4f1:7.1.4",
+    "v4a:7.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -70814,11 +71268,13 @@
    "skos:scopeNote": "Mycroft's three-operation test h & (x - l) & ~x for a zero byte in a word, with a four-operation exact variant that flags every zero byte.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/"
    ],
    "kf:definedInRecord": [
     "pf1a:7.1.3",
-    "v4f1:7.1.3"
+    "v4f1:7.1.3",
+    "v4a:7.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
