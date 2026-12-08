@@ -10,4 +10,4 @@ programmes = ["classification-crosswalk"]
 question = "Do the provisional MSC2020, ACM CCS, OEIS, Wikidata and Wikipedia facets on the concept records defined in a printed volume or fascicle hold on a second reading against the authorities own pinned files, so their standing can be raised to observed or corrected?"
 checkpoint = "claude/project-thread-n7421f"
 base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
-released = false
+released = true
