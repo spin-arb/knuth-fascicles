@@ -3,7 +3,7 @@ label = "Monotonic Gray path"
 aliases = ["monotonic Gray code"]
 type = "mathematical-object"
 summary = """A binary Gray path whose weights never fall back by more than one level: nu(v_k) <= nu(v_{k+2}) throughout (Eq. (31)); Savage and Winkler's construction appears in exercises 73-74, and err4f2 corrects answer 74's distance estimate and renames the steps of answer 73's algorithm."""
-defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1"]
+defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1", "v4a:7.2.1.1"]
 occurs_in = ["v4f2:7.2.1.1:ans-73", "v4f2:7.2.1.1:ans-74"]
 relations = [
   { rel = "specialises", to = "gray-path", standing = "observed", evidence = "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): the most important Gray paths that are not cycles" }
@@ -15,3 +15,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

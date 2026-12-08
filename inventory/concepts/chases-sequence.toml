@@ -3,7 +3,7 @@ label = "Chase's sequence C_st"
 aliases = ["Chase's near-perfect sequence", "A_st and B_st listings"]
 type = "mathematical-object"
 summary = """The near-perfect genlex listings A_st, B_st found by Phillip J. Chase in 1976 (pf3a p.11), combined into the sequence C_st that Algorithm 7.2.1.3C generates (pp.12-13); its index form expands into 'endo-order' (even numbers decreasing, then odd, Stanley's name, p.14), and it yields near-perfect permutations of any multiset (pp.14-15)."""
-defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3"]
 occurs_in = []
 relations = [
   { rel = "specialises", to = "near-perfect-combination-scheme", standing = "observed", evidence = "pf3a p.11: Chase's listings are near-perfect" }
@@ -14,3 +14,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

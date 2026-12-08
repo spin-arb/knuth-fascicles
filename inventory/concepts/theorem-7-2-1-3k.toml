@@ -3,7 +3,7 @@ label = "Theorem 7.2.1.3K (Kruskal-Katona theorem)"
 aliases = ["Kruskal-Katona theorem"]
 type = "theorem"
 summary = """Among families of N t-combinations, the first N in lexicographic order have the smallest shadow, of size kappa_t N, and the largest upper shadow (pf3a p.18); Knuth credits J. B. Kruskal (1963) and G. Katona (1968), with an earlier incomplete statement by M. P. Schutzenberger (1959) (p.19), and derives it from Theorem 7.2.1.3W."""
-defined_in = ["v4f3:7.2.1.3:thm-K", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:thm-K", "v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3:thm-K"]
 occurs_in = []
 relations = [
   { rel = "proves", to = "shadow", standing = "observed", evidence = "pf3a pp.18-19" },
@@ -18,3 +18,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

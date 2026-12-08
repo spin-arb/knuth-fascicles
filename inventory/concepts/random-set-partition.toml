@@ -3,7 +3,7 @@ label = "Random set partitions"
 aliases = ["Stam's method"]
 type = "mathematical-object"
 summary = """The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. Stam's 1983 method samples one by drawing a number M of urns and n uniform digits below M (p.38)."""
-defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5", "v4a:7.2.1.5"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "set-partition", standing = "observed", evidence = "pf3b p.36" },
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

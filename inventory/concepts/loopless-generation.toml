@@ -4,7 +4,7 @@ aliases = ["loopless algorithm"]
 type = "technique"
 summary = """Generating each combinatorial object from its predecessor with a bounded number of operations, no inner loop (after Ehrlich; Bitner, Ehrlich and Reingold 1976); 7.2.1.1 develops loopless generators for Gray binary code, mixed-radix Gray codes and subforests."""
 defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1"]
-occurs_in = ["pf2a:7.2.1.1:alg-L", "pf2a:7.2.1.1:alg-H", "pf2a:7.2.1.1:alg-K", "v4f2:7.2.1.1:ans-15", "v4f2:7.2.1.1:ans-91"]
+occurs_in = ["pf2a:7.2.1.1:alg-L", "pf2a:7.2.1.1:alg-H", "pf2a:7.2.1.1:alg-K", "v4f2:7.2.1.1:ans-15", "v4f2:7.2.1.1:ans-91", "v4a:7.2.1.1:alg-L", "v4a:7.2.1.1:alg-H", "v4a:7.2.1.1:alg-K"]
 relations = [
 ]
 facets = [
@@ -14,3 +14,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

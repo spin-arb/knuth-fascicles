@@ -3,7 +3,7 @@ label = "Gray path (binary)"
 aliases = ["Gray code (path)", "Hamiltonian path of the n-cube"]
 type = "mathematical-object"
 summary = """A listing v_0..v_{2^n-1} of all binary n-tuples with v_k adjacent to v_{k+1} in the n-cube for 0 <= k < 2^n - 1 (the bound as corrected by err4f2.textxt:22): a Hamiltonian path, which need not close into a Gray cycle; treated in the starred subsection 'Binary Gray paths'."""
-defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1"]
+defined_in = ["v4f2:7.2.1.1", "pf2a:7.2.1.1", "v4a:7.2.1.1"]
 occurs_in = ["v4f2:7.2.1.1:ex-75"]
 relations = [
   { rel = "generalises", to = "gray-cycle", standing = "observed", evidence = "pf2a p.15 = v4f2 p.15 (sources/registry.tsv:fasc2a.ps.gz; page zone offset 0, research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv): a Gray cycle is a Hamiltonian cycle, a Gray code only a Hamiltonian path" }
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: trend-free-gray-code
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

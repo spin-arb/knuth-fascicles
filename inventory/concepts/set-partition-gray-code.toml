@@ -3,7 +3,7 @@ label = "Gray codes for set partitions"
 aliases = ["Ehrlich's set-partition Gray code", "Ruskey's Gray code for m-block partitions"]
 type = "mathematical-object"
 summary = """Listings of restricted growth strings that change one digit per step: Gideon Ehrlich's (1973) scheme appends digits alternately upward and downward, and Frank Ruskey's (1993) recursions do the same for partitions with exactly m blocks; in both, a changed digit moves by 1 or jumps between its extreme values (pf3b pp.27-28)."""
-defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5", "v4a:7.2.1.5"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "restricted-growth-string", standing = "observed", evidence = "pf3b p.27" }
@@ -16,3 +16,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

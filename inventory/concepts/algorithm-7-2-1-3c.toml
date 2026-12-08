@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.3C (Chase's sequence)"
 aliases = []
 type = "algorithm"
 summary = """Visits all (s,t)-combinations as bit strings in the near-perfect order of Chase's sequence C_st, using an auxiliary table w of 'active' bits and a pointer r, with a four-way branch on the parity of j and bit a_j (pf3a p.13, steps C1-C7); the generic loop it rests on does less than one increment per step on average (p.12, exercise 36)."""
-defined_in = ["v4f3:7.2.1.3:alg-C", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:alg-C", "v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3:alg-C"]
 occurs_in = []
 relations = [
   { rel = "requires", to = "chases-sequence", standing = "observed", evidence = "pf3a p.13" }
@@ -14,3 +14,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Theorem 7.2.1.4H (cost bound for Algorithm H)"
 aliases = []
 type = "theorem"
 summary = """The accumulated cost measure c_m(n) of Algorithm 7.2.1.4H, the sum of j - 1 over its outputs, is at most 3 times the number of partitions it generates plus m, so H's time per partition is bounded although the ratio of cost to output can be m in degenerate cases (pf3b p.14)."""
-defined_in = ["v4f3:7.2.1.4:thm-H", "v4f3:7.2.1.4", "pf3b:7.2.1.4"]
+defined_in = ["v4f3:7.2.1.4:thm-H", "v4f3:7.2.1.4", "pf3b:7.2.1.4", "v4a:7.2.1.4:thm-H"]
 occurs_in = []
 relations = [
   { rel = "analyses", to = "algorithm-7-2-1-4h", standing = "observed", evidence = "pf3b p.14" }
@@ -14,3 +14,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

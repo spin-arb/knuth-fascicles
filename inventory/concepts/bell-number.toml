@@ -3,7 +3,7 @@ label = "Bell numbers"
 aliases = ["varpi_n (Knuth's notation, after Comtet)", "exponential numbers", "Peirce's triangle"]
 type = "sequence"
 summary = """The number of partitions of an n-element set, written varpi_n (pf3b p.28); computed by C. S. Peirce's triangle (12) and its recurrence (13), satisfying Matsunaga's recurrence (14) and W. A. Whitworth's exponential generating function exp(e^z - 1) (15) (pp.28-29), Dobinski's series (16) (p.29), and estimated by the saddle point method (pp.29-33). Kramp's 1796 table erred at the coefficient 115975 (p.29)."""
-defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5"]
+defined_in = ["v4f3:7.2.1.5", "pf3b:7.2.1.5", "v4a:7.2.1.5"]
 occurs_in = []
 relations = [
 
@@ -19,3 +19,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv

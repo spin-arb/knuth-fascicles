@@ -3,7 +3,7 @@ label = "Algorithm 7.2.1.3F (Filling a rucksack)"
 aliases = []
 type = "algorithm"
 summary = """Visits every subset of n weighted items whose total weight fits a capacity N, exploring the binomial tree in preorder and pruning infeasible subtrees, in time proportional to the number of feasible subsets (pf3a p.7, steps F1-F4 and following). Knuth contrasts it with the classical knapsack optimisation problem, for which it is not a good method."""
-defined_in = ["v4f3:7.2.1.3:alg-F", "v4f3:7.2.1.3", "pf3a:7.2.1.3"]
+defined_in = ["v4f3:7.2.1.3:alg-F", "v4f3:7.2.1.3", "pf3a:7.2.1.3", "v4a:7.2.1.3:alg-F"]
 occurs_in = []
 relations = [
   { rel = "implements", to = "binomial-tree", standing = "observed", evidence = "pf3a p.7: the algorithm implicitly visits nodes of T_n in preorder" }
@@ -17,3 +17,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-7-2-1-concept-locators/data/locators.tsv
