@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "9a4fe01025ad33a260b1ef655e2eb17e71b08b09",
+ "generated_from": "65d33f9529e3e0ad381e9c925cace2cf3482131e",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -142015,8 +142015,8 @@
      "scheme": "wikipedia",
      "code": "en:Permutation#Generation_in_lexicographic_order",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "research/errata/err4f2/authorities/authorities.tsv: article Permutation (Wikidata Q161519); section anchor not machine-checked; match strength is a classification judgement; second reading 2026-12-08: agree, page checked, section anchor not checked (Wikipedia parse API refused this client) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+     "standing": "observed",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: article Permutation (Wikidata Q161519); section anchor not machine-checked; match strength is a classification judgement; second reading 2026-12-08: agree, page checked, section anchor not checked (Wikipedia parse API refused this client) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Permutation' heading or anchor 'Generation in lexicographic order' found in its raw wikitext (rev 1384190504, sha256 b9952675945a…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf2b (sources/registry.tsv:fasc2b.ps.gz, sha256 78f5235f…, digest checked) p.1: the anchor is the heading 'Generation in lexicographic order' of the article's raw wikitext; that section gives the next-permutation-in-lexicographic-order method, handling repeated values, as Algorithm L (p.1) does for multisets; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -144802,8 +144802,8 @@
      "scheme": "msc2020",
      "code": "68R05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.46: match corrected from relatedMatch to broadMatch: Algorithm P (Preprocessing for exact covering) is itself a combinatorial algorithm on the data structures of Algorithm C, an instance of the class as Algorithms C, M, N and Z are (all broadMatch to 68R05); kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.46: match corrected from relatedMatch to broadMatch: Algorithm P (Preprocessing for exact covering) is itself a combinatorial algorithm on the data structures of Algorithm C, an instance of the class as Algorithms C, M, N and Z are (all broadMatch to 68R05); kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…, digest checked) p.46: Algorithm P (Preprocessing for exact covering) is stated as reducing an XCC problem with the data structures of Algorithm C: a combinatorial algorithm, an instance of the class; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "wikidata",
@@ -147105,36 +147105,36 @@
      "scheme": "msc2020",
      "code": "05C45",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): counts the Hamiltonian cycles of each induced subgraph (pf8a p.26)"
+     "standing": "observed",
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): counts the Hamiltonian cycles of each induced subgraph (pf8a p.26); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) p.26: Algorithm E computes CYC[m], the number of m-cycles (Hamiltonian cycles) of each induced graph G|{1..m}; the Hamiltonian-graph class contains it, as for Algorithm H's observed 05C45 broadMatch; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
      "code": "05C30",
-     "match": "relatedMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): a counting algorithm (pf8a p.26)"
+     "evidence": "code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): a counting algorithm (pf8a p.26); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Enumeration in graph theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) p.26: match corrected from relatedMatch to broadMatch: Algorithm E is a counting algorithm whose output is the number of Hamiltonian cycles of each induced subgraph; counting cycles of a graph is enumeration in graph theory, so the class is broader, on the same footing as its 05C45 broadMatch; kept provisional (one reader for this correction)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10002950.10003624.10003633.10003641",
-     "match": "relatedMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): counting cycles in a graph (pf8a p.26)"
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): counting cycles in a graph (pf8a p.26); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: concept 'Mathematics of computing > Discrete mathematics > Graph theory > Graph enumeration' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) p.26: match corrected from relatedMatch to broadMatch: as for 05C30: computing CYC[m], the number of Hamiltonian cycles, is graph enumeration, so the CCS concept is broader; kept provisional (one reader for this correction)"
     },
     {
      "scheme": "wikidata",
      "code": "Q9197353",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "item Q9197353 labelled Hamiltonian cycle (enwiki 'Hamiltonian cycle'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the object counted (pf8a p.26)"
+     "standing": "observed",
+     "evidence": "item Q9197353 labelled Hamiltonian cycle (enwiki 'Hamiltonian cycle'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the object counted (pf8a p.26); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: item Q9197353 'Hamiltonian cycle' (Hamiltonian path that is a cycle; aliases Hamiltonian circuit; enwiki 'Hamiltonian cycle', rev 2463625379) in this reading's Special:EntityData answer (research/crosswalk/prefascicle-corrections-second-reader/data/wikidata-items.json); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) p.26: the item is the object Algorithm E counts, not the algorithm; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "wikipedia",
-     "code": "en:Hamiltonian cycle",
+     "code": "en:Hamiltonian_path",
      "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "article title is the enwiki sitelink of Q9197353 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the object counted"
+     "evidence": "article title is the enwiki sitelink of Q9197353 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the object counted; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: 'Hamiltonian cycle' is a redirect page, not an article: raw wikitext '#REDIRECT [[Hamiltonian path]]' (2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-redirects.tsv); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) p.26: code corrected from en:Hamiltonian cycle to en:Hamiltonian_path (article 'Hamiltonian path' body read in its raw wikitext (revision id not obtained (REST API rate-limited), sha256 d0d24aa2d2a4…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv)): the match stands (the article is the object counted, not the algorithm), but en:Hamiltonian cycle is a redirect page to en:Hamiltonian_path, not an article (raw wikitext '#REDIRECT [[Hamiltonian path]]', data/wikipedia-redirects.tsv), although Q9197353 lists it as its enwiki sitelink; code corrected to the article, whose Definitions section covers Hamiltonian cycles; kept provisional (one reader for this correction)"
     }
    ],
    "merged_into": "",
@@ -147253,8 +147253,8 @@
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003809.10011254.10011255",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); second reading 2026-12-07, research/crosswalk/pf8a-second-reader: match corrected from relatedMatch to broadMatch: Algorithm H is itself a backtrack search (levels, branching vertex, 'Back up' H14 and 'Undo changes' H15, pp.14-15) in the subsection that opens with backtracking (p.11); CCS Backtracking is broader, so broadMatch; the earlier second reader noted the same; classification judgement"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); second reading 2026-12-07, research/crosswalk/pf8a-second-reader: match corrected from relatedMatch to broadMatch: Algorithm H is itself a backtrack search (levels, branching vertex, 'Back up' H14 and 'Undo changes' H15, pp.14-15) in the subsection that opens with backtracking (p.11); CCS Backtracking is broader, so broadMatch; the earlier second reader noted the same; classification judgement; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: concept 'Theory of computation > Design and analysis of algorithms > Algorithm design techniques > Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) pp.14-15: Algorithm H is a level-by-level search with steps H14 'Back up' and H15 'Undo changes'; an instance of backtracking; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "wikidata",
@@ -147394,8 +147394,8 @@
      "scheme": "acm-ccs-2012",
      "code": "10003752.10003809.10011254.10011255",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: pf9b p.12 calls it 'a nice backtrack algorithm'; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.12: match corrected from relatedMatch to broadMatch: p.12 introduces the method as 'a nice backtrack algorithm' choosing x_m, x_(m-1), ... and pruning early, and p.13 states it as Algorithm P; the algorithm is an instance of backtracking, so the CCS concept is broader, not merely related; kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: pf9b p.12 calls it 'a nice backtrack algorithm'; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.12: match corrected from relatedMatch to broadMatch: p.12 introduces the method as 'a nice backtrack algorithm' choosing x_m, x_(m-1), ... and pruning early, and p.13 states it as Algorithm P; the algorithm is an instance of backtracking, so the CCS concept is broader, not merely related; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: concept 'Theory of computation > Design and analysis of algorithms > Algorithm design techniques > Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…, digest checked) pp.12-13: p.12 introduces 'a nice backtrack algorithm' choosing x_m, x_(m-1), ... and backing up when a forbidden digit appears; p.13 states it as Algorithm P; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "wikidata",
@@ -148511,8 +148511,8 @@
      "scheme": "acm-ccs-2012",
      "code": "10002950.10003624.10003633.10010917",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…) under the identifier 10002950.10003624.10003633.10010917; the earlier code 10010917 came from Wikidata P2179 (Wikidata Q1972285 rev 2569474036 property P2179 (ACM CCS id); not checked in the CCS 2012 SKOS file, which was not reachable (dl.acm.org refused, 2026-12-04); match strength our judgement) and is not an identifier in the file; basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.10; code corrected by second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader; match strength is a classification judgement, one reader since the correction"
+     "standing": "observed",
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…) under the identifier 10002950.10003624.10003633.10010917; the earlier code 10010917 came from Wikidata P2179 (Wikidata Q1972285 rev 2569474036 property P2179 (ACM CCS id); not checked in the CCS 2012 SKOS file, which was not reachable (dl.acm.org refused, 2026-12-04); match strength our judgement) and is not an identifier in the file; basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.10; code corrected by second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader; match strength is a classification judgement, one reader since the correction; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: concept 'Mathematics of computing > Discrete mathematics > Graph theory > Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…, digest checked) p.10: Algorithm T determines the strong components of a digraph: a graph algorithm; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -149655,8 +149655,8 @@
      "scheme": "wikipedia",
      "code": "en:Gray_code#Balanced_Gray_code",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Balanced_Gray_code redirects to this section; match strength is a classification judgement; second reading 2026-12-08: agree, page checked, section anchor not checked (Wikipedia parse API refused this client) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+     "standing": "observed",
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Balanced_Gray_code redirects to this section; match strength is a classification judgement; second reading 2026-12-08: agree, page checked, section anchor not checked (Wikipedia parse API refused this client) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Gray code' heading or anchor 'Balanced Gray code' found in its raw wikitext (rev 1390039053, sha256 0bc7b3f2f240…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf2a (sources/registry.tsv:fasc2a.ps.gz, sha256 461aa5bc…, digest checked) p.14: the anchor is the heading 'Balanced Gray code' in the raw wikitext and en:Balanced_Gray_code redirects to it; the section defines balance by transition counts, as Theorem D and Corollary B (p.14) do; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -152170,8 +152170,8 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.26, p.28, p.29: match corrected from closeMatch to broadMatch: the concept is lower bounds on the cost of Boolean chains (Blum's 3n, Red'kin, Stockmeyer-Meyer, Razborov's monotone bound); 68Q17 covers lower bounds in every model plus completeness and approximation hardness, so it is broader, not close; kept provisional (one reader for the corrected match)"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.26, p.28, p.29: match corrected from closeMatch to broadMatch: the concept is lower bounds on the cost of Boolean chains (Blum's 3n, Red'kin, Stockmeyer-Meyer, Razborov's monotone bound); 68Q17 covers lower bounds in every model plus completeness and approximation hardness, so it is broader, not close; kept provisional (one reader for the corrected match); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…, digest checked) pp.26-29: the 'Lower bounds' discussion (p.26 on) concerns lower bounds on combinational complexity, through Razborov's monotone bounds (p.29); 68Q17 also covers completeness and approximation hardness, so broader; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -154414,8 +154414,8 @@
      "scheme": "msc2020",
      "code": "68R07",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected relatedMatch to broadMatch: CDCL is a family of SAT solvers (p.62), as DPLL is; dpll-procedure and Algorithm C carry broadMatch to 68R07 and this record's own CCS SAT facet is broadMatch, so relatedMatch understates it"
+     "standing": "observed",
+     "evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected relatedMatch to broadMatch: CDCL is a family of SAT solvers (p.62), as DPLL is; dpll-procedure and Algorithm C carry broadMatch to 68R07 and this record's own CCS SAT facet is broadMatch, so relatedMatch understates it; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf6a (sources/registry.tsv:fasc6a.ps.gz, sha256 a2004921…, digest checked) p.62: p.62 names the new methods CDCL solvers, a kind of SAT solver; the satisfiability class is broader; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -154483,8 +154483,8 @@
      "scheme": "wikipedia",
      "code": "en:Integer_partition#Ferrers_diagram",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q20202373 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: transposing the rows and columns of a Ferrers diagram; match strength is a classification judgement; second reading 2026-12-08: en:Ferrers_diagram is a redirect to this section (research/crosswalk/printed-facets-second-reader/data/wp-0.json); corrected, one reader only (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+     "standing": "observed",
+     "evidence": "enwiki sitelink of Wikidata Q20202373 (research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json); same match as the item: the record's summary: transposing the rows and columns of a Ferrers diagram; match strength is a classification judgement; second reading 2026-12-08: en:Ferrers_diagram is a redirect to this section (research/crosswalk/printed-facets-second-reader/data/wp-0.json); corrected, one reader only (research/crosswalk/printed-facets-second-reader/data/judgements.tsv); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Integer partition' heading or anchor 'Ferrers diagram' found in its raw wikitext (rev 1383144942, sha256 09c3de7c3b49…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf3b (sources/registry.tsv:fasc3b.ps.gz, sha256 27406c17…, digest checked) p.4: the anchor is the heading 'Ferrers diagram' in the raw wikitext (en:Ferrers_diagram redirects to it); p.4 obtains the conjugate by transposing the Ferrers diagram, so the diagram section is related; en:Conjugate_partition redirects to the anchor 'Conjugate partitions' of the section 'Conjugate and self-conjugate partitions', a candidate closer facet for a further reader, not added; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -155487,15 +155487,15 @@
      "scheme": "wikidata",
      "code": "Q748364",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'S-box' is about Q748364 ('substitution box') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: item Q748364 labelled substitution box (enwiki 'S-box'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: match corrected from narrowMatch to broadMatch: the concept is the S-boxes of exercise 58 whose four coordinates all cost 7, a special class of 4x4-bit S-boxes; the substitution-box item is the general notion, broader than the concept, so the SKOS direction is broadMatch (inventory/README.md: broadMatch says the external entry is broader); kept provisional (one reader for the corrected match)"
+     "standing": "observed",
+     "evidence": "Wikidata Query Service 2026-12-06: the English Wikipedia article 'S-box' is about Q748364 ('substitution box') (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: item Q748364 labelled substitution box (enwiki 'S-box'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json) in the saved Wikidata Query Service answer; read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: match corrected from narrowMatch to broadMatch: the concept is the S-boxes of exercise 58 whose four coordinates all cost 7, a special class of 4x4-bit S-boxes; the substitution-box item is the general notion, broader than the concept, so the SKOS direction is broadMatch (inventory/README.md: broadMatch says the external entry is broader); kept provisional (one reader for the corrected match); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: item Q748364 'substitution box' (basic component of symmetric key algorithms which performs substitution; aliases S-box; enwiki 'S-box', rev 2552838991) in this reading's Special:EntityData answer (research/crosswalk/prefascicle-corrections-second-reader/data/wikidata-items.json); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…, digest checked) p.33: exercise 58 asks for the 4x4-bit S-boxes whose four coordinate functions all have cost 7, a special class; the item is substitution boxes in general (fresh Special:EntityData answer); match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "wikipedia",
      "code": "en:S-box",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: article title is the enwiki sitelink of Q748364 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: match corrected from narrowMatch to broadMatch: as for the Wikidata item: the S-box article is the general notion, broader than the cost-7 class of exercise 58; kept provisional (one reader for the corrected match)"
+     "standing": "observed",
+     "evidence": "article title confirmed to exist by the same query (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader: article title is the enwiki sitelink of Q748364 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.33: match corrected from narrowMatch to broadMatch: as for the Wikidata item: the S-box article is the general notion, broader than the cost-7 class of exercise 58; kept provisional (one reader for the corrected match); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'S-box' body read in its raw wikitext (revision id not obtained (REST API rate-limited), sha256 dc3dd8485790…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…, digest checked) p.33: as for the Wikidata item; the article is about S-boxes in general (raw wikitext read: example DES S5, analysis and properties); match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -156889,8 +156889,8 @@
      "scheme": "msc2020",
      "code": "05C05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "first reading, as 68P05 relatedMatch: code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a tree data structure; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.5: placement corrected from 68P05 relatedMatch to 05C05 broadMatch ('Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…)): the delta tree is a rooted tree (Fig. 296) whose root-to-level paths are exactly the valid offset sequences mod 26; it is a combinatorial characterisation enumerated by brute force, not a data structure for storing or retrieving; code corrected to 05C05 'Trees' (read in MSC_2020.csv), which contains it; kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "first reading, as 68P05 relatedMatch: code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: a tree data structure; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.5: placement corrected from 68P05 relatedMatch to 05C05 broadMatch ('Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…)): the delta tree is a rooted tree (Fig. 296) whose root-to-level paths are exactly the valid offset sequences mod 26; it is a combinatorial characterisation enumerated by brute force, not a data structure for storing or retrieving; code corrected to 05C05 'Trees' (read in MSC_2020.csv), which contains it; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…, digest checked) p.5: the delta tree is a rooted labelled tree (Fig. 296) built level by level, whose root paths characterise valid offset sequences; a tree, so the trees class is broader; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -157673,8 +157673,8 @@
      "scheme": "acm-ccs-2012",
      "code": "10010147.10010178.10010205.10010206",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: concept 'Computing methodologies > Artificial intelligence > Search methodologies > Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.10: match corrected from broadMatch to relatedMatch: dynamic ordering chooses which variable to branch on next from the current state (pp.10-11); 'Heuristic function construction' is the construction of heuristic evaluation functions, of which a branching rule is not an instance, so related rather than narrower; in the pinned file, 'Backtracking' (10003752.10003809.10011254.10011255) and 'Discrete space search' (10010147.10010178.10010205.10010207) are candidate broader concepts for a further reader (no new facet added); kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: concept 'Computing methodologies > Artificial intelligence > Search methodologies > Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.10: match corrected from broadMatch to relatedMatch: dynamic ordering chooses which variable to branch on next from the current state (pp.10-11); 'Heuristic function construction' is the construction of heuristic evaluation functions, of which a branching rule is not an instance, so related rather than narrower; in the pinned file, 'Backtracking' (10003752.10003809.10011254.10011255) and 'Discrete space search' (10010147.10010178.10010205.10010207) are candidate broader concepts for a further reader (no new facet added); kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: concept 'Computing methodologies > Artificial intelligence > Search methodologies > Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…, digest checked) pp.10-11: dynamic ordering picks the next branching variable from the current state (p.10, adapted into Algorithms B and W on p.11); a branching heuristic is associated with, not an instance of, the construction of heuristic functions; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -158266,7 +158266,7 @@
      "code": "05A18",
      "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 05A18 covers partitions of a set into blocks, while family algebra is the algebra of families of subsets (union, join, meet, delta), which are not partitions; no narrower 05 code was found in the file, so no replacement is proposed (research/crosswalk/pf1b-msc-second-reader); left provisional"
+     "evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 05A18 covers partitions of a set into blocks, while family algebra is the algebra of families of subsets (union, join, meet, delta), which are not partitions; no narrower 05 code was found in the file, so no replacement is proposed (research/crosswalk/pf1b-msc-second-reader); left provisional; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf1b (sources/registry.tsv:fasc1b.ps.gz, sha256 f48aa27b…, digest checked) exercise 203; exercise 260: not confirmed: family algebra (exercise 203: join, meet, delta on families of subsets) is not about partitions of sets; pf1b's set partitions appear only as one family studied by ZDDs (exercise 260); this reader concurs with the 2026-12-07 dispute and finds no SKOS relation weaker than relatedMatch to correct to; left provisional"
     },
     {
      "scheme": "msc2020",
@@ -161236,15 +161236,15 @@
      "scheme": "wikidata",
      "code": "Q12524",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "item Q12524 labelled knight's tour (enwiki 'Knight's tour'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the same puzzle (pf8a p.3)"
+     "standing": "observed",
+     "evidence": "item Q12524 labelled knight's tour (enwiki 'Knight's tour'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json) in the saved Wikidata Query Service answer; added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): the same puzzle (pf8a p.3); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: item Q12524 'knight's tour' (sequence of moves of a knight on a chessboard to visit each square exactly once; aliases none; enwiki 'Knight's tour', rev 2542394819) in this reading's Special:EntityData answer (research/crosswalk/prefascicle-corrections-second-reader/data/wikidata-items.json); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) p.3: p.3: a closed knight's tour is a Hamiltonian cycle on the chessboard and an open one a Hamiltonian path; the item is the same puzzle (sequence of knight moves visiting each square once); match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
      "code": "05C45",
-     "match": "relatedMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): a knight's tour is a Hamiltonian path or cycle of the knight graph (pf8a p.3)"
+     "evidence": "code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); added by second reading 2026-12-07, research/crosswalk/pf8a-second-reader; placement is a classification judgement (one reader): a knight's tour is a Hamiltonian path or cycle of the knight graph (pf8a p.3); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Eulerian and Hamiltonian graphs' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf8a (sources/registry.tsv:fasc8a.ps.gz, sha256 edf5e819…, digest checked) p.3: match corrected from relatedMatch to broadMatch: p.3 defines the closed and open knight's tour as a Hamiltonian cycle and path of the knight-move graph, so the Hamiltonian-graph class contains the concept; balanced-gray-code and monotonic-gray-code (Hamiltonian cycles and paths of the n-cube) carry observed 05C45 broadMatch on the same footing; kept provisional (one reader for this correction)"
     }
    ],
    "merged_into": "",
@@ -161773,8 +161773,8 @@
      "scheme": "wikipedia",
      "code": "en:Langford_pairing",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "article title is the enwiki sitelink of Q3503249 in the saved Special:EntityData answer (research/crosswalk/pf0a-facets-second-reader/data/items-Q3503249.json); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) pp.1-2: the Langford pairs arrangement; added by second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader; placement is a classification judgement (one reader), article body not read"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q3503249 in the saved Special:EntityData answer (research/crosswalk/pf0a-facets-second-reader/data/items-Q3503249.json); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) pp.1-2: the Langford pairs arrangement; added by second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader; placement is a classification judgement (one reader), article body not read; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Langford pairing' body read in its raw wikitext (rev 1373078054, sha256 28e9eca86d0b…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…, digest checked) p.1: p.1: 2n numbers 1,1,...,n,n in a row with exactly k numbers between the two k's; the article (raw wikitext read) defines the Langford pairing the same way, the two copies of k being k units apart; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -165210,10 +165210,10 @@
    "facets": [
     {
      "scheme": "wikipedia",
-     "code": "en:Gray_code#Monotonic_Gray_code",
+     "code": "en:Gray_code#Monotonic_Gray_codes",
      "match": "exactMatch",
      "standing": "provisional",
-     "evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Monotonic_Gray_code redirects to this section; match strength is a classification judgement; second reading 2026-12-08: agree, page checked, section anchor not checked (Wikipedia parse API refused this client) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+     "evidence": "research/errata/err4f2/authorities/authorities.tsv: en:Monotonic_Gray_code redirects to this section; match strength is a classification judgement; second reading 2026-12-08: agree, page checked, section anchor not checked (Wikipedia parse API refused this client) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Gray code' heading or anchor 'Monotonic Gray code' NOT found in its raw wikitext (rev 1390039053, sha256 0bc7b3f2f240…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf2a (sources/registry.tsv:fasc2a.ps.gz, sha256 461aa5bc…, digest checked) p.15: code corrected from en:Gray_code#Monotonic_Gray_code to en:Gray_code#Monotonic_Gray_codes (article 'Gray code' heading or anchor 'Monotonic Gray codes' found in its raw wikitext (rev 1390039053, sha256 0bc7b3f2f240…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv)): the section heading in the raw wikitext is 'Monotonic Gray codes' (plural) and carries no anchor 'Monotonic Gray code'; en:Monotonic_Gray_code redirects to the singular anchor and is tagged 'Broken anchor' on Wikipedia; the section's definition (weights pass through two adjacent levels) matches (31) on p.15, so exactMatch is kept and the code corrected to the live anchor; kept provisional (one reader for this correction)"
     },
     {
      "scheme": "msc2020",
@@ -165965,16 +165965,16 @@
     {
      "scheme": "wikipedia",
      "code": "en:Eight_queens_puzzle",
-     "match": "narrowMatch",
+     "match": "closeMatch",
      "standing": "provisional",
-     "evidence": "title judgement; verify the article exists and matches; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: article title is the enwiki sitelink of Q623317 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: match corrected from closeMatch to narrowMatch: Knuth's concept is the n queens problem on an n x n board, with n = 8 one case (92 solutions); the item and article are titled for the eight-queens case, so the external entry is narrower; a reader of the article body (not in this reading's sources) may find it covers general n and restore closeMatch; kept provisional (one reader for the correction)"
+     "evidence": "title judgement; verify the article exists and matches; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: article title is the enwiki sitelink of Q623317 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: match corrected from closeMatch to narrowMatch: Knuth's concept is the n queens problem on an n x n board, with n = 8 one case (92 solutions); the item and article are titled for the eight-queens case, so the external entry is narrower; a reader of the article body (not in this reading's sources) may find it covers general n and restore closeMatch; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Eight queens puzzle' body read in its raw wikitext (rev 1364646763, sha256 7976bab3bb45…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…, digest checked) p.3: match corrected from narrowMatch to closeMatch: Knuth's problem is n queens on an n x n board (p.3); the article body (raw wikitext read) has sections 'Existence of solutions' and 'Counting solutions for other sizes n', and en:N-queens_problem redirects to it, so the article covers the general problem under its n = 8 name; closeMatch, the first reader's match, restored; kept provisional (one reader for this correction)"
     },
     {
      "scheme": "wikidata",
      "code": "Q623317",
-     "match": "narrowMatch",
+     "match": "closeMatch",
      "standing": "provisional",
-     "evidence": "Wikidata item 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other), enwiki sitelink en:Eight_queens_puzzle, fetched from Special:EntityData rev 2559598561 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Eight_queens_puzzle facet (closeMatch); second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q623317, Eight queens puzzle: mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other (enwiki 'Eight queens puzzle', rev 2559598561), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: match corrected from closeMatch to narrowMatch: the saved item's description is placing eight queens on an 8x8 chessboard, one case of Knuth's n queens problem on an n x n board; narrower; kept provisional (one reader for the correction)"
+     "evidence": "Wikidata item 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other), enwiki sitelink en:Eight_queens_puzzle, fetched from Special:EntityData rev 2559598561 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Eight_queens_puzzle facet (closeMatch); second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q623317, Eight queens puzzle: mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other (enwiki 'Eight queens puzzle', rev 2559598561), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: match corrected from closeMatch to narrowMatch: the saved item's description is placing eight queens on an 8x8 chessboard, one case of Knuth's n queens problem on an n x n board; narrower; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: item Q623317 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other; aliases Eight queens problem, 8 queens problem, 8 queens puzzle, N queens puzzle, N queens problem; enwiki 'Eight queens puzzle', rev 2559598561) in this reading's Special:EntityData answer (research/crosswalk/prefascicle-corrections-second-reader/data/wikidata-items.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…, digest checked) p.3: match corrected from narrowMatch to closeMatch: the item's English description is the 8 x 8 case but its aliases include 'N queens problem' and 'N queens puzzle' and its enwiki sitelink article treats general n; closeMatch restored; kept provisional (one reader for this correction)"
     }
    ],
    "merged_into": "",
@@ -169010,8 +169010,8 @@
      "scheme": "msc2020",
      "code": "05B50",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.18: match corrected from broadMatch to relatedMatch: a polycube is a solid of unit cubes joined face to face, the three-dimensional counterpart of a polyomino (chirality arises at n = 4); polycubes are not polyominoes, so 05B50 is related, not broader; kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.18: match corrected from broadMatch to relatedMatch: a polycube is a solid of unit cubes joined face to face, the three-dimensional counterpart of a polyomino (chirality arises at n = 4); polycubes are not polyominoes, so 05B50 is related, not broader; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…, digest checked) p.18: a polycube is a solid of 1x1x1 cubes joined face to face, the three-dimensional counterpart of a polyomino; not a polyomino, so related; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -169462,15 +169462,15 @@
      "scheme": "wikidata",
      "code": "Q1291626",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Implicant' is about Q1291626 ('implicant') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: item Q1291626 labelled implicant (enwiki 'Implicant'; research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json) in the saved Wikidata Query Service answer; read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.8: match corrected from closeMatch to broadMatch: the record is the prime implicant (and the family of prime implicants as a ZDD); the item is 'implicant', a strictly broader notion of which a prime implicant is the irreducible case; kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "Wikidata Query Service 2026-12-04: the English Wikipedia article 'Implicant' is about Q1291626 ('implicant') (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: item Q1291626 labelled implicant (enwiki 'Implicant'; research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json) in the saved Wikidata Query Service answer; read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.8: match corrected from closeMatch to broadMatch: the record is the prime implicant (and the family of prime implicants as a ZDD); the item is 'implicant', a strictly broader notion of which a prime implicant is the irreducible case; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: item Q1291626 'implicant' (\"covering\" of one or more minterms in a sum of products of a boolean function in Boolean logic; aliases none; enwiki 'Implicant', rev 2575377021) in this reading's Special:EntityData answer (research/crosswalk/prefascicle-corrections-second-reader/data/wikidata-items.json); read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…, digest checked) p.8: p.8 defines a prime implicant as an implicant that cannot be weakened further; the item is implicants in general, broader; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Implicant",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: article title is the enwiki sitelink of Q1291626 (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.8: match corrected from closeMatch to broadMatch: the article is about implicants in general (prime implicants are one of its topics); the record's concept is narrower; kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: article title is the enwiki sitelink of Q1291626 (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.8: match corrected from closeMatch to broadMatch: the article is about implicants in general (prime implicants are one of its topics); the record's concept is narrower; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Implicant' body read in its raw wikitext (rev 1362292619, sha256 9461e2893d02…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…, digest checked) p.8: the article (raw wikitext read) is about implicants, with a 'Prime implicant' section; as a whole it is broader; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -170816,8 +170816,8 @@
      "scheme": "msc2020",
      "code": "62N05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 62N05 sits under 62Nxx Survival analysis and censored data (statistical inference on lifetimes), while the draft (pp.9-10) treats the reliability polynomial as an exact probability computed from the BDD by Boole's law of development, with no statistical estimation; 90B25, which 62N05 itself cross-references, already carries the placement (research/crosswalk/pf1b-msc-second-reader); left provisional"
+     "standing": "observed",
+     "evidence": "code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 62N05 sits under 62Nxx Survival analysis and censored data (statistical inference on lifetimes), while the draft (pp.9-10) treats the reliability polynomial as an exact probability computed from the BDD by Boole's law of development, with no statistical estimation; 90B25, which 62N05 itself cross-references, already carries the placement (research/crosswalk/pf1b-msc-second-reader); left provisional; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf1b (sources/registry.tsv:fasc1b.ps.gz, sha256 f48aa27b…, digest checked) p.9: p.9: the reliability polynomial is the probability that a random subgraph is connected, the reliability of a system; 62N05 'Reliability and life testing' treats system reliability statistically and itself points to 90B25; relatedMatch asserts only that association, not containment, so the 2026-12-07 scope objection does not defeat it; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -172008,8 +172008,8 @@
      "scheme": "msc2020",
      "code": "68Q87",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected closeMatch to broadMatch: closeMatch claims near coextension, but 68Q87 is the whole of probability in computer science, of which phase transitions are one listed topic; the k-SAT threshold of pp.50-52 is a special case"
+     "standing": "observed",
+     "evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected closeMatch to broadMatch: closeMatch claims near coextension, but 68Q87 is the whole of probability in computer science, of which phase transitions are one listed topic; the k-SAT threshold of pp.50-52 is a special case; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf6a (sources/registry.tsv:fasc6a.ps.gz, sha256 a2004921…, digest checked) pp.50-51: pp.50-51 discuss the 'phase transition' of random k-SAT and its satisfiability threshold; phase transitions are one listed topic of 68Q87, broader; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -172118,8 +172118,8 @@
      "scheme": "msc2020",
      "code": "68R07",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected exactMatch to broadMatch: exactMatch breaks the MSC vocabulary rule (a concept is narrower than its subject class); 68R07 covers all computational aspects of satisfiability, wider than the decision problem of p.28"
+     "standing": "observed",
+     "evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading) corrected exactMatch to broadMatch: exactMatch breaks the MSC vocabulary rule (a concept is narrower than its subject class); 68R07 covers all computational aspects of satisfiability, wider than the decision problem of p.28; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf6a (sources/registry.tsv:fasc6a.ps.gz, sha256 a2004921…, digest checked) p.1: p.1 states the problem: can a Boolean formula in conjunctive normal form be satisfied; 68R07 covers all computational aspects of satisfiability, broader than the decision problem; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "msc2020",
@@ -178568,8 +178568,8 @@
      "scheme": "wikidata",
      "code": "Q1539564",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q1539564, importance sampling: distribution estimation technique (enwiki 'Importance sampling', rev 2572547608), in this reading's saved Special:EntityData answer (research/crosswalk/pf5b-pf9c-facets-second-reader/data/items-Q1539564.json, 2026-12-08); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.20: match corrected from broadMatch to relatedMatch: Theorem E is the identity that the path-weighted expectation equals the cost of backtracking; p.26 calls the estimation methods special cases of importance sampling, but a theorem is not an instance of a sampling technique, so related (the method record backtrack-cost-estimation keeps broadMatch); kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q1539564, importance sampling: distribution estimation technique (enwiki 'Importance sampling', rev 2572547608), in this reading's saved Special:EntityData answer (research/crosswalk/pf5b-pf9c-facets-second-reader/data/items-Q1539564.json, 2026-12-08); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.20: match corrected from broadMatch to relatedMatch: Theorem E is the identity that the path-weighted expectation equals the cost of backtracking; p.26 calls the estimation methods special cases of importance sampling, but a theorem is not an instance of a sampling technique, so related (the method record backtrack-cost-estimation keeps broadMatch); kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: item Q1539564 'importance sampling' (distribution estimation technique; aliases none; enwiki 'Importance sampling', rev 2572547608) in this reading's Special:EntityData answer (research/crosswalk/prefascicle-corrections-second-reader/data/wikidata-items.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…, digest checked) pp.20, 26: Theorem E (p.20) is the unbiasedness identity for the path estimate; p.26 calls the estimation methods special cases of importance sampling; the theorem is associated with, not an instance of, the technique; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -179329,14 +179329,14 @@
      "code": "11E95",
      "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "code and label '\\(p\\)-adic theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader, pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.2: second reader disagrees, kept provisional: 11E95 'p-adic theory' sits under 11Exx 'Forms and linear algebraic groups' (the p-adic theory of quadratic forms); p.2 uses 2-adic integers as infinite bit strings for bitwise operations and says nothing about forms"
+     "evidence": "code and label '\\(p\\)-adic theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader, pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.2: second reader disagrees, kept provisional: 11E95 'p-adic theory' sits under 11Exx 'Forms and linear algebraic groups' (the p-adic theory of quadratic forms); p.2 uses 2-adic integers as infinite bit strings for bitwise operations and says nothing about forms; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label '\\(p\\)-adic theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…, digest checked) p.2: not confirmed: p.2 uses 2-adic integers as infinite bit strings on which &, |, xor make sense; 11E95 sits under 11Exx forms and linear algebraic groups; this reader concurs with the 2026-12-08 dispute; 12J25 'Non-Archimedean valued fields' (read in the pinned file) is a candidate for a further reader, not added; left provisional"
     },
     {
      "scheme": "msc2020",
      "code": "11D88",
      "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "code and label '\\(p\\)-adic and power series fields' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader, pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.2: second reader disagrees, kept provisional: 11D88 'p-adic and power series fields' sits under 11Dxx 'Diophantine equations'; p.2 concerns no Diophantine equation"
+     "evidence": "code and label '\\(p\\)-adic and power series fields' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader, pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.2: second reader disagrees, kept provisional: 11D88 'p-adic and power series fields' sits under 11Dxx 'Diophantine equations'; p.2 concerns no Diophantine equation; further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: code and label '\\(p\\)-adic and power series fields' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…, digest checked) p.2: not confirmed: as for 11E95: 11D88 sits under 11Dxx Diophantine equations, which p.2 does not touch; this reader concurs with the 2026-12-08 dispute; left provisional"
     },
     {
      "scheme": "wikidata",
@@ -180232,15 +180232,15 @@
      "scheme": "wikipedia",
      "code": "en:Word_square",
      "match": "narrowMatch",
-     "standing": "provisional",
-     "evidence": "title judgement (a word square is the square, symmetric special case); verify the article exists and matches; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: article title is the enwiki sitelink of Q2940408 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.8: match corrected from broadMatch to narrowMatch: an m x n word rectangle has n-letter rows and m-letter columns; word squares, including the symmetric squares of exercise 30 (p.28), are the m = n case, so the external entry is narrower, as the first reader's own note ('the square, symmetric special case') says; kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "title judgement (a word square is the square, symmetric special case); verify the article exists and matches; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: article title is the enwiki sitelink of Q2940408 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.8: match corrected from broadMatch to narrowMatch: an m x n word rectangle has n-letter rows and m-letter columns; word squares, including the symmetric squares of exercise 30 (p.28), are the m = n case, so the external entry is narrower, as the first reader's own note ('the square, symmetric special case') says; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Word square' body read in its raw wikitext (rev 1334683626, sha256 c2391092e546…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…, digest checked) p.8: p.8: an m x n word rectangle has n-letter rows and m-letter columns, so the word square is its m = n case; the article (raw wikitext read) is about word squares and has a 'Word rectangles' subsection treating rectangles as a variant; as a whole narrower; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     },
     {
      "scheme": "wikidata",
      "code": "Q2940408",
      "match": "narrowMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'word square' (reads both horizonally and vertically), enwiki sitelink en:Word_square, fetched from Special:EntityData rev 2498781225 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Word_square facet (broadMatch); second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q2940408, word square: reads both horizonally and vertically (enwiki 'Word square', rev 2498781225), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.8: match corrected from broadMatch to narrowMatch: as for the Wikipedia facet: the saved item 'word square' (reads both horizontally and vertically) is the square case of a word rectangle; kept provisional (one reader for the correction)"
+     "standing": "observed",
+     "evidence": "Wikidata item 'word square' (reads both horizonally and vertically), enwiki sitelink en:Word_square, fetched from Special:EntityData rev 2498781225 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Word_square facet (broadMatch); second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q2940408, word square: reads both horizonally and vertically (enwiki 'Word square', rev 2498781225), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.8: match corrected from broadMatch to narrowMatch: as for the Wikipedia facet: the saved item 'word square' (reads both horizontally and vertically) is the square case of a word rectangle; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: item Q2940408 'word square' (reads both horizonally and vertically; aliases none; enwiki 'Word square', rev 2498781225) in this reading's Special:EntityData answer (research/crosswalk/prefascicle-corrections-second-reader/data/wikidata-items.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…, digest checked) p.8: the item 'word square' (fresh Special:EntityData answer, no rectangle alias) is the m = n case; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement"
     }
    ],
    "merged_into": "",
@@ -226351,6 +226351,55 @@
     "research/crosswalk/pf8a-second-reader/tools/probe.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf8a-second-reader/"
+  },
+  {
+   "path": "research/crosswalk/prefascicle-corrections-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--prefascicle-corrections-second-reader: log",
+   "log": "research/crosswalk/prefascicle-corrections-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "26 of the 36 pre-fascicle facets that rested on one reader (corrected, added or anchor-unchecked by an earlier second reader) verify against the pinned MSC2020 and ACM CCS files, fresh Special:EntityData answers and raw Wikipedia wikitext and agree on reading the cited draft pages; they are now observed.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; data/probe.txt",
+     "assumes": "observed facet = code checked in its authority plus the placement agreed by a further reader who read the cited page; match strength stays a classification judgement"
+    },
+    {
+     "kind": "observation",
+     "finding": "The n queens problem's Wikidata Q623317 and en:Eight_queens_puzzle facets are closeMatch, not narrowMatch: the item's aliases include 'N queens problem', en:N-queens_problem redirects to the article, and the article treats existence and counts for general n.",
+     "evidence": "data/wikidata-items.json; data/wikipedia-structure.tsv; data/wikipedia-redirects.tsv; pf5b p.3",
+     "assumes": "closeMatch = near coextension"
+    },
+    {
+     "kind": "observation",
+     "finding": "en:Gray_code#Monotonic_Gray_code is a broken anchor (the heading is 'Monotonic Gray codes'; Wikipedia tags its own redirect 'Broken anchor'); the monotonic-gray-code facet is moved to #Monotonic_Gray_codes.",
+     "evidence": "data/wikipedia-structure.tsv; data/wikipedia-redirects.tsv",
+     "assumes": "the anchor of a heading is its text with spaces as underscores"
+    },
+    {
+     "kind": "observation",
+     "finding": "en:Hamiltonian cycle is a redirect page to en:Hamiltonian_path although Wikidata Q9197353 lists it as its enwiki sitelink; Algorithm 7.2.2.4E's facet is moved to the article, and the observed facets of algorithm-7-2-2-4b and -4h use the same redirect.",
+     "evidence": "data/wikipedia-redirects.tsv; data/wikidata-items.json",
+     "assumes": "a Wikipedia facet should name an article, not a redirect"
+    },
+    {
+     "kind": "observation",
+     "finding": "Algorithm 7.2.2.4E's MSC 05C30 and CCS Graph enumeration facets and the knight's tour's MSC 05C45 facet are broadMatch, not relatedMatch: E outputs the number of Hamiltonian cycles of each induced subgraph (pf8a p.26) and a knight's tour is a Hamiltonian cycle or path of the knight graph (pf8a p.3).",
+     "evidence": "data/facet-verdicts.tsv",
+     "assumes": "consistent with the observed 05C45 broadMatch of Algorithm H and the Gray-code records"
+    },
+    {
+     "kind": "negative",
+     "finding": "Family algebra MSC 05A18 and 2-adic integers MSC 11E95 and 11D88 are not confirmed by a further reader either; relatedMatch is the weakest SKOS match, so they need replacement or removal, not a match correction.",
+     "evidence": "data/facet-verdicts.tsv; pf1b exercise 203; pf1a p.2",
+     "assumes": "one reader per verdict"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/prefascicle-corrections-second-reader/tools/apply.py",
+    "research/crosswalk/prefascicle-corrections-second-reader/tools/probe.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-corrections-second-reader/"
   },
   {
    "path": "research/crosswalk/prefascicle-facets-second-reader/",
