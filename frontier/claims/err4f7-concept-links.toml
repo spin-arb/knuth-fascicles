@@ -1,0 +1,25 @@
+id = "err4f7-concept-links"
+title = "Link Fascicle 7's errata to the concepts they correct"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context"]
+priority = 2
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["link:errata-concepts:err4f7.textxt"]
+needs_louis = ""
+question = """
+err4f7 is the most active errata source (337 rows, 303 on 7.2.2.3, dated 2025-2026) and the least linked to concepts: 32 rows (9%) name one, although pf7a already has 37 concept records whose content carries pf7a page locators and the err4f7 rows carry located items (synthesis 8 December, finding R2; err4f2 reaches 68%). Fill each row's concepts column from the item and the concept records' located content, or state none.
+"""
+why = """
+The errata are the only record of what changed in the printed text, and the concepts are where readers enter; at 9% the bridge between them is missing exactly where Knuth is changing the most.
+"""
+stop_test = """
+Frozen before reading: every err4f7 row ends with concepts naming existing concept ids (or none, or unknown with the reason), each link justified by the row's item and a concept content locator on the aligned pf7a page; a second participant's re-reading of 25 random rows agrees in at least 23. Budget: one session plus the second reading.
+"""
+done_when = """
+Updated inventory/errata/err4f7.textxt/ rows, the alignment basis in the investigation record, and a delta.
+"""
+premises = ["inventory/errata/err4f7.textxt/", "research/synthesis/inventory-relations-723c43/data/coverage.tsv"]
+links = ["synthesise", "errata-resolution"]

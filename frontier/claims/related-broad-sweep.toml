@@ -1,0 +1,25 @@
+id = "related-broad-sweep"
+title = "Find algorithm placements recorded as related where the class contains them"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context"]
+priority = 3
+status = "idea"
+expected_utility = 1
+owned_paths = []
+mechanisms = ["verify:related-broad-sweep"]
+needs_louis = ""
+question = """
+The commonest correction second readers make (7 of 40 non-agreements; synthesis 8 December, finding R3) is an algorithm or object that is an instance of an MSC or ACM CCS class recorded as relatedMatch where broadMatch holds (Algorithms 7.2.2.8P, 7.2.2.1P, 7.2.2.4H, 7.2.2.4E, knight's tour, CDCL). 117 relatedMatch MSC/CCS facets sit on algorithm records. Read each against its located content and the class's scope note, and correct those where the class contains the algorithm; also report the inverse direction errors (class c of R3) if met.
+"""
+why = """
+A relatedMatch where broadMatch holds hides the concept from a query that walks down from the class, which is the main use of the MSC and CCS facets.
+"""
+stop_test = """
+Frozen before reading: every one of the relatedMatch MSC/CCS facets on type = algorithm records at the claim's base commit is judged keep or broaden, with the page and scope note behind each broadening; a random 10 of the keeps are re-read at the end and agree. Budget: one session.
+"""
+done_when = """
+Corrected concept records, the judgement table and a delta.
+"""
+premises = ["research/synthesis/inventory-relations-723c43/data/disagreements.tsv"]
+links = ["synthesise", "classification-crosswalk"]

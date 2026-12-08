@@ -1,0 +1,25 @@
+id = "errata-work-and-alias-repairs"
+title = "Repair the err1f1 work column and three concept naming overlaps"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 2
+status = "idea"
+expected_utility = 1
+owned_paths = ["inventory/errata/err1f1.textxt/", "software/validate/"]
+mechanisms = ["repair:errata-work-column", "repair:concept-alias-overlaps"]
+needs_louis = ""
+question = """
+Synthesis 8 December (findings R6, R7): all 110 err1f1 rows carry work 1f1 (108) or 141 (2, copying Knuth's misprinted page keys 141.40 and 141.74) where every other source and unit uses v1f1, and the validator never compares an errata row's work with its unit. Normalise the column to v1f1 and add that check (a cross-file correction such as err4f1.textxt:5, which keys 4f0's back cover from the 4f1 file, stays valid because its work and unit agree). Also: mrv-heuristic and dynamic-variable-ordering share the aliases MRV and minimum remaining values; reversible-memory-stack and conflict-driven-clause-learning share the alias trail for two different structures; monotone-function-function has no relation to monotone-boolean-function though both point at the Dedekind numbers. Disambiguate the aliases and add the evidenced relation.
+"""
+why = """
+A wrong work id breaks any join of errata to works (the err1f1 rows fall out of every per-work count), and alias collisions send a reader searching MRV or trail to the wrong record.
+"""
+stop_test = """
+PASS iff every errata row's work equals its unit's work prefix (or the unit is unknown), the validator fails on a fixture row that breaks this and passes on the repaired records, and each alias change keeps the concept ids and is justified by a page in the concept's located content.
+"""
+done_when = """
+Repaired records, the validator check with its test, and a delta.
+"""
+premises = ["research/synthesis/inventory-relations-723c43/data/anomalies.tsv", "software/validate/validate.py"]
+links = ["synthesise", "inventory-validator"]

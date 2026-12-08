@@ -1,0 +1,25 @@
+id = "contested-placements"
+title = "Settle the classification placements readers dispute but nobody can withdraw"
+kind = "probe"
+zone = "smooth"
+needs = ["long-context", "web"]
+priority = 2
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["verify:contested-placements"]
+needs_louis = ""
+question = """
+Ten facets stand contested across investigations (synthesis 8 December, finding R4): two-adic-integers MSC 11E95 and 11D88 and family-algebra 05A18 (disputed by two readers, left provisional because the schema has no weaker match and no withdrawn state); leading-digit-quotient-estimate, two-leading-digit-quotient-estimate, multiple-precision-division and theorem-4-3-1b under 11A63 (one reader disagreed, kept provisional); reliability-polynomial 62N05 (disputed by one reader, raised to observed by another); n-queens-problem's Wikipedia and Wikidata facets (closeMatch, narrowMatch, closeMatch across two investigations). Give each a further reading against the pinned authority and the located text, and decide, as an ontology-design question, how the schema records a placement that readers reject (removed with its history in the delta, or kept with a rejected standing), migrating no existing record unless the rule requires it.
+"""
+why = """
+Without an exit, a twice-rejected placement stays in the export as a provisional MSC class for a concept it does not describe, and each new reader re-litigates it.
+"""
+stop_test = """
+Frozen before reading: each of the ten facets ends kept (with the reason the objection fails), corrected (with the replacement code read in the pinned authority) or withdrawn under the recorded rule; the rule is written into inventory/README.md and the validator accepts it. Budget: one session.
+"""
+done_when = """
+Records corrected or withdrawn under the rule, the schema text, and a delta naming each facet's outcome.
+"""
+premises = ["research/synthesis/inventory-relations-723c43/data/disagreements.tsv", "inventory/README.md"]
+links = ["synthesise", "classification-crosswalk", "ontology-design"]

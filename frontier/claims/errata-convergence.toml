@@ -1,0 +1,25 @@
+id = "errata-convergence"
+title = "Does a longer fascicle life mean fewer errata in the hardcover?"
+kind = "probe"
+zone = "smooth"
+needs = ["shell"]
+priority = 3
+status = "idea"
+expected_utility = 2
+owned_paths = []
+mechanisms = ["analysis:errata-convergence"]
+needs_louis = ""
+question = """
+The 8 December synthesis (research/synthesis/inventory-relations-723c43, finding R1) found that sections whose fascicle was public 4.8-5.8 years drew a median 0.10 as many bugs in the hardcover's equal window as during the fascicle, against 0.91 for fascicles public under 3 years; Volume 4B's 7.2.2.1 (dancing links) has not converged at all. Is that exposure, or something else the 16 pairs confound: the era of the reporting community, section length, how much new material Knuth added at incorporation (the hardcover's amendments versus bugs), or the item mix (answers versus text)? Test it at item level (does a hardcover erratum fall on an item the fascicle errata already touched, or on material new to the hardcover?) and record a dated prediction for 4C's 7.2.2.3 that later errata can falsify.
+"""
+why = """
+It turns 2,637 errata rows into a measured statement about how Knuth's text converges, and says where in the inventory errata will keep arriving (7.2.2.1, 7.2.2.3), which is where located records will most need re-checking.
+"""
+stop_test = """
+Frozen before data: use only integrated errata rows and unit alignments plus the vendored errata files. PASS iff for each of the 16 fascicle-to-hardcover pairs each hardcover erratum in the equal window is classed as on carried-over material or new material with its evidence (or unknown, with the reason), and the exposure relation is stated as holding, failing or confounded by a named variable; the 4C prediction is stated with its window and threshold before any 4C errata exist. Budget: one session.
+"""
+done_when = """
+An investigation record with the per-pair item classification, a verdict on R1 and the dated prediction, and a delta.
+"""
+premises = ["research/synthesis/inventory-relations-723c43/data/convergence.tsv", "research/synthesis/inventory-relations-723c43/tools/synth.py"]
+links = ["synthesise"]
