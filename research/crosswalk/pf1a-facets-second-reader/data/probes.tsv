@@ -1,0 +1,66 @@
+algorithm-7-1-3b	22	Algorithm B (Binary logarithm)
+algorithm-7-1-3r	27	Algorithm R (Reachability)
+algorithm-7-1-3t	46	Algorithm T (Three-register algorithm for conics)
+algorithm-7-1-3v	34	Algorithm V (Nearest common ancestors)
+basic-ram	26	abstract reduced-instruction-set computer
+binary-logarithm-function	11	The leftmost 1 bit of x is then
+bit-extraction-by-delta-shifts	16	Divide and conquer extract and compress
+bit-mapping-by-cyclic-delta-shifts	17	Chung
+bit-permutation-by-delta-swaps	13	Bit permutation in general
+bit-reversal	13	astonishing way to reverse 64 bits
+bitwise-boolean-operations	2	AND OR
+branchless-computation	48	Branchless computation
+broadword-chain	23	broadword chain
+broadword-computing	21	Lyle Ramshaw has suggested the pleasant term broadword
+bytewise-comparison	21	bytes that are less than
+cellular-automaton-3x3	40	cellular automat
+corollary-7-1-3i	24	Corollary I
+corollary-7-1-3l	25	Corollary L
+corollary-7-1-3m	26	Corollary M. Multiplication by certain constants
+corollary-7-1-3w	24	Corollary W
+cyclic-redundancy-check	51	cyclic redundancy
+delta-swap	13	swap
+edge-parity-filling	44	Jordan
+endianness	6	endian
+fredman-willard-msb	22	Fredman
+gospers-hack	54	Gosper
+guo-hall-thinning	41	thinning
+lemma-7-1-3a	24	Lemma A
+lemma-7-1-3b	25	Lemma B
+levialdi-shrinking	42	Levialdi
+lukasiewicz-three-valued-logic	31	ukasiewicz
+magic-masks	9	magic mask
+minimal-excludant	52	mex
+moody-hollis-maximal-cliques	62	Moody
+mor-mxor-instructions	50	MXOR
+navigation-pile	35	navigation pile
+nearest-common-ancestor-problem	33	nearest common ancestor
+negafibonacci-number-system	36	negaFibonacci
+nim-multiplication	52	Conway
+nim-sum	2	nim sum
+nim	52	Nim
+packing-and-unpacking	4	unpacking
+pattern-01r-detection	22	Paterson
+pentagrid	38	pentagrid
+perfect-shuffle	16	zipper
+permutation-network	13	permutation networks
+pixel-algebra	39	custering
+range-minimum-query	64	the range minimum query problem
+reachability-problem	27	reachable
+rightmost-bit-operations	8	rightmost
+ruler-function	8	ruler function
+scattered-accumulator	18	scattered
+sheep-and-goats-operation	17	sheep-and-goats
+sideways-addition	11	sideways addition
+sideways-heap	32	sideways heap
+squine	48	squine
+submask-enumeration	18	subcube
+surroundedness-tree	41	surround
+swar	20	SIMD Within A Register
+ternary-to-two-bit-encoding	29	three
+theorem-7-1-3p-prime	27	Theorem P
+theorem-7-1-3p	25	Theorem P
+theorem-7-1-3r-prime	26	Theorem R
+theorem-7-1-3r	25	Theorem R
+two-adic-integers	2	2-adic integers
+zero-byte-test	20	Mycroft discovered in 1987
