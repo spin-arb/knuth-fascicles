@@ -1,0 +1,62 @@
+# Euler's theorem on distinct and odd parts
+
+> The number of partitions of n into distinct parts equals the number into odd parts (Euler 1750); Franklin's and Sylvester's refinements, exercises 13-14, give bijections that refine it.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/concepts/euler-distinct-odd-partition-theorem/
+
+Concept `euler-distinct-odd-partition-theorem`, type theorem.
+
+# Euler's theorem on distinct and odd parts
+
+The number of partitions of n into distinct parts equals the number into odd parts (Euler 1750); Franklin's and Sylvester's refinements, exercises 13-14, give bijections that refine it.
+
+- **Record**: `euler-distinct-odd-partition-theorem` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/euler-distinct-odd-partition-theorem.toml))
+- **Type**: theorem
+- **Aliases**: distinct parts equals odd parts
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/) [§7.2.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/7.2.1.4/), p. 18 (draft pagination); observed): Exercise 12: the counts agree for every n; for n = 5 both are 3.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/sources/#src-fasc3b-ps-gz) p.18
+- **proof** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/7.2.1.4/exercises/), p. 52 (draft pagination); observed): Answer 12: write (1+z^k) = (1-z^2k)/(1-z^k) and cancel, or multiply instances of (1+z)(1+z^2)(1+z^4)... = 1/(1-z) with z replaced by odd powers.
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/sources/#src-fasc3b-ps-gz) p.52
+
+### History
+
+- **history** ([pf3b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/7.2.1.4/exercises/), p. 52 (draft pagination); observed): Novi Commentarii Academiae Scientiarum Petropolitanae 3 (1750).
+  Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/sources/#src-fasc3b-ps-gz) p.52
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| occurs | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/7.2.1.4/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Partition into distinct parts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/concepts/distinct-part-partition/) | (observed) | pf3b:7.2.1.4 p.18 ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/sources/#src-fasc3b-ps-gz)): one side of the identity |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Exercises
+
+Exercises that the inventory's exercise-semantics records link to this concept, with what each asks. Problems and results are summarised on the exercise pages, in the inventory's own words.
+
+| Exercise | Link | Task | Standing |
+|---|---|---|---|
+| pf3b [§7.2.1.4 exercise 12](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/works/pf3b/7.2.1.4/exercises/#ex-12-about) | establishes | prove | (observed) |
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/classifications/msc2020/) | [`11P84`](https://zbmath.org/classification/?q=cc%3A11P84) Partition identities; identities of Rogers-Ramanujan type | broader external class | (provisional) | code and label 'Partition identities; identities of Rogers-Ramanujan type' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: a partition identity |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-176/classifications/msc2020/) | [`05A19`](https://zbmath.org/classification/?q=cc%3A05A19) Combinatorial identities, bijective combinatorics | related | (provisional) | code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); placement is a classification judgement, one reader ([`research/inventory/missing-concept-records`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/missing-concept-records)); basis: it has bijective proofs (exercises 13-14) |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.
