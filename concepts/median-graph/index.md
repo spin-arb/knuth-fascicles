@@ -67,7 +67,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:274`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-274) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 548, lines 16{18 of answer 77 | answer | Lines 16-18 of answer 77 are replaced by a corrected rank argument for the vertex x = <svw>. | (provisional) |
+| [`all4a-pre.ps.gz:274`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-274) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 548, lines 16{18 of answer 77 | answer | Lines 16-18 of answer 77 are replaced by a corrected rank argument for the vertex x = <svw>. | (observed) |
 | [`err4f0.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-64) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 168, line 1 of answer 81 | math | Subgraph becomes induced subgraph in answer 81. | (observed) |
 | [`err4f0.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-65) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 169, replacement for answer 83 | answer | Answer 83 is replaced by a new construction of an optimum recursive function that is self-dual and monotone, so Theorem P applies to median graphs. | (observed) |
 | [`err4f0.textxt:43`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-43) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 90, line 1 of exercise 79 | math | The subgraph in the definition becomes an induced subgraph. | (observed) |

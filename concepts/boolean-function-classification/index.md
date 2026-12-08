@@ -67,7 +67,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:307`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-307) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 581, near the top | table | Counts of function classes with cost 6 and 7 near the top of page 581 are corrected (353 to 354 and 99 to 98, with their sizes), crediting E. Testa's 2019 verification. | (provisional) |
+| [`all4a-pre.ps.gz:307`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-307) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 581, near the top | table | Counts of function classes with cost 6 and 7 near the top of page 581 are corrected (353 to 354 and 99 to 98, with their sizes), crediting E. Testa's 2019 verification. | (observed) |
 | [`err4f0.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-31) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 49, in the heading line of Table 1 | table | Heading of Table 1 (the sixteen two-variable operations) now announces new and old notations. | (observed) |
 | [`err4f0.textxt:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f0-textxt-32) | [v4f0](https://spin-arb.github.io/knuth-fascicles/works/v4f0/) | p. 49, in Table 1 | table | Table 1 gains the names first dictator and second dictator for the left and right projection rows. | (observed) |
 

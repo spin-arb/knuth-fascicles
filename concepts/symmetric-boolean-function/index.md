@@ -57,7 +57,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:290`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-290) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 565, line 4 of answer 23 | math | In answer 23, S_1 is corrected to S_5. | (provisional) |
+| [`all4a-pre.ps.gz:290`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-290) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 565, line 4 of answer 23 | math | In answer 23, S_1 is corrected to S_5. | (observed) |
 | [`err4f1.textxt:91`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-91) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 192, lines 3 and $-2$ of answer 44 | notation | Writes the symmetric function S_n in the new typeface in two places. | (observed) |
 | [`err4f1.textxt:54`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-54) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 129, line 1 of exercise 44 | notation | Writes the symmetric function S_n in a different typeface (Sigma-italic). | (observed) |
 

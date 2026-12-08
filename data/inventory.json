@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "2c55a1058ff2529df413ec6145ed3704f8e28df0",
+ "generated_from": "9a4fe01025ad33a260b1ef655e2eb17e71b08b09",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -182209,7 +182209,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The first answer 2 (the answers to the Notes on the Exercises come first) adds that the reader is assumed suitably sagacious.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182226,7 +182226,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The Perelman references in the first answer 3 get a new format with arXiv identifiers and page counts.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182243,7 +182243,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A statement about 2^30+1 adds the reason, a comparison between 2^49 and 2^60-1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182260,7 +182260,7 @@
    "nature": "wording",
    "concepts": "exact-cover-problem",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 8, nonprimary columns becomes nonprimary items (the newer exact cover terminology).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182277,7 +182277,7 @@
    "nature": "cross-ref",
    "concepts": "exact-cover-problem",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 8, a reference to exercise 7.2.2.1-00 (in the 10th printing, -26) becomes 7.2.2.1-27.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182294,7 +182294,7 @@
    "nature": "cross-ref",
    "concepts": "langford-pairs",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 8, Skolem's variant of the problem becomes the problem of exercise 2.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182311,7 +182311,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The end of answer 10 now cites Lars D. Andersen's history of latin squares in Combinatorics: Ancient and Modern (2013), Chapter 11.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182328,7 +182328,7 @@
    "nature": "answer",
    "concepts": "exact-cover-problem",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 17 is replaced by explicit hypergraph constructions: (a) 3n vertices and n^2 triples from a latin square, (b) 4n^2 vertices and n^3-n^2+n quadruples for a pair of squares.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182345,7 +182345,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A latin-square condition is made precise: L with entries in {1,...,n} is a latin square.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182362,7 +182362,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 47 adds that Blaschke and Bol called K_{3,3} Thomsen's three corners in Geometrie der Gewebe (1937).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182379,7 +182379,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 49, the graph C_6 is also identified as K_2 times K_3.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182396,7 +182396,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A new remark in answer 54 says the digraph was first considered by Darryl Francis, Philip Cohen and A. Ross Eckler in Word Ways (1976-77).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182413,7 +182413,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 63 a range 1 <= k < t is corrected to 1 <= k <= t.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182430,7 +182430,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 71 a parameter ASIZE IS 24 is corrected to 20.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182447,7 +182447,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The graph at the bottom of page 524 is given its name, the bull.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182481,7 +182481,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 90, cographs by (47) becomes by (39).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182498,7 +182498,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 90, the cograph boundary among wheels moves down by one: W_4 is a cograph but not W_5.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182515,7 +182515,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The chain of equalities between graph products and the line graph L(K_{m,n}) at the end of answer 97 is reordered correctly.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182532,7 +182532,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 101, shortest cycle becomes shortest odd cycle.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182549,7 +182549,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 105 a superfluous condition is dropped, leaving u = C_t.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182566,7 +182566,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An inequality on a_j at the top of page 528 is reversed.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182583,7 +182583,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 108 changes its instructions for modifying step H4 so that, if j > 0, it sets m and creates the arc from m to n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182600,7 +182600,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 110, d = 2k is required to be positive.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182634,7 +182634,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 122, other three colors becomes other three vertices.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182651,7 +182651,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A year in answer 126 is corrected from 1978 to 1979.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182668,7 +182668,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 131, a reference to 68(a) is corrected to 68(b).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182685,7 +182685,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 135 a root of unity e^{2 pi i/6} becomes e^{2 pi i/12} and a matrix expression on line 5 is corrected.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182702,7 +182702,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 138 lists the six neighbors of (u,v) explicitly and notes that 3D space can be tiled with 20-element subsets of a 3x3x3 cube.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182736,7 +182736,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 142, the previous answer becomes answer 140.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182753,7 +182753,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 145 adds a citation to Alonso and Reingold, Information Processing Letters 113 (2013).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182770,7 +182770,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 7, a reference to Section 7.2.3 becomes Section 7.2.2.1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182787,7 +182787,7 @@
    "nature": "wording",
    "concepts": "multilinear-representation",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sentence on page 536 is rewritten to describe the latter expansion, with k stars, as a k-variable form.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182804,7 +182804,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A running-time statement in answer 30 is weakened to at most proportional to mn for step P1, plus n times another quantity.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182821,7 +182821,7 @@
    "nature": "history",
    "concepts": "prime-implicant",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 31 credits Archie Blake's 1937 Chicago dissertation (page 25) with the first definition, under the name syllogistic result.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182838,7 +182838,7 @@
    "nature": "math",
    "concepts": "prime-implicant",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 2-3 of page 540 replace an iff condition with a statement that this subcube is the only possible generalized consensus.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182855,7 +182855,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A remark at the end of answer 33 points to Eq. 1.2.6-(24).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182872,7 +182872,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 34(c), lg lg lg n becomes ln lg lg n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182889,7 +182889,7 @@
    "nature": "answer",
    "concepts": "satisfiability-problem",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 5-8 of answer 39 are replaced by clauses expressing y = l op r for each gate, plus a clause forcing f = 1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182906,7 +182906,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 41 notes that only the first and last of four clauses are actually needed.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182923,7 +182923,7 @@
    "nature": "answer",
    "concepts": "two-sat,implication-digraph",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 54 is replaced by a short argument that a strong component containing x and not-x is closed under complementation.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182940,7 +182940,7 @@
    "nature": "new-text",
    "concepts": "satisfiability-problem",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sentence on page 544 notes that the number of t variables can be reduced as in exercise 7.2.2.2-12.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182957,7 +182957,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A section number 5.24 is corrected to 5.2.4.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -182991,7 +182991,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A substitution x = y is corrected to y = x.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183008,7 +183008,7 @@
    "nature": "answer",
    "concepts": "median-graph",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 16-18 of answer 77 are replaced by a corrected rank argument for the vertex x = <svw>.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183025,7 +183025,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 88 adds Omid Etesami's observation that O(t) delay suffices if clusters with equal d are rearranged.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183042,7 +183042,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 102, (1) and (2) become (11) and (12).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183059,7 +183059,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 111, set becomes choose.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183076,7 +183076,7 @@
    "nature": "answer",
    "concepts": "self-dual-boolean-function",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Near the end of answer 111 the justification becomes that f_k is self-dual.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183093,7 +183093,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 112(c) sums over n = 2^m instead of 2^m.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183110,7 +183110,7 @@
    "nature": "answer",
    "concepts": "multilinear-representation,walsh-function",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 4-6 of page 556 are replaced by an explicit example function whose Walsh-type coefficients are all zero but one, with the leading term of its multilinear representation.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183127,7 +183127,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 127, x_j becomes x_j or its complement.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183144,7 +183144,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 132(b) adds a variable y_0 to the given vector and to two formulas.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183161,7 +183161,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The end of answer 132 cites K.-U. Schmidt, J. Combinatorial Theory A164 (2019), for asymptotically optimum results through odd n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183212,7 +183212,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In some copies of the third printing, pages 563 and 564 were replaced by duplicates of pages 565 and 566; correct pages are posted on Knuth's site.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183229,7 +183229,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A reference to (14) is added after performed.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183246,7 +183246,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 20, is the complement of (20) becomes is equivalent to (20).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183263,7 +183263,7 @@
    "nature": "answer",
    "concepts": "boolean-chain",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 3-6 of answer 21 are replaced: the cost of the hardest function (20) is still unknown, but David Stevenson showed V(f) <= 17 with an explicit formula.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183280,7 +183280,7 @@
    "nature": "math",
    "concepts": "symmetric-boolean-function",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 23, S_1 is corrected to S_5.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183297,7 +183297,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 28 replaces one Greek letter by another on lines 1 and 3 and starts a range at 0 instead of 1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183314,7 +183314,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sign factor (-1)^j is inserted into a sum in answer 28.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183331,7 +183331,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 29's depth estimate is corrected, with actual depths 101, 118 and 133 for n = 10^7, 10^8, 10^9.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183348,7 +183348,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 31 adds that exercise 7.2.2.2-481 improves 5n to 4.5n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183365,7 +183365,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 42, l = 2 is corrected to l = 3.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183382,7 +183382,7 @@
    "nature": "answer",
    "concepts": "boolean-chain",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 57 is replaced, giving truth tables for the seven-segment chain and Corey Plover's 12-step chain with a non-greedy step in which nondigits never look like digits, plus his classification of 11-step solutions.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183399,7 +183399,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 62, t(n,r) is corrected to c(n,r).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183416,7 +183416,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 67 the operation ANDN is renamed BUTNOT.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183433,7 +183433,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A bit pattern in answer 69 is corrected from 110 to 011.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183467,7 +183467,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The bottom line of page 576 starts the chain at x_{n+1} rather than x_1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183484,7 +183484,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The first 10 lines of page 577 are replaced by a corrected case analysis (cases 4.1 and 4.2) of a lower-bound proof.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183569,7 +183569,7 @@
    "nature": "table",
    "concepts": "boolean-function-classification",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Counts of function classes with cost 6 and 7 near the top of page 581 are corrected (353 to 354 and 99 to 98, with their sizes), crediting E. Testa's 2019 verification.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183603,7 +183603,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 10, a range starts at 0 and the constant q = 8040201008040201 (hex) is added.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183620,7 +183620,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 13 adds a condition relating x XOR y and the primed values to a != b.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183637,7 +183637,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An improved proof of exercise 34(c) by Liviu Lalescu is given.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183654,7 +183654,7 @@
    "nature": "program",
    "concepts": "mor-mxor-instructions",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 38 adds J. Dallos's 5-instruction MMIX solution using MOR, SRU and ANDN, and a 2-instruction way to extract leading bits per byte.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183671,7 +183671,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sum in answer 41 is corrected.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183688,7 +183688,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 58, k > 1 becomes k > 0.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183705,7 +183705,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A quantity theta_k in answer 71 is shifted left by 2.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183722,7 +183722,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 72 cites exercises 5.3.4-11 and 58(f) for a membership claim.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183739,7 +183739,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A binary constant theta_1 in answer 72 is corrected from 10010010 to 10010011.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183756,7 +183756,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A sequence of variables in answer 75 gains a missing x_3.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183773,7 +183773,7 @@
    "nature": "program",
    "concepts": "mor-mxor-instructions",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 87 adds J. Dallos's MMIX solution saving one instruction.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183807,7 +183807,7 @@
    "nature": "answer",
    "concepts": "bytewise-comparison",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A new answer 98 gives a 13-step bytewise min/max swap using (93), and a 3-instruction MMIX alternative with BDIF.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183824,7 +183824,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 99 refers to formulas analogous to (91) instead of answer 96.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183841,7 +183841,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A set of powers of 2 in answer 124 is corrected to start at 2^0.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183858,7 +183858,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 141's discussion of Ulam numbers is rewritten with new data: U_n/n near 13.52, Wilson's clusters, Steinerberger's mod-lambda observation, and Gibbs and McCranie's computation of 25 billion terms in 2015.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183875,7 +183875,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 153 adds a citation to Darwish, Elmasry and Katajainen, ACM Transactions on Algorithms 17 (2021).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183892,7 +183892,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An operation count is corrected from six to seven.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183909,7 +183909,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 159 becomes a 19-step procedure with a simpler update for z.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183926,7 +183926,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A two-assignment step near the end of answer 159 is corrected.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183943,7 +183943,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 161 adds y mod 2 to a description of strips.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183960,7 +183960,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Step C1 in answer 168 is replaced so that it initializes a row and loops step C2 over k = 1..N before going to C5.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183977,7 +183977,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines -4 and -3 of answer 168 explain that many tori, like (157), (159) and (161), are equivalent to an (M-1) x (N-1) array surrounded by zeros.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -183994,7 +183994,7 @@
    "nature": "bibliography",
    "concepts": "pixel-algebra",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 173 adds a reference to J. Serra, Image Analysis and Mathematical Morphology (1982).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184011,7 +184011,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 3 of answer 176 is replaced by a part (b) about a vertex adjacent or equal to every vertex of two neighborhoods, with four cases.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184028,7 +184028,7 @@
    "nature": "algorithm",
    "concepts": "surroundedness-tree",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 12-14 of page 612 are replaced by explicit pointer updates using CHILD, SIB and PARENT depending on whether P equals P'.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184045,7 +184045,7 @@
    "nature": "algorithm",
    "concepts": "surroundedness-tree",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 4 of a step I4 on page 612 drops an assignment, leaving R set to SIB(R).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184062,7 +184062,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 181, two floor expressions get an added one-half (twice each).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184079,7 +184079,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 185, see exercise 183 becomes see exercise 184.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184096,7 +184096,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Two strict inequalities > 0 at the top of page 615 become >= 0.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184113,7 +184113,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A divisibility statement in answer 192 is corrected, with the quotient factored into the polynomials f_2 f_3 ... f_r.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184130,7 +184130,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A strict inequality lcm(c_1,...,c_r) < n becomes <=.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184164,7 +184164,7 @@
    "nature": "answer",
    "concepts": "mor-mxor-instructions",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 214 is replaced by Adam P. Goucher's solution: a 28-instruction MMIX sequence based on an addition chain inverts a nonsingular 8x8 bit matrix X using MXOR.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184181,7 +184181,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 218 is improved: line 4 assumes t_k = 2^k for k >= d/2 and loops only while j < d/2 - 1, with new closing sentences.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184232,7 +184232,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 4, the parenthetical reference to 7.1.3-(93) is deleted.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184266,7 +184266,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 77 adds the initial terms of the sequence (c_0, c_1, ...) = (1,1,2,1,5,3,5,1,19,...).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184283,7 +184283,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An index in answer 77 is corrected from n to n-1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184300,7 +184300,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 125 the symbol for the plastic constant is changed to rho.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184317,7 +184317,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A set definition in answer 133 adds the range 1 <= x <= n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184334,7 +184334,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 138, method for m = 1 becomes simply method.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184351,7 +184351,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 169 drops a sentence about a paper from a curious research group.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184368,7 +184368,7 @@
    "nature": "math",
    "concepts": "read-once-function",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 171 adds the hypothesis that g and h are read-once and regular.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184385,7 +184385,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 183, k > 0 becomes k > 1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184402,7 +184402,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A journal article number #R126 gains its page range 1-20.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184419,7 +184419,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A garbled phrase with neglible is corrected to and uses negligible.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184436,7 +184436,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 218, the matrix becomes the incidence matrix.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184453,7 +184453,7 @@
    "nature": "answer",
    "concepts": "knights-tour",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The second paragraph of answer 232 is replaced: essentially only two king's tours reach length 8+56 sqrt 2, and Nikolai Beluhov proved the longest n x n king's tours for even n have length n + n(n-1) sqrt 2.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184470,7 +184470,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "On page 670, as in (52) becomes as explained in answer 198.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184487,7 +184487,7 @@
    "nature": "algorithm",
    "concepts": "zero-suppressed-decision-diagram",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In a ZDD routine on page 670, a case is added: if f_o > g_o, cache and return the AND of two recursive NONSUB results; otherwise continue. The head prints a day and year but no month.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184504,7 +184504,7 @@
    "nature": "algorithm",
    "concepts": "zero-suppressed-decision-diagram",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "On page 670 an equality v = f_o is changed to an assignment.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184521,7 +184521,7 @@
    "nature": "algorithm",
    "concepts": "zero-suppressed-decision-diagram",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "On page 670 the operation NONSUP is corrected to BUTNOT.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184538,7 +184538,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Quotation marks are added around a membership expression on page 670.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184555,7 +184555,7 @@
    "nature": "typo",
    "concepts": "n-queens-problem",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Hyphen removed: 8-queens problem becomes 8 queens problem.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184572,7 +184572,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 241(c), the periodical is cited as Tit-Bits 33 (1 January 1898).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184589,7 +184589,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A journal citation in answer 241 gains issue, pages and a note on corrigenda.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184606,7 +184606,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 242, 3-regular hypergraph becomes 3-uniform hypergraph.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184623,7 +184623,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 242, of an 8-point kernel becomes of 8-point kernels.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184640,7 +184640,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 262, C(a) is corrected to C(f).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184657,7 +184657,7 @@
    "nature": "answer",
    "concepts": "gray-binary-code",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 8 names the parity bit a_{-1} at the right, matching the amended Algorithm G.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184674,7 +184674,7 @@
    "nature": "history",
    "concepts": "gray-binary-code",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 10, Arima's Shuki Sanpo is cited as volume 2 (1769), pages 20-21, and a phrase about a number of steps is dropped.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184691,7 +184691,7 @@
    "nature": "history",
    "concepts": "gray-binary-code",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A new paragraph in answer 10 reports A. M. Hinz's discovery that G. C. Lichtenberg published similar results on the ring puzzle in 1769.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184708,7 +184708,7 @@
    "nature": "history",
    "concepts": "gray-binary-code",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The final paragraph of answer 10 is replaced by a history of the Chinese ring puzzle: Pacioli (c. 1500), Cardano (1550), and Wallis (1693), citing Heeffer and Hinz (2017).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184725,7 +184725,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Algorithm C in answer 12 is replaced by a four-step version with separate odd and even steps on a sequence s_1...s_t.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184742,7 +184742,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 4-7 of page 680 are replaced by new odd and even steps B3 and B4.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184759,7 +184759,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 13, subscript j becomes t in six places.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184776,7 +184776,7 @@
    "nature": "answer",
    "concepts": "walsh-function",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 3-7 of answer 33 are replaced by a corrected derivation of the Walsh functions as products of Rademacher functions on the two halves of the interval.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184793,7 +184793,7 @@
    "nature": "history",
    "concepts": "walsh-function",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 33 adds that Felix Hausdorff had discovered the Rademacher functions independently in 1915 without publishing them.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184810,7 +184810,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A Philosophical Magazine citation in answer 39(b) gains its series number (4).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184827,7 +184827,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 39 adds the prior work of T. P. Kirkman in the Philosophical Magazine (1848-1850).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184844,7 +184844,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 43 reports Haanpaa and Ostergard's 2011 computation of the exact value d(6) of a Gray-path count, via symmetry and gluing paths.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184861,7 +184861,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Missing article: take the (n-1)-trit modular code.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184878,7 +184878,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Step X4 in answer 73 is replaced by a corrected computation of a permutation array p'.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184895,7 +184895,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An equality in answer 74 becomes an upper bound <=.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184912,7 +184912,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A forward reference 7.10-00 at the end of answer 74 becomes 7.5.6-00.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184929,7 +184929,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In the eBook only, a typographic error in line 1 of answer 84 is fixed.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184946,7 +184946,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A journal citation in answer 91 gains its issue number.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184963,7 +184963,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last three lines of answer 91 are replaced by the remark that k maps to g(2k) gives a bijection between n-bit strings with no adjacent 1s and (n+1)-bit strings with no odd runs.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184980,7 +184980,7 @@
    "nature": "answer",
    "concepts": "de-bruijn-cycle",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 7-8 of answer 95 are rewritten to relate two cycles with x changed, leading to an even shift between the a and b sequences.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -184997,7 +184997,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 6-9 of answer 99 are corrected, giving explicit formulas for l/2 in two cases.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185014,7 +185014,7 @@
    "nature": "answer",
    "concepts": "prime-string",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 105(b) is corrected with an added condition and a new argument comparing a_j and a_{j+r}.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185031,7 +185031,7 @@
    "nature": "answer",
    "concepts": "prime-string",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 108 adds two missing justifications on lines 1 and 8.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185048,7 +185048,7 @@
    "nature": "bibliography",
    "concepts": "prime-string",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 108 adds references to E. Moreno and D. Perrin, Advances in Applied Mathematics (2004, 2015).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185065,7 +185065,7 @@
    "nature": "history",
    "concepts": "de-bruijn-cycle",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 109 adds that binary examples were first studied by Reed and Stewart (1962) as perfect maps, and cites MacWilliams and Sloane (1976).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185082,7 +185082,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A subscript in answer 110 is corrected from (i-1)/2 to (i+1)/2.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185099,7 +185099,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Two equalities in answer 17 are changed to assignments.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185116,7 +185116,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 20, octahedral group becomes hyperoctahedral group B_n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185133,7 +185133,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A missing period after Math in a citation in answer 30.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185150,7 +185150,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The last line of answer 55 is corrected to say which powers fix n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185184,7 +185184,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An accent is corrected in a la Heap.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185201,7 +185201,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 2 of page 717 is reworded to match the typographic style of (45).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185218,7 +185218,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An inequality on page 718 gains its reason: the interval is not a chain.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185235,7 +185235,7 @@
    "nature": "answer",
    "concepts": "algorithm-7-2-1-2v",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 95 now generates up-down permutations by Algorithm V with an explicit set of relations.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185252,7 +185252,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 100, l[q] becomes l_q.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185269,7 +185269,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The top three lines of page 720 are replaced by a new step Y3 that decreases k and prepares the next change.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185286,7 +185286,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An operation count on page 720 is corrected to 9a_n + 12t_n, with a generating function for a_n and the asymptotic a_n ~ sqrt(pi/2) t_n.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185303,7 +185303,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The first term of a sequence at the end of answer 104 is corrected from 0 to 1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185320,7 +185320,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 104 adds a reference to E. I. Marshall, Sankhya B56 (1994).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185337,7 +185337,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A missing closing parenthesis is added in answer 105.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185371,7 +185371,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 1-3 of answer 23 are replaced by a corrected condition depending on the parity of t-r.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185388,7 +185388,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 53 says what reference 46 provides: solutions to some small cases.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185405,7 +185405,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 53 adds that T. Verhoeff (2017) found structural information giving a general solution for d = 1 and probably all d.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185439,7 +185439,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A missing space before a parenthesized sequence in answer 109.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185456,7 +185456,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A term in answer 25 is corrected to its negative half.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185490,7 +185490,7 @@
    "nature": "answer",
    "concepts": "majorization,ferrers-diagram,conjugate-partition",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A better solution to answer 54(b): via the Ferrers diagram, majorization implies an inequality between sums of min(k, a_j) and min(k, b_j), proved for all k.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185507,7 +185507,7 @@
    "nature": "history",
    "concepts": "integer-partition",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The end of answer 64 credits the construction to T. Colthurst and M. Kleber (arXiv) and notes that Euler counted such partitions in 1750.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185541,7 +185541,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 19(a) adds the source: Kurschak's Matematikai versenytetelek (1929), problem 2 of the 1928 Eotvos competition.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185558,7 +185558,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A journal article number #R15 in answer 27 gains pages 1-32.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185575,7 +185575,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 34, at most three times becomes at most four times.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185592,7 +185592,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 34, the methods all used coalescences of the objects.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185609,7 +185609,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 43, |t| > pi becomes |t| >= pi.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185626,7 +185626,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A bracket is removed before See in answer 53.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185643,7 +185643,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A citation in answer 62 gets corrected article-page numbering and an added 2005 reference.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185660,7 +185660,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A page range in answer 63 is corrected from 297-303 to 279-303.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185677,7 +185677,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 66 is replaced: the maximum of (48) for n = 100 is attained by exactly three listed partitions.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185694,7 +185694,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In the eBook only, an unresolved table reference in answer 72 should be Table A-1.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185711,7 +185711,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The final note of answer 82 is replaced: special cases with common sums 5/2 and 10 were noticed earlier by H. E. Dudeney in the Strand (1924).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185728,7 +185728,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 18, answer 19 becomes answer 17.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185745,7 +185745,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 22 adds a 2011 reference showing that this algorithm, Algorithm P and Algorithm B extend to t-ary trees.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185796,7 +185796,7 @@
    "nature": "history",
    "concepts": "catalan-number",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 36 adds that the Fuss-Catalan numbers were first studied by N. Fuss (1791).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185830,7 +185830,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 72, subscript sn gains a comma.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185847,7 +185847,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answer 74, double subscripts of M get commas instead of parentheses (M_{p+1,n}, M_{0,29}, and so on).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185864,7 +185864,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The same comma-for-parentheses change to subscripts of M is made in answer 75.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185898,7 +185898,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 90 adds that if p_j'' = 0, the next node is the second centroid.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185915,7 +185915,7 @@
    "nature": "bibliography",
    "concepts": "random-binary-tree",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 91 adds a reference on random free trees: H. S. Wilf, Journal of Algorithms 2 (1981).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185932,7 +185932,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 8 adds that Leibniz had discovered the rule in an unpublished manuscript of 12 January 1684, citing E. Knobloch (1974).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185949,7 +185949,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The sum totalling 252 at the end of answer 15 is corrected to different terms (126 + 70 + 35 + 15 + 5 + 1).",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -185966,7 +185966,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The chain of equalities in the first line of answer 32 writes explicit coefficients 1 in each term.",
    "_file": "inventory/errata/all4a-pre.ps.gz/p514-817.tsv"
   },
@@ -187559,12 +187559,12 @@
    "work": "v4a",
    "page": "96",
    "location": "line 6",
-   "unit": "v4a:7.1.2",
+   "unit": "v4a:7.1.1",
    "item": "v4a:p96:l6",
    "nature": "math",
    "concepts": "none",
    "incorporated": "later printing (file note: all of these corrections have been made in subsequent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A statement for all vectors z is restricted to all n-bit vectors z.",
    "_file": "inventory/errata/all4a-pre.ps.gz/pv-280.tsv"
   },
@@ -226520,6 +226520,53 @@
     "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/write_facets.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/"
+  },
+  {
+   "path": "research/errata/all4a-pre-draft-upgrade/",
+   "programme": "errata-resolution",
+   "title": "Investigation log: errata-resolution--all4a-pre-draft-upgrade",
+   "log": "research/errata/all4a-pre-draft-upgrade/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "197 of all4a-pre.ps.gz's 203 provisional rows are settled: 159 by reading the row's answer or page in the free pre-fascicle drafts (106 by the replaced text in the same-numbered answer, 16 by the answer's anchor, 14 by a page reading unique to the section's draft, 23 by subject), 2 by the publisher's free front-matter sample, 36 by section bracketing. all4a-pre is now 455 of 461 rows observed.",
+     "evidence": "research/errata/all4a-pre-draft-upgrade/data/verdicts.tsv; research/errata/all4a-pre-draft-upgrade/data/bracket.tsv; sources/registry.tsv all4a-pre.ps.gz, fasc0a-fasc4b",
+     "assumptions": "Volume 4A keeps the drafts' answer numbering wherever the reading matches; subject rows rest on topic, not text; bracketing assumes each section's answers are one contiguous run in section order"
+    },
+    {
+     "kind": "observation",
+     "statement": "all4a-pre.ps.gz:81 (p.96 line 6) belongs to 7.1.1, not 7.1.2: its replaced text ends the hint of exercise 132(a), the last exercise of the 7.1.1 draft, just before 7.1.2 begins.",
+     "evidence": "research/errata/all4a-pre-draft-upgrade/data/verdicts.tsv (:81); sources/registry.tsv fasc0b.ps.gz",
+     "assumptions": "pf0b's last exercise is still 4A's last 7.1.1 exercise on p.96"
+    },
+    {
+     "kind": "observation",
+     "statement": "Volume 4A's Section 7 answers 47 and 54 do have draft counterparts: pf0a answer 47 carries '[The fact that K3,3 is nonplanar', which all4a-pre:236 (2020) replaced by the Blaschke-Bol 'Geometrie der Gewebe' sentence; pf0a answer 54 is the state-postal-code digraph to which all4a-pre:238 (2012) appended the Word Ways paragraph. So err4a:54 and :55, left provisional by err4a-draft-upgrade because the drafts never cite those works, revise text that entered after the draft, in the same answers.",
+     "evidence": "research/errata/all4a-pre-draft-upgrade/data/verdicts.tsv (:236), data/bracket.tsv (:238); research/errata/err4a-draft-upgrade/LOG.md attempt 1",
+     "assumptions": "err4a and all4a-pre heads for the same page and answer refer to the same printed answer"
+    },
+    {
+     "kind": "observation",
+     "statement": "Likewise err4a:76 (7.2.1.1 answer 10, De Viribus Quantitatis) revises the Pacioli paragraph that all4a-pre:374 (2021) put into the Chinese-ring history of pf2a's answer 10; the draft lacks the citation because it predates that entry.",
+     "evidence": "research/errata/all4a-pre-draft-upgrade/data/verdicts.tsv (:374)",
+     "assumptions": "as above"
+    },
+    {
+     "kind": "observation",
+     "statement": "Six rows have no free counterpart: :308 (p.583 line 8), :344 (p.621 boundary page, continuing an answer the drafts lack), :412 (7.2.1.2 answer 111, Hurlbert note), :419 (7.2.1.4 answer 27, an equation reference), :422 (7.2.1.4 answer 73, beyond pf3b's 72), :449 (p.817 quotations page).",
+     "evidence": "research/errata/all4a-pre-draft-upgrade/README.md",
+     "assumptions": "the printed Volume 4A would settle them"
+    }
+   ],
+   "tools": [
+    "research/errata/all4a-pre-draft-upgrade/tools/apply.py",
+    "research/errata/all4a-pre-draft-upgrade/tools/bracket.py",
+    "research/errata/all4a-pre-draft-upgrade/tools/check.py",
+    "research/errata/all4a-pre-draft-upgrade/tools/draftans.py",
+    "research/errata/all4a-pre-draft-upgrade/tools/entries.py",
+    "research/errata/all4a-pre-draft-upgrade/tools/match.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/all4a-pre-draft-upgrade/"
   },
   {
    "path": "research/errata/all4a-pre-resolution/",

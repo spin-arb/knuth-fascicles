@@ -58,7 +58,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:445`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-445) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 802, end of answer 91 | bibliography | Answer 91 adds a reference on random free trees: H. S. Wilf, Journal of Algorithms 2 (1981). | (provisional) |
+| [`all4a-pre.ps.gz:445`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-445) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 802, end of answer 91 | bibliography | Answer 91 adds a reference on random free trees: H. S. Wilf, Journal of Algorithms 2 (1981). | (observed) |
 
 ## Research
 

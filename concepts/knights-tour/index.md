@@ -42,7 +42,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:359`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-359) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 668, replacement for second paragraph of answer 232 | answer | The second paragraph of answer 232 is replaced: essentially only two king's tours reach length 8+56 sqrt 2, and Nikolai Beluhov proved the longest n x n king's tours for even n have length n + n(n-1) sqrt 2. | (provisional) |
+| [`all4a-pre.ps.gz:359`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-359) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 668, replacement for second paragraph of answer 232 | answer | The second paragraph of answer 232 is replaced: essentially only two king's tours reach length 8+56 sqrt 2, and Nikolai Beluhov proved the longest n x n king's tours for even n have length n + n(n-1) sqrt 2. | (observed) |
 | [`err4f2.textxt:144`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-144) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 113, last line of answer 76 | math | Answer 76 (toroidal knight's tours): summation range k = 1..d-1 corrected to k = 0..d. | (observed) |
 | [`err4f2.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f2-textxt-65) | [v4f2](https://spin-arb.github.io/knuth-fascicles/works/v4f2/) | p. 72, line 3 of exercise 76 | notation | Exercise 76 (northeasterly knight's tour on a torus): the step relation is a congruence, not an equality. | (observed) |
 

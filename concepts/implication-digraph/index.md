@@ -67,7 +67,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:269`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-269) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 544, replacement for answer 54 | answer | Answer 54 is replaced by a short argument that a strong component containing x and not-x is closed under complementation. | (provisional) |
+| [`all4a-pre.ps.gz:269`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-269) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 544, replacement for answer 54 | answer | Answer 54 is replaced by a short argument that a strong component containing x and not-x is closed under complementation. | (observed) |
 
 ## Research
 

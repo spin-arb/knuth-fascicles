@@ -56,7 +56,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:332`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-332) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 611, end of answer 173 | bibliography | Answer 173 adds a reference to J. Serra, Image Analysis and Mathematical Morphology (1982). | (provisional) |
+| [`all4a-pre.ps.gz:332`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-332) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 611, end of answer 173 | bibliography | Answer 173 adds a reference to J. Serra, Image Analysis and Mathematical Morphology (1982). | (observed) |
 | [`all4a-pre.ps.gz:116`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-116) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 197, replacement for line 6 of exercise 173 | exercise | Line 6 of exercise 173 is replaced by definitions of two closure-type operators on a set X, via the closed supersets and the open subsets. | (observed) |
 
 ## Classifications

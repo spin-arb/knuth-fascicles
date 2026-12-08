@@ -60,7 +60,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`all4a-pre.ps.gz:354`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-354) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 653, lines 5 and 6 of answer 171 | math | Answer 171 adds the hypothesis that g and h are read-once and regular. | (provisional) |
+| [`all4a-pre.ps.gz:354`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-354) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 653, lines 5 and 6 of answer 171 | math | Answer 171 adds the hypothesis that g and h are read-once and regular. | (observed) |
 
 ## Research
 

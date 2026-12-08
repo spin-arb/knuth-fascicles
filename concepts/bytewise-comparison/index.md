@@ -88,7 +88,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
 | [`all4a-pre.ps.gz:320`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-320) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 598, new answer 96 | answer | A new answer 96 justifies the bytewise less-than test via complements and derives a companion formula, with N. Juffa's observation about rounded-up averages. | (observed) |
-| [`all4a-pre.ps.gz:321`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-321) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 598, new answer 98 | answer | A new answer 98 gives a 13-step bytewise min/max swap using (93), and a 3-instruction MMIX alternative with BDIF. | (provisional) |
+| [`all4a-pre.ps.gz:321`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-321) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 598, new answer 98 | answer | A new answer 98 gives a 13-step bytewise min/max swap using (93), and a 3-instruction MMIX alternative with BDIF. | (observed) |
 | [`all4a-pre.ps.gz:107`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-107) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 153, replacement for lines 7{11 | new-text | Lines 7-11 of page 153 are replaced by a new 6-step broadword formula (93) comparing bytes even when c exceeds 128, credited to Norbert Juffa in 2013. | (observed) |
 
 ## Research
