@@ -11,4 +11,4 @@ question = "Condense Section 7.2.2.2 pp.1-26 of pre-fascicle 6a (definitions and
 draws_on = ["research/inventory/concepts-satisfiability/@27f536c9814102a6274e9020b956974073e4e192"]
 checkpoint = "claude/project-thread-b7hqep"
 base = "27f536c9814102a6274e9020b956974073e4e192"
-released = false
+released = true
