@@ -1,0 +1,49 @@
+# Lemma M (intervals of a median algebra)
+
+> Every interval [u..v] of a median algebra is an ideal, and x lies in [u..v] iff x = <uxv>.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/concepts/lemma-7-1-1m/
+
+Concept `lemma-7-1-1m`, type theorem.
+
+# Lemma M (intervals of a median algebra)
+
+Every interval [u..v] of a median algebra is an ideal, and x lies in [u..v] iff x = <uxv>.
+
+- **Record**: `lemma-7-1-1m` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/lemma-7-1-1m.toml))
+- **Type**: theorem
+
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### Results
+
+- **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/works/pf0b/7.1.1/), p. 19 (draft pagination); observed): Every interval \[u..v\] is an ideal, and x in \[u..v\] iff x = \<uxv\>.
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/sources/#src-fasc0b-ps-gz) p.19
+- **formula** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/works/pf0b/7.1.1/), p. 19 (draft pagination); observed): Consequences (58)-(60): \[u..u\] = {u}; x in \[u..v\] implies \[u..x\] contained in \[u..v\]; and x in \[u..v\] implies \[u..z\] meet \[v..z\] contained in \[x..z\] for every z (exercise 72).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/sources/#src-fasc0b-ps-gz) p.19
+- **proof** ([pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/works/pf0b/7.1.1/), p. 19 (draft pagination); observed): \<\<xuv\>\<yuv\>z\> = \<\<xyz\>uv\> by (51) and (53); and \<xuv\> = \<u\<xuv\>v\> by (51) and (55).
+  Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/sources/#src-fasc0b-ps-gz) p.19
+
+## Where it is treated
+
+| How | Section |
+|---|---|
+| defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/works/pf0b/7.1.1/) |
+
+## Neighbourhood
+
+| Relation | Concept | Standing | Evidence |
+|---|---|---|---|
+| → requires | [Median algebras and the median operation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/concepts/median-algebra/) | (observed) | pf0b p.19 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Median algebras and the median operation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/concepts/median-algebra/) | (observed) | pf0b p.19 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Theorem G (median algebras are connected median graphs)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/concepts/theorem-7-1-1g/) | (observed) | pf0b p.20 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/sources/#src-fasc0b-ps-gz)) |
+
+Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
+
+## Classifications
+
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/classifications/msc2020/) | [`08A62`](https://zbmath.org/classification/?q=cc%3A08A62) Finitary algebras | related | (observed) | code and label 'Finitary algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0b ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-145/sources/#src-fasc0b-ps-gz), sha256 f704c4ba…) p.19: Lemma M: intervals (u..v) of a median algebra (a ternary finitary algebra) are ideals, and x is in (u..v) iff x = <uxv>; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0b-pf9b-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0b-pf9b-facets-second-reader)) |
