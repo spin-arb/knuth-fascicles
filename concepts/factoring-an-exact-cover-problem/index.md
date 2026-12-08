@@ -63,8 +63,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err4f5.textxt:58`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-58) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 107, line 19 | wording | Deletes a sentence claiming further simplifications arise. | (provisional) |
-| [`err4f5.textxt:59`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-59) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 110, line 1 after {\eq(108)} | wording | Line 1 after (108): the period ending a statement about Sigma_1 and Sigma_2 becomes an exclamation mark. | (provisional) |
+| [`err4f5.textxt:58`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-58) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 107, line 19 | wording | Deletes a sentence claiming further simplifications arise. | (observed) |
+| [`err4f5.textxt:59`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-59) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 110, line 1 after {\eq(108)} | wording | Line 1 after (108): the period ending a statement about Sigma_1 and Sigma_2 becomes an exclamation mark. | (observed) |
 
 ## Classifications
 

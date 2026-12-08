@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "66f125d9c8b2d87a53834d18f93166787b581a3d",
+ "generated_from": "177a3f2fb3eefa7428883914c8ebb4bd82bf99b7",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -205669,7 +205669,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer on page 222, step R2': the test on p becomes a test on w.",
    "_file": "inventory/errata/err4f5.textxt/p183-223.tsv"
   },
@@ -205686,7 +205686,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects one term of a generating-function polynomial (z^2z^4 becomes w^2z^4).",
    "_file": "inventory/errata/err4f5.textxt/p183-223.tsv"
   },
@@ -205856,7 +205856,7 @@
    "nature": "answer",
    "concepts": "sudoku",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Bottom line of page 237: swap D and U in the top row of the SUDOKU answer.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -206043,7 +206043,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Top of page 245: two more occurrences of the primed name notation changed to the new mark.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -206485,7 +206485,7 @@
    "nature": "wording",
    "concepts": "exact-cover-problem",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 1-2 of page 293: 'exact problem' becomes 'exact cover problem'.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -206553,7 +206553,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 6 of page 301: an inline picture should show a 42-cell container.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -206655,7 +206655,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Page 306: start a new paragraph for the answer to part (e).",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -206689,7 +206689,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Page 312 and nearby: a convention note that solution counts are written y.x with y the amplification factor; affects many answers (e.g. 2.236 not 236.2).",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -206910,7 +206910,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Page 326: replaces the display after line 3 of part (d) with corrected arrays.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -207063,7 +207063,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Page 336, lines 5 and 8: illustrations made darker.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -207182,7 +207182,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 421, last line: volume 89 becomes 90.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -207250,7 +207250,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Fig. A-5: flip diagrams (ii) and (iii) vertically so their clues are subsets of (i).",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -207267,7 +207267,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Fig. A-5: replaces diagrams (xx)-(xxii).",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -207335,7 +207335,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Page 359: two new answers (pictures) for exercise 416.",
    "_file": "inventory/errata/err4f5.textxt/p224-384.tsv"
   },
@@ -207488,7 +207488,7 @@
    "nature": "bibliography",
    "concepts": "sparse-set,commafree-code",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "After equation (23): adds that the data-structuring technique is called a sparse-set representation, citing Briggs and Torczon (1993).",
    "_file": "inventory/errata/err4f5.textxt/p30-63.tsv"
   },
@@ -207522,7 +207522,7 @@
    "nature": "math",
    "concepts": "commafree-code,algorithm-7-2-2c",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 5 after the table of memory offsets: adds an S3OFF term and corrects the CLOFF formula to include a factor 4.",
    "_file": "inventory/errata/err4f5.textxt/p30-63.tsv"
   },
@@ -207556,7 +207556,7 @@
    "nature": "algorithm",
    "concepts": "algorithm-7-2-2c,commafree-code",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Algorithm C step C6: the update of f is an increment, not a decrement.",
    "_file": "inventory/errata/err4f5.textxt/p30-63.tsv"
   },
@@ -207573,7 +207573,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects the start of an index sequence from y_1y_2... to y_0y_1...",
    "_file": "inventory/errata/err4f5.textxt/p30-63.tsv"
   },
@@ -207624,7 +207624,7 @@
    "nature": "notation",
    "concepts": "backtrack-cost-estimation",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Pages 48-49: the estimate notation Q_N is replaced by chi-hat_N, to agree with the future Section 7.2.2.9.",
    "_file": "inventory/errata/err4f5.textxt/p30-63.tsv"
   },
@@ -207777,7 +207777,7 @@
    "nature": "wording",
    "concepts": "exact-cover-problem",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 2 before (5): the task is to find all subsets rather than a subset (of options forming an exact cover).",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -207794,7 +207794,7 @@
    "nature": "algorithm",
    "concepts": "exact-cover-problem,dancing-links",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces the third bullet of the recursive exact-cover procedure (9): for each deleted option containing i, cover its other items and recursively extend solutions.",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -207828,7 +207828,7 @@
    "nature": "wording",
    "concepts": "dancing-links,algorithm-7-2-2-1x",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "First line of the cover(i) routine: rewords the note on local variables (undeclared variables like p, l, r are local).",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -207879,7 +207879,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects one digit group in a displayed string (000 becomes 001).",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -207930,7 +207930,7 @@
    "nature": "table",
    "concepts": "algorithm-7-2-2-1c",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Table 2, line 7: the LEN(x) row label also names TOP(x).",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -207947,7 +207947,7 @@
    "nature": "table",
    "concepts": "algorithm-7-2-2-1c",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Table 2: adds a COLOR(x) row for header nodes 0-6 (dashes, with 0 for node 6).",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -207964,7 +207964,7 @@
    "nature": "algorithm",
    "concepts": "algorithm-7-2-2-1c",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Equation (55), first line: adds setting COLOR(i) to c before following DLINK(i).",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -208032,7 +208032,7 @@
    "nature": "wording",
    "concepts": "algorithm-7-2-2-1m",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Algorithm M step M7: 'uncovers' becomes 'uncovers or uncommits'.",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -208083,7 +208083,7 @@
    "nature": "wording",
    "concepts": "factoring-an-exact-cover-problem",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Deletes a sentence claiming further simplifications arise.",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -208098,9 +208098,9 @@
    "unit": "v4f5:7.2.2.1",
    "item": "v4f5:7.2.2.1:eq-108",
    "nature": "wording",
-   "concepts": "factoring-an-exact-cover-problem",
+   "concepts": "factoring-an-exact-cover-problem,langford-pairs",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 1 after (108): the period ending a statement about Sigma_1 and Sigma_2 becomes an exclamation mark.",
    "_file": "inventory/errata/err4f5.textxt/p64-182.tsv"
   },
@@ -208627,7 +208627,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "MPR text: makes explicit that the complementary probability q equals 1-p.",
    "_file": "inventory/errata/err4f5.textxt/pfront-29.tsv"
   },
@@ -208644,7 +208644,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "v4b 1st printing (inferred: fascicle 5 folded into 4B; file does not say)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "MPR text: adds a remark after an equation that a certain event is asymptotically almost sure.",
    "_file": "inventory/errata/err4f5.textxt/pfront-29.tsv"
   },
@@ -218996,6 +218996,50 @@
    "findings": [],
    "tools": [],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f4-work-column/"
+  },
+  {
+   "path": "research/errata/err4f5-pf5-upgrade/",
+   "programme": "errata-resolution",
+   "title": "Investigation log: errata-resolution--err4f5-pf5-upgrade",
+   "log": "research/errata/err4f5-pf5-upgrade/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "31 of the 44 provisional err4f5 rows find their replaced reading or named item on the pf5a/pf5b/pf5c page predicted by the observed zone offsets (29 on the mapped folio, 2 one folio away, 1 on the pair of folios a two-page entry names); err4f5 now has 200 of 213 rows observed.",
+     "evidence": "research/errata/err4f5-pf5-upgrade/data/verdicts.tsv; sources/registry.tsv:fasc5a.ps.gz,fasc5b.ps.gz,fasc5c.ps.gz",
+     "assumptions": "offsets from research/inventory/v4f5-printed-units/data/page-zones.tsv"
+    },
+    {
+     "kind": "observation",
+     "statement": "The pdftotext layer of the pf5 drafts prints every equation number as \"()\" and keeps fi/fl ligatures as single glyphs, so a plain-phrase search misses replaced readings that are present (e.g. \"Further simplifications now arise\", pf5c folio 45; \"find a subset\", pf5c folio 2); page images settle equation numbers.",
+     "evidence": "sources/cache/fasc5c.txt (derived, not committed); research/errata/err4f5-resolution/tools/draftfind.py",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf5a's MPR exercises and answers stop at 131; printed v4f5 exercises and answers 132-134 have no free draft, so err4f5.textxt:16 and :96 cannot be settled from drafts.",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz folios 26 and 50",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf5c's puzzles-in-the-answers pages (folios 253-255) carry no picture for answer 431, consistent with err4f5.textxt:214 (\"include a missing answer ... see answer 431\"); printed p.360 maps to the draft index, so the row's page stays provisional.",
+     "evidence": "sources/registry.tsv:fasc5c.ps.gz folios 253-256",
+     "assumptions": "none"
+    },
+    {
+     "kind": "open-question",
+     "statement": "The remaining 13 provisional err4f5 rows need the printed 2019 fascicle (front matter, index, p.26, p.205, p.253, p.360) or are post-print additions with no draft; no free source is known to settle them.",
+     "evidence": "research/errata/err4f5-pf5-upgrade/data/verdicts.tsv standing=provisional",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/errata/err4f5-pf5-upgrade/tools/apply.py",
+    "research/errata/err4f5-pf5-upgrade/tools/check.py",
+    "research/errata/err4f5-pf5-upgrade/tools/draftpage.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f5-pf5-upgrade/"
   },
   {
    "path": "research/errata/err4f5-resolution/",

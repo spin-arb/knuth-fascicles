@@ -77,7 +77,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4b.textxt:147`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-147) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 464, in answer 172{(a)} | math | Revises four quoted running times and sizes in answer 172(a), including that with the first step forced downward Algorithm M finds 7!^2 = 25,401,600 solutions in 365 gigamems. | (observed) |
 | [`err4b.textxt:169`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-169) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 498, and 499 in answer 306 | answer | Corrects answer 306: the coordinate ranges are extended to let small squares cross the boundary, and the counts Algorithm M finds are restated, with the spurious solutions that form disjoint cycles separated out. | (observed) |
 | [`err4f5.textxt:54`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-54) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 96, line 1 | wording | 'partially covers' becomes 'commits', in line with the new term. | (observed) |
-| [`err4f5.textxt:55`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-55) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 96, line 4 of step M7 | wording | Algorithm M step M7: 'uncovers' becomes 'uncovers or uncommits'. | (provisional) |
+| [`err4f5.textxt:55`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-55) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 96, line 4 of step M7 | wording | Algorithm M step M7: 'uncovers' becomes 'uncovers or uncommits'. | (observed) |
 
 ## Research
 

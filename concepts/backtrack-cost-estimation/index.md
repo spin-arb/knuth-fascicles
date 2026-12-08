@@ -106,7 +106,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4b.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-23) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 49, replacement for the final six lines | new-text | Rewrites the last six lines of the discussion of Algorithm E: the expected final D equals the number of solutions because each is reached with probability 1/D, and step E2 may terminate successfully before l exceeds n. | (observed) |
 | [`err4f5.textxt:29`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-29) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 48, line 19 | typo | 'shaky grounds' becomes 'shaky ground'. | (observed) |
 | [`err4f5.textxt:30`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-30) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 48, line 2 before {\eq(34)} | bibliography | Line 2 before equation (34): reorders the cited authors as Chatterjee and Diaconis. | (observed) |
-| [`err4f5.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-31) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 48, and 49 | notation | Pages 48-49: the estimate notation Q_N is replaced by chi-hat_N, to agree with the future Section 7.2.2.9. | (provisional) |
+| [`err4f5.textxt:31`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-31) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 48, and 49 | notation | Pages 48-49: the estimate notation Q_N is replaced by chi-hat_N, to agree with the future Section 7.2.2.9. | (observed) |
 
 ## Research
 
