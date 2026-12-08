@@ -11,4 +11,4 @@ question = "Companion of errata-resolution--v1-v3-contents-units: give the Volum
 draws_on = ["errata-resolution--v1-v3-contents-units"]
 checkpoint = "claude/project-thread-4vw2xb"
 base = "9a4fe01025ad33a260b1ef655e2eb17e71b08b09"
-released = false
+released = true
