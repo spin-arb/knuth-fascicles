@@ -1,0 +1,13 @@
+clauses 640 hypotheses 990 propositions 275
+core size 148 adjacency pairs 88
+-E True ++ False *- False (- True
+answer 46 set size 88 equal to core pairs True
+enumeration bound 6 expressions 89900
+enumerated propositions 148 equal to core True
+symmetric difference []
+parses a++b False
+parses a*-b False
+parses a/(-b0-10)+cc*cc beyond bound
+parses -a True
+parses (-a) True
+core order head ['D1', 'V1', 'F1', 'T1', 'E1', '1+', '1-', '1)', '1*', '1/', 'C1', '1D', '1C']

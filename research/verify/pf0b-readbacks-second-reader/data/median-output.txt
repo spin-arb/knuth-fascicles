@@ -1,0 +1,15 @@
+(63) labels as printed: True; projection letters as printed: True
+<bgh> = bitwise median 1010000 = l(d) True
+Corollary C: pattern 10**0** (printed 10**0**: True); by pattern ['c', 'd', 'e', 'g', 'h']; geodesic closure ['c', 'd', 'e', 'g', 'h']; both {c,d,e,g,h}: True
+(63)+g-h: n=8 edges=8 t=6 H-labels=projection-labels(up to column order) True; weight=distance True; hamming=distance True
+(63)+g-h: t = 6 (printed six-bit); l(g), l(h) = ('101110', '101010') match 101101, 101001 up to column order: True; median graph True
+(63) tree: n=8 edges=7 t=7 H-labels=projection-labels(up to column order) True; weight=distance True; hamming=distance True
+Fig. 7: <xyz> = (2, 2, 1) (printed (2,2,1)); common point of the three intervals [(2, 2, 1)]; |[x..y]|,|[x..z]|,|[y..z]| = 24,18,32; (61) edges = unit steps True; Theorem G intervals = geodesic intervals for all 4096 pairs True
+4x4x4 cube: n=64 edges=144 t=9 H-labels=projection-labels(up to column order) True; weight=distance True; hamming=distance True
+3x5 grid: n=15 edges=22 t=6 H-labels=projection-labels(up to column order) True; weight=distance True; hamming=distance True
+monotone self-dual functions of 4 variables: 12; t(w..z) as printed p.25: True; t(<wwxyz>) = 0000000101111111 (printed 0000000101111111: True)
+Table 2 labels = truth-table bits 2-8 of the named medians, and the 12 names are exactly the 12 functions: True
+Table 2 graph (61): n=12 edges=16 t=7 H-labels=projection-labels(up to column order) True; weight=distance True; hamming=distance True
+Table 2: Algorithm H from a = w gives the printed labels up to column order: True; degrees [('w', 1), ('wwxyz', 4), ('wxxyz', 4), ('wxy', 3), ('wxyyz', 4), ('wxyzz', 4), ('wxz', 3), ('wyz', 3), ('x', 1), ('xyz', 3), ('y', 1), ('z', 1)]
+random reduced 2CNF median sets: 200 tested (|X| from 2 to 288), Algorithm H labels = projection labels = the vectors (relative to the source) up to column order, and median-graph check where |X| <= 40: True
+ALL OK: True

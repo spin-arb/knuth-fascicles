@@ -1,0 +1,11 @@
+(69) reproduces all 16 entries of (70): True
+(69) is a homomorphism of the 4-cube (one bit in, one bit out): True
+literal relations computed: 36 ; printed (71) pairs: 36 ; equal: True
+no relation between 3 and 5: True ; 3 -> 4bar: True
+(72) antisymmetric: True ; topological for (71): True
+clusters: 18 : 1->7 1->~4 1->~2 4->7 1->3 2->7 1->5 2->~4 1->~6 4->5 2->3 6->7 4->6 5->7 2->6 3->7 3->~4 2->~5
+first four as the text says (1->7, 1->4bar, 1->2bar, 7bar->4bar): ['1->7', '1->~4', '1->~2', '4->7']
+clusters equal (74) as read, in order: True
+network images of all 128 inputs: 12 ; onto the 12 labels: True ; fixes each label: True
+constructed network maps cube edges to edges or single vertices: True
+computed not printed: [] ; printed not computed: []

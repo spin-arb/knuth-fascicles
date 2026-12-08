@@ -1,0 +1,9 @@
+(81)-(82): 2000 random positive (w, t), all inputs: median equals threshold: True; a or b zero and 2T-1 odd
+t = 411774; w1 = 524288, w2 = 262144; a = 0, b = 225028; b = 2^20 - 2t: True; printed 225028, 524288, 262144: True
+(89): multiset size 2173; x20 weight 0; disagreements with the lexicographic test over all 2^20 inputs: 0
+(88): sums 41, 17 (odd); disagreements over 64 inputs: 0
+positive threshold functions, n = 3, weights 0..3: 20
+positive threshold functions, n = 3, weights 0..6: 20
+positive threshold functions, n = 4, weights 0..4: 150
+positive threshold functions, n = 4, weights 0..7: 150
+(87): distinct functions from Table 2 with w = 0, 1: 20; equal to the weight-enumerated set: True

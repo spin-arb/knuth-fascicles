@@ -1,0 +1,8 @@
+record	index	verdict	standing_after	checked
+algorithm-7-1-1c	5	agrees	provisional	(35) encoded and Algorithm C from C1-C6; 88 pairs = answer 46 (p.59); -E true, ++ and *- false (p.13)
+horn-function	5	agrees	provisional	640 clauses, 275 propositions (p.12); core 148, 88 pairs; core = propositions seen in all expressions of length <= 7; a++b and a*-b not expressions
+algorithm-7-1-1h	6	agrees	provisional	literal H1-H3, I1-I10; labels = projection labels, weight = distance on tree, tree+g-h, 4x4x4 cube, 3x5 grid, Table 2 graph and 200 random reduced 2CNF median sets; Table 2 labels up to column order
+corollary-7-1-1c	2	agrees	provisional	pattern 10**0** and geodesic closure both {c,d,e,g,h} (p.23)
+median-graph	5	agrees	provisional	(63) labels and projections (p.21); <bgh> = l(d); hull example; Fig. 7 median (2,2,1); Theorem G on all 4096 cube pairs
+theorem-7-1-1f	5	agrees	provisional	36 relations = (71); (72) antisymmetric topological; 18 clusters equal to (74) as read; 128 inputs onto the 12 labels, each fixed; (69) gives all 16 of (70)
+threshold-function	5	agrees	provisional	(81)-(82) on 2000 random cases; b = 225028; (89) on all 2^20 inputs (2173 values, x20 weight 0); (88) on 64; 20 and 150 by weight enumeration
