@@ -3,7 +3,7 @@ label = "Top-down BDD synthesis with memoization (AND(f, g) and its kin)"
 aliases = ["apply", "ITE-style recursion", "AND(f, g)", "OR(f, g)", "XOR(f, g)", "BUTNOT(f, g)"]
 type = "technique"
 summary = """The depth-first recursion that computes f op g in a BDD base by splitting on the first variable, with terminal cases, a memo cache to prevent exponential re-expansion and the unique table to keep the result reduced; it costs O(B(f)B(g)) and works on overlapping BDDs, unlike Algorithm S."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "method", text = "AND(f, g): return an obvious value if there is one (f AND 1 = f, 1 AND g = g, 0 AND g = f AND 0 = 0, f AND f = f); otherwise split both on v = min(fv, gv), recurse on (fl, gl) and (fh, gh), and return the node (xv ? rl : rh) (eq. (54)).", at = "pf1b:p23", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.23" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the apply recursion on a BDD base; the item is the data structure; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.23 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

@@ -3,7 +3,7 @@ label = "2-adic integers (as the domain of bitwise arithmetic)"
 aliases = ["infinite-precision two's complement", "2-adic method"]
 type = "mathematical-object"
 summary = """Infinite binary strings with leftward carries, the domain in which Section 7.1.3 defines its bitwise operators; a method is '2-adic' when it is correct at every precision."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Infinite binary strings (...x2 x1 x0)_2 with carries propagating leftward forever; Section 7.1.3 treats every integer, and every bitwise operation, in this setting (pf1a p.2; Section 4.1 exercise 31 for the theory). Negative means infinitely many leading 1s; fractions with odd denominators exist, e.g. the magic masks mu_k = -1/(2^(2^k)+1) (p.9, eq. (47)).", at = "pf1a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.2, p.9" },
@@ -18,3 +18,4 @@ facets = [
   { scheme = "wikipedia", code = "en:P-adic_number", match = "broadMatch", standing = "observed", evidence = "'P-adic number' is the enwiki sitelink of Q311627 in the Wikidata wbgetentities answer of 2026-12-08 (research/crosswalk/pf1a-facets-second-reader/data/wd-0.json) (the Wikipedia API refused this run); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.2: 2-adic integers, infinite binary strings, as the domain of the bitwise operations; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

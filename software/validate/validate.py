@@ -30,6 +30,10 @@ unit-ref      a concept's defined_in/occurs_in or an erratum's unit names a sect
               inventoried work (one with a units/<work>/ directory) that has no record
 concept-ref   a relation target, unit defines/uses, merged_into or errata concepts entry names a
               concept with no record (targets written scheme:value, e.g. person:..., are external)
+inverse       a unit's defines/uses and the concepts' defined_in/occurs_in disagree: a concept
+              whose defined_in names the unit belongs in its defines, one whose occurs_in (only)
+              names it in its uses, and every entry naming a concept record must be so backed
+              (fix: research/inventory/unit-concept-backfill/tools/backfill.py --write)
 """
 from __future__ import annotations
 
@@ -415,10 +419,37 @@ class Inventory:
             for key in ("defines", "uses"):
                 for c in d[key]:
                     self.concept_ref(path, c, key)
+        self.inverse()
         for path, n, row in self.errata_rows:
             self.unit_ref(path, row["unit"], f"line {n} unit")
             for c in filter(None, (x.strip() for x in row["concepts"].split(","))):
                 self.concept_ref(path, c, f"line {n} concepts")
+
+
+    def inverse(self) -> None:
+        """Units' defines/uses agree with the concepts' defined_in/occurs_in, both ways."""
+        defined: dict[str, set[str]] = {}
+        occurs: dict[str, set[str]] = {}
+        for _, d in self.concept_records:
+            for key, table in (("defined_in", defined), ("occurs_in", occurs)):
+                for loc in d[key]:
+                    if isinstance(loc, str) and locator_kind(loc) in ("unit", "item"):
+                        table.setdefault(unit_of(loc), set()).add(d["id"])
+        for path, d in self.unit_records:
+            uid = d["id"]
+            want_d = defined.get(uid, set())
+            want_u = occurs.get(uid, set()) - want_d
+            have_d = {c for c in d["defines"] if isinstance(c, str) and c in self.concepts}
+            have_u = {c for c in d["uses"] if isinstance(c, str) and c in self.concepts}
+            for c in sorted(want_d - have_d):
+                self.rep.add(path, "inverse", f"defines lacks '{c}', whose defined_in names {uid}")
+            for c in sorted(want_u - have_u):
+                self.rep.add(path, "inverse", f"uses lacks '{c}', whose occurs_in names {uid}")
+            for c in sorted(have_d - want_d):
+                self.rep.add(path, "inverse", f"defines has '{c}', whose defined_in does not name {uid}")
+            for c in sorted(have_u - want_u):
+                self.rep.add(path, "inverse", f"uses has '{c}', whose occurs_in does not name {uid} "
+                             "or whose defined_in does")
 
 
 # ---- baseline ratchet -----------------------------------------------------------------------

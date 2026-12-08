@@ -3,7 +3,7 @@ label = "Bead (of a truth table)"
 aliases = ["bead", "primitive string of length 2^n"]
 type = "mathematical-object"
 summary = """A truth table of order n (a binary string of length 2^n) that is not a square alpha alpha; every truth table is a power of a unique bead, its root, and a Boolean function's beads, the bead-valued subtables of its truth table, are exactly the nodes of its BDD."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Order-n truth table: f(0..0), f(0..01), ..., f(1..1) as a string of length 2^n. A bead of order n is such a string that is not of the form alpha alpha (a 'primitive string of length 2^n'). Order 0 beads: 0 and 1; order 1: 01 and 10.", at = "pf1b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.2" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Truth_table", match = "broadMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q219079 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a bead is a kind of truth table string; the item is truth tables; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Truth_table re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.2 (data/probe.txt); match corrected from relatedMatch to broadMatch: the record defines a bead as a truth table of order n that is not a square (pf1b p.2), so truth tables are a superclass the record names; broadMatch holds where relatedMatch was written; one reader for the correction, so still provisional; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

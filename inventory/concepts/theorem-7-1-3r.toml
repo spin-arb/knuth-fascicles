@@ -3,7 +3,7 @@ label = "Theorem 7.1.3R (ruler function needs Omega(log log n) steps)"
 aliases = ["Theorem R (7.1.3)"]
 type = "theorem"
 summary = """Computing the ruler function with n-bit broadword chains, n = d 2^d, needs more than lg d steps that are not shifts."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Statement (pf1a p.25): if n = d 2^d, every n-bit broadword chain that computes rho x for 0 < x < 2^n has more than lg d steps that are not shifts. Hence Omega(log log n).", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Ruler_function", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q111940079 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lower bound for the ruler function; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Ruler_function re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1a p.25 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

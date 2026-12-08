@@ -3,7 +3,7 @@ label = "Ternary BDD operations (MUX, ANDAND)"
 aliases = ["MUX(f, g, h)", "ITE", "if-then-else", "ANDAND(f, g, h)"]
 type = "technique"
 summary = """Three-operand recursions on a BDD base, splitting all operands on v = min(fv, gv, hv): the multiplexer (f ? g : h) and the three-way AND, with three-pointer memos; cost O(B(f)B(g)B(h))."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "formula", text = "With v = min(fv, gv, hv): <fgh> = (xv ? <fl gl hl> : <fh gh hh>) (eq. (60)) and (f ? g : h) = (xv ? (fl ? gl : hl) : (fh ? gh : hh)) (eq. (61)); MUX is the recursion (62) with memo cache and Algorithm U.", at = "pf1b:p27", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.27" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Boole's_expansion_theorem", match = "relatedMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Boole's expansion theorem' is an article, not a redirect, with wikibase_item=Q2277040 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

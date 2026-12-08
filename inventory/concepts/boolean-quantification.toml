@@ -3,7 +3,7 @@ label = "Boolean quantifiers and the Boolean difference on BDDs"
 aliases = ["existential quantification", "universal quantification", "Boolean difference", "yes/no quantifiers", "EXISTS(f, g)", "relational product"]
 type = "technique"
 summary = """Existential and universal quantification of a variable (f0 OR f1, f0 AND f1), the Boolean difference f0 XOR f1 and the yes/no quantifiers, computed on BDDs; multiple existential quantification is Rudell's binary operation f E g with g a conjunction of the quantified variables, which yields Boolean matrix products and queries on implicit graphs."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "For fc = f(x1..x(j-1), c, x(j+1)..xn): EXISTS xj f = f0 OR f1, FORALL xj f = f0 AND f1 (eq. (63)); several quantifiers OR or AND all 2^m restrictions.", at = "pf1b:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.28" },
@@ -26,3 +26,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Boolean_differential_calculus", match = "relatedMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Boolean differential calculus' is an article, not a redirect, with wikibase_item=Q893021 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

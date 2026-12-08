@@ -4,7 +4,7 @@ aliases = ["chain rule for conditional probability"]
 type = "mathematical-object"
 summary = """Pr(A | B) = Pr(A and B)/Pr(B), taken to be Pr(A) when Pr(B) = 0; it gives the probabilities in the world where B is true, and is what lets an analysis follow an algorithm into states with different probabilities."""
 defined_in = ["pf5a:mpr"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "definition", text = "Pr(A | B) = Pr(A intersect B)/Pr(B) when Pr(B) > 0, otherwise Pr(A).", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1 (definition begins p.1 and ends p.2)" },
   { kind = "formula", text = "Pr(A) = Pr(A | B) Pr(B) + Pr(A | not-B) Pr(not-B).", at = "pf5a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.2" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Conditional probability", match = "exactMatch", standing = "observed", evidence = "article title confirmed as the enwiki sitelink of Q327069 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q327069 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.2: Pr(A | B) = Pr(A and B)/Pr(B); match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

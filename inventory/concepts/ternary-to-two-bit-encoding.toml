@@ -3,7 +3,7 @@ label = "Encoding three-valued data in two bits"
 aliases = ["representing three states with two bits", "2-cube equivalence classes"]
 type = "technique"
 summary = """Choosing two-bit codes for three-valued data so that the needed operations become the cheapest Boolean functions; 60 possible codes reduce to nine equivalence classes."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Problem (pf1a p.28-31): represent x in {a, b, c} by two bits x_l x_r so that a binary operation z = x op y becomes two cheap Boolean functions z_l = f_l(x_l, x_r, y_l, y_r), z_r = f_r(...) (eq. (110)).", at = "pf1a:p28", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.28-31" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "msc2020", code = "94C11", match = "relatedMatch", standing = "observed", evidence = "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.29, p.31: choosing two-bit encodings of three-valued data so that the needed Boolean operations are cheapest; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

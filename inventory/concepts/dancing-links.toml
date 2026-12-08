@@ -4,7 +4,7 @@ aliases = ["DLX", "dancing-links trick", "reversible deletion from doubly linked
 type = "technique"
 summary = """Delete a node from a doubly linked list but leave its own links intact, so that the deletion can later be undone in O(1) exactly; Knuth's mechanism for undoing changes during backtracking, and the engine of Algorithms 7.2.2.1X, C, M, P and Z."""
 defined_in = ["pf5c:7.2.2.1", "v4b:7.2.2.1", "v4f5:7.2.2.1"]
-occurs_in = ["pf9b:7.2.2.8"]
+occurs_in = ["pf9b:7.2.2.8", "pf0a:7", "pf4a:7.2.1.6", "pf6a:7.2.2.2"]
 content = [
   { kind = "definition", text = "Delete X by RLINK(LLINK(X)) <- RLINK(X), LLINK(RLINK(X)) <- LLINK(X), leaving LLINK(X) and RLINK(X) unchanged (no recycling to AVAIL, no clearing to null); undo by RLINK(LLINK(X)) <- X, LLINK(RLINK(X)) <- X.", at = "pf5c:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.1" },
   { kind = "invariant", text = "Undeleting in exactly the reverse order of deletion restores the original list, however tangled the deleted nodes' links have become (example: delete 3, 2, 4, 1 from a 4-element list; undelete 1, 4, 2, 3).", at = "pf5c:p2", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.2" },
@@ -33,3 +33,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: doubly-linked-list, person:h-hitotumatu, person:k-noshita
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

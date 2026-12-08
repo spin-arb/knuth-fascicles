@@ -3,7 +3,7 @@ label = "Bit extraction (compress) by delta-shifts"
 aliases = ["compress", "delta-shift", "bit gather", "Steele's extraction"]
 type = "technique"
 summary = """Gathering the bits selected by a mask into a contiguous field with d delta-shifts whose masks depend only on the selection mask (Steele)."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Problem (pf1a p.16, eq. (78)): given a 2^d-bit word z and a mask chi with s 1s at positions j_{s-1} > ... > j_0, form y = (z_{j_{s-1}} ... z_{j_0})_2, the selected bits packed at the right in order.", at = "pf1a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.16" },
@@ -18,3 +18,4 @@ facets = [
   { scheme = "msc2020", code = "68W01", match = "broadMatch", standing = "observed", evidence = "code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.16, p.17: extracting and compressing the bits selected by a mask with delta-shifts, a word-level bit-manipulation method; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'General topics in the theory of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

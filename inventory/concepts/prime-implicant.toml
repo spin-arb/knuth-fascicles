@@ -3,7 +3,7 @@ label = "Prime implicants as a ZDD family"
 aliases = ["PI(f)", "minimal solutions", "disjunctive prime form"]
 type = "mathematical-object"
 summary = """For a monotone Boolean function, the prime implicants are its minimal solutions; regarded as a family of sets they obey PI(f) = PI(f0) union (e1 join (PI(f1) minus PI(f0))), which defines their ZDD recursively and lets BDD and ZDD nodes share one store."""
-defined_in = ["pf0b:7.1.1", "pf1b:7.1.4"]
+defined_in = ["pf0b:7.1.1", "pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "By Theorem 7.1.1Q a monotone f has a unique shortest OR-of-ANDs, the disjunction of its prime implicants; x(i1) AND ... AND x(is) is a prime implicant iff e(i1) join ... join e(is) is a minimal solution (f(x') = 1 and x' <= x imply x' = x). A shorter implicant absorbs a longer one.", at = "pf1b:p53", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.53" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Implicant", match = "broadMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; second reading 2026-12-08, research/crosswalk/pf0b-pf9b-facets-second-reader: article title is the enwiki sitelink of Q1291626 (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…) p.8: match corrected from closeMatch to broadMatch: the article is about implicants in general (prime implicants are one of its topics); the record's concept is narrower; kept provisional (one reader for the correction); further reading 2026-12-08, research/crosswalk/prefascicle-corrections-second-reader: article 'Implicant' body read in its raw wikitext (rev 1362292619, sha256 9461e2893d02…, 2026-12-08; research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv); read on pf0b (sources/registry.tsv:fasc0b.ps.gz, sha256 f704c4ba…, digest checked) p.8: the article (raw wikitext read) is about implicants, with a 'Prime implicant' section; as a whole it is broader; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

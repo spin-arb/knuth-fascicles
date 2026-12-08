@@ -3,7 +3,7 @@ label = "Monotone-function function mu_n"
 aliases = ["mu_n"]
 type = "mathematical-object"
 summary = """The Boolean function of 2^n variables that is true iff its argument is the truth table of a monotone function; its solutions number the Dedekind numbers, and it is built by Algorithm S from a three-way AND recursion."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "mu_n(x1..x(2^n)) = AND over 0 <= i <= j < 2^n with i a submask of j (i & j = i) of [x(i+1) <= x(j+1)] (eq. (48)).", at = "pf1b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.21" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Dedekind_number", match = "relatedMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Dedekind number' is an article, not a redirect, with wikibase_item=Q5249753 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

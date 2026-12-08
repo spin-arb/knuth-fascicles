@@ -49,7 +49,7 @@ tables = [
   { id = "v4f3:7.2.1.3:table-3", page = "21", standing = "provisional", evidence = "draft pf3a:7.2.1.3:table-3 p.21; zone offset +0 (observed zone 7.2.1.3:text)" },
 ]
 exercises = { count = "unknown", ranges = ["1-110"], sidecar = "inventory/units/v4f3/7.2.1.3.exercises.tsv", note = "draft has 110; err4f3 names exercises up to 21 and answers up to 107 at the page the draft numbering predicts (except the divergences in the notes), so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
-defines = []  # concepts are recorded against the draft unit pf3a:7.2.1.3; not restated here
+defines = ["algorithm-7-2-1-3c", "algorithm-7-2-1-3f", "algorithm-7-2-1-3l", "algorithm-7-2-1-3r", "algorithm-7-2-1-3t", "binomial-tree", "chases-sequence", "combination", "combinatorial-number-system", "multiset-combination", "near-perfect-combination-scheme", "revolving-door-gray-code", "shadow", "theorem-7-2-1-3k", "theorem-7-2-1-3l", "theorem-7-2-1-3m", "theorem-7-2-1-3n", "theorem-7-2-1-3p", "theorem-7-2-1-3w"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

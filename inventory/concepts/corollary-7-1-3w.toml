@@ -3,7 +3,7 @@ label = "Corollary 7.1.3W (shift-free broadword chains)"
 aliases = ["Corollary W (7.1.3)"]
 type = "theorem"
 summary = """An n-bit function has a shift-free broadword chain exactly when it respects congruence modulo every 2^p, p < n."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Statement (pf1a p.24): an n-bit function f can be computed by an n-bit broadword chain without shifts iff x = y (mod 2^p) implies f(x) = f(y) (mod 2^p) for 0 <= p < n, i.e. iff every output bit depends only on input bits at the same or lower positions.", at = "pf1a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.24" },
@@ -17,3 +17,4 @@ facets = [
   { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "observed", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.24: Corollary W: which n-bit functions have shift-free broadword chains, a characterization of computability by bitwise and additive steps; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

@@ -4,7 +4,7 @@ aliases = ["nondecreasing Boolean functions"]
 type = "mathematical-object"
 summary = """Boolean functions nondecreasing in every variable; along each Christmas-tree row such a function is a step function, so it is determined by one threshold per row, which Hansel's algorithm finds with at most two evaluations per row and which bounds their number by 3^{M_n}."""
 defined_in = ["pf0b:7.1.1", "pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
-occurs_in = []
+occurs_in = ["pf7a:7.2.2.3"]
 content = [
   { kind = "theorem", text = "On any chain sigma1 <= ... <= sigma_s of the Christmas tree pattern, 0 <= f(sigma1) <= ... <= f(sigma_s) <= 1, so each row m has a threshold t(m) with f(sigma) = 1 iff nu(sigma) >= t(r(sigma)), r(sigma) the row of sigma.", at = "pf4a:p20", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.20; eqs. (40), (43)" },
   { kind = "theorem", text = "Exercise 83 (G. Hansel): there are at most 3^{M_n} monotone Boolean functions of n variables, since step H4 has at most three outcomes per row (two for rows of size 1); the exact counts are the Dedekind numbers (answer 83 cites exercise 5.3.4-31).", at = "pf4a:p40", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.40; exercise 83 p.40; answer 83" },
@@ -27,3 +27,4 @@ facets = [
 ]
 merged_into = ""
 # printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

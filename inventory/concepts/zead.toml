@@ -3,7 +3,7 @@ label = "Zead"
 aliases = []
 type = "mathematical-object"
 summary = """The ZDD analogue of a bead: a binary string alpha beta with |alpha| = |beta| and beta nonzero, or of odd length; every binary string has a unique zead obtained by repeatedly dropping an all-zero right half, and the zeads met in a truth table are the nodes of its ZDD."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A zead is a string alpha beta with |alpha| = |beta| and beta != 0...0, or a string with |alpha| = |beta| - 1 (odd length). The zead of any string is found by lopping off the right half while the length is even and the right half is zero.", at = "pf1b:p48", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.48" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Zero-suppressed_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q8069463 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the ZDD analogue of a bead; the item is the ZDD; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Zero-suppressed_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.48 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

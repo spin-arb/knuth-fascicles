@@ -42,7 +42,7 @@ tables = [
   { id = "v4f4:7.2.1.7:table-1", page = "52", standing = "provisional", evidence = "draft pf4b:7.2.1.7:table-1 p.4; zone offset +48 (observed zone 7.2.1.7:text)" },
 ]
 exercises = { count = "unknown", ranges = ["1-32"], sidecar = "inventory/units/v4f4/7.2.1.7.exercises.tsv", note = "draft has 32; err4f4 names exercises up to 28 and answers up to 26, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
-defines = []  # concepts are recorded against the draft unit pf4b:7.2.1.7; not restated here
+defines = ["algorithm-7-2-1-7n", "boscovich-partition-algorithm", "genji-ko", "hindenburg-combinatorial-school", "indecomposable-set-partition", "indian-prosody-ranking", "king-wen-ordering", "llull-combinatorial-art", "ludus-clericalis", "morse-code-sequence", "seki-permutation-rule", "tot-tibi-problem", "wallis-factorization-algorithm", "yamatarajabhanasalagam"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

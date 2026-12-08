@@ -87,6 +87,13 @@ evidence = ["sources/registry.tsv:err4f5.textxt", "pf-text-or-owned-copy:locator
 notes = """Own words, a few sentences at most."""
 ```
 
+A unit's `defines` and `uses` are the inverse of the concept records' `defined_in` and
+`occurs_in`: a concept whose `defined_in` names the unit (or an item in it) is in its `defines`,
+one whose `occurs_in` but not `defined_in` names it is in its `uses`, and every entry naming a
+concept record is backed that way. The validator's `inverse` rule enforces this; after adding or
+moving a locator, `python3 -I research/inventory/unit-concept-backfill/tools/backfill.py --write`
+derives the other side (decided 8 December 2026; research/inventory/unit-concept-backfill/).
+
 ### Located exercises: `units/<work>/<section>.exercises.tsv`
 
 One row per exercise as located in the work: `item`, `n`, `page`, `answer_page`, `standing`,

@@ -3,7 +3,7 @@ label = "Bit reversal x^R"
 aliases = ["x^R", "bit reverse", "mirror image of a word"]
 type = "technique"
 summary = """Reversing the bits of a word by divide-and-conquer swaps with magic masks, by fewer delta-swaps, by two MMIX MOR instructions or by Schroeppel's multiplications; needs Omega(log n) broadword steps."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "x^R is the left-right mirror image of a fixed-width word (pf1a p.12). Divide and conquer, since (xy)^R = y^R x^R: swap adjacent bits, then 2-bit 'nyps', nybbles, bytes, ... halves; each stage is (x >> 2^k) & mu_k together with (x & mu_k) << 2^k, then OR; six stages for 64 bits (eq. (64)-(65); Strachey 1961 foresaw it, Baumgart 1973 ternary variant (exercise 49), mature form Warren 2002).", at = "pf1a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.12" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Bit-reversal_permutation", match = "relatedMatch", standing = "observed", evidence = "'Bit-reversal permutation' is the enwiki sitelink of Q4918660 in the Wikidata wbgetentities answer of 2026-12-08 (research/crosswalk/pf1a-facets-second-reader/data/wd-0.json) (the Wikipedia API refused this run); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.12, p.13: reversing the bits of a word, x^R, by divide-and-conquer swaps and by delta-swaps (p.13 'an astonishing way to reverse 64 bits'); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

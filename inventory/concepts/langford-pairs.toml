@@ -4,7 +4,7 @@ aliases = ["Langford pairing", "Langford-Skolem problem"]
 type = "problem"
 summary = """Arrange two copies of each of 1..n in a row of 2n so that the two k's have exactly k entries between them. In 7.2.2 it is recast as a permutation problem on {1..n} union {-1..-n} and solved by Algorithm 7.2.2L, whose list-undo step is the germ of dancing links."""
 defined_in = ["pf0a:7"]
-occurs_in = ["pf5b:7.2.2"]
+occurs_in = ["pf5b:7.2.2", "pf5c:7.2.2.1"]
 content = [
   { kind = "history", text = "Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, now pinned as pre-fascicle 0a: pf0a:7 pp.1-3).", at = "pf5b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.6" },
   { kind = "formula", text = "Permutation form: find permutations x1...x2n of {1..n} union {-1..-n} such that xj = k implies xj+k+1 = -k (1 <= j <= 2n, 1 <= k <= n); the negative entry marks the second copy.", at = "pf5b:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.6" },
@@ -35,3 +35,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: oeis:A014552 (sequences are cited by OEIS id, not as concept records)
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

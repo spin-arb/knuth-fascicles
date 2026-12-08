@@ -4,7 +4,7 @@ aliases = ["ZDD", "zero-suppressed BDD", "ZBDD"]
 type = "data-structure"
 summary = """Minato's variant of the BDD for families of sets: same nodes, but a branch from xi to xj with j > i+1 means the skipped variables must be 0, and nodes whose HI is FALSE are removed; it is the natural representation of sparse families (exact covers, simple paths, prime implicants) and its size Z(f) never differs from B(f) by more than a factor of about (n+1)/2."""
 defined_in = ["pf1b:7.1.4", "v4a:7.1.4", "v4f1:7.1.4"]
-occurs_in = []
+occurs_in = ["pf5b:7.2.2", "pf5c:7.2.2.1", "pf9c:7.2.2.9"]
 content = [
   { kind = "definition", text = "Nodes as in a BDD, interpreted differently: an arc from a branch on xi to a branch on xj, j > i+1, means f is false unless x(i+1) = ... = x(j-1) = 0. LO = HI is permitted and FALSE need not occur at all.", at = "pf1b:p47", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.47" },
   { kind = "definition", text = "As a family of sets: the root names the smallest element in some member; HI and LO are the subfamilies that do and do not contain it; FALSE is the empty family and TRUE the family {emptyset}. The family {{1,3},{2},{2,5}} has the same ZDD for every n >= 5, while its BDD needs extra nodes forcing the absent variables to 0. Nodes correspond to zeads.", at = "pf1b:p48", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.48" },
@@ -34,3 +34,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Zero-suppressed_decision_diagram", match = "exactMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wp-0.json), which gives 'wikibase_item=Q8069463'; match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

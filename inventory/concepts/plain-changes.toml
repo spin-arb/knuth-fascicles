@@ -4,7 +4,7 @@ aliases = ["Steinhaus-Johnson-Trotter order", "Johnson-Trotter algorithm"]
 type = "technique"
 summary = """Running through all permutations so that each differs from its predecessor by one adjacent interchange, a pattern of 17th-century English change ringing (Fig. 18, Tintinnalogia 1668) first programmed by H. F. Trotter; Algorithm 7.2.1.2P and its transition table Algorithm T."""
 defined_in = ["v4f2:7.2.1.2", "pf2b:7.2.1.2:alg-P", "v4a:7.2.1.2"]
-occurs_in = ["pf2b:7.2.1.2:alg-T", "v4f2:7.2.1.2:ex-69"]
+occurs_in = ["pf2b:7.2.1.2:alg-T", "v4f2:7.2.1.2:ex-69", "pf4a:7.2.1.6", "pf4b:7.2.1.7"]
 relations = [
 ]
 facets = [
@@ -15,3 +15,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: change-ringing
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

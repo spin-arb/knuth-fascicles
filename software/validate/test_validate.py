@@ -66,6 +66,10 @@ class Fixture:
         for cid in ("reversible-deletion", "exact-cover-problem", "doubly-linked-list",
                     "backtracking", "algorithm-7-2-2-1x"):
             (inv / "concepts" / f"{cid}.toml").write_text(stub_concept(cid), encoding="utf-8")
+        # the unit's lists and the concepts' locators must agree (rule inverse)
+        self.edit(inv / "concepts" / "algorithm-7-2-2-1x.toml", "defined_in = []", 'defined_in = ["v4f5:7.2.2.1"]')
+        for cid in ("doubly-linked-list", "backtracking"):
+            self.edit(inv / "concepts" / f"{cid}.toml", "occurs_in = []", 'occurs_in = ["v4f5:7.2.2.1"]')
 
     def edit(self, path: Path, old: str, new: str) -> None:
         text = path.read_text(encoding="utf-8")
@@ -124,6 +128,8 @@ BREAKS = [
     ("unit-ref", "concept", 'defined_in = ["v4f5:7.2.2.1"]', 'defined_in = ["v4f5:7.2.2.9"]'),
     ("concept-ref", "concept", 'to = "exact-cover-problem"', 'to = "exact-covering"'),
     ("concept-ref", "errata", "\tdancing-links\t", "\tdancing-linkage\t"),
+    ("inverse", "unit", 'uses = ["doubly-linked-list", "backtracking"]', 'uses = ["doubly-linked-list"]'),
+    ("inverse", "unit", 'defines = ["dancing-links", "algorithm-7-2-2-1x"]', 'defines = ["dancing-links", "algorithm-7-2-2-1x", "backtracking"]'),
     ("duplicate-id", "exercises", "", "v4f5:7.2.2.1:ex-1\t1\t70\tobserved\tsources/registry.tsv:x p.70\n"),
 ]
 

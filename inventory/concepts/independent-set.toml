@@ -4,7 +4,7 @@ aliases = ["stable set", "vertex cover", "independence number alpha(H)", "stabil
 type = "mathematical-object"
 summary = """In a graph or hypergraph, a cover meets every edge and an independent set contains no edge; the two are complements of each other (Berge). Section 7 defines minimal versus minimum and maximal versus maximum, the independence number alpha, the chromatic number chi and the clique number omega with omega(G) = alpha of the complement, and sets up exact covers."""
 defined_in = ["pf0a:7"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "definition", text = "U covers H if every edge meets U; W is independent (stable) if no edge lies inside W; U covers iff V \\ U is independent (Berge 1957). In the incidence matrix a cover is a set of rows whose sum is nonzero in every column; in a graph an independent set is a set of mutually orthogonal rows.", at = "pf0a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.34" },
   { kind = "definition", text = "Minimal/maximal mean no single-element change improves (local); minimum/maximum mean globally best. The text adopts this '-al' versus '-um' convention throughout.", at = "pf0a:p34", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.34-35" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "msc2020", code = "05C69", match = "broadMatch", standing = "observed", evidence = "code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.34, p.35: covering and independent sets in graphs and hypergraphs, independence number and clique number; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

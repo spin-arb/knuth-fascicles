@@ -4,7 +4,7 @@ aliases = ["Catalan triangle", "C_pq"]
 type = "sequence"
 summary = """C_pq counts parenthesis strings with p '(' and q ')' that complete to nested strings, i.e. lattice paths from (p,q) to (0,0) staying in p <= q; it organises Algorithm P's recursion, unranking, random generation and the Christmas tree pattern's row counts."""
 defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "formula", text = "C_pq = C_p(q-1) + C_(p-1)q for 0 <= p <= q != 0, C_00 = 1, and C_pq = 0 if p < 0 or p > q; closed form C_pq = (q-p+1)/(q+1) binom(p+q,p) = binom(p+q,p) - binom(p+q,p-1) = [z^p] C(z)^{q-p+1}.", at = "pf4a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.11; eqs. (21), (23), (24)" },
   { kind = "data", text = "Rows of the triangle (22): 1; 1 1; 1 2 2; 1 3 5 5; 1 4 9 14 14; 1 5 14 28 42 42; 1 6 20 48 90 132 132; each entry is the sum of its neighbours above and to the left and the diagonal is C_n.", at = "pf4a:p11", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.11; eq. (22)" },
@@ -27,3 +27,4 @@ facets = [
 ]
 merged_into = ""
 # printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

@@ -54,8 +54,8 @@ figures = [
 tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-112"], sidecar = "inventory/units/v4a/7.2.1.1.exercises.tsv", note = "draft pf2a has 112; the errata name exercises/answers up to 110; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by errata-named numbers; provisional
-defines = []  # concepts are recorded against the draft unit pf2a:7.2.1.1; not restated here
-uses = []
+defines = ["algorithm-7-2-1-1a", "algorithm-7-2-1-1d", "algorithm-7-2-1-1f", "algorithm-7-2-1-1g", "algorithm-7-2-1-1h", "algorithm-7-2-1-1k", "algorithm-7-2-1-1l", "algorithm-7-2-1-1m", "algorithm-7-2-1-1r", "algorithm-7-2-1-1s", "balanced-gray-code", "de-bruijn-cycle", "gray-binary-code", "gray-cycle", "gray-path", "mixed-radix-gray-code", "monotonic-gray-code", "prime-string", "walsh-function"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
+uses = ["focus-pointers", "loopless-generation"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "provisional"
 evidence = ["sources/registry.tsv:err4a.textxt", "sources/registry.tsv:all4a-pre.ps.gz", "sources/registry.tsv:fasc2a.ps.gz", "research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf", "research/inventory/v4a-printed-units/data/segments.tsv", "research/inventory/v4a-printed-units/data/items.tsv"]

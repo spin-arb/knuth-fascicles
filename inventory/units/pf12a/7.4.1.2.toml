@@ -30,7 +30,7 @@ figures = [{ id = "pf12a:7.4.1.2:fig-600", page = "12" }]
 tables = []
 exercises = { count = 78, ranges = ["1-104"], numbering_gaps = 26, recommended = 28, research_level = ["47 [HM46]"], dummies_not_counted = [999], sidecar = "inventory/units/pf12a/7.4.1.2.exercises.tsv" }
 defines = ["graph-search", "depth-first-search", "algorithm-7-4-1-2q", "algorithm-7-4-1-2d", "theorem-7-4-1-2d", "strong-component", "lemma-7-4-1-2s", "corollary-7-4-1-2s", "theorem-7-4-1-2t", "algorithm-7-4-1-2t", "weak-component", "lemma-7-4-1-2w", "algorithm-7-4-1-2w"]  # concept records: research/inventory/concepts-graph-traversal-matching; biconnected-component is named (planned Algorithm 7.4.1.2B) but not defined; see its occurs_in
-uses = ["connected-component"]
+uses = ["connected-component", "biconnected-component"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = ["algorithm 2.2.3T", "algorithm 7.4.1.2B", "exercise 2.3.4.2-26", "section 5.3.1", "section 7.2.1.6", "section 7.3", "theorem 2.3.4.2G"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc12a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]

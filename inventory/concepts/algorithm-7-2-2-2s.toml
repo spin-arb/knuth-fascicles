@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2.2S (Survey propagation)"
 aliases = ["Algorithm 7.2.2.2S (survey propagation SAT solver)", "Algorithm S (7.2.2.2)", "SP with reinforcement"]
 type = "algorithm"
 summary = """Iterate survey, flexibility and reinforcement messages until the clauses look pseudo-satisfied, then fix the strongly biased variables and leave a residual problem for another solver. Knuth's implementation, per his programs page, is SAT9."""
-defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2", "v4f6:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: m nonempty clauses on n variables and parameters kappa (reinforcement damping), N0 and N (minimum and maximum iterations), epsilon (convergence tolerance) and psi (confidence). Output: values for most variables so that the remaining clauses are easy, or unsuccessful termination.", at = "pf6a:p93", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.93" },
@@ -31,3 +31,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10010727", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

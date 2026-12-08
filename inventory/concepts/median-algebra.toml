@@ -4,7 +4,7 @@ aliases = ["median", "majority function", "<xyz>", "zero-one principle for media
 type = "mathematical-object"
 summary = """The ternary median <xyz> = (x AND y) OR (y AND z) OR (x AND z); a median algebra is any set with a ternary operation obeying the majority, commutative and associative laws, and then every identity true for bits is true in all median algebras."""
 defined_in = ["pf0b:7.1.1"]
-occurs_in = []
+occurs_in = ["pf7a:7.2.2.3"]
 content = [
   { kind = "definition", text = "<xyz> = (x AND y) OR (y AND z) OR (x AND z) = (x OR y) AND (y OR z) AND (x OR z) (43); for ordered values with AND = min and OR = max it is the middle value (44); x AND y = <x0y> and x OR y = <x1y> (45).", at = "pf0b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.16-17" },
   { kind = "definition", text = "A median algebra is a set with a ternary operation satisfying <xxy> = x (50), full commutativity (51) and <xw<ywz>> = <<xwy>wz> (52). These imply the distributive laws <<xyz>uv> = <x<yuv><zuv>> (53) and <<xyz>uv> = <<xuv><yuv><zuv>> (54) (exercises 75, 76), of which (52) is a special case; (55) <<xyz>yz> = <xyz>.", at = "pf0b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc0b.ps.gz p.19" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Majority_function", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q1053304 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the ternary median of bits is the 3-input majority function; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Majority_function re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf0b p.17, pf0b p.19 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

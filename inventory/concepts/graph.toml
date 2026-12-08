@@ -4,7 +4,7 @@ aliases = ["undirected graph", "G = (V, E)", "order and size of a graph"]
 type = "mathematical-object"
 summary = """A finite set of vertices with a set of edges, each an unordered pair of distinct vertices. Section 7 fixes the book's graph vocabulary: adjacency, subgraphs (spanning, induced), isomorphism and automorphisms, order and size, the families K_n, P_n, C_n, degree and regularity, planarity, Hamiltonian paths, girth, distance, diameter, connectivity and components, free and Steiner trees, and multigraphs."""
 defined_in = ["pf0a:7"]
-occurs_in = ["pf0a:7:fig-2", "pf12a:7.4"]
+occurs_in = ["pf0a:7:fig-2", "pf12a:7.4", "pf6a:7.2.2.2"]
 content = [
   { kind = "definition", text = "G = (V, E) with E a set of 2-element subsets of V; u -- v means {u,v} in E (neighbours, adjacent); no vertex is adjacent to itself. Finite unless stated.", at = "pf0a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.13" },
   { kind = "definition", text = "Subgraph (V' in V, E' in E); spanning if V' = V; induced if E' holds every edge of G inside V', written G|V'; G\\v and G\\e delete a vertex or an edge.", at = "pf0a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc0a.ps.gz p.13" },
@@ -29,3 +29,4 @@ facets = [
   { scheme = "msc2020", code = "68R10", match = "broadMatch", standing = "observed", evidence = "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.13, p.20: the graph vocabulary fixed for a book of combinatorial algorithms, with computer representations discussed from p.20; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

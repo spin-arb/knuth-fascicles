@@ -142,7 +142,7 @@ tables = [
   { id = "v4f6:7.2.2.2:table-7", page = "122", standing = "provisional" }
 ]
 exercises = { count = 526, ranges = ["1-526"], standing = "provisional", sidecar = "inventory/units/v4f6/7.2.2.2.exercises.tsv", basis = "the draft's 526; err4f6 keys name exercises or answers up to 525 on the draft's pages; exercises 204-205 were later replaced (err4f6.textxt:77-78), not added" }
-defines = ["algorithm-7-2-2-2a", "algorithm-7-2-2-2b", "algorithm-7-2-2-2d", "algorithm-7-2-2-2l", "algorithm-7-2-2-2c", "algorithm-7-2-2-2w", "algorithm-7-2-2-2s"]  # concepts named by Knuth's identifier of an algorithm printed here (as in the draft unit)
+defines = ["algorithm-7-2-2-2a", "algorithm-7-2-2-2b", "algorithm-7-2-2-2d", "algorithm-7-2-2-2l", "algorithm-7-2-2-2c", "algorithm-7-2-2-2w", "algorithm-7-2-2-2s", "satisfiability-problem"]  # concepts named by Knuth's identifier of an algorithm printed here (as in the draft unit)
 uses = []
 cross_refs = ["algorithm 2.5R", "algorithm 7.1.1C", "algorithm 7.2.1.2V", "algorithm 7.2.1.3R", "algorithm 7.2.2.1D", "section 1.2.1", "section 1.3.3", "section 4.5.4", "section 5.2.3", "section 5.3.4", "section 6.4", "section 6.5", "section 7.1", "section 7.1.1", "section 7.1.2", "section 7.1.3", "section 7.2", "section 7.2.1", "section 7.2.1.2", "section 7.2.1.4", "section 7.2.1.5", "section 7.2.1.6", "section 7.2.2", "section 7.2.2.1", "section 7.2.3", "section 7.4.1", "section 7.4.2", "section 7.4.3", "section 7.5.1", "section 7.9", "theorem 5.1.2B", "theorem 5.3.4Z", "theorem 7.1.1K", "theorem 7.5.1L", "theorem 7.5.1M"]  # as printed in the draft; the printed fascicle's own list is not read
 standing = "provisional"
