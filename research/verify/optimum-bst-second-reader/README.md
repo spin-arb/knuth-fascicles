@@ -47,3 +47,55 @@ there.
 **Budget.** About 1.5 hours of one session; brute force to n = 8 (1430 trees per weight vector)
 within minutes on the container's cores; network only for the four pinned sources. No paid
 services.
+
+## Attempt 1 (02:00-02:25Z): sources re-read
+
+All four sources fetched afresh into `/tmp` outside the repository; every sha256 equals its
+registry row. Erickson ch. 3: PDF pages 21-24 rendered at 70 dpi to confirm printed folios 117-120
+and section 3.9 (the text layer garbles folios and section numbers); the OptCost recurrence
+(F[i,k] + min over i<=r<=k, 0 for i>k), InitF's W(i,k) = W(i,k-1) + f[k], the dependency
+statement, the three evaluation orders and the O(n^2)/O(n^3) bounds are where the items say.
+cp-algorithms: `opt` is the *maximum* minimizing k (Conditions), the two cost conditions, the
+`dp(i,i) = 0` assumption inside the proof, the telescoping Complexity sum (which omits the +1 per
+state that the record's per-diagonal form correctly includes), and On practice naming the optimal
+BST problem without a specialised proof. err3.textxt lines 573-582 (answer 29, page 711,
+23.11.11): degenerate tree, THIS top, THE bottom, 22.907, Hamilton, exercise 6.1-14, O(n log n);
+nothing on section, weights or proof. 3-appc.ps.gz: "Algorithm 6.2.2K, 439" with no title.
+
+## Attempt 2 (02:25-02:45Z): independent computation
+
+`tools/check.py` (python3 -I, about 9 s, `data/check-output.txt`, 17 of 17). Ground truth is
+enumeration of every ordered binary tree on every interval with exact arithmetic. A: the cubic
+DP's cost and full set of minimizing roots equal brute force on every interval for all 1093
+weight vectors with n = 0..6 and w in {0,1,2} (241257 interval-tree scores; the first reading's
+107725 complete-tree scores and 19956 interval roots are reproduced as counts of the same domain);
+largest-root monotonicity; the restricted upward scan with replace-on-tie; the per-length
+candidate count R(m+1,n) - R(1,l-1) + m exactly; maximum cost equals the endpoint recurrence and
+is attained by a chain (Hamilton's theorem, finitely); restriction of any BST to a key interval
+never raises a depth. B, a wider domain (22384 vectors: all of {0..3}^n to n = 7, a 15% sample at
+n = 8, 300 random rational vectors with zero weights at n = 9..14): the quadrangle inequality for
+E over all a <= b <= c+1 <= d+1, empty intervals included; for p < q, B_p - B_q is nondecreasing
+under right extension and nonincreasing under left extension; monotonicity and the restricted DP
+again; and the chain theorem by brute force on 200 random rational vectors at n = 7..8. C: the
+(4,3,4) example (19, unique middle root; best endpoint-rooted tree 21), the all-zero tie example,
+the candidate-count identity n(n+1)(n+2)/6, reconstruction from the root table, and W = 0.
+
+Before opening `research/inventory/v3-optimum-bst/monotonicity-proof.md` I derived the root
+bounds myself: for the upper bound, quadrangle inequality (i, i+1, q-1, p-1) makes B_q - B_p
+nonincreasing as the left end extends, so a p beyond the largest old minimizer q stays strictly
+worse. The first reading's proof uses the same argument; I then checked its four-case induction for
+(Q) case by case (each inductive call has a strictly shorter outer interval and the right
+index order, including s = c, which falls to the empty-overlap case).
+
+## Verdicts and standing (frozen rule applied)
+
+`data/verdicts.tsv`: 24 items and 4 relations, all `agrees`. None is raised to `observed`: each
+asserts our own derivation, execution or example, or a statement of a secondary source, which the
+schema's `observed` (a pinned primary source) does not cover. Each item's and relation's evidence
+gains a dated second-reading note naming this record. No discrepancy, so nothing for Knuth and
+nothing for needs_louis.
+
+What remains out of reach is the TAOCP side: which printed page or algorithm (6.2.2K, p.439, by
+the index sheet) these records correspond to stays `unknown`, since no freely available copy of
+Volume 3's section 6.2.2 is admitted. The original weights of answer 29 (needed to reproduce
+22.907) are likewise not in any admitted source.
