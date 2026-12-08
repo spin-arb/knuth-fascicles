@@ -1,0 +1,17 @@
+fascicle_unit	hardcover_unit	window_years	fascicle_bugs	hardcover_bugs	bug_ratio	hc_bugs_carried	hc_bugs_carried_touched	hc_bugs_carried_amended	hc_bugs_carried_untouched	hc_bugs_new	hc_bugs_unknown	carried_bug_ratio	hc_rows	hc_rows_carried	hc_rows_new	hc_rows_unknown	hc_exercise_rows	hc_exercise_rows_on_touched	aligned_exercises	aligned_exercises_touched_in_fascicle
+v4f0:7	v4a:7	2.8	9	22	2.44	7	0	0	7	0	15	0.78	43	10	0	33	0	0	0	0
+v4f0:7.1.1	v4a:7.1.1	2.8	5	13	2.6	7	3	3	4	1	5	1.4	26	12	1	13	0	0	0	0
+v4f0:7.1.2	v4a:7.1.2	2.8	12	12	1.0	4	0	0	4	0	8	0.33	26	6	0	20	0	0	0	0
+v4f1:7.1.3	v4a:7.1.3	1.7	22	18	0.82	16	5	4	11	0	2	0.73	35	31	0	4	25	6	217	27
+v4f1:7.1.4	v4a:7.1.4	1.7	32	7	0.22	7	1	0	6	0	0	0.22	14	14	0	0	5	0	264	23
+v4f2:7.2.1.1	v4a:7.2.1.1	5.8	28	12	0.43	10	6	2	4	2	0	0.36	35	33	2	0	24	11	112	39
+v4f2:7.2.1.2	v4a:7.2.1.2	5.8	28	4	0.14	4	2	1	2	0	0	0.14	15	15	0	0	6	4	112	36
+v4f3:7.2.1.3	v4a:7.2.1.3	5.3	20	2	0.1	2	1	0	1	0	0	0.1	9	9	0	0	4	0	110	22
+v4f3:7.2.1.4	v4a:7.2.1.4	5.3	28	1	0.04	1	1	1	0	0	0	0.04	4	3	0	1	2	2	72	35
+v4f3:7.2.1.5	v4a:7.2.1.5	5.3	18	3	0.17	3	1	0	2	0	0	0.17	6	6	0	0	6	1	82	10
+v4f4:7.2.1.6	v4a:7.2.1.6	4.8	24	1	0.04	1	0	0	1	0	0	0.04	6	4	0	2	3	0	124	15
+v4f4:7.2.1.7	v4a:7.2.1.7	4.8	11	1	0.09	0	0	0	0	0	1	0.0	6	2	0	4	1	1	32	10
+v4f5:7.2.2	v4b:7.2.2	2.7	21	8	0.38	8	3	1	5	0	0	0.38	18	18	0	0	9	4	79	16
+v4f5:7.2.2.1	v4b:7.2.2.1	2.7	68	52	0.76	52	13	5	39	0	0	0.76	106	106	0	0	93	22	450	83
+v4f5:mpr	v4b:mpr	2.7	5	8	1.6	2	0	0	2	0	6	0.4	11	4	0	7	3	0	131	11
+v4f6:7.2.2.2	v4b:7.2.2.2	6.7	95	25	0.26	25	13	5	12	0	0	0.26	55	55	0	0	38	17	526	95

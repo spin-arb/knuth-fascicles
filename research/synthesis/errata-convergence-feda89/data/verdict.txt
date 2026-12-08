@@ -1,0 +1,16 @@
+bug ratio (R1): long n=7 median=0.10 range=0.04-0.43; short n=8 median=0.91 range=0.22-2.60; F6 n=1 median=0.26 range=0.26-0.26
+carried-only bug ratio: long n=7 median=0.10 range=0.00-0.36; short n=8 median=0.56 range=0.22-1.40; F6 n=1 median=0.26 range=0.26-0.26
+carried-only, pairs with <=25% unknown hc rows: long n=5 median=0.14 range=0.04-0.36; short n=4 median=0.55 range=0.22-0.76; F6 n=1 median=0.26 range=0.26-0.26
+bug ratio within 4A only: long n=7 median=0.10 range=0.04-0.43; short n=5 median=1.00 range=0.22-2.60
+fixed 640-day window bug ratio: long n=7 median=0.10 range=0.00-0.43; short n=8 median=1.45 range=0.22-5.25; F6 n=1 median=0.24 range=0.24-0.24
+fascicle text pages: long n=7 median=35.00 range=26.00-46.00; short n=8 median=34.50 range=27.00-119.00; F6 n=1 median=132.00 range=132.00-132.00
+fascicle bugs per page: long n=7 median=0.69 range=0.39-1.08; short n=8 median=0.42 range=0.15-0.62; F6 n=1 median=0.72 range=0.72-0.72
+hardcover bugs per page (pair window): long n=7 median=0.06 range=0.02-0.31; short n=8 median=0.37 range=0.12-0.63; F6 n=1 median=0.19 range=0.19-0.19
+fascicle amendment share: long n=7 median=0.35 range=0.26-0.53; short n=8 median=0.47 range=0.30-0.62; F6 n=1 median=0.38 range=0.38-0.38
+hardcover answer share: long n=7 median=0.33 range=0.17-1.00; short n=8 median=0.41 range=0.07-0.67; F6 n=1 median=0.55 range=0.55-0.55
+Spearman(window_years, bug_ratio) over 16 pairs = -0.47
+Spearman(window_years, carried_bug_ratio) over 16 pairs = -0.50
+Spearman(fascicle pages, bug_ratio) = 0.06
+Spearman(window_years, fascicle_first_year) = -0.69
+exercise rows on fascicle-touched exercises: 68/219 = 0.31; base rate 422/2311 = 0.18; z = 4.9
+hardcover rows: 415; carried 328; new 3; unknown 84
