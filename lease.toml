@@ -1,0 +1,14 @@
+id = "classification-crosswalk--pf2b-facets-second-reader"
+holder = "claude-code"
+instance = "5bea5810287ccc4f"
+session = "5af01adea893"
+claimed_at = "2026-12-08T00:43:18+00:00"
+expires = "2026-12-08T04:43:18+00:00"
+owned_paths = ["research/crosswalk/pf2b-facets-second-reader/", "inventory/concepts/algorithm-7-2-1-2c.toml", "inventory/concepts/algorithm-7-2-1-2e.toml", "inventory/concepts/algorithm-7-2-1-2g.toml", "inventory/concepts/algorithm-7-2-1-2h.toml", "inventory/concepts/algorithm-7-2-1-2l.toml", "inventory/concepts/algorithm-7-2-1-2p.toml", "inventory/concepts/algorithm-7-2-1-2t.toml", "inventory/concepts/algorithm-7-2-1-2v.toml", "inventory/concepts/algorithm-7-2-1-2x.toml", "inventory/concepts/alphametic.toml", "inventory/concepts/cayley-graph.toml", "inventory/concepts/plain-changes.toml", "inventory/concepts/sims-table.toml", "inventory/concepts/universal-cycle-of-permutations.toml"]
+mechanisms = ["facets:second-reading:pf2b"]
+programmes = ["classification-crosswalk"]
+question = "Do the 40 provisional facets (MSC2020, Wikidata, Wikipedia) and 3 provisional relations of the 14 concept records defined in pre-fascicle 2b (Section 7.2.1.2, generating all permutations) hold up when a second participant checks each code in its authority file or saved answer and reads the pinned draft pages?"
+draws_on = ["research/crosswalk/pf7a-facets-second-reader@346d0f6a7aae00cbc883e674afff6720327bb8f9"]
+checkpoint = "claude/project-thread-ddvs11"
+base = "346d0f6a7aae00cbc883e674afff6720327bb8f9"
+released = false
