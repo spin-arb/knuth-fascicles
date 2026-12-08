@@ -1,0 +1,299 @@
+{
+ "by_title": {},
+ "endpoints": [
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T12:02:37Z",
+ "items": {
+  "Q1053304": {
+   "aliases": [],
+   "description": "boolean function",
+   "enwiki": "Majority function",
+   "id": "Q1053304",
+   "label": "majority function",
+   "lastrevid": 2574347421,
+   "modified": "2026-11-24T07:48:57Z"
+  },
+  "Q1064405": {
+   "aliases": [
+    "sign of a permutation",
+    "permutation parity",
+    "even and odd permutations",
+    "odd and even permutations",
+    "oddness"
+   ],
+   "description": "group homomorphism from the symmetric group over a finite set to the two-element group {±1}",
+   "enwiki": "Parity of a permutation",
+   "id": "Q1064405",
+   "label": "parity of a permutation",
+   "lastrevid": 2542200231,
+   "modified": "2026-09-08T10:46:06Z"
+  },
+  "Q1082910": {
+   "aliases": [
+    "partition (number theory)",
+    "partition"
+   ],
+   "description": "decomposition of an integer as a sum of positive integers",
+   "enwiki": "Integer partition",
+   "id": "Q1082910",
+   "label": "integer partition",
+   "lastrevid": 2552845175,
+   "modified": "2026-10-04T01:52:37Z"
+  },
+  "Q1128326": {
+   "aliases": [
+    "CSP"
+   ],
+   "description": "mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations",
+   "enwiki": "Constraint satisfaction problem",
+   "id": "Q1128326",
+   "label": "constraint satisfaction problem",
+   "lastrevid": 2552335332,
+   "modified": "2026-10-02T22:41:52Z"
+  },
+  "Q1148012": {
+   "aliases": [],
+   "description": "probability Theory",
+   "enwiki": "Coupon collector's problem",
+   "id": "Q1148012",
+   "label": "coupon collector's problem",
+   "lastrevid": 2553134779,
+   "modified": "2026-10-04T18:02:35Z"
+  },
+  "Q11837622": {
+   "aliases": [],
+   "description": "lattice of all clones (sets of logical connectives closed under composition and containing all projections) on a two-element set {0, 1}, ordered by inclusion",
+   "enwiki": "Post's lattice",
+   "id": "Q11837622",
+   "label": "Post's lattice",
+   "lastrevid": 2579041613,
+   "modified": "2026-12-07T18:54:11Z"
+  },
+  "Q1491747": {
+   "aliases": [],
+   "description": "pair of adjoint functors between two preordered sets seen as categories",
+   "enwiki": "Galois connection",
+   "id": "Q1491747",
+   "label": "Galois connection",
+   "lastrevid": 2542201129,
+   "modified": "2026-09-08T10:48:45Z"
+  },
+  "Q1572403": {
+   "aliases": [
+    "hexagram (I Ching)",
+    "Yijing hexagram"
+   ],
+   "description": "figure composed of six stacked horizontal broken or unbroken lines, used in Chinese divination",
+   "enwiki": "Hexagram (I Ching)",
+   "id": "Q1572403",
+   "label": "I Ching hexagram",
+   "lastrevid": 2529353552,
+   "modified": "2026-08-09T21:12:26Z"
+  },
+  "Q15904388": {
+   "aliases": [
+    "samskrutham",
+    "chandas",
+    "chhandas",
+    "chanda"
+   ],
+   "description": "Vedic-era study of poetic metre and verse, one of six Vedangas",
+   "enwiki": "Sanskrit prosody",
+   "id": "Q15904388",
+   "label": "Sanskrit prosody",
+   "lastrevid": 2517487104,
+   "modified": "2026-07-14T18:42:09Z"
+  },
+  "Q178546": {
+   "aliases": [
+    "matrix determinant",
+    "determinant of matrix",
+    "determinant of a square matrix"
+   ],
+   "description": "sum of signed terms of n factors from n×n matrix with no two factors sharing row or column",
+   "enwiki": "Determinant",
+   "id": "Q178546",
+   "label": "determinant",
+   "lastrevid": 2578526179,
+   "modified": "2026-12-06T09:46:27Z"
+  },
+  "Q1797580": {
+   "aliases": [
+    "Way of Fragrance"
+   ],
+   "description": "art of appreciating Japanese incense",
+   "enwiki": "Kōdō",
+   "id": "Q1797580",
+   "label": "kōdō",
+   "lastrevid": 2343949727,
+   "modified": "2025-05-02T12:19:45Z"
+  },
+  "Q1953457": {
+   "aliases": [],
+   "description": "circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once",
+   "enwiki": "De Bruijn sequence",
+   "id": "Q1953457",
+   "label": "De Bruijn sequence",
+   "lastrevid": 2420471305,
+   "modified": "2025-10-22T16:52:17Z"
+  },
+  "Q2606": {
+   "aliases": [
+    "thermometer code"
+   ],
+   "description": "entropy encoding",
+   "enwiki": "Unary coding",
+   "id": "Q2606",
+   "label": "unary coding",
+   "lastrevid": 2576719338,
+   "modified": "2026-12-01T17:00:49Z"
+  },
+  "Q3264652": {
+   "aliases": [],
+   "description": "pattern of rhymes at the end of each line of a poem or song",
+   "enwiki": "Rhyme scheme",
+   "id": "Q3264652",
+   "label": "rhyme scheme",
+   "lastrevid": 2554013845,
+   "modified": "2026-10-06T16:14:58Z"
+  },
+  "Q3302331": {
+   "aliases": [],
+   "description": "mathematical concept",
+   "enwiki": "Composition (combinatorics)",
+   "id": "Q3302331",
+   "label": "composition",
+   "lastrevid": 2489321935,
+   "modified": "2026-05-09T22:23:08Z"
+  },
+  "Q3407510": {
+   "aliases": [],
+   "description": "",
+   "enwiki": "Local consistency",
+   "id": "Q3407510",
+   "label": "local consistency",
+   "lastrevid": 2577669908,
+   "modified": "2026-12-04T09:46:13Z"
+  },
+  "Q3511080": {
+   "aliases": [],
+   "description": "an arrangement of the 64 hexagrams in I Ching",
+   "enwiki": "King Wen sequence",
+   "id": "Q3511080",
+   "label": "King Wen sequence",
+   "lastrevid": 2532520787,
+   "modified": "2026-08-17T21:54:31Z"
+  },
+  "Q388260": {
+   "aliases": [],
+   "description": "disjoint family of sets, drawn from a larger collection, with the same union as the whole collection",
+   "enwiki": "Exact cover",
+   "id": "Q388260",
+   "label": "exact cover",
+   "lastrevid": 1941414171,
+   "modified": "2023-07-27T14:20:32Z"
+  },
+  "Q4596967": {
+   "aliases": [],
+   "description": "theoretical computer science problem",
+   "enwiki": "2-satisfiability",
+   "id": "Q4596967",
+   "label": "2-satisfiability",
+   "lastrevid": 2565954515,
+   "modified": "2026-11-07T15:41:42Z"
+  },
+  "Q47577": {
+   "aliases": [],
+   "description": "integer in the infinite Fibonacci sequence",
+   "enwiki": "Fibonacci number",
+   "id": "Q47577",
+   "label": "Fibonacci number",
+   "lastrevid": 2547940216,
+   "modified": "2026-09-20T14:03:54Z"
+  },
+  "Q504843": {
+   "aliases": [
+    "graph coloring problem",
+    "graph colouring"
+   ],
+   "description": "assignment of colors to elements of a graph subject to certain constraints",
+   "enwiki": "Graph coloring",
+   "id": "Q504843",
+   "label": "graph coloring",
+   "lastrevid": 2547633277,
+   "modified": "2026-09-19T02:35:11Z"
+  },
+  "Q5156628": {
+   "aliases": [],
+   "description": "the computational complexity class of a given constraint satisfaction",
+   "enwiki": "Complexity of constraint satisfaction",
+   "id": "Q5156628",
+   "label": "complexity of constraint satisfaction",
+   "lastrevid": 2343531835,
+   "modified": "2025-05-01T01:40:45Z"
+  },
+  "Q6806108": {
+   "aliases": [],
+   "description": "algebraic triple product generalising the algebraic properties of the majority function",
+   "enwiki": "Median algebra",
+   "id": "Q6806108",
+   "label": "median algebra",
+   "lastrevid": 2573647136,
+   "modified": "2026-11-22T10:40:54Z"
+  },
+  "Q6935002": {
+   "aliases": [],
+   "description": "way to write a number as a product of other numbers",
+   "enwiki": "Multiplicative partition",
+   "id": "Q6935002",
+   "label": "multiplicative partition",
+   "lastrevid": 2437500974,
+   "modified": "2025-12-03T02:50:38Z"
+  },
+  "Q7430892": {
+   "aliases": [],
+   "description": "theorem about the theory of NP-completeness by Thomas J. Schaefer",
+   "enwiki": "Schaefer's dichotomy theorem",
+   "id": "Q7430892",
+   "label": "Schaefer's dichotomy theorem",
+   "lastrevid": 2217366491,
+   "modified": "2024-07-31T14:19:09Z"
+  },
+  "Q798554": {
+   "aliases": [
+    "Backtracking Algorithm",
+    "Backtracking Algorithms"
+   ],
+   "description": "class of algorithm",
+   "enwiki": "Backtracking",
+   "id": "Q798554",
+   "label": "backtracking",
+   "lastrevid": 2530029124,
+   "modified": "2026-08-11T14:11:07Z"
+  },
+  "Q838048": {
+   "aliases": [],
+   "description": "term in algebra",
+   "enwiki": "Clone (algebra)",
+   "id": "Q838048",
+   "label": "clone",
+   "lastrevid": 2575879580,
+   "modified": "2026-11-28T20:54:25Z"
+  },
+  "Q875276": {
+   "aliases": [
+    "propositional satisfiability problem",
+    "SATISFIABILITY",
+    "SAT"
+   ],
+   "description": "problem of determining if a Boolean formula could be made true",
+   "enwiki": "Boolean satisfiability problem",
+   "id": "Q875276",
+   "label": "boolean satisfiability problem",
+   "lastrevid": 2572851062,
+   "modified": "2026-11-20T21:13:56Z"
+  }
+ }
+}
