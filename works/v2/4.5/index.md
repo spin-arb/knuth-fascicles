@@ -19,6 +19,7 @@ Placeholder so errata rows can cite this section: the Appendix C index sheet lis
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all2-prepre.ps.gz:212`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-prepre-ps-gz-212) Page 330 quotation to follow line 8 (11 Jun 2005) | amendment | 2005-06-11 | v2:p330 | new-text | A quotation from Douglas Hofstadter's Metamagical Themas (1983) on irrationality is added near the top of p.330. | (provisional) |
 | [`err2.textxt:55`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-55) 2.330 the quote by Hofstadter (24.10.09) | amendment | 2024-10-09 | v2:p330 | bibliography | The year of the Hofstadter quotation changes from 1983 to 1985. | (provisional) |
 
 ← [§4.4 Radix Conversion](@works/v2/4.4/) · [v2 contents](@works/v2/#contents) · [§4.5.1 Fractions](@works/v2/4.5.1/) →

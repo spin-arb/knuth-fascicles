@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 172 investigations: their recorded findings (747), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 173 investigations: their recorded findings (752), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 172
-- **Recorded findings**: 747
-- **Tool files**: 470
+- **Investigations**: 173
+- **Recorded findings**: 752
+- **Tool files**: 474
 - **Cited by concept records**: 63
 
 ## classification-crosswalk
@@ -56,6 +56,7 @@ The canonical records cite the investigations that established them. Each invest
 | [all1-prepre-chapter2-appendices: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all1-prepre-chapter2-appendices/) | 2 observation | 1 | – |
 | [all1-prepre-resolution: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all1-prepre-resolution/) | 2 observation, 1 operation, 1 unknown | 6 | – |
 | [all2-pre-resolution: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all2-pre-resolution/) | 2 observation, 1 oracle, 1 operation | 4 | – |
+| [all2-prepre-resolution: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all2-prepre-resolution/) | 3 observation, 1 oracle, 1 operation | 4 | – |
 | [all3-pre-resolution: log](https://spin-arb.github.io/knuth-fascicles/research/errata/all3-pre-resolution/) | 2 observation, 1 oracle, 1 operation | 4 | – |
 | [all4a-pre-draft-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/all4a-pre-draft-upgrade/) | 5 observation | 6 | – |
 | [all4a-pre-resolution: Knuth's earliest Volume 4A errata (2011 to Feb 2022), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/all4a-pre-resolution/) | – | 2 | – |

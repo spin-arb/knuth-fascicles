@@ -21,6 +21,7 @@ Same section number in other works: v1 [§index Index and Glossary](https://spin
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`all2-pre.ps.gz:169`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-169) Page 737 and following (01 Jan 2011) | amendment | 2011-01-01 | v2:p737 | index | Changes to the index of Volume 2 are collected, with new entries for the people and topics of the new material. | (observed) |
+| [`all2-prepre.ps.gz:545`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-prepre-ps-gz-545) Page 735 and following (22 Aug 1997) | amendment | 1997-08-22 | v2:p735 | index | Changes to the index are collected: corrected, amended and new entries for the new material, so the changed index lines also index this list (deletions usually not shown). | (observed) |
 | [`err2.textxt:115`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-115) 2.737 and following (22.02.01) | amendment | 2022-02-01 | v2:p737 | index | Collects corrections and additions to the index (new names such as Baugh, Conner, Durant, Zlatopolski). | (observed) |
 
 ← [§app-c Index to Algorithms and Theorems](@works/v2/app-c/) · [v2 contents](@works/v2/#contents) · [§3 Random Numbers](@works/v2/3/) →

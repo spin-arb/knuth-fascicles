@@ -27,6 +27,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`all2-pre.ps.gz:58`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-pre-ps-gz-58) Page 255 line 6 (09 Apr 2015) | improvement | 2015-04-09 | v2:p255:l6 | bibliography | An abbreviation in a citation gains its period (Dept. of). | (observed) |
+| [`all2-prepre.ps.gz:162`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-prepre-ps-gz-162) Page 255 line 19 (19 Sep 2005) | improvement | 2005-09-19 | v2:p255:l19 | wording | "from different sources" becomes "from many different sources". | (observed) |
+| [`all2-prepre.ps.gz:163`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-prepre-ps-gz-163) Page 262 line -7 (18 Sep 2005) | amendment | 2005-09-18 | v2:p262:l-7 | bibliography | A reference to Berger, Bunimovich and Hill, Trans. Amer. Math. Soc. 357 (2004), is added on the leading-digit phenomenon. | (observed) |
+| [`all2-prepre.ps.gz:432`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-prepre-ps-gz-432) Page 620 near the top (25 Feb 2010) | bug | 2010-02-25 | v2:p620 | math | Near the top of p.620 a summation range and an argument F(10^k 4^k) are corrected. | (provisional) |
+| [`all2-prepre.ps.gz:433`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-prepre-ps-gz-433) Page 622 line 14 of answer 18 (22 Mar 2002) | improvement | 2002-03-22 | v2:4.2.4:ans-18 | math | An exponent in answer 18 is corrected. | (provisional) |
+| [`all2-prepre.ps.gz:434`](https://spin-arb.github.io/knuth-fascicles/errata/#all2-prepre-ps-gz-434) Page 622 answer 19 (27 Sep 1999) | bug | 1999-09-27 | v2:4.2.4:ans-19 | notation | In answer 19 logs base 10 are written without the base subscript. | (provisional) |
 | [`err2.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-42) 2.263 line $-4$ of exercise 12 (24.06.18) | amendment | 2024-06-18 | v2:4.2.4:ex-12 | notation | In exercise 12 "max" becomes "sup". | (observed) |
 
 ← [§4.2.3 Double-Precision Calculations](@works/v2/4.2.3/) · [v2 contents](@works/v2/#contents) · [§4.3 Multiple-Precision Arithmetic](@works/v2/4.3/) →
