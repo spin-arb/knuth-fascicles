@@ -20,6 +20,7 @@ Listings of all partitions of n in which each step adds 1 to one part and subtra
 |---|---|
 | defined | v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
 | defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+| defined | v4a [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/) |
 
 ## Neighbourhood
 
@@ -51,6 +52,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [concepts-combinations-partitions](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-combinations-partitions/) | `research/inventory/concepts-combinations-partitions/` | 3 observation, 1 oracle, 1 operation, 1 obstruction | 2 |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
 | [v4f3-concepts-printed: Fascicle 3 concepts located in print, facets second-read](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f3-concepts-printed/) | `research/inventory/v4f3-concepts-printed/` | 3 observation | 2 |
 
 ## Classifications

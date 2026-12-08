@@ -21,6 +21,8 @@ A Gray cycle whose transition counts (how often each coordinate changes) are as 
 | defined | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/) |
 | defined | `pf2a:7.2.1.1:thm-D` (no unit record yet) |
 | defined | `pf2a:7.2.1.1:cor-B` (no unit record yet) |
+| defined | `v4a:7.2.1.1:thm-D` (no unit record yet) |
+| defined | `v4a:7.2.1.1:cor-B` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:ex-51` (no unit record yet) |
 | occurs | `v4f2:7.2.1.1:ans-51` (no unit record yet) |
 | defines (unit record) | pf2a [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/) |
@@ -54,6 +56,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
 
 ## Classifications
 

@@ -54,6 +54,12 @@ Same section number in other works: pf3b [§7.2.1.5 Generating all set partition
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/exercises/).
 
+## Concepts
+
+- **Concept records locating it here**: [Bell numbers](https://spin-arb.github.io/knuth-fascicles/concepts/bell-number/), [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/), [Random set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/), [Restricted growth string](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-growth-string/), [Gray codes for set partitions](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition-gray-code/), [Partition of a set](https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/), [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/)
+
+Basis of the list: concepts are recorded against the draft unit pf3b:7.2.1.5; not restated here
+
 ## Cited from
 
 | Section | Reference as printed |

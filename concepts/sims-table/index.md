@@ -20,11 +20,14 @@ Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every elemen
 |---|---|
 | defined | v4f2 [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/) |
 | defined | `pf2b:7.2.1.2:lemma-S` (no unit record yet) |
+| defined | `v4a:7.2.1.2:lemma-S` (no unit record yet) |
 | occurs | `pf2b:7.2.1.2:alg-G` (no unit record yet) |
 | occurs | `pf2b:7.2.1.2:alg-H` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-36` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-37` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-43` (no unit record yet) |
+| occurs | `v4a:7.2.1.2:alg-G` (no unit record yet) |
+| occurs | `v4a:7.2.1.2:alg-H` (no unit record yet) |
 | defines (unit record) | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
 
 ## Neighbourhood
@@ -56,6 +59,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [printed-facets-second-reader: second reading of the facets on printed-work concepts](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/printed-facets-second-reader/) | `research/crosswalk/printed-facets-second-reader/` | 3 observation, 1 counterexample, 1 obstruction | 2 |
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
 
 ## Classifications
 

@@ -76,6 +76,12 @@ Same section number in other works: pf3a [§7.2.1.3 Generating all combinations]
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/exercises/).
 
+## Concepts
+
+- **Concept records locating it here**: [Binomial tree T_n](https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/), [Chase's sequence C_st](https://spin-arb.github.io/knuth-fascicles/concepts/chases-sequence/), [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/), [Combinatorial number system](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-number-system/), [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-combination/), [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/), [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/revolving-door-gray-code/), [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/concepts/shadow/)
+
+Basis of the list: concepts are recorded against the draft unit pf3a:7.2.1.3; not restated here
+
 ## Cited from
 
 | Section | Reference as printed |

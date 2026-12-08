@@ -19,6 +19,7 @@ A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols 
 |---|---|
 | defined | `v4f2:7.2.1.2:ex-111` (no unit record yet) |
 | defined | pf2b [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/) |
+| defined | v4a [§7.2.1.2 Generating all permutations](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/) |
 | occurs | `v4f2:7.2.1.2:ex-112` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-112` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-113` (no unit record yet) |
@@ -55,6 +56,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
 
 ## Classifications
 

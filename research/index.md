@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 143 investigations: their recorded findings (643), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 144 investigations: their recorded findings (648), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 143
-- **Recorded findings**: 643
-- **Tool files**: 397
-- **Cited by concept records**: 54
+- **Investigations**: 144
+- **Recorded findings**: 648
+- **Tool files**: 401
+- **Cited by concept records**: 55
 
 ## classification-crosswalk
 
@@ -119,6 +119,7 @@ The canonical records cite the investigations that established them. Each invest
 | [prefascicles-3a-3b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-3a-3b/) | 3 observation, 1 counterexample, 1 operation | 3 | – |
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |
 | [prefascicles-8b-9c-12a-14a](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-8b-9c-12a-14a/) | 4 observation, 2 operation, 2 counterexample, 1 conjecture | 3 | – |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | 5  | 4 | 53 |
 | [printed-v4f4-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-v4f4-concept-locators/) | 3  | 2 | 54 |
 | [swar-byte-comparison](https://spin-arb.github.io/knuth-fascicles/research/inventory/swar-byte-comparison/) | 1 counterexample, 1 theorem, 1 errata-candidate, 1 observation, 1 derivation, 1 next | 1 | 2 |
 | [v1-v3-contents-spans](https://spin-arb.github.io/knuth-fascicles/research/inventory/v1-v3-contents-spans/) | – | 1 | – |

@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "d2f746dcf23423cd70998537467d6ff57df191f0",
+ "generated_from": "735292f82251aa4bbf6b5e4f0f099eb41f1307b8",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -143942,7 +143942,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:alg-C",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-C"
    ],
    "occurs_in": [],
    "relations": [
@@ -143981,7 +143982,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:alg-F",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-F"
    ],
    "occurs_in": [],
    "relations": [
@@ -144041,7 +144043,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:alg-L",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-L"
    ],
    "occurs_in": [],
    "relations": [
@@ -144088,7 +144091,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:alg-R",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-R"
    ],
    "occurs_in": [],
    "relations": [
@@ -144127,7 +144131,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:alg-T",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-T"
    ],
    "occurs_in": [],
    "relations": [
@@ -144168,7 +144173,8 @@
    "defined_in": [
     "v4f3:7.2.1.4:alg-H",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:alg-H"
    ],
    "occurs_in": [],
    "relations": [
@@ -144229,7 +144235,8 @@
    "defined_in": [
     "v4f3:7.2.1.4:alg-P",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:alg-P"
    ],
    "occurs_in": [],
    "relations": [
@@ -144291,7 +144298,8 @@
    "defined_in": [
     "v4f3:7.2.1.5:alg-H",
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5:alg-H"
    ],
    "occurs_in": [],
    "relations": [
@@ -144351,7 +144359,8 @@
    "defined_in": [
     "v4f3:7.2.1.5:alg-M",
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5:alg-M"
    ],
    "occurs_in": [],
    "relations": [
@@ -151384,7 +151393,9 @@
     "pf2b:7.2.1.2:alg-T",
     "pf2b:7.2.1.2:alg-X",
     "v4f2:7.2.1.2:ex-31",
-    "v4f2:7.2.1.2:ans-27"
+    "v4f2:7.2.1.2:ans-27",
+    "v4a:7.2.1.2:alg-T",
+    "v4a:7.2.1.2:alg-X"
    ],
    "relations": [],
    "facets": [
@@ -152097,7 +152108,9 @@
    "defined_in": [
     "v4f2:7.2.1.1",
     "pf2a:7.2.1.1:thm-D",
-    "pf2a:7.2.1.1:cor-B"
+    "pf2a:7.2.1.1:cor-B",
+    "v4a:7.2.1.1:thm-D",
+    "v4a:7.2.1.1:cor-B"
    ],
    "occurs_in": [
     "v4f2:7.2.1.1:ex-51",
@@ -153167,7 +153180,8 @@
    "summary": "The number of partitions of an n-element set, written varpi_n (pf3b p.28); computed by C. S. Peirce's triangle (12) and its recurrence (13), satisfying Matsunaga's recurrence (14) and W. A. Whitworth's exponential generating function exp(e^z - 1) (15) (pp.28-29), Dobinski's series (16) (p.29), and estimated by the saddle point method (pp.29-33). Kramp's 1796 table erred at the coefficient 115975 (p.29).",
    "defined_in": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "occurs_in": [],
    "relations": [],
@@ -153839,7 +153853,8 @@
    "summary": "The trees T_n in which T_n is T_{n-1} with an extra copy of T_{n-1} attached (pf3a p.6, eq. (21)), so level t has C(n,t) nodes and root-to-node label paths list the t-combinations in lexicographic order; Algorithms 7.2.1.3L and T traverse one level, and Algorithm F explores the tree in preorder (pp.6-7).",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [],
    "relations": [
@@ -155976,7 +155991,8 @@
     "pf2b:7.2.1.2:thm-R",
     "v4f2:7.2.1.2:ex-112",
     "v4f2:7.2.1.2:ans-73",
-    "v4f2:7.2.1.2:ans-74"
+    "v4f2:7.2.1.2:ans-74",
+    "v4a:7.2.1.2:thm-R"
    ],
    "relations": [],
    "facets": [
@@ -156144,7 +156160,8 @@
    "summary": "The near-perfect genlex listings A_st, B_st found by Phillip J. Chase in 1976 (pf3a p.11), combined into the sequence C_st that Algorithm 7.2.1.3C generates (pp.12-13); its index form expands into 'endo-order' (even numbers decreasing, then odd, Stanley's name, p.14), and it yields near-perfect permutations of any multiset (pp.14-15).",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [],
    "relations": [
@@ -156767,7 +156784,8 @@
    "summary": "A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabulated for s = t = 3 in Table 1 (pp.2-3).",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [
     "pf3b:7.2.1.4"
@@ -156906,7 +156924,8 @@
    "summary": "Every nonnegative N is written uniquely as a sum of binomial coefficients C(c_t,t)+...+C(c_1,1) with c_t > ... > c_1 >= 0; Theorem 7.2.1.3L shows this sum is the rank of c_t...c_1 in lexicographic order (pf3a p.6, eq. (20)), with a citation to Ernesto Pascal (1887). An 'alternating' variant ranks combinations in revolving-door order (p.9).",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [],
    "relations": [
@@ -157485,7 +157504,8 @@
    "summary": "The partition obtained by transposing the rows and columns of a Ferrers diagram, so conjugation swaps 'number of parts' with 'largest part' (pf3b p.4, Fig. 28(b)); it explains Algorithm 7.2.1.4H's behaviour and makes H a dual of Algorithm 7.2.1.4P.",
    "defined_in": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "relations": [
@@ -161904,7 +161924,8 @@
    "summary": "The array of n dots with a_j dots in row j that pictures a partition, named after N. M. Ferrers (1853); its largest square subarray is the Durfee square, after W. P. Durfee (1882) (pf3b p.3, Fig. 28). Replacing dots by boxes gives the tableau shape behind the rim representation (p.4).",
    "defined_in": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "relations": [
@@ -162302,7 +162323,10 @@
    "occurs_in": [
     "pf2a:7.2.1.1:alg-L",
     "pf2a:7.2.1.1:alg-H",
-    "pf2a:7.2.1.1:alg-K"
+    "pf2a:7.2.1.1:alg-K",
+    "v4a:7.2.1.1:alg-L",
+    "v4a:7.2.1.1:alg-H",
+    "v4a:7.2.1.1:alg-K"
    ],
    "relations": [
     {
@@ -163902,7 +163926,8 @@
    "summary": "A listing v_0..v_{2^n-1} of all binary n-tuples with v_k adjacent to v_{k+1} in the n-cube for 0 <= k < 2^n - 1 (the bound as corrected by err4f2.textxt:22): a Hamiltonian path, which need not close into a Gray cycle; treated in the starred subsection 'Binary Gray paths'.",
    "defined_in": [
     "v4f2:7.2.1.1",
-    "pf2a:7.2.1.1"
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
    ],
    "occurs_in": [
     "v4f2:7.2.1.1:ex-75"
@@ -165367,7 +165392,8 @@
    "summary": "A way to write n as a sum of positive integers without regard to order, formally a nonincreasing sequence a_1 >= a_2 >= ... summing to n; the number of nonzero terms is its number of parts (pf3b p.1). Other representations: part counts c_1...c_n (p.3), Ferrers diagrams, conjugates, and the rim as an (n,n)-combination with n inversions (pp.3-5). Five of Stanley's Twelvefold Way entries involve partitions (pp.0-1).",
    "defined_in": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [
     "pf3b:7.2.1.5"
@@ -167814,7 +167840,10 @@
     "pf2a:7.2.1.1:alg-H",
     "pf2a:7.2.1.1:alg-K",
     "v4f2:7.2.1.1:ans-15",
-    "v4f2:7.2.1.1:ans-91"
+    "v4f2:7.2.1.1:ans-91",
+    "v4a:7.2.1.1:alg-L",
+    "v4a:7.2.1.1:alg-H",
+    "v4a:7.2.1.1:alg-K"
    ],
    "relations": [],
    "facets": [
@@ -168076,7 +168105,13 @@
     "pf3b:7.2.1.4:ex-57",
     "pf3b:7.2.1.4:ex-58",
     "pf3b:7.2.1.4:ex-63",
-    "pf3b:7.2.1.4:fig-32"
+    "pf3b:7.2.1.4:fig-32",
+    "v4a:7.2.1.4:ex-54",
+    "v4a:7.2.1.4:ex-55",
+    "v4a:7.2.1.4:ex-56",
+    "v4a:7.2.1.4:ex-57",
+    "v4a:7.2.1.4:ex-58",
+    "v4a:7.2.1.4:ex-63"
    ],
    "relations": [
     {
@@ -170961,7 +170996,8 @@
    "summary": "A binary Gray path whose weights never fall back by more than one level: nu(v_k) <= nu(v_{k+2}) throughout (Eq. (31)); Savage and Winkler's construction appears in exercises 73-74, and err4f2 corrects answer 74's distance estimate and renames the steps of answer 73's algorithm.",
    "defined_in": [
     "v4f2:7.2.1.1",
-    "pf2a:7.2.1.1"
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
    ],
    "occurs_in": [
     "v4f2:7.2.1.1:ans-73",
@@ -171638,7 +171674,8 @@
    "summary": "A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)); counted by Bernoulli's generating-function argument (Ars Conjectandi, 1713) and equivalent to bounded compositions, which are special contingency tables (pp.16-18). Combinations with repetition of s+1 kinds (p.2, eqs. (6)-(7)) are the unbounded case.",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [],
    "relations": [
@@ -171695,7 +171732,8 @@
    "summary": "Ways to split a multiset into submultisets, equivalently to write a vector of nonnegative integers as a sum of such vectors; integer and set partitions are its two extreme cases, P. A. MacMahon began the subject, and p(n_1,...,n_m) counts them (pf3b pp.38-39, values (55)). Algorithm 7.2.1.5M generates them, and they connect with radix sorting (p.40).",
    "defined_in": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "occurs_in": [],
    "relations": [
@@ -171980,7 +172018,8 @@
    "summary": "A hierarchy of Gray-code conditions on listings of (s,t)-combinations: genlex (common prefixes consecutive; name from Timothy Walsh, pf3a p.9), homogeneous (one index c_j changes per step, p.10), near-perfect (every step is 01<->10 or 001<->100, i.e. one c_j moves by at most 2, p.11) and perfect (every step 01<->10, p.15). Theorem 7.2.1.3N counts the near-perfect genlex listings; Theorem 7.2.1.3P says when perfect ones exist.",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [],
    "relations": [
@@ -174043,7 +174082,8 @@
    "summary": "The number of partitions of n, with Euler's generating function P(z) = prod 1/(1-z^k) (pf3b p.5), the pentagonal recurrence (20) (p.6), growth of order A^sqrt(n)/n, Dedekind's functional equation (Theorem 7.2.1.4D) and the Hardy-Ramanujan-Rademacher convergent series (p.8); p(100) = 190,569,292 (p.9).",
    "defined_in": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [
     "pf3b:7.2.1.5"
@@ -174114,7 +174154,8 @@
    "summary": "Listings of all partitions of n in which each step adds 1 to one part and subtracts 1 from another, i.e. moves one Ferrers dot (pf3b p.15); there are 52 for n = 7 and 2,291,100,484 for n = 10, and Carla D. Savage (1989) gave recursive paths L(m,n), M(m,n), patched around the anomaly L(4,6) (pp.15-17, Theorem 7.2.1.4S).",
    "defined_in": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "relations": [
@@ -174154,7 +174195,8 @@
    "summary": "The count of partitions of n with exactly m parts, Knuth's bracket notation introduced on pf3b p.9 with its recurrence and triangle (Table 2); by conjugation it equals the count with largest part m (p.4). Algorithm 7.2.1.4H generates these partitions; Theorem 7.2.1.4E describes the typical number of parts.",
    "defined_in": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "relations": [
@@ -174353,7 +174395,8 @@
    "summary": "Euler's identity that prod (1 - z^k) has only coefficients 0 and +-1, at the generalised pentagonal exponents (pf3b p.5, eq. (18)), with a Ferrers-diagram proof in exercise 5.1.1-14; it yields the recurrence (20) for p(n) (p.6).",
    "defined_in": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "occurs_in": [],
    "relations": [],
@@ -176832,7 +176875,8 @@
    "summary": "The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. Stam's 1983 method samples one by drawing a number M of urns and n uniform digits below M (p.38).",
    "defined_in": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "occurs_in": [],
    "relations": [
@@ -177884,7 +177928,8 @@
    "summary": "A string a_1...a_n with a_1 = 0 and a_{j+1} <= 1 + max(a_1..a_j), which encodes a set partition by giving each element the number of its block in order of first appearance (pf3b p.26, condition (4)); Algorithm 7.2.1.5H generates them and the set-partition Gray codes change one digit at a time (p.27).",
    "defined_in": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "occurs_in": [],
    "relations": [
@@ -178059,7 +178104,8 @@
    "summary": "A listing of all (s,t)-combinations in which each step moves one element out and another in; the subsequence of Gray binary code with exactly t 1s is one (pf3a p.8, recurrence (25)), credited to Tang and Liu (1973), with a loopless implementation by Bitner, Ehrlich and Reingold; in index form it is the alternating lexicographic order generated by Algorithm 7.2.1.3R (p.9). It is genlex but not homogeneous (p.10).",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [],
    "relations": [
@@ -179414,7 +179460,8 @@
    "summary": "Listings of restricted growth strings that change one digit per step: Gideon Ehrlich's (1973) scheme appends digits alternately upward and downward, and Frank Ruskey's (1993) recursions do the same for partitions with exactly m blocks; in both, a changed digit moves by 1 or jumps between its extreme values (pf3b pp.27-28).",
    "defined_in": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "occurs_in": [],
    "relations": [
@@ -179469,7 +179516,8 @@
    "summary": "A way to write a set as a union of nonempty disjoint blocks; equivalent to an equivalence relation (Section 2.3.3) and encoded canonically by a restricted growth string (pf3b pp.25-26). Appears as coalitions, cache-hit patterns and rhyme schemes (p.26).",
    "defined_in": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "occurs_in": [],
    "relations": [
@@ -179624,7 +179672,8 @@
    "summary": "The shadow of a t-combination is the set of its (t-1)-element subsets, and the shadow of a family A the union of its members' shadows; the upper shadow adds one element from a universe U; both apply to multicombinations too (pf3a p.18). Minimal shadow sizes are given by Kruskal's function kappa_t N (p.19) and approximated with Takagi's function (p.20, Fig. 27).",
    "defined_in": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "occurs_in": [],
    "relations": [
@@ -180052,14 +180101,17 @@
    "summary": "Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every element of a permutation group is uniquely a product of one member of each; Lemma S characterises them, and they parameterise the general permutation generator Algorithm 7.2.1.2G and its dual H.",
    "defined_in": [
     "v4f2:7.2.1.2",
-    "pf2b:7.2.1.2:lemma-S"
+    "pf2b:7.2.1.2:lemma-S",
+    "v4a:7.2.1.2:lemma-S"
    ],
    "occurs_in": [
     "pf2b:7.2.1.2:alg-G",
     "pf2b:7.2.1.2:alg-H",
     "v4f2:7.2.1.2:ans-36",
     "v4f2:7.2.1.2:ans-37",
-    "v4f2:7.2.1.2:ans-43"
+    "v4f2:7.2.1.2:ans-43",
+    "v4a:7.2.1.2:alg-G",
+    "v4a:7.2.1.2:alg-H"
    ],
    "relations": [],
    "facets": [
@@ -180700,7 +180752,8 @@
    "summary": "The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estimates them uniformly in m by the saddle point method (an asymptotic expansion first obtained by Moser and Wyman, 1957), locates the block count of the largest one (eq. (47)) and compares it with the Bell number.",
    "defined_in": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "occurs_in": [],
    "relations": [
@@ -184463,7 +184516,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:thm-K",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-K"
    ],
    "occurs_in": [],
    "relations": [
@@ -184531,7 +184585,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:thm-L",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-L"
    ],
    "occurs_in": [],
    "relations": [
@@ -184592,7 +184647,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:thm-M",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-M"
    ],
    "occurs_in": [],
    "relations": [
@@ -184659,7 +184715,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:thm-N",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-N"
    ],
    "occurs_in": [],
    "relations": [
@@ -184698,7 +184755,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:thm-P",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-P"
    ],
    "occurs_in": [],
    "relations": [
@@ -184739,7 +184797,8 @@
    "defined_in": [
     "v4f3:7.2.1.3:thm-W",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-W"
    ],
    "occurs_in": [],
    "relations": [
@@ -184779,7 +184838,8 @@
    "defined_in": [
     "v4f3:7.2.1.4:thm-C",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-C"
    ],
    "occurs_in": [],
    "relations": [
@@ -184841,7 +184901,8 @@
    "defined_in": [
     "v4f3:7.2.1.4:thm-D",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-D"
    ],
    "occurs_in": [],
    "relations": [
@@ -184896,7 +184957,8 @@
    "defined_in": [
     "v4f3:7.2.1.4:thm-E",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-E"
    ],
    "occurs_in": [],
    "relations": [
@@ -184942,7 +185004,8 @@
    "defined_in": [
     "v4f3:7.2.1.4:thm-H",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-H"
    ],
    "occurs_in": [],
    "relations": [
@@ -184981,7 +185044,8 @@
    "defined_in": [
     "v4f3:7.2.1.4:thm-S",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-S"
    ],
    "occurs_in": [],
    "relations": [
@@ -188544,7 +188608,8 @@
    "summary": "A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols whose successive windows correspond one-to-one with the permutations; err4f2 adds Williams's explicit constructions as exercise and answer 112 (via Hamiltonian cycles in a two-generator Cayley graph) and moves the counting problem to exercise 113.",
    "defined_in": [
     "v4f2:7.2.1.2:ex-111",
-    "pf2b:7.2.1.2"
+    "pf2b:7.2.1.2",
+    "v4a:7.2.1.2"
    ],
    "occurs_in": [
     "v4f2:7.2.1.2:ex-112",
@@ -188772,7 +188837,8 @@
    "summary": "The orthogonal +-1 step functions w_k(x) on [0,1), expressed by Eq. (17) as products of Rademacher functions through the Gray digits of k, with the Walsh matrix and Walsh transform; Paley functions and Sylvester's construction follow in exercises 33-39.",
    "defined_in": [
     "v4f2:7.2.1.1:eq-17",
-    "pf2a:7.2.1.1"
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
    ],
    "occurs_in": [
     "v4f2:7.2.1.1:ans-36",
@@ -245688,6 +245754,46 @@
     "research/inventory/prefascicles-8b-9c-12a-14a/tools/records_pf.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-8b-9c-12a-14a/"
+  },
+  {
+   "path": "research/inventory/printed-7-2-1-concept-locators/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--printed-7-2-1-concept-locators",
+   "log": "research/inventory/printed-7-2-1-concept-locators/LOG.md",
+   "findings": [
+    {
+     "finding": "All 53 concept records drafted in pre-fascicles 2a, 2b, 3a or 3b (Sections 7.2.1.1-7.2.1.5) that lacked a Volume 4A locator now name one: 40 printed items on 27 records (Algorithms, Theorems, Lemma S and six exercises) and 26 sections; 3 section placements stay unknown (combination in 7.2.1.4; integer-partition and partition-function in 7.2.1.5), where the record locates no page of that section.",
+     "evidence": "data/locators.tsv; tools/locate.py",
+     "standing": "provisional (3 item locators observed through errata: 7.2.1.3 Algorithm R and Theorem W, 7.2.1.4 exercise 58)"
+    },
+    {
+     "finding": "Thirty of these records, built from the printed Fascicles 2 and 3, carry no draft content pages; their v4a placement is carried from the located defining pages of v4f3-concepts-printed (22) or the draft pages of the items they name (4).",
+     "evidence": "data/locators.tsv basis column; research/inventory/v4f3-concepts-printed/data/defining-pages.tsv",
+     "standing": "provisional"
+    },
+    {
+     "finding": "Every item locator is an item of the v4a unit record with the same draft item and printed page (40/40), and every algorithm/theorem record's letter matches its printed item (20/20).",
+     "evidence": "data/item-check.tsv; tools/check_items.py",
+     "standing": "observed"
+    },
+    {
+     "finding": "Every section locator carried from a text page lies inside the printed section's span as the publisher's contents give it (23/23); the 3 carried from answer pages are not checkable this way.",
+     "evidence": "data/span-check.tsv; tools/span_check.py; inventory/units/v4a/7.2.1.N.toml pages",
+     "standing": "observed"
+    },
+    {
+     "finding": "The err4a index amendments that cite 7.2.1.1-7.2.1.5 pages give exact agreement at p.362 (revolving-door Gray codes), p.376 (discrete torus, Theorem W) and p.395 (Euler: partition function, pentagonal number theorem); no row contradicts an offset.",
+     "evidence": "data/index-check.tsv; sources/knuth/errata/err4a.textxt:1001,1004,1113",
+     "standing": "observed"
+    }
+   ],
+   "tools": [
+    "research/inventory/printed-7-2-1-concept-locators/tools/check_items.py",
+    "research/inventory/printed-7-2-1-concept-locators/tools/index_check.py",
+    "research/inventory/printed-7-2-1-concept-locators/tools/locate.py",
+    "research/inventory/printed-7-2-1-concept-locators/tools/span_check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/"
   },
   {
    "path": "research/inventory/printed-v4f4-concept-locators/",

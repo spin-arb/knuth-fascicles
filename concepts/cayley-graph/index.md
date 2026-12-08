@@ -23,6 +23,7 @@ For a permutation group G with generators alpha_1..alpha_k, the directed graph o
 | occurs | `v4f2:7.2.1.2:ex-112` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-73` (no unit record yet) |
 | occurs | `v4f2:7.2.1.2:ans-74` (no unit record yet) |
+| occurs | `v4a:7.2.1.2:thm-R` (no unit record yet) |
 | uses (unit record) | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 
 ## Neighbourhood
@@ -58,6 +59,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [printed-facets-second-reader: second reading of the facets on printed-work concepts](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/printed-facets-second-reader/) | `research/crosswalk/printed-facets-second-reader/` | 3 observation, 1 counterexample, 1 obstruction | 2 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
 
 ## Classifications
 

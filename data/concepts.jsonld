@@ -3880,12 +3880,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:alg-C",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-C"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -3936,12 +3938,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:alg-F",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-F"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -4022,12 +4026,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:alg-L",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-L"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -4090,12 +4096,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:alg-R",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-R"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -4146,12 +4154,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:alg-T",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:alg-T"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -4205,12 +4215,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4:alg-H",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:alg-H"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -4293,12 +4305,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4:alg-P",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:alg-P"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -4382,12 +4396,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5:alg-H",
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5:alg-H"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -4468,12 +4484,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5:alg-M",
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5:alg-M"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -14139,7 +14157,9 @@
     "pf2b:7.2.1.2:alg-T",
     "pf2b:7.2.1.2:alg-X",
     "v4f2:7.2.1.2:ex-31",
-    "v4f2:7.2.1.2:ans-27"
+    "v4f2:7.2.1.2:ans-27",
+    "v4a:7.2.1.2:alg-T",
+    "v4a:7.2.1.2:alg-X"
    ],
    "skos:exactMatch": [
     "wikipedia:en:Verbal_arithmetic",
@@ -15105,12 +15125,16 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
     "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1",
     "pf2a:7.2.1.1:thm-D",
-    "pf2a:7.2.1.1:cor-B"
+    "pf2a:7.2.1.1:cor-B",
+    "v4a:7.2.1.1:thm-D",
+    "v4a:7.2.1.1:cor-B"
    ],
    "kf:occursInRecord": [
     "v4f2:7.2.1.1:ex-51",
@@ -16547,11 +16571,13 @@
    "skos:scopeNote": "The number of partitions of an n-element set, written varpi_n (pf3b p.28); computed by C. S. Peirce's triangle (12) and its recurrence (13), satisfying Matsunaga's recurrence (14) and W. A. Whitworth's exponential generating function exp(e^z - 1) (15) (pp.28-29), Dobinski's series (16) (p.29), and estimated by the saddle point method (pp.29-33). Kramp's 1796 table erred at the coefficient 115975 (p.29).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -17432,11 +17458,13 @@
    "skos:scopeNote": "The trees T_n in which T_n is T_{n-1} with an extra copy of T_{n-1} attached (pf3a p.6, eq. (21)), so level t has C(n,t) nodes and root-to-node label paths list the t-combinations in lexicographic order; Algorithms 7.2.1.3L and T traverse one level, and Algorithm F explores the tree in preorder (pp.6-7).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:closeMatch": [
@@ -20318,7 +20346,8 @@
     "pf2b:7.2.1.2:thm-R",
     "v4f2:7.2.1.2:ex-112",
     "v4f2:7.2.1.2:ans-73",
-    "v4f2:7.2.1.2:ans-74"
+    "v4f2:7.2.1.2:ans-74",
+    "v4a:7.2.1.2:thm-R"
    ],
    "skos:exactMatch": [
     "wikipedia:en:Cayley_graph",
@@ -20543,11 +20572,13 @@
    "skos:scopeNote": "The near-perfect genlex listings A_st, B_st found by Phillip J. Chase in 1976 (pf3a p.11), combined into the sequence C_st that Algorithm 7.2.1.3C generates (pp.12-13); its index form expands into 'endo-order' (even numbers decreasing, then odd, Stanley's name, p.14), and it yields near-perfect permutations of any multiset (pp.14-15).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -21386,11 +21417,13 @@
    "skos:scopeNote": "A choice of t of n things, written (s,t)-combination with s = n - t to stress the symmetry (pf3a p.1); the text treats it in at least eight equivalent guises: bit strings with s 0s and t 1s, index lists c_t...c_1, dual lists, multicombinations, two kinds of compositions and lattice paths, all tabulated for s = t = 3 in Table 1 (pp.2-3).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [
     "pf3b:7.2.1.4"
@@ -21581,11 +21614,13 @@
    "skos:scopeNote": "Every nonnegative N is written uniquely as a sum of binomial coefficients C(c_t,t)+...+C(c_1,1) with c_t > ... > c_1 >= 0; Theorem 7.2.1.3L shows this sum is the rank of c_t...c_1 in lexicographic order (pf3a p.6, eq. (20)), with a citation to Ernesto Pascal (1887). An 'alternating' variant ranks combinations in revolving-door order (p.9).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -22382,11 +22417,13 @@
    "skos:scopeNote": "The partition obtained by transposing the rows and columns of a Ferrers diagram, so conjugation swaps 'number of parts' with 'largest part' (pf3b p.4, Fig. 28(b)); it explains Algorithm 7.2.1.4H's behaviour and makes H a dual of Algorithm 7.2.1.4P.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -28408,11 +28445,13 @@
    "skos:scopeNote": "The array of n dots with a_j dots in row j that pictures a partition, named after N. M. Ferrers (1853); its largest square subarray is the Durfee square, after W. P. Durfee (1882) (pf3b p.3, Fig. 28). Replacing dots by boxes gives the tableau shape behind the rim representation (p.4).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -28956,7 +28995,10 @@
    "kf:occursInRecord": [
     "pf2a:7.2.1.1:alg-L",
     "pf2a:7.2.1.1:alg-H",
-    "pf2a:7.2.1.1:alg-K"
+    "pf2a:7.2.1.1:alg-K",
+    "v4a:7.2.1.1:alg-L",
+    "v4a:7.2.1.1:alg-H",
+    "v4a:7.2.1.1:alg-K"
    ],
    "skos:broadMatch": [
     "msc2020:68R05"
@@ -31137,11 +31179,13 @@
    "skos:scopeNote": "A listing v_0..v_{2^n-1} of all binary n-tuples with v_k adjacent to v_{k+1} in the n-cube for 0 <= k < 2^n - 1 (the bound as corrected by err4f2.textxt:22): a Hamiltonian path, which need not close into a Gray cycle; treated in the starred subsection 'Binary Gray paths'.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1",
-    "pf2a:7.2.1.1"
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
    ],
    "kf:occursInRecord": [
     "v4f2:7.2.1.1:ex-75"
@@ -33103,11 +33147,13 @@
    "skos:scopeNote": "A way to write n as a sum of positive integers without regard to order, formally a nonincreasing sequence a_1 >= a_2 >= ... summing to n; the number of nonzero terms is its number of parts (pf3b p.1). Other representations: part counts c_1...c_n (p.3), Ferrers diagrams, conjugates, and the rim as an (n,n)-combination with n inversions (pp.3-5). Five of Stanley's Twelvefold Way entries involve partitions (pp.0-1).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [
     "pf3b:7.2.1.5"
@@ -36436,7 +36482,10 @@
     "pf2a:7.2.1.1:alg-H",
     "pf2a:7.2.1.1:alg-K",
     "v4f2:7.2.1.1:ans-15",
-    "v4f2:7.2.1.1:ans-91"
+    "v4f2:7.2.1.1:ans-91",
+    "v4a:7.2.1.1:alg-L",
+    "v4a:7.2.1.1:alg-H",
+    "v4a:7.2.1.1:alg-K"
    ],
    "skos:exactMatch": [
     "wikipedia:en:Loopless_algorithm",
@@ -36790,7 +36839,13 @@
     "pf3b:7.2.1.4:ex-57",
     "pf3b:7.2.1.4:ex-58",
     "pf3b:7.2.1.4:ex-63",
-    "pf3b:7.2.1.4:fig-32"
+    "pf3b:7.2.1.4:fig-32",
+    "v4a:7.2.1.4:ex-54",
+    "v4a:7.2.1.4:ex-55",
+    "v4a:7.2.1.4:ex-56",
+    "v4a:7.2.1.4:ex-57",
+    "v4a:7.2.1.4:ex-58",
+    "v4a:7.2.1.4:ex-63"
    ],
    "skos:exactMatch": [
     "wikidata:Q5290288",
@@ -40651,11 +40706,13 @@
    "skos:scopeNote": "A binary Gray path whose weights never fall back by more than one level: nu(v_k) <= nu(v_{k+2}) throughout (Eq. (31)); Savage and Winkler's construction appears in exercises 73-74, and err4f2 corrects answer 74's distance estimate and renames the steps of answer 73's algorithm.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.1/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1",
-    "pf2a:7.2.1.1"
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
    ],
    "kf:occursInRecord": [
     "v4f2:7.2.1.1:ans-73",
@@ -41555,11 +41612,13 @@
    "skos:scopeNote": "A t-element submultiset of a multiset (pf3a p.16, the 37 five-ball draws of (51)); counted by Bernoulli's generating-function argument (Ars Conjectandi, 1713) and equivalent to bounded compositions, which are special contingency tables (pp.16-18). Combinations with repetition of s+1 kinds (p.2, eqs. (6)-(7)) are the unbounded case.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -41638,11 +41697,13 @@
    "skos:scopeNote": "Ways to split a multiset into submultisets, equivalently to write a vector of nonnegative integers as a sum of such vectors; integer and set partitions are its two extreme cases, P. A. MacMahon began the subject, and p(n_1,...,n_m) counts them (pf3b pp.38-39, values (55)). Algorithm 7.2.1.5M generates them, and they connect with radix sorting (p.40).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -42031,11 +42092,13 @@
    "skos:scopeNote": "A hierarchy of Gray-code conditions on listings of (s,t)-combinations: genlex (common prefixes consecutive; name from Timothy Walsh, pf3a p.9), homogeneous (one index c_j changes per step, p.10), near-perfect (every step is 01<->10 or 001<->100, i.e. one c_j moves by at most 2, p.11) and perfect (every step 01<->10, p.15). Theorem 7.2.1.3N counts the near-perfect genlex listings; Theorem 7.2.1.3P says when perfect ones exist.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -44825,11 +44888,13 @@
    "skos:scopeNote": "The number of partitions of n, with Euler's generating function P(z) = prod 1/(1-z^k) (pf3b p.5), the pentagonal recurrence (20) (p.6), growth of order A^sqrt(n)/n, Dedekind's functional equation (Theorem 7.2.1.4D) and the Hardy-Ramanujan-Rademacher convergent series (p.8); p(100) = 190,569,292 (p.9).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [
     "pf3b:7.2.1.5"
@@ -44926,11 +44991,13 @@
    "skos:scopeNote": "Listings of all partitions of n in which each step adds 1 to one part and subtracts 1 from another, i.e. moves one Ferrers dot (pf3b p.15); there are 52 for n = 7 and 2,291,100,484 for n = 10, and Carla D. Savage (1989) gave recursive paths L(m,n), M(m,n), patched around the anomaly L(4,6) (pp.15-17, Theorem 7.2.1.4S).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -44985,11 +45052,13 @@
    "skos:scopeNote": "The count of partitions of n with exactly m parts, Knuth's bracket notation introduced on pf3b p.9 with its recurrence and triangle (Table 2); by conjugation it equals the count with largest part m (p.4). Algorithm 7.2.1.4H generates these partitions; Theorem 7.2.1.4E describes the typical number of parts.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:closeMatch": [
@@ -45264,11 +45333,13 @@
    "skos:scopeNote": "Euler's identity that prod (1 - z^k) has only coefficients 0 and +-1, at the generalised pentagonal exponents (pf3b p.5, eq. (18)), with a Ferrers-diagram proof in exercise 5.1.1-14; it yields the recurrence (20) for p(n) (p.6).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -48632,11 +48703,13 @@
    "skos:scopeNote": "The typical shape of a uniformly random partition of an n-set (pf3b pp.36-38, Fig. 35): the numbers of k-blocks behave roughly like independent counts with small variance, and the largest block and the block containing element 1 have simple limiting laws (Haigh, Sachkov, Yakubovich, Pittel); A. J. Stam's 1983 method samples one by drawing a number M of urns and n uniform digits below M (p.38).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -50066,11 +50139,13 @@
    "skos:scopeNote": "A string a_1...a_n with a_1 = 0 and a_{j+1} <= 1 + max(a_1..a_j), which encodes a set partition by giving each element the number of its block in order of first appearance (pf3b p.26, condition (4)); Algorithm 7.2.1.5H generates them and the set-partition Gray codes change one digit at a time (p.27).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -50306,11 +50381,13 @@
    "skos:scopeNote": "A listing of all (s,t)-combinations in which each step moves one element out and another in; the subsequence of Gray binary code with exactly t 1s is one (pf3a p.8, recurrence (25)), credited to Tang and Liu (1973), with a loopless implementation by Bitner, Ehrlich and Reingold; in index form it is the alternating lexicographic order generated by Algorithm 7.2.1.3R (p.9). It is genlex but not homogeneous (p.10).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -52153,11 +52230,13 @@
    "skos:scopeNote": "Listings of restricted growth strings that change one digit per step: Gideon Ehrlich's (1973) scheme appends digits alternately upward and downward, and Frank Ruskey's (1993) recursions do the same for partitions with exactly m blocks; in both, a changed digit moves by 1 or jumps between its extreme values (pf3b pp.27-28).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -52232,11 +52311,13 @@
    "skos:scopeNote": "A way to write a set as a union of nonempty disjoint blocks; equivalent to an equivalence relation (Section 2.3.3) and encoded canonically by a restricted growth string (pf3b pp.25-26). Appears as coalitions, cache-hit patterns and rhyme schemes (p.26).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -52449,11 +52530,13 @@
    "skos:scopeNote": "The shadow of a t-combination is the set of its (t-1)-element subsets, and the shadow of a family A the union of its members' shadows; the upper shadow adds one element from a universe U; both apply to multicombinations too (pf3a p.18). Minimal shadow sizes are given by Kruskal's function kappa_t N (p.19) and approximated with Takagi's function (p.20, Fig. 27).",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.3/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -53031,18 +53114,22 @@
    "skos:scopeNote": "Sets S_1..S_{n-1} of permutations (after Charles C. Sims) such that every element of a permutation group is uniquely a product of one member of each; Lemma S characterises them, and they parameterise the general permutation generator Algorithm 7.2.1.2G and its dual H.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/7.2.1.2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2",
-    "pf2b:7.2.1.2:lemma-S"
+    "pf2b:7.2.1.2:lemma-S",
+    "v4a:7.2.1.2:lemma-S"
    ],
    "kf:occursInRecord": [
     "pf2b:7.2.1.2:alg-G",
     "pf2b:7.2.1.2:alg-H",
     "v4f2:7.2.1.2:ans-36",
     "v4f2:7.2.1.2:ans-37",
-    "v4f2:7.2.1.2:ans-43"
+    "v4f2:7.2.1.2:ans-43",
+    "v4a:7.2.1.2:alg-G",
+    "v4a:7.2.1.2:alg-H"
    ],
    "skos:relatedMatch": [
     "wikipedia:en:Schreier–Sims_algorithm",
@@ -53916,11 +54003,13 @@
    "skos:scopeNote": "The number of partitions of an n-set into exactly m blocks; pf3b pp.34-36 estimates them uniformly in m by the saddle point method (an asymptotic expansion first obtained by Moser and Wyman, 1957), locates the block count of the largest one (eq. (47)) and compares it with the Bell number.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.5/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.5/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.5/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.5",
-    "pf3b:7.2.1.5"
+    "pf3b:7.2.1.5",
+    "v4a:7.2.1.5"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -58981,12 +59070,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:thm-K",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-K"
    ],
    "kf:occursInRecord": [],
    "skos:exactMatch": [
@@ -59080,12 +59171,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:thm-L",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-L"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -59168,12 +59261,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:thm-M",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-M"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -59265,12 +59360,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:thm-N",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-N"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -59323,12 +59420,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:thm-P",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-P"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -59384,12 +59483,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.3/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3a/7.2.1.3/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.3:thm-W",
     "v4f3:7.2.1.3",
-    "pf3a:7.2.1.3"
+    "pf3a:7.2.1.3",
+    "v4a:7.2.1.3:thm-W"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -59443,12 +59544,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4:thm-C",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-C"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -59532,12 +59635,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4:thm-D",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-D"
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
@@ -59612,12 +59717,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4:thm-E",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-E"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -59680,12 +59787,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4:thm-H",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-H"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -59736,12 +59845,14 @@
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/"
    ],
    "kf:definedInRecord": [
     "v4f3:7.2.1.4:thm-S",
     "v4f3:7.2.1.4",
-    "pf3b:7.2.1.4"
+    "pf3b:7.2.1.4",
+    "v4a:7.2.1.4:thm-S"
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
@@ -64566,11 +64677,13 @@
    "skos:scopeNote": "A permutation analog of a de Bruijn cycle (exercise 111): a cycle of n! symbols whose successive windows correspond one-to-one with the permutations; err4f2 adds Williams's explicit constructions as exercise and answer 112 (via Hamiltonian cycles in a two-generator Cayley graph) and moves the counting problem to exercise 113.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2b/7.2.1.2/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.2/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.2:ex-111",
-    "pf2b:7.2.1.2"
+    "pf2b:7.2.1.2",
+    "v4a:7.2.1.2"
    ],
    "kf:occursInRecord": [
     "v4f2:7.2.1.2:ex-112",
@@ -64882,11 +64995,13 @@
    "skos:scopeNote": "The orthogonal +-1 step functions w_k(x) on [0,1), expressed by Eq. (17) as products of Rademacher functions through the Gray digits of k, with the Walsh matrix and Walsh transform; Paley functions and Sylvester's construction follow in exercises 33-39.",
    "kf:definedIn": [
     "https://spin-arb.github.io/knuth-fascicles/works/v4f2/",
-    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/"
+    "https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/",
+    "https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.1/"
    ],
    "kf:definedInRecord": [
     "v4f2:7.2.1.1:eq-17",
-    "pf2a:7.2.1.1"
+    "pf2a:7.2.1.1",
+    "v4a:7.2.1.1"
    ],
    "kf:occursInRecord": [
     "v4f2:7.2.1.1:ans-36",

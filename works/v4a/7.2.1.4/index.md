@@ -67,6 +67,12 @@ Same section number in other works: pf3b [§7.2.1.4 Generating all partitions](h
 
 Every exercise is listed with its page, rating and answer page on [the exercises page](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.2.1.4/exercises/).
 
+## Concepts
+
+- **Concept records locating it here**: [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/), [Ferrers diagram](https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/), [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/), [Partition numbers p(n)](https://spin-arb.github.io/knuth-fascicles/concepts/partition-function/), [Gray codes for integer partitions](https://spin-arb.github.io/knuth-fascicles/concepts/partition-gray-code/), [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/), [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/)
+
+Basis of the list: concepts are recorded against the draft unit pf3b:7.2.1.4; not restated here
+
 ## Cited from
 
 | Section | Reference as printed |

@@ -80,6 +80,12 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | `pf3b:7.2.1.4:ex-58` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:ex-63` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:fig-32` (no unit record yet) |
+| occurs | `v4a:7.2.1.4:ex-54` (no unit record yet) |
+| occurs | `v4a:7.2.1.4:ex-55` (no unit record yet) |
+| occurs | `v4a:7.2.1.4:ex-56` (no unit record yet) |
+| occurs | `v4a:7.2.1.4:ex-57` (no unit record yet) |
+| occurs | `v4a:7.2.1.4:ex-58` (no unit record yet) |
+| occurs | `v4a:7.2.1.4:ex-63` (no unit record yet) |
 
 ## Neighbourhood
 
@@ -130,6 +136,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [concept-majorization](https://spin-arb.github.io/knuth-fascicles/research/inventory/concept-majorization/) | `research/inventory/concept-majorization/` | – | – |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
 | [v4f3-concepts-printed: Fascicle 3 concepts located in print, facets second-read](https://spin-arb.github.io/knuth-fascicles/research/inventory/v4f3-concepts-printed/) | `research/inventory/v4f3-concepts-printed/` | 3 observation | 2 |
 
 ## Classifications

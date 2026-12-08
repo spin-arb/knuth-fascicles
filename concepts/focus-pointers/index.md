@@ -22,6 +22,9 @@ An array f_0..f_n by which a loopless Gray generator finds, in constant time, th
 | occurs | `pf2a:7.2.1.1:alg-L` (no unit record yet) |
 | occurs | `pf2a:7.2.1.1:alg-H` (no unit record yet) |
 | occurs | `pf2a:7.2.1.1:alg-K` (no unit record yet) |
+| occurs | `v4a:7.2.1.1:alg-L` (no unit record yet) |
+| occurs | `v4a:7.2.1.1:alg-H` (no unit record yet) |
+| occurs | `v4a:7.2.1.1:alg-K` (no unit record yet) |
 | uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 
 ## Neighbourhood
@@ -54,6 +57,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+| [printed-7-2-1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-7-2-1-concept-locators/) | `research/inventory/printed-7-2-1-concept-locators/` | 5  | 4 |
 
 ## Classifications
 
