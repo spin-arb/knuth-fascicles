@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 163 investigations: their recorded findings (711), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 164 investigations: their recorded findings (716), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 163
-- **Recorded findings**: 711
-- **Tool files**: 439
+- **Investigations**: 164
+- **Recorded findings**: 716
+- **Tool files**: 443
 - **Cited by concept records**: 61
 
 ## classification-crosswalk
@@ -63,6 +63,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err1f1: every entry of Knuth's Volume 1 Fascicle 1 (MMIX) errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1f1/) | 3 observation, 2 counterexample, 1 operation, 1 lead | 2 | – |
 | [err1f1-draft-images: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err1f1-draft-images/) | 3 observation, 1 obstruction | 2 | – |
 | [err2: every entry of Knuth's Volume 2 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err2/) | 3 observation, 1 counterexample, 1 operation, 1 unknown | 2 | – |
+| [err2-2e-answer-pairing: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err2-2e-answer-pairing/) | 4 observation, 1 counterexample | 4 | – |
 | [err2-2e-resolution: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err2-2e-resolution/) | 3 observation | 2 | – |
 | [err3: every entry of Knuth's Volume 3 errata](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err3/) | 4 observation | 2 | – |
 | [err3-1e-resolution: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-185/research/errata/err3-1e-resolution/) | 5 observation | 2 | – |
