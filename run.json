@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T02:26:16Z",
   "mode": "swarm",
-  "reason": "00:54Z: retired 6JnL (#112 printed facets; line thin), 7YDW (#113 pf0c facets); refilled pre-fascicle facets x2. native archives=0; verified terminal retirements=5; outstanding custody=8",
+  "reason": "custody 01:10Z: steered refills; native archives=0; verified terminal retirements recorded in departures; outstanding custody=17",
   "requested": 7,
-  "started": 13,
+  "started": 17,
   "started_at": "2026-12-08T00:26:16Z",
   "state": "active",
-  "unarchived": 13,
-  "updated_at": "2026-12-08T00:53:49Z"
+  "unarchived": 17,
+  "updated_at": "2026-12-08T01:09:10Z"
 }
