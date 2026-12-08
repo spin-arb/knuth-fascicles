@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--ibwt-pointer-jumping-census"
+holder = "claude-code"
+instance = "8df9213ab8d5f083"
+session = "dbc1f519c312"
+claimed_at = "2026-12-08T01:13:33+00:00"
+expires = "2026-12-08T05:13:33+00:00"
+owned_paths = ["research/verify/ibwt-pointer-jumping-census/"]
+mechanisms = ["verify:drafts:pointer-jumping-census", "verify:pf1a:byte-rank-select-composition"]
+programmes = ["reproduce-and-verify"]
+question = "Where do the 23 free TAOCP drafts and 14 vendored errata files treat pointer jumping, list ranking, doubling along successor chains, broadword rank/select and permutation following or inversion, as they bear on inverse-BWT (LF) decoding; and does an executed check confirm that pf1a's (91), (62) and (93) compose into an exact in-word byte rank and select? Concept records held by pf1a-broadword-second-reader are not touched."
+draws_on = ["research/inventory/broadword-operative-readback@2e90db28414205ac372cd984073774c6fd1d373b", "research/inventory/swar-byte-comparison@2e90db28414205ac372cd984073774c6fd1d373b"]
+checkpoint = "claude/project-thread-f099jm"
+base = "2e90db28414205ac372cd984073774c6fd1d373b"
+released = false
