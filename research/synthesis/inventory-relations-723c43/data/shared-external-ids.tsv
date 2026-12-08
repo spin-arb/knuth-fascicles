@@ -1,0 +1,95 @@
+scheme	code	n	concepts
+oeis	A000041	2	integer-partition=relatedMatch partition-function=exactMatch
+oeis	A000108	2	catalan-number=exactMatch nested-parentheses=relatedMatch
+oeis	A000110	2	bell-number=exactMatch set-partition=relatedMatch
+oeis	A000372	2	monotone-boolean-function=relatedMatch monotone-function-function=relatedMatch
+oeis	A007341	3	binary-decision-diagram=relatedMatch corollary-7-1-4s=relatedMatch spanning-tree=relatedMatch
+oeis	A008840	2	boolean-function-classification=relatedMatch self-dual-boolean-function=relatedMatch
+oeis	A023052	2	algorithm-7-2-2-8p=relatedMatch perfect-digital-invariant=closeMatch
+oeis	A123572	2	shadow=relatedMatch theorem-7-2-1-3k=relatedMatch
+oeis	A182105	2	reluctant-doubling=exactMatch sat-restarts=relatedMatch
+oeis	A319283	2	backtrack-tree=relatedMatch n-queens-problem=relatedMatch
+oeis	A319284	2	backtrack-tree=relatedMatch n-queens-problem=relatedMatch
+wikidata	Q1051925	5	algorithm-7-2-2-2i=relatedMatch lemma-7-2-2-2b=relatedMatch resolution-refutation=relatedMatch resolution-rule=exactMatch theorem-7-2-2-2r=relatedMatch
+wikidata	Q1082910	4	algorithm-7-2-1-4h=relatedMatch algorithm-7-2-1-4p=relatedMatch integer-partition=exactMatch partition-into-m-parts=relatedMatch
+wikidata	Q12524	2	algorithm-7-2-2-4w=relatedMatch knights-tour=exactMatch
+wikidata	Q127513779	2	algorithm-7-2-2-4c=broadMatch cegar=exactMatch
+wikidata	Q1307834	3	rup-certificate=relatedMatch theorem-7-2-2-2g=relatedMatch unit-propagation=exactMatch
+wikidata	Q1332573	2	algorithm-7-2-1-2x=relatedMatch alphametic=exactMatch
+wikidata	Q150758	2	delta-tree=relatedMatch enigma-machine=exactMatch
+wikidata	Q1539564	2	backtrack-cost-estimation=broadMatch theorem-7-2-2e=relatedMatch
+wikidata	Q16769588	2	algorithm-7-2-2c=relatedMatch commafree-code=exactMatch
+wikidata	Q1687147	2	minimal-excludant=relatedMatch nim=relatedMatch
+wikidata	Q17008878	4	algorithm-7-2-2-2c=closeMatch clause-purging=relatedMatch conflict-driven-clause-learning=exactMatch sat-restarts=relatedMatch
+wikidata	Q1878827	2	algorithm-7-2-1-1f=relatedMatch prime-string=exactMatch
+wikidata	Q1953457	4	algorithm-7-2-1-1d=relatedMatch algorithm-7-2-1-1r=relatedMatch de-bruijn-cycle=exactMatch shift-and-save-or-bump-digraph=relatedMatch
+wikidata	Q20202373	2	conjugate-partition=relatedMatch ferrers-diagram=exactMatch
+wikidata	Q2030088	3	algorithm-7-2-2-2d=closeMatch algorithm-7-2-2-2l=broadMatch dpll-procedure=exactMatch
+wikidata	Q2226786	2	christmas-tree-pattern=relatedMatch sperners-theorem=exactMatch
+wikidata	Q2392819	2	nim-multiplication=broadMatch nim-sum=relatedMatch
+wikidata	Q2393251	4	algorithm-7-2-2-1c-dollar=relatedMatch algorithm-7-2-2-1m=relatedMatch dancing-cells=relatedMatch dancing-links=exactMatch
+wikidata	Q270513	2	catalan-number=exactMatch raney-cycle-lemma=relatedMatch
+wikidata	Q2719731	3	lagged-generator-stream-separation=relatedMatch ran-array-generator=relatedMatch subtractive-lagged-fibonacci-generator=broadMatch
+wikidata	Q273037	3	algorithm-7-2-2-4e-plus=relatedMatch algorithm-7-2-2-4f=relatedMatch gray-path=broadMatch
+wikidata	Q332772	8	algorithm-7-2-1-1g=relatedMatch algorithm-7-2-1-1l=relatedMatch algorithm-7-2-1-6n=broadMatch balanced-gray-code=broadMatch gray-binary-code=exactMatch mixed-radix-gray-code=broadMatch monotonic-gray-code=broadMatch revolving-door-gray-code=relatedMatch
+wikidata	Q3460296	2	bytewise-comparison=broadMatch swar=exactMatch
+wikidata	Q3503249	2	algorithm-7-2-2l=relatedMatch langford-pairs=exactMatch
+wikidata	Q3527102	3	shadow=relatedMatch theorem-7-2-1-3k=exactMatch theorem-7-2-1-3m=relatedMatch
+wikidata	Q381060	5	algorithm-7-2-1-5h=relatedMatch random-set-partition=relatedMatch restricted-growth-string=relatedMatch set-partition-gray-code=relatedMatch set-partition=exactMatch
+wikidata	Q388260	9	algorithm-7-2-2-1n=relatedMatch algorithm-7-2-2-1p=relatedMatch dancing-cells=relatedMatch exact-cover-problem=closeMatch factoring-an-exact-cover-problem=relatedMatch min-cost-exact-cover=relatedMatch primary-and-secondary-items=relatedMatch theorem-7-2-2-1s=relatedMatch xcc-problem=relatedMatch
+wikidata	Q4060686	2	algorithm-7-2-2-2s=relatedMatch survey-propagation=broadMatch
+wikidata	Q4312352	2	algorithm-7-1-3v=broadMatch nearest-common-ancestor-problem=exactMatch
+wikidata	Q4596967	2	theorem-7-2-2-2c=relatedMatch two-sat=exactMatch
+wikidata	Q4925248	3	algorithm-7-2-1-2p=closeMatch algorithm-7-2-1-2t=broadMatch plain-changes=exactMatch
+wikidata	Q5150829	2	combinatorial-number-system=exactMatch theorem-7-2-1-3l=relatedMatch
+wikidata	Q5249753	2	monotone-boolean-function=relatedMatch monotone-function-function=relatedMatch
+wikidata	Q541347	2	algorithm-7-2-1-6l=relatedMatch tree-rotation=exactMatch
+wikidata	Q5449888	2	binary-logarithm-function=broadMatch ruler-function=broadMatch
+wikidata	Q6424025	5	algorithm-7-2-2-1c=relatedMatch algorithm-7-2-2-1x-dollar=relatedMatch algorithm-7-2-2-1x=exactMatch lemma-7-2-2-1d=relatedMatch theorem-7-2-2-1e=relatedMatch
+wikidata	Q6674930	4	algorithm-7-2-2-2l=relatedMatch algorithm-7-2-2-2x=broadMatch algorithm-7-2-2-2y=broadMatch lookahead-sat-solving=closeMatch
+wikidata	Q6675889	6	algorithm-7-2-1-1a=broadMatch algorithm-7-2-1-1h=broadMatch algorithm-7-2-1-1k=broadMatch algorithm-7-2-1-1l=broadMatch focus-pointers=relatedMatch loopless-generation=exactMatch
+wikidata	Q6884002	2	algorithm-7-2-1-1m=relatedMatch mixed-radix-gray-code=relatedMatch
+wikidata	Q798554	9	algorithm-7-2-2-2a=broadMatch algorithm-7-2-2b=broadMatch algorithm-7-2-2c=broadMatch algorithm-7-2-2l=broadMatch algorithm-7-2-2w=broadMatch backtrack-tree=relatedMatch backtracking=exactMatch progress-report=relatedMatch reversible-memory-stack=relatedMatch
+wikidata	Q8069463	3	algorithm-7-2-2-1z=relatedMatch simpath=relatedMatch zero-suppressed-decision-diagram=exactMatch
+wikidata	Q816319	2	algorithm-7-4-1-2d=closeMatch depth-first-search=exactMatch
+wikidata	Q831672	3	algorithm-7-2-1-6f=relatedMatch algorithm-7-2-1-6s=relatedMatch spanning-tree=exactMatch
+wikidata	Q831721	3	lemma-7-2-2-2l=exactMatch theorem-7-2-2-2j=narrowMatch theorem-7-2-2-2l=narrowMatch
+wikidata	Q85792806	2	algorithm-7-2-2-8p=relatedMatch perfect-digital-invariant=exactMatch
+wikidata	Q875276	5	algorithm-7-2-2-2s=relatedMatch random-k-sat=relatedMatch sat-threshold=relatedMatch satisfiability-problem=exactMatch watched-literals=relatedMatch
+wikidata	Q907955	2	algorithm-7-4-1-2q=broadMatch graph-search=closeMatch
+wikidata	Q9197353	3	algorithm-7-2-2-4b=relatedMatch algorithm-7-2-2-4e=relatedMatch algorithm-7-2-2-4h=relatedMatch
+wikipedia	en:2-satisfiability	2	theorem-7-2-2-2c=relatedMatch two-sat=exactMatch
+wikipedia	en:Backtracking	9	algorithm-7-2-2-2a=broadMatch algorithm-7-2-2b=broadMatch algorithm-7-2-2c=broadMatch algorithm-7-2-2l=broadMatch algorithm-7-2-2w=broadMatch backtrack-tree=relatedMatch backtracking=exactMatch progress-report=relatedMatch reversible-memory-stack=relatedMatch
+wikipedia	en:Boolean_satisfiability_problem	4	random-k-sat=relatedMatch sat-threshold=relatedMatch satisfiability-problem=exactMatch watched-literals=relatedMatch
+wikipedia	en:Combinatorial_number_system	2	combinatorial-number-system=exactMatch theorem-7-2-1-3l=relatedMatch
+wikipedia	en:Comma-free_code	2	algorithm-7-2-2c=relatedMatch commafree-code=exactMatch
+wikipedia	en:Conflict-driven_clause_learning	4	algorithm-7-2-2-2c=closeMatch clause-purging=relatedMatch conflict-driven-clause-learning=exactMatch sat-restarts=relatedMatch
+wikipedia	en:DPLL_algorithm	3	algorithm-7-2-2-2d=closeMatch algorithm-7-2-2-2l=broadMatch dpll-procedure=exactMatch
+wikipedia	en:Dancing_links	3	algorithm-7-2-2-1c-dollar=relatedMatch algorithm-7-2-2-1m=relatedMatch dancing-links=exactMatch
+wikipedia	en:De_Bruijn_sequence	3	algorithm-7-2-1-1d=relatedMatch algorithm-7-2-1-1r=relatedMatch de-bruijn-cycle=exactMatch
+wikipedia	en:Exact_cover	8	algorithm-7-2-2-1n=relatedMatch algorithm-7-2-2-1p=relatedMatch exact-cover-problem=exactMatch factoring-an-exact-cover-problem=relatedMatch min-cost-exact-cover=relatedMatch primary-and-secondary-items=relatedMatch theorem-7-2-2-1s=relatedMatch xcc-problem=relatedMatch
+wikipedia	en:Find_first_set	2	binary-logarithm-function=broadMatch ruler-function=broadMatch
+wikipedia	en:Gray_code	5	algorithm-7-2-1-1g=relatedMatch algorithm-7-2-1-1l=relatedMatch gray-binary-code=exactMatch mixed-radix-gray-code=broadMatch revolving-door-gray-code=relatedMatch
+wikipedia	en:Hamiltonian cycle	2	algorithm-7-2-2-4b=relatedMatch algorithm-7-2-2-4h=relatedMatch
+wikipedia	en:Hamiltonian_path	2	algorithm-7-2-2-4e=relatedMatch gray-path=broadMatch
+wikipedia	en:Integer_partition	4	algorithm-7-2-1-4h=relatedMatch algorithm-7-2-1-4p=relatedMatch integer-partition=exactMatch partition-into-m-parts=relatedMatch
+wikipedia	en:Knuth's_Algorithm_X	5	algorithm-7-2-2-1c=relatedMatch algorithm-7-2-2-1x-dollar=relatedMatch algorithm-7-2-2-1x=exactMatch lemma-7-2-2-1d=relatedMatch theorem-7-2-2-1e=relatedMatch
+wikipedia	en:Kruskal–Katona_theorem	3	shadow=relatedMatch theorem-7-2-1-3k=exactMatch theorem-7-2-1-3m=relatedMatch
+wikipedia	en:Lagged Fibonacci generator	2	ran-array-generator=relatedMatch subtractive-lagged-fibonacci-generator=broadMatch
+wikipedia	en:Langford_pairing	2	algorithm-7-2-2l=relatedMatch langford-pairs=exactMatch
+wikipedia	en:Look-ahead_(backtracking)	4	algorithm-7-2-2-2l=relatedMatch algorithm-7-2-2-2x=broadMatch algorithm-7-2-2-2y=broadMatch lookahead-sat-solving=closeMatch
+wikipedia	en:Loopless_algorithm	6	algorithm-7-2-1-1a=broadMatch algorithm-7-2-1-1h=broadMatch algorithm-7-2-1-1k=broadMatch algorithm-7-2-1-1l=broadMatch focus-pointers=relatedMatch loopless-generation=exactMatch
+wikipedia	en:Lovász local lemma	3	lemma-7-2-2-2l=exactMatch theorem-7-2-2-2j=narrowMatch theorem-7-2-2-2l=narrowMatch
+wikipedia	en:Lowest_common_ancestor	2	algorithm-7-1-3v=broadMatch nearest-common-ancestor-problem=exactMatch
+wikipedia	en:Lyndon_word	2	algorithm-7-2-1-1f=relatedMatch prime-string=exactMatch
+wikipedia	en:Mixed_radix	2	algorithm-7-2-1-1m=relatedMatch mixed-radix-gray-code=relatedMatch
+wikipedia	en:Nimber	2	nim-multiplication=broadMatch nim-sum=relatedMatch
+wikipedia	en:Partition_of_a_set	5	algorithm-7-2-1-5h=relatedMatch random-set-partition=relatedMatch restricted-growth-string=relatedMatch set-partition-gray-code=relatedMatch set-partition=exactMatch
+wikipedia	en:Resolution_(logic)	5	algorithm-7-2-2-2i=relatedMatch lemma-7-2-2-2b=relatedMatch resolution-refutation=relatedMatch resolution-rule=exactMatch theorem-7-2-2-2r=relatedMatch
+wikipedia	en:SWAR	2	bytewise-comparison=broadMatch swar=exactMatch
+wikipedia	en:Spanning_tree	2	algorithm-7-2-1-6f=relatedMatch algorithm-7-2-1-6s=relatedMatch
+wikipedia	en:Sprague–Grundy_theorem	2	minimal-excludant=relatedMatch nim=relatedMatch
+wikipedia	en:Steinhaus–Johnson–Trotter_algorithm	3	algorithm-7-2-1-2p=closeMatch algorithm-7-2-1-2t=broadMatch plain-changes=exactMatch
+wikipedia	en:Unit_propagation	3	rup-certificate=relatedMatch theorem-7-2-2-2g=relatedMatch unit-propagation=exactMatch
+wikipedia	en:Verbal_arithmetic	2	algorithm-7-2-1-2x=relatedMatch alphametic=exactMatch
+wikipedia	en:Zero-suppressed_decision_diagram	2	algorithm-7-2-2-1z=relatedMatch zero-suppressed-decision-diagram=exactMatch

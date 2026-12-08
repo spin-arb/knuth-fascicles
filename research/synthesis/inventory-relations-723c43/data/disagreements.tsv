@@ -1,0 +1,41 @@
+investigation	concept	scheme	code_or_rel	match_or_target	verdict	new_match	new_code	page
+pf0b-pf9b-facets-second-reader	prime-implicant	wikidata	Q1291626	closeMatch	disagree	broadMatch		pf0b p.8
+pf0b-pf9b-facets-second-reader	prime-implicant	wikipedia	en:Implicant	closeMatch	disagree	broadMatch		pf0b p.8
+pf0b-pf9b-facets-second-reader	algorithm-7-2-2-8p	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	disagree	broadMatch		pf9b p.12
+pf0b-pf9b-facets-second-reader	delta-tree	msc2020	68P05	relatedMatch	disagree	broadMatch	05C05	pf9b p.5
+pf0c-facets-second-reader	boolean-complexity-lower-bounds	msc2020	68Q17	closeMatch	disagree	broadMatch		p.26, p.28, p.29
+pf0c-facets-second-reader	cost-seven-s-box	wikidata	Q748364	narrowMatch	disagree	broadMatch		p.33
+pf0c-facets-second-reader	cost-seven-s-box	wikipedia	en:S-box	narrowMatch	disagree	broadMatch		p.33
+pf12a-pf14a-facets-second-reader	algorithm-7-4-1-2t	acm-ccs-2012	10010917	broadMatch	correct-code		10002950.10003624.10003633.10010917	pf12a p.10
+pf1a-facets-second-reader	two-adic-integers	msc2020	11E95	relatedMatch	disagree			p.2
+pf1a-facets-second-reader	two-adic-integers	msc2020	11D88	relatedMatch	disagree			p.2
+pf1b-msc-second-reader	family-algebra	msc2020	05A18	relatedMatch	dispute			
+pf1b-msc-second-reader	reliability-polynomial	msc2020	62N05	relatedMatch	dispute			
+pf5b-pf9c-facets-second-reader	dynamic-variable-ordering	acm-ccs-2012	10010147.10010178.10010205.10010206	broadMatch	disagree	relatedMatch		pf5b p.10
+pf5b-pf9c-facets-second-reader	n-queens-problem	wikipedia	en:Eight_queens_puzzle	closeMatch	disagree	narrowMatch		pf5b p.3
+pf5b-pf9c-facets-second-reader	n-queens-problem	wikidata	Q623317	closeMatch	disagree	narrowMatch		pf5b p.3
+pf5b-pf9c-facets-second-reader	theorem-7-2-2e	wikidata	Q1539564	broadMatch	disagree	relatedMatch		pf5b p.20
+pf5b-pf9c-facets-second-reader	word-rectangle	wikipedia	en:Word_square	broadMatch	disagree	narrowMatch		pf5b p.8
+pf5b-pf9c-facets-second-reader	word-rectangle	wikidata	Q2940408	broadMatch	disagree	narrowMatch		pf5b p.8
+pf5c-facets-second-reader	algorithm-7-2-2-1p	msc2020	68R05	relatedMatch	disagree	broadMatch		pf5c p.46
+pf5c-facets-second-reader	polycube	msc2020	05B50	broadMatch	disagree	relatedMatch		pf5c p.18
+pf6a-msc-ccs-second-reading	conflict-driven-clause-learning	msc2020	68R07	relatedMatch	disagree	broadMatch		pf6a:p62
+pf6a-msc-ccs-second-reading	sat-threshold	msc2020	68Q87	closeMatch	disagree	broadMatch		pf6a:p50
+pf6a-msc-ccs-second-reading	satisfiability-problem	msc2020	68R07	exactMatch	disagree	broadMatch		pf6a:p28
+pf8a-second-reader	algorithm-7-2-2-4h	acm-ccs-2012	10003752.10003809.10011254.10011255	relatedMatch	correct	broadMatch		p.11; pp.14-15
+pf8a-second-reader	algorithm-7-2-2-4w	msc2020	implements	backtracking	demote			p.7
+prefascicle-corrections-second-reader	algorithm-7-2-2-4e	msc2020	05C30	relatedMatch	disagree	broadMatch		pf8a p.26
+prefascicle-corrections-second-reader	algorithm-7-2-2-4e	acm-ccs-2012	10002950.10003624.10003633.10003641	relatedMatch	disagree	broadMatch		pf8a p.26
+prefascicle-corrections-second-reader	algorithm-7-2-2-4e	wikipedia	en:Hamiltonian cycle	relatedMatch	disagree	relatedMatch	en:Hamiltonian_path	pf8a p.26
+prefascicle-corrections-second-reader	family-algebra	msc2020	05A18	relatedMatch	unconfirmed			pf1b exercise 203; exercise 260
+prefascicle-corrections-second-reader	knights-tour	msc2020	05C45	relatedMatch	disagree	broadMatch		pf8a p.3
+prefascicle-corrections-second-reader	n-queens-problem	wikipedia	en:Eight_queens_puzzle	narrowMatch	disagree	closeMatch		pf5b p.3
+prefascicle-corrections-second-reader	n-queens-problem	wikidata	Q623317	narrowMatch	disagree	closeMatch		pf5b p.3
+prefascicle-corrections-second-reader	two-adic-integers	msc2020	11E95	relatedMatch	unconfirmed			pf1a p.2
+prefascicle-corrections-second-reader	two-adic-integers	msc2020	11D88	relatedMatch	unconfirmed			pf1a p.2
+prefascicle-corrections-second-reader	monotonic-gray-code	wikipedia	en:Gray_code#Monotonic_Gray_code	exactMatch	disagree	exactMatch	en:Gray_code#Monotonic_Gray_codes	pf2a p.15
+printed-facets-second-reader	conjugate-partition	wikipedia	en:Ferrers_diagram	relatedMatch	disagree			
+printed-facets-second-reader	leading-digit-quotient-estimate	msc2020	11A63	broadMatch	disagree			
+printed-facets-second-reader	multiple-precision-division	msc2020	11A63	broadMatch	disagree			
+printed-facets-second-reader	theorem-4-3-1b	msc2020	11A63	broadMatch	disagree			
+printed-facets-second-reader	two-leading-digit-quotient-estimate	msc2020	11A63	broadMatch	disagree			
