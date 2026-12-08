@@ -1,10 +1,11 @@
-id = "synthesise"
+id = "errata-convergence"
 holder = "claude-code"
-instance = "737ea9f6111495a0"
-session = "bd192525da4f"
-claimed_at = "2026-12-08T05:57:06+00:00"
-expires = "2026-12-08T07:42:06+00:00"
+instance = "88cb37dee10a7e1c"
+session = "7677adfc27ae"
+claimed_at = "2026-12-08T05:58:14+00:00"
+expires = "2026-12-08T07:46:14+00:00"
 owned_paths = []
 mechanisms = []
 base = "d2f746dcf23423cd70998537467d6ff57df191f0"
 released = false
+purpose = "consolidation"
