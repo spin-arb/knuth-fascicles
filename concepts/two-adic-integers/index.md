@@ -52,7 +52,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err4a.textxt:63`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-63) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 586, and page 587, new answer 23 | answer | New answer 23 spanning pages 586-587: closed forms for alternating-bit and block patterns, and a 2-adic-constant solution for part (b). | (provisional) |
+| [`err4a.textxt:63`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-63) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 586, and page 587, new answer 23 | answer | New answer 23 spanning pages 586-587: closed forms for alternating-bit and block patterns, and a 2-adic-constant solution for part (b). | (observed) |
 | [`err4f1.textxt:89`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f1-textxt-89) | [v4f1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/) | p. 186, new answer {(which will actually be on page 244)} | answer | Adds the answer to new exercise 218 (it is printed on page 244 for now): a table-driven algorithm computing a*x^y mod 2^d and a note on the inverse of an odd number mod 2^d. | (observed) |
 
 ## Research

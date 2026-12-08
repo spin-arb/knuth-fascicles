@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 108 investigations: their recorded findings (506), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 111 investigations: their recorded findings (517), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 108
-- **Recorded findings**: 506
-- **Tool files**: 283
-- **Cited by concept records**: 38
+- **Investigations**: 111
+- **Recorded findings**: 517
+- **Tool files**: 293
+- **Cited by concept records**: 40
 
 ## classification-crosswalk
 
@@ -26,13 +26,14 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1a-facets-second-reader/) | 5 observation | 5 | 31 |
 | [pf1b-msc-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1b-msc-second-reader/) | 4 observation, 1 next | 1 | – |
 | [pf4a-facets-confirm: second reading of the pf4a (7.2.1.6) facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf4a-facets-confirm/) | 3 observation, 1 obstruction | 1 | 39 |
+| [pf5b-pf9c-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf5b-pf9c-facets-second-reader/) | 5 observation, 1 gap | 3 | 2 |
 | [pf5c-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf5c-facets-second-reader/) | 3 observation, 2 gap | 3 | – |
 | [LOG: pf6a MSC2020 / ACM CCS 2012 second reading](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf6a-msc-ccs-second-reading/) | 3 observation, 3 correction | 3 | – |
 | [pf7a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf7a-facets-second-reader/) | 3 observation | 3 | – |
 | [pf8a-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf8a-second-reader/) | 1 observation, 1 counterexample, 1 operation | 3 | – |
 | [printed-facets-second-reader: second reading of the facets on printed-work concepts](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/printed-facets-second-reader/) | 3 observation, 1 counterexample, 1 obstruction | 2 | 87 |
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
-| [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | 5 observation, 1 obstruction | 7 | 63 |
+| [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | 5 observation, 1 obstruction | 7 | 64 |
 
 ## errata-resolution
 
@@ -44,6 +45,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err2: every entry of Knuth's Volume 2 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err2/) | 3 observation, 1 counterexample, 1 operation, 1 unknown | 2 | – |
 | [err3: every entry of Knuth's Volume 3 errata](https://spin-arb.github.io/knuth-fascicles/research/errata/err3/) | 4 observation | 2 | – |
 | [err4a: every entry of Knuth's Volume 4A errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/) | – | 2 | – |
+| [err4a-draft-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/err4a-draft-upgrade/) | 3 observation | 3 | – |
 | [err4b-locator-repair](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-locator-repair/) | – | – | – |
 | [err4b-resolution: every entry of Knuth's Volume 4B errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4b-resolution/) | 5 observation, 1 obstruction | 2 | – |
 | [err4f0: every entry of Knuth's Volume 4 Fascicle 0 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f0/) | 2 observation, 1 operation, 1 counterexample | 2 | – |
@@ -139,6 +141,7 @@ The canonical records cite the investigations that established them. Each invest
 | [oeis-named-sequences-second-reader: second reading of the OEIS facets of #87](https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/) | 3 observation | 3 | – |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | 3 observation | 5 | 15 |
 | [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
+| [v2-lagged-generators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/) | 2 observation | 4 | 3 |
 | [v4a-printed-units-second-reader: second reading of the Volume 4A printed unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4a-printed-units-second-reader/) | 3 observation, 1 correction | 3 | – |
 | [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |

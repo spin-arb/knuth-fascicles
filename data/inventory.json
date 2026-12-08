@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "c8dbd381128f24e526c6f8f3be02d0c14c5bc769",
+ "generated_from": "f95f7b82dfee3d0a0642febdf4423677da58a7f9",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -147341,36 +147341,36 @@
      "scheme": "msc2020",
      "code": "65C05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Monte Carlo methods'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.7: Algorithm C is introduced as 'this Monte Carlo algorithm' computing X with E X = cost(T); an instance of the Monte Carlo class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68W20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Randomized algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.7: the merge operation draws U uniform in [0..1) and keeps the new node as stratum representative with probability W/W' ('this is where the randomization occurs'); a randomized algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68T20",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)': heuristic stratification of search trees; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.5: the strata are a heuristic score h(s) chosen so that same-stratum nodes have similar subtrees; the algorithm uses a search heuristic without being a problem-solving method itself, so related rather than narrower; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q1517706",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'stratified sampling' (type of sampling), enwiki sitelink en:Stratified_sampling, fetched from Special:EntityData rev 2530569639 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: alias 'stratified sampling of a backtrack tree'"
+     "standing": "observed",
+     "evidence": "item Q1517706, stratified sampling: type of sampling (enwiki 'Stratified sampling', rev 2530569639), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.6: nodes are grouped into strata and a Chen subset keeps at most one representative per stratum, weighted for the nodes it stands for (pp.5-7): the stratified-sampling idea carried to trees; Knuth does not use the term 'stratified sampling', so related, not exact; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Stratified_sampling",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q1517706 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: alias 'stratified sampling of a backtrack tree'"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q1517706 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.6: as for the Wikidata facet: one weighted representative per stratum; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -147486,15 +147486,15 @@
      "scheme": "msc2020",
      "code": "65C05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Monte Carlo methods'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.2: Algorithm P is introduced as 'this Monte Carlo algorithm' computing an unbiased estimate of cost(T); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68W20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Randomized algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.2: step P4 chooses a uniformly random child index J, the choices independent of each other; a randomized algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -147614,15 +147614,15 @@
      "scheme": "wikidata",
      "code": "Q798554",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Algorithm B is Knuth's basic form of backtracking"
+     "standing": "observed",
+     "evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.2: Algorithm B (Basic backtrack) is the method R. J. Walker christened 'backtrack', stated in its most elementary form; an instance of the class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Backtracking",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Algorithm B is Knuth's basic form of backtracking"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.2: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -147726,8 +147726,8 @@
     {
      "rel": "implements",
      "to": "sparse-set",
-     "standing": "provisional",
-     "evidence": "pf5b:7.2.2 pp.12-13, 18: sequential lists with inverse lists and permutation-preserving deletion, the structure the sparse-set record names (our identification; Knuth's term here is 'sequential allocation redux') (sources/registry.tsv:fasc5b.ps.gz)"
+     "standing": "observed",
+     "evidence": "read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.13: a list holding a full permutation with its inverse list, deletion by swapping with the TAIL element and reactivation by TAIL <- TAIL + 1 (pp.12-13), the paired permutation and inverse arrays of the sparse-set record; Algorithm C's MEM lists and FREE/IFREE arrays use it (pp.13, 17-18); Knuth's heading is 'Sequential allocation redux', so the name stays ours (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader; first reading: pf5b:7.2.2 pp.12-13, 18: sequential lists with inverse lists and permutation-preserving deletion, the structure the sparse-set record names (our identification; Knuth's term here is 'sequential allocation redux') (sources/registry.tsv:fasc5b.ps.gz))"
     }
    ],
    "facets": [
@@ -147749,29 +147749,29 @@
      "scheme": "wikidata",
      "code": "Q798554",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a backtrack program (relation implements:backtracking)"
+     "standing": "observed",
+     "evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.17: Algorithm C is the backtrack program for four-letter commafree codes announced under 'Backtracking through commafree codes' (p.16); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Backtracking",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a backtrack program (relation implements:backtracking)"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.17: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q16769588",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'comma-free code' (block code in which no concatenation of two codewords contains a valid codeword that overlaps both), enwiki sitelink en:Comma-free_code, fetched from Special:EntityData rev 2393742624 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the algorithm finds commafree codes"
+     "standing": "observed",
+     "evidence": "item Q16769588, comma-free code: block code in which no concatenation of two codewords contains a valid codeword that overlaps both (enwiki 'Comma-free code', rev 2393742624), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.17: Algorithm C finds all sets of g four-letter words that are commafree; an algorithm about the object, not the object; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Comma-free_code",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q16769588 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the algorithm finds commafree codes"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q16769588 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.17: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -148022,29 +148022,29 @@
      "scheme": "wikidata",
      "code": "Q798554",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a backtrack program (relation implements:backtracking)"
+     "standing": "observed",
+     "evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.7: Algorithm L visits all Langford solutions lexicographically with a Backtrack step L5; a backtrack program; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Backtracking",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a backtrack program (relation implements:backtracking)"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.7: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q3503249",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Langford pairing' (Sequence of integers), enwiki sitelink en:Langford_pairing, fetched from Special:EntityData rev 2336042988 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the algorithm visits all Langford pairings"
+     "standing": "observed",
+     "evidence": "item Q3503249, Langford pairing: Sequence of integers (enwiki 'Langford pairing', rev 2336042988), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.7: Algorithm L (Langford pairs) enumerates the Langford pairings; an algorithm about the object; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Langford_pairing",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q3503249 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the algorithm visits all Langford pairings"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q3503249 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.7: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -148152,15 +148152,15 @@
      "scheme": "wikidata",
      "code": "Q798554",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Walker's organisation of backtracking"
+     "standing": "observed",
+     "evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.5: Walker's backtrack computes the whole set S_l on entry to each node; 'he used the following variant of Algorithm B'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Backtracking",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Walker's organisation of backtracking"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.5: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -149076,8 +149076,8 @@
      "scheme": "wikidata",
      "code": "Q1539564",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata search API 2026-12-04: 'importance sampling' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
+     "standing": "observed",
+     "evidence": "item Q1539564, importance sampling: distribution estimation technique (enwiki 'Importance sampling', rev 2572547608), in this reading's saved Special:EntityData answer (research/crosswalk/pf5b-pf9c-facets-second-reader/data/items-Q1539564.json, 2026-12-08); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.26: after citing the Monte Carlo estimates of backtrack cost, Knuth says such methods can be considered special cases of so-called importance sampling; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "oeis",
@@ -149181,15 +149181,15 @@
      "scheme": "wikidata",
      "code": "Q798554",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the tree a backtrack program traverses"
+     "standing": "observed",
+     "evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: the behaviour of Algorithm B is visualised as a tree called a search tree or backtrack tree; the structure a backtrack program traverses, not the method; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Backtracking",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the tree a backtrack program traverses"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -153931,15 +153931,15 @@
      "scheme": "wikidata",
      "code": "Q16769588",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata search API 2026-12-04: 'comma-free code', 'block code in which no concatenation of two codewords...' (research/inventory/concepts-backtracking/authorities.tsv); entity not pinned"
+     "standing": "observed",
+     "evidence": "item Q16769588, comma-free code: block code in which no concatenation of two codewords contains a valid codeword that overlaps both (enwiki 'Comma-free code', rev 2393742624), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.9: a set of codewords such that no codeword occurs out of phase in a concatenation, also called a self-synchronizing block code; Crick-Griffith-Orgel and Golomb-Gordon-Welch's general m-letter, n-letter case; the item's description is the same condition; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Comma-free_code",
      "match": "exactMatch",
-     "standing": "provisional",
-     "evidence": "title judgement; verify the article exists and matches"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q16769588 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.9: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -154984,8 +154984,8 @@
      "scheme": "msc2020",
      "code": "68W40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.12: Corollary V states that var(X) of Algorithm C's estimate is an integer when every node cost is; a result about the algorithm's output distribution, within analysis of algorithms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -157379,15 +157379,15 @@
      "scheme": "msc2020",
      "code": "68T20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.10: dynamic ordering of choices lets each branch choose its next variable; p.26 traces it to branching on variables with the fewest remaining choices: a search strategy within the class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "acm-ccs-2012",
      "code": "10010147.10010178.10010205.10010206",
-     "match": "broadMatch",
+     "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement"
+     "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: concept 'Computing methodologies > Artificial intelligence > Search methodologies > Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.10: match corrected from broadMatch to relatedMatch: dynamic ordering chooses which variable to branch on next from the current state (pp.10-11); 'Heuristic function construction' is the construction of heuristic evaluation functions, of which a branching rule is not an instance, so related rather than narrower; in the pinned file, 'Backtracking' (10003752.10003809.10011254.10011255) and 'Discrete space search' (10010147.10010178.10010205.10010207) are candidate broader concepts for a further reader (no new facet added); kept provisional (one reader for the correction)"
     }
    ],
    "merged_into": "",
@@ -161145,42 +161145,42 @@
      "text": "For ordinary seeded use, the TestU01 interface accepts 0 <= s <= 1073741821 = 2^30-3; a negative argument requests explicit state loading in that wrapper. Negative seeding is not a claim about Knuth's own ran_start contract.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 44-60; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 44-60; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the bound is documented under Ran_array1 (uknuth.tex 44-60); uknuth.c lines 542-543 and 551 enforce the same bound and negative-seed loading for the 2002 Ran_array2 (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "construction",
      "text": "Integer preparation starts with ss = (seed+2) & (2^30-2), repeatedly doubles and reduces by 2^30-2 when needed, and fills 100 even entries. Incrementing entry 1 makes that entry alone odd before the subsequent transformations.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 472-477; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 472-477; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; 37 seeds give even bootstrap entries with entry 1 alone odd after the increment (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "method",
      "text": "The 199-word preparation buffer repeatedly spreads coefficients into even positions (the source calls this squaring), reduces the high positions using the two lags, and conditionally performs a cyclic shift and correction when a seed bit is one. Seed bits are consumed low bit first; after they are exhausted, 69 further iterations remain. This is a condensed account of the code, not a reconstructed proof of its polynomial interpretation.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 478-488; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 478-488; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; bit_length(seed) + 69 iterations counted. Our own reconstruction, checked on 51 seeds: the buffer's low bits are z^e mod z^100+z^37+1 over GF(2) with e = 2^69 (2^L + bit-reversal of the L-bit seed); not a source statement (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "construction",
      "text": "After permuting the preparation buffer into the 100-word state, initialization makes ten array calls of length 199. By the array contract this discards 1990 recurrence positions, then resets the scalar-buffer sentinel. The 2002 version explicitly warns of incompatibility with the earlier streams.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 411-412,491-493; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 411-412,491-493; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; ten 199-value calls advance 1990 positions (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "construction",
      "text": "Fractional preparation uses delta = 2^-52, starts from 2*delta*((seed & (2^30-1))+2), cyclically doubles modulo 1-2*delta, and adds delta only to entry 1. Thus exactly one bootstrap entry has an odd coefficient in units of delta; analogous preparation and warmup then follow.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 655-680; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 655-680; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; exactly entry 1 is odd in units of 2^-52 for 4 seeds (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "limitation",
      "text": "The source labels TT = 70 a stream-separation guarantee, but the selected pinned files do not state the complete theorem, proof or exact overlap predicate. Do not infer that different seeds produce independent random variables, or promote this comment to a proved 2^70 bound.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 460,643; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 460,643; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; the low-bit reconstruction above is our own derivation and does not establish the separation theorem (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     }
    ],
    "relations": [
@@ -161188,7 +161188,7 @@
      "rel": "requires",
      "to": "subtractive-lagged-fibonacci-generator",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 464-493,657-681"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 464-493,657-681; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: ran_start and ranf_start call the array routines for warm-up (uknuth.c 491-493, 678-680 read)"
     }
    ],
    "facets": [
@@ -165044,16 +165044,16 @@
     {
      "scheme": "wikipedia",
      "code": "en:Eight_queens_puzzle",
-     "match": "closeMatch",
+     "match": "narrowMatch",
      "standing": "provisional",
-     "evidence": "title judgement; verify the article exists and matches"
+     "evidence": "title judgement; verify the article exists and matches; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: article title is the enwiki sitelink of Q623317 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: match corrected from closeMatch to narrowMatch: Knuth's concept is the n queens problem on an n x n board, with n = 8 one case (92 solutions); the item and article are titled for the eight-queens case, so the external entry is narrower; a reader of the article body (not in this reading's sources) may find it covers general n and restore closeMatch; kept provisional (one reader for the correction)"
     },
     {
      "scheme": "wikidata",
      "code": "Q623317",
-     "match": "closeMatch",
+     "match": "narrowMatch",
      "standing": "provisional",
-     "evidence": "Wikidata item 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other), enwiki sitelink en:Eight_queens_puzzle, fetched from Special:EntityData rev 2559598561 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Eight_queens_puzzle facet (closeMatch)"
+     "evidence": "Wikidata item 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other), enwiki sitelink en:Eight_queens_puzzle, fetched from Special:EntityData rev 2559598561 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Eight_queens_puzzle facet (closeMatch); second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q623317, Eight queens puzzle: mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other (enwiki 'Eight queens puzzle', rev 2559598561), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.3: match corrected from closeMatch to narrowMatch: the saved item's description is placing eight queens on an 8x8 chessboard, one case of Knuth's n queens problem on an n x n board; narrower; kept provisional (one reader for the correction)"
     }
    ],
    "merged_into": "",
@@ -168993,63 +168993,63 @@
      "text": "After initialization, ran_array(aa,n) requires n >= 100 and destination space for n integers. It returns n consecutive recurrence values and advances the stored 100-value state by n positions. ranf_array has the same contract for fractions.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 429-440,612-623; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 429-440,612-623; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: output and exit state equal the naively extended recurrence for 120 random states and lengths, integer and fractional (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "method",
      "text": "Copy the 100 stored values into the start of the destination, extend the recurrence through position n-1, then compute the next 100 values into the persistent state. In the last 63 updates, the short-lag operand is already in the newly written state.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440,620-623; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440,620-623; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; exactly 63 short-lag operands come from the new state (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "invariant",
      "text": "Editorial invariant: if the entry state is (X_t,...,X_{t+99}), output aa[j] is X_{t+j} for 0 <= j < n and the exit state is (X_{t+n},...,X_{t+n+99}). Induction over the two tail loops explains why computing the next state does not consume an extra 100 output values.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440,620-623; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440,620-623; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: checked against naive extension for 120 random states and lengths n from 100 to 2999 (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "cost",
      "text": "Editorial count: one n-value array call copies 100 words and computes exactly n recurrence operations: n-100 inside the output and 100 for the next state. Persistent state is 100 words and the caller supplies n output words.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 437-440; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: exactly n recurrence operations counted per call (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "construction",
      "text": "The exercise 3.6-15 interface fills a 1009-element buffer, returns its entries 0 through 99, and refills instead of exposing entries 100 through 1008. Its j-th scalar value (zero-based) is therefore X_{1009*floor(j/100)+(j mod 100)} relative to the initialized recurrence.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-457,626-640; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-457,626-640; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the index formula reproduces 1000 scalars for 7 seeds against naive extension and the pinned C (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "cost",
      "text": "The retained fraction is 100/1009; 909 recurrence values per refill are discarded. Amortized recurrence work is 1009/100 operations per returned scalar, plus copying and control costs. This is a deterministic decimation rule, not a bound on statistical error.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-457; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-457; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: arithmetic and lines read (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "method",
      "text": "A negative sentinel is placed at buffer index 100, beyond all valid nonnegative output values. The pointer advances through retained values until the sentinel triggers refilling. Reinitialization must also reset that pointer; otherwise leftover buffered values would belong to the old stream.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 448-457,492-493; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 448-457,492-493; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; after 37 draws a fresh ran_start(5) yields the fresh stream's first values in the pinned C (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "data",
      "text": "With seed 310952, 2009 calls of length 1009 and 1009 calls of length 2009 both leave integer state[0] = 995235265 and fractional state[0] = 0.36410514377569680455 (rounded decimal). Both paths advance 2027081 recurrence positions. These were computed from the pinned code by the investigation harness; this is a batching check, not a randomness test.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 429-440,464-493,612-623,647-680; historical 2002 mirror; research/inventory/v2-lagged-generators/tools/check.py; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 429-440,464-493,612-623,647-680; historical 2002 mirror; research/inventory/v2-lagged-generators/tools/check.py; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: own model, pinned C and Knuth's current rng.c and rng-double.c (Stanford site, fetched 2026-12-08, sha256 ea8943f0... and e8bc0a86...) all give 995235265 and 0.36410514377569680455, exact value 1639783789831909/2^52; rng.c's main() prints these as its check (data/rng_main.txt, data/rng_double_main.txt) (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "limitation",
      "text": "The historical mirrored routines require initialization before use. Current Stanford versions add automatic seed 314159, but that behavior is absent from this pin. The routines use global state; interleaving two logical streams through the same globals is not supported.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 10-12; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 10-12; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the pin has no 314159; current rng.c adds it in ran_arr_cycle (McKay's suggestion, its lines 11-12 and 91) (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     }
    ],
    "relations": [
@@ -169057,13 +169057,13 @@
      "rel": "implements",
      "to": "subtractive-lagged-fibonacci-generator",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440,605-630"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440,605-630; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: ran_array and ranf_array compute these recurrences (uknuth.c 429-440, 612-623 read)"
     },
     {
      "rel": "requires",
      "to": "lagged-generator-stream-separation",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-444,464-493"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 443-444,464-493; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the routines assume ran_start has run (uknuth.c 443-444, 464-493 read; the pin has no automatic seeding)"
     }
    ],
    "facets": [
@@ -170384,15 +170384,15 @@
      "scheme": "wikidata",
      "code": "Q798554",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: undoing state changes in backtracking"
+     "standing": "observed",
+     "evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.16: store/unstore on an UNDO stack, refined by stamping, is the reversible-memory technique for downdating state when backtracking (pp.15-16); a tool of the method, not a kind of it; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Backtracking",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: undoing state changes in backtracking"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.16: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -173080,15 +173080,15 @@
      "scheme": "msc2020",
      "code": "05C05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Trees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.5: a stratified tree is a tree with a stratum h(s) on every node, h(root) = 0 and h(s) > h(parent); Chen subsets (p.6) are subtrees of it: a kind of tree; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68W20",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Randomized algorithms'; the object exists to support randomized estimation; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.6: the Chen subset is the random sample S drawn by Chen's method; the object supports randomized estimation without being an algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -173374,56 +173374,56 @@
      "text": "Let M = 2^30. A state consists of 100 integers in [0,M); subsequent values satisfy X_j = (X_{j-100} - X_{j-37}) mod M. The state, not a single last value, determines the future.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; values stay in [0,2^30) over 4900 steps (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "formula",
      "text": "The normalized integer output U_j = X_j/2^30 lies on the grid {0,2^-30,...,1-2^-30}; it has 30 bits of resolution.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 35-42; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 35-42; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: uknuth.tex lines read (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "assumption",
      "text": "The bit-mask implementation computes (x-y) & (2^30-1), and the author explicitly requires two's-complement arithmetic. Inputs are residues, so each difference fits in a signed integer of at least 32 bits.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 419-424; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 419-424; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; residue differences lie in (-2^30,2^30) (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "invariant",
      "text": "Editorial deduction: reduction by M preserves 0 <= X_j < M. A state with all entries even remains even; an all-zero state remains zero. Thus arbitrary state loading cannot inherit guarantees proved only for the prescribed initialization.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: all-even and all-zero states checked over 5000 and 3000 steps (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "proof",
      "text": "Editorial deduction: the recurrence is reversible on states because X_{j-100} = (X_j + X_{j-37}) mod M. Therefore the finite state transition is a permutation: every starting state is on a cycle, but this alone says neither that all cycles have one length nor that samples are statistically independent.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 421-440; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the inverse X_{j-100} = (X_j + X_{j-37}) mod M checked on 4900 steps; a same-shaped toy (lags 5,2 mod 4) is a permutation of all 1024 states (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "formula",
      "text": "The companion ranf_array uses U_j = (U_{j-100}+U_{j-37}) mod 1, with 100 fractions in [0,1). This is an alternative generator, not the normalization of the subtractive integer stream.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 65-85; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.tex lines 65-85; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; ranf outputs differ from integer outputs divided by 2^30 for seed 310952 (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "invariant",
      "text": "The fractional initialization uses ulp = 2^-52; with binary floating arithmetic of at least 53 significant bits, its sums of two grid points are exact and reducing a sum in [0,2) by its integer part keeps the output on the 2^-52 grid in [0,1). This arithmetic argument is editorial, not a source theorem.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 605-623,655-680; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 605-623,655-680; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: an exact integer model in units of 2^-52 equals the compiled C doubles bit for bit on 7 seeds (state and 1000 outputs each) (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     },
     {
      "kind": "limitation",
      "text": "Neither supplied code nor the selected documentation proves an exact period, a discrepancy bound or cryptographic security. The recurrence and reproducibility checks do not establish independence. The full section's mathematical caveats and period proof remain unrecorded.",
      "at": "unknown",
      "standing": "provisional",
-     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 418-440; historical 2002 mirror; book page unknown"
+     "evidence": "sources/registry.tsv:testu01-uknuth.c lines 418-440; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: neither pinned file states a period, discrepancy bound or security property (searched) (research/verify/v2-lagged-generators-second-reader/tools/check.py, research/verify/v2-lagged-generators-second-reader/data/check-output.txt)"
     }
    ],
    "relations": [],
@@ -177416,8 +177416,8 @@
     {
      "rel": "generalises",
      "to": "algorithm-7-2-2-9p",
-     "standing": "provisional",
-     "evidence": "pf9c:7.2.2.9 p.12 ('a sweeping generalization' of the Algorithm P variance formula) and answer 33; recorded as theorem-to-algorithm since the P formula has no record of its own (sources/registry.tsv:fasc9c.ps.gz)"
+     "standing": "observed",
+     "evidence": "read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.12: Theorem V is introduced as 'a sweeping generalization' of the exact variance formula for Algorithm P (p.5), and with depth as stratum Chen's method reduces to Algorithm P (p.6); the target is the algorithm because its variance formula has no record of its own (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader; first reading: pf9c:7.2.2.9 p.12 ('a sweeping generalization' of the Algorithm P variance formula) and answer 33; recorded as theorem-to-algorithm since the P formula has no record of its own (sources/registry.tsv:fasc9c.ps.gz))"
     },
     {
      "rel": "requires",
@@ -177431,15 +177431,15 @@
      "scheme": "msc2020",
      "code": "68W40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.12: Theorem V gives var(X) for Algorithm C as a heft-weighted sum over critical pairs; analysis of an algorithm's estimate; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68Q87",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "MSC2020 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Probability in computer science (algorithm analysis, random structures, phase transitions, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf9c (sources/registry.tsv:fasc9c.ps.gz, sha256 db40a834…) p.12: the variance of a random estimator over a tree is probability in algorithm analysis, though the theorem is combinatorial in form; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -177549,9 +177549,9 @@
     {
      "scheme": "wikidata",
      "code": "Q1539564",
-     "match": "broadMatch",
+     "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned"
+     "evidence": "Wikidata search API 2026-12-04: 'importance sampling', 'distribution estimation technique'; Knuth calls the method a special case of importance sampling (pf5b p.26); entity not pinned; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q1539564, importance sampling: distribution estimation technique (enwiki 'Importance sampling', rev 2572547608), in this reading's saved Special:EntityData answer (research/crosswalk/pf5b-pf9c-facets-second-reader/data/items-Q1539564.json, 2026-12-08); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.20: match corrected from broadMatch to relatedMatch: Theorem E is the identity that the path-weighted expectation equals the cost of backtracking; p.26 calls the estimation methods special cases of importance sampling, but a theorem is not an instance of a sampling technique, so related (the method record backtrack-cost-estimation keeps broadMatch); kept provisional (one reader for the correction)"
     }
    ],
    "merged_into": "",
@@ -179213,16 +179213,16 @@
     {
      "scheme": "wikipedia",
      "code": "en:Word_square",
-     "match": "broadMatch",
+     "match": "narrowMatch",
      "standing": "provisional",
-     "evidence": "title judgement (a word square is the square, symmetric special case); verify the article exists and matches"
+     "evidence": "title judgement (a word square is the square, symmetric special case); verify the article exists and matches; second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: article title is the enwiki sitelink of Q2940408 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.8: match corrected from broadMatch to narrowMatch: an m x n word rectangle has n-letter rows and m-letter columns; word squares, including the symmetric squares of exercise 30 (p.28), are the m = n case, so the external entry is narrower, as the first reader's own note ('the square, symmetric special case') says; kept provisional (one reader for the correction)"
     },
     {
      "scheme": "wikidata",
      "code": "Q2940408",
-     "match": "broadMatch",
+     "match": "narrowMatch",
      "standing": "provisional",
-     "evidence": "Wikidata item 'word square' (reads both horizonally and vertically), enwiki sitelink en:Word_square, fetched from Special:EntityData rev 2498781225 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Word_square facet (broadMatch)"
+     "evidence": "Wikidata item 'word square' (reads both horizonally and vertically), enwiki sitelink en:Word_square, fetched from Special:EntityData rev 2498781225 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Word_square facet (broadMatch); second reading 2026-12-08, research/crosswalk/pf5b-pf9c-facets-second-reader: item Q2940408, word square: reads both horizonally and vertically (enwiki 'Word square', rev 2498781225), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.8: match corrected from broadMatch to narrowMatch: as for the Wikipedia facet: the saved item 'word square' (reads both horizontally and vertically) is the square case of a word rectangle; kept provisional (one reader for the correction)"
     }
    ],
    "merged_into": "",
@@ -195908,13 +195908,13 @@
    "work": "v4a",
    "page": "514",
    "location": "replacement for the first answer 3",
-   "unit": "v4a:7",
-   "item": "v4a:7:ans-3",
+   "unit": "v4a:notes-on-exercises",
+   "item": "v4a:notes-on-exercises:ans-3",
    "nature": "answer",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
-   "summary": "The first answer 3 is replaced by a new set of references: Poincare 1904, Bing 1958 and Perelman 2002 (arXiv).",
+   "standing": "observed",
+   "summary": "The first answer 3 (the answer to exercise 3 of the Notes on the Exercises, the 3-sphere statement) is replaced by a new set of references: Poincare 1904, Bing 1958 and Perelman 2002 (arXiv).",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
   {
@@ -195930,7 +195930,7 @@
    "nature": "wording",
    "concepts": "exact-cover-problem",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Last line of answer 9: \"132 rows\" becomes \"132 options\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -195947,7 +195947,7 @@
    "nature": "typo",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Last line of answer 13: a stray \"(2)\" before the bold 50 is removed.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -195964,7 +195964,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "End of answer 23 gains a remark on coding-theory notation: a code with distance d is written (n+r,b^n,d)_b, so orthogonal arrays of depth m are (m,b^2,m-1)_b codes, with a Hamming reference.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -195981,7 +195981,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 26 is replaced by a new text composed entirely of five-letter words.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196032,7 +196032,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Part (c) of answer 59 opens \"Yes, up to isomorphism\" instead of \"Yes\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196066,7 +196066,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 51's formula (a union of conditions on the binary values of x5x6 and x1..x4) is rewritten with systematic notation.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196083,7 +196083,7 @@
    "nature": "answer",
    "concepts": "boolean-chain,footprint-heuristic",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Opening lines of answer 54 replaced: Runge's hungry search gives a 13-step chain, listed, in place of the earlier greedy-footprint discussion.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196100,7 +196100,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Cost \"29\" in answer 55 becomes \"28\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196117,7 +196117,7 @@
    "nature": "answer",
    "concepts": "boolean-chain,footprint-heuristic",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "First lines of answer 59 replaced: greedy footprints give a 17-step chain and Runge's hungry search gives 15 steps, with the chain listed.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196134,7 +196134,7 @@
    "nature": "program",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The instruction ADDU k,k,2 is deleted from an MMIX fragment in answer 22, leaving the SRU step.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196151,7 +196151,7 @@
    "nature": "answer",
    "concepts": "two-adic-integers",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "New answer 23 spanning pages 586-587: closed forms for alternating-bit and block patterns, and a 2-adic-constant solution for part (b).",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196168,7 +196168,7 @@
    "nature": "figure",
    "concepts": "levialdi-shrinking",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The illustration in answer 172 is replaced by a redrawn figure.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196185,7 +196185,7 @@
    "nature": "wording",
    "concepts": "levialdi-shrinking",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Line 3 of answer 172 gains a note that the light-coloured pixels were originally black.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196202,7 +196202,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"mod\" becomes \"modulo\" in answer 191.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196236,7 +196236,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Lines 2-3 of answer 55 restated: \"every vertex except 1 has a smaller neighbor\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196253,7 +196253,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"The most symmetric solution\" becomes \"one of the most symmetric\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196270,7 +196270,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Bug: formula (A0) on line 2 is replaced by a new figure.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196287,7 +196287,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"The function S_n\" becomes \"the function Sigma_n\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196304,7 +196304,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Two references to \"answer 200\" become \"answer 201\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196338,7 +196338,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"Are unknown\" becomes \"are exponential\" in answer 237.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196355,7 +196355,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Part (d) of answer 241 now opens with a pointer to (C6) and (C7).",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196406,7 +196406,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "New bracketed paragraph before part (e) of answer 89: applying the procedure to (48) actually increases the value of M found in (b).",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196423,7 +196423,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 1 now says to list the distinct elements first, in increasing order.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196457,7 +196457,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Final reference of answer 56 replaced by Merino, Micka and Mutze (SICOMP 2022) and a 2024 Notices AMS article by Mutze.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196491,7 +196491,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"10 P_N5\" becomes \"(10) P_N5\" in answer 74.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196508,7 +196508,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 77: \"find M+N\" becomes \"find M and N\".",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196559,7 +196559,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Year of a citation corrected from 1953 to 1954.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196576,7 +196576,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "\"k cycles\" becomes \"m cycles\" in the last line of answer 8.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196593,7 +196593,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 30 gains a pointer to answer 1.2.6-62, where the q-factorial n!_q is defined.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196610,7 +196610,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In answers 30(d) and 31(d) a conjunction between product expressions in f_1..f_(n-1) is retyped as a Boolean AND (and the matching disjunction).",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -196678,7 +196678,7 @@
    "nature": "new-text",
    "concepts": "integer-partition",
    "incorporated": "unknown (file note: most corrections already made in recent printings)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Answer 32 gains an appended note on partitions into parts from a given set of integers.",
    "_file": "inventory/errata/err4a.textxt/p514-817.tsv"
   },
@@ -225095,6 +225095,56 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf4a-facets-confirm/"
   },
   {
+   "path": "research/crosswalk/pf5b-pf9c-facets-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--pf5b-pf9c-facets-second-reader: log",
+   "log": "research/crosswalk/pf5b-pf9c-facets-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "32 of the 38 provisional facets on the 17 concept records defined in pre-fascicles 5b (7.2.2) and 9c (7.2.2.9) verify against the pinned MSC2020 and ACM CCS files and saved Special:EntityData answers and agree on reading the cited draft pages; they are now observed, as are 2 of the 3 provisional relations.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; data/relation-verdicts.tsv; data/probe.txt",
+     "assumes": "observed facet = code checked in the authority's own file plus the placement agreed by a second reader who read the cited page; the match strength stays a classification judgement"
+    },
+    {
+     "kind": "observation",
+     "finding": "The word-rectangle record's word-square facets (Q2940408, en:Word_square) were broadMatch although a word square is the m = n case of an m x n word rectangle; corrected to narrowMatch and kept provisional.",
+     "evidence": "data/facet-verdicts.tsv; pf5b pp.8, 28",
+     "assumes": "narrowMatch = the external entry is narrower than the concept (inventory/README.md)"
+    },
+    {
+     "kind": "observation",
+     "finding": "The n-queens record's eight-queens facets (Q623317, en:Eight_queens_puzzle) were closeMatch; the saved item describes the 8 x 8 case of Knuth's n x n problem, so corrected to narrowMatch and kept provisional; the article body was not read.",
+     "evidence": "data/facet-verdicts.tsv; pf5b p.3",
+     "assumes": "narrowMatch as above; the article's scope is unknown to this reading"
+    },
+    {
+     "kind": "observation",
+     "finding": "Theorem 7.2.2E's importance-sampling facet was broadMatch; pf5b p.26 calls the estimation methods, not the theorem, special cases of importance sampling; corrected to relatedMatch and kept provisional, while the method record keeps broadMatch, now observed.",
+     "evidence": "data/facet-verdicts.tsv; pf5b pp.20, 26; data/items-Q1539564.json",
+     "assumes": "a theorem is not an instance of a technique class"
+    },
+    {
+     "kind": "observation",
+     "finding": "Dynamic ordering of choices was broadMatch to ACM CCS 'Heuristic function construction'; a branching rule is not the construction of a heuristic function; corrected to relatedMatch and kept provisional. 'Backtracking' or 'Discrete space search' in the pinned CCS file are candidate broader concepts.",
+     "evidence": "data/facet-verdicts.tsv; pf5b pp.10-11, 26",
+     "assumes": "CCS concepts read in the pinned SKOS file (sha256 49f79117...)"
+    },
+    {
+     "kind": "gap",
+     "finding": "Stratified tree generalises backtrack tree is not stated on any pf9c page read: a stratified tree is a tree with an added stratum function (p.5), an enrichment rather than a generalisation; left provisional.",
+     "evidence": "pf9c pp.5-6",
+     "assumes": "generalises requires the relation to be read"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/pf5b-pf9c-facets-second-reader/tools/apply.py",
+    "research/crosswalk/pf5b-pf9c-facets-second-reader/tools/check.py",
+    "research/crosswalk/pf5b-pf9c-facets-second-reader/tools/probe.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf5b-pf9c-facets-second-reader/"
+  },
+  {
    "path": "research/crosswalk/pf5c-facets-second-reader/",
    "programme": "classification-crosswalk",
    "title": "classification-crosswalk--pf5c-facets-second-reader: log",
@@ -225589,6 +225639,38 @@
     "research/errata/err4a/tools/entries.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4a/"
+  },
+  {
+   "path": "research/errata/err4a-draft-upgrade/",
+   "programme": "errata-resolution",
+   "title": "Investigation log: errata-resolution--err4a-draft-upgrade",
+   "log": "research/errata/err4a-draft-upgrade/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "32 of err4a's 36 provisional answer rows find their answer, under the same number and section, in the free pre-fascicle drafts (pf0a, pf0c, pf1a, pf1b, pf2b, pf3a, pf3b, pf4a, pf4b): 19 by the replaced reading, 6 by the replaced anchor, 7 by subject only. err4a is now 94 of 98 rows observed.",
+     "evidence": "research/errata/err4a-draft-upgrade/data/verdicts.tsv; sources/registry.tsv fasc0a-fasc4b",
+     "assumptions": "Volume 4A keeps the drafts' answer numbering where the reading or anchor matches; the 7 subject rows rest on the answer's topic, not its text"
+    },
+    {
+     "kind": "observation",
+     "statement": "err4a.textxt:49 (\"the first answer 3\", p.514) answers exercise 3 of Volume 4A's Notes on the Exercises (the 3-sphere statement, publisher's free sample), not Section 7's answer 3; its unit was wrong and is corrected, agreeing with all4a-pre.ps.gz:228.",
+     "evidence": "research/errata/err4a-draft-upgrade/LOG.md attempt 1; research/errata/err4a/data/sources.tsv:v4A_pages_i-16.pdf",
+     "assumptions": "source used beyond the frozen rule (logged)"
+    },
+    {
+     "kind": "observation",
+     "statement": "Volume 4A renumbered Section 7's later exercises relative to pf0a: 4A answers 47 and 54 (Geometrie der Gewebe; a Word Ways list) have no counterpart in the draft, whose answers 47 and 54 are on other subjects, while 4A answers 9, 13, 23, 26 and 59 match the draft's numbers.",
+     "evidence": "research/errata/err4a-draft-upgrade/data/verdicts.tsv rows :50-:56",
+     "assumptions": "pdftotext of fasc0a; absence searched over the whole draft"
+    }
+   ],
+   "tools": [
+    "research/errata/err4a-draft-upgrade/tools/apply.py",
+    "research/errata/err4a-draft-upgrade/tools/check.py",
+    "research/errata/err4a-draft-upgrade/tools/draftans.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4a-draft-upgrade/"
   },
   {
    "path": "research/errata/err4b-locator-repair/",
@@ -229088,6 +229170,33 @@
     "research/verify/pf1a-broadword-second-reader/tools/check_c.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/"
+  },
+  {
+   "path": "research/verify/v2-lagged-generators-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--v2-lagged-generators-second-reader",
+   "log": "research/verify/v2-lagged-generators-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "A second, independent model of Knuth's 2002 ran_array/ranf_array (Python, fractional values as exact integers in units of 2^-52) reproduces the pinned TestU01 copy's post-seeding state and first 1000 scalars bit for bit for 7 seeds, and the 310952 batching check values 995235265 and 0.36410514377569680455 (= 1639783789831909/2^52 rounded), which Knuth's own current rng.c and rng-double.c also print; all 23 provisional v2:3.6 content items agree.",
+     "evidence": "research/verify/v2-lagged-generators-second-reader/data/check-output.txt; data/oracle_int.txt; data/rng_main.txt; data/rng_double_main.txt",
+     "assumptions": "uknuth.c sha256 f0d76a4b...; rng.c ea8943f0... and rng-double.c e8bc0a86... fetched 2026-12-08, not registry pins"
+    },
+    {
+     "kind": "observation",
+     "statement": "Own reconstruction, low bit plane only: ran_start's preparation buffer has parity vector z^e mod (z^100 + z^37 + 1) over GF(2), with e = 2^69 (2^L + bitrev_L(seed)), L the seed's bit length; checked on 51 seeds by independent GF(2) exponentiation. 2^L + bitrev_L(seed) is odd and distinct for seeds below 2^12, so distinct seeds' exponents differ by a nonzero multiple of 2^70.",
+     "evidence": "research/verify/v2-lagged-generators-second-reader/data/check-output.txt (ext rows); tools/check.py",
+     "assumptions": "our derivation; says nothing about stream positions or the other 29 bits, and is not Knuth's TT = 70 theorem"
+    }
+   ],
+   "tools": [
+    "research/verify/v2-lagged-generators-second-reader/tools/check.py",
+    "research/verify/v2-lagged-generators-second-reader/tools/harness_flt.c",
+    "research/verify/v2-lagged-generators-second-reader/tools/harness_int.c",
+    "research/verify/v2-lagged-generators-second-reader/tools/run_oracles.sh"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/"
   },
   {
    "path": "research/verify/v4a-printed-units-second-reader/",

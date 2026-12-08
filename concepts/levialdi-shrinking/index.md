@@ -49,8 +49,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
-| [`err4a.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-64) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, replacement for the illustration in answer 172 | figure | The illustration in answer 172 is replaced by a redrawn figure. | (provisional) |
-| [`err4a.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-65) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, line 3 of answer 172 | wording | Line 3 of answer 172 gains a note that the light-coloured pixels were originally black. | (provisional) |
+| [`err4a.textxt:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-64) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, replacement for the illustration in answer 172 | figure | The illustration in answer 172 is replaced by a redrawn figure. | (observed) |
+| [`err4a.textxt:65`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-65) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 610, line 3 of answer 172 | wording | Line 3 of answer 172 gains a note that the light-coloured pixels were originally black. | (observed) |
 
 ## Classifications
 

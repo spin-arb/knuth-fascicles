@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=c8dbd381128f">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=f95f7b82dfee">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -1355,6 +1355,12 @@
       
         
           
+        
+      
+        
+      
+        
+      
         
       
         
@@ -26181,6 +26187,12 @@
       
         
       
+        
+      
+        
+      
+        
+      
     
     
     
@@ -26536,6 +26548,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../research/crosswalk/pf5b-pf9c-facets-second-reader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  pf5b-pf9c-facets-second-reader: log
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../research/crosswalk/pf5c-facets-second-reader/" class="md-nav__link">
         
   
@@ -26868,6 +26907,33 @@
     
   
   err4a: every entry of Knuth's Volume 4A errata (after 2021), resolved
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/errata/err4a-draft-upgrade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  err4a-draft-upgrade
 
     
   </span>
@@ -29047,6 +29113,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../research/verify/v2-lagged-generators-second-reader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  v2-lagged-generators-second-reader
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../research/verify/v4a-printed-units-second-reader/" class="md-nav__link">
         
   
@@ -29510,13 +29603,13 @@
 <p class="kf-aside">Statements in the inventory&#x27;s own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.</p>
 
 <h3 id="content-what">What it is<a class="headerlink" href="#content-what" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> For ordinary seeded use, the TestU01 interface accepts 0 ≤ <i class="kf-v">s</i> ≤ 1073741821 = <span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-3; a negative argument requests explicit state loading in that wrapper. Negative seeding is not a claim about Knuth's own ran_start contract.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-tex">testu01-uknuth.tex</a> lines 44-60; historical 2002 mirror; book page unknown</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--contract" id="contract-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#contract-1" title="Link to this statement">contract</a> For ordinary seeded use, the TestU01 interface accepts 0 ≤ <i class="kf-v">s</i> ≤ 1073741821 = <span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-3; a negative argument requests explicit state loading in that wrapper. Negative seeding is not a claim about Knuth's own ran_start contract.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-tex">testu01-uknuth.tex</a> lines 44-60; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the bound is documented under Ran_array1 (uknuth.tex 44-60); uknuth.c lines 542-543 and 551 enforce the same bound and negative-seed loading for the 2002 Ran_array2 (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/tools/check.py" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/tools/check.py</code></a>, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/data/check-output.txt" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/data/check-output.txt</code></a>)</span></p></div></div>
 
 <h3 id="content-how">How it works<a class="headerlink" href="#content-how" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> The 199-word preparation buffer repeatedly spreads coefficients into even positions (the source calls this squaring), reduces the high positions using the two lags, and conditionally performs a cyclic shift and correction when a seed bit is one. Seed bits are consumed low bit first; after they are exhausted, 69 further iterations remain. This is a condensed account of the code, not a reconstructed proof of its polynomial interpretation.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 478-488; historical 2002 mirror; book page unknown</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Integer preparation starts with ss = (seed+2) &amp; (<span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-2), repeatedly doubles and reduces by <span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-2 when needed, and fills 100 even entries. Incrementing entry 1 makes that entry alone odd before the subsequent transformations.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 472-477; historical 2002 mirror; book page unknown</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-2" title="Link to this statement">construction</a> After permuting the preparation buffer into the 100-word state, initialization makes ten array calls of length 199. By the array contract this discards 1990 recurrence positions, then resets the scalar-buffer sentinel. The 2002 version explicitly warns of incompatibility with the earlier streams.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 411-412,491-493; historical 2002 mirror; book page unknown</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-3" title="Link to this statement">construction</a> Fractional preparation uses <i class="kf-v">δ</i> = 2^-52, starts from 2*<i class="kf-v">δ</i>*((seed &amp; (<span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-1))+2), cyclically doubles modulo 1-2*<i class="kf-v">δ</i>, and adds <i class="kf-v">δ</i> only to entry 1. Thus exactly one bootstrap entry has an odd coefficient in units of <i class="kf-v">δ</i>; analogous preparation and warmup then follow.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 655-680; historical 2002 mirror; book page unknown</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--method" id="method-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#method-1" title="Link to this statement">method</a> The 199-word preparation buffer repeatedly spreads coefficients into even positions (the source calls this squaring), reduces the high positions using the two lags, and conditionally performs a cyclic shift and correction when a seed bit is one. Seed bits are consumed low bit first; after they are exhausted, 69 further iterations remain. This is a condensed account of the code, not a reconstructed proof of its polynomial interpretation.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 478-488; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; bit_length(seed) + 69 iterations counted. Our own reconstruction, checked on 51 seeds: the buffer&#x27;s low bits are z^e mod z^100+z^37+1 over GF(2) with e = 2^69 (2^L + bit-reversal of the L-bit seed); not a source statement (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/tools/check.py" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/tools/check.py</code></a>, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/data/check-output.txt" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/data/check-output.txt</code></a>)</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-1" title="Link to this statement">construction</a> Integer preparation starts with ss = (seed+2) &amp; (<span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-2), repeatedly doubles and reduces by <span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-2 when needed, and fills 100 even entries. Incrementing entry 1 makes that entry alone odd before the subsequent transformations.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 472-477; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; 37 seeds give even bootstrap entries with entry 1 alone odd after the increment (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/tools/check.py" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/tools/check.py</code></a>, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/data/check-output.txt" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/data/check-output.txt</code></a>)</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-2" title="Link to this statement">construction</a> After permuting the preparation buffer into the 100-word state, initialization makes ten array calls of length 199. By the array contract this discards 1990 recurrence positions, then resets the scalar-buffer sentinel. The 2002 version explicitly warns of incompatibility with the earlier streams.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 411-412,491-493; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; ten 199-value calls advance 1990 positions (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/tools/check.py" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/tools/check.py</code></a>, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/data/check-output.txt" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/data/check-output.txt</code></a>)</span></p></div><div class="kf-stmt kf-stmt--construction" id="construction-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#construction-3" title="Link to this statement">construction</a> Fractional preparation uses <i class="kf-v">δ</i> = 2^-52, starts from 2*<i class="kf-v">δ</i>*((seed &amp; (<span class="arithmatex" data-src="2^30">\(2^{30}\)</span>-1))+2), cyclically doubles modulo 1-2*<i class="kf-v">δ</i>, and adds <i class="kf-v">δ</i> only to entry 1. Thus exactly one bootstrap entry has an odd coefficient in units of <i class="kf-v">δ</i>; analogous preparation and warmup then follow.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 655-680; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; exactly entry 1 is odd in units of 2^-52 for 4 seeds (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/tools/check.py" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/tools/check.py</code></a>, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/data/check-output.txt" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/data/check-output.txt</code></a>)</span></p></div></div>
 
 <h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> The source labels TT = 70 a stream-separation guarantee, but the selected pinned files do not state the complete theorem, proof or exact overlap predicate. Do not infer that different seeds produce independent random variables, or promote this comment to a proved <span class="arithmatex" data-src="2^70">\(2^{70}\)</span> bound.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 460,643; historical 2002 mirror; book page unknown</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> The source labels TT = 70 a stream-separation guarantee, but the selected pinned files do not state the complete theorem, proof or exact overlap predicate. Do not infer that different seeds produce independent random variables, or promote this comment to a proved <span class="arithmatex" data-src="2^70">\(2^{70}\)</span> bound.</p><p class="kf-stmt__src"><code>unknown</code> · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 460,643; historical 2002 mirror; book page unknown; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: lines read; the low-bit reconstruction above is our own derivation and does not establish the separation theorem (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/tools/check.py" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/tools/check.py</code></a>, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/v2-lagged-generators-second-reader/data/check-output.txt" rel="noopener"><code>research/verify/v2-lagged-generators-second-reader/data/check-output.txt</code></a>)</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v2">v2</span> <a href="../../works/v2/3.6/">§3.6</a></td></tr></tbody></table></div>
@@ -29524,14 +29617,14 @@
 <h2 id="neighbourhood">Neighbourhood<a class="headerlink" href="#neighbourhood" title="Permanent link">&para;</a></h2>
 <figure class="kf-atlas"><svg viewBox="0 0 760 280" role="img" aria-labelledby="atlas-t atlas-d" xmlns="http://www.w3.org/2000/svg"><title id="atlas-t">Local neighbourhood of Initialization and separation of lagged-generator streams</title><desc id="atlas-d">3 recorded relations and locations around Initialization and separation of lagged-generator streams; the same relations are listed in the table below.</desc><defs><marker id="kf-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="kf-atlas__arrow"/></marker></defs><line x1="380" y1="122" x2="380" y2="42" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="380" y="78" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../subtractive-lagged-fibonacci-generator/"><title>Subtractive lagged Fibonacci generator (lags 100 and 37) (requires, provisional)</title><rect x="316" y="15" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="380" y="32" text-anchor="middle" class="kf-atlas__label">Subtractive lagged Fib…</text></a><line x1="588" y1="189" x2="441" y2="149" class="kf-atlas__edge kf-atlas__edge--provisional" stroke-dasharray="5 4" marker-end="url(#kf-arr)"/><text x="514" y="165" class="kf-atlas__rel" text-anchor="middle">requires</text><a href="../ran-array-generator/"><title>Buffered ran_array and ranf_array generators (requires, provisional)</title><rect x="576" y="183" width="128" height="26" rx="13" class="kf-atlas__node kf-atlas__node--concept"/><text x="640" y="200" text-anchor="middle" class="kf-atlas__label">Buffered ran_array and…</text></a><line x1="319" y1="149" x2="172" y2="189" class="kf-atlas__edge kf-atlas__edge--observed" marker-end="url(#kf-arr)"/><text x="246" y="165" class="kf-atlas__rel" text-anchor="middle">defined in</text><a href="../../works/v2/3.6/"><title>v2 §3.6 (defined in, observed)</title><rect x="56" y="183" width="128" height="26" rx="2" class="kf-atlas__node kf-atlas__node--section"/><text x="120" y="200" text-anchor="middle" class="kf-atlas__label">v2 §3.6</text></a><rect x="300" y="122" width="160" height="36" rx="18" class="kf-atlas__centre"/><text x="380" y="145" text-anchor="middle" class="kf-atlas__clabel">Initialization and separation of…</text></svg><figcaption>Recorded relations only, labelled by type; arrows point from subject to object; dashed edges are provisional; square nodes are sections. Select a node to go to its record.</figcaption></figure>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ requires</td><td><a href="../subtractive-lagged-fibonacci-generator/">Subtractive lagged Fibonacci generator (lags 100 and 37)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 464-493,657-681</td></tr><tr><td>← required by</td><td><a href="../ran-array-generator/">Buffered ran_array and ranf_array generators</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 443-444,464-493</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ requires</td><td><a href="../subtractive-lagged-fibonacci-generator/">Subtractive lagged Fibonacci generator (lags 100 and 37)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 464-493,657-681; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: ran_start and ranf_start call the array routines for warm-up (uknuth.c 491-493, 678-680 read)</td></tr><tr><td>← required by</td><td><a href="../ran-array-generator/">Buffered ran_array and ranf_array generators</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 443-444,464-493; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the routines assume ran_start has run (uknuth.c 443-444, 464-493 read; the pin has no automatic seeding)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
 
 <h2 id="research">Research<a class="headerlink" href="#research" title="Permanent link">&para;</a></h2>
 <p class="kf-aside">Investigations whose working records this concept&#x27;s record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth&#x27;s text and from the canonical records.</p>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/crosswalk/facetless-first-placements/">facetless-first-placements: log</a></td><td><code>research/crosswalk/facetless-first-placements/</code></td><td>–</td><td>1</td></tr><tr><td><a href="../../research/crosswalk/printed-facets-second-reader/">printed-facets-second-reader: second reading of the facets on printed-work concepts</a></td><td><code>research/crosswalk/printed-facets-second-reader/</code></td><td>3 observation, 1 counterexample, 1 obstruction</td><td>2</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/crosswalk/facetless-first-placements/">facetless-first-placements: log</a></td><td><code>research/crosswalk/facetless-first-placements/</code></td><td>–</td><td>1</td></tr><tr><td><a href="../../research/crosswalk/printed-facets-second-reader/">printed-facets-second-reader: second reading of the facets on printed-work concepts</a></td><td><code>research/crosswalk/printed-facets-second-reader/</code></td><td>3 observation, 1 counterexample, 1 obstruction</td><td>2</td></tr><tr><td><a href="../../research/verify/v2-lagged-generators-second-reader/">v2-lagged-generators-second-reader</a></td><td><code>research/verify/v2-lagged-generators-second-reader/</code></td><td>2 observation</td><td>4</td></tr></tbody></table></div>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A65C10" rel="noopener"><code>65C10</code></a> Random number generation in numerical analysis</td><td>broader external class</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Random number generation in numerical analysis&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: initialisation of a random number generator; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/judgements.tsv</code></a>)</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A11K45" rel="noopener"><code>11K45</code></a> Pseudo-random numbers; Monte Carlo methods</td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Pseudo-random numbers; Monte Carlo methods&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-07); placement is a classification judgement: pseudo-random numbers; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/judgements.tsv</code></a>)</td></tr><tr><td class="kf-id"><a href="../../classifications/acm-ccs-2012/">ACM CCS 2012</a></td><td class="kf-id"><code>10002950.10003648.10003670.10003687</code></td><td>broader external class</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> concept &#x27;Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Random number generation&#x27; read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-07); match strength is a classification judgement: random number generation; second reading 2026-12-08: code re-read in the authority (ACM CCS 2012 SKOS sha256 49f791172553…, fetched afresh, digest checked); match judged agree (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/judgements.tsv</code></a>)</td></tr><tr><td class="kf-id"><a href="../../classifications/wikidata/">Wikidata</a></td><td class="kf-id"><a href="https://www.wikidata.org/wiki/Q1886131" rel="noopener"><code>Q1886131</code></a></td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> Wikidata Query Service 2026-12-07: the English Wikipedia article &#x27;Random seed&#x27; is about Q1886131 (&#x27;random seed&#x27;) (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json" rel="noopener"><code>research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json</code></a>); match strength is a judgement: random seed; the record says a seed selects a prepared state; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/wqs.json</code></a>); match judged agree (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/judgements.tsv</code></a>)</td></tr><tr><td class="kf-id"><a href="../../classifications/wikidata/">Wikidata</a></td><td class="kf-id"><a href="https://www.wikidata.org/wiki/Q2719731" rel="noopener"><code>Q2719731</code></a></td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> Wikidata Query Service 2026-12-07: the English Wikipedia article &#x27;Lagged Fibonacci generator&#x27; is about Q2719731 (&#x27;Lagged Fibonacci generator&#x27;) (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json" rel="noopener"><code>research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json</code></a>); match strength is a judgement: the generator family being initialised; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/wqs.json</code></a>); match judged agree (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/judgements.tsv</code></a>)</td></tr><tr><td class="kf-id"><a href="../../classifications/wikipedia/">Wikipedia</a></td><td class="kf-id"><code>en:Random seed</code></td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> article title confirmed as the enwiki sitelink of Q1886131 by the Wikidata Query Service, 2026-12-07 (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json" rel="noopener"><code>research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json</code></a>); match strength is a judgement: enwiki sitelink of Q1886131; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/wp-0.json</code></a>); match judged agree (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv" rel="noopener"><code>research/crosswalk/printed-facets-second-reader/data/judgements.tsv</code></a>)</td></tr></tbody></table></div>
@@ -29663,13 +29756,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=c8dbd381128f"></script>
+        <script src="../../assets/javascripts/find-core.js?v=f95f7b82dfee"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=c8dbd381128f"></script>
+        <script src="../../assets/javascripts/kf.js?v=f95f7b82dfee"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=c8dbd381128f"></script>
+        <script src="../../assets/javascripts/katex.js?v=f95f7b82dfee"></script>
       
     
   </body>
