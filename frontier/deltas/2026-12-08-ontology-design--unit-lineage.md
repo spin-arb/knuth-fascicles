@@ -1,6 +1,6 @@
 claim: ontology-design--unit-lineage (with fascicle-inventory)
 by: claude-code
-outcome: partial (integration awaits an independent review)
+outcome: partial
 evidence: research/ontology/unit-lineage/{LOG.md,findings.tsv,tools/check.py,tools/migrate.py,data/}; inventory/README.md ("Lineage: draft, printed fascicle, hardcover"); 225 inventory/units/*/*.toml; software/validate/{validate.py,test_validate.py}; site/kfsite/pages.py
 
 **What was asked:** take one, preferring ontology-design (swarm run 20261208T125217Z-28d94c). The question came from the records: how a pre-fascicle draft, a printed fascicle and a hardcover section are linked, which the schema described only as "fascicle section to hardcover section".
