@@ -1,0 +1,66 @@
+concept	printed_locator	test	where	detail	result
+branchless-computation	v4a:7.1.3	C	record	printed in ['defined_in']; draft pf1a:7.1.3 in ['defined_in']	agree
+branchless-computation	v4a:7.1.3	A	draft p.48 -> v4a p.180	terms ['branchless', 'branch-free', 'branch free']	carries
+branchless-computation	v4a:7.1.3	A	draft p.49 -> v4a p.181	terms ['branchless', 'branch-free', 'branch free']	carries
+theorem-7-1-3p-prime	v4f1:7.1.3:thm-P-prime	C	record	printed in ['defined_in']; draft pf1a:7.1.3 in ['defined_in']	agree
+theorem-7-1-3p-prime	v4f1:7.1.3:thm-P-prime	A	draft item pf1a:7.1.3:thm-P-prime p.27	heading ['Theorem P'] on draft p.27: True; printed item p.27 = listed 27: True	agree
+theorem-7-1-3p-prime	v4f1:7.1.3:thm-P-prime	B	err4f1.textxt:277 v4f1.27	no usable old text (line 8 (09.12.24))	uninformative
+edge-parity-filling	v4a:7.1.3	C	record	printed in ['defined_in']; draft pf1a:7.1.3 in ['defined_in']	agree
+edge-parity-filling	v4a:7.1.3	A	draft p.44 -> v4a p.176	terms ['fill', 'contour']	carries
+edge-parity-filling	v4a:7.1.3	A	draft p.45 -> v4a p.177	terms ['fill', 'contour']	carries
+theorem-7-1-2s	v4a:7.1.2:thm-S	C	record	printed in ['defined_in']; draft pf0c:7.1.2 in ['defined_in']	agree
+theorem-7-1-2s	v4a:7.1.2:thm-S	A	draft item pf0c:7.1.2:thm-S p.13	heading ['Theorem S'] on draft p.13: True; printed item p.109 = listed 109: True	agree
+cyclic-redundancy-check	v4a:7.1.3	C	record	printed in ['defined_in']; draft pf1a:7.1.3 in ['defined_in']	agree
+cyclic-redundancy-check	v4a:7.1.3	A	draft p.2 -> v4a p.134	terms ['cyclic redundancy', 'CRC']	miss
+cyclic-redundancy-check	v4a:7.1.3	A	draft p.51 -> v4a p.183	terms ['cyclic redundancy', 'CRC']	carries
+graphical-degree-sequence	v4a:7	C	record	printed in ['defined_in']; draft pf0a:7 in ['defined_in']	agree
+graphical-degree-sequence	v4a:7	A	draft p.29 -> v4a p.unknown	terms ['graphical', 'degree sequence']	carries
+graphical-degree-sequence	v4a:7	A	draft p.30 -> v4a p.unknown	terms ['graphical', 'degree sequence']	carries
+graphical-degree-sequence	v4a:7	B	draft p.29	printed page unknown: no offset claimed, not tested	untested
+graphical-degree-sequence	v4a:7	B	draft p.30	printed page unknown: no offset claimed, not tested	untested
+algorithm-7-1-1h	v4f0:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+algorithm-7-1-1h	v4f0:7.1.1	A	draft p.23 -> v4f0 p.69	terms ['Algorithm H', 'median label']	carries
+algorithm-7-1-1h	v4f0:7.1.1	A	draft p.24 -> v4f0 p.70	terms ['Algorithm H', 'median label']	carries
+theorem-7-1-4b	v4a:7.1.4:thm-B	C	record	printed in ['defined_in']; draft pf1b:7.1.4 in ['defined_in']	agree
+theorem-7-1-4b	v4a:7.1.4:thm-B	A	draft item pf1b:7.1.4:thm-B p.35	heading ['Theorem B'] on draft p.35: True; printed item p.237 = listed 237: True	agree
+squine	v4a:7.1.3	C	record	printed in ['defined_in']; draft pf1a:7.1.3 in ['defined_in']	agree
+squine	v4a:7.1.3	A	draft p.48 -> v4a p.180	terms ['squine']	carries
+theorem-7-1-4j-minus	v4a:7.1.4:thm-J-minus	C	record	printed in ['defined_in']; draft pf1b:7.1.4 in ['defined_in']	agree
+theorem-7-1-4j-minus	v4a:7.1.4:thm-J-minus	A	draft item pf1b:7.1.4:thm-J-minus p.40	heading ['Theorem J'] on draft p.40: True; printed item p.242 = listed 242: True	agree
+cost-seven-s-box	v4f0:7.1.2	C	record	printed in ['defined_in']; draft pf0c:7.1.2 in ['defined_in']	agree
+cost-seven-s-box	v4f0:7.1.2	A	draft p.33 -> v4f0 p.129	terms ['S-box', 'S box']	carries
+cost-seven-s-box	v4f0:7.1.2	A	draft p.48 -> v4f0 p.191	terms ['S-box', 'S box']	miss
+cost-seven-s-box	v4f0:7.1.2	B	err4f0.textxt:516 v4f0.128	no usable old text (line 3 of exercise 42 (10.04.06))	uninformative
+cost-seven-s-box	v4f0:7.1.2	B	err4f0.textxt:520 v4f0.128 -> draft p.32 (offset +96)	old text 'of part (a' found on draft []	uninformative
+cost-seven-s-box	v4f0:7.1.2	B	err4f0.textxt:527 v4f0.130 -> draft p.34 (offset +96)	old text 's best' found on draft [34]	agree
+cost-seven-s-box	v4f0:7.1.2	B	err4f0.textxt:861 v4f0.191	no usable old text (in answer 55 (10.07.05))	uninformative
+theorem-7-1-1g	v4a:7.1.1:thm-G	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+theorem-7-1-1g	v4a:7.1.1:thm-G	A	draft item pf0b:7.1.1:thm-G p.20	heading ['Theorem G'] on draft p.20: True; printed item p.66 = listed 66: True	agree
+subcube	v4f0:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+subcube	v4f0:7.1.1	A	draft p.8 -> v4f0 p.54	terms ['subcube']	carries
+subcube	v4f0:7.1.1	A	draft p.37 -> v4f0 p.83	terms ['subcube']	carries
+subcube	v4f0:7.1.1	A	draft p.56 -> v4f0 p.~159	terms ['subcube']	carries
+subcube	v4f0:7.1.1	B	err4f0.textxt:368 v4f0.55 -> draft p.9 (offset +46)	old text 'a best disjunctive normal form' found on draft []	uninformative
+subcube	v4f0:7.1.1	B	err4f0.textxt:372 v4f0.55 -> draft p.9 (offset +46)	old text 'NP-complete' found on draft [9]	agree
+broadword-chain	v4a:7.1.3	C	record	printed in ['defined_in']; draft pf1a:7.1.3 in ['defined_in']	agree
+broadword-chain	v4a:7.1.3	A	draft p.23 -> v4a p.155	terms ['broadword chain', '2-adic chain']	carries
+broadword-chain	v4a:7.1.3	A	draft p.24 -> v4a p.156	terms ['broadword chain', '2-adic chain']	carries
+algorithm-7b	v4a:7	C	record	printed in ['defined_in']; draft pf0a:7:alg-B in ['defined_in']	agree
+algorithm-7b	v4a:7	A	draft p.22 -> v4a p.unknown	terms ['Algorithm B', 'bipartite']	carries
+algorithm-7b	v4a:7	A	draft p.23 -> v4a p.unknown	terms ['Algorithm B', 'bipartite']	carries
+algorithm-7b	v4a:7	B	draft p.22	printed page unknown: no offset claimed, not tested	untested
+algorithm-7b	v4a:7	B	draft p.23	printed page unknown: no offset claimed, not tested	untested
+theorem-7-1-4a	v4f1:7.1.4:thm-A	C	record	printed in ['defined_in']; draft pf1b:7.1.4 in ['defined_in']	agree
+theorem-7-1-4a	v4f1:7.1.4:thm-A	A	draft item pf1b:7.1.4:thm-A p.46	heading ['Theorem A'] on draft p.46: True; printed item p.116 = listed 116: True	agree
+theorem-7-1-4a	v4f1:7.1.4:thm-A	B	err4f1.textxt:485 v4f1.115	no usable old text (line $-9$ (10.06.16))	uninformative
+symmetric-boolean-function	v4a:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+symmetric-boolean-function	v4a:7.1.1	A	draft p.31 -> v4a p.77	terms ['symmetric']	carries
+theorem-7-1-4u	v4f1:7.1.4:thm-U	C	record	printed in ['defined_in']; draft pf1b:7.1.4 in ['defined_in']	agree
+theorem-7-1-4u	v4f1:7.1.4:thm-U	A	draft item pf1b:7.1.4:thm-U p.32	heading ['Theorem U'] on draft p.32: True; printed item p.102 = listed 102: True	agree
+algorithm-7-1-1e	v4f0:7.1.1	C	record	printed in ['defined_in']; draft pf0b:7.1.1 in ['defined_in']	agree
+algorithm-7-1-1e	v4f0:7.1.1	A	draft p.37 -> v4f0 p.83	terms ['Algorithm E', 'maximal subcube', 'consensus']	carries
+algorithm-7-1-1e	v4f0:7.1.1	A	draft p.56 -> v4f0 p.~159	terms ['Algorithm E', 'maximal subcube', 'consensus']	carries
+graphical-degree-sequence	v4f0:7	C	record	printed in ['defined_in']; draft pf0a:7 in ['defined_in']	agree
+graphical-degree-sequence	v4f0:7	A	draft p.29 -> v4f0 p.29	terms ['graphical', 'degree sequence']	carries
+graphical-degree-sequence	v4f0:7	A	draft p.30 -> v4f0 p.30	terms ['graphical', 'degree sequence']	carries
+graphical-degree-sequence	v4f0:7	B	err4f0.textxt:276 v4f0.28	no usable old text (in {\eq(51)} (09.03.25))	uninformative

@@ -64,3 +64,65 @@ both readings. No record is changed. A negative control measures how often each 
 occur on the draft's other pages.
 
 **Budget.** This session, lease to 2026-12-08T13:19Z; one fetch per draft; no paid source.
+
+## Amendment 1 (2026-12-08, after the first run, before any verdict was read by eye)
+
+The first run located pf0a folios at eleven different form-feed shifts: on answer pages the even head
+reads "48 ANSWERS TO EXERCISES 7", without "COMBINATORIAL ALGORITHMS", so the frozen rule took the
+trailing section number 7 as the folio. The amended rule strips the draft's own section number from
+either end of the head (left on odd pages, right on even pages) and takes the integer at the other end;
+heads without the section number keep the frozen rule. It changes folio location only. After it every
+draft sits at one constant shift (pf0a 9, pf0b 3, pf0c 5, pf1a 4, pf1b 7; `data/folios.tsv`). No
+sampled page moved: the 20 verdicts were the same under both rules.
+
+## Result (2026-12-08)
+
+**The stop test is met: 20 of 20 sampled locators agree** (`data/verdicts.tsv`; per-assertion rows in
+`data/results.tsv`). All five draft digests equal their registry pins (fasc0a `3fc8eac4...`, fasc0b
+`f704c4ba...`, fasc0c `413e1f3b...`, fasc1a `9c86bfde...`, fasc1b `f48aa27b...`).
+
+- **A, draft reading.** All 7 item headings stand on the draft page the draft unit gives for the
+  printed item's draft item, and each printed item page equals the listed page. Read by eye: pf1a p.27
+  "Theorem P′" (rendered "P0"), pf0c p.13 "Theorem S", pf1b p.35 "Theorem B", pf1b p.40 "Theorem J−"
+  (the jump-down theorem, beside J+), pf0b p.20 "Theorem G", pf1b p.46 "Theorem A", pf1b p.32 "Theorem
+  U". All 13 section locators: the subject occurs on at least one listed draft page. Two listed pages
+  lack the frozen terms: pf0c p.48 is answer 58 (the cost-7 functions with eight 1s and the 9656
+  solutions) and carries the subject without the word "S-box"; **pf1a p.2 does not carry the subject**
+  (it is the section's historical opening and the definitions (1)-(3); CRC and MXOR appear only on
+  p.51, with equations (179)-(183)). The record's method entry "Eight bytes at a time ..." is keyed
+  `at = "pf1a:p2"` while its own evidence names p.51, so the printed page 134 the author derived from it
+  rests on a mis-keyed `at`; the section locator v4a:7.1.3 stands through p.51 -> 183. Reported below,
+  not edited (the record is outside this investigation's paths).
+- **B, local offset (frozen).** Only 2 informative keys within one page of a sampled printed page, both
+  agreeing (err4f0 4f0.55 "NP-complete" on pf0b p.9 at +46; 4f0.130 on pf0c p.34 at +96), 0
+  contradictions, 9 uninformative; 4 pairs untested because the author gives no printed page (pf0a ->
+  v4a:7, folios 17-66 unaligned). `err4a` holds only the post-2021 corrections, and `all4a-pre` has no
+  old texts, so Volume 4A keys are sparse. 18 rows are therefore "offset not locally tested" under the
+  frozen rule.
+- **Supplementary offset test** (declared after B came back thin; it enters no verdict;
+  `data/offsets.tsv`). The same search over every key within 10 printed pages of a sampled page, per
+  distinct (draft, target, offset): **36 agree, 0 contradict**, 41 uninformative. Confirmed: pf0b ->
+  v4f0 +46 (12 agree) and +103 (1), pf0c -> v4f0 +96 (2) and +143 (7), pf0c -> v4a +96 (1), pf1a ->
+  v4a +132 (4), pf1a -> v4f1 +0 (3), pf1b -> v4f1 +70 (6). pf0a -> v4f0 +0 has one informative key
+  (4f0.24, "the smallest circle that passes through u and v") that the matcher misses because a margin
+  index entry interrupts the line; read by eye, it stands on pf0a p.24, as +0 predicts. Not locally
+  confirmed: pf0b -> v4a +46 (one uninformative key) and pf1b -> v4a +202 (no keys). Both are
+  consistent with confirmed offsets: +46 is the confirmed pf0b -> v4f0 offset (Fascicle 0's pages
+  carried into 4A unchanged, as pf0c's +96 is into both), and +202 = +70 (pf1b -> v4f1, confirmed) +
+  132 (v4f1 -> v4a, confirmed for 7.1.3 by pf1a's +0 and +132), assuming 7.1.4 keeps 7.1.3's shift.
+- **C, record integrity.** In all 20 records the printed locator stands in the same list as the draft
+  locator it mirrors (all `defined_in`).
+- **Control** (`data/control.tsv`). Most terms occur on 1-16% of unlisted pages; loose are
+  graphical/degree sequence 18%, Algorithm B/bipartite 24%, symmetric 24%, and "fill|contour" 100%
+  (the c/fi-dropping skeleton reduces "fill" to "ll"). Those rows were read by eye: pf0a p.29 opens
+  "Graphical degree sequences" (Havel's method), p.30 continues; pf0a p.22 states "Algorithm B
+  (Bipartiteness testing)", p.23 its bipartite example; pf0b p.31 opens "Symmetric Boolean functions";
+  pf1a p.44 opens "Filling" with the horizontal edge vectors H(x), p.45 continues with the edge
+  vectors and contour pieces.
+
+**Standing.** Unchanged. The printed volumes are not read; the reading confirms the draft pages and the
+offsets at them, which is what the provisional standings already claim.
+
+**Not done.** The other 241 of the 261 added or upgraded locators were outside the sample. The
+mis-keyed `at` of cyclic-redundancy-check (pf1a:p2 for the eight-bytes MXOR method, whose page is
+p.51) and the printed page 134 derived from it are left for a holder of that record.
