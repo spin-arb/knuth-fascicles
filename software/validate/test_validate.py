@@ -27,6 +27,9 @@ UNIT_EXAMPLE = next(b for b in TOML_BLOCKS if b.startswith('id = "v4f5:7.2.2.1"'
 CONCEPT_EXAMPLE = next(b for b in TOML_BLOCKS if b.startswith('id = "dancing-links"'))
 CONTENT_EXAMPLE = next(b for b in TOML_BLOCKS if b.startswith("content = ["))
 ERRATA_HEADER = re.search(r"```\n(id\tprinted_key\t[^\n]*)\n```", README).group(1)
+PEOPLE_EXAMPLE = re.search(r"```\n(id\tlabel\twikidata\t.*?)```", README, re.S).group(1)
+# the concept example attributes dancing links to a person the README's registry example omits
+PEOPLE_EXTRA = "person:h-hitotumatu\tH. Hitotumatu\tunknown\tunknown\tno item found\n"
 
 ERRATUM = "\t".join([
     "err4f7.textxt:57", r"\bugonpage 4f7.23 line $-11$ (26.01.31)", "bug", "2026-01-31", "v4f7",
@@ -56,12 +59,14 @@ class Fixture:
         self.concept = inv / "concepts" / "dancing-links.toml"
         self.errata = inv / "errata" / "err4f7.textxt" / "p1-40.tsv"
         self.exercises = inv / "units" / "v4f5" / "7.2.2.1.exercises.tsv"
-        for p in (self.unit, self.concept, self.errata):
+        self.people = inv / "vocabularies" / "people" / "people.tsv"
+        for p in (self.unit, self.concept, self.errata, self.people):
             p.parent.mkdir(parents=True, exist_ok=True)
         self.unit.write_text(UNIT_EXAMPLE, encoding="utf-8")
         self.concept.write_text(CONCEPT_EXAMPLE + "\n" + CONTENT_EXAMPLE, encoding="utf-8")
         self.errata.write_text(ERRATA_HEADER + "\n" + ERRATUM + "\n", encoding="utf-8")
         self.exercises.write_text(EXERCISES, encoding="utf-8")
+        self.people.write_text(PEOPLE_EXAMPLE + PEOPLE_EXTRA, encoding="utf-8")
         # the examples refer to concepts the README does not spell out; give them records
         for cid in ("reversible-deletion", "exact-cover-problem", "doubly-linked-list",
                     "backtracking", "algorithm-7-2-2-1x"):
@@ -88,6 +93,7 @@ class SchemaExamples(unittest.TestCase):
         self.assertIn("standing", UNIT_EXAMPLE)
         self.assertIn("facets", CONCEPT_EXAMPLE)
         self.assertTrue(ERRATA_HEADER.split("\t") == validate.ERRATA_COLUMNS)
+        self.assertEqual(PEOPLE_EXAMPLE.splitlines()[0].split("\t"), validate.PEOPLE_COLUMNS)
 
     def test_accepts_every_schema_example(self):
         fx = Fixture()
@@ -130,6 +136,13 @@ BREAKS = [
     ("concept-ref", "errata", "\tdancing-links\t", "\tdancing-linkage\t"),
     ("inverse", "unit", 'uses = ["doubly-linked-list", "backtracking"]', 'uses = ["doubly-linked-list"]'),
     ("inverse", "unit", 'defines = ["dancing-links", "algorithm-7-2-2-1x"]', 'defines = ["dancing-links", "algorithm-7-2-2-1x", "backtracking"]'),
+    ("person", "concept", 'rel = "attributed-to"', 'rel = "applied-to"'),
+    ("person", "concept", 'rel = "applied-to", to = "exact-cover-problem"', 'rel = "attributed-to", to = "exact-cover-problem"'),
+    ("person", "people", "\tQ92638\tobserved", "\tunknown\tobserved"),
+    ("person", "people", "\tQ92638\t", "\t92638\t"),
+    ("person", "people", "", "person:r-tarjan\tRobert Tarjan\tQ92638\tobserved\tsame item twice\n"),
+    ("person-ref", "concept", '"person:h-hitotumatu"', '"person:h-hitotsumatsu"'),
+    ("concept-ref", "concept", 'to = "exact-cover-problem"', 'to = "mathworld:ExactCoverProblem"'),
     ("duplicate-id", "exercises", "", "v4f5:7.2.2.1:ex-1\t1\t70\tobserved\tsources/registry.tsv:x p.70\n"),
 ]
 
