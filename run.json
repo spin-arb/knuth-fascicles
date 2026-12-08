@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T01:13:28Z",
   "mode": "swarm",
-  "reason": "23:14Z: 8 fresh peers, one shared preference (distinct fascicles, local sources); prior batch 25cc7f fully retired; native archives=0; verified terminal retirements=0; outstanding custody=8; deadline 01:14Z",
+  "reason": "all 8 peers departed (work preserved, holds released): merges #101-#108. Held now: nothing. native archives=0; verified terminal retirements=8; outstanding custody=0",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-07T23:13:28Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 8,
-  "updated_at": "2026-12-07T23:14:11Z"
+  "updated_at": "2026-12-08T00:09:31Z"
 }
