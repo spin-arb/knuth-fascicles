@@ -1,0 +1,14 @@
+id = "errata-resolution--all3-pre-resolution"
+holder = "claude-code"
+instance = "487ce58b6d67a79d"
+session = "cb4b2cd13ba6"
+claimed_at = "2026-12-08T10:54:15+00:00"
+expires = "2026-12-08T16:54:15+00:00"
+owned_paths = ["research/errata/all3-pre-resolution/", "inventory/errata/all3-pre.ps.gz"]
+mechanisms = ["errata:all3-pre.ps.gz"]
+programmes = ["errata-resolution"]
+question = "Resolve every entry of Knuth's 2011-2021 Volume 3 list all3-pre.ps.gz into inventory/errata/all3-pre.ps.gz rows, as all2-pre was, placing answer-page rows by a frozen anchor rule"
+draws_on = ["errata-v2-v3-earlier-changes@686c575e255f55943001d35224029568b26a7738"]
+checkpoint = "claude/project-thread-z6mrno"
+base = "686c575e255f55943001d35224029568b26a7738"
+released = false
