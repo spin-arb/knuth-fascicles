@@ -4,7 +4,7 @@ kind = "probe"
 zone = "smooth"
 needs = ["long-context", "shell"]
 priority = 2
-status = "idea"
+status = "done"
 expected_utility = 3
 owned_paths = []
 mechanisms = ["errata:all2-prepre.ps.gz", "errata:all2-pre.ps.gz", "errata:all3-prepre.ps.gz", "errata:all3-pre.ps.gz", "errata:archival-edition-changes"]
@@ -21,6 +21,7 @@ all2-pre resolved 8 December (research/errata/all2-pre-resolution: 165 of 165 ro
 err2-2e incorporation 8 December (research/errata/v2e2-v3e1-incorporation: 704 bugs and amendments in the 3rd edition by Knuth's catalogue note, tested against Appendix C; err3-1e left unknown, its Appendix C test failed on one answer algorithm).
 all3-pre resolved 8 December (research/errata/all3-pre-resolution: 136 of 136 rows, 104 observed, 32 provisional; 47 Volume 3 answer anchors). Remaining: all2-prepre, all3-prepre.
 all2-prepre resolved 8 December (research/errata/all2-prepre-resolution: 541 of 541 rows, 408 observed, 133 provisional; Volume 2 answer anchors 54 to 69). Remaining: all3-prepre.
+all3-prepre resolved 8 December (research/errata/all3-prepre-resolution: 491 of 491 rows, 386 observed, 105 provisional; 52 Volume 3 answer anchors, 11 exercise-answer pairs). All four current-edition lists and the three archival files are now resolved.
 """
 why = """
 Volumes 2 and 3 have only their post-2021 errata resolved, so fifteen years of changes to two whole volumes are invisible to the inventory.
