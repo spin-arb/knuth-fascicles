@@ -1,0 +1,83 @@
+concept	code	match	label_in_record	text_in_file	code_ok	label_ok	verdict
+algorithm-7-1-4b	90C09	relatedMatch	Boolean programming	Boolean programming	True	True	agree
+algorithm-7-1-4b	90C39	relatedMatch	Dynamic programming	Dynamic programming	True	True	agree
+algorithm-7-1-4c	05A15	relatedMatch	Exact enumeration problems, generating functions	Exact enumeration problems, generating functions	True	True	agree
+algorithm-7-1-4c	68R05	relatedMatch	Combinatorics in computer science	Combinatorics in computer science	True	True	agree
+algorithm-7-1-4j	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+algorithm-7-1-4j	68W40	relatedMatch	Analysis of algorithms	Analysis of algorithms	True	True	agree
+algorithm-7-1-4r	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+algorithm-7-1-4r	68W40	relatedMatch	Analysis of algorithms	Analysis of algorithms	True	True	agree
+algorithm-7-1-4s	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+algorithm-7-1-4s	68W40	relatedMatch	Analysis of algorithms	Analysis of algorithms	True	True	agree
+algorithm-7-1-4u	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+algorithm-7-1-4u	68P10	relatedMatch	Searching and sorting	Searching and sorting	True	True	agree
+bdd-base	68P05	broadMatch	Data structures	Data structures	True	True	agree
+bdd-functional-composition	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+bdd-level-swap	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+bdd-melding	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+bdd-melding	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+bdd-profile	68Q25	relatedMatch	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity	True	True	agree
+bdd-profile	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+bdd-semiring-evaluation	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+bdd-semiring-evaluation	16Y60	relatedMatch	Semirings	Semirings	True	True	agree
+bdd-synthesis-recursion	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+bdd-synthesis-recursion	68W40	relatedMatch	Analysis of algorithms	Analysis of algorithms	True	True	agree
+bdd-ternary-operations	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+binary-decision-diagram	68P05	broadMatch	Data structures	Data structures	True	True	agree
+binary-decision-diagram	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+binary-decision-diagram	94C11	relatedMatch	Switching theory, applications of Boolean algebras to circuits and networks	Switching theory, applications of Boolean algebras to circuits and networks	True	True	agree
+boolean-programming-problem	90C09	closeMatch	Boolean programming	Boolean programming	True	True	agree
+boolean-programming-problem	90C10	broadMatch	Integer programming	Integer programming	True	True	agree
+boolean-quantification	03B05	relatedMatch	Classical propositional logic	Classical propositional logic	True	True	agree
+boolean-quantification	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+corollary-7-1-4s	05C40	relatedMatch	Connectivity	Connectivity	True	True	agree
+corollary-7-1-4s	05C05	relatedMatch	Trees	Trees	True	True	agree
+corollary-7-1-4y	68Q06	relatedMatch	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity	True	True	agree
+family-algebra	05A18	relatedMatch	Partitions of sets	Partitions of sets	True	True	dispute
+family-algebra	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+hidden-weighted-bit-function	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+hidden-weighted-bit-function	68Q06	relatedMatch	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity	True	True	agree
+master-profile-chart	68Q25	relatedMatch	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity	True	True	agree
+master-profile-chart	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+master-profile-chart	68Q17	relatedMatch	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	True	True	agree
+memo-cache	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+monotone-function-function	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+monotone-function-function	06A07	relatedMatch	Combinatorics of partially ordered sets	Combinatorics of partially ordered sets	True	True	agree
+multiplexer-function	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+multiplexer-function	94C11	relatedMatch	Switching theory, applications of Boolean algebras to circuits and networks	Switching theory, applications of Boolean algebras to circuits and networks	True	True	agree
+quasi-bdd	68P05	broadMatch	Data structures	Data structures	True	True	agree
+read-once-function	06E30	broadMatch	Boolean functions	Boolean functions	True	True	agree
+read-once-function	94C11	relatedMatch	Switching theory, applications of Boolean algebras to circuits and networks	Switching theory, applications of Boolean algebras to circuits and networks	True	True	agree
+reliability-polynomial	90B25	relatedMatch	Reliability, availability, maintenance, inspection in operations research	Reliability, availability, maintenance, inspection in operations research	True	True	agree
+reliability-polynomial	62N05	relatedMatch	Reliability and life testing	Reliability and life testing	True	True	dispute
+reliability-polynomial	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+sweet-boolean-function	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+theorem-7-1-4a	68Q06	relatedMatch	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity	True	True	agree
+theorem-7-1-4a	68Q25	relatedMatch	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity	True	True	agree
+theorem-7-1-4b	68Q17	relatedMatch	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	True	True	agree
+theorem-7-1-4b	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+theorem-7-1-4j-minus	68Q25	relatedMatch	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity	True	True	agree
+theorem-7-1-4j-minus	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+theorem-7-1-4j-plus	68Q25	relatedMatch	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity	True	True	agree
+theorem-7-1-4j-plus	68P05	relatedMatch	Data structures	Data structures	True	True	agree
+theorem-7-1-4k	68Q17	relatedMatch	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	True	True	agree
+theorem-7-1-4k	05A05	relatedMatch	Permutations, words, matrices	Permutations, words, matrices	True	True	agree
+theorem-7-1-4m	68Q06	relatedMatch	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity	True	True	agree
+theorem-7-1-4m	94C11	relatedMatch	Switching theory, applications of Boolean algebras to circuits and networks	Switching theory, applications of Boolean algebras to circuits and networks	True	True	agree
+theorem-7-1-4s	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+theorem-7-1-4u	68Q17	relatedMatch	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	True	True	agree
+theorem-7-1-4u	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+theorem-7-1-4w	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+theorem-7-1-4w	68Q25	relatedMatch	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity	True	True	agree
+theorem-7-1-4x	68Q17	relatedMatch	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)	True	True	agree
+theorem-7-1-4x	68Q06	relatedMatch	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity	True	True	agree
+theorem-7-1-4y	68Q06	relatedMatch	Networks and circuits as models of computation; circuit complexity	Networks and circuits as models of computation; circuit complexity	True	True	agree
+theorem-7-1-4y	68Q25	relatedMatch	Analysis of algorithms and problem complexity	Analysis of algorithms and problem complexity	True	True	agree
+truth-table-bead	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+truth-table-bead	68R15	relatedMatch	Combinatorics on words	Combinatorics on words	True	True	agree
+unique-table	68P05	broadMatch	Data structures	Data structures	True	True	agree
+unique-table	68P10	relatedMatch	Searching and sorting	Searching and sorting	True	True	agree
+zead	06E30	relatedMatch	Boolean functions	Boolean functions	True	True	agree
+zead	68R15	relatedMatch	Combinatorics on words	Combinatorics on words	True	True	agree
+zero-suppressed-decision-diagram	68P05	broadMatch	Data structures	Data structures	True	True	agree
+zero-suppressed-decision-diagram	05A15	relatedMatch	Exact enumeration problems, generating functions	Exact enumeration problems, generating functions	True	True	agree
