@@ -11,4 +11,4 @@ question = "Place the 250 v2e2:answers rows of err2-2e in their exercise section
 draws_on = ["research/errata/err2-2e-resolution/README.md@7f71387ec082937646113b2aa517ee382554ce84"]
 checkpoint = "claude/project-thread-kk9i7g"
 base = "7f71387ec082937646113b2aa517ee382554ce84"
-released = false
+released = true
