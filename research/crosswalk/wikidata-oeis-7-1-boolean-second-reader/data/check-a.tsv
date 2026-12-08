@@ -1,0 +1,166 @@
+concept	scheme	code	match	check	detail
+algorithm-7-1-1c	wikidata	Q1239194	relatedMatch	found	label='Horn-satisfiability'; desc='computational problem'
+algorithm-7-1-1c	wikipedia	en:Horn-satisfiability	relatedMatch	found	sitelink of ['Q1239194']; record's #161 QIDs ['Q1239194']
+algorithm-7-1-1e	wikidata	Q948116	relatedMatch	found	label='consensus theorem'; desc='theorem'
+algorithm-7-1-1e	wikipedia	en:Consensus_theorem	relatedMatch	found	sitelink of ['Q948116']; record's #161 QIDs ['Q948116']
+algorithm-7-1-1h	wikidata	Q3115592	relatedMatch	found	label='median graph'; desc='graph with a unique median for each three vertices'
+algorithm-7-1-1h	wikipedia	en:Median_graph	relatedMatch	found	sitelink of ['Q3115592']; record's #161 QIDs ['Q3115592']
+algorithm-7-1-3b	wikidata	Q581168	relatedMatch	found	label='binary logarithm'; desc='mathematical function'
+algorithm-7-1-3b	wikipedia	en:Binary_logarithm	relatedMatch	found	sitelink of ['Q581168']; record's #161 QIDs ['Q581168']
+algorithm-7-1-3r	wikidata	Q1361526	relatedMatch	found	label='reachability'; desc='whether one vertex can be reached from another in a graph'
+algorithm-7-1-3r	wikipedia	en:Reachability	relatedMatch	found	sitelink of ['Q1361526']; record's #161 QIDs ['Q1361526']
+algorithm-7-1-3t	wikidata	Q124255	relatedMatch	found	label='conic section'; desc='curve obtained by intersecting a cone and a plane'
+algorithm-7-1-3t	wikipedia	en:Conic_section	relatedMatch	found	sitelink of ['Q124255']; record's #161 QIDs ['Q124255']
+algorithm-7-1-4b	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+algorithm-7-1-4b	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+algorithm-7-1-4c	wikidata	Q7490283	relatedMatch	found	label='Sharp-SAT'; desc='Problem in computer science'
+algorithm-7-1-4c	wikipedia	en:♯SAT	relatedMatch	found	sitelink of ['Q7490283']; record's #161 QIDs ['Q7490283']
+algorithm-7-1-4j	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+algorithm-7-1-4j	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+algorithm-7-1-4r	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+algorithm-7-1-4r	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+algorithm-7-1-4s	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+algorithm-7-1-4s	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+algorithm-7-1-4u	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+algorithm-7-1-4u	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+bdd-base	wikidata	Q864155	broadMatch	found	label='binary decision diagram'; desc='data structure'
+bdd-base	wikipedia	en:Binary_decision_diagram	broadMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+bdd-level-swap	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+bdd-level-swap	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+bdd-melding	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+bdd-melding	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+bdd-profile	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+bdd-profile	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+bdd-synthesis-recursion	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+bdd-synthesis-recursion	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+bit-permutation-by-delta-swaps	wikidata	Q4418086	relatedMatch	found	label='Clos network'; desc='kind of multistage circuit-switching network'
+bit-permutation-by-delta-swaps	wikipedia	en:Clos_network	relatedMatch	found	sitelink of ['Q4418086']; record's #161 QIDs ['Q4418086']
+boolean-complexity-lower-bounds	wikidata	Q1055112	broadMatch	found	label='circuit complexity'; desc='model of computational complexity'
+boolean-complexity-lower-bounds	wikipedia	en:Circuit_complexity	broadMatch	found	sitelink of ['Q1055112']; record's #161 QIDs ['Q1055112']
+boolean-function-classification	wikidata	Q942353	relatedMatch	found	label='Boolean function'; desc='any mathematical function with Boolean arguments and result'
+boolean-function-classification	wikipedia	en:Boolean_function	relatedMatch	found	sitelink of ['Q942353']; record's #161 QIDs ['Q942353']
+boolean-normal-forms	wikidata	Q903789	relatedMatch	found	label='disjunctive normal form'; desc='proposition formula of a special form'
+boolean-normal-forms	wikipedia	en:Disjunctive_normal_form	relatedMatch	found	sitelink of ['Q903789']; record's #161 QIDs ['Q903789', 'Q846564', 'Q2719417', 'Q16843005']
+boolean-normal-forms	wikidata	Q846564	relatedMatch	found	label='conjunctive normal form'; desc='concept in Boolean logic'
+boolean-normal-forms	wikipedia	en:Conjunctive_normal_form	relatedMatch	found	sitelink of ['Q846564']; record's #161 QIDs ['Q903789', 'Q846564', 'Q2719417', 'Q16843005']
+boolean-normal-forms	wikidata	Q2719417	relatedMatch	found	label='canonical normal form'; desc='concept in Boolean algebra'
+boolean-normal-forms	wikipedia	en:Canonical_normal_form	relatedMatch	found	sitelink of ['Q2719417']; record's #161 QIDs ['Q903789', 'Q846564', 'Q2719417', 'Q16843005']
+boolean-normal-forms	wikidata	Q16843005	relatedMatch	found	label='Blake canonical form'; desc='Canonical form of Boolean function'
+boolean-normal-forms	wikipedia	en:Blake_canonical_form	relatedMatch	found	sitelink of ['Q16843005']; record's #161 QIDs ['Q903789', 'Q846564', 'Q2719417', 'Q16843005']
+boolean-programming-problem	wikidata	Q6042592	relatedMatch	found	label='integer programming'; desc='mathematical optimization problem in which variables are restricted to be integers'
+boolean-programming-problem	wikipedia	en:Integer_programming	relatedMatch	found	sitelink of ['Q6042592']; record's #161 QIDs ['Q6042592']
+branchless-computation	wikidata	Q4956394	relatedMatch	found	label='branch predication'; desc='form of conditionals in computer programming'
+branchless-computation	wikipedia	en:Predication_(computer_architecture)	relatedMatch	found	sitelink of ['Q4956394']; record's #161 QIDs ['Q4956394']
+corollary-7-1-1q	wikidata	Q16843005	relatedMatch	found	label='Blake canonical form'; desc='Canonical form of Boolean function'
+corollary-7-1-1q	wikipedia	en:Blake_canonical_form	relatedMatch	found	sitelink of ['Q16843005']; record's #161 QIDs ['Q16843005']
+corollary-7-1-3l	wikidata	Q581168	relatedMatch	found	label='binary logarithm'; desc='mathematical function'
+corollary-7-1-3l	wikipedia	en:Binary_logarithm	relatedMatch	found	sitelink of ['Q581168']; record's #161 QIDs ['Q581168']
+corollary-7-1-4s	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+corollary-7-1-4s	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+corollary-7-1-4y	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+corollary-7-1-4y	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+family-algebra	wikidata	Q8069463	relatedMatch	found	label='Zero-suppressed decision diagram'; desc='kind of binary decision diagram'
+family-algebra	wikipedia	en:Zero-suppressed_decision_diagram	relatedMatch	found	sitelink of ['Q8069463']; record's #161 QIDs ['Q8069463', 'Q739925']
+family-algebra	wikidata	Q739925	relatedMatch	found	label='family of sets'; desc='collection of some of the subsets of a set; collection of any sets whatsoever'
+family-algebra	wikipedia	en:Family_of_sets	relatedMatch	found	sitelink of ['Q739925']; record's #161 QIDs ['Q8069463', 'Q739925']
+fredman-willard-msb	wikidata	Q5510283	relatedMatch	found	label='fusion tree'; desc='type of tree data structure that implements an associative array on w-bit integers'
+fredman-willard-msb	wikipedia	en:Fusion_tree	relatedMatch	found	sitelink of ['Q5510283']; record's #161 QIDs ['Q5510283']
+gospers-hack	wikidata	Q5628905	relatedMatch	found	label='HAKMEM'; desc='technical report'
+gospers-hack	wikipedia	en:HAKMEM	relatedMatch	found	sitelink of ['Q5628905']; record's #161 QIDs ['Q5628905']
+horn-function	wikidata	Q933932	closeMatch	found	label='Horn clause'; desc='clause (a disjunction of literals) with at most one positive, i.e. unnegated, literal'
+horn-function	wikipedia	en:Horn_clause	closeMatch	found	sitelink of ['Q933932']; record's #161 QIDs ['Q933932']
+horn-function	oeis	A102897	relatedMatch	found	name='Number of ACI algebras (or semilattices) on n generators.'; offset=0; record n0=0 shift=0; entry terms [2, 4, 14, 122, 4960, 2771104, 151947502948] vs record [2, 4, 14, 122, 4960, 2771104, 151947502948]
+horn-function	oeis	A193675	relatedMatch	found	name='Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions, under permutation of variables.'; offset=0; record n0=0 shift=0; entry terms [2, 4, 10, 38, 368, 29328, 216591692] vs record [2, 4, 10, 38, 368, 29328, 216591692]
+krom-function	wikidata	Q4596967	relatedMatch	found	label='2-satisfiability'; desc='theoretical computer science problem'
+krom-function	wikipedia	en:2-satisfiability	relatedMatch	found	sitelink of ['Q4596967']; record's #161 QIDs ['Q4596967']
+lemma-7-1-1m	wikidata	Q6806108	relatedMatch	found	label='median algebra'; desc='algebraic triple product generalising the algebraic properties of the majority function'
+lemma-7-1-1m	wikipedia	en:Median_algebra	relatedMatch	found	sitelink of ['Q6806108']; record's #161 QIDs ['Q6806108']
+master-profile-chart	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+master-profile-chart	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+median-algebra	wikidata	Q6806108	exactMatch	found	label='median algebra'; desc='algebraic triple product generalising the algebraic properties of the majority function'
+median-algebra	wikipedia	en:Median_algebra	exactMatch	found	sitelink of ['Q6806108']; record's #161 QIDs ['Q6806108', 'Q1053304']
+median-algebra	wikidata	Q1053304	relatedMatch	found	label='majority function'; desc='boolean function'
+median-algebra	wikipedia	en:Majority_function	relatedMatch	found	sitelink of ['Q1053304']; record's #161 QIDs ['Q6806108', 'Q1053304']
+median-graph	wikidata	Q3115592	exactMatch	found	label='median graph'; desc='graph with a unique median for each three vertices'
+median-graph	wikipedia	en:Median_graph	exactMatch	found	sitelink of ['Q3115592']; record's #161 QIDs ['Q3115592', 'Q7140363']
+median-graph	wikidata	Q7140363	relatedMatch	found	label='partial cube'; desc='graph isometric to a subgraph of a hypercube'
+median-graph	wikipedia	en:Partial_cube	relatedMatch	found	sitelink of ['Q7140363']; record's #161 QIDs ['Q3115592', 'Q7140363']
+mmix-computer	wikidata	Q1322057	exactMatch	found	label='MMIX'; desc='hypothetical RISC architecture designed by Donald Knuth'
+mmix-computer	wikipedia	en:MMIX	exactMatch	found	sitelink of ['Q1322057']; record's #161 QIDs ['Q1322057']
+mor-mxor-instructions	wikidata	Q1322057	relatedMatch	found	label='MMIX'; desc='hypothetical RISC architecture designed by Donald Knuth'
+mor-mxor-instructions	wikipedia	en:MMIX	relatedMatch	found	sitelink of ['Q1322057']; record's #161 QIDs ['Q1322057', 'Q1994977']
+mor-mxor-instructions	wikidata	Q1994977	relatedMatch	found	label='logical matrix'; desc='matrix with entries from the Boolean domain B = {0, 1}'
+mor-mxor-instructions	wikipedia	en:Logical_matrix	relatedMatch	found	sitelink of ['Q1994977']; record's #161 QIDs ['Q1322057', 'Q1994977']
+multilinear-representation	wikidata	Q4370006	exactMatch	found	label='Zhegalkin polynomial'; desc='Closely related to ANF'
+multilinear-representation	wikipedia	en:Zhegalkin_polynomial	exactMatch	found	sitelink of ['Q4370006']; record's #161 QIDs ['Q4370006', 'Q2154043', 'Q7306612']
+multilinear-representation	wikidata	Q2154043	closeMatch	found	label='algebraic normal form'; desc='algebraic normal form, closely related to Zhegalkin polynomial'
+multilinear-representation	wikipedia	en:Algebraic_normal_form	closeMatch	found	sitelink of ['Q2154043']; record's #161 QIDs ['Q4370006', 'Q2154043', 'Q7306612']
+multilinear-representation	wikidata	Q7306612	relatedMatch	found	label='Reed-Muller expansion'; desc=None
+multilinear-representation	wikipedia	en:Reed–Muller_expansion	relatedMatch	found	sitelink of ['Q7306612']; record's #161 QIDs ['Q4370006', 'Q2154043', 'Q7306612']
+permutation-network	wikidata	Q4418086	broadMatch	found	label='Clos network'; desc='kind of multistage circuit-switching network'
+permutation-network	wikipedia	en:Clos_network	broadMatch	found	sitelink of ['Q4418086']; record's #161 QIDs ['Q4418086']
+pixel-algebra	wikidata	Q1992074	relatedMatch	found	label='bit array'; desc='array data structure that compactly stores bits'
+pixel-algebra	wikipedia	en:Bit_array	relatedMatch	found	sitelink of ['Q1992074']; record's #161 QIDs ['Q1992074']
+quasi-bdd	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+quasi-bdd	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+self-dual-boolean-function	wikidata	Q942353	broadMatch	found	label='Boolean function'; desc='any mathematical function with Boolean arguments and result'
+self-dual-boolean-function	wikipedia	en:Boolean_function	broadMatch	found	sitelink of ['Q942353']; record's #161 QIDs ['Q942353']
+self-dual-boolean-function	oeis	A001206	relatedMatch	found	name='Number of self-dual monotone Boolean functions of n variables.'; offset=0; record n0=0 shift=0; entry terms [0, 1, 2, 4, 12, 81, 2646] vs record [0, 1, 2, 4, 12, 81, 2646]
+self-dual-boolean-function	oeis	A001146	relatedMatch	found	name='a(n) = 2^(2^n).'; offset=0; record n0=1 shift=-1; entry terms [2, 4, 16, 256, 65536, 4294967296] vs record [2, 4, 16, 256, 65536, 4294967296]
+sideways-heap	wikidata	Q16707838	relatedMatch	found	label='implicit data structure'; desc='data structure that stores very little information other than the main or required data'
+sideways-heap	wikipedia	en:Implicit_data_structure	relatedMatch	found	sitelink of ['Q16707838']; record's #161 QIDs ['Q16707838']
+subcube	wikidata	Q1291626	relatedMatch	found	label='implicant'; desc='"covering" of one or more minterms in a sum of products of a boolean function in Boolean logic'
+subcube	wikipedia	en:Implicant	relatedMatch	found	sitelink of ['Q1291626']; record's #161 QIDs ['Q1291626', 'Q958394']
+subcube	wikidata	Q958394	relatedMatch	found	label='hypercube graph'; desc="graphs formed by a hypercube's edges and vertices"
+subcube	wikipedia	en:Hypercube_graph	relatedMatch	found	sitelink of ['Q958394']; record's #161 QIDs ['Q1291626', 'Q958394']
+sweet-boolean-function	wikidata	Q942353	broadMatch	found	label='Boolean function'; desc='any mathematical function with Boolean arguments and result'
+sweet-boolean-function	wikipedia	en:Boolean_function	broadMatch	found	sitelink of ['Q942353']; record's #161 QIDs ['Q942353']
+symmetric-boolean-function	wikidata	Q2343145	exactMatch	found	label='Symmetric Boolean function'; desc=None
+symmetric-boolean-function	wikipedia	en:Symmetric_Boolean_function	exactMatch	found	sitelink of ['Q2343145']; record's #161 QIDs ['Q2343145']
+theorem-7-1-1c	wikidata	Q3115592	relatedMatch	found	label='median graph'; desc='graph with a unique median for each three vertices'
+theorem-7-1-1c	wikipedia	en:Median_graph	relatedMatch	found	sitelink of ['Q3115592']; record's #161 QIDs ['Q3115592']
+theorem-7-1-1g	wikidata	Q3115592	relatedMatch	found	label='median graph'; desc='graph with a unique median for each three vertices'
+theorem-7-1-1g	wikipedia	en:Median_graph	relatedMatch	found	sitelink of ['Q3115592']; record's #161 QIDs ['Q3115592']
+theorem-7-1-1h	wikidata	Q933932	relatedMatch	found	label='Horn clause'; desc='clause (a disjunction of literals) with at most one positive, i.e. unnegated, literal'
+theorem-7-1-1h	wikipedia	en:Horn_clause	relatedMatch	found	sitelink of ['Q933932']; record's #161 QIDs ['Q933932']
+theorem-7-1-1k	wikidata	Q4596967	relatedMatch	found	label='2-satisfiability'; desc='theoretical computer science problem'
+theorem-7-1-1k	wikipedia	en:2-satisfiability	relatedMatch	found	sitelink of ['Q4596967']; record's #161 QIDs ['Q4596967']
+theorem-7-1-1q	wikidata	Q16843005	relatedMatch	found	label='Blake canonical form'; desc='Canonical form of Boolean function'
+theorem-7-1-1q	wikipedia	en:Blake_canonical_form	relatedMatch	found	sitelink of ['Q16843005']; record's #161 QIDs ['Q16843005']
+theorem-7-1-1s	wikidata	Q7430892	relatedMatch	found	label="Schaefer's dichotomy theorem"; desc='theorem about the theory of NP-completeness by Thomas J. Schaefer'
+theorem-7-1-1s	wikipedia	en:Schaefer's_dichotomy_theorem	relatedMatch	found	sitelink of ['Q7430892']; record's #161 QIDs ['Q7430892']
+theorem-7-1-3p	wikidata	Q4918660	relatedMatch	found	label='bit-reversal permutation'; desc='permutation that reverses binary numbers'
+theorem-7-1-3p	wikipedia	en:Bit-reversal_permutation	relatedMatch	found	sitelink of ['Q4918660']; record's #161 QIDs ['Q4918660']
+theorem-7-1-3p-prime	wikidata	Q4918660	relatedMatch	found	label='bit-reversal permutation'; desc='permutation that reverses binary numbers'
+theorem-7-1-3p-prime	wikipedia	en:Bit-reversal_permutation	relatedMatch	found	sitelink of ['Q4918660']; record's #161 QIDs ['Q4918660']
+theorem-7-1-3r	wikidata	Q111940079	relatedMatch	found	label='ruler function'; desc='two closely related integers functions'
+theorem-7-1-3r	wikipedia	en:Ruler_function	relatedMatch	found	sitelink of ['Q111940079']; record's #161 QIDs ['Q111940079']
+theorem-7-1-3r-prime	wikidata	Q111940079	relatedMatch	found	label='ruler function'; desc='two closely related integers functions'
+theorem-7-1-3r-prime	wikipedia	en:Ruler_function	relatedMatch	found	sitelink of ['Q111940079']; record's #161 QIDs ['Q111940079']
+theorem-7-1-4b	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4b	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4j-minus	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4j-minus	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4j-plus	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4j-plus	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4k	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4k	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4m	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4m	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4s	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4s	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4u	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4u	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4w	wikidata	Q25305410	relatedMatch	found	label='Read-once function'; desc='special type of Boolean function'
+theorem-7-1-4w	wikipedia	en:Read-once_function	relatedMatch	found	sitelink of ['Q25305410']; record's #161 QIDs ['Q25305410']
+theorem-7-1-4x	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4x	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+theorem-7-1-4y	wikidata	Q864155	relatedMatch	found	label='binary decision diagram'; desc='data structure'
+theorem-7-1-4y	wikipedia	en:Binary_decision_diagram	relatedMatch	found	sitelink of ['Q864155']; record's #161 QIDs ['Q864155']
+threshold-function	wikidata	Q1064600	relatedMatch	found	label='linear separability'; desc='geometric property of a pair of sets of points in Euclidean geometry'
+threshold-function	wikipedia	en:Linear_separability	relatedMatch	found	sitelink of ['Q1064600']; record's #161 QIDs ['Q1064600']
+threshold-function	oeis	A001529	relatedMatch	found	name='Number of NPN-equivalence classes of threshold functions of n or fewer variables.'; offset=0; record n0=0 shift=0; entry terms [1, 2, 3, 6, 15, 63, 567] vs record [1, 2, 3, 6, 15, 63, 567]
+truth-table-bead	wikidata	Q219079	relatedMatch	found	label='truth table'; desc='Mathematical table used in logic'
+truth-table-bead	wikipedia	en:Truth_table	relatedMatch	found	sitelink of ['Q219079']; record's #161 QIDs ['Q219079']
+zead	wikidata	Q8069463	relatedMatch	found	label='Zero-suppressed decision diagram'; desc='kind of binary decision diagram'
+zead	wikipedia	en:Zero-suppressed_decision_diagram	relatedMatch	found	sitelink of ['Q8069463']; record's #161 QIDs ['Q8069463']

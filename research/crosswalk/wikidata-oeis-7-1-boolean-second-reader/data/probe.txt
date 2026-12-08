@@ -1,0 +1,92 @@
+found	algorithm-7-1-1c	fasc0b p.14	Dowling
+found	algorithm-7-1-1c	fasc0b p.13	Horn
+found	algorithm-7-1-1e	fasc0b p.37	consensus
+found	algorithm-7-1-1h	fasc0b p.22	median graph
+found	theorem-7-1-1g	fasc0b p.21	median graph
+found	theorem-7-1-1c	fasc0b p.23	median graph
+found	lemma-7-1-1m	fasc0b p.19	median algebra
+found	median-algebra	fasc0b p.19	median algebra
+found	median-algebra	fasc0b p.17	majority
+found	median-graph	fasc0b p.44	partial cube
+found	median-graph	fasc0b p.65	is a partial cube
+found	median-graph	fasc0b p.65	don't have a median
+found	theorem-7-1-1h	fasc0b p.13	Horn
+found	horn-function	fasc0b p.13	Horn
+found	horn-function	fasc0b p.33	Horn 2 4 14 122 4,960 2,771,104 151,947,502,948
+found	horn-function	fasc0b p.33	Horn 2 4 10 38 368 29,328 216,591,692
+found	self-dual-boolean-function	fasc0b p.33	self-dual 0 2 4 16 256 65,536 4,294,967,296
+found	self-dual-boolean-function	fasc0b p.33	both 0 1 2 4 12 81 2,646
+found	threshold-function	fasc0b p.33	threshold 1 2 3 6 15 63 567
+found	threshold-function	fasc0b p.29	separable, see threshold functions
+found	krom-function	fasc0b p.14	2SAT
+found	theorem-7-1-1k	fasc0b p.16	strong component
+found	theorem-7-1-1s	fasc0b p.26	Theorem S
+found	theorem-7-1-1s	fasc0b p.83	Schaefer, Thomas Jerome, 26
+found	multilinear-representation	fasc0b p.5	Zhegalkin
+found	boolean-normal-forms	fasc0b p.8	disjunctive prime form
+found	boolean-normal-forms	fasc0b p.7	normal form
+found	theorem-7-1-1q	fasc0b p.9	prime form
+found	boolean-normal-forms	fasc0b p.78	Blake
+found	subcube	fasc0b p.8	implicant
+found	subcube	fasc0b p.38	subcube
+found	boolean-function-classification	fasc0b p.33	Table 3
+found	sweet-boolean-function	fasc1b p.54	sweet
+found	boolean-complexity-lower-bounds	fasc0c p.26	Blum
+found	algorithm-7-1-3b	fasc1a p.22	Brodal
+found	corollary-7-1-3l	fasc1a p.22	lg x
+found	fredman-willard-msb	fasc1a p.22	Fredman
+found	algorithm-7-1-3t	fasc1a p.45	Pitteway
+found	algorithm-7-1-3t	fasc1a p.45	conic
+found	algorithm-7-1-3r	fasc1a p.27	reachable
+found	gospers-hack	fasc1a p.26	HAKMEM
+found	gospers-hack	fasc1a p.4	Gosper
+found	bit-permutation-by-delta-swaps	fasc1a p.13	Benes
+found	permutation-network	fasc1a p.13	permutation networks
+found	permutation-network	fasc1a p.109	Benes, Vaclav Edvard, 13
+found	sideways-heap	fasc1a p.33	Harel
+found	sideways-heap	fasc1a p.32	sideways heap
+found	mor-mxor-instructions	fasc1a p.50	MXOR
+found	pixel-algebra	fasc1a p.39	bitmap
+found	pixel-algebra	fasc1a p.40	custer
+found	theorem-7-1-3p	fasc1a p.12	reversal
+found	theorem-7-1-4b	fasc1b p.33	hidden weighted bit
+found	theorem-7-1-4x	fasc1b p.45	Woelfel
+found	algorithm-7-1-4j	fasc1b p.41	sifting
+found	bdd-level-swap	fasc1b p.41	Rudell
+found	quasi-bdd	fasc1b p.32	QDD
+found	zead	fasc1b p.48	zead
+found	family-algebra	fasc1b p.51	families
+found	family-algebra	fasc1b p.49	ZDD
+found	truth-table-bead	fasc1b p.2	bead
+found	truth-table-bead	fasc1b p.2	truth table
+found	boolean-programming-problem	fasc1b p.4	linear Boolean programming
+found	algorithm-7-1-4u	fasc1b p.24	unique table
+found	bdd-melding	fasc1b p.16	meld
+found	theorem-7-1-4k	fasc1b p.36	permutation matri
+found	bdd-profile	fasc1b p.32	profile
+found	algorithm-7-1-4b	fasc1b p.7	Algorithm B
+found	algorithm-7-1-4c	fasc1b p.5	Algorithm C
+found	algorithm-7-1-4r	fasc1b p.14	Algorithm R
+found	algorithm-7-1-4s	fasc1b p.18	Algorithm S
+found	bdd-base	fasc1b p.13	BDD base
+found	bdd-synthesis-recursion	fasc1b p.23	depth-first synthesis
+found	branchless-computation	fasc1a p.48	branch
+found	corollary-7-1-1q	fasc0b p.9	Corollary Q
+found	corollary-7-1-4s	fasc1b p.54	Corollary S
+found	corollary-7-1-4y	fasc1b p.47	Corollary Y
+found	master-profile-chart	fasc1b p.37	master profile chart
+found	mmix-computer	fasc1a p.28	MMIX
+found	symmetric-boolean-function	fasc0b p.31	symmetric
+found	theorem-7-1-3p-prime	fasc1a p.27	Theorem P
+found	theorem-7-1-3r	fasc1a p.25	Theorem R
+found	theorem-7-1-3r-prime	fasc1a p.26	Theorem R
+found	theorem-7-1-3r	fasc1a p.25	ruler
+found	theorem-7-1-4j-minus	fasc1b p.40	Theorem J
+found	theorem-7-1-4j-plus	fasc1b p.40	Theorem J
+found	theorem-7-1-4m	fasc1b p.12	Theorem M
+found	theorem-7-1-4s	fasc1b p.54	Theorem S
+found	theorem-7-1-4u	fasc1b p.32	Theorem U
+found	theorem-7-1-4w	fasc1b p.44	Theorem W
+found	theorem-7-1-4w	fasc1b p.44	read-once
+found	theorem-7-1-4y	fasc1b p.46	Theorem Y
+# 91/91 probes found

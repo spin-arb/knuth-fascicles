@@ -1,0 +1,1300 @@
+{
+  "head" : {
+    "vars" : [ "item", "label", "desc", "article", "aliases", "p31", "p279" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124255"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "conic section"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "curve obtained by intersecting a cone and a plane"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Conic_section"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "conic curve"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q211548|http://www.wikidata.org/entity/Q266237|http://www.wikidata.org/entity/Q845080|http://www.wikidata.org/entity/Q1060874|http://www.wikidata.org/entity/Q4240640"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q581168"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "binary logarithm"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mathematical function"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Binary_logarithm"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "binary lg|binary log|lb(x)|ld(x)|lg(x)|lg2|lg2(x)|log(x)|log2|log2(x)|base-2 logarithm|log base 2|logarithm base 2|logarithmus dualis"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q11197|http://www.wikidata.org/entity/Q824282|http://www.wikidata.org/entity/Q47279819"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q11197"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q739925"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "family of sets"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "collection of some of the subsets of a set; collection of any sets whatsoever"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Family_of_sets"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "set collection|set system|set family|set of sets|system of sets|collection of sets"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q856215"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q846564"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "conjunctive normal form"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "concept in Boolean logic"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Conjunctive_normal_form"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "CNF|clausal form|product of sums expression"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q2719417"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q1372900|http://www.wikidata.org/entity/Q2719417"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5628905"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "HAKMEM"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "technical report"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/HAKMEM"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "AI Memo 239|AIM 239"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q3099732"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6042592"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "integer programming"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mathematical optimization problem in which variables are restricted to be integers"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Integer_programming"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "ILP|integer linear programming"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q3435924"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7140363"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "partial cube"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "graph isometric to a subgraph of a hypercube"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Partial_cube"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "binary Hamming graph"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q174733"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16707838"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "implicit data structure"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "data structure that stores very little information other than the main or required data"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Implicit_data_structure"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "space efficient data structure|space-efficient data structure"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q175263"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q864155"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "binary decision diagram"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "data structure"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Binary_decision_diagram"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "BDD|branching program|ordered binary decision diagram|reduced ordered binary decision diagram"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q623966|http://www.wikidata.org/entity/Q7250415"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q903789"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "disjunctive normal form"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "proposition formula of a special form"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Disjunctive_normal_form"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "DNF|sum of products expression"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q2719417"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q933932"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Horn clause"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "clause (a disjunction of literals) with at most one positive, i.e. unnegated, literal"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Horn_clause"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "Horn formula"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q1228746"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q942353"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Boolean function"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "any mathematical function with Boolean arguments and result"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Boolean_function"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "Boolean operation|logic function"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q24034552"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q17020770"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q948116"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "consensus theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Consensus_theorem"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "rule of consensus"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q65943"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1239194"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Horn-satisfiability"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "computational problem"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Horn-satisfiability"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "Horn-SAT|HORNSAT"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q3435924"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1361526"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "reachability"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "whether one vertex can be reached from another in a graph"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Reachability"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "reachability relation"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q130901"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1992074"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bit array"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "array data structure that compactly stores bits"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bit_array"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "bitstring|bit map|bit pattern|bit set|bit string|bit vector|bitset|string of bits"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q184754|http://www.wikidata.org/entity/Q186152|http://www.wikidata.org/entity/Q520777"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1994977"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "logical matrix"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "matrix with entries from the Boolean domain B = {0, 1}"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Logical_matrix"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "(0,1) matrix|(0,1)-matrix|binary matrix|Boolean matrix|relation matrix|Zero-One matrix"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q6961560|http://www.wikidata.org/entity/Q43148722|http://www.wikidata.org/entity/Q55605753"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2719417"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "canonical normal form"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "concept in Boolean algebra"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Canonical_normal_form"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : "canonical form"
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q655328|http://www.wikidata.org/entity/Q1152398"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219079"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "truth table"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mathematical table used in logic"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Truth_table"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q1763948|http://www.wikidata.org/entity/Q2704791"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q958394"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hypercube graph"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "graphs formed by a hypercube's edges and vertices"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hypercube_graph"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q174733|http://www.wikidata.org/entity/Q369440|http://www.wikidata.org/entity/Q745378|http://www.wikidata.org/entity/Q1205074|http://www.wikidata.org/entity/Q3036983|http://www.wikidata.org/entity/Q3115556|http://www.wikidata.org/entity/Q4391306|http://www.wikidata.org/entity/Q7886960|http://www.wikidata.org/entity/Q127848293|http://www.wikidata.org/entity/Q130613819|http://www.wikidata.org/entity/Q135553266"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1053304"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "majority function"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "boolean function"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Majority_function"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q942353"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1055112"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "circuit complexity"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "model of computational complexity"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Circuit_complexity"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q11862829"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1064600"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "linear separability"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "geometric property of a pair of sets of points in Euclidean geometry"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Linear_separability"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q63344712"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1291626"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "implicant"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "\"covering\" of one or more minterms in a sum of products of a boolean function in Boolean logic"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Implicant"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q1781698"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1322057"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "MMIX"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "hypothetical RISC architecture designed by Donald Knuth"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/MMIX"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q189376|http://www.wikidata.org/entity/Q787114|http://www.wikidata.org/entity/Q23651349"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2154043"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algebraic normal form"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algebraic normal form, closely related to Zhegalkin polynomial"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Algebraic_normal_form"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q1152398"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2343145"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Symmetric Boolean function"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Symmetric_Boolean_function"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q942353"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3115592"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "median graph"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "graph with a unique median for each three vertices"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Median_graph"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q7140363|http://www.wikidata.org/entity/Q28455823"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4370006"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Zhegalkin polynomial"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Closely related to ANF"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Zhegalkin_polynomial"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q43260"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4418086"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Clos network"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kind of multistage circuit-switching network"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Clos_network"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q418"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4596967"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "2-satisfiability"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theoretical computer science problem"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/2-satisfiability"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q3435924"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q875276"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4918660"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bit-reversal permutation"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "permutation that reverses binary numbers"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bit-reversal_permutation"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q846862|http://www.wikidata.org/entity/Q41883552"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4956394"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "branch predication"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "form of conditionals in computer programming"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Predication_(computer_architecture)"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q185451"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5510283"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "fusion tree"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "type of tree data structure that implements an associative array on w-bit integers"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Fusion_tree"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q677051"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6806108"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "median algebra"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algebraic triple product generalising the algebraic properties of the majority function"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Median_algebra"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q24034552"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7306612"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Reed-Muller expansion"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Reed%E2%80%93Muller_expansion"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7430892"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Schaefer's dichotomy theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem about the theory of NP-completeness by Thomas J. Schaefer"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Schaefer%27s_dichotomy_theorem"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q65943"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7490283"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sharp-SAT"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Problem in computer science"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/%E2%99%AFSAT"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8069463"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Zero-suppressed decision diagram"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "kind of binary decision diagram"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Zero-suppressed_decision_diagram"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q864155"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16843005"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Blake canonical form"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Canonical form of Boolean function"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Blake_canonical_form"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q1152398"
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : ""
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25305410"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Read-once function"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "special type of Boolean function"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Read-once_function"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q942353"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111940079"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ruler function"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "two closely related integers functions"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ruler_function"
+      },
+      "aliases" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p31" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "p279" : {
+        "type" : "literal",
+        "value" : "http://www.wikidata.org/entity/Q11348"
+      }
+    } ]
+  }
+}
