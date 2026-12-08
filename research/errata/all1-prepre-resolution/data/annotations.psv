@@ -1,0 +1,225 @@
+380|1.1:p|bibliography|none|A journal citation in the answers to Section 1.1 gets its series number, Annals of Mathematics (2).
+381|1.1:ans-9|answer|none|Answer 9 is reworked: a corrected mapping in line 2, replacement conditions for the composed maps in lines 4-5, and a new condition on states added after line 7.
+382|1.2.1:ans-2|math|none|In answer 2 the exponent of a is corrected to n-1 in a fraction of powers.
+383|1.2.1:ans-8|answer|none|Answer 8 opens with a direct verification by summing the odd numbers (by Eq. (2)) before the inductive proof it previously began with.
+384|1.2.1:ans-10|notation|none|A cube of a fraction in answer 10 is typeset as (1 + 1/n)^3 in solidus form.
+385|1.2.2:ans-15|math|none|Answer 15(e) gets the correct order relation between two n-tuples.
+386|1.2.2:ans-25|math|none|The first line of answer 25 adds the condition that the quantity defined is positive.
+387|1.2.2:ans-28|math|none|A wrong variable in line 3 of answer 28 is corrected.
+388|1.2.2:p|typo|none|The title METAFONT: The Program is set with its proper spacing.
+389|1.2.2:ans-30!|answer|none|A one-word answer is added for the new exercise 30 of Section 1.2.2.
+390|1.2.3:ans-1!|answer|none|Answers 1-3 are replaced to match the rewritten exercises 1-3 on the meaning of sums over empty and fractional ranges, with a reference to Eq. (18).
+391|1.2.3:ans-19|math|none|A difference in answer 19 is multiplied by an Iverson bracket for the condition m <= n.
+392|1.2.3:ans-33|answer|none|Lines 7-8 of answer 33 are replaced: the argument now uses a polynomial of degree n-2 with symmetric coefficients, citing exercise 1.2.9-10, and finishes over r = 0..n-1.
+393|1.2.3:p|bibliography|none|Two lines of an answer on p.473 are replaced by a complete-homogeneous-sum identity with a reference to Eq. 1.2.9-(33) and to Sylvester (1857).
+394|1.2.3:ans-40|history|none|Answer 40 begins with a citation of de Moivre's Doctrine of Chances (1738).
+395|1.2.3:p|wording|none|On p.475 the text says determinants of Cauchy matrices and of Hilbert matrices, not the matrices themselves.
+396|1.2.3:ans-45|bibliography|none|Answer 45 adds Cauchy's Oeuvres reference, later replaced by the original 1841 Exercices citation from the 24th printing.
+397|1.2.3:ans-46|math|none|The index range of a multiple sum in answer 46 is corrected.
+398|1.2.3:p|math|none|An exponent n-1 at the bottom of p.475 is corrected to n-2.
+399|1.2.4:ans-7|answer|none|Answer 7 adds the equivalent condition in terms of the fractional parts of x and y.
+400|1.2.4:ans-34|typo|none|A dropped letter (i for is) in answer 34 is fixed.
+401|1.2.4:ans-37|math|none|A summation range in answer 37 is corrected to exclude k = 0.
+402|1.2.4:p|math|none|A missing factor i is restored in an exponential at the bottom of p.478.
+403|1.2.4:ans-42|notation|none|A typographic fix to the displayed formula in answer 42.
+404|1.2.5:ans-13|cross-ref|none|Answer 13 cites Law 1.2.4B instead of Law 1.2.4D.
+405|1.2.5:ans-20|math|none|An integral in answer 20 is completed with its missing dt.
+406|1.2.5:ans-25|math|none|A sign in the rising-power identity of answer 25 is corrected (x + m in place of x - m).
+407|1.2.6:ans-10|bibliography|none|Answer 10 adds L. E. Dickson (1902) before N. J. Fine in its references.
+408|1.2.6:ans-21|answer|none|Answer 21 is replaced: agreement at n+1 points does not prove the polynomial identity, and the correct general formula is given.
+409|1.2.6:ans-22|math|none|A missing factor r is inserted in the description of the kth term in answer 22.
+410|1.2.6:p|math|none|Signs in the arguments of a recursive term on p.486 are corrected.
+411|1.2.6:ans-33|bibliography|none|Answer 33 gains earlier references (Vandermonde 1772, Kramp 1808) before the Giornale citation.
+412|1.2.6:p|history|none|A summation on p.486 is corrected and attributed as an equivalent formula of Rothe (1793).
+413|1.2.6:ans-38|bibliography|none|Answer 38 adds a Crelle 1834 reference after the formula.
+414|1.2.6:ans-52|math|none|Two lines of answer 52 correct an argument r to n and a factor r to n.
+415|1.2.6:ans-56!|answer|combinatorial-number-system|Answer 56 is replaced to fit the revised exercise: it lists the representations, describes them as combinations, gives the greedy method and points to Section 7.2.1.3.
+416|1.2.6:ans-58|history|none|Answer 58 begins with a 1811 textbook citation and an induction identity for q-nomial coefficients, crediting Schweins (1820).
+417|1.2.6:p|bibliography|none|Three lines on p.490 are replaced by references for q-nomial coefficients: Gasper and Rahman, Gauss (1808), Cauchy, Jacobi and Heine.
+418|1.2.6:p|math|none|An exponent on p.491 line 2 is parenthesized correctly.
+419|1.2.6:ans-66!|answer|none|Answer 66 is replaced by a proof of the two inequalities of the rewritten exercise, with references to Lovasz and to Redheffer (1996).
+420|1.2.6:ans-66|bibliography|none|The Lovasz reference in answer 66 gets its year (1993).
+421|1.2.8:ans-12|notation|none|A generating function name in answer 12 is corrected from F to G.
+422|1.2.8:ans-14|math|none|The Fibonacci identity in answer 14 is restated in a simpler closed form.
+423|1.2.8:ans-19|answer|none|Answer 19 corrects the value of sin 72 degrees and adds another interesting angle with its sine and cosine.
+424|1.2.8:p|math|none|Line 4 on p.494 is replaced by a corrected closed form with denominator 2x+1.
+425|1.2.8:ans-34|history|none|Answer 34 notes that Section 7.2.1.7 shows the representation was implicitly known in 14th-century India.
+426|1.2.8:ans-34|cross-ref|none|The last line of answer 34 adds a pointer to Section 7.1.3.
+427|1.2.8:ans-35|math|none|An inequality in line 7 of answer 35 is corrected.
+428|1.2.8:ans-35|math|none|A sum of binomials in line 8 of answer 35 gets its missing middle term.
+429|1.2.8:ans-36|history|none|Jean Bernoulli is named John Bernoulli in answer 36.
+430|1.2.9:ans-5|math|none|A missing divisor k! is restored in answer 5.
+431|1.2.9:ans-10!|notation|none|Answer 10, like exercise 10, switches the notation am to em (also in answer 11 on p.497).
+432|1.2.9:p|math|none|A function value on p.498 line 3 is written as a limit as x tends to 1.
+433|1.2.9:p|math|none|Line 8 of p.498 is replaced by a corrected computation of a sum of roots of unity ending in a cotangent.
+434|1.2.9:ans-21|notation|none|The variable of E_1 in answer 21 is z, not x.
+435|1.2.9:ans-23|wording|none|Answer 23 labels its first case as part (a).
+436|1.2.10:ans-6|math|none|Line 2 of answer 6 is replaced by the corrected cumulant expansion of ln(q + pe^t).
+437|1.2.10:ans-6|notation|none|The argument of H' in answer 6 is t, not z.
+438|1.2.10:ans-8|math|none|A fraction in answer 8 is simplified to its correct form.
+439|1.2.10:ans-13|typo|none|A stray closing bracket at the end of answer 13 is removed.
+440|1.2.10:ans-14|math|none|The characteristic-function identity in line 1 of answer 14 is rewritten correctly.
+441|1.2.10:ans-15|notation|none|A fraction in answer 15 is parenthesized as t^2/(2np).
+442|1.2.10:ans-21|typo|none|Too much space before a word in answer 21 is reduced.
+443|1.2.10:ans-21|math|none|A missing closing parenthesis in a probability bound of answer 21 is added.
+444|1.2.10:ans-21|math|none|A bound in line 3 of answer 21 is corrected.
+445|1.2.10:ans-22|bibliography|none|A page range in answer 22's reference is corrected (to 507).
+446|1.2.10:ans-22|math|none|Missing minus signs in two exponentials of answer 22 are restored.
+447|1.2.10:ans-23|typo|none|Too much space before a word in answer 23 is reduced.
+448|1.2.10:ans-23|math|none|Answer 23 states the bound on f and the range 0 <= delta <= p for which it holds.
+449|1.2.11.1:ans-8|wording|none|Answer 8 says "the method of the previous" exercise.
+450|1.2.11.1:ans-9|notation|none|A function argument in answer 9 is z, not x.
+451|1.2.11.1:ans-9|math|none|An absolute value is added around an exponential in answer 9.
+452|1.2.11.1:ans-12|math|none|An O-bound in answer 12 has (k-1)! in place of (n-1)!.
+453|1.2.11.2:ans-1|math|none|A product with e^z in answer 1 (Bernoulli generating function) is parenthesized correctly.
+454|1.2.11.2:p|notation|none|A space is inserted in ln (n-1)! on p.504 lines 2-3.
+455|1.2.11.2:ans-7|history|none|Answer 7 names the Kinkelin-Glaisher constant and adds Kinkelin's 1860 Crelle reference.
+456|1.2.11.2:ans-8!|math|none|A missing term (1/2) ln a is added in line 3 of answer 8.
+457|1.2.11.2:ans-8!|notation|none|Spacing in log-of-factorial terms in line 4 of answer 8.
+458|1.2.11.2:ans-9|notation|none|Spacing in ln (2n)! and ln (n!)^2 in answer 9.
+459|1.2.11.2:ans-9|math|none|A misplaced parenthesis in an O-term of answer 9 is fixed.
+460|1.2.11.3:ans-9|math|none|A variable in the second display of an answer 9 on p.505 is corrected from z to x.
+461|1.2.11.3:p|math|none|The range of a double sum on p.506 lines 3-4 is corrected (twice).
+462|1.2.11.3:ans-11|notation|none|A fraction in answer 11 is parenthesized as n!/(e^n n^n).
+463|1.2.11.3:ans-20|math|none|A sum in answer 20 gets a missing factor k.
+464|1.3.1:ans-6|typo|none|An extra space in line 2 of answer 6 is removed.
+465|1.3.1:ans-7|notation|none|The size notation in answer 7 is set with a different symbol.
+466|1.3.1:ans-14|program|none|Answer 14 adds store instructions (STJ, STZ) before the JSJ.
+467|1.3.1:ans-21|typo|none|An extra space in line 2 of answer 21 is removed.
+468|1.3.1:p|wording|none|"a sign" becomes "the sign" on p.509 line 3.
+469|1.3.1:p|program|none|A running time on p.509 is stated as not counting the HLT instruction.
+470|1.3.1:p|program|none|Lines -12 to -9 of p.509 are replaced by table lines, two of them marked as needed only when b > 65.
+471|1.3.2:p|program|none|A program line on p.510 reads O4 (letter O), not 04.
+472|1.3.2:p|program|none|A J is added before B. on p.510 line -2.
+473|1.3.2:p|program|none|A label GOOD in a right-column program on p.512 is corrected to MEMORY.
+474|1.3.2:p|program|none|Two compare-and-jump pairs in a program on p.512 are replaced by decrement-and-jump pairs.
+475|1.3.2:p|wording|none|"Solution 1:" and "Solution 2:" on p.513 are typeset consistently.
+476|1.3.2:p|math|none|An index in a matrix-row expression on p.513 is corrected from j to i.
+477|1.3.2:p|program|none|Two program lines are interchanged at the end of a program on p.514, and the timing after it drops from 540u to 530u.
+478|1.3.2:p|math|none|A condition m <= n is added on p.514 line -6.
+479|1.3.2:p|typo|none|A spurious digit string on p.515 line 14 is removed.
+480|1.3.2:ans-12|answer|none|A new answer 12 reports Hofri and Jacquet's analysis of the two programs' running times for random distinct matrix entries.
+481|1.3.2:ans-14|history|none|Answer 14 notes that Udo Wermuth squeezed out further time units, without details because MIX is to be replaced.
+482|1.3.2:p|bibliography|none|The Calendrical Calculations reference on p.518 is updated to Reingold and Dershowitz (2001).
+483|1.3.2:ans-17|notation|none|Two harmonic-number subscripts in answer 17 are corrected.
+484|1.3.2:ans-19|typo|none|An accent in "Societe" in answer 19 is corrected.
+485|1.3.2:p|program|none|Line 11 of a program on p.521 is replaced by an instruction that wastes 2u of time.
+486|1.3.3:ans-6!|answer|none|Answer 6 is rewritten: the total time decreases by fixed amounts per blank word after a parenthesis or after a name, with the program lines responsible.
+487|1.3.3:ans-17|math|none|A missing factor is added in line 1 of answer 17.
+488|1.3.3:ans-17|notation|none|A fraction in line 2 of answer 17 is parenthesized.
+489|1.3.3:ans-19|math|none|A factor in answer 19 is corrected in three places.
+490|1.3.3:ans-22|math|none|A condition j >= 0 becomes j > 0 four times in answer 22.
+491|1.3.3:ans-23|bibliography|none|A reference "to appear" in answer 23 is replaced by a 1996 Ecole Polytechnique PhD thesis.
+492|1.3.3:ans-24|typo|none|A proceedings citation in answer 24 is typeset correctly.
+493|1.3.3:ans-28|answer|none|A new answer 28 refers to Herstein and Kaplansky, Matters Mathematical.
+494|1.3.3:ans-29|history|none|Answer 29 adds a formula for the original number of the kth person executed, crediting Armin Shams (2002).
+495|1.3.3:ans-31!|answer|none|A new answer 31 counts the average number of k-step fixed elements, with a reference to Concrete Mathematics Section 3.3.
+496|1.3.3:ans-34|bibliography|none|Answer 34 adds a reference to Fletcher and Silver (CACM 1966).
+497|1.3.3:ans-35|wording|none|An interchange in lines -3 and -2 of answer 35 is stated in the right order.
+498|1.3.3:ans-37!|answer|none|A new answer 37 proves the even-permutation characterization, citing Jacques, Lenormand, Lentin and Perrot (1968).
+499|1.4.2:ans-3|answer|none|Lines 2-7 of answer 3 are replaced: the comparison indicator is uninitialized and a final period after a replication digit goes unnoticed, with a note on a tighter program.
+500|1.4.2:p|wording|none|"is not to invent" becomes "is not hard to invent" on p.529.
+501|1.4.3.1:ans-2|program|none|Line ranges in the right-hand column of answer 2 are corrected.
+502|1.4.4:ans-3|program|none|Lines 3-8 of answer 3's right column reorder the buffer-area declarations.
+503|1.4.4:ans-7|wording|none|Answer 7 begins "One way is".
+504|1.4.4:ans-15|program|none|A wait-while-busy instruction is inserted after a loop jump in answer 15.
+505|1.4.4:ans-18|typo|none|A misspelling (goint) in answer 18 is corrected.
+506|1.4.4:ans-18|notation|none|Answer 18 calls its revised algorithms A', R' and B' to distinguish them from Algorithms A, R and B of the text.
+507|1.4.4:ans-19|bibliography|none|A page range in answer 19's reference is corrected.
+508|2.2.1:ans-4|history|none|Answer 4 credits Aebly and Mirimanoff (1923) instead of D. Andre (1878).
+509|2.2.1:p|history|none|Abraham De Moivre is written Abraham de Moivre on p.536.
+510|2.2.1:p|math|none|An argument on p.537 line -4 is corrected to n+1.
+511|2.2.1:ans-12|math|none|Answer 12 adds a smallness condition and replaces lines 7 and 11 with corrected asymptotic expressions.
+512|2.2.2:ans-3|program|none|An operand in line 4 of answer 3 is corrected to X2,7:1.
+513|2.2.2:ans-4|notation|none|Part labels (i)-(v) in answer 4 become (a)-(e).
+514|2.2.2:p|notation|none|A primed symbol on p.541 line 11 is set correctly.
+515|2.2.2:ans-10|math|none|The range of a sum in answer 10 is corrected.
+516|2.2.2:ans-11|answer|none|A new answer 11 gives the expected number counted as before, a simpler form, and the generating function, noting no simpler answer is apparent.
+517|2.2.2:ans-14|math|none|A square-root expression in line 1 of answer 14 is corrected (m and n interchanged).
+518|2.2.2:ans-14|math|none|A power expression in line 5 of answer 14 is corrected.
+519|2.2.2:p|math|none|A divisor n becomes n^2 on p.543 line -2.
+520|2.2.2:p|math|none|An upper limit m becomes n in a range on p.544 line 6.
+521|2.2.2:ans-17|wording|none|"less" becomes "more" in answer 17.
+522|2.2.3:ans-13|math|none|The asymptotic bound and factor in answer 13 are corrected.
+523|2.2.3:p|wording|none|"alpha." becomes "alphameric." on p.549.
+524|2.2.3:ans-27|program|none|Answer 27's program gets a corrected jump target and a new label 2H.
+525|2.2.3:p|typo|none|"those move" becomes "those moves" on p.550.
+526|2.2.5:ans-9|wording|none|Step D2's name in answer 9 says "doors".
+527|2.2.5:ans-9|typo|none|A missing period is added in answer 9.
+528|2.2.5:ans-9|typo|none|The end-of-answer mark is added after the last line of answer 9.
+529|2.2.6:ans-5|notation|none|A subscripted symbol in answer 5 is set correctly.
+530|2.2.6:p|answer|none|Lines 2-3 on p.557 are replaced: the array is indexed with an inversion table, as defined in exercise 5.1.1-7.
+531|2.2.6:ans-15|program|none|Register assignments in answer 15 are separated by semicolons.
+532|2.2.6:ans-21|math|none|A term in line 4 of answer 21 gets a missing correction term.
+533|2.3:ans-6|typo|none|Too much space before a word in answer 6 is reduced.
+534|2.3:p|notation|none|A nonempty intersection on p.561 is written with the empty-set symbol.
+535|2.3:p|wording|none|Line 1 of p.562 explains descendant of X as a proper ancestor or descendant.
+536|2.3:ans-13|answer|none|A new answer 13 lists the Dewey prefixes of a node.
+537|2.3:ans-17!|notation|none|In answer 17 the letter F becomes Z three times, matching exercise 17.
+538|2.3:p|notation|none|"2-D trees" becomes "2-d trees" on p.564.
+539|2.3.1:ans-5|notation|none|A punctuation fix after "level order" in answer 5.
+540|2.3.1:ans-11|math|none|An asymptotic expression in line 9 of answer 11 is corrected.
+541|2.3.1:ans-12|algorithm|none|Answer 12 names the steps correctly: between steps T2 and T3, and in step T5.
+542|2.3.1:ans-13|notation|none|"Visit" is set without quotation marks in answer 13.
+543|2.3.1:ans-13|notation|none|Answer 13's revised algorithm is called T' to distinguish it from Algorithm T of the text.
+544|2.3.1:p|wording|none|"will triple traverse the tree" becomes "will traverse the tree in triple order" on p.568.
+545|2.3.1:p|cross-ref|none|A cross-reference to Section 7.2.1 is narrowed to 7.2.1.6 on p.568.
+546|2.3.1:ans-22|program|none|An end mark is inserted in the rightmost column to end the program in answer 22.
+547|2.3.1:p|algorithm|none|An assignment on p.568 line -3 is preceded by a missing RLINKT update.
+548|2.3.1:ans-26|math|none|A range in answer 26 is corrected to 1 <= j <= 2n.
+549|2.3.1:ans-31|typo|none|The end-of-answer mark is added in answer 31.
+550|2.3.1:ans-37|notation|none|NODE(Q+1) gets spaces in answer 37.
+551|2.3.2:ans-12|math|none|A missing argument R is inserted in a TREE expression in answer 12.
+552|2.3.3:ans-2|algorithm|none|A decrement by 1 in answer 2 becomes a decrement by c.
+553|2.3.3:ans-17|algorithm|none|A decrement by 1 in answer 17 becomes a decrement by c, as in answer 2.
+554|2.3.3:ans-18|algorithm|none|An assignment in answer 18 copies from INFO1, not INFO.
+555|2.3.4.1:ans-8|bibliography|none|Answer 8 adds Nahapetian (Acta Informatica 1973) before Knuth.
+556|2.3.4.1:ans-11|typo|none|A comma moves inside the quotation marks in answer 11.
+557|2.3.4.1:ans-13|wording|none|"a tree" becomes "a free tree" twice in answer 13.
+558|2.3.4.2:ans-15|answer|none|Answer 15 is replaced: true for finite connected balanced graphs with an Eulerian trail touching all vertices, false in general.
+559|2.3.4.2:ans-16|answer|none|Answer 16 says the play traces an Eulerian trail, the game ending at the fourth arc to the king vertex.
+560|2.3.4.2:ans-17|typo|none|A spacing fix in answer 17.
+561|2.3.4.2:p|history|none|The text at the foot of p.581 adds that a simple direct proof exists (Staver 1946).
+562|2.3.4.2:p|wording|none|"See Section" becomes "See" on p.582.
+563|2.3.4.2:p|wording|none|"oriented trees is" loses "is" on p.583.
+564|2.3.4.2:ans-21!|answer|matrix-tree-theorem|Answer 21 is replaced at the end of p.583 by a determinant argument with an added indeterminate, partitioned submatrices and the count of oriented subtrees.
+565|2.3.4.2:p|answer|none|The top four lines of p.584 are replaced: for n = 1 with m loops the count is m^(m-1) oriented trees, obtained otherwise in Section 2.3.4.4.
+566|2.3.4.2:p|typo|none|A stray parenthesis on p.584 line 8 is removed.
+567|2.3.4.2:p|figure|none|The figure at the bottom left of p.584 is redrawn.
+568|2.3.4.2:ans-27|wording|none|"is combination" becomes "is a combination" in answer 27.
+569|2.3.4.2:ans-28|math|none|Answer 28 multiplies by a missing factor and refers to a row of the bottom section, not a column of the left.
+570|2.3.4.3:ans-4|history|none|Answer 4 adds that a tiling, when one exists, can be taken quasitoroidal (Durand 1999).
+571|2.3.4.3:p|program|none|A label ST becomes SJ on p.587.
+572|2.3.4.4:ans-5|notation|none|A fraction in answer 5 is set differently.
+573|2.3.4.4:ans-6|bibliography|none|Annals of Math. gets its series number (2) in answer 6.
+574|2.3.4.4:ans-16|math|none|A range in answer 16 is corrected to 1 <= j < n.
+575|2.3.4.4:ans-29|math|none|A double sum in answer 29 is corrected.
+576|2.3.4.4:ans-29|math|none|Another sum in answer 29 is corrected.
+577|2.3.4.4:p|history|none|A reference on p.593 adds Acerbi (Archive for History of Exact Sciences 2003).
+578|2.3.4.4:p|math|none|An upper limit of a product on p.593 is corrected to k-1.
+579|2.3.4.4:p|math|none|The denominator of a multinomial on p.594 continues with an ellipsis.
+580|2.3.4.5:ans-15|wording|none|Answer 15 adds "as in part (b)".
+581|2.3.4.5:ans-16|notation|none|Indices in answer 16 are corrected (twice).
+582|2.3.4.5:p|cross-ref|none|A cross-reference to exercises 5.2.3-20 and 21 is written out in full.
+583|2.3.4.6:ans-1|history|none|An answer 1 on p.597 gets a reference to Forder (Mathematical Gazette 1961).
+584|2.3.4.6:ans-3|wording|none|Answer 3's description of arcs between consecutive part elements is restated with i and j.
+585|answers:p|math|none|An argument on p.598 line 12 is corrected from 1 to k.
+586|answers:p|history|none|A count on p.598 is identified as a Narayana number, with Narayana's 1955 reference.
+587|answers:p|wording|none|A missing word ("one") on p.598 line 18.
+588|answers:p|bibliography|none|A year on p.598 is corrected from 1970 to 1971.
+589|answers:p|bibliography|none|A reference on p.598 adds Dershowitz and Zaks (1986).
+590|answers:p|wording|none|"these the new" becomes "these new" on p.598.
+591|answers:p|math|none|A pair on p.600 is written in the opposite order.
+592|2.3.5:p|wording|none|"Solution 1:" and "Solution 2:" on p.603 are typeset consistently.
+593|2.4:ans-12|notation|none|Answer 12's revised algorithm is called B' to distinguish it from Algorithm B of the text.
+594|2.4:ans-14|notation|none|Answer 14's revised algorithm is called C' to distinguish it from Algorithm C of the text.
+595|2.5:ans-6|algorithm|none|Answer 6 sets ROVER to LINK(Q) only if that is not null, otherwise to the head of the available list.
+596|2.5:ans-8|notation|none|Answer 8's revised algorithm is called A'' to distinguish it from Algorithms A and A'.
+597|2.5:ans-10|algorithm|none|Lines 2-4 of answer 10 are replaced by corrected changes to steps B3 and B4 of the liberation algorithm.
+598|2.5:ans-12|notation|none|Answer 12's revised algorithm is called A* (also on p.609 and in answer 19 on pp.610-611).
+599|2.5:p|notation|none|Step names D1-D8 in answers 15 and 16 become C1-C8.
+600|2.5:p|notation|none|Spaces in LINK(P2 + 1) on p.610.
+601|2.5:ans-27|program|none|Six forward and backward link field names are swapped in program lines of answer 27.
+602|2.5:ans-28|program|none|A parenthesis in program line 04 of answer 28.
+603|2.5:ans-28|program|none|Lines 12-13 of answer 28 are replaced so that the buddy-combining step loads the backward and forward links correctly.
+604|2.5:ans-32|answer|none|A new answer 32 credits Steven Crain with showing that the method frees all blocks and starts afresh within a bounded time, so the stated limit exists, with a proof.
