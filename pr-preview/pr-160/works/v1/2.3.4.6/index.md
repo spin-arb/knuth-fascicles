@@ -20,6 +20,8 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title u
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`all1-pre.ps.gz:117`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-pre-ps-gz-117) Page 407 lines 12--17 (25 May 2017) | amendment | 2017-05-25 | v1:p407:l12 | history | The paragraph on the many occurrences of Catalan numbers now cites Stanley's book Catalan Numbers (2015, 214 interpretations) with Igor Pak's historical appendix. | (observed) |
+| [`all1-prepre.ps.gz:583`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-583) Page 597 append a sentence to answer 1 (01 Mar 2004) | amendment | 2004-03-01 | v1:2.3.4.6:ans-1 | history | An answer 1 on p.597 gets a reference to Forder (Mathematical Gazette 1961). | (provisional) |
+| [`all1-prepre.ps.gz:584`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-584) Page 597 lines 1 and 2 of answer 3 (28 Nov 1997) | improvement | 1997-11-28 | v1:2.3.4.6:ans-3 | wording | Answer 3's description of arcs between consecutive part elements is restated with i and j. | (provisional) |
 | [`err1.textxt:106`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#err1-textxt-106) 1.406 line $-6$ (23.07.07) | bug | 2023-07-07 | v1:p406 | bibliography | A citation's page reference is replaced by the article-number form 7:3 to 7:33. | (provisional) |
 | [`err1.textxt:107`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#err1-textxt-107) 1.408 line 2 of exercise 2 (23.07.07) | bug | 2023-07-07 | v1:2.3.4.6:ex-2 | exercise | Exercise 2 now specifies a convex r-sided polygon. | (observed) |
 

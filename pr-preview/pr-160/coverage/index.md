@@ -8,7 +8,7 @@ Counts of records actually present, per work, beside each work's declared covera
 
 | Work | Kind | Section records | Alg./prog./thm. | Figs./tables | Exercises listed | Sections with concept links | Errata rows | Declared coverage |
 |---|---|---|---|---|---|---|---|---|
-| [v1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/works/v1/) | Volume | 58 | 137 | 0 | 0 | 0 | 369 | 58 contents entries located with printed spans from the free contents scan (research/errata/v1-v3-contents-units; unit records by fascicle-inventory--v1-v3-contents-spans): titles, parents and pages for every section, Answers, appendix and index; 28 sections also have item lists from the Appendix C index sheet (137 items with pages); exercise counts and defines/uses unknown |
+| [v1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/works/v1/) | Volume | 58 | 137 | 0 | 0 | 0 | 594 | 58 contents entries located with printed spans from the free contents scan (research/errata/v1-v3-contents-units; unit records by fascicle-inventory--v1-v3-contents-spans): titles, parents and pages for every section, Answers, appendix and index; 28 sections also have item lists from the Appendix C index sheet (137 items with pages); exercise counts and defines/uses unknown |
 | [v1f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/works/v1f1/) | Fascicle | 8 | 7 | 11 | 138 | 6 | 110 | 100% of sections in the free 2004 draft (8 of 8: 1.3´, 1.3.1´-1.3.3´, 1.4´, 1.4.1´-1.4.3´ unit records; 3 algorithms/methods, 3 lettered programs, 2 listings, 8 figures, 3 tables, 138 exercises in sidecars; defines/uses filled from 11 concept records with located content, relations and MSC2020 facets: fascicle-inventory--v1f1-concepts); pages are the 2004 draft's, agreeing with the 2005-and-later printing on all 38 errata locators tested |
 | [v2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/works/v2/) | Volume | 46 | 188 | 0 | 0 | 4 | 111 | 46 contents entries located with printed spans from the free contents scan (research/errata/v1-v3-contents-units; unit records by fascicle-inventory--v1-v3-contents-spans); 26 sections also have item lists from the Appendix C index sheet (188 items with pages); section 3.6 additionally has 3 provisional operative generator concepts (23 content assertions) from pinned historical author-code copies, without book-page completeness |
 | [v3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/works/v3/) | Volume | 43 | 159 | 0 | 0 | 0 | 55 | 43 contents entries located with printed spans from the free contents scan (research/errata/v1-v3-contents-units; unit records by fascicle-inventory--v1-v3-contents-spans); 26 sections also have item lists from the Appendix C index sheet (159 items with pages); exercise counts and defines/uses unknown |
@@ -50,7 +50,7 @@ Counts of records actually present, per work, beside each work's declared covera
 - **Concept records**: 543
 - **Typed relations**: 1068 (992 observed, 76 provisional)
 - **Relation targets without a record**: 86
-- **External mappings**: 1936 (1559 observed, 376 provisional, 1 unknown)
+- **External mappings**: 1937 (1759 observed, 177 provisional, 1 unknown)
 - **Concepts with no external mapping**: 0
 - **Section records with concept links**: 36 of 271
 

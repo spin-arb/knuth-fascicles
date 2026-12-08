@@ -21,5 +21,7 @@ Title, parent and printed span from the Volume 1 contents pages (scan pinned as 
 |---|---|---|---|---|---|---|
 | [`all1-pre.ps.gz:95`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-pre-ps-gz-95) Page 196 line -4 (28 Feb 2018) | improvement | 2018-02-28 | v1:p196:l-4 | program | The ALF field of a MIX line on p.196 gets its trailing blanks shown. | (observed) |
 | [`all1-pre.ps.gz:96`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-pre-ps-gz-96) Page 197 lines 25--26 (28 Feb 2018) | bug | 2018-02-28 | v1:p197:l25 | program | A program comment says that rI4 as well as rI1 may be changed. | (observed) |
+| [`all1-prepre.ps.gz:499`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-499) Page 529 lines 2--7 of answer 3 (17 Jul 2006) | bug | 2006-07-17 | v1:1.4.2:ans-3 | answer | Lines 2-7 of answer 3 are replaced: the comparison indicator is uninitialized and a final period after a replication digit goes unnoticed, with a note on a tighter program. | (provisional) |
+| [`all1-prepre.ps.gz:500`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-500) Page 529 line -4 (28 Dec 1997) | bug | 1997-12-28 | v1:p529:l-4 | wording | "is not to invent" becomes "is not hard to invent" on p.529. | (provisional) |
 
 ← [§1.4.1 Subroutines](@works/v1/1.4.1/) · [v1 contents](@works/v1/#contents) · [§1.4.3 Interpretive Routines](@works/v1/1.4.3/) →

@@ -1,22 +1,24 @@
 # Research
 
-> The inventory's 139 investigations: their recorded findings (628), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 142 investigations: their recorded findings (639), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 139
-- **Recorded findings**: 628
-- **Tool files**: 376
-- **Cited by concept records**: 52
+- **Investigations**: 142
+- **Recorded findings**: 639
+- **Tool files**: 387
+- **Cited by concept records**: 53
 
 ## classification-crosswalk
 
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
+| [contested-placements: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/crosswalk/contested-placements/) | 3 observation, 1 conjecture | 1 | – |
 | [Correction: cycle-cover's Wikidata and Wikipedia match strength](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/crosswalk/cycle-cover-match-correction/) | – | – | – |
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/crosswalk/facetless-first-placements/) | – | 1 | 25 |
+| [mpr-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/crosswalk/mpr-facets-second-reader/) | 3 observation | 4 | 36 |
 | [mpr-first-placements: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/crosswalk/mpr-first-placements/) | – | 1 | 36 |
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
 | [Regenerated MSC2020 codes extract (after the MPR first placements)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/crosswalk/msc-codes-extract-mpr/) | – | – | – |
@@ -47,6 +49,7 @@ The canonical records cite the investigations that established them. Each invest
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [all1-pre-resolution: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/errata/all1-pre-resolution/) | 2 observation, 1 oracle, 1 operation, 1 unknown | 5 | – |
+| [all1-prepre-resolution: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/errata/all1-prepre-resolution/) | 2 observation, 1 operation, 1 unknown | 6 | – |
 | [all4a-pre-draft-upgrade](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/errata/all4a-pre-draft-upgrade/) | 5 observation | 6 | – |
 | [all4a-pre-resolution: Knuth's earliest Volume 4A errata (2011 to Feb 2022), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/errata/all4a-pre-resolution/) | – | 2 | – |
 | [err1: every entry of Knuth's Volume 1 errata (after 2021), resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/research/errata/err1/) | 1 observation, 1 operation, 1 obstruction, 1 counterexample | 2 | – |

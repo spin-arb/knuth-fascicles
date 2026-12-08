@@ -19,6 +19,7 @@ Stub created so that errata rows of err1.textxt have a unit to point at. Title u
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:501`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-501) Page 531 in the right-hand column of answer 2 (03 Sep 2008) | bug | 2008-09-03 | v1:1.4.3.1:ans-2 | program | Line ranges in the right-hand column of answer 2 are corrected. | (provisional) |
 | [`err1.textxt:82`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#err1-textxt-82) 1.212 new exercise (25.01.01) | amendment | 2025-01-01 | v1:1.4.3.1:ex-9 | new-exercise | New exercise 9 asks for the SPEC routine, operation code 5, which the program in the text lacks. | (observed) |
 
 ← [§1.4.3 Interpretive Routines](@works/v1/1.4.3/) · [v1 contents](@works/v1/#contents) · [§1.4.3.2 Trace routines](@works/v1/1.4.3.2/) →

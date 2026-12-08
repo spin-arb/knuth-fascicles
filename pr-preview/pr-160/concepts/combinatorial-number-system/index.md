@@ -37,6 +37,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:415`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-415) | [v1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/works/v1/) | p. 489, replacement for answer 56 | answer | Answer 56 is replaced to fit the revised exercise: it lists the representations, describes them as combinations, gives the greedy method and points to Section 7.2.1.3. | (observed) |
 | [`err4f3.textxt:41`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#err4f3-textxt-41) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/works/v4f3/) | p. 40, line 3 before {\eq(13)} | bibliography | Adds Comet (1959) as a reference for the representation just defined. | (observed) |
 
 ## Research

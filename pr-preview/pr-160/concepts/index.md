@@ -9,7 +9,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | Concept | Type | Located in | Relations | Facets |
 |---|---|---|---|---|
 | [2-adic chains and n-bit broadword chains](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/concepts/broadword-chain/) | mathematical-object | pf1a | 4 | ACM CCS 2012, MSC2020 |
-| [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/concepts/two-adic-integers/) | mathematical-object | pf1a | 2 | MSC2020, Wikidata, Wikipedia |
+| [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/concepts/two-adic-integers/) | mathematical-object | pf1a | 2 | Wikidata, Wikipedia |
 | [2^m-way multiplexer M_m](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/concepts/multiplexer-function/) | mathematical-object | pf1b | 3 | MSC2020, Wikidata, Wikipedia |
 | [2SAT](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/concepts/two-sat/) | problem | pf0b pf6a | 8 | MSC2020, Wikidata, Wikipedia |
 | [3x3 cellular automaton on a bitmap](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/concepts/cellular-automaton-3x3/) | mathematical-object | pf1a | 4 | MSC2020, Wikidata, Wikipedia |

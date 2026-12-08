@@ -32,6 +32,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all1-prepre.ps.gz:580`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-580) Page 596 line 8 of answer 15 (21 Sep 1997) | bug | 1997-09-21 | v1:2.3.4.5:ans-15 | wording | Answer 15 adds "as in part (b)". | (provisional) |
+| [`all1-prepre.ps.gz:581`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-581) Page 596 line 2 of answer 16 (13 Jan 1999) | bug | 1999-01-13 | v1:2.3.4.5:ans-16 | notation | Indices in answer 16 are corrected (twice). | (provisional) |
+| [`all1-prepre.ps.gz:582`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#all1-prepre-ps-gz-582) Page 596 line -2 (31 Oct 1997) | improvement | 1997-10-31 | v1:p596:l-2 | cross-ref | A cross-reference to exercises 5.2.3-20 and 21 is written out in full. | (provisional) |
 | [`err1.textxt:180`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-160/errata/#err1-textxt-180) 1.597 bottom line (24.06.11) | amendment | 2024-06-11 | v1:p597 | math | Adds the condition n greater than 0 to a statement. | (provisional) |
 
 ← [§2.3.4.4 Enumeration of trees](@works/v1/2.3.4.4/) · [v1 contents](@works/v1/#contents) · [§2.3.4.6 History and bibliography](@works/v1/2.3.4.6/) →
