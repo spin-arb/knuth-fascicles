@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T15:42:15Z",
   "mode": "swarm",
-  "reason": "1 launched 13:42Z for independent C4 review of #203; native archives=0; verified terminal retirements=0; outstanding custody=1",
+  "reason": "8s7p merged #203 and #208, hold released, nothing unpushed; native archives=0; verified terminal retirements=1; outstanding custody=0",
   "requested": 1,
   "started": 1,
   "started_at": "2026-12-08T13:42:15Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 1,
-  "updated_at": "2026-12-08T13:42:28Z"
+  "updated_at": "2026-12-08T14:01:58Z"
 }
