@@ -19,6 +19,6 @@ relations = [
   { rel = "analyses", to = "leading-digit-quotient-estimate", standing = "observed", evidence = "sources/registry.tsv:err2.textxt, 2.271 replacement cluster (26.05.14)" },
 ]
 facets = [
-  { scheme = "msc2020", code = "11A63", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial" },
+  { scheme = "msc2020", code = "11A63", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv: 'Radix representation; digital problems'; subject match is editorial; match strength is a classification judgement; second reading 2026-12-08: disagree, 11A63 (number theory: radix representation, digital problems) does not contain a multiple-precision division step; broadMatch overstates. Recommend relatedMatch to 11A63 and a broadMatch to 65Y04 (Numerical algorithms for computer arithmetic), which floating-point-rounding already uses; not edited (not a mechanical correction) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
 ]
 merged_into = ""

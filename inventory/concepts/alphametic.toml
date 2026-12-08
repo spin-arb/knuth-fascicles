@@ -8,9 +8,9 @@ occurs_in = ["pf2b:7.2.1.2:alg-T", "pf2b:7.2.1.2:alg-X", "v4f2:7.2.1.2:ex-31", "
 relations = [
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Verbal_arithmetic", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1332573); title and scope judgement" },
-  { scheme = "wikidata", code = "Q1332573", match = "exactMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Verbal_arithmetic; title and scope judgement" },
-  { scheme = "msc2020", code = "00A08", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 00A08 'Recreational mathematics'; the match is a classification judgement" }
+  { scheme = "wikipedia", code = "en:Verbal_arithmetic", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv (article exists, Wikidata Q1332573); title and scope judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
+  { scheme = "wikidata", code = "Q1332573", match = "exactMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv: wikibase_item of en:Verbal_arithmetic; title and scope judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wqs.json); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
+  { scheme = "msc2020", code = "00A08", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 00A08 'Recreational mathematics'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: polydivisible-number

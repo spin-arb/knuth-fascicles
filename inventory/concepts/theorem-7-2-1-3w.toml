@@ -10,7 +10,7 @@ relations = [
   { rel = "generalises", to = "theorem-7-2-1-3m", standing = "observed", evidence = "pf3a p.20" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05D05", match = "broadMatch", standing = "provisional", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement" }
+  { scheme = "msc2020", code = "05D05", match = "broadMatch", standing = "observed", evidence = "MSC_2020.csv (research/inventory/concepts-combinations-partitions/data/authority-pins.tsv): code exists with this label; classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked), which gives 'Extremal set theory'; match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
