@@ -7,4 +7,4 @@ expires = "2026-12-08T06:33:29+00:00"
 owned_paths = ["inventory/errata/err1f1.textxt/", "software/validate/"]
 mechanisms = ["repair:errata-work-column", "repair:concept-alias-overlaps"]
 base = "607ce996ec5a9ca36b09ef676dcf89d4e96ae95a"
-released = false
+released = true
