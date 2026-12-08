@@ -43,7 +43,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2c/)
 - [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2d/)
 - [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2l/)
-- [Algorithm 7.2.2.2S (survey propagation SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/)
+- [Algorithm 7.2.2.2S (Survey propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/)
 - [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/)
 - [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/)
 

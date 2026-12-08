@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 128 investigations: their recorded findings (586), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 129 investigations: their recorded findings (590), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 128
-- **Recorded findings**: 586
-- **Tool files**: 347
-- **Cited by concept records**: 47
+- **Investigations**: 129
+- **Recorded findings**: 590
+- **Tool files**: 350
+- **Cited by concept records**: 48
 
 ## classification-crosswalk
 
@@ -88,6 +88,7 @@ The canonical records cite the investigations that established them. Each invest
 | [concepts-dancing-links](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-dancing-links/) | 4 observation, 1 operation, 1 obstruction, 1 conjecture, 1 unknown | – | 10 |
 | [concepts-graph-traversal-matching](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-graph-traversal-matching/) | 2 observation, 1 oracle, 1 operation, 1 obstruction, 1 conjecture | 2 | 14 |
 | [concepts-satisfiability](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-satisfiability/) | 3 observation, 1 operation | 3 | – |
+| [concepts-satisfiability-monte-carlo](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-satisfiability-monte-carlo/) | 4 observation | 3 | 8 |
 | [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/) | 4 observation, 1 counterexample | 1 | 6 |
 | [draft-errata-align-4f0-4a](https://spin-arb.github.io/knuth-fascicles/research/inventory/draft-errata-align-4f0-4a/) | 4 observation | 3 | – |
 | [err4f0-draft-align](https://spin-arb.github.io/knuth-fascicles/research/inventory/err4f0-draft-align/) | 4 observation, 1 operation | 3 | – |

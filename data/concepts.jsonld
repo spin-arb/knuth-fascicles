@@ -8991,19 +8991,347 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2m",
+   "skos:prefLabel": "Algorithm 7.2.2.2M (Local resampling)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm M (7.2.2.2)",
+    "Moser-Tardos algorithm",
+    "algorithmic Local Lemma"
+   ],
+   "skos:scopeNote": "Moser and Tardos's constructive Local Lemma: while some bad event holds, resample the variables it depends on.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003671",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10010061",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4724359",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: enwiki article 'Algorithmic Lovász local lemma' is about Q4724359 ('algorithmic Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the Moser-Tardos resampling algorithm, credited on p.82"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Algorithmic Lovász local lemma",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Q4724359 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the Moser-Tardos resampling algorithm, credited on p.82"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Input: events A1...Am, each a function of the variables {xk : k in Xi_j} for a given subset Xi_j of {1,...,n}, and probabilities pi_k. Output: x1...xn making no event true; it may loop forever.",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "M1-M3: set each xk to 1 with probability pi_k independently; while some event Aj is true (chosen in any way), resample every xk with k in Xi_j; stop when no event holds. Binary variables are only a convenience: any independent discrete distributions work.",
+     "kf:at": "pf6a:p83",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.83"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Each Ai holds with probability <= pi under the given distribution (for the event 'x3 != x5', pi >= pi_3(1-pi_5) + (1-pi_3)pi_5), and (133) holds for a graph G with i -- j whenever Xi_i ∩ Xi_j is nonempty; a lopsidependency graph may need fewer edges (exercise 351).",
+     "kf:at": "pf6a:p83",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.83"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Two case studies with m = 6 events A-F on n = 7 fair bits, Aj depending on two adjacent bits and true with probability 1/4: Case 1 bad when the pair is '10' (solutions: sorted bit strings), Case 2 when it is '11' (no two consecutive 1s). The resampling sequence BCEBAFDC is an empilement (150) and equals EFBCDBCA as a trace if each variable has its own random stream.",
+     "kf:at": "pf6a:p88",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.88"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Case 1 runs much faster than Case 2 although each diagram has the same probability (1/2)^7 (1/4)^8: in Case 2 competing true events make any particular diagram less likely. Worst-case bounds come from situations like Case 1; an empilement occurs with probability at most the product of the events' bounds (using the FKG inequality for positively correlated events in one layer).",
+     "kf:at": "pf6a:p89",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.89"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "When p is in R(G) the running time is maximized by events B1...Bm with the extreme distribution (148), for which sum_N Pr(N resamplings) z^N = M*_G(1)/M*_G(z) with M*_G(z) = M_G(p1 z,...,pm z) (eqs. (149), (151)).",
+     "kf:at": "pf6a:p89",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.89"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "R. Moser and G. Tardos, JACM 57 (2010), 11:1-11:15: the Local Lemma's patterns can be computed efficiently by an algorithm analogous to WalkSAT.",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: the algorithm constructs the outcome whose existence Lemma L asserts (pf6a p.82-83); recorded with solves as the nearest relation"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: the text calls it analogous to WalkSAT (p.82)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.83, 88 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fkg-inequality/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.89 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "algorithm-7-2-2-2p",
+   "skos:prefLabel": "Algorithm 7.2.2.2P (Satisfiability by random walk)",
+   "kf:type": "algorithm",
+   "skos:altLabel": [
+    "Algorithm P (7.2.2.2)",
+    "Papadimitriou's random walk",
+    "Schoening's algorithm"
+   ],
+   "skos:scopeNote": "Stochastic local search for SAT: start from a random assignment and repeatedly flip a random literal of an unsatisfied clause, giving up after N flips.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R07",
+     "kf:label": "Computational aspects of satisfiability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10003716.10011136.10011797.10011801",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Mathematical optimization → Discrete optimization → Optimization with randomized search heuristics → Randomized local search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010583.10010717.10010721.10010727",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "The simplest SAT-oriented stochastic local search, introduced by J. Gu (SIGART Bulletin 3,1 (January 1992), 8-12) and C. H. Papadimitriou (FOCS 32 (1991), 163-169).",
+     "kf:at": "pf6a:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.77"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Input: m nonempty clauses C1...Cm on x1...xn and a trial limit N. Output: a satisfying assignment, or unsuccessful termination after N flips; it can never prove unsatisfiability.",
+     "kf:at": "pf6a:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.77"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Steps P1-P4: assign random values; cycle j through the clauses counting how many in a row are satisfied (s), succeeding when s = m; otherwise, unless t = N flips have been made, pick a uniformly random literal of the violated clause Cj, make it true, reset s and count the flip.",
+     "kf:at": "pf6a:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.77"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "On the seven clauses R0 of eq. (7) (m = 7, n = 4, two solutions) every nonsolution violates exactly one clause; exact analysis (exercise 294) gives 8.25 flips on average, no better than brute force over the 2^4 = 16 assignments.",
+     "kf:at": "pf6a:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.77"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Papadimitriou: on 2SAT each flip has roughly a 50-50 chance of progress, so the walk is reasonably effective.",
+     "kf:at": "pf6a:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.77"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/#assumption-2",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Trial limits discussed for it: N = 2n for 3SAT (Corollary W) and N = n^2 for 2SAT (exercise 299).",
+     "kf:at": "pf6a:p80",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.80"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "If the clauses are unsatisfiable the algorithm never says so conclusively; repeated failure only makes satisfiability improbable (after 100(4/3)^n runs with N = 2n, below 10^-21 by Corollary W).",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "solves",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.77 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/two-sat/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: the text reports Papadimitriou's observation that the walk suits 2SAT (p.77); recorded as the algorithm being applied to that problem"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/",
    "@type": "skos:Concept",
    "skos:inScheme": {
     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
    },
    "skos:notation": "algorithm-7-2-2-2s",
-   "skos:prefLabel": "Algorithm 7.2.2.2S (survey propagation SAT solver)",
+   "skos:prefLabel": "Algorithm 7.2.2.2S (Survey propagation)",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Named on Knuth's programs page as 'survey propagation SAT solver'; his implementation is SAT9.",
+   "skos:altLabel": [
+    "Algorithm 7.2.2.2S (survey propagation SAT solver)",
+    "Algorithm S (7.2.2.2)",
+    "SP with reinforcement"
+   ],
+   "skos:scopeNote": "Iterate survey, flexibility and reinforcement messages until the clauses look pseudo-satisfied, then fix the strongly biased variables and leave a residual problem for another solver. Knuth's implementation, per his programs page, is SAT9.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
+    "pf6a:7.2.2.2",
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
@@ -9067,9 +9395,100 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "article title confirmed as the enwiki sitelink of Q875276 by the Wikidata Query Service, 2026-12-07 (research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json); match strength is a judgement: enwiki sitelink of Q875276; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, research/crosswalk/printed-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010583.10010717.10010721.10010727",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Input: m nonempty clauses on n variables and parameters kappa (reinforcement damping), N0 and N (minimum and maximum iterations), epsilon (convergence tolerance) and psi (confidence). Output: values for most variables so that the remaining clauses are easy, or unsuccessful termination.",
+     "kf:at": "pf6a:p93",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.93"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "S1-S8: random surveys, zero reinforcements and flexibilities; on odd iterations i >= N0, strengthen the reinforcement (which starts at 0 and approaches 1 exponentially under the damping factor kappa), update reinforcements by (158), failing if some pi_l = pi_~l = 0, and test pseudo-satisfiability (every clause has a literal not apparently false, in the sense of exercise 358), exiting to S8 if so; otherwise recompute flexibilities (154) and surveys (157), tracking the largest change delta, looping while delta >= epsilon; S8 fixes every variable whose field has |p - q| >= psi (exercise 362).",
+     "kf:at": "pf6a:p93",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.93"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Incorporates two ideas from C. Baldassi's 2012 implementation: reinforcement strength starting at 0 and approaching 1 exponentially, and rating variables 1, 0 or * by the largest component of their field, stopping when every clause has a literal that is true or *.",
+     "kf:at": "pf6a:p93",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.93"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Defaults kappa = .995, N0 = 5, N = 1000, epsilon = .01, psi = .50.",
+     "kf:at": "pf6a:p93",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.93"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#data-2",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Random 3SAT with 42,000 clauses on 10,000 variables: pseudo-satisfiable at i = 143 (delta about .43), S8 fixed 8,282 variables and unit propagation 57 more, about 218 Mmu; the residual 1526 2-clauses and 196 3-clauses on 1464 variables took WalkSAT 626 steps and 42 Kmu.",
+     "kf:at": "pf6a:p93",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.93"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#data-3",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Random 3SAT with n = 10^6, m = 4.2n: more than 800,000 variables eliminated in 32.8 Gmu, then WalkSAT finished with 8.5 Mmu.",
+     "kf:at": "pf6a:p94",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.94"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#data-4",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "With 4,250,000 clauses on a million variables the defaults failed; kappa = .9999, N0 = 9 gave a poorly biased distribution of (pi_v, pi_~v) after 110 iterations (delta about 0.0098); epsilon = .001 with N = 2000 reached pseudo-satisfaction at i = 1373 with strong biases; psi had to be raised to .99, after which more than 800,000 variables were set and a solution found in 210 Gmu (21 Mmu of it WalkSAT).",
+     "kf:at": "pf6a:p94",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.94"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Success is not guaranteed; best used as preliminary screening to set the most delicate variables, not run to full satisfaction (p.93).",
+     "kf:at": "pf6a:p95",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.95"
     }
    ],
    "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.93 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
     {
      "@type": "kf:Relation",
      "kf:relation": "solves",
@@ -9077,7 +9496,25 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry SAT9 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf6a p.93 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/unit-propagation/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.93 (applied to the reduced problem) (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.93-94 (finishes the residual problem) (sources/registry.tsv:fasc6a.ps.gz)"
     }
    ]
   },
@@ -9090,11 +9527,17 @@
    "skos:notation": "algorithm-7-2-2-2w",
    "skos:prefLabel": "Algorithm 7.2.2.2W (WalkSAT)",
    "kf:type": "algorithm",
-   "skos:scopeNote": "Named on Knuth's programs page as 'WalkSAT'; his implementation is SAT8.",
+   "skos:altLabel": [
+    "Algorithm W (7.2.2.2)",
+    "WalkSAT"
+   ],
+   "skos:scopeNote": "Stochastic local search that flips a literal of a random unsatisfied clause, choosing greedily by break count unless a nongreedy move is taken with probability p. Knuth's implementation, per his programs page, is SAT8.",
    "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/",
     "https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/"
    ],
    "kf:definedInRecord": [
+    "pf6a:7.2.2.2",
     "v4b:7.2.2.2"
    ],
    "kf:occursInRecord": [],
@@ -9114,6 +9557,114 @@
      "kf:match": "skos:closeMatch",
      "kf:standing": "provisional",
      "kf:evidence": "Wikidata item 'WalkSAT' (local search algorithm solving boolean satisfiability), enwiki sitelink en:WalkSAT, fetched from Special:EntityData rev 1622963979 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:WalkSAT facet (closeMatch)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R07",
+     "kf:label": "Computational aspects of satisfiability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10003716.10011136.10011797.10011801",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Mathematical optimization → Discrete optimization → Optimization with randomized search heuristics → Randomized local search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010583.10010717.10010721.10010727",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Devised by B. Selman, H. A. Kautz and B. Cohen (Nat. Conf. Artificial Intelligence 12 (1994), 337-343); popularly called WalkSAT.",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#contract-1",
+     "@type": "kf:Statement",
+     "kf:kind": "contract",
+     "kf:text": "Input: m nonempty clauses on x1...xn, a greed-avoidance parameter p and a trial limit N. Output: a solution, or unsuccessful termination after N flips. Auxiliary arrays c1...cn, f0...f(m-1), k1...km, w1...wm.",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "The cost or break count c_i of variable x_i is the number of clauses that would become false if x_i were flipped: the clauses whose only true literal is x_i or ~x_i. k_j counts true literals of C_j; f lists the r unsatisfied clauses and w_j is C_j's position in f.",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "W1-W5: random initial assignment and initial counts; succeed when r = 0, fail when t = N; choose an unsatisfied clause uniformly from f; among its literals take the minimum cost c; if c = 0, or with probability 1 - p otherwise, flip a random literal of cost c (a greedy choice), else flip a random literal of the clause; update all arrays (exercise 302 gives an efficient scheme).",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "On the clauses of (7) with x1x2x3x4 = 0110 the violated clause leads to costs c1c2c3c4 = 0110, so x4 is flipped, giving the solution 0111 (exercise 303).",
+     "kf:at": "pf6a:p80",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.80"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "Seitz, Alava and Orponen (J. Statistical Mechanics (June 2005), P06006) found p = .57 best for large random 3SAT; with m = 4.2n it finds solutions in fewer than 10000n flips for n = 10^4 and fewer than 2500n flips for 10^5 <= n <= 10^6.",
+     "kf:at": "pf6a:p80",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.80"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "The best cutoff N is unclear (2n for 3SAT with Algorithm P, n^2 for 2SAT, 2500n here); exercise 306 shows an optimum cutoff N* exists for restarts, possibly infinite, but it needs perfect knowledge of the algorithm's behaviour; reluctant doubling is the practical remedy.",
+     "kf:at": "pf6a:p80",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.80"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/#data-2",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "On random 3SAT with 10,000 variables and 42,000 clauses, WalkSAT alone (p = .57) needed more than 31 million steps and 3.4 Gmu; on n = 10^6, m = 4.2n it needed 237 Gmu and 2.1 billion steps; it failed with 4,250,000 clauses on a million variables.",
+     "kf:at": "pf6a:p94",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.94"
     }
    ],
    "kf:relation": [
@@ -9124,7 +9675,25 @@
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/"
      },
      "kf:standing": "observed",
-     "kf:evidence": "programs.html entry SAT8 (sources/registry.tsv:programs.html)"
+     "kf:evidence": "pf6a p.79 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "variant-of",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.79 (a walk that chooses its flips intelligently) (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "implements",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: reluctant doubling is presented as the restart schedule for Algorithm W (pf6a p.80-81)"
     }
    ]
   },
@@ -21779,6 +22348,104 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-2-2-2w/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "corollary-7-2-2-2w",
+   "skos:prefLabel": "Corollary 7.2.2.2W (repeated random walks on 3SAT)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Corollary W (7.2.2.2)"
+   ],
+   "skos:scopeNote": "K(4/3)^n independent runs of Algorithm P with N = 2n succeed on satisfiable ternary clauses with probability above 1 - e^(-K/2).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:label": "Analysis of algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10010061.10010065",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Random walks and Markov chains' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-2-2-2w/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "When Algorithm P is applied K(4/3)^n times with N = 2n to a satisfiable set of ternary clauses, its success probability exceeds 1 - e^(-K/2).",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-2-2-2w/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Exercise 297 extracts more from eq. (129) than the proof of Theorem U does.",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-2-2-2w/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "With K = 100, failure on a satisfiable instance has probability below 10^-21, so repeated failure is strong evidence of unsatisfiability.",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.79 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: the corollary sharpens Theorem U's single-run bound into a bound for repeated runs (pf6a p.79)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-2-2-9v/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -31945,6 +32612,167 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "lemma-7-2-2-2l",
+   "skos:prefLabel": "Lemma 7.2.2.2L (the Local Lemma)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Lemma L (7.2.2.2)",
+    "Lovasz Local Lemma",
+    "lopsided Local Lemma",
+    "LLL"
+   ],
+   "skos:scopeNote": "If each bad event has small probability given the avoidance of any set of events it is not adjacent to in a graph G, all bad events can be avoided simultaneously when the bounds lie in R(G).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60C05",
+     "kf:label": "Combinatorial probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003646",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Extremal graph theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q831721",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: enwiki article 'Lovász local lemma' is about Q831721 ('Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the lemma as stated on p.82 in its lopsided form"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lovász local lemma",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Q831721 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the lemma as stated on p.82 in its lopsided form"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Let A1...Am be events, G a graph on {1,...,m}, and p1...pm numbers with Pr(Ai | ~Aj1 ∩ ... ∩ ~Ajk) <= pi whenever k >= 0 and i is adjacent to none of j1...jk (eq. (133)). Then Pr(~A1 ∩ ... ∩ ~Am) > 0 whenever (p1,...,pm) lies in a set R(G).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "The Aj are 'bad' events; G is a lopsidependency graph. Lovasz's original dependency graph required equality '= pi' in (133).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "For G = K_m, R(G) = {p >= 0 : p1 + ... + pm < 1}, the smallest possible; for the empty graph, R(G) = {0 <= pj < 1}, the largest. Adding an edge shrinks R(G); R(G) is closed under decreasing coordinates.",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Exact form: R(G) is the set of nonnegative vectors (p1,...,pm) with M_G(p'1,...,p'm) > 0 for all 0 <= p'j <= pj, where M_G is the Mobius polynomial of G; consistent with Lemma L by Theorem S.",
+     "kf:at": "pf6a:p87",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.87"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/#definition-3",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "The slack delta of p with respect to G: 1 + delta is the smallest real root of M_G(p1 z,...,pm z) = 0. p is in R(G) iff the slack is positive, and then (1+eps)p stays in R(G) for eps < delta.",
+     "kf:at": "pf6a:p88",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.88"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "By Pringsheim's theorem (exercise 348) the series 1/M_G(pz), with nonnegative coefficients summing traces of length n, converges for z < 1 + delta.",
+     "kf:at": "pf6a:p88",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.88"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Introduced by L. Lovasz early in the 1970s; first published as a lemma on pp.616-617 of Erdos and Lovasz, Infinite and Finite Sets, Colloq. Math. Soc. Janos Bolyai 10 (1975), 609-627; the lopsided form is due to P. Erdos and J. Spencer, Discrete Applied Math. 30 (1991), 151-154.",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: the Local Lemma extends the positive-probability argument of p.81 to dependent events"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.82 (eq. (133)) (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.87 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3m/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -36190,6 +37018,141 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "v1f1:1.3.2´ p.28 (sources/registry.tsv:fasc1.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "mobius-polynomial-of-graph",
+   "skos:prefLabel": "Mobius series (Mobius polynomial) of a graph",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "Mobius series",
+    "Mobius polynomial",
+    "M_G",
+    "independence polynomial (signed)"
+   ],
+   "skos:scopeNote": "The signed sum of the independent sets of a graph, as products of their letters; its reciprocal is the sum of all traces for the graph.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C31",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Graph polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C69",
+     "kf:label": "Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:label": "Exact enumeration problems, generating functions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003629",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "The Mobius function of a trace: mu_G(alpha) = 0 if h_G(alpha) > 1, else (-1)^|alpha| (eq. (140)), analogous to the number-theoretic mu(n). The Mobius series M_G = sum over traces of mu_G(alpha) alpha (eq. (141)) has one nonzero term per independent set of G, so it is a polynomial for finite G.",
+     "kf:at": "pf6a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.86"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Recurrence M_G = M_{G\\a} - a M_{G\\N[a]}, N[a] = {a} plus the neighbours of a, for any vertex a (eq. (142)). For the path a--b--c, M_G = 1 - a - b - c + ac; for the path a--...--f, M_G = 1 - a - b - c - d - e - f + ac + ad + ae + af + bd + be + bf + ce + cf + df - ace - acf - adf - bdf (eq. (143)).",
+     "kf:at": "pf6a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.86"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "M_G is multilinear, and M_{G\\a}(b,...) = M_G(0,b,...).",
+     "kf:at": "pf6a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.86"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/#formula-3",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Substituting z for every letter: for the 6-vertex path M_G(z) = 1 - 6z + 10z^2 - 4z^3, so the number of traces of length n is [z^n] 1/M_G(z) = (1/4)(2+sqrt 2)^(n+2) + (1/4)(2-sqrt 2)^(n+2) - 2^(n+1).",
+     "kf:at": "pf6a:p87",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.87"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "The degree of M_G is the maximum independent set size, so computing M_G is NP-hard in general; for interval graphs and forests it takes linear time.",
+     "kf:at": "pf6a:p87",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.87"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/independent-set/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.86 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.86 (sources/registry.tsv:fasc6a.ps.gz)"
     }
    ]
   },
@@ -42815,6 +43778,118 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "probabilistic-method",
+   "skos:prefLabel": "Probabilistic method",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "Erdos's probabilistic method"
+   ],
+   "skos:scopeNote": "Prove that a combinatorial object exists by showing that a random one has the desired property with positive probability.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D10",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Ramsey theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003633.10003646",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Extremal graph theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3333679",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: enwiki article 'Probabilistic method' is about Q3333679 ('probabilistic method') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the same technique, credited to Erdos on p.81"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Probabilistic method",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Q3333679 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the same technique, credited to Erdos on p.81"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "If Pr(X) > 0 in some probability space, X holds in at least one case; a nonconstructive existence technique pioneered by P. Erdos.",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Erdos (Bull. Amer. Math. Soc. 53 (1947), 292-294): some n-vertex graph G has neither G nor its complement containing a k-clique whenever binom(n,k) < 2^(k(k-1)/2 - 1) (eq. (132)); in a uniform random graph a fixed k-set is a clique of G or of its complement with probability 2/2^(k(k-1)/2).",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "The argument is turned into a search: at most 1/(1 - binom(n,k) 2^(1-k(k-1)/2)) random trials on average, if all binom(n,k) subgraphs can be tested.",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/#limitation-1",
+     "@type": "kf:Statement",
+     "kf:kind": "limitation",
+     "kf:text": "Dependencies between events (overlapping cliques) complicate the probabilities; the Local Lemma handles dependencies that are localized.",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.81 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -44522,6 +45597,140 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1b p.11 (sources/registry.tsv:fasc1b.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "reluctant-doubling",
+   "skos:prefLabel": "Reluctant doubling (Luby-Sinclair-Zuckerman restart sequence)",
+   "kf:type": "sequence",
+   "skos:altLabel": [
+    "Luby sequence",
+    "reluctant doubling sequence"
+   ],
+   "skos:scopeNote": "The sequence 1,1,2,1,1,2,4,... of powers of 2 used as a universal restart schedule for randomized algorithms with unknown best cutoff.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:label": "Analysis of algorithms",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003671",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "oeis",
+     "kf:code": "A182105",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "OEIS A182105 read 2026-12-08 (research/inventory/concepts-satisfiability-monte-carlo/data/oeis-A182105.json): data 1,1,2,1,1,2,4,1,1,2,1,1,2,4,8,...; its references cite TAOCP 7.2.2.2 eq. (130) (Fascicle 6 p.80; Volume 4B p.264) and Luby, Sinclair and Zuckerman (1993); the same terms as eq. (130) on pf6a p.80. Note: its reference to Pre-Fascicle 6A gives eq. (97), not (130) as printed in the pinned draft"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "S1, S2, ... = 1, 1, 2, 1, 1, 2, 4, 1, 1, 2, 1, 1, 2, 4, 8, 1, ... (eq. (130)); every term is a power of 2.",
+     "kf:at": "pf6a:p80",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.80"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "S(n+1) = 2 S(n) if the value S(n) has already occurred an even number of times, otherwise S(n+1) = 1. Generator: (u1,v1) = (1,1); (u(n+1), v(n+1)) = (un & -un = vn ? (un + 1, 1) : (un, 2vn)) (eq. (131)), and S(n) = v(n); the pairs run (1,1), (2,1), (2,2), (3,1), (4,1), (4,2), (4,4), (5,1), ...",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/#method-1",
+     "@type": "kf:Statement",
+     "kf:kind": "method",
+     "kf:text": "Run the randomized algorithm (e.g. Algorithm W) with N = cS1, cS2, cS3, ... until success, where c is a constant, ideally a best guess at the optimum cutoff N*.",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "The expected running time X obtained this way exceeds the optimum by at most a factor O(log X) (exercise 308); other sequences share the property and are sometimes better (exercise 311).",
+     "kf:at": "pf6a:p81",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.81"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "M. Luby, A. Sinclair and D. Zuckerman, Information Proc. Letters 47 (1993), 173-180.",
+     "kf:at": "pf6a:p80",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.80"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/reluctant-doubling/#data-1",
+     "@type": "kf:Statement",
+     "kf:kind": "data",
+     "kf:text": "The same sequence schedules the agility-threshold checks of literal flushing in Algorithm C (exercise 293).",
+     "kf:at": "pf6a:p77",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.77"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.81 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sat-restarts/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: the p.77 use inside the flushing schedule of Algorithm C ties it to the restart machinery recorded there"
     }
    ]
   },
@@ -49779,6 +50988,191 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "survey-propagation",
+   "skos:prefLabel": "Survey propagation",
+   "kf:type": "technique",
+   "skos:altLabel": [
+    "SP",
+    "survey propagation with reinforcement"
+   ],
+   "skos:scopeNote": "A message-passing heuristic from statistical physics: clauses send literals 'surveys' of how urgently they need them true, literals answer with biases, and the resulting fields pick variables to fix.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R07",
+     "kf:label": "Computational aspects of satisfiability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "82B44",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68T37",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Reasoning under uncertainty in the context of artificial intelligence' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003670.10003674",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Loopy belief propagation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10010583.10010717.10010721.10010727",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4060686",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: enwiki article 'Belief propagation' is about Q4060686 ('belief propagation') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: p.95 presents survey propagation as an extension of belief propagation; no item for survey propagation itself (the enwiki title 'Survey propagation' returned no item in the same query)"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Viewpoint of statistical mechanics: variables are spins, a SAT instance a distribution whose minimum-energy states satisfy the most clauses; variables and clauses form a bipartite network exchanging messages until it settles.",
+     "kf:at": "pf6a:p90",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.90"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "A survey message eta_{C->l} in [0,1] says how urgently clause C needs literal l true (1: desperately; 0: not at all); initially random. Reinforcement messages eta_l (initially 0) act as an external force on each literal (the extension of Chavas, Furtlehner, Mezard and Zecchina and of Braunstein and Zecchina).",
+     "kf:at": "pf6a:p91",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.91"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Flexibility coefficient of literal l: pi_l = (1 - eta_l) prod_{C containing l} (1 - eta_{C->l}) (eq. (154)). Example: v positive in A, B and negative in C with eta_v = eta_~v = 0 and all three surveys 2/3 gives pi_v = 1/9, pi_~v = 1/3.",
+     "kf:at": "pf6a:p91",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.91"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Field of variable v: p = (1 - pi_v) pi_~v / (pi_v + pi_~v - pi_v pi_~v), q = (1 - pi_~v) pi_v / (same), r = pi_v pi_~v / (same), with p + q + r = 1, the tendencies to be true, false or wild (*) (eq. (155)). The example gives (8/11, 2/11, 1/11); with surveys 1/3 on A and B it gives (5/17, 8/17, 4/17). Fig. 51 draws lines of constant p - q; the field is undefined when pi_v = pi_~v = 0.",
+     "kf:at": "pf6a:p91",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.91"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#formula-3",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Bias message from l to C: gamma_{l->C} = (1 - pi_~l) pi'_l / (pi_~l + (1 - pi_~l) pi'_l) with pi'_l = pi_l/(1 - eta_{C->l}) (eq. (156)); new surveys eta'_{C->l} = (prod_{l' in C} gamma_{l'->C}) / gamma_{l->C} (eq. (157); division by zero handled in exercise 359).",
+     "kf:at": "pf6a:p92",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.92"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#formula-4",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Reinforcement update eta'_l = kappa (pi_~l monus pi_l) / (pi_l + pi_~l - pi_l pi_~l), where x monus y = max(x - y, 0) and kappa is a reinforcement parameter (eq. (158)); eta'_l > 0 only if eta'_~l = 0.",
+     "kf:at": "pf6a:p92",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.92"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "Table (159): a fixed point of the messages for the seven clauses of (7), whose only solutions are those listed on p.92; every solution of a satisfiable clause set yields a fixed point of (154), (156), (157) with eta_l = [l is true in the solution] (exercise 361).",
+     "kf:at": "pf6a:p92",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.92"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "An extension of belief propagation in Bayesian networks (J. Pearl, 1988, Chapter 4) from {0,1} to the three values {0,1,*}; analogous heuristics by H. A. Bethe and R. E. Peierls (Proc. Royal Society of London A150 (1935), 552-575) and R. G. Gallager (IRE Transactions IT-8 (1962), 21-28); see Mezard and Montanari, Information, Physics, and Computation (2009), Chapters 14-22.",
+     "kf:at": "pf6a:p95",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.95"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/#history-2",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Survey propagation: A. Braunstein, M. Mezard and R. Zecchina, Random Structures & Algorithms 27 (2005), 201-226; astonishingly good on random instances just below the satisfiability threshold.",
+     "kf:at": "pf6a:p90",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.90"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.90-91 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "applied-to",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/random-k-sat/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.91 (random instances near the threshold) (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/sat-threshold/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.91 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/swar/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -54558,6 +55952,123 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2f/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-2f",
+   "skos:prefLabel": "Theorem 7.2.2.2F (Cartier-Foata: the sum of all traces is 1/M_G)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem F (7.2.2.2)",
+    "Cartier-Foata theorem",
+    "inversion formula for heaps"
+   ],
+   "skos:scopeNote": "For any graph G, the generating function of all traces equals the reciprocal of the Mobius series.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:label": "Exact enumeration problems, generating functions",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A19",
+     "kf:label": "Combinatorial identities, bijective combinatorics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial identities, bijective combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "20M05",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Free semigroups, generators and relations, word problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003629",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2f/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "The generating function T_G of all traces with respect to any graph G is 1/M_G, in the partially commutative algebra of traces.",
+     "kf:at": "pf6a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.86"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2f/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Show M_G T_G = 1: for nonempty gamma, the sum of mu_G(alpha) over factorizations gamma = alpha beta vanishes, by pairing factorizations through moving the smallest bottom-level letter a of gamma between alpha (which must be independent letters) and beta; paired terms cancel.",
+     "kf:at": "pf6a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.86"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2f/#theorem-2",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Viennot's generalization: M_{G\\A}/M_G is the sum of all traces whose sources lie in A (eq. (144), exercise 338; Theorem F is A = all vertices); cones with sole source a are generated by M_{G\\a}/M_G - 1 = a M_{G\\N[a]}/M_G (eq. (145)).",
+     "kf:at": "pf6a:p87",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.87"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2f/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Shown by Cartier and Foata in their 1969 monograph.",
+     "kf:at": "pf6a:p86",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.86"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.86 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.86 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2g/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -54697,6 +56208,413 @@
    ]
   },
   {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2j/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-2j",
+   "skos:prefLabel": "Theorem 7.2.2.2J (Shearer's degree bound for the Local Lemma)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem J (7.2.2.2)",
+    "symmetric Local Lemma"
+   ],
+   "skos:scopeNote": "If every vertex of G has degree at most d > 1, then (p,...,p) is in R(G) for p <= (d-1)^(d-1)/d^d.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C69",
+     "kf:label": "Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q831721",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: enwiki article 'Lovász local lemma' is about Q831721 ('Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the symmetric degree form of the lemma"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lovász local lemma",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Q831721 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the symmetric degree form of the lemma"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2j/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "If every vertex of G has degree <= d, where d > 1, then (p,...,p) is in R(G) whenever p <= (d-1)^(d-1)/d^d.",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2j/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "An inductive argument (exercise 317).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2j/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "The condition holds whenever p <= 1/(ed) (exercise 319).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2j/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "J. B. Shearer, Combinatorica 5 (1985), 241-245, who also determined the exact extent of R(G) for every graph (Theorem S).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.82 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2k/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-2k",
+   "skos:prefLabel": "Theorem 7.2.2.2K (Kolipaka-Szegedy bound for local resampling)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem K (7.2.2.2)",
+    "Kolipaka-Szegedy theorem"
+   ],
+   "skos:scopeNote": "Whenever p is in R(G), Algorithm M resamples each event a bounded expected number of times given by ratios of Mobius polynomials, at most m/slack in total.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:label": "Analysis of algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003671",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2k/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "If p is in R(G), Algorithm M resamples Xi_j at most E_j = p_j M_{G\\N[j]}(p1,...,pm)/M_G(p1,...,pm) times on average (eq. (152)); the expected total number of M3 steps is at most E1 + ... + Em <= m/delta, delta the slack of p.",
+     "kf:at": "pf6a:p90",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.90"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2k/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "The extreme distribution maximizes each resampling count; its generating function is M_G(p1,...,pm)/M_G(p1,...,pj z,...,pm) (eq. (153)); differentiating at z = 1 gives (152) because the denominator's derivative is p_j M_{G\\N[j]}(p). The m/delta bound is exercise 355.",
+     "kf:at": "pf6a:p90",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.90"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2k/#assumption-1",
+     "@type": "kf:Statement",
+     "kf:kind": "assumption",
+     "kf:text": "Theorem F treats 1/M*_G as a formal series; for p in R(G) it converges, with positive slack.",
+     "kf:at": "pf6a:p90",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.90"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2k/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "K. Kolipaka and M. Szegedy, STOC 43 (2011), 235-243.",
+     "kf:at": "pf6a:p90",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.90"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.90 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2f/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.90 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2m/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.83 (Theorem M is a corollary of this analysis, exercise 352) (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2l/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-2l",
+   "skos:prefLabel": "Theorem 7.2.2.2L (Lovasz's local condition)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem L (7.2.2.2)",
+    "asymmetric Local Lemma"
+   ],
+   "skos:scopeNote": "A probability vector is in R(G) when pi = theta_i times the product of (1 - theta_j) over neighbours j, for some 0 <= theta < 1.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60C05",
+     "kf:label": "Combinatorial probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q831721",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: enwiki article 'Lovász local lemma' is about Q831721 ('Lovász local lemma') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: the asymmetric form is one statement of the lemma the article covers"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Lovász local lemma",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Q831721 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the asymmetric form is one statement of the lemma the article covers"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2l/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "(p1,...,pm) is in R(G) when there are numbers 0 <= theta_1,...,theta_m < 1 with pi = theta_i * prod_{j -- i in G} (1 - theta_j) (eq. (134)).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2l/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Exercise 344(e) proves Pr(~A1 ∩ ... ∩ ~Am) >= (1 - theta_1)...(1 - theta_m).",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2l/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Lovasz's local condition; see J. Spencer, Discrete Math. 20 (1977), 69-76.",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.82 (a sufficient condition for membership in R(G)) (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2m/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-2m",
+   "skos:prefLabel": "Theorem 7.2.2.2M (Moser-Tardos bound)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem M (7.2.2.2)"
+   ],
+   "skos:scopeNote": "Under Lovasz's local condition, Algorithm M resamples Aj at most theta_j/(1 - theta_j) times on average.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:label": "Analysis of algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003671",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2m/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "If (133) holds with probabilities satisfying condition (134) of Theorem L, step M3 is performed for Aj at most theta_j/(1 - theta_j) times on average.",
+     "kf:at": "pf6a:p83",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.83"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2m/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "A corollary of the trace analysis that leads to Theorem K (exercise 352).",
+     "kf:at": "pf6a:p83",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.83"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.83 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2l/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.83 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2r/",
    "@type": "skos:Concept",
    "skos:inScheme": {
@@ -54824,6 +56742,247 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf6a p.56 (sources/registry.tsv:fasc6a.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2s/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-2s",
+   "skos:prefLabel": "Theorem 7.2.2.2S (Shearer's exact region for the Local Lemma)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem S (7.2.2.2)",
+    "Shearer's theorem"
+   ],
+   "skos:scopeNote": "Under (133), membership of p in R(G) gives Pr(no bad event) >= M_G(p) > 0, and outside R(G) the bound is unattainable: some events meeting (133) with equality all occur together.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05C31",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Graph polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60C05",
+     "kf:label": "Combinatorial probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2s/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Under condition (133), (p1,...,pm) in R(G) implies Pr(~A1 ∩ ... ∩ ~Am) >= M_G(p1,...,pm) > 0 (eq. (146)). Conversely, if p is not in R(G), there are events B1...Bm with Pr(Bi | ~Bj1 ∩ ... ∩ ~Bjk) = pi whenever i is adjacent to none of j1...jk (eq. (147)) and Pr(~B1 ∩ ... ∩ ~Bm) = 0.",
+     "kf:at": "pf6a:p87",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.87"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2s/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "For p in R(G) there is a unique 'extreme' distribution of events B satisfying (147) with Pr(∩_{j in J} ~Aj) >= Pr(∩_{j in J} ~Bj) = M_G(p1[1 in J],...,pm[m in J]) for every J (eq. (148), exercise 344); in it Pr(Bi ∩ Bj) = 0 whenever i -- j. Exercise 345 proves the converse.",
+     "kf:at": "pf6a:p87",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.87"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2s/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "J. B. Shearer (Combinatorica 5 (1985), 241-245) determined the exact maximum extent of R(G) for all graphs; the characterization is attributed to him again on p.87.",
+     "kf:at": "pf6a:p82",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.82"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "generalises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2l/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: Theorem S gives the exact region that Theorem L's local condition only bounds (pf6a p.82, 87)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.87 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "specialises",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "judgement: Theorem S settles Lemma L's set R(G) exactly (pf6a p.87)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "theorem-7-2-2-2u",
+   "skos:prefLabel": "Theorem 7.2.2.2U (random walk on satisfiable 3SAT)",
+   "kf:type": "theorem",
+   "skos:altLabel": [
+    "Theorem U (7.2.2.2)",
+    "Schoening's theorem"
+   ],
+   "skos:scopeNote": "On satisfiable clauses of length at most 3, a run of Algorithm P with N = n succeeds with probability Omega((3/4)^n / n).",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:label": "Analysis of algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G50",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Sums of independent random variables; random walks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68R07",
+     "kf:label": "Computational aspects of satisfiability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10010061.10010065",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Random walks and Markov chains' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "If the clauses are satisfiable and each has at most three literals, Algorithm P succeeds with probability Omega((3/4)^n/n) after at most n flips.",
+     "kf:at": "pf6a:p78",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.78"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/#proof-1",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Complement variables so that 0...0 is a solution (every clause then has a negative literal); X_t = number of 1s after t flips. Dominate X_t by a walk Y_t that steps down only when the flipped literal is the lowest-subscript negative one (penalising shorter clauses further), so X_t <= Y_t and Pr(X_t = 0) >= Pr(Y_t = 0), with Pr(down) = 1/3, Pr(up) = 2/3 while Y_t > 0.",
+     "kf:at": "pf6a:p78",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.78"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Walks from Y_0 = q to a first zero after p ups and p+q downs are counted by the ballot number C_{p,p+q-1} = (q/(2p+q)) binom(2p+q, p) (eq. (128), from Eq. 7.2.1.6-(23)); hence the probability f(p,q) = 2^-n binom(n,q) (q/(2p+q)) binom(2p+q,p) (1/3)^(p+q) (2/3)^p (eq. (129)).",
+     "kf:at": "pf6a:p78",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.78"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/#proof-2",
+     "@type": "kf:Statement",
+     "kf:kind": "proof",
+     "kf:text": "Each (p,q) gives a lower bound; exercise 296 obtains Theorem U by taking p = q close to n/3.",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/#cost-1",
+     "@type": "kf:Statement",
+     "kf:kind": "cost",
+     "kf:text": "Repeating Algorithm P K n (4/3)^n times, for large enough K, almost surely finds a solution of satisfiable ternary clauses.",
+     "kf:at": "pf6a:p79",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.79"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "U. Schoning, Algorithmica 32 (2002), 615-623, found that the walk does surprisingly well on 3SAT.",
+     "kf:at": "pf6a:p78",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.78"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "analyses",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2p/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.78 (sources/registry.tsv:fasc6a.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ballot-number/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.78 (eq. (128)) (sources/registry.tsv:fasc6a.ps.gz)"
     }
    ]
   },
@@ -56392,6 +58551,184 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf0c p.7 (sources/registry.tsv:fasc0c.ps.gz)"
+    }
+   ]
+  },
+  {
+   "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/",
+   "@type": "skos:Concept",
+   "skos:inScheme": {
+    "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
+   },
+   "skos:notation": "trace-monoid",
+   "skos:prefLabel": "Trace (partially commutative word) and its empilement",
+   "kf:type": "mathematical-object",
+   "skos:altLabel": [
+    "trace",
+    "partially commutative word",
+    "heap of pieces",
+    "empilement",
+    "Cartier-Foata monoid"
+   ],
+   "skos:scopeNote": "An equivalence class of strings under swapping adjacent letters that commute, the commutation being given by a graph of clashing letters; visualised by Viennot as a heap of pieces.",
+   "kf:definedIn": [
+    "https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/"
+   ],
+   "kf:definedInRecord": [
+    "pf6a:7.2.2.2"
+   ],
+   "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "20M05",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Free semigroups, generators and relations, word problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68Q70",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Algebraic theory of languages and automata' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A15",
+     "kf:label": "Exact enumeration problems, generating functions",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625.10003631",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorics on words' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003766.10003767.10003768",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Formal languages and automata theory → Formalisms → Algebraic language theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3321292",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: enwiki article 'Trace monoid' is about Q3321292 ('trace monoid') (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); match strength is a classification judgement: Knuth's traces are the elements of the trace monoid; the record also carries Viennot's heaps"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Trace monoid",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Q3321292 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); Knuth's traces are the elements of the trace monoid; the record also carries Viennot's heaps"
+    }
+   ],
+   "kf:statement": [
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#definition-1",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Each pair of letters commutes (ab = ba) or clashes; a trace is a class of strings interconvertible by swapping adjacent nonclashing letters, represented by any member. A graph on the letters defines the traces: letters clash iff adjacent. K_n gives ordinary strings, the empty graph gives monomials.",
+     "kf:at": "pf6a:p84",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.84"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#example-1",
+     "@type": "kf:Statement",
+     "kf:kind": "example",
+     "kf:text": "With a commuting with c and b clashing with both, acbbaca = cabbaac and has six variants; baccaab has ten. For the path a--b--c the traces listed by size then lexicographically begin empty, a, b, c, aa, ab, ac, ba, bb, bc, cb, cc, aaa, aab, ... (ca is absent) (eq. (135)). For the path a--b--c--d--e--f, bcebafdc = efbcdbca.",
+     "kf:at": "pf6a:p84",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.84"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#definition-2",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Viennot's pieces: letter a occupies a nonempty territory T(a), and a clashes with b iff T(a) ∩ T(b) is nonempty. Stacking the pieces left to right, each falling onto the ground or onto the latest piece it clashes with, gives the empilement (heap); territories need not be connected. Example: T(a) = {1,2}, T(b) = {2,3}, ..., T(f) = {6,7} realises the path a--...--f (diagram (136)).",
+     "kf:at": "pf6a:p84",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.84"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#theorem-1",
+     "@type": "kf:Statement",
+     "kf:kind": "theorem",
+     "kf:text": "Two traces are equal iff they have the same empilement; the empilement is a partial order and the number of strings representing the trace is its number of topological sorts (exercise 324).",
+     "kf:at": "pf6a:p85",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.85"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#definition-3",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "Length |alpha| = number of letters; height h(alpha) = number of levels of the empilement; e.g. |bcebafdc| = 8, h(bcebafdc) = 4.",
+     "kf:at": "pf6a:p85",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.85"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#formula-1",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Multiplication is concatenation: |alpha beta| = |alpha| + |beta|, h(alpha beta) <= h(alpha) + h(beta), h(alpha alpha^R) = 2h(alpha) (diagram (137); exercise 327). Division is unique: alpha = (alpha beta)/beta and beta = alpha \\ (alpha beta) by removing pieces from the top (exercises 328, 329).",
+     "kf:at": "pf6a:p85",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.85"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#formula-2",
+     "@type": "kf:Statement",
+     "kf:kind": "formula",
+     "kf:text": "Formal sums of traces form a partially commutative polynomial and power-series algebra; for the path a--b--c the sum of all traces is 1/(1 - a - b - c + ac) (eqs. (138), (139)).",
+     "kf:at": "pf6a:p85",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.85"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#definition-4",
+     "@type": "kf:Statement",
+     "kf:kind": "definition",
+     "kf:text": "The sources (minimal pieces) of a trace are the letters that can come first, its bottom level; the sinks (maximal pieces) can come last. A cone has one source; a pyramid has one sink.",
+     "kf:at": "pf6a:p87",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.87"
+    },
+    {
+     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/#history-1",
+     "@type": "kf:Statement",
+     "kf:kind": "history",
+     "kf:text": "Formulated by P. Cartier and D. Foata (Lecture Notes in Math. 85 (1969)); developed independently by R. M. Keller (JACM 20 (1973), 514-537, 696-710) and A. Mazurkiewicz (DAIMI Report PB 78, Aarhus, July 1977); G. X. Viennot (Lecture Notes in Math. 1234 (1985), 321-350) introduced heaps of pieces.",
+     "kf:at": "pf6a:p83",
+     "kf:standing": "observed",
+     "kf:evidence": "sources/registry.tsv:fasc6a.ps.gz p.83"
+    }
+   ],
+   "kf:relation": [
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/graph/"
+     },
+     "kf:standing": "observed",
+     "kf:evidence": "pf6a p.84 (sources/registry.tsv:fasc6a.ps.gz)"
     }
    ]
   },

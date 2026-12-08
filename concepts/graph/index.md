@@ -58,6 +58,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | occurs | `pf0a:7:fig-2` (no unit record yet) |
 | occurs | pf12a [§7.4 Graph algorithms](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4/) |
+| uses (unit record) | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -72,6 +73,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← generalised by | [Hypergraph](https://spin-arb.github.io/knuth-fascicles/concepts/hypergraph/) | (observed) | pf0a:7 p.32 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 | ← exemplified by | [SGB five-letter words and the graphs words(n,l,t,s)](https://spin-arb.github.io/knuth-fascicles/concepts/sgb-word-graph/) | (observed) | pf0a:7 pp.11-16 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 | ← approached by | [Stanford GraphBase (SGB) representation and generators](https://spin-arb.github.io/knuth-fascicles/concepts/stanford-graphbase/) | (observed) | pf0a:7 pp.20-25 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
+| ← required by | [Trace (partially commutative word) and its empilement](https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/) | (observed) | pf6a p.84 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

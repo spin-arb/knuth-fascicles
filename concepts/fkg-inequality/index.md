@@ -46,6 +46,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) |
+| uses (unit record) | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -55,6 +56,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → attributed-to | `person:c-m-fortuin` (no concept record yet) | (observed) | pf5a:mpr p.17 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): exercise 61(a) |
 | → attributed-to | `person:p-w-kasteleyn` (no concept record yet) | (observed) | pf5a:mpr p.17 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): exercise 61(a) |
 | → attributed-to | `person:j-ginibre` (no concept record yet) | (observed) | pf5a:mpr p.17 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): exercise 61(a) |
+| ← required by | [Algorithm 7.2.2.2M (Local resampling)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2m/) | (observed) | pf6a p.89 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

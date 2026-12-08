@@ -38,6 +38,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) |
+| uses (unit record) | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -45,6 +46,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | ← required by | [Conditional probability](https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/) | (observed) | pf5a:mpr p.2 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): conditioning rescales a probability space |
 | ← required by | [Coupling](https://spin-arb.github.io/knuth-fascicles/concepts/coupling-of-random-variables/) | (observed) | pf5a:mpr p.22 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): constructs a common probability space |
+| ← required by | [Probabilistic method](https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/) | (observed) | pf6a p.81 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← required by | [Random variable](https://spin-arb.github.io/knuth-fascicles/concepts/random-variable/) | (observed) | pf5a:mpr p.1 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): random variables are functions on the atomic events |
 | ← required by | [Union inequality](https://spin-arb.github.io/knuth-fascicles/concepts/union-inequality/) | (observed) | pf5a:mpr p.14 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): a property of probabilities of events |
 

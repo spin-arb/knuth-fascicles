@@ -58,6 +58,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → analyses | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/concepts/random-k-sat/) | (observed) | pf6a p.50 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | → analyses | [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/) | (observed) | pf6a p.51 (hardness near the threshold) ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
+| ← required by | [Survey propagation](https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/) | (observed) | pf6a p.91 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← analysed by | [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2c/) | (observed) | pf6a p.51-52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
