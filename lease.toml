@@ -1,0 +1,13 @@
+id = "fascicle-inventory--pf0a-combinatorial-intro"
+holder = "claude-code"
+instance = "02991758b72088b3"
+session = "487ce9b0d4c8"
+claimed_at = "2026-12-08T00:28:09+00:00"
+expires = "2026-12-08T05:28:09+00:00"
+owned_paths = ["research/inventory/pf0a-combinatorial-intro/", "inventory/units/pf0a/"]
+mechanisms = ["units:pf0a"]
+programmes = ["fascicle-inventory"]
+question = "Locate pre-fascicle 0a (draft of the Section 7 introduction to combinatorial searching): unit record with page span, run-in subsections, every named algorithm, figure, table and equation of note, and every exercise head with rating and answer page in a sidecar; the concepts it defines and uses; Knuth cross-references; alignment to v4f0/v4a Section 7."
+checkpoint = "claude/project-thread-l4iqii"
+base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
+released = false
