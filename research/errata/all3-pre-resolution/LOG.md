@@ -1,6 +1,6 @@
 # errata-resolution--all3-pre-resolution: log
 
-## 2026-12-08 11:05Z, frozen before any entry body past the first list page is read for annotation or any row built
+## 2026-12-08 10:55Z, frozen before any entry body past the first list page is read for annotation or any row built
 
 **Question.** Resolve every entry of Knuth's archival list `all3-pre.ps.gz` ("Errata to Volume 3
 (after 2010)": the notes he kept in his copy of the second edition from the 27th printing of 2011
