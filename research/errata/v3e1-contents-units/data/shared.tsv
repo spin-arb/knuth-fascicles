@@ -1,0 +1,14 @@
+id	page	candidates	unit	standing	reason
+err3-1e.ps.gz:25	22	5.1.1|5.1.2	5.1.2	provisional	a footnote after display (2) on the word permutation, whose joke spelling is itself a rearrangement of letters (a multiset permutation): the subject of 5.1.2; 5.1.1's text ends before its exercises, so a numbered display on this page is more likely 5.1.2's
+err3-1e.ps.gz:33	34	5.1.2|5.1.3	5.1.2	provisional	a subscript inside a determinant at line 12; the next row on this page appends new exercises 21-22 on multiset permutations (5.1.2's last exercises), and determinants belong to 5.1.2's MacMahon material, not to runs
+err3-1e.ps.gz:51	48	5.1.3|5.1.4	5.1.3	provisional	line 4: a ceiling of a sum of uniform random variables; sums of uniform variables and runs belong to 5.1.3, and the next row appends 5.1.3's new exercise 26 (Eulerian numbers) on this page
+err3-1e.ps.gz:54	48	5.1.3|5.1.4	5.1.4	provisional	lines 3-4 after display (1): the reference for tableaux (Rutherford) is replaced by Sagan's The Symmetric Group; tableaux are the subject of 5.1.4
+err3-1e.ps.gz:126	139	5.2.2|5.2.3	5.2.3	provisional	line -3 of the page on which 5.2.3 begins: the maximum key's index i is chosen as large as possible, the step of straight selection; selection is 5.2.3's subject
+err3-1e.ps.gz:187	220	5.3.3|5.3.4	5.3.3	provisional	lines 5-6: an oracle becomes an adversary, the lower-bound argument of 5.3.3; the next row replaces exercise 21 on selection (W_t), 5.3.3's last exercises on this page
+err3-1e.ps.gz:194	220	5.3.3|5.3.4	5.3.4	provisional	homogeneous comparison sequences renamed oblivious, here and in a caption: comparison sequences that are networks, 5.3.4's subject
+err3-1e.ps.gz:222	266	5.4.1|5.4.2	-	unchanged	a missing bracket: nothing identifies the section
+err3-1e.ps.gz:242	352	5.4.7|5.4.8	-	unchanged	a one-letter misprint: nothing identifies the section
+err3-1e.ps.gz:243	352	5.4.7|5.4.8	-	unchanged	an apostrophe moved: nothing identifies the section
+err3-1e.ps.gz:294	422	6.2.1|6.2.2	6.2.1	provisional	line 9: a claim restricted to successful searches; it precedes in the list the change to exercise 27 and new exercise 28 (Thue trees, i.e. Fibonacci-like comparison trees), 6.2.1's last exercises on this page, so the line lies before 6.2.2's heading
+err3-1e.ps.gz:324	451	6.2.2|6.2.3	-	unchanged	a pointer to exercise 21 at line -7: the exercise number is not tied to either section by anything in the entry
+err3-1e.ps.gz:703	705	app-a|app-b	app-b	observed	the head names the index to notations ("page 705 and the next several pages", to receive Volume 1's corrections to its index to notations): Appendix B by name (R2, heading named)
