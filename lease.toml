@@ -11,4 +11,4 @@ question = "Which of the 38 concept records keyed only to pf7a:7.2.2.3 can be lo
 draws_on = ["frontier/claims/printed-concept-locators-remaining.toml@44dc47e4476578c2d2fb887d2180803e8e4cd492", "research/inventory/printed-v4f4-concept-locators/@44dc47e4476578c2d2fb887d2180803e8e4cd492"]
 checkpoint = "claude/project-thread-gqurai"
 base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
-released = false
+released = true
