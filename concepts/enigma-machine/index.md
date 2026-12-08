@@ -29,7 +29,7 @@ The rotor cipher machine; 7.2.2.8 models its rotors, reflector and plugboard as 
 | → requires | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | (provisional) | pf9b p.7 margin index hints: equivalence algorithm; union-find algorithm |
 | ← approached by | [Bombe](https://spin-arb.github.io/knuth-fascicles/concepts/bombe/) | (observed) | pf9b:7.2.2.8 p.6 ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz)) |
 | ← approached by | [Delta tree](https://spin-arb.github.io/knuth-fascicles/concepts/delta-tree/) | (observed) | pf9b:7.2.2.8 p.5 ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz)) |
-| ← approached by | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | (provisional) | pf9b p.7 margin index hints: union-find algorithm |
+| ← approached by | [Union-find algorithms](https://spin-arb.github.io/knuth-fascicles/concepts/union-find/) | (observed) | read on pf9b ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz), sha256 d8ebee21…) p.7: an equivalence (union-find) algorithm such as Algorithm 2.3.3E deduces all consequences of the plugboard equivalences in the Enigma toy problem (second reading 2026-12-08, [`research/crosswalk/pf0b-pf9b-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0b-pf9b-facets-second-reader); first reading: pf9b p.7 margin index hints: union-find algorithm) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
