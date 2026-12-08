@@ -11,4 +11,4 @@ question = "Read each of the 66 err4b rows located only by printed Volume 4B pag
 draws_on = ["research/errata/err4b-resolution@f95f7b82dfee3d0a0642febdf4423677da58a7f9", "research/inventory/v4b-printed-units@f95f7b82dfee3d0a0642febdf4423677da58a7f9"]
 checkpoint = "claude/project-thread-f19rh4"
 base = "f95f7b82dfee3d0a0642febdf4423677da58a7f9"
-released = false
+released = true
