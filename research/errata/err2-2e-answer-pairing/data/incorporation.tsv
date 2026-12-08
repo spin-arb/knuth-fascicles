@@ -1,0 +1,7 @@
+row	incorporated	basis	source_locator
+err2-2e.ps.gz:252	v2 3rd edition (I2: its Appendix C lists Algorithm 4.3.3T, pp.299-301, and no Algorithm 4.3.3C)	I2	2-appc.ps.gz p.735, third column
+err2-2e.ps.gz:253	v2 3rd edition (I2: its Appendix C lists Theorems 4.3.3A and 4.3.3B and no Theorem 4.3.3C)	I2	2-appc.ps.gz p.735, third column
+err2-2e.ps.gz:216	not in v2 3rd edition (I1: the 3rd-edition contents keep Section 4.2.3, Double-Precision Calculations, p.246; I2: its Appendix C lists Programs 4.2.3A, 4.2.3D, 4.2.3M, pp.247-252)	I1+I2	v2-contents-scan (research/errata/v1-v3-contents-units/data/contents-v2.tsv row 4.2.3); 2-appc.ps.gz p.735
+err2-2e.ps.gz:706	v2 3rd edition (I2: its Appendix C lists Algorithm 4.7G on answer page 720)	I2	2-appc.ps.gz p.736, third column
+err2-2e.ps.gz:18	v2 3rd edition (I3: all2-prepre.ps.gz, p.9, 05 Apr 2007, rerates 3.1 exercise 21 from 42, the rating this new exercise carries)	I3	all2-prepre.ps.gz head 'Page 9 the rating of exercise 21'
+err2-2e.ps.gz:363	v2 3rd edition (I3: all2-prepre.ps.gz, p.416, 27 Apr 2001, corrects line 3 of 4.5.4 exercise 43, the Blum-integer exercise's S_m to Q_m)	I3	all2-prepre.ps.gz head 'Page 416 line 3 of exercise 43'

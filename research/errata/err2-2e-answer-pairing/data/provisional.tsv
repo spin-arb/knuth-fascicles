@@ -1,0 +1,43 @@
+row	section	basis
+err2-2e.ps.gz:464	3.1	taking readings and outputting an index is the subject of 3.1's random-selection exercises (candidates: the chapter opening and 3.1); 3.1's answer 4 is on the same page
+err2-2e.ps.gz:479	3.2.1.2	a congruence for (a^(2^(e-1)) - 1)/(a - 1): period modulo 2^e, the subject of 3.2.1.2 (choice of multiplier); same date as row 480
+err2-2e.ps.gz:480	3.2.1.2	answer 11 existed in 1981 while 3.2.1.1's exercises 11 on are new in 1995 (row 25); its congruences on a^(2^(e-1)) are 3.2.1.2's multiplier theory
+err2-2e.ps.gz:483	3.2.1.3	the same correction (exponent 14 to 13), same date, as exercise 3.2.1.3-3 (row 28)
+err2-2e.ps.gz:484	3.2.2	cases p = 2, 3 of a periodicity argument, same date as 3.2.2's quadratic-congruential exercise 8 condition (row 49)
+err2-2e.ps.gz:504	3.3.3	Fourier series of the sawtooth function, the tool of 3.3.3 (theoretical tests); 3.3.2's answers end with the new answers on this page
+err2-2e.ps.gz:506	3.3.3	the composition s(s(x)) of the generator's successor function, 3.3.3's notation for serial-correlation theory
+err2-2e.ps.gz:509	3.3.4	transforming a lattice basis by a matrix whose first column is a multiple of U_1: the spectral test
+err2-2e.ps.gz:512	3.3.4	how line 14 of Table 3.3.4-1 was obtained
+err2-2e.ps.gz:518	3.3.4	bounding with f(u) = m sin(u/m) in answer 30, the spectral-test bound of exercise 3.3.4-30 (row 124)
+err2-2e.ps.gz:521	3.4.1	deviation at most 1/m on the smallest results: generating random integers by multiplication, 3.4.1's exercise 3
+err2-2e.ps.gz:536	3.5	the coefficients c_j of answer 22, the exercise that the replaced answer 23 (row 537, anchored in 3.5) builds on
+err2-2e.ps.gz:546	4.1	radix -d + i number systems (Katai and Szabo), positional number systems
+err2-2e.ps.gz:557	4.2.2	summation with mixed signs and its accuracy (Espelid), accuracy of floating-point arithmetic
+err2-2e.ps.gz:564	4.3.1	instructions of an answer's MIX program, same page and subject as row 565
+err2-2e.ps.gz:565	4.3.1	the program of answer 13, a MIX multiprecision routine of 4.3.1's classical algorithms
+err2-2e.ps.gz:566	4.3.1	correctly rounded multiprecision products, 4.3.1's classical algorithms
+err2-2e.ps.gz:574	4.3.2	answer 7 converts residues to mixed-radix form by equations (22), (24), (25) of modular arithmetic (Garner's method), citing Pritchard (CACM 1984)
+err2-2e.ps.gz:582	4.4	Clinger (SIGPLAN Notices 1990) on reading floating-point numbers accurately: radix conversion
+err2-2e.ps.gz:583	4.4	new answer 17 citing Clinger (SIGPLAN Notices 1990): radix conversion
+err2-2e.ps.gz:592	4.5.2	a possibly faster binary gcd (Sorenson), the subject of 4.5.2
+err2-2e.ps.gz:594	4.5.2	an extension of exercise 37's algorithm, the Brent-Kung binary gcd of 4.5.2-37 (row 288)
+err2-2e.ps.gz:598	4.5.3	continued fractions of quadratic irrationals (Euler, Lagrange), 4.5.3's analysis of Euclid's algorithm
+err2-2e.ps.gz:601	4.5.3	the continued fraction for e (Cotes), 4.5.3
+err2-2e.ps.gz:608	4.5.3	Stern-Peirce tree renamed Stern-Brocot, the change made to exercise 4.5.3-40 (row 310)
+err2-2e.ps.gz:614	4.5.4	the sieve of Eratosthenes, factoring into primes
+err2-2e.ps.gz:615	4.5.4	Carmichael numbers, primality testing in 4.5.4
+err2-2e.ps.gz:616	4.5.4	a factoring algorithm (steps F2-F4) in answer 12, factoring into primes
+err2-2e.ps.gz:618	4.5.4	the Dickman-Golomb constant of the largest prime factor, 4.5.4
+err2-2e.ps.gz:619	4.5.4	Williams's p+1 factoring method
+err2-2e.ps.gz:644	4.6.1	average iterations of polynomial gcd algorithms, 4.6.1 (division of polynomials)
+err2-2e.ps.gz:651	4.6.2	Gauss's count of irreducible polynomials, factorization of polynomials
+err2-2e.ps.gz:652	4.6.2	factorizations in answer 13, factorization of polynomials
+err2-2e.ps.gz:669	4.6.2	Boyd's polynomial factorization and a coefficient-bound constant, the subject of 4.6.2 (the other candidates are evaluation of powers and of polynomials)
+err2-2e.ps.gz:671	4.6.3	addition-chain lengths l(n), l*(n) and nu(n), evaluation of powers
+err2-2e.ps.gz:673	4.6.3	the right-to-left binary method for powers with signed digits
+err2-2e.ps.gz:675	4.6.3	Zantema's analysis of an additive-cost addition-chain variant
+err2-2e.ps.gz:677	4.6.3	NP-completeness of addition sequences (SICOMP 1981), evaluation of powers
+err2-2e.ps.gz:679	4.6.4	approximating a dense matrix's permanent (Sinclair), 4.6.4's permanent exercises
+err2-2e.ps.gz:680	4.6.4	the record for 5 by 5 matrix multiplication, 4.6.4
+err2-2e.ps.gz:681	4.6.4	the history of the fast Fourier transform, 4.6.4
+err2-2e.ps.gz:593	4.5.2	step Y6 of an answer's Algorithm Y: the 3rd edition's Appendix C (2-appc.ps.gz) lists Algorithm 4.5.2Y on an answer page (p.646), so Algorithm Y is a 4.5.2 answer algorithm
