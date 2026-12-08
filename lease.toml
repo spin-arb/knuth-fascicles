@@ -11,4 +11,4 @@ question = "Which of the 44 provisional err4f5 rows can be raised to observed by
 draws_on = ["research/errata/err4f5-resolution@66f125d9c8b2d87a53834d18f93166787b581a3d", "research/inventory/v4f5-printed-units@66f125d9c8b2d87a53834d18f93166787b581a3d"]
 checkpoint = "claude/project-thread-xtrnit"
 base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
-released = false
+released = true
