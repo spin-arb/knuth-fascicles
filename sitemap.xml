@@ -283,7 +283,13 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3n/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3v/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4b/</loc>
@@ -514,6 +520,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/clause-purging/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/clone-of-operations/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/color-coding/</loc>
       </url>
       <url>
@@ -545,6 +554,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/connected-row-convex-constraint/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/</loc>
@@ -601,10 +613,16 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-indicator-problem/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-log-encoding/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-polymorphism/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/csp-sat-translation/</loc>
@@ -721,6 +739,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/galois-connection/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/</loc>
       </url>
       <url>
@@ -778,6 +799,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/implicational-constraint/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/</loc>
       </url>
       <url>
@@ -832,6 +856,15 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2b/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3m/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3n/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3r/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/</loc>
       </url>
       <url>
@@ -865,6 +898,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/majorization/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/maltsev-operation/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/markovs-inequality/</loc>
       </url>
       <url>
@@ -875,6 +911,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/matrix-tree-theorem/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/max-closed-constraint/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/maximal-inequality/</loc>
@@ -973,6 +1012,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/near-unanimity-operation/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/</loc>
       </url>
       <url>
@@ -1036,6 +1078,9 @@
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/</loc>
       </url>
       <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/path-consistency/</loc>
+      </url>
+      <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/pattern-01r-detection/</loc>
       </url>
       <url>
@@ -1070,6 +1115,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/prepostorder/</loc>
@@ -1415,6 +1463,21 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2r/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3d/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3f/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3i/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3p/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3r/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-9v/</loc>
@@ -1775,6 +1838,9 @@
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/pf5a-mpr-concepts/</loc>
+      </url>
+      <url>
+        <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/pf7a-tractable-csp/</loc>
       </url>
       <url>
         <loc>https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/</loc>

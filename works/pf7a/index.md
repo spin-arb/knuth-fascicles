@@ -32,11 +32,17 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 - [Algorithm C (Exact covering with colors, dancing cells)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3c/)
 - [Algorithm D (Domain filtering)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/)
+- [Algorithm 7.2.2.3N (near unanimity CSP solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3n/)
 - [Algorithm S (XCC with supports)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/)
+- [Algorithm 7.2.2.3V (visiting every solution to a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3v/)
+- [Clone of operations (and relational clone)](https://spin-arb.github.io/knuth-fascicles/concepts/clone-of-operations/)
+- [Connected row convex (CRC) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/connected-row-convex-constraint/)
 - [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/)
 - [Direct encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/)
+- [Indicator problem I_k(Gamma)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-indicator-problem/)
 - [Log encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-log-encoding/)
 - [Order encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/)
+- [Polymorphism of a relation (or of a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-polymorphism/)
 - [Translating CSP to SAT (domain encodings)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-sat-translation/)
 - [Support encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-support-encoding/)
 - [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/)
@@ -44,9 +50,31 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [WTD (weighted) variable ordering, dom/wdeg](https://spin-arb.github.io/knuth-fascicles/concepts/dom-wdeg-heuristic/)
 - [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/)
 - [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/)
+- [Polarity and Galois connection](https://spin-arb.github.io/knuth-fascicles/concepts/galois-connection/)
 - [Domain consistency (DC)](https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/)
+- [Graph coloring](https://spin-arb.github.io/knuth-fascicles/concepts/graph-coloring/)
+- [Implicational (0/1/all) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/implicational-constraint/)
+- [Lemma 7.2.2.3M (Maltsev seeds: equal forkings suffice)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3m/)
+- [Lemma 7.2.2.3N (NU seeds: equal (k-1)-wise projections suffice)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3n/)
+- [Lemma 7.2.2.3R (row convex path consistent binary CSPs extend greedily)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3r/)
+- [Maltsev operation (and Maltsev stubs)](https://spin-arb.github.io/knuth-fascicles/concepts/maltsev-operation/)
+- [Max-closed constraint](https://spin-arb.github.io/knuth-fascicles/concepts/max-closed-constraint/)
 - [Sparse-set MCC solving (Algorithm F)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-sparse-set-method/)
+- [Median algebras and the median operation](https://spin-arb.github.io/knuth-fascicles/concepts/median-algebra/)
+- [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/)
+- [Near-unanimity (NU) operation and its weakenings](https://spin-arb.github.io/knuth-fascicles/concepts/near-unanimity-operation/)
+- [Path consistency](https://spin-arb.github.io/knuth-fascicles/concepts/path-consistency/)
+- [Potent set of relations](https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/)
+- [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/)
 - [Sparse-set data structures](https://spin-arb.github.io/knuth-fascicles/concepts/sparse-set/)
+- [Strong component](https://spin-arb.github.io/knuth-fascicles/concepts/strong-component/)
+- [Theorem P (Post: monotone self-dual functions are median compositions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1p/)
+- [Theorem 7.2.2.3D (the CSP dichotomy theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3d/)
+- [Theorem 7.2.2.3F (one indicator problem decides potency)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3f/)
+- [Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3i/)
+- [Theorem 7.2.2.3P (closed sets of a polarity correspond)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3p/)
+- [Theorem 7.2.2.3R (path consistency makes CRC CSPs backtrack-free)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3r/)
+- [2SAT](https://spin-arb.github.io/knuth-fascicles/concepts/two-sat/)
 - [Support matrix and trigger stacks for XCC](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-supports/)
 
 ## Sources
@@ -57,7 +85,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (1 of 1: 7.2.2.3 with 34 contents subsections, 20 algorithms, 14 theorems/lemmas/corollaries/definitions, 486 exercises in a sidecar; plus preface foretaste units 7.4.1.2 and 7.5.1; checked against its own index)
+- **Inventoried**: 100% of sections (1 of 1: 7.2.2.3 with 34 contents subsections, 20 algorithms, 14 theorems/lemmas/corollaries/definitions, 486 exercises in a sidecar; plus preface foretaste units 7.4.1.2 and 7.5.1; checked against its own index); concept layer: 37 concept records defined here (21 for the algebraic half pp.79-106: tractable families, polymorphisms, indicator problem, potency, Galois connections, clones, NU and Maltsev operations, Theorems I R F P D, Lemmas R N M, Algorithms N V: fascicle-inventory--pf7a-tractable-csp), unit defines/uses filled
 - **Errata resolved**: unknown (no errata source pinned for this pre-fascicle)
 - **State**: provisional record set (fascicle-inventory--prefascicles-5-7)
 

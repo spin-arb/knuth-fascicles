@@ -53,6 +53,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | pf9b [§7.2.2.8 A potpourri of puzzles](https://spin-arb.github.io/knuth-fascicles/works/pf9b/7.2.2.8/) |
 | uses (unit record) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | uses (unit record) | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
+| uses (unit record) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
 
 ## Neighbourhood
 
@@ -78,6 +79,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← reduced from | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | (provisional) | pf9b p.9 margin index hints: exact cover problem; XC problem; SAT solver |
 | ← reduced from | [Hamiltonian path and cycle problems](https://spin-arb.github.io/knuth-fascicles/concepts/hamiltonian-cycle-problem/) | (observed) | pf8a:7.2.2.4 p.37 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz)) subsection 'SAT encodings' |
 | ← approached by | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/concepts/lookahead-sat-solving/) | (observed) | pf6a p.39-40 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
+| ← reduced from | [Potent set of relations](https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/) | (provisional) | judgement on pf7a p.90: 3SAT reduces to CSP(S) through gadgets; the relation records the reduction's direction loosely |
 | ← specialised by | [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/concepts/random-k-sat/) | (observed) | pf6a p.47 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← analysed by | [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/concepts/resolution-refutation/) | (observed) | pf6a pp.55-59 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← approached by | [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/concepts/resolution-rule/) | (observed) | pf6a p.60 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |

@@ -20,6 +20,7 @@ Vertices u and v of a digraph are in the same strong component when each is reac
 |---|---|
 | defined | pf12a [§7.4.1.2 Depth-first search](https://spin-arb.github.io/knuth-fascicles/works/pf12a/7.4.1.2/) |
 | uses (unit record) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
+| uses (unit record) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
 
 ## Neighbourhood
 
@@ -34,6 +35,7 @@ Vertices u and v of a digraph are in the same strong component when each is reac
 | ← required by | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | (observed) | pf6a p.52 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← required by | [Lemma 7.4.1.2S (structure of the unsettled vertices)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/) | (observed) | pf12a:7.4.1.2 p.8 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc12a-ps-gz)) |
 | ← required by | [Theorem K (2SAT via strong components)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1k/) | (observed) | pf0b p.16 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3i/) | (observed) | pf7a p.81: strong components by Algorithm 7.4.1.2T ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | ← required by | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | (observed) | pf12a:7.4.1.2 p.11 ([fasc12a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc12a-ps-gz)): weak equivalence is built from strong equivalence and mutual unreachability |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

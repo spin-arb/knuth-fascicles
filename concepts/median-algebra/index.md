@@ -44,14 +44,17 @@ Statements in the inventory's own words and notation, each located on a page of 
 | How | Section |
 |---|---|
 | defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
+| uses (unit record) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
 
 ## Neighbourhood
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → requires | [Lemma M (intervals of a median algebra)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-1m/) | (observed) | pf0b p.19 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Connected row convex (CRC) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/connected-row-convex-constraint/) | (observed) | pf7a p.85: closure under the median operation <xyz> ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | ← required by | [Lemma M (intervals of a median algebra)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-1-1m/) | (observed) | pf0b p.19 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Median graphs](https://spin-arb.github.io/knuth-fascicles/concepts/median-graph/) | (observed) | pf0b p.20 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← generalised by | [Near-unanimity (NU) operation and its weakenings](https://spin-arb.github.io/knuth-fascicles/concepts/near-unanimity-operation/) | (provisional) | judgement: the median <xyz> is a ternary NU (majority) operation; pf7a p.103 contrasts NU's 'majority' with Maltsev's 'minority' |
 | ← required by | [Theorem P (Post: monotone self-dual functions are median compositions)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1p/) | (observed) | pf0b p.17 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Theorem S (Schaefer: 2CNF functions are median-closed)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1s/) | (observed) | pf0b p.26 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | (observed) | pf0b p.29 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |

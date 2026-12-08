@@ -54,6 +54,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → requires | [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/) | (observed) | pf7a p.50 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | ← required by | [Domain consistency (DC)](https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/) | (observed) | pf7a p.51 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
+| ← generalised by | [Path consistency](https://spin-arb.github.io/knuth-fascicles/concepts/path-consistency/) | (provisional) | judgement: pf7a p.84 calls path consistency a stronger condition than domain consistency (Definition V, p.51) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

@@ -48,6 +48,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|
 | defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | defined | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
+| uses (unit record) | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) |
 
 ## Neighbourhood
 
@@ -57,6 +58,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → requires | [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/) | (observed) | pf4a p.20 eq. (43): nu(sigma) ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 | ← solved by | [Algorithm 7.2.1.6H (Learning a monotone Boolean function)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6h/) | (observed) | pf4a p.20 ([fasc4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc4a-ps-gz)) |
 | ← required by | [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/) | (observed) | pf0b p.33 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Polymorphism of a relation (or of a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-polymorphism/) | (observed) | pf7a p.87: polymorphisms of x <= y ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | ← required by | [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/) | (observed) | pf0b p.17 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Theorem Q (shortest DNF of a monotone function)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-1q/) | (observed) | pf0b p.9 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← specialised by | [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | (provisional) | positive threshold functions are monotone (pf0b p.29); the relation holds for the positive ones only |

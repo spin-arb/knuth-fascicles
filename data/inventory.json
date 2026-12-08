@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "65d33f9529e3e0ad381e9c925cace2cf3482131e",
+ "generated_from": "0c2eb45ebe95056a94d57d80521f98be6afffe2d",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -125772,8 +125772,56 @@
     ],
     "sidecar": "inventory/units/pf7a/7.2.2.3.exercises.tsv"
    },
-   "defines": [],
-   "uses": [],
+   "defines": [
+    "algorithm-7-2-2-3c",
+    "algorithm-7-2-2-3d",
+    "algorithm-7-2-2-3n",
+    "algorithm-7-2-2-3s",
+    "algorithm-7-2-2-3v",
+    "clone-of-operations",
+    "connected-row-convex-constraint",
+    "constraint-satisfaction-problem",
+    "csp-direct-encoding",
+    "csp-indicator-problem",
+    "csp-log-encoding",
+    "csp-order-encoding",
+    "csp-polymorphism",
+    "csp-sat-translation",
+    "csp-support-encoding",
+    "dancing-cells",
+    "definition-7-2-2-3v",
+    "dom-wdeg-heuristic",
+    "domain-filtering",
+    "galois-connection",
+    "generalized-arc-consistency",
+    "implicational-constraint",
+    "lemma-7-2-2-3m",
+    "lemma-7-2-2-3n",
+    "lemma-7-2-2-3r",
+    "maltsev-operation",
+    "max-closed-constraint",
+    "mcc-sparse-set-method",
+    "near-unanimity-operation",
+    "path-consistency",
+    "potent-relation-set",
+    "theorem-7-2-2-3d",
+    "theorem-7-2-2-3f",
+    "theorem-7-2-2-3i",
+    "theorem-7-2-2-3p",
+    "theorem-7-2-2-3r",
+    "xcc-supports"
+   ],
+   "uses": [
+    "dynamic-variable-ordering",
+    "sparse-set",
+    "graph-coloring",
+    "median-algebra",
+    "monotone-boolean-function",
+    "satisfiability-problem",
+    "strong-component",
+    "theorem-7-1-1p",
+    "two-sat"
+   ],
    "cross_refs": [
     "algorithm 2.3.3E",
     "algorithm 4.6.2N",
@@ -125864,8 +125912,8 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/",
    "_comments": {
     "incorporated_into": "provisional; basis: preface p.iii: 'this portion of fascicle 7 previews Section 7.2.2.3', the first section of Volume 4C.",
-    "defines": "existing concept records named by Knuth's identifier of an algorithm printed here",
-    "uses": "not yet linked",
+    "defines": "concept records whose defined_in cites this unit or its items",
+    "uses": "defined elsewhere: records whose occurs_in cites this unit, plus relation targets of this unit's pp.79-106 records (research/inventory/pf7a-tractable-csp)",
     "toc_locates": "from this work's contents page (p.xii-xiii); '0' is Knuth's placeholder"
    },
    "exercise_rows": [
@@ -146725,6 +146773,94 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/"
   },
   {
+   "id": "algorithm-7-2-2-3n",
+   "label": "Algorithm 7.2.2.3N (near unanimity CSP solver)",
+   "aliases": [
+    "Algorithm N (Section 7.2.2.3)"
+   ],
+   "type": "algorithm",
+   "summary": "An online, polynomial-time 'thought experiment' that solves any CSP whose constraints all have a given k-ary NU polymorphism by maintaining a compact stub of the set of all solutions so far, adding constraints one at a time.",
+   "defined_in": [
+    "pf7a:7.2.2.3:alg-N"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: a k-ary NU operation f on D = {0..d-1}, n > k >= 3 variables, and a stream of constraints each of arity r < k preserved by f (larger ones decompose by Lemma N). Output: a solution, or unsuccessful termination when the constraints so far are unsatisfiable.",
+     "at": "pf7a:p102",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.102"
+    },
+    {
+     "kind": "method",
+     "text": "N1 starts from a compact stub of D^n (all tuples with arbitrary values on k-1 chosen coordinates and 0 elsewhere). For each new constraint R on coordinates beta, it rebuilds the stub S from the old stub S_0: for every (k-1)-subset alpha, it closes the projection of S_0 onto alpha joined with beta under f (a dictionary of l-tuples, l <= 2k-2), and for each tuple whose beta-part satisfies R contributes a witnessing tuple of <S_0> (steps N3-N5); S empty means unsatisfiable (N4).",
+     "at": "pf7a:p102",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.102; step N5 detail p.103"
+    },
+    {
+     "kind": "invariant",
+     "text": "S is a compact stub of T = <S_0> ∩ R(j_1..j_r), the set of tuples meeting all constraints so far; contributing a tuple adds it only if it brings a new (k-1)-wise projection.",
+     "at": "pf7a:p102",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.102"
+    },
+    {
+     "kind": "cost",
+     "text": "Polynomial for fixed k: step N5 takes time bounded independently of n and runs O(n^(k-1)) times per constraint; the closure applies (144) m^k times where m <= d^l.",
+     "at": "pf7a:p103",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.103"
+    },
+    {
+     "kind": "limitation",
+     "text": "Knuth presents it as a thought experiment showing why exponential time is avoidable, not for practical use.",
+     "at": "pf7a:p99",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.99"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.102: f-invariant CSPs (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "lemma-7-2-2-3n",
+     "standing": "observed",
+     "evidence": "pf7a pp.99-102 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "near-unanimity-operation",
+     "standing": "observed",
+     "evidence": "pf7a p.102 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-103: a polynomial-time algorithm for NU-closed CSPs; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.102: a CSP solver; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3n/"
+  },
+  {
    "id": "algorithm-7-2-2-3s",
    "label": "Algorithm S (XCC with supports)",
    "aliases": [
@@ -146839,6 +146975,81 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/"
+  },
+  {
+   "id": "algorithm-7-2-2-3v",
+   "label": "Algorithm 7.2.2.3V (visiting every solution to a CSP)",
+   "aliases": [
+    "Algorithm V (Section 7.2.2.3)"
+   ],
+   "type": "algorithm",
+   "summary": "Visits all solutions of a CSP in lexicographic order, with polynomial delay whenever relations can be represented so that fixing a variable and testing emptiness are polynomial, as for NU- and Maltsev-closed CSPs and for tractable cores.",
+   "defined_in": [
+    "pf7a:7.2.2.3:alg-V"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Given a representation S_j of T_j = T_0 ∩ (v_1 = a_1) ∩ ... ∩ (v_j = a_j) for the solution set T_0, with S empty iff T empty and a way to pass from S to the representation of T with one more variable fixed, visit every solution in lexicographic order.",
+     "at": "pf7a:p106",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.106"
+    },
+    {
+     "kind": "method",
+     "text": "V1 sets a_1..a_n to zeros and builds S_0..S_n; V2 visits a_1..a_n if S_n is nonempty; V3 finds the largest j with S_(j-1) nonempty and a_j < d-1, terminating if none; V4 increments a_j, zeroes a_(j+1)..a_n, updates S_j..S_n and returns to V2.",
+     "at": "pf7a:p106",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.106"
+    },
+    {
+     "kind": "theorem",
+     "text": "Polynomial delay holds for the stub-based CSPs of Algorithms M and N, and for any tractable Gamma that is a core, since a tractable core has a WNU polymorphism (exercise 443) and WNU-closure survives fixing a variable; Theorem 7.2.2.3D supplies the polynomial tests.",
+     "at": "pf7a:p106",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.106"
+    },
+    {
+     "kind": "limitation",
+     "text": "For a tractable non-core such as Y = {001,010,100,222} it would solve NP-complete problems by ignoring the all-2 solution; yet for Y+ = Y together with all eight tuples over {2,3}, visiting with polynomial delay is possible because the solutions are so numerous (exercise 475); Knuth calls Y+ purely academic.",
+     "at": "pf7a:p106",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.106"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.106: enumerating all solutions (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "theorem-7-2-2-3d",
+     "standing": "observed",
+     "evidence": "pf7a p.106 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.106: polynomial-delay enumeration of CSP solutions; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.106: enumerating solutions of a CSP; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3v/"
   },
   {
    "id": "algorithm-7-2-2-4b",
@@ -153810,6 +154021,104 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/clause-purging/"
   },
   {
+   "id": "clone-of-operations",
+   "label": "Clone of operations (and relational clone)",
+   "aliases": [
+    "clone",
+    "derived operations",
+    "terms of universal algebra",
+    "relational clone",
+    "Post's lattice"
+   ],
+   "type": "mathematical-object",
+   "summary": "The set of all operations expressible as terms over a set of operations O on a domain, i.e. closed under projections and composition; Pol(Gamma) is always a clone, every clone is some Pol(Gamma), and dually the closed relation sets are the relational clones generated by products, projections and equality selections.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A k-ary operation is in the clone C of O iff it is a projection x_j or g(h_1..h_l) with g in O and each h_i a k-ary member of C; such formulas are terms (drawn as trees with operations at internal nodes, nullary operations included, and variables at leaves); members are derived operators, informally 'combos'. Exercise 421 computes all k-ary members of a clone on a finite domain in principle.",
+     "at": "pf7a:p94",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.94"
+    },
+    {
+     "kind": "example",
+     "text": "Over the reals with O = {+}, the k-ary combos are the nonzero linear forms with nonnegative integer coefficients. With O = {x + 2y}, a linear form is a combo iff exactly one coefficient is odd: 6x_1 + 7x_2 + 8x_3 is, 7x_1 + 8x_2 + 9x_3 is not.",
+     "at": "pf7a:p94",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.94; characterisation (176) checked for k = 3, coefficient sums <= 24 in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "history",
+     "text": "Theorem 7.1.1P says the clone of the median on {0,1} is the monotone self-dual functions; Post (1920) identified every clone on {0,1}, showing e.g. that the threshold functions m_k = [x_1 + ... + x_k > 1] satisfy m_l in clone(m_k) but not conversely for l > k >= 4 (exercise 424).",
+     "at": "pf7a:p95",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.95; the m_k claim read only"
+    },
+    {
+     "kind": "theorem",
+     "text": "Pol(Gamma) is always a clone (projections are polymorphisms and compositions of polymorphisms are polymorphisms); conversely every clone O equals Pol(Inv(O)) (exercise 429). Example: the clone of max consists of the maxima of nonempty sets of arguments, and Inv(max) is the max-closed relations; for a potent Gamma, Pol(Gamma) is just the projections.",
+     "at": "pf7a:p95",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.95"
+    },
+    {
+     "kind": "definition",
+     "text": "Relational clone of Gamma: generated from the empty unary relation, the full unary relation D and Gamma by products (concatenating tuples), projections (selecting and repeating coordinates) and equality selections; the closed relation sets Inv(O) are exactly these, and they are the gadgets constructible from Gamma.",
+     "at": "pf7a:p96",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.96"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "galois-connection",
+     "standing": "observed",
+     "evidence": "pf7a p.95 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "csp-polymorphism",
+     "standing": "observed",
+     "evidence": "pf7a p.95 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "generalises",
+     "to": "theorem-7-1-1p",
+     "standing": "observed",
+     "evidence": "pf7a p.95: Theorem 7.1.1P recast as the clone of the median (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:emil-post",
+     "standing": "observed",
+     "evidence": "pf7a p.95 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08A40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.94-95: clones of operations on a set; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.95-96: clones and relational clones in CSP complexity; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/clone-of-operations/"
+  },
+  {
    "id": "color-coding",
    "label": "Color coding",
    "aliases": [],
@@ -154531,6 +154840,109 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/"
+  },
+  {
+   "id": "connected-row-convex-constraint",
+   "label": "Connected row convex (CRC) constraint",
+   "aliases": [
+    "CRC constraint",
+    "row convex constraint",
+    "median-closed binary relation"
+   ],
+   "type": "mathematical-object",
+   "summary": "A binary constraint whose 0/1 matrix, after deleting all-zero rows and columns, has convex rows and columns and kingwise connected 1s; equivalently it is closed under the median. After path consistency, CSPs of CRC constraints are solved without backtracking (Lemma and Theorem 7.2.2.3R).",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A 0/1 matrix is row convex if no row has a 0 between two 1s, column convex likewise; coordinatewise convexity differs from geometric convexity.",
+     "at": "pf7a:p84",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.84"
+    },
+    {
+     "kind": "definition",
+     "text": "A binary constraint is CRC when, after removing all-zero rows and columns, every row and every column is convex and the 1s are kingwise connected (any two 1s joined by a chain of 1s whose row and column indices each change by at most one per step).",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85"
+    },
+    {
+     "kind": "theorem",
+     "text": "Equivalently, a binary constraint is CRC iff it is closed under the median <xyz> applied componentwise (exercise 381).",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85; equivalence checked by brute force on every relation up to 4 x 4 in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "example",
+     "text": "Two of the three implicational matrices of Fig. 119 are CRC; the correspondence is not, its 1s not being kingwise connected.",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "data",
+     "text": "Exactly 2,018,581,537,596 of the 2^100 binary relations on a 10-element domain are CRC (exercise 387).",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85; read only"
+    },
+    {
+     "kind": "cost",
+     "text": "Knuth's ranking of the three families: implicational (linear time) easiest, max-closed (weak domain consistency) next, CRC (path consistency) hardest, yet all polynomial.",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.84 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "path-consistency",
+     "standing": "observed",
+     "evidence": "pf7a pp.84-85 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "median-algebra",
+     "standing": "observed",
+     "evidence": "pf7a p.85: closure under the median operation <xyz> (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "theorem-7-2-2-3r",
+     "standing": "observed",
+     "evidence": "pf7a p.85 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.84-85: a tractable binary constraint language; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: a family of constraints for CSP solving; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/connected-row-convex-constraint/"
   },
   {
    "id": "constraint-satisfaction-problem",
@@ -155659,6 +156071,89 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/"
   },
   {
+   "id": "csp-indicator-problem",
+   "label": "Indicator problem I_k(Gamma)",
+   "aliases": [
+    "indicator problem",
+    "gadget construction via indicator problems"
+   ],
+   "type": "problem",
+   "summary": "The CSP whose solutions are the k-ary polymorphisms of a set of relations Gamma: one variable per argument k-tuple with domain D, and one constraint per relation R and k x m matrix of R's tuples. Its solutions also supply gadgets that express new relations from Gamma.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "For Gamma on D = {0..d-1}, I_k(Gamma) has d^k variables [x_1..x_k] with domain D; each m-ary R in Gamma with t tuples contributes t^k m-ary constraints, one per k x m matrix with rows in R, requiring the column-named variables to form a tuple of R. A constraint whose matrix repeats a column has fewer than t ways to be met.",
+     "at": "pf7a:p87",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.87"
+    },
+    {
+     "kind": "example",
+     "text": "S_{0,2,3} = 'x + y + z != 1' = {000,011,101,110,111} has exactly nine ternary polymorphisms: 0, 1, x, y, z and the ORs of two or three variables. Columns [001][010][011] of I_3 give R-hat = {000,011,101,111}, so I_3 is a gadget for R-hat from R, simplifying to R-hat(x,y,z) = R(x,y,z) & R(x,z,z).",
+     "at": "pf7a:p88",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.88; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "example",
+     "text": "M = {000,001,011,111} (x <= y <= z) has 20 ternary polymorphisms, more than R's 9, so no gadget for R exists in terms of M; I_4({R}) has 17 solutions and its columns [0101][1010][1100] give the clause T = 'not (x'y'z)' with T(x,y,z) = exists v,w: R(v,w,z) R(v,x,x) R(w,y,y), while R = T(x,y,z) T(y,z,x) T(z,x,y).",
+     "at": "pf7a:p89",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.89; all recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "example",
+     "text": "With S = {001,010,100} (one-in-three), the four solutions of I_4({S}) give the 5-ary relation {11001,00100,00111,11101} as columns [1001][1001][0111][0010][1011], using 12 auxiliary variables.",
+     "at": "pf7a:p90",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.90; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "theorem",
+     "text": "The closure of Gamma, Inv(Pol(Gamma)), is the set of relations obtainable as gadgets from Gamma (exercise 409); an equivalent relational-clone description uses the empty and full unary relations, products, projections and equality selections, operations familiar from database joins.",
+     "at": "pf7a:p96",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.96"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.87: the indicator problem is itself a CSP (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "solves",
+     "to": "csp-polymorphism",
+     "standing": "observed",
+     "evidence": "pf7a p.87: its solutions are the k-ary polymorphisms (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.87-90: computing polymorphisms and gadgets of constraint languages; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.87: a CSP constructed from a constraint language; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/csp-indicator-problem/"
+  },
+  {
    "id": "csp-log-encoding",
    "label": "Log encoding (CSP to SAT)",
    "aliases": [
@@ -155823,6 +156318,132 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/"
+  },
+  {
+   "id": "csp-polymorphism",
+   "label": "Polymorphism of a relation (or of a CSP)",
+   "aliases": [
+    "polymorphism",
+    "Pol(Gamma)",
+    "relation-preserving operation",
+    "endomorphism of a relation set"
+   ],
+   "type": "mathematical-object",
+   "summary": "A k-ary operation f on the domain is a polymorphism of an m-ary relation R if applying f to the columns of any k x m matrix whose rows lie in R yields a row in R; polymorphisms explain every tractable CSP family in the section and are computed as solutions of the indicator problem.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "f(x_1..x_k) is a polymorphism of R if for any k tuples of R (repetitions allowed) the tuple of f-values taken column by column is in R; of a set of relations if of each; of a CSP if of every constraint relation. Unary polymorphisms are the endomorphisms (exercise 442).",
+     "at": "pf7a:p86",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.86"
+    },
+    {
+     "kind": "history",
+     "text": "Footnote: the word also names polymorphic function symbols in programming languages, a different notion credited to Christopher Strachey; independently Bodnarchuk, Kaluzhnin, Kotov and Romov used 'polymorphism' for relation-preserving functions.",
+     "at": "pf7a:p86",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.86; the language named on p.86 was corrected from ML to CPL in Volume 4 Fascicle 7 (err4f7.textxt:56)"
+    },
+    {
+     "kind": "theorem",
+     "text": "The four tractable families met so far are each characterised by a ternary polymorphism: max for max-closed, median for CRC, a ternary operation for implicational (exercise 391), and (x - y + z) mod d for linear equations mod d (exercise 392).",
+     "at": "pf7a:p86",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.86"
+    },
+    {
+     "kind": "data",
+     "text": "The OR relation {01,10,11} has 2, 6, 40, 1376, 1314816 k-ary polymorphisms for k = 1..5; for k = 3 these are twice the solutions of a six-clause 2SAT formula on the values f(001)..f(110) (f(111) = 1, f(000) free).",
+     "at": "pf7a:p87",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.87; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt by the indicator problem for k <= 4 and by counting independent sets of the covering graph for k = 4, 5"
+    },
+    {
+     "kind": "theorem",
+     "text": "The polymorphisms of the relation x <= y on {0,1} are exactly the monotone Boolean functions, counted by Dedekind's problem.",
+     "at": "pf7a:p87",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.87; k <= 4 recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt (3, 6, 20, 168)"
+    },
+    {
+     "kind": "data",
+     "text": "Ternary OR {001,...,111} has 38 ternary polymorphisms, not 40: two solutions for binary OR fail (exercise 395).",
+     "at": "pf7a:p87",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.87; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "data",
+     "text": "Search spaces: 2^9 = 512 binary relations on {0,1,2}, each ternary operation a table of 27 values, 3^27 (about 7.6 x 10^12) candidates.",
+     "at": "pf7a:p87",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.87"
+    },
+    {
+     "kind": "theorem",
+     "text": "Projections x_j are polymorphisms of every relation, so the indicator problem I_k always has at least k solutions; compositions of polymorphisms are polymorphisms, so Pol(Gamma) is a clone.",
+     "at": "pf7a:p88",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.88"
+    },
+    {
+     "kind": "method",
+     "text": "Data compression: polymorphisms let a few seed tuples generate a relation; e.g. a max-closed m x n relation is fixed by m + n row and column minima.",
+     "at": "pf7a:p99",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.99"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.86 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "monotone-boolean-function",
+     "standing": "observed",
+     "evidence": "pf7a p.87: polymorphisms of x <= y (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "csp-indicator-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.87 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.86-88: operations preserving relations, the universal-algebra tool for CSP complexity; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "08A40",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.86: k-ary operations on a finite domain; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.86: polymorphisms of constraint languages; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/csp-polymorphism/"
   },
   {
    "id": "csp-sat-translation",
@@ -159188,6 +159809,90 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/"
   },
   {
+   "id": "galois-connection",
+   "label": "Polarity and Galois connection",
+   "aliases": [
+    "polarity",
+    "Galois correspondence",
+    "closure under a polarity",
+    "Pol-Inv Galois connection"
+   ],
+   "type": "mathematical-object",
+   "summary": "A binary relation between sets A and B induces order-reversing maps between their subsets (X to the elements related to all of X, and back); the closed subsets on the two sides correspond one to one, reversing inclusion. Applied to 'relation preserved by operation' it pairs relational clones with clones.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "For R between A and B: X up = {y in B : x R y for all x in X}, Y down = {x in A : x R y for all y in Y} (after Birkhoff's Lattice Theory, 1940, section 32). Then X is contained in X up-down, both maps reverse inclusion, X up = X up-down-up, and the closure X up-down is idempotent; closed subsets of A are exactly the sets Y down.",
+     "at": "pf7a:p92",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.92; the ground set in the definition was corrected in Volume 4 Fascicle 7 (err4f7.textxt:59)"
+    },
+    {
+     "kind": "example",
+     "text": "With A = {0,1,2}, B = {0..4} and rows 01010, 10011, 10100, the closed subsets are {}, 0, 1, 2, 01, 12, 012 in A and {}, 0, 3, 02, 13, 034, 01234 in B, seven each; the closure of {0,2} is {0,1,2}.",
+     "at": "pf7a:p92",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.92; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "example",
+     "text": "Suggested infinite instances: divisibility on the positive integers, commuting 2 x 2 integer matrices, and real numbers versus integer polynomials vanishing there (exercises 417-418).",
+     "at": "pf7a:p93",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.93"
+    },
+    {
+     "kind": "construction",
+     "text": "With 'relation x is preserved by operation y', the polarities are Pol(Gamma) and Inv(O); closed operation sets are exactly the clones and closed relation sets the relational clones, in inclusion-reversing one-to-one correspondence (exercise 429 for the clone direction).",
+     "at": "pf7a:p95",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.95"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "theorem-7-2-2-3p",
+     "standing": "observed",
+     "evidence": "pf7a p.93 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "clone-of-operations",
+     "standing": "observed",
+     "evidence": "pf7a p.95 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:oystein-ore",
+     "standing": "observed",
+     "evidence": "pf7a p.93: the name 'Galois connection', Trans. Amer. Math. Soc. 55 (1944) (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "06A15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.92-93: polarities, closures and the Galois correspondence of closed sets; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.95: the Pol-Inv correspondence used for CSP complexity; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/galois-connection/"
+  },
+  {
    "id": "generalized-arc-consistency",
    "label": "Domain consistency (DC)",
    "aliases": [
@@ -160805,6 +161510,105 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/"
   },
   {
+   "id": "implicational-constraint",
+   "label": "Implicational (0/1/all) constraint",
+   "aliases": [
+    "0/1/all constraint",
+    "implicational relation",
+    "complete relation",
+    "correspondence",
+    "two-fan"
+   ],
+   "type": "mathematical-object",
+   "summary": "A binary constraint between v and w that is complete (v in A and w in B), a correspondence (a bijection between A and B) or a two-fan (v = a and w in B, or v in A and w = b); CSPs built only from them are solvable in linear time (Theorem 7.2.2.3I).",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "With designated subsets A of D_v and B of D_w, a binary relation is implicational if it is complete (A x B), a correspondence (w = f(v) for a bijection f: A -> B) or a two-fan ({a} x B together with A x {b}, for designated a in A, b in B). Relations with |A| <= 1 or |B| <= 1 count as complete. The class is symmetric under exchanging v and w.",
+     "at": "pf7a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.80"
+    },
+    {
+     "kind": "definition",
+     "text": "The name 0/1/all: in the 0/1 matrix of the relation every row has no 1, a single 1, or 1s in every column of B, and likewise every column.",
+     "at": "pf7a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.80"
+    },
+    {
+     "kind": "example",
+     "text": "Fig. 119 shows one relation of each kind with D_v = {0,...,4}, D_w = {0,...,5}: complete with A = {0,2,3,4}, B = {1,4,5}; the correspondence f(0)=3, f(1)=1, f(2)=4, f(4)=2; a two-fan with A = {0,1,3}, a = 3, B = {0,1,3,4,5}, b = 1.",
+     "at": "pf7a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.80; each tested against the definition in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "data",
+     "text": "Among the 2^100 binary relations on a 10-element domain, 261,820,760 are implicational (exercise 385).",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt from our closed form 1 + (2^m-1)(2^n-1) + sum_k C(m,k)C(n,k)k! + sum_(i,j>=2) C(m,i)C(n,j)ij, which agrees with brute force for every m x n up to 4 x 4 and with answer 385's table (p.241)"
+    },
+    {
+     "kind": "theorem",
+     "text": "A binary relation is implicational iff it is closed under a certain ternary polymorphism (exercise 391), which makes the implicational family one of four tractable families characterised by ternary polymorphisms; answer 391 shows a two-fan forces a majority-type operation.",
+     "at": "pf7a:p86",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.86; answer 391 p.244 read only"
+    },
+    {
+     "kind": "limitation",
+     "text": "The correspondence of Fig. 119 is implicational but not connected row convex (its 1s are not kingwise connected), while the complete and two-fan examples are CRC.",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.80: the constraint family of a tractable class of CSPs (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "theorem-7-2-2-3i",
+     "standing": "observed",
+     "evidence": "pf7a p.80 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "csp-polymorphism",
+     "standing": "observed",
+     "evidence": "pf7a p.86: characterised by a ternary polymorphism, exercise 391 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.80-82: a constraint language whose CSPs are solvable in linear time; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: a family of binary constraints for CSP solving; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/implicational-constraint/"
+  },
+  {
    "id": "importance-sampling",
    "label": "Importance sampling",
    "aliases": [],
@@ -162243,6 +163047,200 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2b/"
   },
   {
+   "id": "lemma-7-2-2-3m",
+   "label": "Lemma 7.2.2.3M (Maltsev seeds: equal forkings suffice)",
+   "aliases": [
+    "Lemma M (Section 7.2.2.3)"
+   ],
+   "type": "theorem",
+   "summary": "If R has a Maltsev polymorphism f, any subset with the same forkings as R generates R under f.",
+   "defined_in": [
+    "pf7a:7.2.2.3:lemma-M"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If f is a Maltsev polymorphism of R and R' has the same forkings as R, then <R'>_f = R; the level-1 forkings give equal first projections and the later ones give <projection to the first i coordinates of R'> equal to that of R for i = 2..m (exercise 467).",
+     "at": "pf7a:p104",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.104"
+    },
+    {
+     "kind": "example",
+     "text": "The 12-tuple P' of (201) has all the forkings of the 64-tuple relation P of Fig. 120 and generates it under bitwise parity.",
+     "at": "pf7a:p105",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.105; recomputed in research/inventory/pf7a-tractable-csp/data/stubs-run.txt"
+    },
+    {
+     "kind": "limitation",
+     "text": "The text after the proof says the construction is 'for use in Theorem M'; Volume 4 Fascicle 7 corrects this to Algorithm M.",
+     "at": "pf7a:p104",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.104; err4f7.textxt:61"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "maltsev-operation",
+     "standing": "observed",
+     "evidence": "pf7a p.104 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.104: generating Maltsev-closed relations from forkings; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3m/"
+  },
+  {
+   "id": "lemma-7-2-2-3n",
+   "label": "Lemma 7.2.2.3N (NU seeds: equal (k-1)-wise projections suffice)",
+   "aliases": [
+    "Lemma N (Section 7.2.2.3)",
+    "stub",
+    "minimal stub",
+    "compact stub"
+   ],
+   "type": "theorem",
+   "summary": "If R has a k-ary near-unanimity polymorphism f, any subset with the same (k-1)-wise projections as R generates R under f; such subsets (stubs) need at most C(m,k-1) d^(k-1) tuples.",
+   "defined_in": [
+    "pf7a:7.2.2.3:lemma-N"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "<R>_f is the least f-closed relation containing R; R' is a seed of R if <R'>_f = R; the k-wise projections of an m-ary R are its projections onto k increasing coordinates.",
+     "at": "pf7a:p99",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.99"
+    },
+    {
+     "kind": "theorem",
+     "text": "If f is a k-ary NU polymorphism of R and R' has the same (k-1)-wise projections as R, then R' is a seed of R (proof: the NU identities lift equality of (k-1)-wise projections to k-wise, ..., m-wise; exercise 455).",
+     "at": "pf7a:p99",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.99"
+    },
+    {
+     "kind": "example",
+     "text": "With D = {0..3}, k = 3 and f = (x, y, z distinct? 0 : median), a 108-tuple 9-ary relation R closed under f is seeded by nine 9-digit blocks of pi in radix 4 (3.02100333...), and by a 17-tuple minimal stub R' with the same 36 pairwise projections; a tuple is in R iff all its pairwise projections are in R's.",
+     "at": "pf7a:p100",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.100; all recomputed in research/inventory/pf7a-tractable-csp/data/stubs-run.txt, including the pi blocks and minimality"
+    },
+    {
+     "kind": "method",
+     "text": "Restricting to tuples beginning with 0 needs care: by <pi R>_f = pi <R>_f, complete the 123-projections of R' (13 triples, completion adds 001, 002, 003, 120, 123) to find witnesses; this yields a 21-tuple stub (196) for the 56 such tuples, compact in its printed order but not minimal (four tuples can go).",
+     "at": "pf7a:p101",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.101; recomputed in research/inventory/pf7a-tractable-csp/data/stubs-run.txt"
+    },
+    {
+     "kind": "definition",
+     "text": "A stub ordered as a list is compact if each tuple contributes a projection absent from earlier ones; compact and minimal stubs have at most C(m,k-1) d^(k-1) tuples, e.g. 1,140,000 for d = 10, m = 20, k = 4 against up to 10^20 tuples.",
+     "at": "pf7a:p101",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.101"
+    },
+    {
+     "kind": "limitation",
+     "text": "'near uniform polymorphism' on p.100 is corrected to 'near unanimity' in Volume 4 Fascicle 7.",
+     "at": "pf7a:p100",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.100; err4f7.textxt:60"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "near-unanimity-operation",
+     "standing": "observed",
+     "evidence": "pf7a p.99 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "algorithm-7-2-2-3n",
+     "standing": "observed",
+     "evidence": "pf7a pp.101-102 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-101: generating relations from small seeds under a polymorphism; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3n/"
+  },
+  {
+   "id": "lemma-7-2-2-3r",
+   "label": "Lemma 7.2.2.3R (row convex path consistent binary CSPs extend greedily)",
+   "aliases": [
+    "Lemma R (Section 7.2.2.3)"
+   ],
+   "type": "theorem",
+   "summary": "A binary CSP with nonempty domains and path consistent relations among all pairs of variables, each given by a row convex matrix with no all-zero row, has a solution found in O(n^2) steps by extending any locally consistent partial assignment one variable at a time.",
+   "defined_in": [
+    "pf7a:7.2.2.3:lemma-R"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Given n variables with domains of sizes d_1..d_n >= 1 and path consistent relations R_ij for all i < j, given by d_i x d_j matrices that are row convex and have no all-zero rows, a global solution exists and is found in O(n^2) steps.",
+     "at": "pf7a:p84",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.84"
+    },
+    {
+     "kind": "proof",
+     "text": "Any locally consistent a_1..a_k extends: row convexity makes the values of v_(k+1) compatible with a_i an interval [l_i, r_i]; path consistency makes every two of these intervals intersect, so l_i <= r_j for all i, j, and a_(k+1) = max l_i <= min r_i works.",
+     "at": "pf7a:p84",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.84"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "path-consistency",
+     "standing": "observed",
+     "evidence": "pf7a p.84 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "connected-row-convex-constraint",
+     "standing": "observed",
+     "evidence": "pf7a p.84: row convex matrices (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a polynomial-time solvability lemma for a CSP class; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3r/"
+  },
+  {
    "id": "lemma-7-4-1-2s",
    "label": "Lemma 7.4.1.2S (structure of the unsettled vertices)",
    "aliases": [],
@@ -163109,6 +164107,119 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/majorization/"
   },
   {
+   "id": "maltsev-operation",
+   "label": "Maltsev operation (and Maltsev stubs)",
+   "aliases": [
+    "Mal'tsev operation",
+    "Maltsev polymorphism",
+    "minority-favouring operation",
+    "forking",
+    "Maltsev stub",
+    "Algorithm 7.2.2.3M"
+   ],
+   "type": "mathematical-object",
+   "summary": "A ternary operation with f(x,x,y) = y = f(y,x,x). A relation closed under one has transitive level-i forkings, so its tuples form a trie with uniform branching classes and it is generated by a stub containing all its forkings (Lemma 7.2.2.3M), at most m d^2 tuples; Algorithm M (exercise 473) exploits this as Algorithm N does for NU.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "f is Maltsev if f(x,x,y) = y = f(y,x,x), favouring the 'minority' argument, with no condition on f(x,y,x). Despite many more Maltsev than ternary NU operations, far fewer relations are preserved by one.",
+     "at": "pf7a:p103",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.103"
+    },
+    {
+     "kind": "definition",
+     "text": "A level-i forking of an m-ary R is (i, a, a') such that R has tuples agreeing in their first i-1 coordinates with i-th coordinates a and a'. Under a Maltsev polymorphism the level-i forkings are transitive, hence an equivalence on the i-th projection: the trie of R branches by these classes.",
+     "at": "pf7a:p103",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.103"
+    },
+    {
+     "kind": "example",
+     "text": "Fig. 120's 9-ary relation P on {0..3}, 64 tuples, is closed under the bitwise parity p(x,y,z) = x xor y xor z; e.g. 001220020, 302100333, 022130321 give 321210032.",
+     "at": "pf7a:p104",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.104; P recomputed as the closure of (201) in research/inventory/pf7a-tractable-csp/data/stubs-run.txt"
+    },
+    {
+     "kind": "definition",
+     "text": "A Maltsev stub of R is a subset whose forkings include all of R's; pf7a calls an ordered stub compact if each prefix of length j has at least two more forkings than the prefix of length j-2, so it has at most m d^2 tuples.",
+     "at": "pf7a:p104",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.104; Volume 4 Fascicle 7 replaces this rule: compact means no more tuples than forkings (err4f7.textxt:62)"
+    },
+    {
+     "kind": "example",
+     "text": "(201) lists a 12-tuple compact stub P' of P (one tuple removable, exercise 468); from it Knuth derives a stub (202) for P_3, the 32 tuples of P beginning with 3, e.g. retaining forking (6,1,2) by the tuples 310331123 and 310332023.",
+     "at": "pf7a:p105",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.105; P' has every forking of P, is compact and has exactly one removable tuple, and the 32/(6,1,2) computations agree, in research/inventory/pf7a-tractable-csp/data/stubs-run.txt"
+    },
+    {
+     "kind": "data",
+     "text": "Finding: the 9-tuple (202) printed in pf7a generates P_3 under p but lacks the forkings (5,2,3), (5,3,2), (6,0,3), (6,3,0) of P_3, so it is not a Maltsev stub; Knuth's later replacement (202) for Volume 4 Fascicle 7, with 300033003 and 302103233 added, has every forking.",
+     "at": "pf7a:p105",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.105; our computation in research/inventory/pf7a-tractable-csp/data/stubs-run.txt; err4f7.textxt:63"
+    },
+    {
+     "kind": "method",
+     "text": "Algorithm M, the Maltsev counterpart of Algorithm N, is left to exercise 473 and printed in its answer; tries represent both stubs and constraint tuples.",
+     "at": "pf7a:p105",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.105; answer 473 p.258 not read here; Fascicle 7 amends its steps M1, M5, M7 (err4f7.textxt)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "csp-polymorphism",
+     "standing": "observed",
+     "evidence": "pf7a p.103 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "lemma-7-2-2-3m",
+     "standing": "observed",
+     "evidence": "pf7a p.104 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "algorithm-7-2-2-3v",
+     "standing": "observed",
+     "evidence": "pf7a p.106: Algorithms M and N supply Algorithm V's representations (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:anatoly-maltsev",
+     "standing": "observed",
+     "evidence": "pf7a p.103 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08B05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.103: Mal'tsev identities; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.103-105: Maltsev polymorphisms in CSP solving; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/maltsev-operation/"
+  },
+  {
    "id": "markovs-inequality",
    "label": "Markov's inequality",
    "aliases": [
@@ -163454,6 +164565,123 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/matrix-tree-theorem/"
+  },
+  {
+   "id": "max-closed-constraint",
+   "label": "Max-closed constraint",
+   "aliases": [
+    "max-closed relation",
+    "semilattice-closed constraint"
+   ],
+   "type": "mathematical-object",
+   "summary": "A relation on ordered domains such that the componentwise maximum of two satisfying tuples satisfies it; a CSP of max-closed constraints is solved without backtracking by weak domain filtering and then setting every variable to its largest remaining value.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A relation is max-closed if whenever (x_1..x_t) and (x'_1..x'_t) satisfy it, so does (max(x_1,x'_1), ..., max(x_t,x'_t)); i.e. max is a polymorphism.",
+     "at": "pf7a:p82",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.82"
+    },
+    {
+     "kind": "example",
+     "text": "x < y is max-closed; a CSP on {0..d-1} using only '<' asks whether a digraph is acyclic with no oriented path of length d. Other max-closed examples on nonnegative variables include 'x is prime', some linear and polynomial inequalities, and a disjunction of lower bounds.",
+     "at": "pf7a:p82",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.82"
+    },
+    {
+     "kind": "theorem",
+     "text": "For monotone f and g, f(x_1..x_t) <= g(x) is max-closed on t+1 variables, and so is f(x_1..x_t) >= alpha or g(x) >= beta for constants alpha, beta (exercise 374).",
+     "at": "pf7a:p83",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.83"
+    },
+    {
+     "kind": "method",
+     "text": "Solve by a watered-down Algorithm 7.2.2.3D: replace its revise routine by one that only checks the largest value of D_v for support in constraint c and deletes it while unsupported; when filtering stops, every variable's maximum is supported in every constraint and setting each variable to its maximum is a solution (exercise 376), unless some domain emptied.",
+     "at": "pf7a:p83",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.83"
+    },
+    {
+     "kind": "cost",
+     "text": "Backtrack-free and polynomial: each variable enters the queue at most |D_v| times, each exit costs at most mK calls (m constraints, K the largest scope), each bounded by the size of the constraint's table; basic constraints ax >= by + c and difference constraints x_j >= x_i + t_ij (scheduling, PERT) admit much faster methods.",
+     "at": "pf7a:p83",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.83"
+    },
+    {
+     "kind": "construction",
+     "text": "Generalisation to semilattices: a partial order where any two elements have a least upper bound; a CSP closed under the semilattice join is polynomial using full domain consistency (Algorithm D), not the max-only routine (exercise 378). Example: on {0..4} with 0<1<2<4 and 0<3<4, the join is max except 1 v 3 = 2 v 3 = 4.",
+     "at": "pf7a:p83",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.83; join table recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "data",
+     "text": "Exactly 8,787,513,806,478,134 of the 2^100 binary relations on a 10-element domain are max-closed (exercise 386); answer 386 identifies these counts with poly-Bernoulli numbers (OEIS A099594, A272644).",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt as the poly-Bernoulli number sum_j (j!)^2 S(11,j+1)^2, checked against brute force for all m x n up to 4 x 4"
+    },
+    {
+     "kind": "method",
+     "text": "Data compression: a max-closed m x n relation is determined by the m + n row and column minima alpha(x), beta(y): x R y iff y >= alpha(x) and x >= beta(y).",
+     "at": "pf7a:p99",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.99"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "constraint-satisfaction-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.82 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "algorithm-7-2-2-3d",
+     "standing": "observed",
+     "evidence": "pf7a p.83: solved by a weakened Algorithm D (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "csp-polymorphism",
+     "standing": "observed",
+     "evidence": "pf7a p.86: preserved by the max function (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.82-83: a tractable constraint language solved backtrack-free in polynomial time; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "06A12",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Semilattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.83: the generalisation to semilattice-closed relations; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.82: a family of constraints for CSP solving; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/max-closed-constraint/"
   },
   {
    "id": "maximal-inequality",
@@ -166085,6 +167313,96 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/"
   },
   {
+   "id": "near-unanimity-operation",
+   "label": "Near-unanimity (NU) operation and its weakenings",
+   "aliases": [
+    "NU operation",
+    "near unanimity polymorphism",
+    "majority operation",
+    "weak near-unanimity (WNU)",
+    "lax weak near-unanimity (LWNU)",
+    "Taylor term",
+    "Maroti pair",
+    "idempotent operation",
+    "core"
+   ],
+   "type": "mathematical-object",
+   "summary": "A k-ary operation (k > 2) returning x whenever all but one argument equal x; weak versions (WNU, lax WNU) only require the k one-off values to agree. NU polymorphisms give decomposable relations with small stubs (Lemma 7.2.2.3N, Algorithm 7.2.2.3N); LWNU polymorphisms are the tractability criterion of Theorem 7.2.2.3D.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "f is idempotent if f(x,...,x) = x; near unanimity (NU) if k > 2 and f(y,x,..,x) = f(x,y,x,..,x) = ... = f(x,..,x,y) = x; weak NU (WNU) if idempotent and those k values merely agree; lax WNU (LWNU) if they agree without idempotence. For k = 2, WNU and LWNU reduce to commutativity. Ternary NU operations are the majority operations.",
+     "at": "pf7a:p97",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.97"
+    },
+    {
+     "kind": "definition",
+     "text": "A lax Taylor term is a k-ary polymorphism satisfying k identities f(u_i1..u_ik) = f(v_i1..v_ik) over {x,y} with u_ii != v_ii; Taylor's classic notion adds idempotence. A lax Maroti pair is p, q ternary with p(x,y,x) = q(x,y,x), p(x,y,y) = q(x,x,y) = q(y,x,x).",
+     "at": "pf7a:p98",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.98"
+    },
+    {
+     "kind": "theorem",
+     "text": "A relation with a k-ary NU polymorphism is decomposable: it is the intersection of its (k-1)-wise projections; conversely a decomposable relational clone of that kind has a k-ary NU polymorphism (Baker and Pixley 1975; Jeavons, Cohen and Cooper 1998).",
+     "at": "pf7a:p100",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.100"
+    },
+    {
+     "kind": "data",
+     "text": "412922 of the 2^27 ternary relations on {0,1,2} have a ternary NU polymorphism, but only 2756 have a Maltsev one (exercise 464).",
+     "at": "pf7a:p103",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.103; read only"
+    },
+    {
+     "kind": "definition",
+     "text": "Gamma is a core if every unary polymorphism is a permutation; a tractable core has a WNU polymorphism (exercise 443), which survives fixing a variable. Y = {001,010,100,222} is tractable but not a core (the constant 2 is a polymorphism).",
+     "at": "pf7a:p106",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.106"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "csp-polymorphism",
+     "standing": "observed",
+     "evidence": "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "generalises",
+     "to": "median-algebra",
+     "standing": "provisional",
+     "evidence": "judgement: the median <xyz> is a ternary NU (majority) operation; pf7a p.103 contrasts NU's 'majority' with Maltsev's 'minority'"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08B05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Equational logic, Mal'tsev conditions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.97-98: near-unanimity, Taylor and Maroti identities as Mal'tsev-type conditions; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: polymorphism conditions for CSP tractability; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/near-unanimity-operation/"
+  },
+  {
    "id": "nearest-common-ancestor-problem",
    "label": "Nearest common ancestor problem",
    "aliases": [
@@ -168071,6 +169389,81 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/"
   },
   {
+   "id": "path-consistency",
+   "label": "Path consistency",
+   "aliases": [
+    "path consistent CSP",
+    "Montanari's path consistency"
+   ],
+   "type": "technique",
+   "summary": "For binary CSPs, the condition (and the filtering that enforces it) that every allowed pair of values of two variables extends to every third variable; stronger and costlier than domain consistency because it removes pairs from relations, including relations between unconstrained pairs.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "With binary relations R_uv, R_uw, R_vw, a pair ab in R_uv is kept only if some c has ac in R_uw and bc in R_vw; otherwise u = a, v = b would wipe out w, so ab is removed, possibly triggering further removals. A CSP is path consistent when no such removal applies to any triple.",
+     "at": "pf7a:p84",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.84"
+    },
+    {
+     "kind": "cost",
+     "text": "An Algorithm-D-like process makes any binary CSP path consistent in polynomial time but can be slow: it deletes pairs from relations rather than values from domains and must consider all n^2 relations, including complete relations between variables the given problem does not constrain directly.",
+     "at": "pf7a:p84",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.84"
+    },
+    {
+     "kind": "history",
+     "text": "Montanari's 1974 refinement R_ij <- R_ij ∩ R_ik R_kk R_kj (Boolean matrix products), iterated to a fixed point, achieves a form of path consistency; it was modelled on Floyd's all-shortest-paths algorithm (exercise 479).",
+     "at": "pf7a:p107",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.107"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "definition-7-2-2-3v",
+     "standing": "provisional",
+     "evidence": "judgement: pf7a p.84 calls path consistency a stronger condition than domain consistency (Definition V, p.51)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "connected-row-convex-constraint",
+     "standing": "observed",
+     "evidence": "pf7a pp.84-85 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:ugo-montanari",
+     "standing": "observed",
+     "evidence": "pf7a p.107 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68T20",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a consistency technique for pruning CSP search; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: constraint propagation; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/path-consistency/"
+  },
+  {
    "id": "pattern-01r-detection",
    "label": "Detecting all occurrences of 0 1^r (Paterson-Knuth)",
    "aliases": [
@@ -169167,6 +170560,104 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/"
+  },
+  {
+   "id": "potent-relation-set",
+   "label": "Potent set of relations",
+   "aliases": [
+    "potent relation",
+    "potency",
+    "universal gadget",
+    "essential arity",
+    "ternary shortcut"
+   ],
+   "type": "mathematical-object",
+   "summary": "Knuth's term for a set of relations on D whose only polymorphisms are projections; its indicator problems give a universal gadget expressing every relation on D, so CSPs over it are NP-complete.",
+   "defined_in": [
+    "pf7a:7.2.2.3"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Gamma is potent for D if its only polymorphisms are the projections; then any m-ary relation with k tuples on D is expressible from m columns of I_k(Gamma), read off a k x m matrix listing its tuples.",
+     "at": "pf7a:p90",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.90"
+    },
+    {
+     "kind": "theorem",
+     "text": "S = {001,010,100} is potent for {0,1} (exercise 400), so every Boolean CSP, in particular 3SAT through four clause gadgets, rewrites to CSPs over S alone with constant-factor growth: CSP(S) is NP-complete, matching the NP-completeness of one-in-three SAT (exercise 7.2.2.2-517).",
+     "at": "pf7a:p90",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.90; I_k({S}) has exactly k solutions for k <= 4 in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "example",
+     "text": "The ternary shortcut {01,12,20,02} is the simplest potent relation for {0,1,2} (exercise 412); I_3 has only three solutions, and columns [122][012][012][102][010] express the relation {10010,21101,22220} with 23 auxiliaries.",
+     "at": "pf7a:p90",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.90; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "theorem",
+     "text": "x != y on d values is not potent but yields NP-complete CSPs (3-colouring for d = 3); it has k d! k-ary polymorphisms (exercise 401), and adding all constant unary relations makes the set potent when d > 2.",
+     "at": "pf7a:p91",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.91; k <= 3, d = 3 recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt; the count is restricted to d > 2 in Volume 4 Fascicle 7 (err4f7.textxt:58)"
+    },
+    {
+     "kind": "definition",
+     "text": "Essential arity ea(f): the number of arguments f depends on; f is full if ea(f) = k, and f has essential arity r iff it equals a full r-ary function of r of its arguments. Example: (x_1 + 2x_2 + ... + kx_k) mod d depends on x_j iff d does not divide j, so ea = k - floor(k/d); for k = 7, d = 3 it is 5.",
+     "at": "pf7a:p91",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.91; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "csp-indicator-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.90 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "theorem-7-2-2-3f",
+     "standing": "observed",
+     "evidence": "pf7a p.91 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "reduces-to",
+     "to": "satisfiability-problem",
+     "standing": "provisional",
+     "evidence": "judgement on pf7a p.90: 3SAT reduces to CSP(S) through gadgets; the relation records the reduction's direction loosely"
+    },
+    {
+     "rel": "applied-to",
+     "to": "graph-coloring",
+     "standing": "observed",
+     "evidence": "pf7a p.91: 3-colouring via a gadget for x != y (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q17",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.90-91: NP-completeness of CSPs over relation sets with only projection polymorphisms; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.90: universal-algebraic criterion for hardness; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/"
   },
   {
    "id": "prepostorder",
@@ -178358,6 +179849,407 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2r/"
+  },
+  {
+   "id": "theorem-7-2-2-3d",
+   "label": "Theorem 7.2.2.3D (the CSP dichotomy theorem)",
+   "aliases": [
+    "Theorem D (Section 7.2.2.3)",
+    "CSP dichotomy theorem",
+    "Bulatov-Zhuk dichotomy theorem",
+    "Feder-Vardi dichotomy conjecture"
+   ],
+   "type": "theorem",
+   "summary": "For a finite set of relations Gamma on a finite domain, CSPs over Gamma are solvable by a known polynomial-time algorithm if Gamma has a lax weak near-unanimity (LWNU) polymorphism, and NP-complete otherwise.",
+   "defined_in": [
+    "pf7a:7.2.2.3:thm-D"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If Gamma (finite, on a finite domain) has an LWNU polymorphism, every CSP over Gamma is decidable by a known polynomial-time algorithm; otherwise the family is NP-complete. The proof is beyond the book: hardness from universal algebra, tractability from the 2017 algorithms of Andrei A. Bulatov and of Dmitriy N. Zhuk.",
+     "at": "pf7a:p97",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.97"
+    },
+    {
+     "kind": "history",
+     "text": "Ladner (1975) showed NP-intermediate problems exist if P != NP, so a dichotomy is not automatic; Schaefer (1978) proved it for {0,1} and Bulatov (JACM 2006) for {0,1,2}, where the tractable clones are known.",
+     "at": "pf7a:p97",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.97"
+    },
+    {
+     "kind": "theorem",
+     "text": "Equivalent conditions: an LWNU polymorphism exists iff a lax Taylor term exists, iff there are ternary polymorphisms p, q with p(x,y,x) = q(x,y,x) and p(x,y,y) = q(x,x,y) = q(y,x,x) (a lax Maroti pair); tractability therefore depends only on the ternary polymorphisms (exercises 442, 447).",
+     "at": "pf7a:p98",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.98"
+    },
+    {
+     "kind": "example",
+     "text": "G = {12,21,13,23,30} on {0..3} has 126760 ternary polymorphisms, four of them LWNU, among them f = (0 present? 0 : 3 present? 3 : median); so CSP(G) is tractable. f is near-unanimous for (x,y) = (0,1), (0,2), (0,3), (1,2), (2,1), (3,1), (3,2) only.",
+     "at": "pf7a:p98",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.98; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "example",
+     "text": "Z = {12,23,31,20,30} has k 4^(4^(k-1) - 3^(k-1)) k-ary polymorphisms but no LWNU, so CSP(Z) can be NP-complete; a gadget for the NP-complete {002,020,200} is built from Z (exercises 400, 452, 453).",
+     "at": "pf7a:p98",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.98; counts for k <= 3 and the absence of binary and ternary LWNUs recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "method",
+     "text": "Per-variable domains are reconciled with the single-domain theory by adding the unary relations D minus {a}; this can only remove polymorphisms (exercise 441), makes every polymorphism idempotent, and turns lax WNU and lax Taylor terms into WNU and Taylor terms.",
+     "at": "pf7a:p98",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.98"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "near-unanimity-operation",
+     "standing": "observed",
+     "evidence": "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "csp-polymorphism",
+     "standing": "observed",
+     "evidence": "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "generalises",
+     "to": "potent-relation-set",
+     "standing": "provisional",
+     "evidence": "judgement: potency (no non-projection polymorphism, p.90) is an extreme case of having no LWNU polymorphism"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:andrei-a-bulatov",
+     "standing": "observed",
+     "evidence": "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:dmitriy-n-zhuk",
+     "standing": "observed",
+     "evidence": "pf7a p.97 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:thomas-j-schaefer",
+     "standing": "observed",
+     "evidence": "pf7a p.97: the Boolean case (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q17",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.96-98: P versus NP-complete dichotomy for constraint languages; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "08A70",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: universal-algebraic characterisation of tractability; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.97: complexity classification of constraint languages; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3d/"
+  },
+  {
+   "id": "theorem-7-2-2-3f",
+   "label": "Theorem 7.2.2.3F (one indicator problem decides potency)",
+   "aliases": [
+    "Theorem F (Section 7.2.2.3)"
+   ],
+   "type": "theorem",
+   "summary": "For a set of relations Gamma on a domain of size d >= 3, Gamma is potent iff the indicator problem I_d(Gamma) has exactly d solutions.",
+   "defined_in": [
+    "pf7a:7.2.2.3:thm-F"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Let Gamma be on D with |D| = d >= 3. Then Gamma is potent iff I_d(Gamma) has exactly d solutions (only the d projections).",
+     "at": "pf7a:p91",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.91"
+    },
+    {
+     "kind": "proof",
+     "text": "If some k-ary non-projection polymorphism exists, take k minimal: k < d is impossible (pad it to a d-ary non-projection); k > d forces f to be full (else identifying arguments gives a smaller one), and exercise 420 shows a full polymorphism with k > d has an identification of two arguments with essential arity >= k - 2 > 1, again smaller and not a projection.",
+     "at": "pf7a:p92",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.92"
+    },
+    {
+     "kind": "limitation",
+     "text": "Without the theorem, potency needs infinitely many tests (I_k with exactly k solutions for every k); I_6 of the ternary shortcut already has 729 variables.",
+     "at": "pf7a:p91",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.91"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "potent-relation-set",
+     "standing": "observed",
+     "evidence": "pf7a p.91 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "csp-indicator-problem",
+     "standing": "observed",
+     "evidence": "pf7a p.91 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "08A40",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Operations and polynomials in algebraic structures, primal algebras' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.91-92: a finite test for an operation clone to be trivial (projections only); match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68Q17",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.91: deciding NP-hardness of a constraint language; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3f/"
+  },
+  {
+   "id": "theorem-7-2-2-3i",
+   "label": "Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)",
+   "aliases": [
+    "Theorem I (Section 7.2.2.3)"
+   ],
+   "type": "theorem",
+   "summary": "Every CSP whose constraints are all implicational can be solved or proved unsatisfiable in time linear in the length of its specification, by domain refinement, an implication digraph on bindings, Tarjan's strong components and a reverse topological assignment.",
+   "defined_in": [
+    "pf7a:7.2.2.3:thm-I"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Every CSP whose constraints are all implicational can be solved, or shown unsatisfiable, in linear time.",
+     "at": "pf7a:p80",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.80"
+    },
+    {
+     "kind": "method",
+     "text": "Proof by algorithm: (1) refine each D_v to its intersection with every A_vw (and D_w with B_vw), failing if a domain empties; (2) build a digraph whose vertices are the bindings (v, a) plus a special vertex for 'impossible', with an arc (v,a) -> (w,b) when a correspondence maps a to b or a two-fan forces w = b because v != its centre a_vw, and an arc to the impossible vertex when the forced value is outside D_w; (3) find strong components with Algorithm 7.4.1.2T; a component is bad if it is the impossible vertex, holds two values of one variable, or reaches a bad component; (4) visit the remaining acyclic component digraph in reverse topological order, assigning a sink component's bindings when its first variable is still unset.",
+     "at": "pf7a:p81",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.81"
+    },
+    {
+     "kind": "proof",
+     "text": "Correctness rests on a symmetry of the digraph: if a path leads from (v_1,a_1) to (v_t,a_t) and a'_t != a_t is another value of v_t, then a reverse path leads from (v_t,a'_t) back to some (v_1,a'_1) with every a'_j != a_j; this holds for one step of a correspondence or two-fan and extends by induction (exercise 370).",
+     "at": "pf7a:p82",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.82"
+    },
+    {
+     "kind": "example",
+     "text": "Four variables w, x in {0..4}, y, z in {0..5}, with C_wz and C_xy complete, C_wy the correspondence and C_xz the two-fan of Fig. 119: refinement gives D_w = {0,2,4}, D_x = {0,3}, D_y = {1,4}, D_z = {1,4,5}; discarding the bad components leaves an acyclic digraph whose rightmost-sink traversal assigns x = 3, z = 5, w = 2, y = 4.",
+     "at": "pf7a:p81",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.81; domains and the solution recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    },
+    {
+     "kind": "cost",
+     "text": "Linear means O(sum_v (1 + |D_v|) + sum_vw (1 + |A_vw| + |B_vw|)) with domains and A, B as linked lists, a correspondence given by its table both ways and a two-fan by its centre values; refinement is linear by exercise 371 and Tarjan's algorithm is linear.",
+     "at": "pf7a:p82",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.82"
+    },
+    {
+     "kind": "limitation",
+     "text": "Knuth's later corrections to the proof as printed in Volume 4 Fascicle 7: the chosen domain element must avoid bad components (line before (140)), and 'connection' should read 'correspondence' (after (140)).",
+     "at": "pf7a:p82",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.82; err4f7.textxt:51, err4f7.textxt:52 (inventory/errata/err4f7.textxt/p1-112.tsv)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "implicational-constraint",
+     "standing": "observed",
+     "evidence": "pf7a p.80 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "strong-component",
+     "standing": "observed",
+     "evidence": "pf7a p.81: strong components by Algorithm 7.4.1.2T (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "generalises",
+     "to": "two-sat",
+     "standing": "provisional",
+     "evidence": "judgement: the binding digraph with bad components is the implication-digraph method for 2SAT lifted to larger domains (pf7a p.81; Section 7.2.2.2 treats 2SAT that way); Knuth does not say so on these pages"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.80-82: a linear-time decision procedure for a CSP class; match strength is a classification judgement, no second reader yet"
+    },
+    {
+     "scheme": "acm-ccs-2012",
+     "code": "10003752.10003790.10003795",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: solving a class of constraint problems; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3i/"
+  },
+  {
+   "id": "theorem-7-2-2-3p",
+   "label": "Theorem 7.2.2.3P (closed sets of a polarity correspond)",
+   "aliases": [
+    "Theorem P (Section 7.2.2.3)"
+   ],
+   "type": "theorem",
+   "summary": "For a relation between sets A and B, the polarity maps give an inclusion-reversing one-to-one correspondence between the closed subsets of A and those of B.",
+   "defined_in": [
+    "pf7a:7.2.2.3:thm-P"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "The closed subsets of A and of B are in one-to-one correspondence by X -> X up and Y -> Y down, which are mutually inverse on closed sets, and X_0 is contained in X_1 iff their images satisfy the reverse inclusion.",
+     "at": "pf7a:p93",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.93"
+    },
+    {
+     "kind": "example",
+     "text": "In the 3 x 5 example both sides have seven closed sets with mirror-image inclusion diagrams (173); the argument works for infinite A and B alike.",
+     "at": "pf7a:p93",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.93; bijection recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "galois-connection",
+     "standing": "observed",
+     "evidence": "pf7a p.93 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "06A15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.93: the correspondence theorem for Galois connections; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3p/"
+  },
+  {
+   "id": "theorem-7-2-2-3r",
+   "label": "Theorem 7.2.2.3R (path consistency makes CRC CSPs backtrack-free)",
+   "aliases": [
+    "Theorem R (Section 7.2.2.3)"
+   ],
+   "type": "theorem",
+   "summary": "If a satisfiable CSP has only CRC constraints, the matrices obtained by making it path consistent satisfy the hypotheses of Lemma 7.2.2.3R, so a solution follows without backtracking.",
+   "defined_in": [
+    "pf7a:7.2.2.3:thm-R"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "For a satisfiable CSP with only CRC constraints, the path consistent matrices meet Lemma R's hypotheses (proof: exercise 382, via the median characterisation of exercise 381).",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85"
+    },
+    {
+     "kind": "example",
+     "text": "On the balanced ternary domain {-,0,+}, variables u, v, u', v' with 'u<0 or v<0', 'u'<0 or v'<0', u' = u, v' = v: every constraint is implicational and CRC; the problem is domain consistent but not path consistent; after path consistency, removing 0 from every domain makes Lemma R apply.",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85"
+    },
+    {
+     "kind": "limitation",
+     "text": "In Volume 4 Fascicle 7 Knuth corrected the statement (all-zero rows and columns must also be deleted after path consistency) and replaced the example paragraph after the proof by a different worked example.",
+     "at": "pf7a:p85",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.85; err4f7.textxt:54, err4f7.textxt:55 (inventory/errata/err4f7.textxt/p1-112.tsv)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "connected-row-convex-constraint",
+     "standing": "observed",
+     "evidence": "pf7a p.85 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "lemma-7-2-2-3r",
+     "standing": "observed",
+     "evidence": "pf7a p.85 (sources/registry.tsv:fasc7a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "path-consistency",
+     "standing": "observed",
+     "evidence": "pf7a p.85 (sources/registry.tsv:fasc7a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68Q25",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.85: tractability of CRC constraint networks; match strength is a classification judgement, no second reader yet"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3r/"
   },
   {
    "id": "theorem-7-2-2-9v",
@@ -229111,6 +231003,57 @@
     "research/inventory/pf5a-mpr-concepts/tools/build_concepts.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf5a-mpr-concepts/"
+  },
+  {
+   "path": "research/inventory/pf7a-tractable-csp/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf7a-tractable-csp",
+   "log": "research/inventory/pf7a-tractable-csp/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "pf7a 7.2.2.3 pp.79-106 (tractable CSP families through visiting all solutions) had no concept record; 21 records now cover it: implicational, max-closed and CRC constraints, path consistency, polymorphisms, the indicator problem, potent relation sets, polarities/Galois connections, clones, near-unanimity and Maltsev operations, Theorems 7.2.2.3I, R, F, P, D, Lemmas R, N, M and Algorithms N and V; the pf7a unit now lists 37 defined and 9 used concepts",
+     "evidence": "inventory/concepts/ (declared paths); inventory/units/pf7a/7.2.2.3.toml; sources/registry.tsv:fasc7a.ps.gz pp.79-106",
+     "assumptions": "pf7a page numbers in this range; Volume 4 Fascicle 7 printing not read (only its errata)"
+    },
+    {
+     "kind": "operation",
+     "statement": "114 printed values or statements on pp.80-105 recomputed: 73 in data/checks-run.txt (polymorphism counts of OR to k=5, of x<=y (Dedekind to k=4), ternary OR 38, S_{0,2,3} 9, M 20, I_4 17, G 126760 with 4 LWNU, Z's k 4^(4^(k-1)-3^(k-1)) for k<=3 and no LWNU, gadgets (153) (155) (156) (157) (160), potency of S and the ternary shortcut, essential arity 5, the 3x5 polarity's 7+7 closed sets, the clone of x+2y, P_{10,10}=261820760, Q_{10,10}=8787513806478134, CRC<=>median-closed) and 41 in data/stubs-run.txt (the 108-tuple R and its stubs, the radix-4 pi seeds, P of Fig.120 and P')",
+     "evidence": "research/inventory/pf7a-tractable-csp/data/checks-run.txt; research/inventory/pf7a-tractable-csp/data/stubs-run.txt",
+     "assumptions": "R of p.100 read from our pdftotext rendering (108 tuples parsed, count matches print)"
+    },
+    {
+     "kind": "observation",
+     "statement": "Max-closed binary relations on an m x n chain domain are counted by poly-Bernoulli numbers B_m^(-n) = sum_j (j!)^2 S(m+1,j+1) S(n+1,j+1): brute force agrees for all m,n <= 4 and the formula gives pf7a p.85's 8,787,513,806,478,134 at 10x10 (answer 386 names A099594, A272644)",
+     "evidence": "data/checks-run.txt",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "Implicational binary relations on m x n: 1 + (2^m-1)(2^n-1) + sum_k C(m,k)C(n,k)k! + sum_{i,j>=2} C(m,i)C(n,j)ij, brute-force verified to 4x4 and giving 261,820,760 at 10x10 (pf7a p.85)",
+     "evidence": "data/checks-run.txt",
+     "assumptions": "Knuth's definition with |A|<=1 or |B|<=1 counted as complete and the empty relation included"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "The 9-tuple Maltsev stub (202) printed in pf7a p.105 generates P_3 but lacks four of its forkings ((5,2,3), (5,3,2), (6,0,3), (6,3,0)), so it is not a Maltsev stub as defined on p.104; Knuth's replacement for Volume 4 Fascicle 7 (err4f7.textxt:63, 26.09.04) adds 300033003 and 302103233 and has every forking: independent confirmation of that erratum",
+     "evidence": "data/stubs-run.txt; sources/knuth/errata/err4f7.textxt",
+     "assumptions": "P = closure of (201) under bitwise parity is Fig.120's relation (64 tuples, all quoted members present)"
+    },
+    {
+     "kind": "observation",
+     "statement": "Two summaries in inventory/errata/err4f7.textxt/p1-112.tsv misdescribe their targets: row err4f7.textxt:51 places eq. (140) 'on max-closed constraints' but (140) is in Theorem I's proof (implicational constraints, pf7a p.82); row err4f7.textxt:63 calls the replacement (202) tuples 'ternary' but they are over {0,1,2,3}",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz p.82, p.105; sources/knuth/errata/err4f7.textxt",
+     "assumptions": "not edited here (errata records are outside this investigation's paths)"
+    }
+   ],
+   "tools": [
+    "research/inventory/pf7a-tractable-csp/tools/checks.py",
+    "research/inventory/pf7a-tractable-csp/tools/polycount.py",
+    "research/inventory/pf7a-tractable-csp/tools/records.py",
+    "research/inventory/pf7a-tractable-csp/tools/stubs.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf7a-tractable-csp/"
   },
   {
    "path": "research/inventory/prefascicles-2a-2b/",

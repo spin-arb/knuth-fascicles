@@ -47,6 +47,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → implements | [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/) | (observed) | pf7a pp.52-53 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | → solves | [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/) | (provisional) | judgement: it establishes domain consistency or detects inconsistency, a partial solution of the CSP; second reading 2026-12-08, [`research/crosswalk/pf7a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf7a-facets-second-reader), p.52: kept provisional: second reader disagrees with 'solves': Algorithm D 'attempts to reduce the domains' and ends with wipeout or domain consistency (p.52); it does not compute the CSP's solutions, so 'computes the problem's answer' does not hold; its observed 'implements domain-filtering' already records its role |
+| ← required by | [Max-closed constraint](https://spin-arb.github.io/knuth-fascicles/concepts/max-closed-constraint/) | (observed) | pf7a p.83: solved by a weakened Algorithm D ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
