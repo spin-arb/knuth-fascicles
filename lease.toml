@@ -11,4 +11,4 @@ question = "Which of the 30 provisional err4f0 rows can be raised to observed by
 draws_on = ["research/errata/err4f0-draft-align@2e90db28414205ac372cd984073774c6fd1d373b", "research/errata/err4f5-pf5-upgrade@2e90db28414205ac372cd984073774c6fd1d373b"]
 checkpoint = "claude/project-thread-2y6bzq"
 base = "2e90db28414205ac372cd984073774c6fd1d373b"
-released = false
+released = true
