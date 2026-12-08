@@ -31,7 +31,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### Cost and measurements
 
 - **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 22 (draft pagination); provisional): Executed literally as printed: correct for every nonzero x when g = 4 (n = 16, all 65535 values) and on edge plus random words for g = 8 (n = 64) and g = 16 (n = 256). Answer 106's left-shift-free variant (t2 + t2 in place of t2 \<\< 1, final line replaced by a multiplication of t3 XOR (t3 \>\> g), masked with m) returned 2^(lambda x) on the same inputs.
-  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (95) as printed (p.22 render) correct for all 65535 x at g = 4 and edge plus random words at g = 8, 16; answer 106's variant (p.88 render) gives w & m = 2^(lambda x) on the same ranges ([`research/verify/pf1a-broadword-second-reader/tools/check_a.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/tools/check_a.py), [`research/verify/pf1a-broadword-second-reader/data/check_a-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/data/check_a-output.txt))
 
 ### Limitations
 
@@ -61,6 +61,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [broadword-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/broadword-operative-readback/) | `research/inventory/broadword-operative-readback/` | 3 observation, 2 operation, 1 obstruction | 1 |
+| [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | `research/verify/pf1a-broadword-second-reader/` | 4 observation | 3 |
 
 ## Classifications
 

@@ -39,7 +39,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 11 (draft pagination); observed): Lower bound: more than lg d nonshift steps when n = d 2^d \> 2 (Corollary L). No two-operation analogue of x & -x exists for the leftmost 1 (p.11).
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz) p.11
 - **theorem** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 11 (draft pagination); provisional): Lynch's test (58) was executed exhaustively on all pairs of positive 10-bit integers and on random 64-bit pairs, including pairs forced to share lambda. Derived remark: at x = y = 0 the test returns true although lambda 0 is undefined, so a caller must exclude 0.
-  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (58) exhaustive on positive 10-bit pairs, 1e5 random 64-bit pairs (half forced to share lambda), true at x = y = 0; (58) read on the p.11 render; stays provisional (our execution) ([`research/verify/pf1a-broadword-second-reader/tools/check_a.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/tools/check_a.py), [`research/verify/pf1a-broadword-second-reader/data/check_a-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/data/check_a-output.txt))
 
 ## Where it is treated
 
@@ -80,6 +80,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [pf1a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1a-facets-second-reader/) | `research/crosswalk/pf1a-facets-second-reader/` | 5 observation | 5 |
 | [broadword-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/broadword-operative-readback/) | `research/inventory/broadword-operative-readback/` | 3 observation, 2 operation, 1 obstruction | 1 |
 | [pf1a-bitwise](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1a-bitwise/) | `research/inventory/pf1a-bitwise/` | 6 observation, 3 next, 1 obstruction | 9 |
+| [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | `research/verify/pf1a-broadword-second-reader/` | 4 observation | 3 |
 
 ## Classifications
 

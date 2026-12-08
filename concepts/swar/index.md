@@ -42,7 +42,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### Cost and measurements
 
 - **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/), p. 19 (draft pagination); provisional): Ours: (87), (88), (89), answers 88, 90, 92 and 93 execute exactly over all 2^24 word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2\*10^5 random 64-bit pairs; the (94) multiplier a = #2040810204081 maps the 256 possible flag words to 256 distinct top bytes, so the 256-byte table is well defined.
-  Evidence: [`research/inventory/swar-byte-comparison/tools/swar.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py), 59 of 59 checks pass ([`research/inventory/swar-byte-comparison/data/swar-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/data/swar-run.txt))
+  Evidence: [`research/inventory/swar-byte-comparison/tools/swar.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/tools/swar.py), 59 of 59 checks pass ([`research/inventory/swar-byte-comparison/data/swar-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/swar-byte-comparison/data/swar-run.txt)); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (87), (88), (89), answers 88, 90, 92 and 93 exact over all 2^24 pairs at b = 4, n = 3, all byte pairs at all 8 positions of 64-bit words and 2e5 random pairs; (94)'s a maps the 256 flag patterns to 256 distinct top bytes; formulas read on the pp.19-21 and p.86 renders ([`research/verify/pf1a-broadword-second-reader/tools/check_b.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/tools/check_b.c), [`research/verify/pf1a-broadword-second-reader/data/check_b-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/data/check_b-output.txt))
 
 ## Where it is treated
 
@@ -83,6 +83,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [pf1a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1a-facets-second-reader/) | `research/crosswalk/pf1a-facets-second-reader/` | 5 observation | 5 |
 | [pf1a-bitwise](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1a-bitwise/) | `research/inventory/pf1a-bitwise/` | 6 observation, 3 next, 1 obstruction | 9 |
 | [swar-byte-comparison](https://spin-arb.github.io/knuth-fascicles/research/inventory/swar-byte-comparison/) | `research/inventory/swar-byte-comparison/` | 1 counterexample, 1 theorem, 1 errata-candidate, 1 observation, 1 derivation, 1 next | 1 |
+| [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1a-broadword-second-reader/) | `research/verify/pf1a-broadword-second-reader/` | 4 observation | 3 |
 
 ## Classifications
 
