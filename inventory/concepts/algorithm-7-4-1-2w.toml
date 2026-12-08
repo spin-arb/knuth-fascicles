@@ -12,8 +12,8 @@ relations = [
   { rel = "attributed-to", to = "person:robert-e-tarjan", standing = "observed", evidence = "pf12a:7.4.1.2 p.13 (sources/registry.tsv:fasc12a.ps.gz): Tarjan, IPL 3 (1974), 13-15" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)" },
-  { scheme = "msc2020", code = "05C40", match = "relatedMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+  { scheme = "msc2020", code = "05C85", match = "broadMatch", standing = "observed", evidence = "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.14: an extension of Algorithm T that finds the weak components in O(m+n); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" },
+  { scheme = "msc2020", code = "05C40", match = "relatedMatch", standing = "observed", evidence = "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.11, p.14: its output, weak components, is a connectivity notion; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:robert-e-tarjan

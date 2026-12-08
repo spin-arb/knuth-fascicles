@@ -11,7 +11,7 @@ relations = [
 facets = [
   { scheme = "wikidata", code = "Q2997928", match = "exactMatch", standing = "observed", evidence = "Wikidata Q2997928 rev 2538172054 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'connected component of a graph', description 'maximal subgraph of a given node-link graph within which every two vertices may be connected by a path'" },
   { scheme = "wikipedia", code = "en:Component_(graph_theory)", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q2997928 (rev 2538172054), title resolved by the Wikipedia API on 2026-12-04" },
-  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "provisional", evidence = "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity" }
+  { scheme = "msc2020", code = "05C40", match = "broadMatch", standing = "observed", evidence = "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.1: defined as the classes of reachability in 7.4.1.1; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none

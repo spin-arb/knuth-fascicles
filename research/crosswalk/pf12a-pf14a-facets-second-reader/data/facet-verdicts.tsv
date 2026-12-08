@@ -1,0 +1,38 @@
+concept	scheme	code	match	verdict	new_code	page	note
+algorithm-7-4-1-2d	wikidata	Q816319	closeMatch	agree		pf12a p.4, p.5	Algorithm D is one specific depth-first search (SGB format, PARENT/PRE/POST); the item is DFS in general, so close rather than exact
+algorithm-7-4-1-2d	msc2020	05C85	broadMatch	agree		pf12a p.4	an algorithm that traverses a digraph and builds an oriented spanning forest
+algorithm-7-4-1-2q	wikidata	Q907955	broadMatch	agree		pf12a p.3	Algorithm Q marks every vertex and visits every arc of g, one method of graph traversal
+algorithm-7-4-1-2q	msc2020	05C85	broadMatch	agree		pf12a p.3	a digraph search algorithm
+algorithm-7-4-1-2t	acm-ccs-2012	10010917	broadMatch	correct-code	10002950.10003624.10003633.10010917	pf12a p.10	the SKOS file publishes this concept as 10002950.10003624.10003633.10010917 (Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms), the dotted form every other CCS facet in the inventory uses; the bare 10010917 is Wikidata P2179's form and is not an identifier in the file; match strength agreed
+algorithm-7-4-1-2t	msc2020	05C85	broadMatch	agree		pf12a p.10	an algorithm determining the strong components of a digraph
+algorithm-7-4-1-2t	msc2020	68R10	broadMatch	agree		pf12a p.10, p.11	a linear-time graph algorithm with stated memory-access count, the computer-science side of graph theory
+algorithm-7-4-1-2t	msc2020	05C40	relatedMatch	agree		pf12a p.6, p.10	its output is the strong components, a connectivity notion; the algorithm itself is not connectivity theory, so related
+algorithm-7-4-1-2w	msc2020	05C85	broadMatch	agree		pf12a p.14	an extension of Algorithm T that finds the weak components in O(m+n)
+algorithm-7-4-1-2w	msc2020	05C40	relatedMatch	agree		pf12a p.11, p.14	its output, weak components, is a connectivity notion
+algorithm-7-5-1h	wikidata	Q730933	relatedMatch	agree		pf14a p.7	Dinitz's maximum-flow algorithm by shortest augmenting paths, improved by Even and Itai, is said to be essentially equivalent to Algorithm H in the bipartite-matching special case
+algorithm-7-5-1h	msc2020	05C70	broadMatch	agree		pf14a p.4	computes a maximum cardinality matching of a bipartite graph
+algorithm-7-5-1h	msc2020	05C85	broadMatch	agree		pf14a p.4, p.5	a graph algorithm (breadth-first dag construction, depth-first deconstruction)
+algorithm-7-5-1h	msc2020	68R10	broadMatch	agree		pf14a p.3, p.5	data-structure-level implementation and running time on graphs
+augmenting-path	msc2020	05C70	broadMatch	agree		pf14a p.1	alternating paths that enlarge a matching (Berge)
+bipartite-matching	msc2020	05C70	broadMatch	agree		pf14a p.0	matchings in a bipartite graph, maximum cardinality
+bipartite-matching	msc2020	05D15	broadMatch	agree		pf14a p.0	the page presents the same problem as a binary relation between two sets or a 0-1 matrix, the transversal-theory view
+bipartite-matching	msc2020	68R10	broadMatch	agree		pf14a p.0, p.4	treated as an algorithmic problem ('one of the great success stories of combinatorial algorithms')
+connected-component	msc2020	05C40	broadMatch	agree		pf12a p.1	defined as the classes of reachability in 7.4.1.1
+corollary-7-4-1-2s	msc2020	05C40	broadMatch	agree		pf12a p.9	characterises the strong components through the depth-first forest
+corollary-7-5-1k	msc2020	68W40	broadMatch	agree		pf14a p.5	a running-time bound O((M+N+E) sqrt s) for Algorithm H
+corollary-7-5-1k	msc2020	05C85	relatedMatch	agree		pf14a p.5	the analysed algorithm is a graph algorithm; the corollary itself is analysis
+depth-first-search	msc2020	05C85	broadMatch	agree		pf12a p.4	a digraph traversal method
+depth-first-search	msc2020	68R10	broadMatch	agree		pf12a p.4, p.16	presented for its usefulness in graph algorithms (Hopcroft and Tarjan)
+graph-search	msc2020	05C85	broadMatch	agree		pf12a p.3	the problem of visiting every vertex and arc of a digraph
+graph-search	msc2020	68R10	broadMatch	agree		pf12a p.3	posed for a digraph stored in SGB format
+lemma-7-4-1-2s	msc2020	05C40	broadMatch	agree		pf12a p.8	structure of the strong components of the seen-but-unsettled subgraph
+lemma-7-4-1-2w	msc2020	05C40	broadMatch	agree		pf12a p.12	a characterisation of weak connectedness by cuts
+strong-component	msc2020	05C40	broadMatch	agree		pf12a p.6	classes of mutual reachability; 'strongly connected'
+strong-component	msc2020	05C20	broadMatch	agree		pf12a p.6	defined for any digraph
+theorem-7-4-1-2d	msc2020	05C85	broadMatch	agree		pf12a p.6	classifies nontree arcs of a depth-first search by PRE and POST
+theorem-7-4-1-2t	msc2020	05C40	broadMatch	agree		pf12a p.9	identifies the leader of a sink strong component
+theorem-7-4-1-2t	msc2020	05C85	broadMatch	agree		pf12a p.9	a statement about a depth-first search's LOW values
+theorem-7-5-1h	msc2020	05C70	broadMatch	agree		pf14a p.5	bounds the current matching size against the maximum matching
+theorem-7-5-1h	msc2020	68W40	relatedMatch	agree		pf14a p.5	the bound drives Corollary K's running-time analysis; the theorem itself is about matchings
+weak-component	msc2020	05C40	broadMatch	agree		pf12a p.11	Knuth's weak equivalence classes, a connectivity notion
+weak-component	msc2020	05C20	broadMatch	agree		pf12a p.11	defined for digraphs, through reachability
