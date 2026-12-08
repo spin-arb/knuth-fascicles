@@ -1,0 +1,26 @@
+PASS O1 invariant (#0,#4): 400 random rational streams, every prefix; M1=x1, S1=0
+PASS O2 exact increment identity (#3): 5000 random rational (k, M_{k-1}, x_k)
+PASS O3 float orders differ (#3 'need not survive'): 10256/20000 binary64 trials give fl(d*(x-Mk)) != fl((k-1)*d*d/k); first (399, 161.91368056680858, -665.027629926455, 682118.0665115936, 682118.0665115935)
+PASS O4 proof steps (#5): 400 random streams: zero residual sum, shift -d/k, norm increase (k-1)d^2/k^2, new residual (k-1)d/k, total (k-1)d^2/k
+PASS O5 merge identity (#6): 1000 random block pairs (n,m<=15); singleton block = sequential recurrence
+PASS O6 merge proof (#7): each block's centered sum about the union mean = own sum + count*shift^2; shifts sum to nm d^2/(n+m)
+PASS O7 shifted formula (#8): 600 random streams and shifts c
+PASS O8 shift is not a guarantee (#8): binary64 shifted formula on the #9 data: c=1e12 gives 5.0, c=-1e12 gives -2147483648.0 (exact 5)
+PASS O9 binary64 example (#9): inputs exact=True; exact S=5; corrected update S=5.0; direct=0.0 (explicit left-to-right 0.0)
+PASS O10 overflow in x_k - M_{k-1} (#11): finite inputs -1.5e+308, 1.5e+308: step (2, -1.5e+308, 1.5e+308, inf)
+PASS O11 order dependence (#11): 2000/2000 random 7-sample streams give different (M,S) forward vs reversed; e.g. ((1000000.5090928687, 0.46998901620741856), (1000000.5090928687, 0.4699890161957435))
+PASS O12 unbiasedness (#1): 12 (distribution, n) cases, n=2..5: E[S_n/(n-1)] = Var exactly; S_n/n biased
+PASS O13 sample variance needs k>=2 (#1,#4): S1 = 0, so S1/(1-1) is 0/0; S1/1 = 0
+INFO O14 operation count (#10), read from err2 2.232 (15)-(16): (15) ominus, oslash, oplus = 3; (16) ominus, ominus, otimes, oplus = 4; 7 per sample, 6 if x_k ominus M_(k-1) is shared; state k, M, S; not a computation
+PASS F1 model and binade spacing (#0): 11 models (b in 2,3,10; p<=4), exponents -2..2: binade [b^e,b^(e+1)) has (b-1)b^(p-1) values spaced b^(e-p+1)
+PASS F2 adjacent gap <= eps0*a (#3): every adjacent positive pair in every model, incl. exponent boundaries
+PASS F3 corrected bound |x-round(x)| <= (eps0/2) min(|x|,|round x|) (#3, source 2.234): 458556 (x, chosen neighbour) points, 41 per gap incl. midpoint, both tie choices, both signs
+PASS F4 round(x)=x(1+delta), x=r(1+eta), |delta|,|eta|<=u (#4): same points
+PASS F5 midpoint attains bound at binade bottom (#3): b=2,p=3: x=9/2 between 4 and 5, error 1/2 = u*4 with u=1/8
+PASS F6 product bound (#5): exact grid u in {2^-k, 10^-j}, n<=50 with n u<1: (1+u)^n-1 <= nu/(1-nu), lower side 1-(1-u)^n also covered, random |d_i|<=u; 1/(1-u)-1 > u so reciprocals need own accounting
+PASS F7 binary64 product chains within bound (#5): 2000 chains of 19 multiplications: worst relative error 7.590e-16 <= (1+u)^19-1 = 2.109e-15
+PASS F8 cancellation (#6): 5000 near-equal decimal pairs: operand-rounding contribution <= u(|a|+|b|) always; rounded subtraction itself exact (Sterbenz); relative error of a-b up to 1.133e-04 vs u=1.110e-16
+PASS F9 binary64 eps0=2^-52, u=2^-53 (#7): radix 2, 53 digits, epsilon 2^-52; 20000 random normal-range rationals: worst |x-round x|/min = 1.0968e-16 <= 2^-53
+PASS F10 subnormals outside the relative bound (#1, #7): x = 1.5*2^-1074 rounds to 1e-323: relative error 0.3333333333333333 >> 2^-53
+INFO F11 overflow (#1): float(1.125*2^1025) -> OverflowError (integer division result too large for a float); the model is stated away from overflow
+SUMMARY 23 of 23 checks pass
