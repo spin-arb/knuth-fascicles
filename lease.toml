@@ -10,4 +10,4 @@ programmes = ["open-questions"]
 question = "pf8a exercise 225 [46]: does SB(m,3) have a Hamiltonian cycle for every m>1, by a uniform construction? Establish the free literature status (de Bruijn successor rules whose next symbol is x1 or x1+1) and gather computational evidence: cycles for each m to a stated bound and any explicit rule verified over a range."
 checkpoint = "claude/project-thread-rnw4ip"
 base = "2c55a1058ff2529df413ec6145ed3704f8e28df0"
-released = false
+released = true
