@@ -1,0 +1,14 @@
+id = "errata-resolution--v1-v3-answer-numbering"
+holder = "claude-code"
+instance = "c71b00652ba97c38"
+session = "36ef6fee7f50"
+claimed_at = "2026-12-08T12:58:39+00:00"
+expires = "2026-12-08T16:58:39+00:00"
+owned_paths = ["research/errata/v1-v3-answer-numbering/", "inventory/errata/err1.textxt/", "inventory/errata/all1-pre.ps.gz/", "inventory/errata/all1-prepre.ps.gz/", "inventory/errata/err2.textxt/", "inventory/errata/all2-pre.ps.gz/", "inventory/errata/all2-prepre.ps.gz/", "inventory/errata/err3.textxt/", "inventory/errata/all3-pre.ps.gz/", "inventory/errata/all3-prepre.ps.gz/"]
+mechanisms = ["errata:v1-v3-answer-pages:pooled-numbering"]
+programmes = ["errata-resolution"]
+question = "Pooling every observed answer row and answer-page anchor across the three lists of each edition (Volume 1 3rd ed., Volume 2 3rd ed., Volume 3 2nd ed.), and adding the within-section answer-numbering order, which provisional answer-page rows of err1/2/3, all1/2/3-pre and all1/2/3-prepre are decided to exactly one section, and do any current placements contradict it?"
+draws_on = ["research/errata/v1-v3-contents-units@27f536c9814102a6274e9020b956974073e4e192", "research/errata/all1-prepre-resolution@27f536c9814102a6274e9020b956974073e4e192", "research/errata/all2-prepre-resolution@27f536c9814102a6274e9020b956974073e4e192", "research/errata/all3-prepre-resolution@27f536c9814102a6274e9020b956974073e4e192"]
+checkpoint = "claude/project-thread-7k2f5r"
+base = "27f536c9814102a6274e9020b956974073e4e192"
+released = false
