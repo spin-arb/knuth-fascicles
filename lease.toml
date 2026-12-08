@@ -1,0 +1,13 @@
+id = "errata-resolution--v3e1-contents-units"
+holder = "claude-code"
+instance = "d8b3757d32e57f49"
+session = "ecb50fe8eddb"
+claimed_at = "2026-12-08T11:49:03+00:00"
+expires = "2026-12-08T19:49:03+00:00"
+owned_paths = ["research/errata/v3e1-contents-units/", "research/errata/v3e1-contents-units", "inventory/errata/err3-1e.ps.gz", "inventory/units/v3e1"]
+mechanisms = ["errata:err3-1e.ps.gz:v3e1-contents"]
+programmes = ["errata-resolution"]
+question = "Does a free contents scan of Volume 3 1st edition (1973) exist, and if so, which of err3-1e's 302 work-level and 145 Chapter-5 rows does it place in a section?"
+checkpoint = "claude/project-thread-rik70f"
+base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
+released = false
