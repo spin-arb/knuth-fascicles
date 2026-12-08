@@ -11,4 +11,4 @@ question = "Which concepts does the pf4b history of combinatorial generation (7.
 draws_on = ["research/inventory/pf4b-history@fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"]
 checkpoint = "claude/project-thread-0b7pg9"
 base = "fe398aa2b7d9b1ef6c67d9691fded8a3999920e3"
-released = false
+released = true
