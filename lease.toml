@@ -11,4 +11,4 @@ question = "Resolve every entry of Knuth's earliest Volume 2 3rd-edition errata 
 draws_on = ["research/errata/all2-pre-resolution@686c575e255f55943001d35224029568b26a7738"]
 checkpoint = "claude/project-thread-x0ywz0"
 base = "686c575e255f55943001d35224029568b26a7738"
-released = false
+released = true
