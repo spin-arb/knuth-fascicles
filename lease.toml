@@ -7,4 +7,4 @@ expires = "2026-12-08T13:05:11+00:00"
 owned_paths = []
 mechanisms = ["concepts:dangling-relation-targets", "concepts:pf3b-semantic-terms"]
 base = "e6409b18db196511c6b4c559073440c15dd1007f"
-released = false
+released = true
