@@ -11,4 +11,4 @@ question = "Resolve every entry of Knuth's 2011-2021 Volume 3 list all3-pre.ps.g
 draws_on = ["errata-v2-v3-earlier-changes@686c575e255f55943001d35224029568b26a7738"]
 checkpoint = "claude/project-thread-z6mrno"
 base = "686c575e255f55943001d35224029568b26a7738"
-released = false
+released = true
