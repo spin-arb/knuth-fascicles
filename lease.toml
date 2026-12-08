@@ -11,4 +11,4 @@ question = "Resolve the front-matter (roman-page) and Chapter 1 text-page entrie
 draws_on = ["research/errata/all1-prepre-resolution@d2f746dcf23423cd70998537467d6ff57df191f0"]
 checkpoint = "claude/project-thread-q6f4lu"
 base = "d2f746dcf23423cd70998537467d6ff57df191f0"
-released = false
+released = true
