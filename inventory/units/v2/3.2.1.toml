@@ -1,0 +1,18 @@
+id = "v2:3.2.1"
+work = "v2"
+section = "3.2.1"
+title = "The Linear Congruential Method"
+parent = "v2:3.2"
+pages = "10-26"
+editions = ["v2 3rd ed. (1997), pagination as in the scanned contents"]
+incorporated_into = ""
+algorithms = []
+programs = []
+theorems = []
+exercises = { count = "unknown", ranges = [] }
+defines = []
+uses = []
+cross_refs = []
+standing = "observed"
+evidence = ["sources/registry.tsv:v2-contents-scan"]
+notes = """Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown."""

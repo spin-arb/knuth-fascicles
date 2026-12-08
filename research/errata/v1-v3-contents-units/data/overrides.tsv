@@ -1,0 +1,12 @@
+id	unit	item	standing	reason
+err1.textxt:120	keep	keep	keep	the head names the quotation heading the Answers; p.465 is the page before the first answer page (466) the contents give, so the epigraph page precedes the listed start and the contents cannot decide it
+err1.textxt:121	keep	keep	keep	as err1.textxt:120 (Lewis Carroll quotation on the same epigraph page)
+err2.textxt:75	v2:answers	keep	provisional	the quotation sits on p.537, the page before the first answer page (538); by the Volume 1 parallel (err1.textxt:120-121) it is the Answers' epigraph page, not the end of 4.7
+err1.textxt:107	v1:2.3.4.6	v1:2.3.4.6:ex-2	observed	exercise 2 on p.408, the start page of 2.3.5 (408-424): 2.3.5's exercises are at its end, so the exercise closes 2.3.4.6 (406-408)
+err3.textxt:13	v3:5.3.1	v3:5.3.1:ex-37	observed	a new exercise 37 on p.197, the start page of 5.3.2 (197-207): 5.3.2's exercises are at its end, so the new exercise closes 5.3.1 (180-197)
+err2.textxt:55	keep	keep	keep	the Hofstadter quotation opens 4.5 on p.330, where 4.5 and 4.5.1 both start; the row's unit v2:4.5 is the entry starting there
+err2.textxt:24	v2:3.6	v2:3.6:ex-5	observed	the head names a new rating for exercise 5 on p.190, inside 3.6 (184-194)
+err3.textxt:47	v3:5.3.1	v3:5.3.1:ans-37	observed	the entry itself names the new exercise 37 added on p.197, which the contents place in 5.3.1 (err3.textxt:13)
+err3.textxt:44	v3:5.3.1	v3:5.3.1:ans-28	provisional	answers on p.657 numbered below 37 and immediately preceding 5.3.1's answer 37 (p.658), on S(n)-type optimum sorting questions, the subject of 5.3.1; no answer-page span is free
+err3.textxt:45	v3:5.3.1	v3:5.3.1:ans-31	provisional	as err3.textxt:44
+err3.textxt:46	v3:5.3.1	v3:5.3.1:ans-32	provisional	as err3.textxt:44
