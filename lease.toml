@@ -11,4 +11,4 @@ question = "Place the 211 v1e2:answers rows of err1-2e (Volume 1, 2nd edition) i
 draws_on = ["research/errata/err1-2e-resolution@3aa6db6ada7b328050efb1e2f779c8b125db8ba7", "research/errata/err2-2e-answer-pairing@3aa6db6ada7b328050efb1e2f779c8b125db8ba7"]
 checkpoint = "claude/project-thread-oy46tt"
 base = "3aa6db6ada7b328050efb1e2f779c8b125db8ba7"
-released = false
+released = true
