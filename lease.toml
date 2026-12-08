@@ -11,4 +11,4 @@ question = "Which concepts of pf7a Section 7.2.2.3 pp.79-106 (tractable families
 draws_on = ["inventory/concepts/constraint-satisfaction-problem.toml@1d367d0d1f0fcfca81d2dc9148fab5ce756d6fc2"]
 checkpoint = "claude/project-thread-w0r95q"
 base = "1d367d0d1f0fcfca81d2dc9148fab5ce756d6fc2"
-released = false
+released = true
