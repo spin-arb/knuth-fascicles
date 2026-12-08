@@ -10,4 +10,4 @@ programmes = ["classification-crosswalk"]
 question = "Do the provisional MSC2020 placements of the 7.1.4 (pre-fascicle 1b, binary decision diagrams) concept records hold on a second reading against the pinned MSC_2020.csv scope text, and which can be raised to observed, corrected, or left provisional?"
 checkpoint = "claude/project-thread-x15fci"
 base = "03c305fad91742662fdea27bd8f484040db2eb2e"
-released = false
+released = true
