@@ -11,4 +11,4 @@ question = "Carry the concept records keyed only to pf0a/pf0b/pf0c/pf1a/pf1b dra
 draws_on = ["research/inventory/v4a-printed-units@e668a14d8a304a590877a8f5ff6f1533685dff79", "research/inventory/v4f0-published-unit-records@e668a14d8a304a590877a8f5ff6f1533685dff79", "research/inventory/v4f1-printed-units@e668a14d8a304a590877a8f5ff6f1533685dff79", "research/inventory/printed-pf7a-concept-locators@e668a14d8a304a590877a8f5ff6f1533685dff79", "research/inventory/unit-concept-backfill@e668a14d8a304a590877a8f5ff6f1533685dff79"]
 checkpoint = "claude/project-thread-swbg47"
 base = "e668a14d8a304a590877a8f5ff6f1533685dff79"
-released = false
+released = true
