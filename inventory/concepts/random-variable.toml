@@ -1,0 +1,17 @@
+id = "random-variable"
+label = "Random variable"
+aliases = []
+type = "mathematical-object"
+summary = """A function assigning a value to every atomic event of a probability space; written in uppercase, its values in lowercase, with Pr(X = x) the total probability of the atomic events mapped to x."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Pr(X = x) = sum over w in Omega of Pr(w)[X(w) = x].", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
+  { kind = "example", text = "The top card T of a shuffled pack, with Pr(T = Q-spades) = 1/52; its face value and suit are independent random variables.", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
+  { kind = "definition", text = "A binary random variable [A] records the truth of an event A, and E[A] = Pr(A).", at = "pf5a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.2" },
+]
+relations = [
+  { rel = "requires", to = "probability-space", standing = "observed", evidence = "pf5a:mpr p.1 (sources/registry.tsv:fasc5a.ps.gz): random variables are functions on the atomic events" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

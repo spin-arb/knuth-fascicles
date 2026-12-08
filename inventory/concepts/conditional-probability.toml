@@ -1,0 +1,17 @@
+id = "conditional-probability"
+label = "Conditional probability"
+aliases = ["chain rule for conditional probability"]
+type = "mathematical-object"
+summary = """Pr(A | B) = Pr(A and B)/Pr(B), taken to be Pr(A) when Pr(B) = 0; it gives the probabilities in the world where B is true, and is what lets an analysis follow an algorithm into states with different probabilities."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "Pr(A | B) = Pr(A intersect B)/Pr(B) when Pr(B) > 0, otherwise Pr(A).", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1 (definition begins p.1 and ends p.2)" },
+  { kind = "formula", text = "Pr(A) = Pr(A | B) Pr(B) + Pr(A | not-B) Pr(not-B).", at = "pf5a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.2" },
+  { kind = "formula", text = "Chain rule: Pr(A1 intersect ... intersect An) = Pr(A1) Pr(A2 | A1) ... Pr(An | A1 intersect ... intersect A(n-1)).", at = "pf5a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.14 (exercise 14, headed with Thomas Bayes, 1763)" },
+]
+relations = [
+  { rel = "requires", to = "probability-space", standing = "observed", evidence = "pf5a:mpr p.2 (sources/registry.tsv:fasc5a.ps.gz): conditioning rescales a probability space" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

@@ -20,7 +20,9 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "05B40", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
-  { scheme = "msc2020", code = "90C10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals" }
+  { scheme = "msc2020", code = "90C10", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals" },
+  { scheme = "wikidata", code = "Q1192100", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'set cover problem' (classical problem in combinatorics), enwiki sitelink en:Set_cover_problem, fetched from Special:EntityData rev 2361565883 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: MCC contains the classical set cover problem" },
+  { scheme = "wikipedia", code = "en:Set_cover_problem", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q1192100 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: MCC contains the classical set cover problem" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: set-cover-problem

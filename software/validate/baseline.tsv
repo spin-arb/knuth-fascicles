@@ -4,7 +4,6 @@ path	rule	detail
 inventory/concepts/algorithm-7-2-2-1c-dollar.toml	concept-ref	relations[3] implements 'branch-and-bound' has no concept record
 inventory/concepts/algorithm-7-2-2-1c-dollar.toml	concept-ref	relations[4] requires 'heap' has no concept record
 inventory/concepts/algorithm-7-2-2-1n.toml	concept-ref	relations[2] implements 'bitwise-operations' has no concept record
-inventory/concepts/backtrack-cost-estimation.toml	concept-ref	relations[2] specialises 'importance-sampling' has no concept record
 inventory/concepts/bidirected-graph.toml	concept-ref	relations[0] generalises 'directed-graph' has no concept record
 inventory/concepts/combination.toml	concept-ref	relations[0] specialises 'multiset-permutation' has no concept record
 inventory/concepts/dancing-links.toml	concept-ref	relations[4] requires 'doubly-linked-list' has no concept record

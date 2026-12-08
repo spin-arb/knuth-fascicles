@@ -18,7 +18,7 @@ relations = [
   { rel = "applied-to", to = "boolean-chain", standing = "observed", evidence = "pf0c p.6 (sources/registry.tsv:fasc0c.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" },
-  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20..., re-fetched and digest-matched 2026-12-06); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "68Q06", match = "relatedMatch", standing = "observed", evidence = "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.5, p.6: evaluation in n registers by steps x_j <- x_j op x_k; Cm(f) versus the chain cost C(f); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" },
+  { scheme = "msc2020", code = "06E30", match = "relatedMatch", standing = "observed", evidence = "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0c (sources/registry.tsv:fasc0c.ps.gz, sha256 413e1f3b…) p.6: backward computation on truth tables of Boolean functions; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0c-facets-second-reader)" }
 ]
 merged_into = ""

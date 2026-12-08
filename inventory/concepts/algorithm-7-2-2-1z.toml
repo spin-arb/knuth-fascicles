@@ -23,7 +23,9 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "68P05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q8069463", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Zero-suppressed decision diagram' (kind of binary decision diagram), enwiki sitelink en:Zero-suppressed_decision_diagram, fetched from Special:EntityData rev 2568977732 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: its output is a ZDD of all solutions" },
+  { scheme = "wikipedia", code = "en:Zero-suppressed_decision_diagram", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q8069463 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: its output is a ZDD of all solutions" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:m-nishino

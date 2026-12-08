@@ -1,0 +1,26 @@
+facets re-checked in records and authority files: 37/37
+ok   pf12a p.1: the equivalence classes of this relation are the connected components
+ok   pf12a p.3: visit every vertex and every arc of a graph
+ok   pf12a p.3: marks every vertex and visits every arc of g
+ok   pf12a p.4: called depth-first search, which turns out to be far more useful
+ok   pf12a p.4: uses a subset of g's arcs to construct an oriented spanning forest
+ok   pf12a p.6: The nontree arcs can in fact be easily classified by looking at PRE and POST
+ok   pf12a p.6: are called the strong components of g
+ok   pf12a p.8: Then the leftmost element of each Sj
+ok   pf12a p.9: Then the vertices of Cj are
+ok   pf12a p.9: v is the leader of the current sink component if and only if LOW(v) = PRE(v)
+ok   pf12a p.10: this algorithm determines the strong components of g
+ok   pf12a p.11: Algorithm T makes at most 6m + 14n accesses
+ok   pf12a p.11: equivalence classes are called the weak components of g
+ok   pf12a p.12: A nonempty digraph is weakly connected if and only if
+ok   pf12a p.14: this algorithm extends Algorithm T by also identifying g's weak components
+ok   pf12a p.16: The fact that depth-first search is extremely useful for graph algorithms
+ok   pf12a p.34: According to Lemma S, a new strong component should be identified
+ok   pf14a p.0: It's the same concept as a binary relation between two sets X and Y
+ok   pf14a p.0: one of the great success stories of combinatorial algorithms
+ok   pf14a p.1: an augmenting path, because it allows us to improve
+ok   pf14a p.4: computes a maximum cardinality matching
+ok   pf14a p.5: the size of the current matching is at least
+ok   pf14a p.5: Every time a dag is constructed, the value of L increases
+ok   pf14a p.7: led to a procedure that is essentially equivalent to Algorithm H
+page probes: 24/24

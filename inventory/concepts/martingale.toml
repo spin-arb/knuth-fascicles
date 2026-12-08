@@ -1,0 +1,20 @@
+id = "martingale"
+label = "Martingale"
+aliases = ["martingale with respect to a sequence", "De Moivre's martingale", "Fibonacci martingale"]
+type = "mathematical-object"
+summary = """A sequence of real random variables Z0, Z1, ... with E(Z(n+1) | Z0, ..., Zn) = Zn, or defined from auxiliary variables Xn with Zn a function of X0..Xn and E(Z(n+1) | X0, ..., Xn) = Zn. Equality of expectations that nonetheless yields tail inequalities, which is why MPR makes it central to the analysis of algorithms."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "E(Z(n+1) | Z0, ..., Zn) = Zn for all n >= 0, assuming the E Zn are well defined; with respect to a sequence Xn: Zn is a function of X0..Xn and E(Z(n+1) | X0, ..., Xn) = Zn.", at = "pf5a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.6" },
+  { kind = "theorem", text = "Martingales and fair sequences correspond: differences Yn = Zn - Z(n-1) of a martingale are fair, and partial sums of a fair sequence form a martingale (exercise 77 relates the two definitions).", at = "pf5a:p7", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.7" },
+  { kind = "history", text = "Named after a classic betting strategy (exercise 67); featured and developed by J. L. Doob, Stochastic Processes (Wiley, 1953).", at = "pf5a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.6" },
+  { kind = "example", text = "De Moivre's martingale: for independent coin tosses with Pr(heads) = p, q = 1 - p, Zn = (q/p)^(2(X1 + ... + Xn) - n).", at = "pf5a:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.19 (exercise 79; answer p.38 cites The Doctrine of Chances (1718))" },
+  { kind = "example", text = "For random binary search trees built from uniform deviates, the level generating function of external nodes divided by the insertion-cost generating function g(n+1)(z) is a martingale.", at = "pf5a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 120)" },
+]
+relations = [
+  { rel = "requires", to = "conditional-expectation", standing = "observed", evidence = "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): defined by conditional expectations" },
+  { rel = "attributed-to", to = "person:j-l-doob", standing = "observed", evidence = "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Stochastic Processes (1953)" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

@@ -21,6 +21,8 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "68P05", match = "broadMatch", standing = "observed", evidence = "MSC2020 'Data structures'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement" },
+  { scheme = "wikidata", code = "Q798554", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: undoing state changes in backtracking" },
+  { scheme = "wikipedia", code = "en:Backtracking", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: undoing state changes in backtracking" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:robert-w-floyd (persons are not yet modelled as records)

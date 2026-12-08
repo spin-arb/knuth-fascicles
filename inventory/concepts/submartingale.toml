@@ -1,0 +1,16 @@
+id = "submartingale"
+label = "Submartingale and supermartingale"
+aliases = ["supermartingale"]
+type = "mathematical-object"
+summary = """E(Z(n+1) | Z0, ..., Zn) >= Zn (sub) or <= Zn (super); a martingale is both. Convex functions of martingales are submartingales, which makes them common."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A submartingale satisfies E(Z(n+1) | Z0, ..., Zn) >= Zn, a supermartingale the reverse; expectations increase (respectively decrease) with n. The names are the reverse of what one might expect.", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8" },
+  { kind = "theorem", text = "If Zn is a martingale and f is convex then f(Zn) is a submartingale (exercise 84): so are |Zn|, max(Zn, c), Zn^2 and e^Zn, and for positive Zn also Zn^3, 1/Zn, ln(1/Zn) and Zn ln Zn.", at = "pf5a:p8", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.8" },
+]
+relations = [
+  { rel = "generalises", to = "martingale", standing = "observed", evidence = "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): a martingale is both a sub- and a supermartingale" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

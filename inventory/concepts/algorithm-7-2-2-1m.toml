@@ -23,7 +23,9 @@ relations = [
   { rel = "attributed-to", to = "person:wei-hwa-huang", standing = "observed", evidence = "pf5c:7.2.2.1 p.59 (sources/registry.tsv:fasc5c.ps.gz): independent 2007 generalisation of Algorithm X that preceded the current form" }
 ]
 facets = [
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q2393251", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: dancing links for MCC problems" },
+  { scheme = "wikipedia", code = "en:Dancing_links", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q2393251 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: dancing links for MCC problems" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:wei-hwa-huang

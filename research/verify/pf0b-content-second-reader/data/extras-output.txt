@@ -1,0 +1,16 @@
+1. monotone self-dual n=6: 2646; threshold among them: 1684
+   threshold ones written to thr6.txt for classes in orb6.c
+2. n=5 monotone 7581, LP-threshold (positive threshold) 3287
+3. n=3 NPN classes 14, sizes sorted [2, 2, 6, 6, 8, 8, 16, 16, 24, 24, 24, 24, 48, 48]
+   representative class sizes: 0 2, x 6, x&y 24, x^y 6, x&y&z 16, x^y^z 2, x&(y|z) 48, x&(y^z) 24, x^(y&z) 24, (x&y)|(~x&z) 24, (x|y)&(x^z) 48, (x^y)|(x^z) 8, <xyz> 8, S1(x,y,z) 16
+4. n=3: 104 threshold functions, Chow parameters unique among all 256: True
+4. n=4: 1882 threshold functions, Chow parameters unique among all 65536: True
+5. n=1: Horn-CNF-definable == AND-closed: True (4); 2CNF-definable == median-closed: True (4)
+5. n=2: Horn-CNF-definable == AND-closed: True (14); 2CNF-definable == median-closed: True (16)
+5. n=3: Horn-CNF-definable == AND-closed: True (122); 2CNF-definable == median-closed: True (166)
+6. n=0: AND-closed 2, containing 1..1: 1, ratio 2.0
+6. n=1: AND-closed 4, containing 1..1: 2, ratio 2.0
+6. n=2: AND-closed 14, containing 1..1: 7, ratio 2.0
+6. n=3: AND-closed 122, containing 1..1: 61, ratio 2.0
+6. n=4: AND-closed 4960, containing 1..1: 2480, ratio 2.0
+2b. example not reachable with |w| <= 4

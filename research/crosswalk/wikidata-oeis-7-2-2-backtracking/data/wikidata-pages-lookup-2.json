@@ -1,0 +1,70 @@
+{
+ "by_title": {
+  "DRAT": null,
+  "Lanford pairing": null,
+  "Minimum remaining values": null,
+  "Monte Carlo tree search": "Q11785332",
+  "Narcissistic number": "Q777616",
+  "Random satisfiability": null,
+  "Resolution refutation": null,
+  "Satisfiability threshold conjecture": null,
+  "Set partitioning": null,
+  "Skeleton multiplication": null,
+  "Stanford GraphBase": null,
+  "Transfer matrix method (combinatorics)": null,
+  "Transfer-matrix method (combinatorics)": null,
+  "Transfer-matrix method (statistical mechanics)": "Q7833983",
+  "ZDD": "Q8069463"
+ },
+ "endpoints": [
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T00:46:06Z",
+ "items": {
+  "Q11785332": {
+   "aliases": [
+    "Monte-Carlo tree search",
+    "MCTS"
+   ],
+   "description": "heuristic search algorithm based on random sampling",
+   "enwiki": "Monte Carlo tree search",
+   "id": "Q11785332",
+   "label": "Monte Carlo tree search",
+   "lastrevid": 2551249036,
+   "modified": "2026-09-30T09:20:41Z"
+  },
+  "Q777616": {
+   "aliases": [
+    "Armstrong number",
+    "pluperfect digital invariant",
+    "plus perfect number",
+    "PPDI"
+   ],
+   "description": "integer expressible as the sum of the (number of digits)th power of each of its digits",
+   "enwiki": "Narcissistic number",
+   "id": "Q777616",
+   "label": "narcissistic number",
+   "lastrevid": 2481126510,
+   "modified": "2026-04-13T19:54:06Z"
+  },
+  "Q7833983": {
+   "aliases": [],
+   "description": "mathematical technique",
+   "enwiki": "Transfer-matrix method (statistical mechanics)",
+   "id": "Q7833983",
+   "label": "Transfer-matrix method",
+   "lastrevid": 2472841786,
+   "modified": "2026-03-17T08:04:09Z"
+  },
+  "Q8069463": {
+   "aliases": [],
+   "description": "kind of binary decision diagram",
+   "enwiki": "Zero-suppressed decision diagram",
+   "id": "Q8069463",
+   "label": "Zero-suppressed decision diagram",
+   "lastrevid": 2568977732,
+   "modified": "2026-11-14T01:58:45Z"
+  }
+ }
+}

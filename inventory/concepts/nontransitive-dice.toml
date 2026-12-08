@@ -1,0 +1,19 @@
+id = "nontransitive-dice"
+label = "Nontransitive dice"
+aliases = ["Fibonacci dice", "Lake Wobegon dice", "Nontransitive Bingo", "NanoBingo"]
+type = "puzzle"
+summary = """Three dice A, B, C with A beating B, B beating C and C beating A, each with probability 5/9 in MPR's first example; Fibonacci-sized dice approach the optimum 1/phi. Related exercises give Lake Wobegon dice (each likelier than not to beat the average) and a nontransitive Bingo."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "example", text = "Three six-sided dice with Pr(A > B) = Pr(B > C) = Pr(C > A) = 5/9; part (b) asks for dice exceeding 5/9; Fibonacci dice with Fm faces achieve F(m-1)/Fm for two pairs and F(m-1)/Fm +- 1/Fm^2 for the third.", at = "pf5a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.12 (exercise 1)" },
+  { kind = "theorem", text = "min(Pr(A > B), Pr(B > C), Pr(C > A)) < 1/phi for any number of faces, so the Fibonacci construction is asymptotically optimal.", at = "pf5a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.12 (exercise 2)" },
+  { kind = "construction", text = "Fibonacci dice: A has F(m-2) faces 1 and F(m-1) faces 4, B has Fm faces 3, C has F(m-1) faces 2 and F(m-2) faces 5; Pr(C > A) = F(m-2)F(m+1)/Fm^2 with F(m-2)F(m+1) = F(m-1)Fm - (-1)^m. Part (b) has a unique solution using at most six spots per face.", at = "pf5a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.27 (answer 1)" },
+  { kind = "history", text = "R. P. Savage, Jr., AMM 101 (1994), 429-436 (n faces give 1/phi - O(1/n)); J. Buhler, R. Graham and A. Hales, AMM 125 (2018), 387-399.", at = "pf5a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.27 (answer 1)" },
+  { kind = "example", text = "Lake Wobegon dice: three dice each beating the average of the three rolls with probability at least 16/27 (exercise 3); Nontransitive Bingo on NanoBingo cards (exercise 4).", at = "pf5a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.12 (exercises 3-4)" },
+]
+relations = [
+  { rel = "attributed-to", to = "person:r-p-savage", standing = "observed", evidence = "pf5a:mpr p.27 (sources/registry.tsv:fasc5a.ps.gz): answer 1" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

@@ -10,7 +10,8 @@ relations = [
   { rel = "attributed-to", to = "person:alan-turing", standing = "provisional", evidence = "pf9b p.6 margin index hints: Bombe; involution; Turing; Welchman" }
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Bombe", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "wikipedia", code = "en:Bombe", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" },
+  { scheme = "wikidata", code = "Q480476", match = "exactMatch", standing = "provisional", evidence = "Wikidata item 'Bombe' (codebreaking device created at Bletchley Park (United Kingdom)), enwiki sitelink en:Bombe, fetched from Special:EntityData rev 2514298469 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Bombe facet (exactMatch)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:alan-turing

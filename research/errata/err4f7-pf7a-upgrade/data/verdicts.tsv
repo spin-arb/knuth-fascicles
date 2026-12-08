@@ -1,0 +1,48 @@
+id	rule	draft	draft_folio	read	standing	changed
+err4f7.textxt:5	none	pf7a	iv	the draft preface prints its acknowledgments on folio iv, not v; the entry adds a new sentence and replaces nothing, so the printed preface page has no draft anchor	provisional	none
+err4f7.textxt:6	b	pf7a	vi	"line 5 of folio vi ends the pointer to prefascicle 12a with ""fasc12a.ps.gz"""	observed	standing
+err4f7.textxt:11	b	pf7a	ix	"line 20 of folio ix ends the pointer to prefascicle 14a with ""fasc14a.ps.gz"""	observed	standing
+err4f7.textxt:16	anchor	pf7a	xiii	draft contents on folio xiii end with Index and Glossary at 264, the item the new Breaking News entry follows	observed	standing
+err4f7.textxt:17	b	pf7a	3	lines -10 to -4 of folio 3 are the seven-line constant-relation paragraph in its old form (digraph (V,A), u->v, 'if b isn't reachable from a')	observed	standing
+err4f7.textxt:23	b	pf7a	22	line -15 of folio 22 (two display-fragment lines of the text layer discounted) gives the row differences with index (j-1) mod r	observed	standing
+err4f7.textxt:29	b	pf7a	37	"the third-from-last paragraph of folio 37 (Solnon's survey) cites LNCS 11510 (2019), 1-13 followed by a comma"	observed	standing
+err4f7.textxt:33	b	pf7a	44	line -16 of folio 44 is the first row of running times, beginning 249 Mmu	observed	standing
+err4f7.textxt:34	b	pf7a	45	bottom line of folio 45 gives the backtrack tree for Sb4(5) as about 10^17 nodes	observed	standing
+err4f7.textxt:35	b	pf7a	48	lines 8-10 of folio 48 read '3 + 3 + 1 preclusion clauses', 'and also 011; so one more preclusion clause' and the single-clause display (86)	observed	standing
+err4f7.textxt:37	b	pf7a	54	line 7 of folio 54 gives the exact-cover search tree as 193,021,021 nodes	observed	standing
+err4f7.textxt:40	b	pf7a	55	line -5 of folio 55 has domains D2 and D3 still {0,1,2,3,4}	observed	standing
+err4f7.textxt:45	b	pf7a	72	line -12 of folio 72 (Algorithm S preamble) has SS[s] for 0 <= s < T0	observed	standing
+err4f7.textxt:68	b	pf7a	112	line -19 of folio 112 has Dx = Dy = Dz = [1..4] reduced to Dy = [1..1] and Dz = [3..4]	observed	standing
+err4f7.textxt:82	b	pf7a	123	line 3 of folio 123 (exercise 109(a)) lists L0 in the old order 12-2a0, 12-a0-a1, 11-2a1, 11-a1-a0	observed	standing
+err4f7.textxt:130	b	pf7a	163	bottom line of folio 163 (answer 30) sets up a (2m+1) x (2n+1) x (2t+1) array	observed	standing
+err4f7.textxt:131	b	pf7a	164	lines 2-10 of folio 164 are the old Second/Third/Fourth marking steps, bounding k > 2t	observed	standing
+err4f7.textxt:153	b	pf7a	172	page image: the chart's third column ends m in B, m succ C and the fourth m in C, m succ B	observed	standing
+err4f7.textxt:158	b	pf7a	176	line 2 of folio 176 has S' a (d, m-2d+2)-set	observed	standing
+err4f7.textxt:163	b	pf7a	177	the display on line 2 of folio 177 has the rows beginning 22 21 0 27 13 and 39 36 2 34 7 25 32	observed	standing
+err4f7.textxt:188	b	pf7a	191	page image: line 1 of folio 191 opens with the exponent (p^3-2)v	observed	standing
+err4f7.textxt:191	b	pf7a	193	line 7 of folio 193 (a margin-only text-layer line discounted) has t' = x_ih	observed	standing
+err4f7.textxt:233	b	pf7a	210	line 4 of folio 210 (Support encoding) asserts (u_j-bar or v_1 or ... or v_{d-1})	observed	standing
+err4f7.textxt:242	b	pf7a	217	page image: line 7 of folio 217 defines S as the sum of (1-pq^j)^d/p	observed	standing
+err4f7.textxt:254	b	pf7a	221	line -2 of folio 221 maps ij to (m-i+j+delta, i+j-delta)/2	observed	standing
+err4f7.textxt:257	b	pf7a	223	lines 2-6 of folio 223 are the first display of toroidal constructions (d=1, 2, 3, 4, 9, 11)	observed	standing
+err4f7.textxt:321	none	pf7a	263	folio 263 (answers to puzzles in the answers) has pictures for answers 69(b), 293, 294 and 297 only; the new answer for answer 296 has no draft anchor	provisional	none
+err4f7.textxt:322	b	pf7a	263	folio 263 carries the former 9 x 9 grids marked '(see answer 297)' that the entry replaces	observed	standing
+err4f7.textxt:323	none	pf7a	263	new answer keyed to new exercise 487; no draft anchor	provisional	none
+err4f7.textxt:324	none	pf7a	263	new answer keyed to new exercise 488; no draft anchor	provisional	none
+err4f7.textxt:325	a	pf7a	264-281	the draft prints its Index and Glossary on folios 264-281, the pages the entry says the index occupied before	observed	standing
+err4f7.textxt:326	none	-	-	new Breaking News section (printed pp. 283-289); pf7a ends at folio 281	provisional	none
+err4f7.textxt:327	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:328	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:329	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:330	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:331	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:332	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:333	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:334	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:335	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:336	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:337	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:338	none	-	-	Breaking News supplementary answer; no draft page	provisional	none
+err4f7.textxt:339	none	-	-	Breaking News answer to new exercise 487; no draft page	provisional	none
+err4f7.textxt:340	none	-	-	Breaking News answer to new exercise 488; no draft page	provisional	none
+err4f7.textxt:341	none	-	-	new quotation at the foot of printed p.289; no draft page	provisional	none

@@ -1,0 +1,18 @@
+id = "second-moment-principle"
+label = "Second moment principle"
+aliases = ["Pr(X > 0) >= (E X)^2 / E X^2"]
+type = "theorem"
+summary = """Pr(X > 0) >= (E X)^2/E(X^2): a lower bound on the probability that a count is positive, valid for real nonnegative X and even for X with negative values provided E X >= 0. It yields Cantelli's one-sided inequality and the Paley-Zygmund inequality."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "Pr(X > 0) >= (E X)^2/E(X^2) for nonnegative integer-valued X.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
+  { kind = "proof", text = "E X^2 = E(X^2 | X > 0) Pr(X > 0) >= (E(X | X > 0))^2 Pr(X > 0) = (E X)^2/Pr(X > 0).", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
+  { kind = "theorem", text = "The bound holds for nonnegative real X (exercise 46), and for X with arbitrary negative values provided E X >= 0 (exercise 47); see also exercise 118.", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
+  { kind = "theorem", text = "For independent zero-mean X1..Xn with variances sigma_k^2 it gives the one-sided estimate Pr(X1 + ... + Xn >= a) <= (sum sigma_k^2)/(a^2 + sum sigma_k^2) for a >= 0, better than Chebyshev's.", at = "pf5a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.16 (exercise 48)" },
+]
+relations = [
+  { rel = "requires", to = "conditional-expectation", standing = "observed", evidence = "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): proof by conditioning on X > 0" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

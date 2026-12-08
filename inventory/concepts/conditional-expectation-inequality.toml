@@ -1,0 +1,19 @@
+id = "conditional-expectation-inequality"
+label = "Conditional expectation inequality (Ross)"
+aliases = ["Ross's conditional expectation inequality"]
+type = "theorem"
+summary = """For X a sum of binary random variables Xj, Pr(X > 0) >= sum over j of E Xj / E(X | Xj = 1); always at least the second moment bound, and often easier to evaluate, for example to bound reliability polynomials of monotone Boolean functions from their prime implicants."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "If X = X1 + ... + Xm with binary Xj, then Pr(X > 0) >= sum_j E Xj / E(X | Xj = 1); the right side is never smaller than (E X)^2/E(X^2) (exercise 50).", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
+  { kind = "history", text = "S. M. Ross, Probability, Statistics, and Optimization (Wiley, 1994), 185-190, who named it.", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
+  { kind = "example", text = "Reliability of f = x1x2x3 or x2x3x4 or x4x5: with X counting the satisfied prime implicants under independent Yj with E Yj = pj, Pr(X > 0) = f(p1, ..., p5); at every pj = 0.9 the bound is about 0.848, the second moment bound about 0.847, the true value 0.9558.", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
+]
+relations = [
+  { rel = "applied-to", to = "reliability-polynomial", standing = "observed", evidence = "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): approximating reliability polynomials of monotone Boolean functions" },
+  { rel = "attributed-to", to = "person:s-m-ross", standing = "observed", evidence = "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): Ross 1994" },
+  { rel = "requires", to = "conditional-expectation", standing = "observed", evidence = "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): stated with E(X | Xj = 1)" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

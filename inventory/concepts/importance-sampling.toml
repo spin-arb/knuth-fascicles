@@ -1,0 +1,17 @@
+id = "importance-sampling"
+label = "Importance sampling"
+aliases = []
+type = "technique"
+summary = """Estimating E f(Y) by sampling X from a convenient distribution x and averaging rho(Xj) f(Xj), where rho = y/x weights each sample by its importance; MPR shows that about 2^D(y||x) samples are needed: c^4 2^D(y||x) samples with c > 1 give a relatively accurate estimate, and fewer than 2^D(y||x) a poor one."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "formula", text = "E f(Y) = E(rho(X) f(X)); the estimator is En(f) = (rho(X1) f(X1) + ... + rho(Xn) f(Xn))/n with independent Xj distributed as x.", at = "pf5a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.25 (exercise 124 [HM22])" },
+  { kind = "theorem", text = "With n = c^4 2^D(y||x) and c > 1, |E(f) - En(f)| <= ||f|| (1/c + 2 sqrt(Delta_c)), where ||f|| = (E f(Y)^2)^(1/2) and Delta_c = Pr(rho(Y) > c^2 2^D(y||x)); with c < 1, Pr(En(1) >= a) <= c^2 + (1 - Delta_c)/a for 0 < a < 1.", at = "pf5a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.25 (exercise 124; read on a 250 dpi page render)" },
+  { kind = "example", text = "Its 'importance' rho(t) measures the X-value t relative to the Y-value t; useful when x is easy to sample and y is not.", at = "pf5a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.25 (exercise 124)" },
+]
+relations = [
+  { rel = "requires", to = "relative-entropy", standing = "observed", evidence = "pf5a:mpr p.25 (sources/registry.tsv:fasc5a.ps.gz): the sample size is governed by D(y||x)" },
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

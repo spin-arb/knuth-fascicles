@@ -9,7 +9,8 @@ relations = [
   { rel = "generalises", to = "directed-graph", standing = "provisional", evidence = "pf8a:7.2.2.4 p.30 (sources/registry.tsv:fasc8a.ps.gz) our reading: digraphs are the special case used by SSDIHAM" }
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Bidirected_graph", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" }
+  { scheme = "wikipedia", code = "en:Bidirected_graph", match = "exactMatch", standing = "provisional", evidence = "title judgement; verify the article exists and matches" },
+  { scheme = "wikidata", code = "Q4904180", match = "exactMatch", standing = "provisional", evidence = "Wikidata item 'bidirected graph' (graph whose edges are given independent directions at both ends), enwiki sitelink en:Bidirected_graph, fetched from Special:EntityData rev 2251503577 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Bidirected_graph facet (exactMatch)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: directed-graph

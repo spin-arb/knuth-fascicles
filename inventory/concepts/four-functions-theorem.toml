@@ -1,0 +1,15 @@
+id = "four-functions-theorem"
+label = "Four functions theorem"
+aliases = []
+type = "theorem"
+summary = """If four nonnegative sequences satisfy a_j b_k <= c_(j|k) d_(j&k) for all j, k (bitwise or and and of indices), then (sum a)(sum b) <= (sum c)(sum d). Proved by reduction to the two-element case and induction on bits; the source of the FKG inequality."""
+defined_in = ["pf5a:mpr"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For nonnegative a, b, c, d indexed by j, k >= 0: a_j b_k <= c_(j|k) d_(j&k) for all j, k implies (sum_j a_j)(sum_k b_k) <= (sum_j c_j)(sum_k d_k), sums possibly infinite.", at = "pf5a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 59 [HM30])" },
+  { kind = "proof", text = "First the case of two-term sequences, then sequences of length 2^n by induction, then the general case by limits.", at = "pf5a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 59(a)-(c))" },
+]
+relations = [
+]
+facets = []  # not yet placed; classification-crosswalk work
+merged_into = ""

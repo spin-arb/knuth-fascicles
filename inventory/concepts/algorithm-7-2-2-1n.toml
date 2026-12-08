@@ -19,7 +19,11 @@ relations = [
 ]
 facets = [
   { scheme = "msc2020", code = "05A15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Exact enumeration problems, generating functions' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement" },
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement" }
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement" },
+  { scheme = "wikidata", code = "Q380679", match = "broadMatch", standing = "provisional", evidence = "Wikidata item 'dynamic programming' (problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively), enwiki sitelink en:Dynamic_programming, fetched from Special:EntityData rev 2567766024 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the record describes Algorithm N as a dynamic program over item sets" },
+  { scheme = "wikipedia", code = "en:Dynamic_programming", match = "broadMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q380679 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the record describes Algorithm N as a dynamic program over item sets" },
+  { scheme = "wikidata", code = "Q388260", match = "relatedMatch", standing = "provisional", evidence = "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: counts exact covers" },
+  { scheme = "wikipedia", code = "en:Exact_cover", match = "relatedMatch", standing = "provisional", evidence = "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: counts exact covers" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: bitwise-operations, person:i-rivin
