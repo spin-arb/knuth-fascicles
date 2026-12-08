@@ -1,0 +1,7 @@
+concept	printed_locator	draft_pages	printed_pages	verdict	A_draft_reading	B_agree/contradict/uninformative	C_record	page_level_misses	note
+implication-digraph	v4f0:7.1.1	15	61	agrees	pass	1/0/2	pass		
+two-sat	v4a:7.1.1	11,14	57,60	agrees	pass	0/0/1	pass		offset not locally tested
+two-sat	v4f0:7.1.1	11,14	57,60	agrees	pass	2/0/1	pass		
+langford-pairs	v4f0:7	1,2,8	1,2,8	agrees	pass	1/0/1	pass	1	
+implication-digraph	v4a:7.1.1	15	61	agrees	pass	0/0/1	pass		offset not locally tested
+langford-pairs	v4a:7	1,2,8	unknown,2,8	agrees	pass	0/0/0	pass	1	offset not locally tested
