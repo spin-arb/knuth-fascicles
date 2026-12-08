@@ -39,6 +39,15 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 |---|---|---|---|
 | pf3b [§7.2.1.4 exercise 28](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-28-about) | uses | prove | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err2-2e.ps.gz:354`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-354) | v2e2 | p. 396, new sentence to follow line 3 of exercise 23 | cross-ref | Exercise 23 notes that the symbol generalises the Legendre symbol of exercise 1.2.4-47. | (observed) |
+| [`err2-2e.ps.gz:640`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-640) | v2e2 | p. 616, new answer | answer | New answer 43: using the Jacobi symbol and random samples to predict square-root parity bits. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

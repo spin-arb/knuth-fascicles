@@ -57,6 +57,10 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err2-2e.ps.gz:277`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-277) | v2e2 | p. 318, line 5 | history | Aristotle hinted at Euclid's algorithm in his Topics. | (observed) |
+| [`err2-2e.ps.gz:281`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-281) | v2e2 | p. 325, line -11 | history | Algorithm X (extended Euclid) is traced to Aryabhata's Aryabhatiya, clarified by Bhaskara I. | (observed) |
+| [`err2-2e.ps.gz:282`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-282) | v2e2 | p. 327, line -14 | new-text | A reference to Cohen's computational number theory book, and a note that Euclid's algorithm extends to Gaussian integers and other rings. | (observed) |
+| [`err2-2e.ps.gz:584`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-584) | v2e2 | p. 592, line 1 of answer 4 | answer | A gcd expression in answer 4 is corrected. | (observed) |
 | [`err2.textxt:56`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-textxt-56) | [v2](https://spin-arb.github.io/knuth-fascicles/works/v2/) | p. 354, replacement for exercise 11 | exercise | Exercise 11 is replaced: probability that gcd of two random integers is at most 3, and the average gcd. | (observed) |
 
 ## Research

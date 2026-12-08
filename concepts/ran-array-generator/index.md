@@ -62,6 +62,19 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err2-2e.ps.gz:180`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-180) | v2e2 | p. 177, new exercise | new-exercise | New exercise 8: polynomials formed from the output of ran_array after ran_start, and their relation for successive n. | (observed) |
+| [`err2-2e.ps.gz:181`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-181) | v2e2 | p. 177, new exercises | new-exercise | New exercises 9 and 10: translate ran_array and ran_start into FORTRAN 77 producing the same numbers, and a floating-point version assuming proper rounding. | (observed) |
+| [`err2-2e.ps.gz:183`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-183) | v2e2 | p. 177, yet another | new-exercise | New exercise 12: compare the subtract-with-borrow generators of exercise 3.2.1.1-11 with the lagged Fibonacci generators of this section's programs. | (observed) |
+| [`err2-2e.ps.gz:541`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-541) | v2e2 | p. 561, new answer | answer | New answer 8: since z^100 + z^37 + 1 is primitive modulo 2, the seeded polynomials are powers of z modulo it, giving a separation property of ran_start's streams. | (observed) |
+| [`err2-2e.ps.gz:542`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-542) | v2e2 | p. 561, new answers | answer | New answer 9: a FORTRAN 77 version of ran_array and ran_start producing the same numbers. | (observed) |
+| [`err2-2e.ps.gz:544`](https://spin-arb.github.io/knuth-fascicles/errata/#err2-2e-ps-gz-544) | v2e2 | p. 561, new answer | answer | New answer 12: subtract-with-borrow code would resemble ran_array but be slower because of carries; floating point could be used exactly. | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

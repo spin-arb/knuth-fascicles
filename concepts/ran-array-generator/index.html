@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=0f2c6a49ea50">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=7f71387ec082">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -1589,6 +1589,8 @@
       
         
           
+        
+      
         
       
         
@@ -18567,6 +18569,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#errata" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Errata
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#research" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -31473,6 +31486,8 @@
       
         
       
+        
+      
     
     
     
@@ -32646,6 +32661,33 @@
     
   
   err2: every entry of Knuth's Volume 2 errata (after 2021), resolved
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/errata/err2-2e-resolution/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  err2-2e-resolution: log
 
     
   </span>
@@ -36127,6 +36169,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#errata" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Errata
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#research" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -36210,6 +36263,11 @@
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-rels"><thead><tr><th scope="col">Relation</th><th scope="col">Concept</th><th scope="col">Standing</th></tr></thead><tbody><tr><td>→ implements</td><td><a href="../subtractive-lagged-fibonacci-generator/">Subtractive lagged Fibonacci generator (lags 100 and 37)</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 421-440,605-630; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: ran_array and ranf_array compute these recurrences (uknuth.c 429-440, 612-623 read)</td></tr><tr><td>→ requires</td><td><a href="../lagged-generator-stream-separation/">Initialization and separation of lagged-generator streams</a></td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="2"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-testu01-uknuth-c">testu01-uknuth.c</a> lines 443-444,464-493; second reading 2026-12-08 (reproduce-and-verify--v2-lagged-generators-second-reader: own Python model sharing no code with the first reading, the pinned C compiled unmodified, uknuth.c/.tex fetched afresh with digests checked): agrees: the routines assume ran_start has run (uknuth.c 443-444, 464-493 read; the pin has no automatic seeding)</td></tr></tbody></table></div>
 
 <p class="kf-aside">Outgoing relations (→) are recorded in this concept&#x27;s record; incoming ones (←) in the other concept&#x27;s. Dashed lines in the diagram are provisional.</p>
+
+<h2 id="errata">Errata<a class="headerlink" href="#errata" title="Permanent link">&para;</a></h2>
+<p class="kf-aside">Knuth&#x27;s corrections that the inventory&#x27;s structured errata rows attach to this concept, summarised in the inventory&#x27;s own words; the corrections themselves are in his errata files.</p>
+
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Erratum</th><th scope="col">Work</th><th scope="col">Where</th><th scope="col">Nature</th><th scope="col">Standing</th></tr></thead><tbody><tr><td><a href="../../errata/#err2-2e-ps-gz-180"><code>err2-2e.ps.gz:180</code></a></td><td><span class="kf-wid kf-fam-v2">v2e2</span></td><td>p. 177, new exercise</td><td>new-exercise</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="4"><span class="kf-detail__label">Summary:</span> New exercise 8: polynomials formed from the output of ran_array after ran_start, and their relation for successive n.</td></tr><tr><td><a href="../../errata/#err2-2e-ps-gz-181"><code>err2-2e.ps.gz:181</code></a></td><td><span class="kf-wid kf-fam-v2">v2e2</span></td><td>p. 177, new exercises</td><td>new-exercise</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="4"><span class="kf-detail__label">Summary:</span> New exercises 9 and 10: translate ran_array and ran_start into FORTRAN 77 producing the same numbers, and a floating-point version assuming proper rounding.</td></tr><tr><td><a href="../../errata/#err2-2e-ps-gz-183"><code>err2-2e.ps.gz:183</code></a></td><td><span class="kf-wid kf-fam-v2">v2e2</span></td><td>p. 177, yet another</td><td>new-exercise</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="4"><span class="kf-detail__label">Summary:</span> New exercise 12: compare the subtract-with-borrow generators of exercise 3.2.1.1-11 with the lagged Fibonacci generators of this section&#x27;s programs.</td></tr><tr><td><a href="../../errata/#err2-2e-ps-gz-541"><code>err2-2e.ps.gz:541</code></a></td><td><span class="kf-wid kf-fam-v2">v2e2</span></td><td>p. 561, new answer</td><td>answer</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="4"><span class="kf-detail__label">Summary:</span> New answer 8: since z^100 + z^37 + 1 is primitive modulo 2, the seeded polynomials are powers of z modulo it, giving a separation property of ran_start&#x27;s streams.</td></tr><tr><td><a href="../../errata/#err2-2e-ps-gz-542"><code>err2-2e.ps.gz:542</code></a></td><td><span class="kf-wid kf-fam-v2">v2e2</span></td><td>p. 561, new answers</td><td>answer</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="4"><span class="kf-detail__label">Summary:</span> New answer 9: a FORTRAN 77 version of ran_array and ran_start producing the same numbers.</td></tr><tr><td><a href="../../errata/#err2-2e-ps-gz-544"><code>err2-2e.ps.gz:544</code></a></td><td><span class="kf-wid kf-fam-v2">v2e2</span></td><td>p. 561, new answer</td><td>answer</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="4"><span class="kf-detail__label">Summary:</span> New answer 12: subtract-with-borrow code would resemble ran_array but be slower because of carries; floating point could be used exactly.</td></tr></tbody></table></div>
 
 <h2 id="research">Research<a class="headerlink" href="#research" title="Permanent link">&para;</a></h2>
 <p class="kf-aside">Investigations whose working records this concept&#x27;s record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth&#x27;s text and from the canonical records.</p>
@@ -36346,13 +36404,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=0f2c6a49ea50"></script>
+        <script src="../../assets/javascripts/find-core.js?v=7f71387ec082"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=0f2c6a49ea50"></script>
+        <script src="../../assets/javascripts/kf.js?v=7f71387ec082"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=0f2c6a49ea50"></script>
+        <script src="../../assets/javascripts/katex.js?v=7f71387ec082"></script>
       
     
   </body>
