@@ -11,4 +11,4 @@ question = "Do the 50 provisional facets (MSC2020, ACM CCS, Wikidata, Wikipedia)
 draws_on = ["research/crosswalk/pf8a-second-reader@66f125d9c8b2d87a53834d18f93166787b581a3d"]
 checkpoint = "claude/project-thread-99s73s"
 base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
-released = false
+released = true
