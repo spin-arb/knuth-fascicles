@@ -11,4 +11,4 @@ question = "Pooling every observed answer row and answer-page anchor across the 
 draws_on = ["research/errata/v1-v3-contents-units@27f536c9814102a6274e9020b956974073e4e192", "research/errata/all1-prepre-resolution@27f536c9814102a6274e9020b956974073e4e192", "research/errata/all2-prepre-resolution@27f536c9814102a6274e9020b956974073e4e192", "research/errata/all3-prepre-resolution@27f536c9814102a6274e9020b956974073e4e192"]
 checkpoint = "claude/project-thread-7k2f5r"
 base = "27f536c9814102a6274e9020b956974073e4e192"
-released = false
+released = true
