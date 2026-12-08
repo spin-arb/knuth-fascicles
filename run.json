@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T06:07:38Z",
   "mode": "swarm",
-  "reason": "fresh batch after 793c27 closed: 6 distinct preferences, staggered 3+3. native archives=0; verified terminal retirements=0; outstanding custody=3",
+  "reason": "both waves launched (3+3, distinct preferences); native archives=0; verified terminal retirements=0; outstanding custody=6",
   "requested": 6,
-  "started": 3,
+  "started": 6,
   "started_at": "2026-12-08T04:07:38Z",
   "state": "active",
-  "unarchived": 3,
-  "updated_at": "2026-12-08T04:08:04Z"
+  "unarchived": 6,
+  "updated_at": "2026-12-08T04:12:08Z"
 }
