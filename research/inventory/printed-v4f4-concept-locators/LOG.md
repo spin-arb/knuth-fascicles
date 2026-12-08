@@ -98,3 +98,7 @@ presence, so no section locator is raised to observed.
 PR #160 opened at 1b7fe45a56. Its first `frontier` check failed because the PR body did not begin
 with the `Claim:` line (class A, the change's own body); the body was corrected, and this entry is
 the commit that gives the check a fresh event.
+
+Merging master (#156-#159) conflicted only in codes.tsv: #159 (contested-placements) had already
+regenerated it. Regenerated again from the merged concept records with the same tool and pinned
+file: 165 codes, byte-identical to master's, so this investigation no longer changes the extract.
