@@ -1,0 +1,162 @@
+id	rule	draft	draft_pdf_page	read	standing	changed
+all4a-pre.ps.gz:230	reading	pf0a	58	answer 8 (Langford pairs) casts the puzzle as exact cover with 'nonprimary columns'	observed	standing
+all4a-pre.ps.gz:231	reading	pf0a	58	answer 8 cites the forward reference to exercise 7.2.2.1-00 that the entry renumbers	observed	standing
+all4a-pre.ps.gz:232	reading	pf0a	58	answer 8 credits Brette's puzzle as based on 'Skolem's variant of the problem'	observed	standing
+all4a-pre.ps.gz:233	reading	pf0a	58	answer 10 ends with the 'See also an article ... Andersen' sentence the entry replaces	observed	standing
+all4a-pre.ps.gz:234	anchor	pf0a	60	answer 17(a) is the same construction in exact-cover terms (columns and rows where the replacement has vertices and hyperedges)	observed	standing
+all4a-pre.ps.gz:235	page-reading	pf0a	60	'an n x n matrix L is a latin square' is in answer 18's text; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:236	reading	pf0a	64	answer 47 has the bracketed remark beginning 'The fact that K3,3 is nonplanar'	observed	standing
+all4a-pre.ps.gz:237	reading	pf0a	64	answer 49 lists K4, K3,3 and a third graph 'which is C6', the reading the entry extends	observed	standing
+all4a-pre.ps.gz:239	reading	pf0a	65	answer 63 line 2 has the range '1 <= k < t' that the entry changes	observed	standing
+all4a-pre.ps.gz:240	reading	pf0a	66	answer 71's MMIX declarations include 'ASIZE IS 24'	observed	standing
+all4a-pre.ps.gz:243	reading	pf0a	68	answer 90 says the graphs are cographs 'by (47)'	observed	standing
+all4a-pre.ps.gz:244	reading	pf0a	68	answer 90 ends with 'W5 is a cograph, but not W6'	observed	standing
+all4a-pre.ps.gz:245	reading	pf0a	69	answer 97 ends with the identity relating Km, Kn and L(Km,n) that the entry retypes	observed	standing
+all4a-pre.ps.gz:246	reading	pf0a	69	answer 101 speaks of 'the shortest cycle in Cm x Cn'	observed	standing
+all4a-pre.ps.gz:247	subject	pf0a	70	answer 105 is the Erdos-Gallai / Algorithm H proof that uses the index Ct; the replaced phrasing differs	observed	standing
+all4a-pre.ps.gz:249	subject	pf0a	71	answer 108 adapts Algorithm H to digraphs with "omit 'j <- j-1'" and an arc in place of an edge, under the draft's step names	observed	standing
+all4a-pre.ps.gz:250	reading	pf0a	71	answer 110's case 'd = 2k' is the reading the entry qualifies	observed	standing
+all4a-pre.ps.gz:252	reading	pf0a	72	answer 122 has 'the other three colors', which the entry corrects	observed	standing
+all4a-pre.ps.gz:253	reading	pf0a	72	answer 126 ends with the Vesztergombi citation dated 1978	observed	standing
+all4a-pre.ps.gz:254	reading	pf0a	73	answer 131 cites exercise 7.2.1.4-68(a)	observed	standing
+all4a-pre.ps.gz:255	subject	pf0a	74	answer 135 defines omega and the matrices for the musical graph K2 x C12, the formulas the entry retypes	observed	standing
+all4a-pre.ps.gz:256	reading	pf0a	75	the answer has 'The six neighbors of (u,v) are' followed by the list the entry replaces	observed	standing
+all4a-pre.ps.gz:258	reading	pf0a	76	answer 142 opens 'The hint follows as in the previous answer'	observed	standing
+all4a-pre.ps.gz:259	reading	pf0a	76	answer 145 ends with the Gries reference '... 143-152.]' to which the entry appends	observed	standing
+all4a-pre.ps.gz:260	reading	pf0b	56	answer 7 ends with the forward reference to 'gropes' in Section 7.2.3, which the entry retargets	observed	standing
+all4a-pre.ps.gz:261	page-reading	pf0b	56	'This expansion is a disguised form of the' (Hadamard transform) is in answer 12; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:262	reading	pf0b	59	answer 30's running time is 'essentially proportional to mn (for step P1) plus the' total number of subcubes	observed	standing
+all4a-pre.ps.gz:263	reading	pf0b	60	answer 31's references say consensus was 'first defined by Archie Blake' in his dissertation; 'see' follows	observed	standing
+all4a-pre.ps.gz:264	page-reading	pf0b	60	answer 32 says the componentwise subcube 'is the generalized consensus if and only if this subcube is' contained in the union; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:266	reading	pf0b	61	answer 34's asymptotic term has 'lg lg lg n', which the entry changes	observed	standing
+all4a-pre.ps.gz:267	subject	pf0b	62	answer 39 is the clause encoding of a formula tree with a variable y per internal node, whose lines 5-8 the entry rewrites	observed	standing
+all4a-pre.ps.gz:268	reading	pf0b	63	answer 41's pigeonhole clauses are followed by 'The total size of this CNF', where the entry inserts a sentence	observed	standing
+all4a-pre.ps.gz:269	anchor	pf0b	64	answer 54 opens with the same sentence about x and its complement both in S that the replacement rewrites	observed	standing
+all4a-pre.ps.gz:274	reading	pf0b	68	answer 77 has the d(w,v) = 2 argument that x = <svw> has rank 1, the passage the entry rewrites	observed	standing
+all4a-pre.ps.gz:275	subject	pf0b	71	answer 88 bounds the delay contributed by each value of d over clusters, to which the entry adds Etesami's O(t) remark	observed	standing
+all4a-pre.ps.gz:276	reading	pf0b	72	answer 102 opens 'By (1) and (2)', which the entry renumbers	observed	standing
+all4a-pre.ps.gz:278	reading	pf0b	75	answer 111 has 'Exercise 70 tells us that', which the entry replaces	observed	standing
+all4a-pre.ps.gz:279	reading	pf0b	75	answer 112(c) has 'the sum is over all 2^m binary' vectors, which the entry changes	observed	standing
+all4a-pre.ps.gz:281	reading	pf0b	79	answer 127 has the statement ending 'if and only if f(x1,...,xn) = xj.', which the entry extends	observed	standing
+all4a-pre.ps.gz:282	reading	pf0b	80	answer 132(b) opens 'Given y = y1 ... yn', which the entry changes	observed	standing
+all4a-pre.ps.gz:288	reading	pf0c	46	answer 20 says the third formula 'is the complement of (20)', which the entry changes	observed	standing
+all4a-pre.ps.gz:290	reading	pf0c	47	answer 23 has 'Of course S1, ...' with the subscripts the entry changes	observed	standing
+all4a-pre.ps.gz:291	reading	pf0c	47	answer 28 has the range '1 <= j <= floor(n/2)' that the entry changes	observed	standing
+all4a-pre.ps.gz:292	anchor	pf0c	47	answer 28 carries the sum (x1 + ... + x2j) mod 4 whose index the entry corrects	observed	standing
+all4a-pre.ps.gz:293	reading	pf0c	48	answer 29 has 'Hence a_jd <= 5 ...' through the depth-100-at-n=10 remark, which the entry replaces	observed	standing
+all4a-pre.ps.gz:294	reading	pf0c	48	answer 31 ends with the Doklady reference '... 322-325.]', to which the entry appends	observed	standing
+all4a-pre.ps.gz:296	anchor	pf0c	54	answer 57 opens 'The truth tables for x5 through x17, in hexadecimal notation, are respectively', the answer the entry replaces	observed	standing
+all4a-pre.ps.gz:297	reading	pf0c	55	answer 62 line 1 has 't(n,r)', which the entry changes	observed	standing
+all4a-pre.ps.gz:299	subject	pf0c	57	answer 69(b) tabulates the three-bit codes such as 110 and 011 among which the entry corrects one	observed	standing
+all4a-pre.ps.gz:309	reading	pf1a	76	answer 10 has 'if 1 <= j <= 7, the MMIX instruction MXOR', the range the entry widens	observed	standing
+all4a-pre.ps.gz:310	reading	pf1a	78	answer 13 line 2 has '... when a != b unless', which the entry qualifies	observed	standing
+all4a-pre.ps.gz:312	subject	pf1a	83	answer 38 is the MMIX SRU/OR bit-smearing sequence, to which the entry appends Dallos's shorter MOR-based version	observed	standing
+all4a-pre.ps.gz:319	reading	pf1a	90	answer 87 ends '... looking them up in a dictionary.]', to which the entry appends	observed	standing
+all4a-pre.ps.gz:321	anchor	pf1a	91	answer 98 is the byte-comparison procedure ending 'z <- x xor v, w <- y xor v' (a 14-step procedure) that the new answer replaces	observed	standing
+all4a-pre.ps.gz:322	reading	pf1a	92	answer 99 says one can use 'the formulas in answer 96'	observed	standing
+all4a-pre.ps.gz:323	reading	pf1a	95	answer 124 line 1 has U0 = {1, 2, ..., 2^n - 1}, which the entry rewrites	observed	standing
+all4a-pre.ps.gz:324	reading	pf1a	98	answer 141 has 'Un/n appears to converge to a constant', the passage the entry replaces	observed	standing
+all4a-pre.ps.gz:325	reading	pf1a	100	answer 153 ends with the reference '... 238-262.]', to which the entry appends	observed	standing
+all4a-pre.ps.gz:327	reading	pf1a	101	answer 159 has 'the following 20-step 2-adic chain'	observed	standing
+all4a-pre.ps.gz:329	reading	pf1a	102	answer 161 has 'two adjacent strips can', which the entry qualifies	observed	standing
+all4a-pre.ps.gz:330	anchor	pf1a	103	answer 168's algorithm has step C1 '[Loop on k.] Do step C2 for k = 1, ..., N; then go to C5', which the entry replaces	observed	standing
+all4a-pre.ps.gz:331	reading	pf1a	103	answer 168 has the bracketed 'An M x N torus is equivalent to an (M-1) x (N-1) array surrounded by zeros'	observed	standing
+all4a-pre.ps.gz:332	reading	pf1a	104	answer 173 ends with the Knuth report reference '... 15-36.]', to which the entry appends	observed	standing
+all4a-pre.ps.gz:333	anchor	pf1a	104	answer 176(b) is the four-case statement about a vertex adjacent to each vertex of Nu union Nv, which the entry restates	observed	standing
+all4a-pre.ps.gz:334	page-reading	pf1a	105	the rule 'If P = P' and CHILD(P) != Lambda ... otherwise Q <- P and Q' <- PARENT(Q)' is in answer 179's algorithm; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:335	page-reading	pf1a	105	'R' <- R, R <- SIB(R)' is in answer 179's algorithm; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:337	reading	pf1a	107	answer 185 has '; see exercise 183.)', which the entry renumbers	observed	standing
+all4a-pre.ps.gz:339	reading	pf1a	110	answer 192 has 'So F2(2^2e-1)(y) = y F2^2e-1(y)^2 is a multiple of', which the entry replaces	observed	standing
+all4a-pre.ps.gz:342	anchor	pf1a	113	answer 214 opens with the same argument from the irreducible factors of X's characteristic polynomial that the replacement credits and corrects	observed	standing
+all4a-pre.ps.gz:346	reading	pf1b	87	answer 4 ends with '(See 7.1.3-(93).)', which the entry deletes	observed	standing
+all4a-pre.ps.gz:350	reading	pf1b	106	answer 125 names 'the plastic constant' (Siegel), the phrase the entry extends	observed	standing
+all4a-pre.ps.gz:351	reading	pf1b	108	answer 133 line 3 has the set condition 'j = 2^(x-1) and i & j != 0', which the entry extends	observed	standing
+all4a-pre.ps.gz:352	reading	pf1b	110	answer 138 has 'obtaining a method for m = 1', which the entry shortens	observed	standing
+all4a-pre.ps.gz:353	reading	pf1b	118	answer 169 has 'remain unexplained. A paper that describes what is known so far', which the entry deletes	observed	standing
+all4a-pre.ps.gz:354	reading	pf1b	119	answer 171 has 'where o is a nontrivial' binary operator, which the entry extends	observed	standing
+all4a-pre.ps.gz:355	reading	pf1b	123	answer 183 line 2 has 'When k > 0', which the entry changes	observed	standing
+all4a-pre.ps.gz:358	reading	pf1b	130	answer 218 opens 'This is an exact cover problem. For example, the matrix when n = 3', which the entry renames	observed	standing
+all4a-pre.ps.gz:359	anchor	pf1b	133	answer 232's second paragraph opens 'Essentially only two king's tours achieve the maximal length', the paragraph the entry replaces	observed	standing
+all4a-pre.ps.gz:360	page-reading	pf1b	135	'represent f and g as in (52)' is in answer 237's algorithm, the answer whose lines rows :361-:363 also read; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:361	page-reading	pf1b	135	answer 237's algorithm continues 'If v < gv,', the test the entry replaces; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:363	page-reading	pf1b	135	'rh <- NONSUP(r, rl)' is in answer 237's algorithm; no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:365	page-reading	pf1b	137	'8-queens problem' is in answers 240-241 (and the draft index); no other draft's answers carry it	observed	standing
+all4a-pre.ps.gz:366	reading	pf1b	137	answer 241 cites the puzzle 'in Tit Bits (1 Jan 1898)'	observed	standing
+all4a-pre.ps.gz:367	reading	pf1b	137	answer 241 cites Ostergard and Weakley, 'Electronic J. Combinatorics 8 (2001), #R29;'	observed	standing
+all4a-pre.ps.gz:368	reading	pf1b	138	answer 242 opens 'These are the kernels of an interesting 3-regular hypergraph'	observed	standing
+all4a-pre.ps.gz:369	reading	pf1b	138	answer 242 has 'the existence of an 8-point kernel'	observed	standing
+all4a-pre.ps.gz:370	subject	pf1b	141	answer 262 defines and uses C(a) for the node of f, the notation the entry corrects in its last lines	observed	standing
+all4a-pre.ps.gz:371	reading	pf2a	45	answer 8 says 'include the parity bit ... at the right'	observed	standing
+all4a-pre.ps.gz:372	reading	pf2a	45	answer 10 has '... puzzle after a certain number of steps', which the entry's line-5 change shortens	observed	standing
+all4a-pre.ps.gz:373	subject	pf2a	45	answer 10 is the Chinese-ring history (Gros, Cardano), into which the entry inserts the Lichtenberg paragraph	observed	standing
+all4a-pre.ps.gz:374	subject	pf2a	45	answer 10's final paragraph is the Cardano history that the entry replaces with Pacioli, Cardano and later sources	observed	standing
+all4a-pre.ps.gz:375	anchor	pf2a	45	answer 12(a) is the composition-generating algorithm (draft steps A1-A4, '[Initialize.] ... (We assume that n > 1.)') that the entry replaces as Algorithm C	observed	standing
+all4a-pre.ps.gz:376	anchor	pf2a	45	answer 12(b)'s steps B3 '[Odd step.]' and B4 '[Even step.]' are the lines the entry replaces; no other draft's answers carry them	observed	standing
+all4a-pre.ps.gz:377	subject	pf2a	45	answer 13 modifies Algorithm A's steps with subscripted s_j, the subscripts the entry renames	observed	standing
+all4a-pre.ps.gz:378	anchor	pf2a	49	answer 33 has 'for 0 <= x < 1/2, because rj(2x) = rj+1(x) and r1(x) = 1 in this range', the lines the entry replaces	observed	standing
+all4a-pre.ps.gz:379	subject	pf2a	49	answer 33 is the induction on Rademacher-Walsh functions, to which the entry appends the Hausdorff remark	observed	standing
+all4a-pre.ps.gz:380	reading	pf2a	50	answer 39(b) cites 'Philos. Mag. 34 (1867)'	observed	standing
+all4a-pre.ps.gz:381	reading	pf2a	50	answer 39 ends '... roots of unity.)', to which the entry appends Kirkman	observed	standing
+all4a-pre.ps.gz:382	reading	pf2a	52	answer 43 has 'Exact calculation might be feasible', the passage the entry replaces	observed	standing
+all4a-pre.ps.gz:383	reading	pf2a	56	answer 68 opens 'take (n-1)-trit modular Gray ternary code'	observed	standing
+all4a-pre.ps.gz:385	reading	pf2a	57	answer 74 has the bound 2(C(n-1,j-1) + C(n-1,j) + C(n-1,j+1)) - 1	observed	standing
+all4a-pre.ps.gz:386	reading	pf2a	57	answer 74 ends 'by exercise 7.10-00.]', which the entry renumbers	observed	standing
+all4a-pre.ps.gz:387	reading	pf2a	59	answer 84 opens 'the 8-step solution in Fig. A-1'	observed	standing
+all4a-pre.ps.gz:388	reading	pf2a	61	answer 91 cites 'Combinatorics 3 (1996), #R17'	observed	standing
+all4a-pre.ps.gz:389	reading	pf2a	61	answer 91 ends 'Incidentally, it is amusing to note that the mapping k -> g(k)/2', the lines the entry replaces	observed	standing
+all4a-pre.ps.gz:390	reading	pf2a	62	answer 95 has 'the cycle of f() with xn changed ... By (58)', the lines the entry rewrites	observed	standing
+all4a-pre.ps.gz:391	reading	pf2a	64	answer 99 has 'we may take l/2 = ...' and 'Then', the lines 7-9 the entry rewrites	observed	standing
+all4a-pre.ps.gz:392	reading	pf2a	65	answer 105(b) has 'is prime. The condition', which the entry replaces	observed	standing
+all4a-pre.ps.gz:393	reading	pf2a	66	answer 108 has 'is a suffix of alpha_k-2,', which the entry extends	observed	standing
+all4a-pre.ps.gz:394	subject	pf2a	66	answer 108 is the prime-string argument for de Bruijn cycles, to which the entry appends Moreno and Perrin	observed	standing
+all4a-pre.ps.gz:395	subject	pf2a	67	answer 109 locates a submatrix in a de Bruijn torus, the 'perfect maps' to which the entry appends Reed and Stewart	observed	standing
+all4a-pre.ps.gz:396	reading	pf2a	67	answer 110 has 'a(j+(i-1)/2) mod m^2 when i is odd'	observed	standing
+all4a-pre.ps.gz:397	reading	pf2b	44	answer 17's step Q4 has 'i = j + ok', which the entry changes	observed	standing
+all4a-pre.ps.gz:398	reading	pf2b	45	answer 20 ends 'is called the octahedral group.)'	observed	standing
+all4a-pre.ps.gz:399	reading	pf2b	46	answer 30 cites 'J. Recr. Math (1970)'	observed	standing
+all4a-pre.ps.gz:400	reading	pf2b	50	answer 55 has 'n m fixes n', which the entry changes	observed	standing
+all4a-pre.ps.gz:402	reading	pf2b	54	answer 77's MMIX program opens 'Permutation generator \`a la Heap', the TeX accent the entry fixes	observed	standing
+all4a-pre.ps.gz:405	reading	pf2b	58	answer 95 says 'Generate inverse permutations ... using Algorithm V', the sentence the entry replaces	observed	standing
+all4a-pre.ps.gz:406	reading	pf2b	58	answer 100 line 1 has 'l[q]', which the entry retypes	observed	standing
+all4a-pre.ps.gz:409	reading	pf2b	59	answer 104 lists the values '0, 0, 0, 2, 6, ...', whose first term the entry corrects	observed	standing
+all4a-pre.ps.gz:410	subject	pf2b	59	answer 104 is on well-balanced permutations, to which the entry appends Marshall's reference	observed	standing
+all4a-pre.ps.gz:411	reading	pf2b	59	answer 105 has '... weak orders.' before the parenthesis the entry closes	observed	standing
+all4a-pre.ps.gz:413	reading	pf3a	44	answer 23 has '(If r = 1 we have ...', the parenthesis the entry replaces	observed	standing
+all4a-pre.ps.gz:414	reading	pf3a	50	answer 53 is 'See AMM 72 (1965), Part II, 36-46.', which the entry extends	observed	standing
+all4a-pre.ps.gz:415	subject	pf3a	50	answer 53 is the AMM reference on the same problem, to which the entry adds Verhoeff's results	observed	standing
+all4a-pre.ps.gz:417	reading	pf3a	62	answer 109 lists the n = 4 cycles '(00011122233302021313) and' the second one the entry respaces	observed	standing
+all4a-pre.ps.gz:418	subject	pf3b	60	answer 25 is the Abel-formula asymptotics of ln P(e^-t) whose B2 B1 t term the entry corrects	observed	standing
+all4a-pre.ps.gz:420	reading	pf3b	64	answer 54(b) opens '(b) True, but not so obvious.', the part the entry replaces	observed	standing
+all4a-pre.ps.gz:421	anchor	pf3b	67	answer 64 ends 'This construction is due to T. Colthurst and M. Kleber ... Euler considered the number of such partitions', the lines the entry replaces	observed	standing
+all4a-pre.ps.gz:423	subject	pf3b	74	answer 19(a) is the endo-order pattern for (6), to which the entry appends the Kurschak/Eotvos source	observed	standing
+all4a-pre.ps.gz:424	reading	pf3b	76	answer 27 ends with 'Electronic J. Combinatorics 3, 2 (1996), paper #R15.]'	observed	standing
+all4a-pre.ps.gz:425	reading	pf3b	79	answer 34 has 'used at most three times each'	observed	standing
+all4a-pre.ps.gz:426	reading	pf3b	79	answer 34(d) has 'Shakespeare's 154 sonnets all used the' easy scheme	observed	standing
+all4a-pre.ps.gz:427	reading	pf3b	81	answer 43 has 'And when |t| > pi we have', the inequality the entry changes	observed	standing
+all4a-pre.ps.gz:428	subject	pf3b	84	answer 53 ends its expansion with 'See P. L. Chebyshev', the citation whose bracket the entry changes	observed	standing
+all4a-pre.ps.gz:429	reading	pf3b	86	answer 62 ends with '[Integers 2 (2002), A1, 1-13.]'	observed	standing
+all4a-pre.ps.gz:430	reading	pf3b	86	answer 63 ends with the Pitman reference '297-303.]', whose first page the entry corrects	observed	standing
+all4a-pre.ps.gz:431	anchor	pf3b	87	answer 66 opens '(The maximum of (48) when n = 100 is achieved for the partitions', the answer the entry replaces	observed	standing
+all4a-pre.ps.gz:432	anchor	pf3b	87	answer 72 has '(See Table A-1.', the reference the eBook entry restores	observed	standing
+all4a-pre.ps.gz:433	reading	pf3b	89	answer 82 ends with the bracketed note ending '(1972).]', which the entry replaces	observed	standing
+all4a-pre.ps.gz:434	reading	pf4a	54	answer 18 cites 'the conjecture in answer 19', which the entry renumbers	observed	standing
+all4a-pre.ps.gz:435	reading	pf4a	55	answer 22 ends '... found an efficient t-ary generalization of Algorithm B.)', the lines the entry replaces	observed	standing
+all4a-pre.ps.gz:438	subject	pf4a	61	answer 36 generalises to t-ary trees and their counts Cn^(t), to which the entry appends Fuss's 1791 paper	observed	standing
+all4a-pre.ps.gz:440	reading	pf4a	70	answer 72 opens 'You get Msn', which the entry retypes	observed	standing
+all4a-pre.ps.gz:441	reading	pf4a	70	answer 74 has 'this is M(p+1)n, by exercise 71'	observed	standing
+all4a-pre.ps.gz:442	subject	pf4a	70	answer 75 uses the parenthesised double subscripts of M that the entry retypes	observed	standing
+all4a-pre.ps.gz:444	reading	pf4a	73	answer 90 has '(Two incarnations of Algorithm O', before which the entry inserts a sentence	observed	standing
+all4a-pre.ps.gz:445	reading	pf4a	73	answer 91 ends '... Chapter 25.]', to which the entry appends Wilf	observed	standing
+all4a-pre.ps.gz:446	subject	pf4b	34	answer 8 credits the rule to Bezout (Memoires, 1764); the entry adds Leibniz's earlier manuscript	observed	standing
+all4a-pre.ps.gz:447	reading	pf4b	35	answer 15 has '56 + 35 + 20 + 10 + 4 + 1 = 252 distinct throws'	observed	standing
+all4a-pre.ps.gz:448	reading	pf4b	38	answer 32 opens with the chain '20 x 1 = 7 + 13 x 1 = ...', which the entry rewrites	observed	standing
+all4a-pre.ps.gz:227	subject	v4A_pages_i-16.pdf	13	publisher sample: exercise 2 of the Notes on the Exercises [10] asks what value textbook exercises have for the reader; the first answer 2 on p.514 is its answer, and the entry qualifies its reader	observed	standing
+all4a-pre.ps.gz:228	subject	v4A_pages_i-16.pdf	13	publisher sample: exercise 3 of the Notes on the Exercises [HM45] is the 3-sphere (Poincare) statement whose answer carries the Perelman references the entry reformats	observed	standing
+all4a-pre.ps.gz:349	reading	pf1b	97	answer 77's second paragraph ends 'noting that y_2n+k = 0', the subscript the entry corrects	observed	standing
+all4a-pre.ps.gz:384	anchor	pf2a	56	answer 73's step '[Compute ...] Set p'[0] = n-1, and p'[j] = p[p[j-1]] for 1 <= j < n' (draft step R4) is the step the entry replaces as X4	observed	standing
+all4a-pre.ps.gz:81	page-reading	pf0b	54	'for all vectors z.' ends the hint of exercise 132(a), the last exercise of the 7.1.1 draft, just before 7.1.2 begins; no other draft carries it; the row's unit moves from 7.1.2 to 7.1.1	observed	unit=v4a:7.1.1
+all4a-pre.ps.gz:229	page-reading	pf0a	57	answer 6 has 'mod 2^60 - 1, or mod both 2^30 - 1 and 2^30 + 1.', the sentence end the entry extends with a reason (matched by eye: the replaced text is too short to search automatically)	observed	standing
+all4a-pre.ps.gz:283	subject	pf0b	80	answer 132 discusses bent functions and the constructions for odd n (the draft's case is n = 15, Patterson), the paragraph whose end the entry replaces with Schmidt's results for odd n	observed	standing
+all4a-pre.ps.gz:307	page-reading	pf0c	63	answer 88 (the draft's last 7.1.2 answer) tabulates classes by cost: C(f) = 6 with 353 and 798686, C(f) = 7 with 99 and 169891, and cites S. Amarel, the values and line the entry changes; no other draft carries them	observed	standing
+all4a-pre.ps.gz:407	page-reading	pf2b	59	'Y3. [Decrease k.] Set k <- k-1, and terminate if k = 0. Otherwise set q <- uk and', the lines the entry replaces, follow answer 100; no other draft carries them	observed	standing
+all4a-pre.ps.gz:408	page-reading	pf2b	59	'approximately 11an + 12tn, where an < 1.25331414 tn', the reading the entry replaces, follows answer 100; no other draft carries it	observed	standing
