@@ -1,0 +1,23 @@
+id = "lemma-7-2-2-3n"
+label = "Lemma 7.2.2.3N (NU seeds: equal (k-1)-wise projections suffice)"
+aliases = ["Lemma N (Section 7.2.2.3)", "stub", "minimal stub", "compact stub"]
+type = "theorem"
+summary = """If R has a k-ary near-unanimity polymorphism f, any subset with the same (k-1)-wise projections as R generates R under f; such subsets (stubs) need at most C(m,k-1) d^(k-1) tuples."""
+defined_in = ["pf7a:7.2.2.3:lemma-N"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "<R>_f is the least f-closed relation containing R; R' is a seed of R if <R'>_f = R; the k-wise projections of an m-ary R are its projections onto k increasing coordinates.", at = "pf7a:p99", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.99" },
+  { kind = "theorem", text = "If f is a k-ary NU polymorphism of R and R' has the same (k-1)-wise projections as R, then R' is a seed of R (proof: the NU identities lift equality of (k-1)-wise projections to k-wise, ..., m-wise; exercise 455).", at = "pf7a:p99", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.99" },
+  { kind = "example", text = "With D = {0..3}, k = 3 and f = (x, y, z distinct? 0 : median), a 108-tuple 9-ary relation R closed under f is seeded by nine 9-digit blocks of pi in radix 4 (3.02100333...), and by a 17-tuple minimal stub R' with the same 36 pairwise projections; a tuple is in R iff all its pairwise projections are in R's.", at = "pf7a:p100", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.100; all recomputed in research/inventory/pf7a-tractable-csp/data/stubs-run.txt, including the pi blocks and minimality" },
+  { kind = "method", text = "Restricting to tuples beginning with 0 needs care: by <pi R>_f = pi <R>_f, complete the 123-projections of R' (13 triples, completion adds 001, 002, 003, 120, 123) to find witnesses; this yields a 21-tuple stub (196) for the 56 such tuples, compact in its printed order but not minimal (four tuples can go).", at = "pf7a:p101", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.101; recomputed in research/inventory/pf7a-tractable-csp/data/stubs-run.txt" },
+  { kind = "definition", text = "A stub ordered as a list is compact if each tuple contributes a projection absent from earlier ones; compact and minimal stubs have at most C(m,k-1) d^(k-1) tuples, e.g. 1,140,000 for d = 10, m = 20, k = 4 against up to 10^20 tuples.", at = "pf7a:p101", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.101" },
+  { kind = "limitation", text = "'near uniform polymorphism' on p.100 is corrected to 'near unanimity' in Volume 4 Fascicle 7.", at = "pf7a:p100", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.100; err4f7.textxt:60" },
+]
+relations = [
+  { rel = "requires", to = "near-unanimity-operation", standing = "observed", evidence = "pf7a p.99 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "algorithm-7-2-2-3n", standing = "observed", evidence = "pf7a pp.101-102 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "08A70", match = "broadMatch", standing = "provisional", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.99-101: generating relations from small seeds under a polymorphism; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

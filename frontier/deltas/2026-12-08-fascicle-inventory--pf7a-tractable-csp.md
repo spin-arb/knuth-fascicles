@@ -1,0 +1,14 @@
+claim: fascicle-inventory--pf7a-tractable-csp
+by: claude-code
+outcome: done
+evidence: research/inventory/pf7a-tractable-csp/; inventory/concepts/; inventory/units/pf7a/7.2.2.3.toml
+
+The algebraic half of pre-fascicle 7a's constraint satisfaction section (pp.79-106) now has its concept layer; before this, all 18 pf7a concept records came from pp.38-78 and the unit's `defines` was empty. Twenty-one records: the three tractable constraint families (implicational 0/1/all constraints with Theorem 7.2.2.3I's linear-time strong-component method; max-closed constraints solved backtrack-free by max-only filtering, with the semilattice generalisation; CRC constraints with Lemma and Theorem 7.2.2.3R), path consistency, polymorphisms, the indicator problem and its gadgets, potent relation sets with Theorem 7.2.2.3F (one indicator problem I_d decides potency) and essential arity, polarities and Galois connections with Theorem 7.2.2.3P, clones and relational clones (Post, the x+2y example), Theorem 7.2.2.3D (the Bulatov-Zhuk dichotomy with LWNU, Taylor terms and Maroti pairs), near-unanimity and Maltsev operations, Lemmas N and M on stubs, Algorithm N (online NU solver) and Algorithm V (polynomial-delay enumeration). The pf7a unit lists 37 defined and 9 used concepts.
+
+Checks: 114 printed values or statements recomputed by our own indicator-problem solver and stub tools, all agreeing except one: OR's 2, 6, 40, 1376, 1314816 polymorphisms; 38 for ternary OR; 9, 20 and 17 indicator solutions and every printed gadget; G's 126760 ternary polymorphisms with exactly 4 LWNU; Z's k 4^(4^(k-1)-3^(k-1)) for k <= 3 with no LWNU; 261,820,760 implicational and 8,787,513,806,478,134 max-closed relations on 10 x 10 (the latter as poly-Bernoulli numbers, brute-force checked to 4 x 4); CRC equals median-closed on every relation to 4 x 4; the 108-tuple relation of p.100, its 17-tuple minimal stub and its seeding by nine radix-4 blocks of pi; Fig. 120's 64-tuple Maltsev relation and its stub P'. 24 assertions re-read on page renders, 24 agree.
+
+Finding: the stub (202) printed in pf7a generates P_3 but misses four of its forkings, so it is not a Maltsev stub by the page's own definition; Knuth's Volume 4 Fascicle 7 erratum err4f7.textxt:63 (26.09.04) adds two tuples, and our tool confirms the corrected list has every forking. Two err4f7 errata summaries misdescribe their targets (rows 51 and 63, in findings.tsv).
+
+Handoffs: msc2020/codes.tsv needs regenerating for 08A70, 06A15, 08B05, 06A12; Wikidata/Wikipedia facets and a second reader for the 21 records; the two errata-summary corrections; occurs_in back-links on six records defined elsewhere.
+
+Utility: 3 | gives the inventory its first universal-algebra layer (polymorphisms, clones, Galois connections, the dichotomy theorem) with every printed count recomputed, and independently confirms a 2026 erratum.

@@ -1,0 +1,44 @@
+AGREE	p.100 relation R: number of 9-tuples	ours=108	printed=108	pf7a:p100
+AGREE	f (191) is a polymorphism of R	ours=True	printed=True	pf7a:p100
+AGREE	(193) R0 has 17 tuples, all in R	ours=(17, True)	printed=(17, True)	pf7a:p100
+AGREE	R0 is a stub: all 36 pairwise projections agree	ours=True	printed=True	pf7a:p100
+AGREE	pi_12 R0	ours=['00', '01', '02', '10', '12', '20', '30']	printed=['00', '01', '02', '10', '12', '20', '30']	pf7a:p100
+AGREE	pi_28 R0	ours=['00', '01', '02', '03', '10', '20', '23']	printed=['00', '01', '02', '03', '10', '20', '23']	pf7a:p100
+AGREE	Lemma N: <R0>_f = R	ours=True	printed=True	pf7a:p99 (Lemma N)
+AGREE	tuples whose 36 projections lie in R0's = R	ours=(108, True)	printed=(108, True)	pf7a:p100
+AGREE	R0 is a minimal stub	ours=True	printed=True	pf7a:p100
+AGREE	only tuple of R0 with pi_14 = 01 or pi_18 = 01	ours=['000100010']	printed=['000100010']	pf7a:p100
+AGREE	R^0: tuples of R beginning with 0	ours=56	printed=56	pf7a:p101
+AGREE	02 in pi_25 R^0	ours=True	printed=True	pf7a:p101
+AGREE	tuples of R0 with pi_25 = 02	ours=['100220202']	printed=['100220202']	pf7a:p101
+AGREE	pi_123 R0 size	ours=13	printed=13	pf7a:p101
+AGREE	<pi_123 R0> adds	ours=['001', '002', '003', '120', '123']	printed=['001', '002', '003', '120', '123']	pf7a:p101
+AGREE	(194) <pi_123 R0> = pi_123 R	ours=True	printed=True	pf7a:p101
+AGREE	(196) R00: 21 tuples of R^0	ours=(21, True)	printed=(21, True)	pf7a:p101
+AGREE	R00 is a stub for R^0	ours=True	printed=True	pf7a:p101
+AGREE	R00 compact in the printed order	ours=True	printed=True	pf7a:p101
+AGREE	omitting the four listed tuples keeps all projections	ours=True	printed=True	pf7a:p101
+AGREE	bound C(m,k-1) d^(k-1) for d=10, m=20, k=4	ours=1140000	printed=1140000	pf7a:p100
+AGREE	radix-4 pi begins 3.02100333	ours=302100333	printed=302100333	pf7a:p100
+AGREE	first and last of the nine pi seeds	ours=('302100333', '122220202', '011220300', '203103010', '103200202')	printed=('302100333', '122220202', '011220300', '203103010', '103200202')	pf7a:p100 (192)
+AGREE	(192) <nine pi seeds>_f = R	ours=True	printed=True	pf7a:p100
+AGREE	the nine pi seeds all lie in R0	ours=True	printed=True	pf7a:p100
+AGREE	|<P'>_p| (Fig.120 has 64 tuples)	ours=64	printed=64	pf7a:p104
+AGREE	P contains 001220020, 302100333, 022130321, 321210032	ours=True	printed=True	pf7a:p104
+AGREE	p(001220020, 302100333, 022130321)	ours=321210032	printed=321210032	pf7a:p104
+AGREE	P' has all the forkings of P	ours=True	printed=True	pf7a:p105
+AGREE	P' compact Maltsev stub (pf7a p.104 rule, j-2)	ours=True	printed=True	pf7a:p105
+AGREE	P' has no more tuples than forkings (the v4f7 rule of err4f7.textxt:62)	ours=True	printed=True	err4f7.textxt:62
+AGREE	tuples of P' removable without losing a forking (count)	ours=1	printed=1	pf7a:p105 (ex.468)
+AGREE	bound m d^2 = 9*16	ours=144	printed=144	pf7a:p104
+AGREE	Lemma M: <P'> = P (seed via forkings)	ours=True	printed=True	pf7a:p104
+AGREE	(6,1,2) is a forking of P' via 011121000, 011122100	ours=True	printed=True	pf7a:p105
+AGREE	phi = p(302100333, 003310210, 011121000)	ours=310331123	printed=310331123	pf7a:p105
+AGREE	p(phi, 011121000, 011122100)	ours=310332023	printed=310332023	pf7a:p105
+AGREE	pi_16 P'	ours=['00', '01', '02', '03', '30', '33']	printed=['00', '01', '02', '03', '30', '33']	pf7a:p105
+AGREE	31 in <pi_16 P'>_p	ours=True	printed=True	pf7a:p105
+AGREE	(202) P3' lies in P3 and generates it	ours=(True, True)	printed=(True, True)	pf7a:p105
+DIFFER	FINDING (202) as printed in pf7a is a Maltsev stub of P3 (has every forking)	ours=False	printed=True	pf7a:p105; ours: missing [(5, 2, 3), (5, 3, 2), (6, 0, 3), (6, 3, 0)]
+AGREE	err4f7.textxt:63 replacement (202): 11 tuples of P3 with every forking of P3	ours=(11, True, True)	printed=(11, True, True)	err4f7.textxt:63
+
+41 agree, 1 differ

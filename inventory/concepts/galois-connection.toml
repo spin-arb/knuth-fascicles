@@ -1,0 +1,23 @@
+id = "galois-connection"
+label = "Polarity and Galois connection"
+aliases = ["polarity", "Galois correspondence", "closure under a polarity", "Pol-Inv Galois connection"]
+type = "mathematical-object"
+summary = """A binary relation between sets A and B induces order-reversing maps between their subsets (X to the elements related to all of X, and back); the closed subsets on the two sides correspond one to one, reversing inclusion. Applied to 'relation preserved by operation' it pairs relational clones with clones."""
+defined_in = ["pf7a:7.2.2.3"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "For R between A and B: X up = {y in B : x R y for all x in X}, Y down = {x in A : x R y for all y in Y} (after Birkhoff's Lattice Theory, 1940, section 32). Then X is contained in X up-down, both maps reverse inclusion, X up = X up-down-up, and the closure X up-down is idempotent; closed subsets of A are exactly the sets Y down.", at = "pf7a:p92", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.92; the ground set in the definition was corrected in Volume 4 Fascicle 7 (err4f7.textxt:59)" },
+  { kind = "example", text = "With A = {0,1,2}, B = {0..4} and rows 01010, 10011, 10100, the closed subsets are {}, 0, 1, 2, 01, 12, 012 in A and {}, 0, 3, 02, 13, 034, 01234 in B, seven each; the closure of {0,2} is {0,1,2}.", at = "pf7a:p92", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.92; recomputed in research/inventory/pf7a-tractable-csp/data/checks-run.txt" },
+  { kind = "example", text = "Suggested infinite instances: divisibility on the positive integers, commuting 2 x 2 integer matrices, and real numbers versus integer polynomials vanishing there (exercises 417-418).", at = "pf7a:p93", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.93" },
+  { kind = "construction", text = "With 'relation x is preserved by operation y', the polarities are Pol(Gamma) and Inv(O); closed operation sets are exactly the clones and closed relation sets the relational clones, in inclusion-reversing one-to-one correspondence (exercise 429 for the clone direction).", at = "pf7a:p95", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.95" },
+]
+relations = [
+  { rel = "requires", to = "theorem-7-2-2-3p", standing = "observed", evidence = "pf7a p.93 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "applied-to", to = "clone-of-operations", standing = "observed", evidence = "pf7a p.95 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "attributed-to", to = "person:oystein-ore", standing = "observed", evidence = "pf7a p.93: the name 'Galois connection', Trans. Amer. Math. Soc. 55 (1944) (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "06A15", match = "broadMatch", standing = "provisional", evidence = "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.92-93: polarities, closures and the Galois correspondence of closed sets; match strength is a classification judgement, no second reader yet" },
+  { scheme = "msc2020", code = "08A70", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.95: the Pol-Inv correspondence used for CSP complexity; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

@@ -1,0 +1,22 @@
+id = "algorithm-7-2-2-3v"
+label = "Algorithm 7.2.2.3V (visiting every solution to a CSP)"
+aliases = ["Algorithm V (Section 7.2.2.3)"]
+type = "algorithm"
+summary = """Visits all solutions of a CSP in lexicographic order, with polynomial delay whenever relations can be represented so that fixing a variable and testing emptiness are polynomial, as for NU- and Maltsev-closed CSPs and for tractable cores."""
+defined_in = ["pf7a:7.2.2.3:alg-V"]
+occurs_in = []
+content = [
+  { kind = "contract", text = "Given a representation S_j of T_j = T_0 ∩ (v_1 = a_1) ∩ ... ∩ (v_j = a_j) for the solution set T_0, with S empty iff T empty and a way to pass from S to the representation of T with one more variable fixed, visit every solution in lexicographic order.", at = "pf7a:p106", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.106" },
+  { kind = "method", text = "V1 sets a_1..a_n to zeros and builds S_0..S_n; V2 visits a_1..a_n if S_n is nonempty; V3 finds the largest j with S_(j-1) nonempty and a_j < d-1, terminating if none; V4 increments a_j, zeroes a_(j+1)..a_n, updates S_j..S_n and returns to V2.", at = "pf7a:p106", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.106" },
+  { kind = "theorem", text = "Polynomial delay holds for the stub-based CSPs of Algorithms M and N, and for any tractable Gamma that is a core, since a tractable core has a WNU polymorphism (exercise 443) and WNU-closure survives fixing a variable; Theorem 7.2.2.3D supplies the polynomial tests.", at = "pf7a:p106", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.106" },
+  { kind = "limitation", text = "For a tractable non-core such as Y = {001,010,100,222} it would solve NP-complete problems by ignoring the all-2 solution; yet for Y+ = Y together with all eight tuples over {2,3}, visiting with polynomial delay is possible because the solutions are so numerous (exercise 475); Knuth calls Y+ purely academic.", at = "pf7a:p106", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.106" },
+]
+relations = [
+  { rel = "solves", to = "constraint-satisfaction-problem", standing = "observed", evidence = "pf7a p.106: enumerating all solutions (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "theorem-7-2-2-3d", standing = "observed", evidence = "pf7a p.106 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68Q25", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.106: polynomial-delay enumeration of CSP solutions; match strength is a classification judgement, no second reader yet" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10003795", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.106: enumerating solutions of a CSP; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""

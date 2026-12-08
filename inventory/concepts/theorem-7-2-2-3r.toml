@@ -1,0 +1,21 @@
+id = "theorem-7-2-2-3r"
+label = "Theorem 7.2.2.3R (path consistency makes CRC CSPs backtrack-free)"
+aliases = ["Theorem R (Section 7.2.2.3)"]
+type = "theorem"
+summary = """If a satisfiable CSP has only CRC constraints, the matrices obtained by making it path consistent satisfy the hypotheses of Lemma 7.2.2.3R, so a solution follows without backtracking."""
+defined_in = ["pf7a:7.2.2.3:thm-R"]
+occurs_in = []
+content = [
+  { kind = "theorem", text = "For a satisfiable CSP with only CRC constraints, the path consistent matrices meet Lemma R's hypotheses (proof: exercise 382, via the median characterisation of exercise 381).", at = "pf7a:p85", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.85" },
+  { kind = "example", text = "On the balanced ternary domain {-,0,+}, variables u, v, u', v' with 'u<0 or v<0', 'u'<0 or v'<0', u' = u, v' = v: every constraint is implicational and CRC; the problem is domain consistent but not path consistent; after path consistency, removing 0 from every domain makes Lemma R apply.", at = "pf7a:p85", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.85" },
+  { kind = "limitation", text = "In Volume 4 Fascicle 7 Knuth corrected the statement (all-zero rows and columns must also be deleted after path consistency) and replaced the example paragraph after the proof by a different worked example.", at = "pf7a:p85", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.85; err4f7.textxt:54, err4f7.textxt:55 (inventory/errata/err4f7.textxt/p1-112.tsv)" },
+]
+relations = [
+  { rel = "applied-to", to = "connected-row-convex-constraint", standing = "observed", evidence = "pf7a p.85 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "lemma-7-2-2-3r", standing = "observed", evidence = "pf7a p.85 (sources/registry.tsv:fasc7a.ps.gz)" },
+  { rel = "requires", to = "path-consistency", standing = "observed", evidence = "pf7a p.85 (sources/registry.tsv:fasc7a.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "68Q25", match = "broadMatch", standing = "provisional", evidence = "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.85: tractability of CRC constraint networks; match strength is a classification judgement, no second reader yet" },
+]
+merged_into = ""
