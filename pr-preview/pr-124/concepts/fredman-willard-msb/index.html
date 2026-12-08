@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=f46e0ec79c96">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=1bb31e808ea5">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -1355,6 +1355,14 @@
       
         
           
+        
+      
+        
+      
+        
+      
+        
+      
         
       
         
@@ -26176,6 +26184,14 @@
       
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -26512,6 +26528,33 @@
     
   
   pf4a-facets-confirm: second reading of the pf4a (7.2.1.6) facets
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/crosswalk/pf5c-facets-second-reader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  pf5c-facets-second-reader: log
 
     
   </span>
@@ -26944,6 +26987,33 @@
     
   
   err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/errata/err4f0-pf0a-upgrade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  err4f0-pf0a-upgrade
 
     
   </span>
@@ -28880,6 +28950,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../research/verify/ibwt-pointer-jumping-census/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  ibwt-pointer-jumping-census
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../research/verify/oeis-named-sequences-second-reader/" class="md-nav__link">
         
   
@@ -28915,6 +29012,33 @@
     
   
   pf0b-content-second-reader
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/verify/pf1a-broadword-second-reader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  pf1a-broadword-second-reader
 
     
   </span>
@@ -29414,7 +29538,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Statement (pf1a p.22, eq. (95)): O(1) broadword steps compute <i class="kf-v">λ</i> <i class="kf-v">x</i> for any nonzero n-bit <i class="kf-v">x</i>, however large <i class="kf-v">n</i>, when <i class="kf-v">n</i> = <span class="arithmatex" data-src="g^2">\(g^{2}\)</span> with <i class="kf-v">g</i> a power of 2 (M. L. Fredman and D. E. Willard). The 29-step scheme treats the word as <i class="kf-v">g</i> fields of <i class="kf-v">g</i> bits: a field-wise nonzero test in the style of (91) (with <i class="kf-v">l</i> = (<span class="arithmatex" data-src="2^n">\(2^{n}\)</span> − 1)/(<span class="arithmatex" data-src="2^g">\(2^{g}\)</span> − 1) and <i class="kf-v">h</i> = <span class="arithmatex" data-src="2^(g-1)">\(2^{(g-1)}\)</span> <i class="kf-v">l</i>), multiplications by constants to gather the field flags into one field and to broadcast, a second field test to locate the leading nonzero field, extraction of that field, and a final combination of the two partial logarithms (exercise 106).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.22</span></p></div></div>
 
 <h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Executed literally as printed: correct for every nonzero <i class="kf-v">x</i> when <i class="kf-v">g</i> = 4 (<i class="kf-v">n</i> = 16, all 65535 values) and on edge plus random words for <i class="kf-v">g</i> = 8 (<i class="kf-v">n</i> = 64) and <i class="kf-v">g</i> = 16 (<i class="kf-v">n</i> = 256). Answer 106's left-shift-free variant (t2 + t2 in place of t2 &lt;&lt; 1, final line replaced by a multiplication of t3 XOR (t3 &gt;&gt; <i class="kf-v">g</i>), masked with <i class="kf-v">m</i>) returned <span class="arithmatex" data-src="2^(lambda x)">\(2^{(\lambda  x)}\)</span> on the same inputs.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a></span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Executed literally as printed: correct for every nonzero <i class="kf-v">x</i> when <i class="kf-v">g</i> = 4 (<i class="kf-v">n</i> = 16, all 65535 values) and on edge plus random words for <i class="kf-v">g</i> = 8 (<i class="kf-v">n</i> = 64) and <i class="kf-v">g</i> = 16 (<i class="kf-v">n</i> = 256). Answer 106's left-shift-free variant (t2 + t2 in place of t2 &lt;&lt; 1, final line replaced by a multiplication of t3 XOR (t3 &gt;&gt; <i class="kf-v">g</i>), masked with <i class="kf-v">m</i>) returned <span class="arithmatex" data-src="2^(lambda x)">\(2^{(\lambda  x)}\)</span> on the same inputs.</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> derived by fascicle-inventory--broadword-operative-readback; checked in <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt" rel="noopener"><code>research/inventory/broadword-operative-readback/data/readback-run.txt</code></a>; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (95) as printed (p.22 render) correct for all 65535 x at g = 4 and edge plus random words at g = 8, 16; answer 106&#x27;s variant (p.88 render) gives w &amp; m = 2^(lambda x) on the same ranges (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/tools/check_a.py" rel="noopener"><code>research/verify/pf1a-broadword-second-reader/tools/check_a.py</code></a>, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/data/check_a-output.txt" rel="noopener"><code>research/verify/pf1a-broadword-second-reader/data/check_a-output.txt</code></a>)</span></p></div></div>
 
 <h3 id="content-limitations">Limitations<a class="headerlink" href="#content-limitations" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--limitation" id="limitation-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#limitation-1" title="Link to this statement">limitation</a> Caveat stated in the text: impractical, since five of the 29 steps are multiplications, and multiplication by a constant needs <i class="kf-v">Ω</i>(log <i class="kf-v">n</i>) bitwise steps (Corollary M).</p><p class="kf-stmt__src"><a href="../../works/pf1a/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf1a</span></a> <a href="../../works/pf1a/7.1.3/">§7.1.3</a>, p. 22 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a> p.22</span></p></div></div>
@@ -29432,7 +29556,7 @@
 <h2 id="research">Research<a class="headerlink" href="#research" title="Permanent link">&para;</a></h2>
 <p class="kf-aside">Investigations whose working records this concept&#x27;s record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth&#x27;s text and from the canonical records.</p>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/inventory/broadword-operative-readback/">broadword-operative-readback</a></td><td><code>research/inventory/broadword-operative-readback/</code></td><td>3 observation, 2 operation, 1 obstruction</td><td>1</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/inventory/broadword-operative-readback/">broadword-operative-readback</a></td><td><code>research/inventory/broadword-operative-readback/</code></td><td>3 observation, 2 operation, 1 obstruction</td><td>1</td></tr><tr><td><a href="../../research/verify/pf1a-broadword-second-reader/">pf1a-broadword-second-reader</a></td><td><code>research/verify/pf1a-broadword-second-reader/</code></td><td>4 observation</td><td>3</td></tr></tbody></table></div>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68Q25" rel="noopener"><code>68Q25</code></a> Analysis of algorithms and problem complexity</td><td>related</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Analysis of algorithms and problem complexity&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>, sha256 9c86bfde…) p.22: Fredman and Willard&#x27;s constant-step broadword computation of floor(lg x), with its step count analysed; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader</code></a>); first reading: code and label &#x27;Analysis of algorithms and problem complexity&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68W01" rel="noopener"><code>68W01</code></a> General topics in the theory of algorithms</td><td>broader external class</td><td><span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;General topics in the theory of algorithms&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (<a href="../../sources/#src-fasc1a-ps-gz">fasc1a.ps.gz</a>, sha256 9c86bfde…) p.22: Fredman and Willard&#x27;s constant-step broadword computation of floor(lg x), with its step count analysed; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader" rel="noopener"><code>research/crosswalk/pf1a-facets-second-reader</code></a>); first reading: code and label &#x27;General topics in the theory of algorithms&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement</td></tr></tbody></table></div>
@@ -29564,13 +29688,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=f46e0ec79c96"></script>
+        <script src="../../assets/javascripts/find-core.js?v=1bb31e808ea5"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=f46e0ec79c96"></script>
+        <script src="../../assets/javascripts/kf.js?v=1bb31e808ea5"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=f46e0ec79c96"></script>
+        <script src="../../assets/javascripts/katex.js?v=1bb31e808ea5"></script>
       
     
   </body>

@@ -60,7 +60,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-1
 ## Declared coverage
 
 - **Inventoried**: 100% of sections (1 of 1: Section 7 with 16 run-in subsections, Algorithms B and H, Theorem B, Lemma M, Corollary H, Figs. 1-5, equations (1)-(66), an MMIX program in answer 71, 145 exercises with answers in a sidecar; defines/uses filled: 16 new concept records (graph, digraph, orthogonal latin squares, SGB word graph and representation, coloring, bipartite graph, Theorem B, Algorithms B and H, graph algebra, graphical degree sequences, Lemma M, Corollary H, hypergraph, independent sets) and 3 enriched, with 30 printed values recomputed exactly and the draft's words(2000) misprint matched to erratum all4a-pre.ps.gz:31 (fascicle-inventory--pf0a-concepts))
-- **Errata resolved**: unknown (errata are keyed to the printed v4f0; research/errata/err4f0-draft-align maps the v4f0:7 locators onto this draft at offset 0 for text and exercises)
+- **Errata resolved**: unknown (errata are keyed to the printed v4f0; research/errata/err4f0-draft-align maps the v4f0:7 locators onto this draft at offset 0 for text and exercises; research/errata/err4f0-pf0a-upgrade reads the replaced reading, named item or anchor of 27 of the 29 v4f0:7 and front-matter rows on the same-numbered or +87 folio, line for line)
 - **State**: provisional record set (fascicle-inventory--pf0a-combinatorial-intro)
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/coverage/).

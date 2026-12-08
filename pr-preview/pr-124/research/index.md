@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 104 investigations: their recorded findings (486), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 108 investigations: their recorded findings (506), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 104
-- **Recorded findings**: 486
-- **Tool files**: 273
-- **Cited by concept records**: 37
+- **Investigations**: 108
+- **Recorded findings**: 506
+- **Tool files**: 283
+- **Cited by concept records**: 38
 
 ## classification-crosswalk
 
@@ -26,6 +26,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf1a-facets-second-reader/) | 5 observation | 5 | 31 |
 | [pf1b-msc-second-reader](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf1b-msc-second-reader/) | 4 observation, 1 next | 1 | – |
 | [pf4a-facets-confirm: second reading of the pf4a (7.2.1.6) facets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf4a-facets-confirm/) | 3 observation, 1 obstruction | 1 | 39 |
+| [pf5c-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf5c-facets-second-reader/) | 3 observation, 2 gap | 3 | – |
 | [LOG: pf6a MSC2020 / ACM CCS 2012 second reading](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf6a-msc-ccs-second-reading/) | 3 observation, 3 correction | 3 | – |
 | [pf7a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf7a-facets-second-reader/) | 3 observation | 3 | – |
 | [pf8a-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf8a-second-reader/) | 1 observation, 1 counterexample, 1 operation | 3 | – |
@@ -47,6 +48,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4b-resolution: every entry of Knuth's Volume 4B errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4b-resolution/) | 5 observation, 1 obstruction | 2 | – |
 | [err4f0: every entry of Knuth's Volume 4 Fascicle 0 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f0/) | 2 observation, 1 operation, 1 counterexample | 2 | – |
 | [err4f0-draft-align: err4f0 aligned with the pre-fascicle 0a, 0b and 0c drafts](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f0-draft-align/) | 3 observation, 1 operation | 3 | – |
+| [err4f0-pf0a-upgrade](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f0-pf0a-upgrade/) | 4 observation | 2 | – |
 | [errata-err4f1: every entry of Knuth's Volume 4 Fascicle 1 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f1/) | 4 observation, 1 operation, 1 counterexample, 1 unknown | 3 | – |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f2/) | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 | 35 |
 | [err4f2-targets](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f2-targets/) | – | – | – |
@@ -133,8 +135,10 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/err4f2-second-reader/) | – | – | – |
 | [facetless-placements-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/facetless-placements-second-reader/) | 3 observation | 4 | 2 |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
+| [ibwt-pointer-jumping-census](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/ibwt-pointer-jumping-census/) | 4 observation, 2 operation, 1 unknown | 2 | – |
 | [oeis-named-sequences-second-reader: second reading of the OEIS facets of #87](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/oeis-named-sequences-second-reader/) | 3 observation | 3 | – |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/pf0b-content-second-reader/) | 3 observation | 5 | 15 |
+| [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/pf1a-broadword-second-reader/) | 4 observation | 3 | 12 |
 | [v4a-printed-units-second-reader: second reading of the Volume 4A printed unit records](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/v4a-printed-units-second-reader/) | 3 observation, 1 correction | 3 | – |
 | [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |

@@ -33,14 +33,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### Cost and measurements
 
 - **data** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/works/pf1a/7.1.3/), p. 11 (draft pagination); provisional): Executed: (62) Gillies-Miller with mu_{6,0..2} and the multiplier (11111111)_256, Wegner's loop (63), the dense-word loop y | (y+1) (counting zeros) and the identities (61) (rho x = 1 + nu(x-1) - nu x on test words; sum of rho k for k \<= n equals n - nu n for every n \<= 5000): all agree with the definition.
-  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt)
+  Evidence: derived by fascicle-inventory--broadword-operative-readback; checked in [`research/inventory/broadword-operative-readback/data/readback-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/broadword-operative-readback/data/readback-run.txt); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (62) and (63) as printed (pp.11-12), the dense loop and both identities (61) on 22000 words and n <= 5000 ([`research/verify/pf1a-broadword-second-reader/tools/check_a.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/tools/check_a.py), [`research/verify/pf1a-broadword-second-reader/data/check_a-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf1a-broadword-second-reader/data/check_a-output.txt))
 
 ### Limitations
 
 - **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/works/pf1a/7.1.3/), p. 27 (draft pagination); observed): Open (exercise 129, \[M46\], no answer printed): does sideways addition need Omega(log n) broadword steps? Parity nu x mod 2 and majority \[nu x \> n/2\] are open analogues (p.27; exercises 126-128).
   Evidence: [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/sources/#src-fasc1a-ps-gz) p.27
 - **limitation** ([pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/works/pf1a/) [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/works/pf1a/7.1.3/), p. 33 (draft pagination); provisional): Not supplied by this draft: broadword rank and select (counting the 1s below a position, or locating the k-th 1). The only 'rank' material is preorder rank in the sideways-heap application (p.33-34) and the rank of a binary matrix (exercise 195, p.68); a full-text search of the repaired text layer finds no select operation. Prefix rank is immediate as nu(x & (2^k - 1)), but the draft does not discuss it.
-  Evidence: full-text search of the pdftotext layer of [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/sources/#src-fasc1a-ps-gz) by fascicle-inventory--broadword-operative-readback
+  Evidence: full-text search of the pdftotext layer of [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/sources/#src-fasc1a-ps-gz) by fascicle-inventory--broadword-operative-readback; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: a text-layer search of the pinned draft for 'sele' (the c glyph is lost in the layer) and 'rank' finds select only in unrelated senses (pp.4, 80, 83, 85, index p.112) and rank only at pp.33-34 (preorder) and exercise 195 p.68 (plus index)
 
 ## Where it is treated
 
@@ -89,6 +89,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [pf1a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf1a-facets-second-reader/) | `research/crosswalk/pf1a-facets-second-reader/` | 5 observation | 5 |
 | [broadword-operative-readback](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/inventory/broadword-operative-readback/) | `research/inventory/broadword-operative-readback/` | 3 observation, 2 operation, 1 obstruction | 1 |
 | [pf1a-bitwise](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/inventory/pf1a-bitwise/) | `research/inventory/pf1a-bitwise/` | 6 observation, 3 next, 1 obstruction | 9 |
+| [pf1a-broadword-second-reader](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/pf1a-broadword-second-reader/) | `research/verify/pf1a-broadword-second-reader/` | 4 observation | 3 |
 
 ## Classifications
 

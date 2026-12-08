@@ -55,7 +55,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-1
 ## Declared coverage
 
 - **Inventoried**: provisional page map only: 3 of 3 sections located (7, 7.1.1, 7.1.2) with printed page zones from 13 draft-to-print anchors, confirmed by err4f0 locators (63 of 65 exact, 2 answer continuations: research/errata/err4f0-draft-align); item lists, counts and defines/uses unknown
-- **Errata resolved**: 100% of err4f0.textxt (95 of 95 entries; the 4 page-0.666 worked examples excluded): each located in a v4f0 unit and item through the pf0b/pf0c page alignment (65 observed, 30 provisional), classified, linked (30 rows to concept records) and summarised; incorporation into v4a from the file's own note; author re-read 20/20, no second reader yet
+- **Errata resolved**: 100% of err4f0.textxt (95 of 95 entries; the 4 page-0.666 worked examples excluded): each located in a v4f0 unit and item through the pf0b/pf0c page alignment (93 observed, 2 provisional: 28 rows raised by reading the mapped pf0a/pf0c draft pages, research/errata/err4f0-pf0a-upgrade), classified, linked (30 rows to concept records) and summarised; incorporation into v4a from the file's own note; author re-read 20/20, no second reader yet
 - **State**: provisional record set (fascicle-inventory--v4f0-published-unit-records); errata resolved by errata-resolution--err4f0
 
 As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/coverage/).

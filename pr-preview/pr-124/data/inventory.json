@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "f46e0ec79c96e5a1bb0812fe8d81bca43e6e2d0c",
+ "generated_from": "1bb31e808ea56a5c71431b6d2b42c751da10fb6c",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -144088,8 +144088,8 @@
     {
      "rel": "implements",
      "to": "branch-and-bound",
-     "standing": "provisional",
-     "evidence": "pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here"
+     "standing": "observed",
+     "evidence": "read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.54: branching on an item while rejecting any partial solution whose lower-bounded cost reaches the cutoff T (pp.53-54) is the branch-and-bound scheme; Knuth does not use the name here, so the name stays a classification (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here)"
     },
     {
      "rel": "requires",
@@ -144103,29 +144103,29 @@
      "scheme": "msc2020",
      "code": "90C27",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.52: Algorithm C$ is to find the K min-cost solutions of an XCC problem with option costs: a combinatorial optimisation algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "90C57",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.54: step C3$ jumps to C8$ when a lower bound on the cost of any completion reaches the cutoff T; the bounding half of branch-and-bound, used inside a dancing-links backtrack; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q2393251",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: relation implements:dancing-links"
+     "standing": "observed",
+     "evidence": "item Q2393251, Dancing Links: a technique for reverting a deleted node from a circular doubly linked list (enwiki 'Dancing links', rev 2572548392), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.53: Algorithm C$ generalises covering, purifying, uncovering and unpurifying with a cost threshold, justified as dancing links by exercise 2; an algorithm using the technique, not the technique; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Dancing_links",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q2393251 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation implements:dancing-links"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q2393251 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.53: as for the Wikidata facet: the dancing-links operations with a threshold parameter; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -144233,22 +144233,22 @@
      "scheme": "msc2020",
      "code": "68R05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.26: Algorithm C (Exact covering with colors) visits all solutions of an XCC problem: a combinatorial algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q6424025",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Algorithm C extends Algorithm X (the item) to colours"
+     "standing": "observed",
+     "evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: 'Algorithm C — which extends Algorithm X and solves arbitrary XCC problems'; an extension of the item's algorithm, so related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Knuth's_Algorithm_X",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Algorithm C extends Algorithm X (the item) to colours"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: as for the Wikidata facet: Algorithm C extends Algorithm X; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -144363,22 +144363,22 @@
      "scheme": "msc2020",
      "code": "68R05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.33: Algorithm M (Covering with multiplicities and colors) visits all solutions of an MCC problem: a combinatorial algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q2393251",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: dancing links for MCC problems"
+     "standing": "observed",
+     "evidence": "item Q2393251, Dancing Links: a technique for reverting a deleted node from a circular doubly linked list (enwiki 'Dancing links', rev 2572548392), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: 'in Algorithm M below, we'll see that the dancing links approach can handle it'; an algorithm built on the technique; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Dancing_links",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q2393251 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: dancing links for MCC problems"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q2393251 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -144458,43 +144458,43 @@
      "scheme": "msc2020",
      "code": "05A15",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Exact enumeration problems, generating functions' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.63: exercise 40 counts the solutions of an exact cover problem without constructing them; exact enumeration is related, not the algorithm class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.64: steps N1-N4 are a bitwise combinatorial algorithm on n-bit item sets; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q380679",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'dynamic programming' (problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively), enwiki sitelink en:Dynamic_programming, fetched from Special:EntityData rev 2567766024 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the record describes Algorithm N as a dynamic program over item sets"
+     "standing": "observed",
+     "evidence": "item Q380679, dynamic programming: problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively (enwiki 'Dynamic programming', rev 2567766024), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.64: the database of pairs (s_j, c_j) holds the number of ways to cover each item set exactly, extended row by row and merged on equal sets: a dynamic program over subsets (the term is not Knuth's on this page); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Dynamic_programming",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q380679 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the record describes Algorithm N as a dynamic program over item sets"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q380679 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.64: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q388260",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: counts exact covers"
+     "standing": "observed",
+     "evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.63: the algorithm counts the solutions of an exact cover problem; related to the problem, not an instance of it; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: counts exact covers"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.63: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -144582,29 +144582,29 @@
      "scheme": "msc2020",
      "code": "68Q27",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; Knuth calls preprocessing 'kernelization' (p.44)"
+     "standing": "observed",
+     "evidence": "code and label 'Parameterized complexity, tractability and kernelization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: preprocessing 'is often called kernelization', and Algorithm P is 'a case in point'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R05",
-     "match": "relatedMatch",
+     "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.46: match corrected from relatedMatch to broadMatch: Algorithm P (Preprocessing for exact covering) is itself a combinatorial algorithm on the data structures of Algorithm C, an instance of the class as Algorithms C, M, N and Z are (all broadMatch to 68R05); kept provisional (one reader for the correction)"
     },
     {
      "scheme": "wikidata",
      "code": "Q388260",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: preprocessing for exact covering"
+     "standing": "observed",
+     "evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: Algorithm P transforms an XCC problem into one with the same number of solutions; related to the problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: preprocessing for exact covering"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -144677,22 +144677,22 @@
      "scheme": "msc2020",
      "code": "90C27",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.48: Algorithm X$ finds a minimum-cost solution and in fact the K least-cost ones: combinatorial optimisation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q6424025",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the min-cost variant of Algorithm X (the item)"
+     "standing": "observed",
+     "evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.49: the modifications that convert Algorithm X to Algorithm X$; a variant of the item's algorithm, so related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Knuth's_Algorithm_X",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the min-cost variant of Algorithm X (the item)"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.49: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -144964,29 +144964,29 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: Algorithm Z outputs a ZDD and keeps a memo cache of signatures: data structures are related, not its class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: Algorithm Z (Dancing with ZDDs) is Algorithm C turned into a ZDD constructor for an XCC problem: a combinatorial algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q8069463",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Zero-suppressed decision diagram' (kind of binary decision diagram), enwiki sitelink en:Zero-suppressed_decision_diagram, fetched from Special:EntityData rev 2568977732 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: its output is a ZDD of all solutions"
+     "standing": "observed",
+     "evidence": "item Q8069463, Zero-suppressed decision diagram: kind of binary decision diagram (enwiki 'Zero-suppressed decision diagram', rev 2568977732), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: the algorithm outputs a free ZDD for the sets of options that satisfy the problem; it constructs instances of the item; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Zero-suppressed_decision_diagram",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q8069463 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: its output is a ZDD of all solutions"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q8069463 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -151006,7 +151006,7 @@
      "text": "Lynch's test (58) was executed exhaustively on all pairs of positive 10-bit integers and on random 64-bit pairs, including pairs forced to share lambda. Derived remark: at x = y = 0 the test returns true although lambda 0 is undefined, so a caller must exclude 0.",
      "at": "pf1a:p11",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (58) exhaustive on positive 10-bit pairs, 1e5 random 64-bit pairs (half forced to share lambda), true at x = y = 0; (58) read on the p.11 render; stays provisional (our execution) (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     }
    ],
    "relations": [
@@ -151448,7 +151448,7 @@
      "text": "From permutation to masks (editorial bridge, pp.13-15 with exercise 51): route the permutation through P(2^d) as in permutation-network (bit j = line j; new bit j must be old bit j pi); the first-column crossbars give theta_0, the middle column theta_{d-1}, the last column theta^_0, and in general a crossbar exchanging lines j and j + 2^k sets bit j of the mask of the corresponding 2^k-swap (bit k of j is 0, so every mask is a submask of mu_{d,k}). Inner masks interleave by the zipper (answer 51(b)). Execute the eleven (in general 2d-1) delta-swaps (69) in the order theta_0, ..., theta_{d-1}, theta^_{d-2}, ..., theta^_0; skip any stage whose mask is 0; to invert, run the same stages in reverse order.",
      "at": "pf1a:p13",
      "standing": "provisional",
-     "evidence": "editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.13 (71), p.14-15, p.56 (exercise 51 statement), p.80 (answer 51(b)), p.82 (answer 62); executed by research/inventory/benes-operative-readback/tools/benes.py on all 8-bit and random 16- to 64-bit permutations, bitwise (69)/(71) agreeing with a line simulation; no second reader"
+     "evidence": "editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.13 (71), p.14-15, p.56 (exercise 51 statement), p.80 (answer 51(b)), p.82 (answer 62); executed by research/inventory/benes-operative-readback/tools/benes.py on all 8-bit and random 16- to 64-bit permutations, bitwise (69)/(71) agreeing with a line simulation; no second reader; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: a router written from this procedure realises random permutations for d = 1..6 (300 each, 200 at d = 6) with 2d-1 delta-swaps (69), every mask a submask of mu_(d,k), inverse by reversed stages; (69) and (71) read on the p.13 render; stays provisional (editorial reconstruction) (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     },
     {
      "kind": "example",
@@ -152690,31 +152690,31 @@
     },
     {
      "kind": "limitation",
-     "text": "Ours, not Knuth's: the general-constant clause of answer 94 is false. Counterexamples at 64 bits: L = 128*l (c = 128, which p.21 allows) and x = 0 give t = #0000000000000080, so bytes 1-7 are unflagged although each x_j = 0 < 128 and (x_j...x0) < (l_j...l0); and any field l_j >= 129 fails already at j = 0 (L = 129, x = 0 gives t = 0). Exhaustive counts: 1069531136 field mismatches over all 2^16 x and all 2^16 L in two bytes; 6011904 in the radix-16 model with 3 fields. No admitted erratum corrects it (err4f1.textxt, all4a-pre.ps.gz, err4a.textxt checked 2026-12-06); the wording of the printed Volume 4A answer is unknown (not freely available).",
+     "text": "Ours, not Knuth's: the general-constant clause of answer 94 is false. Counterexamples at 64 bits: L = 128*l (c = 128, which p.21 allows) and x = 0 give t = #0000000000000080, so bytes 1-7 are unflagged although each x_j = 0 < 128 and (x_j...x0) < (l_j...l0); and any field l_j >= 129 fails already at j = 0 (L = 129, x = 0 gives t_0 = 0). Exhaustive counts: 1069531136 field mismatches over all 2^16 x and all 2^16 L in two bytes; 6011904 in the radix-16 model with 3 fields. No admitted erratum corrects it (err4f1.textxt, all4a-pre.ps.gz, err4a.textxt checked 2026-12-06); the wording of the printed Volume 4A answer is unknown (not freely available).",
      "at": "pf1a:p86",
      "standing": "provisional",
-     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py, run in data/swar-run.txt; LOG.md attempt 2"
+     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py, run in data/swar-run.txt; LOG.md attempt 2; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees in part: 1069531136 and 6011904 mismatches and L = 128*l, x = 0 giving #80 reproduced exhaustively; correction: L = 129, x = 0 leaves t_0 = 0 but the word t is #8000 in two bytes (#8080808080808000 at 64 bits), not 0, so the text now says t_0; answer 94's wording re-read on the p.86 render; the errata search was not repeated (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     },
     {
      "kind": "theorem",
      "text": "Ours: for n fields of b bits, h & (x - L) & ~x flags field j iff x_j < 2^(b-1) and 0 < L_j - X_j <= 2^(b-1) * 2^(bj), where X_j = x mod 2^(b(j+1)) and L_j = L mod 2^(b(j+1)). Proof: byte j holds v = x_j - l_j - b_j with b_j = [X_(j-1) < L_(j-1)], -v = ceil((L_j - X_j)/2^(bj)), and the high bit of v mod 2^b with x_j < 2^(b-1) is set iff -2^(b-1) <= v <= -1. Hence Knuth's clause is exact for every x iff each l_j < 2^(b-1) or l_j = 2^(b-1) with all lower fields of L zero (16513 of the 65536 two-byte constants); and the existence test t != 0 iff some x_j < l_j is exact for every x iff every l_j <= 2^(b-1), so the bound c <= 128 on p.21 is sharp (L = #8101, x = #ffffffffffff0001 has x_1 = 0 < 129 but t = 0).",
      "at": "pf1a:p86",
      "standing": "provisional",
-     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py: exhaustive for (b,n) = (3,3), (4,3), (8,2) over all x and all L, and at 64 bits (data/swar-run.txt)"
+     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py: exhaustive for (b,n) = (3,3), (4,3), (8,2) over all x and all L, and at 64 bits (data/swar-run.txt); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: the field condition holds with zero failures exhaustively for (b,n) = (3,3), (4,3), (8,2); 16513 exact constants; the existence-test characterisation holds for all 65536 two-byte L; L = #8101 example reproduced (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     },
     {
      "kind": "limitation",
      "text": "Ours: (91) with l replaced by c*l flags exactly the bytes x_j < c for every c in 1..128 (no borrow occurs because (x_j | 128) >= c); for c = 129 it fails (x = 0 gives t = 0). For constants above 128, or flags exact at every position for an arbitrary L, use (93) with y = L, which is exact for all byte pairs.",
      "at": "pf1a:p21",
      "standing": "provisional",
-     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py: every byte value at every position with random context, c = 1..129 (data/swar-run.txt)"
+     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py: every byte value at every position with random context, c = 1..129 (data/swar-run.txt); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (91) with c*l exact for c = 1..128 on 400000 adversarial 64-bit words; c = 129, x = 0 gives t = 0; (93) exact for all byte pairs (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     },
     {
      "kind": "data",
      "text": "Ours: every formula above (2008 (93) and answer 96 both forms, 2016 (93) and answer 96, Juffa's rounded-up-average remark, answers 97 and 98 in both versions) executes exactly: exhaustively over all 2^24 word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2*10^5 random 64-bit pairs.",
      "at": "pf1a:p21",
      "standing": "provisional",
-     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (data/swar-run.txt)"
+     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (data/swar-run.txt); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees in part: 2008 (93) and answer 96 (both the < and the <= forms, read on the p.21 and p.86 renders) exact over all 2^24 pairs at b = 4, n = 3, all byte pairs at all 8 positions and 2e5 random pairs; the 2016 forms, Juffa's remark and answers 97-98 not attempted (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     },
     {
      "kind": "cost",
@@ -156142,8 +156142,8 @@
     {
      "rel": "applied-to",
      "to": "discrete-dissection",
-     "standing": "provisional",
-     "evidence": "pf9b p.20 margin index hints: dancing links"
+     "standing": "observed",
+     "evidence": "read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.20: the five dissection cases that need it use a rudimentary bipartite matching algorithm, such as dancing links (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf9b p.20 margin index hints: dancing links)"
     },
     {
      "rel": "requires",
@@ -157850,29 +157850,29 @@
      "scheme": "msc2020",
      "code": "05B40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: weighted sums of the columns of an exact cover matrix give necessary conditions on any solution: a method within combinatorial covering; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05B45",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.20: the worked examples are tilings and packings (Soma cube, 21 straight trominoes and a monomino on the chessboard); tiling is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q388260",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: necessary conditions for exact cover problems"
+     "standing": "observed",
+     "evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: a technique applied to exact cover problems; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: necessary conditions for exact cover problems"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -158624,7 +158624,7 @@
      "text": "Executed literally as printed: correct for every nonzero x when g = 4 (n = 16, all 65535 values) and on edge plus random words for g = 8 (n = 64) and g = 16 (n = 256). Answer 106's left-shift-free variant (t2 + t2 in place of t2 << 1, final line replaced by a multiplication of t3 XOR (t3 >> g), masked with m) returned 2^(lambda x) on the same inputs.",
      "at": "pf1a:p22",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (95) as printed (p.22 render) correct for all 65535 x at g = 4 and edge plus random words at g = 8, 16; answer 106's variant (p.88 render) gives w & m = 2^(lambda x) on the same ranges (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     }
    ],
    "relations": [
@@ -161764,29 +161764,29 @@
      "scheme": "msc2020",
      "code": "68W40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.41: Lemma D describes the nodes of the MRV search tree of a direct sum, a statement in the analysis of Algorithm X; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68T20",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.41: the consequence drawn is that the MRV heuristic keeps the search focused; search heuristics are related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q6424025",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: concerns the MRV search tree of Algorithm X (the item)"
+     "standing": "observed",
+     "evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.40: the search tree is the one traversed by Algorithm X and MRV; a lemma about the item's algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Knuth's_Algorithm_X",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: concerns the MRV search tree of Algorithm X (the item)"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.40: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -162215,8 +162215,8 @@
      "scheme": "msc2020",
      "code": "05B40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.43: bipairs: two pairs of disjoint options covering the same items, so one half can be exchanged for the other in any exact cover; a property of combinatorial covers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -163210,29 +163210,29 @@
      "scheme": "msc2020",
      "code": "05B40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: MCC: each primary item covered between u_j and v_j times by the chosen options; a covering problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "90C10",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals"
+     "standing": "observed",
+     "evidence": "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: in matrix terms, all subsets of 0-1 rows whose sum lies in prescribed intervals: an integer feasibility problem, related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q1192100",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'set cover problem' (classical problem in combinatorics), enwiki sitelink en:Set_cover_problem, fetched from Special:EntityData rev 2361565883 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: MCC contains the classical set cover problem"
+     "standing": "observed",
+     "evidence": "item Q1192100, set cover problem: classical problem in combinatorics (enwiki 'Set cover problem', rev 2361565883), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: the special case u_j = 1, v_j = M without secondary items is the classical not-necessarily-exact cover problem; the item (an optimisation problem) is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Set_cover_problem",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q1192100 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: MCC contains the classical set cover problem"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q1192100 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -163743,29 +163743,29 @@
      "scheme": "msc2020",
      "code": "90C27",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: each option is assigned a nonnegative cost and the task is to seek solutions of minimum cost: combinatorial optimisation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "90C09",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: a minimum-cost choice of a 0-1 vector of options subject to exact covering; Boolean programming is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q388260",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: exact cover with option costs"
+     "standing": "observed",
+     "evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: exact cover with costs on the options; related to the plain problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: exact cover with option costs"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -164522,8 +164522,8 @@
     {
      "rel": "specialises",
      "to": "dynamic-variable-ordering",
-     "standing": "provisional",
-     "evidence": "pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking"
+     "standing": "observed",
+     "evidence": "read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.26: pf5b p.10 introduces dynamic ordering of choices and p.26 traces the idea of dynamic ordering by branching on variables with the fewest remaining choices (margin: minimum remaining values); pf5c p.61 exercise 9 names that choice MRV (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking)"
     },
     {
      "rel": "applied-to",
@@ -164543,8 +164543,8 @@
      "scheme": "msc2020",
      "code": "68T20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.61: exercise 9: branch on an item of minimum LEN, the minimum remaining values heuristic; a search heuristic; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -165498,42 +165498,42 @@
      "text": "Consequences used for computation (derived by us from answer 10 (v), checked by execution): for x = a F + b, y = c F + d with a, b, c, d < F = 2^(2^n), F (x) F = F + F/2 gives x (x) y = ((ac + ad + bc) F) XOR (bd + ac (x) 2^(2^n - 1)), all products of half-width operands being nim products; recursing on halves down to single bits (where F (x) F = 3 = F XOR 1) gives a complete multiplier using four half-width products plus one product by the constant 2^(2^n - 1) per level. Also every 2^(8k) is the ordinary product of distinct Fermat 2-powers, so x (x) c = XOR_k (x_k (x) c) 2^(8k) for a byte c and bytes x_k: multiplication by a byte constant acts bytewise.",
      "at": "pf1a:p72",
      "standing": "provisional",
-     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt (mex table == recursion for x, y < 64; field laws on 0..255 and 300 random 64-bit triples)"
+     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt (mex table == recursion for x, y < 64; field laws on 0..255 and 300 random 64-bit triples); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: the half-word recursion equals the mex definition for x, y < 64 and an independent Fermat-2-power multiplier on 300 random 64-bit pairs; byte constants act bytewise on 300 random (x, c) (research/verify/pf1a-broadword-second-reader/tools/check_c.py, research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "example",
      "text": "Inside {0..15}, distributivity reduces x (x) y to sums of x (x) 1, 2, 4, 8, with 2 (x) 2 = 3, 2 (x) 4 = 8, 4 (x) 4 = 6, and 8 = 2 (x) 4 so 2 (x) 8 = 12, 4 (x) 8 = 11, 8 (x) 8 = 13. Reproduced by the literal mex definition, which also reproduces the first 55 terms of OEIS A051775.",
      "at": "pf1a:p72",
      "standing": "observed",
-     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.72; reproduced by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.72; reproduced by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader): printed products re-read on the p.72 render and reproduced from the mex definition (research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "construction",
      "text": "Multiplication by 2^n as a GF(2) matrix: write n = 2^m + r with 0 <= r < 2^m; Q_n is 2^(m+1) x 2^(m+1) and acts independently on every block of 2^(m+1) bits. Q_0 = R_0 = (1); Q_(2^m + r) = [[I, R_m], [I, 0]] times the block diagonal of copies of Q_r; R_(m+1) = [[R_m, R_m^2], [R_m, 0]] = Q_(2^(m+1) - 1). Printed values: Q_1 = ((1,1),(1,0)), so (...x1 x0) (x) 2 has y0 = x1, y1 = x1 XOR x0, y2 = x3, y3 = x3 XOR x2, ...; Q_2 = (1011, 0110, 1000, 0100) and Q_3 = Q_2 diag(Q_1, Q_1) = (1101, 1011, 1100, 1000) = R_2 (rows listed top to bottom).",
      "at": "pf1a:p72",
      "standing": "observed",
-     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.72 (answer 10)"
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.72 (answer 10); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader): printed Q_1, Q_2, Q_3 = R_2 re-read on the p.72 render and reproduced from the printed recursion (research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "assumption",
      "text": "Convention not stated in the source and fixed by execution: block bits are listed most significant first and Q_n multiplies ROW vectors (y = x Q_n), so row i of Q_n is the image of the i-th most significant bit of the block, the same layout as an MXOR matrix operand. The column-vector reading y = Q_n x agrees for the symmetric Q_1 but fails from Q_2 on. Under the row-vector reading the recursion reproduces x (x) 2^n for all n < 32 on random 64-bit words.",
      "at": "pf1a:p72",
      "standing": "provisional",
-     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt (first attempt failed under the column reading; see LOG.md)"
+     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt (first attempt failed under the column reading; see LOG.md); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: the printed recursion reproduces the printed Q_1, Q_2, Q_3 = R_2 (p.72 render); the row-vector reading gives x (x) 2^n for every n < 32 on 40 random words; the column reading holds at n = 1 and fails at n = 2..5 (research/verify/pf1a-broadword-second-reader/tools/check_c.py, research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "construction",
      "text": "One MMIX instruction per power of two: for any 64-bit x and 1 <= j <= 7, MXOR y,q_j,x gives y = x (x) 2^j with q_1 = #c08030200c080302, q_2 = #b06080400b060804, q_3 = #d0b0c0800d0b0c08, q_4 = #8d4b2c1880402010, q_5 = #c68d342cc0803020, q_6 = #b9678d4bb0608040, q_7 = #deb9c68dd0b0c080. Executed: all seven correct on every byte and 500 random octabytes.",
      "at": "pf1a:p73",
      "standing": "observed",
-     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.73 (answer 10); executed by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.73 (answer 10); executed by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader): the seven constants re-read on the p.73 render; byte i of q_j equals 2^i (x) 2^j for all i, j (research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "formula",
      "text": "Why the constants are what they are (derived by us): byte i of q_j is 2^i (x) 2^j, i.e. q_j is the 8 x 8 GF(2) matrix of multiplication by 2^j on a byte, and MXOR applies it to every byte of x at once (valid because byte constants act bytewise, see above). The same recipe, byte i = 2^i (x) c, gives a single-MXOR multiplier for any byte constant c (checked for all 256 c).",
      "at": "pf1a:p73",
      "standing": "provisional",
-     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: byte i of every printed q_j (p.73 render) equals 2^i (x) 2^j; the byte recipe gives x (x) c for all 256 c (research/verify/pf1a-broadword-second-reader/tools/check_c.py, research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "theorem",
@@ -165554,7 +165554,7 @@
      "text": "Checks of the division method (ours): x' < F and both expressions for x' agree for every x < 2^16; x (x) (1/x) = 1 for all 0 < x < 2^16 and 500 random 64-bit x; the result equals x^(2^64 - 2) computed by repeated squaring in GF(2^64) for 60 random x.",
      "at": "pf1a:p73",
      "standing": "provisional",
-     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: answer 12's two expressions for x' agree and x' < 2^8 for all x < 2^16; x (x) (1/x) = 1 for all 0 < x < 2^16 and 500 random 64-bit x; 1/x = x^(2^64-2) for 60 of them (research/verify/pf1a-broadword-second-reader/tools/check_c.py, research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "history",
@@ -165775,21 +165775,21 @@
      "text": "With k = 4 and (a_1, a_2, a_3, a_4) = (7, 5, 0, 5): 5 XOR 0 XOR 5 = 0 but a_3 XOR (2 (x) 5) = 10 != 7, so the mover wins, and the only winning move is to (7, 5, 6, 3). Reproduced by exhaustive move enumeration (replacement values below 16 suffice, since a larger replaced pile breaks one of the equations).",
      "at": "pf1a:p52",
      "standing": "observed",
-     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.52 (exercise 13); reproduced by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.52 (exercise 13); reproduced by research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader): example re-read on the p.52 render; the only winning move from (7,5,0,5) is to (7,5,6,3) by enumeration (research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "data",
      "text": "Checks (ours): the characterisation is inductively consistent (every move from a losing position reaches a winning one; every winning position has a move to a losing one) on all 65536 four-pile positions with piles below 16 (256 losing) and all 32768 five-pile positions with piles below 8.",
      "at": "pf1a:p52",
      "standing": "provisional",
-     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: 256 losing positions among four piles below 16, consistent; five piles below 8 consistent (256 losing); replacement piles capped at 16 by the subfield argument, spot-checked to 63; printed (7,5,0,5) example reproduced (research/verify/pf1a-broadword-second-reader/tools/check_c.py, research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     },
     {
      "kind": "formula",
      "text": "Interpretation (ours, not in pf1a): the losing positions with piles below F = 2^(2^r) are the kernel of a 2 x k matrix over the subfield GF(F) whose columns (0,1), (1,0), (1,1), (1,2), ..., (1,k-2) are distinct points of the projective line over GF(F); any two are independent, so the losing positions form a linear [k, k-2, 3] MDS code over GF(F) when k - 2 < F (|P| = F^(k-2), closed under nim sum and nim scaling, minimum Hamming distance 3 = no single move joins two losing positions). Checked for (k, F) = (4, 16), (5, 16), (5, 4); with k = 6 and F = 4 the coefficient 4 lies outside GF(4) and every losing position has a_6 = 0. Literature status of this reading not established here.",
      "at": "pf1a:p52",
      "standing": "provisional",
-     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt"
+     "evidence": "research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: |P| = F^(k-2), closure under nim sum and nim scaling (sampled) and minimum distance 3 (150 sampled codewords against all) for (4,16), (5,16), (5,4); k = 6, F = 4 gives a_6 = 0 throughout; literature status still not established (research/verify/pf1a-broadword-second-reader/tools/check_c.py, research/verify/pf1a-broadword-second-reader/data/check_c-output.txt)"
     }
    ],
    "relations": [
@@ -166455,8 +166455,8 @@
      "scheme": "msc2020",
      "code": "68Q27",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Parameterized complexity, tractability and kernelization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: 'preprocessing ... is an important paradigm, which is often called kernelization'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
@@ -167434,15 +167434,15 @@
      "scheme": "msc2020",
      "code": "05B50",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: pentominoes are the n = 5 polyominoes in Golomb's definition; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "00A08",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: the twelve pentominoes have become the personal friends of millions; recreations are related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
@@ -167692,7 +167692,7 @@
      "text": "Operative routing procedure (editorial reconstruction of pp.14-15 with answer 51(b); not printed as numbered steps). Input: N = 2^d and the output list p (output line j receives element p_j). If N = 2 the single crossbar exchanges iff p_0 = 1 (mask c with Theta(1,c) = {c}). Otherwise give every element a side s(x) in {even, odd} subject to s(x) != s(x xor 1) (the two members of an input pair go to different inner networks) and s(p_2i) != s(p_2i+1) (the two members of an output pair come from different inner networks); following these two constraints alternately from any unassigned element walks one cycle of the graph (75), the first choice on each cycle is free and the rest forced. Then first-column crossbar i exchanges iff element 2i goes odd; last-column crossbar i exchanges iff p_2i comes from the odd network. The even (odd) inner network has input i = the even-side (odd-side) member of input pair i, and must deliver at its output i the even-side (odd-side) member of output pair {p_2i, p_2i+1}; numbering every element by x >> 1 gives the two half-size output lists. Route both recursively and combine masks as in the zipper formula below. Masks are in execution order theta_0..theta_{d-1}, theta^_{d-2}..theta^_0 of (71), a 1 at the lower line of each exchanging crossbar.",
      "at": "pf1a:p14",
      "standing": "provisional",
-     "evidence": "editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.14-15 and p.80 (answer 51(b)); executed by research/inventory/benes-operative-readback/tools/benes.py, which reproduces (73), (74), (75) and realises all 8! permutations for d = 3 and random permutations for d <= 6 through (69)/(71); no second reader"
+     "evidence": "editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.14-15 and p.80 (answer 51(b)); executed by research/inventory/benes-operative-readback/tools/benes.py, which reproduces (73), (74), (75) and realises all 8! permutations for d = 3 and random permutations for d <= 6 through (69)/(71); no second reader; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: an independent router following these steps realises random permutations for d = 1..6 (see bit-permutation-by-delta-swaps) (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     },
     {
      "kind": "formula",
@@ -167706,14 +167706,14 @@
      "text": "Worked example (72)-(75): routing (0..7) to (3,2,4,1,6,0,5,7), choosing h = 7 (do not disturb line 7) forces H=7, G=5, e=5, f=4, D=4, C=1, a=1, b=0, F=0, E=6, g=6 (73); h = 6 gives the complementary chain (74); either completes with d = 3 (B=3, A=2, c=2) or d = 2 (B=2, A=3, c=3). The graph has two cycles, ab-EF-gh-GH-ef-CD-ab (from (73)/(74)) and the double bond cd = AB, so 2^2 outer settings.",
      "at": "pf1a:p14",
      "standing": "observed",
-     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.14 (73)-(74), p.15 (75)"
+     "evidence": "sources/registry.tsv:fasc1a.ps.gz p.14 (73)-(74), p.15 (75); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader): (72)-(74) re-read on the p.14 render; the forced choices yield theta_0 = #11 and thetahat_0 = #05 in an independent router (research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     },
     {
      "kind": "example",
      "text": "Complete settings for that example (derived, not printed): with (73) and d = 3, the outer columns are theta_0 = #11 (crossbars at lines 0-1 and 4-5 exchange) and theta^_0 = #05 (lines 0-1 and 2-3); the inner networks must realise even-side list (1,0,3,2) and odd-side list (1,2,0,3) in their own numbering, which with the same rule (keep each cycle's largest element in place) give theta_1 = 0, theta_2 = #02, theta^_1 = #13; the five delta-swaps at distances 1, 2, 4, 2, 1 with masks #11, #00, #02, #13, #05 turn x = (x7 ... x0)_2 into (x7 x5 x0 x6 x1 x4 x2 x3)_2, i.e. the required permutation.",
      "at": "pf1a:p14",
      "standing": "provisional",
-     "evidence": "derived by research/inventory/benes-operative-readback/tools/benes.py from the procedure above; outer columns agree with (73) and the d = 3 completion on p.14; inner settings are one of the 2^k choices at each level"
+     "evidence": "derived by research/inventory/benes-operative-readback/tools/benes.py from the procedure above; outer columns agree with (73) and the d = 3 completion on p.14; inner settings are one of the 2^k choices at each level; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: the router with each cycle's largest element kept in place gives #11, #00, #02, #13, #05 and the result (x7 x5 x0 x6 x1 x4 x2 x3); (72)-(74) read on the p.14 render (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     },
     {
      "kind": "theorem",
@@ -168088,16 +168088,16 @@
     {
      "scheme": "msc2020",
      "code": "05B50",
-     "match": "broadMatch",
+     "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.18: match corrected from broadMatch to relatedMatch: a polycube is a solid of unit cubes joined face to face, the three-dimensional counterpart of a polyomino (chirality arises at n = 4); polycubes are not polyominoes, so 05B50 is related, not broader; kept provisional (one reader for the correction)"
     },
     {
      "scheme": "msc2020",
      "code": "52C22",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Tilings in n dimensions (aspects of discrete geometry)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Tilings in \\(n\\) dimensions (aspects of discrete geometry)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: packing the Soma pieces into a 3 x 3 x 3 cube is a 3D tiling; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
@@ -168219,15 +168219,15 @@
      "scheme": "msc2020",
      "code": "05B50",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); the class is named for this object but classifies research on it, so broadMatch; a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: a rookwise-connected region of n square cells, after Golomb; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05B45",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: the section uses polyominoes chiefly for packings of boxes; tiling is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
@@ -168421,22 +168421,22 @@
      "scheme": "msc2020",
      "code": "05B40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.6: secondary items, which must be covered at most once rather than exactly once, introduced for the n queens problem; a refinement within combinatorial covering; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q388260",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item split of an exact cover problem"
+     "standing": "observed",
+     "evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.6: a refinement of the exact cover problem; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item split of an exact cover problem"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.6: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -168765,22 +168765,22 @@
      "scheme": "msc2020",
      "code": "68W40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.9: reports during a long run of Algorithm X with running time in mems; related to analysis of algorithms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q798554",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: progress of a backtrack search"
+     "standing": "observed",
+     "evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.9: reports on the current state of a backtrack search tree; related to backtracking; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Backtracking",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: progress of a backtrack search"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.9: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -170680,14 +170680,14 @@
      "text": "Derived (not in the source): the number of 2^d-bit multipliers a for which (52) is a valid ruler-function method is 2^(2^(d-1)-d+1); for 64-bit words (d = 6) this is 2^27 = 134,217,728. Proof idea: the 2^d windows are those of the string a followed by d-1 zeros, so a is valid iff that string is a linearised binary de Bruijn sequence of order d; each of the 2^(2^(d-1)-d) de Bruijn cycles (BEST theorem, exercise 2.3.4.2-23) contains the (d-1)-string 0...0 exactly twice, giving two cut points. The two cases are the multipliers whose top d bits are 0^d and those whose top d bits are 0^(d-1)1, in equal numbers. Checked by exhaustive search for d = 2, 3, 4 (2, 4, 32) and depth-first search for d = 5 (4096).",
      "at": "pf1a:p10",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: depth-first counts 2, 4, 32, 4096 for d = 2..5, brute force for d = 2..4, the two top-d-bit classes equal in size; 2^27 for d = 6 by the formula only (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     },
     {
      "kind": "history",
      "text": "Derived finding: the constant the draft attributes to M. H. Martin (#03f79d71b4ca8b09, with reference to exercise 3.2.2-17) is a valid de Bruijn multiplier but is not the greedy prefer-one sequence of order 6 started from 000000 (Martin's 1934 rule as usually stated): the two agree on their leading 47 bits and differ from bit 47 on (prefer-one gives #03f79d71b4cb0a89, also a valid multiplier). The printed cycle is also no rotation of the lexicographically least (FKM, Algorithm F of 7.2.1.1) cycle, its complement, its reversal or its complemented reversal. What exercise 3.2.2-17 says about the constant is unknown here (Volume 2 is not a freely available source).",
      "at": "pf1a:p10",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: prefer-one from 000000 gives #03f79d71b4cb0a89 (a valid multiplier), first differing from the printed constant at bit 47 from the top; no rotation of the FKM cycle, its complement, reversal or complemented reversal; the printed constant and table (53) re-read on the p.10 render and (53) recomputed from the constant (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     },
     {
      "kind": "history",
@@ -171272,7 +171272,7 @@
      "text": "Executed: for 4000 random 16-bit masks chi with random alien bits in both operands, ((z & chi) + (z' | ~chi)) & chi equals y + y' mod 2^(nu chi) scattered back under chi. The text's derivation forms (t | ~chi) + t' with t = z & chi, t' = z' & chi, the same sum with the roles of the operands exchanged.",
      "at": "pf1a:p19",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (86) (p.19 render) and the (t | ~chi) + t' form on 4000 random 16-bit masks with alien bits (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     }
    ],
    "relations": [
@@ -172037,14 +172037,14 @@
      "text": "Executed: (62) Gillies-Miller with mu_{6,0..2} and the multiplier (11111111)_256, Wegner's loop (63), the dense-word loop y | (y+1) (counting zeros) and the identities (61) (rho x = 1 + nu(x-1) - nu x on test words; sum of rho k for k <= n equals n - nu n for every n <= 5000): all agree with the definition.",
      "at": "pf1a:p11",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (62) and (63) as printed (pp.11-12), the dense loop and both identities (61) on 22000 words and n <= 5000 (research/verify/pf1a-broadword-second-reader/tools/check_a.py, research/verify/pf1a-broadword-second-reader/data/check_a-output.txt)"
     },
     {
      "kind": "limitation",
      "text": "Not supplied by this draft: broadword rank and select (counting the 1s below a position, or locating the k-th 1). The only 'rank' material is preorder rank in the sideways-heap application (p.33-34) and the rank of a binary matrix (exercise 195, p.68); a full-text search of the repaired text layer finds no select operation. Prefix rank is immediate as nu(x & (2^k - 1)), but the draft does not discuss it.",
      "at": "pf1a:p33",
      "standing": "provisional",
-     "evidence": "full-text search of the pdftotext layer of sources/registry.tsv:fasc1a.ps.gz by fascicle-inventory--broadword-operative-readback"
+     "evidence": "full-text search of the pdftotext layer of sources/registry.tsv:fasc1a.ps.gz by fascicle-inventory--broadword-operative-readback; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: a text-layer search of the pinned draft for 'sele' (the c glyph is lost in the layer) and 'rank' finds select only in unrelated senses (pp.4, 80, 83, 85, index p.112) and rank only at pp.33-34 (preorder) and exercise 195 p.68 (plus index)"
     }
    ],
    "relations": [
@@ -173586,15 +173586,15 @@
      "scheme": "msc2020",
      "code": "05B15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Orthogonal arrays, Latin squares, Room squares' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Orthogonal arrays, Latin squares, Room squares' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.10: a sudoku square is a 9 x 9 array with each digit once in every row, column and box: a Latin square with box constraints; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "00A08",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.10: sudoku ranks among the most popular recreations of all time; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
@@ -173753,7 +173753,7 @@
      "text": "Ours: (87), (88), (89), answers 88, 90, 92 and 93 execute exactly over all 2^24 word pairs in a radix-16 three-field model, over all 65536 byte pairs at every byte position of 64-bit words with random context, and on 2*10^5 random 64-bit pairs; the (94) multiplier a = #2040810204081 maps the 256 possible flag words to 256 distinct top bytes, so the 256-byte table is well defined.",
      "at": "pf1a:p19",
      "standing": "provisional",
-     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (research/inventory/swar-byte-comparison/data/swar-run.txt)"
+     "evidence": "research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (research/inventory/swar-byte-comparison/data/swar-run.txt); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (87), (88), (89), answers 88, 90, 92 and 93 exact over all 2^24 pairs at b = 4, n = 3, all byte pairs at all 8 positions of 64-bit words and 2e5 random pairs; (94)'s a maps the 256 flag patterns to 256 distinct top bytes; formulas read on the pp.19-21 and p.86 renders (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     }
    ],
    "relations": [
@@ -176769,22 +176769,22 @@
      "scheme": "msc2020",
      "code": "68W40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.36: Theorem E bounds the size of the search tree of a strict exact cover problem with n options: O(4^(n/5)) and Omega(7^(n/8)); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q6424025",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: bounds the search tree of Algorithm X (the item)"
+     "standing": "observed",
+     "evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.34: the search tree is that of Algorithm X with MRV; a theorem about the item's algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Knuth's_Algorithm_X",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: bounds the search tree of Algorithm X (the item)"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.34: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -176860,22 +176860,22 @@
      "scheme": "msc2020",
      "code": "05B40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: Theorem S: if an exact cover problem has a solution it has a strong one; a statement about covers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q388260",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a theorem on solutions of exact cover problems"
+     "standing": "observed",
+     "evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: a theorem about exact cover problems; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a theorem on solutions of exact cover problems"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -179449,29 +179449,29 @@
      "scheme": "msc2020",
      "code": "05B40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: exact covering with colors, defined from primary and secondary items whose colours must agree; a covering problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: posed for computer solution (Algorithm C); related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikidata",
      "code": "Q388260",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: XCC contains ordinary exact cover (the item is narrower)"
+     "standing": "observed",
+     "evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: XCC generalises exact cover (several options may share a secondary item of one colour); related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "scheme": "wikipedia",
      "code": "en:Exact_cover",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: XCC contains ordinary exact cover (the item is narrower)"
+     "standing": "observed",
+     "evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -179670,21 +179670,21 @@
      "text": "Executed on words built from adversarial byte values: (90) is zero iff no byte is zero and then rho t = 8j + 7 at the rightmost zero byte; (91) gives exactly 128[x_j = 0] per byte; (91) with c*l (c <= 128) gives exactly 128[x_j < c] per byte (derived reason: (x_j | 128) >= c, so no borrow crosses a byte); (93) gives 128[x_j < y_j] for all byte values and reduces to (91) at y = l; (92) turns 'beaching', 'belching' into 'be*ching'; answer 94's first paragraph (t_j nonzero iff (x_j...x_0)_256 < (1...1)_256) holds.",
      "at": "pf1a:p20",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: (90) (rightmost zero byte, rho t = 8j + 7), (91), (91) with c*l for c = 1..128, (93), (92) on beaching/belching, and answer 94's first paragraph, on 400000 adversarial words and exhaustive pair models (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     },
     {
      "kind": "formula",
      "text": "Derived about (94): a = (2^56 - 1)/(2^7 - 1) = (1 + 2^7)(1 + 2^14)(1 + 2^28) exactly, so the three shift-and-add steps the text offers are the same multiplication; and for t = sum of f_j 2^(8j+7) the top byte of a*t mod 2^64 is exactly the flag pattern (f_7...f_0)_2, so the 256-byte table is indexed by the flag pattern itself (checked for all 256 patterns).",
      "at": "pf1a:p21",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: a = #2040810204081 = (1+2^7)(1+2^14)(1+2^28); the three shift-and-add steps equal the product and the top byte is the flag pattern for all 256 patterns (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     },
     {
      "kind": "limitation",
      "text": "Finding: answer 94's general statement (for an arbitrary constant l = (l_7...l_0)_256, t_j is nonzero iff (x_j...x_0)_256 < (l_j...l_0)_256 and x_j < 128) is false as stated. With b_j the borrow from the lower bytes, executing (90) over all 256 x 256 x 2 values of (x_j, l_j, b_j) shows t_j nonzero iff x_j < 128 and x_j < l_j + b_j <= x_j + 128; the printed condition omits the upper bound and disagrees in 16384 of the 131072 cases, all with l_j >= 128 (for l_j = 128 only at x_j = 0 with a borrow). Smallest-shaped counterexample: x = 0, l = #c80a, byte 1. The statement is right when every l_j <= 127, and the main text's use (c*l with c <= 128, testing whether any byte is below c) remains exact. No entry of err4f1 or err4a addresses it (searched 2026-12-06); whether the printed fascicle keeps the statement is unknown.",
      "at": "pf1a:p86",
      "standing": "provisional",
-     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; statement read at sources/registry.tsv:fasc1a.ps.gz p.86 (answer 94)"
+     "evidence": "derived by fascicle-inventory--broadword-operative-readback; checked in research/inventory/broadword-operative-readback/data/readback-run.txt; statement read at sources/registry.tsv:fasc1a.ps.gz p.86 (answer 94); second reading 2026-12-08 (reproduce-and-verify--pf1a-broadword-second-reader, independent code from the printed text; fasc1a.ps.gz fetched afresh, sha256 9c86bfde... checked): agrees: byte model 16384 of 131072 disagreements, all with l_j >= 128, at l_j = 128 only x_j = 0 with a borrow; x = 0, l = #c80a leaves byte 1 unflagged; the errata search was not repeated (research/verify/pf1a-broadword-second-reader/tools/check_b.c, research/verify/pf1a-broadword-second-reader/data/check_b-output.txt)"
     }
    ],
    "relations": [
@@ -201353,7 +201353,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "The printed sequence in answer 7 is named as d_0..d_2n before its description.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -201370,7 +201370,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "End of answer 43: girth 4 corrected to girth 3.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -201387,7 +201387,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Set A becomes \"Let A\" at the start of the answer.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -201404,7 +201404,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A stated divisibility condition is weakened from multiples of 4 to even numbers.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -201421,7 +201421,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Describes the roles of variables i and r more accurately (they delimit the available rows).",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -201438,7 +201438,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces all but the first paragraph of answer 105 with a corrected proof about Algorithm H.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -201455,7 +201455,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces the first paragraph of answer 108: the digraph version of Algorithm H is described as a list of changes to its steps.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -201472,7 +201472,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Open question replaced by a result: Chimani (2009, branch-and-cut) proved fewer than 12 crossings is impossible.",
    "_file": "inventory/errata/err4f0.textxt/p135-200.tsv"
   },
@@ -202390,8 +202390,8 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
-   "summary": "Adds a pointer to Section 7.1.3, formula (83), after a displayed quantity.",
+   "standing": "observed",
+   "summary": "Adds a pointer to Section 7.1.3, formula (83), where the text introduces the bitwise formulas computing u and v from t.",
    "_file": "inventory/errata/err4f0.textxt/p97-134.tsv"
   },
   {
@@ -202611,7 +202611,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Reward wording changed from \"pay\" to \"award\".",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202628,7 +202628,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A cited publication year is corrected (1995 to 1994).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202662,7 +202662,7 @@
    "nature": "history",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "New bracketed note on the epigraph's source explaining that the missing accents in the cited title are not an error (the 1770 edition first used them).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202696,7 +202696,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A research field is renamed in the text (discrete geometry and error-correcting codes in place of coding and cryptography).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202713,7 +202713,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces the bullet defining the cycle graph C_n: its edges, valid for n>=1, a true graph only for n>=3, a multigraph for n=1,2.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202730,7 +202730,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects the neighbourhood-graph criterion: the condition is that some circle through u and v encloses no other point, not that the smallest such circle does.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202747,7 +202747,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "In the hypercube-as-product formula, the factors K_2 are written P_2.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202764,7 +202764,7 @@
    "nature": "algorithm",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Gives a corrected, more robust version of Algorithm H (realising a degree sequence as a graph): all four steps are reprinted.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202781,7 +202781,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A cited publication year is corrected (1993 to 1994).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202798,7 +202798,7 @@
    "nature": "math",
    "concepts": "satisfiability-problem",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Adds a new displayed formula (60), a set of exclusive-or and clause constraints arranged to parallel the earlier formula (57).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202815,7 +202815,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 2 raised from 18 to 20.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202832,7 +202832,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 18 raised from M23 to M26.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202849,7 +202849,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 23 raised from M21 to M23.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202866,7 +202866,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Warns that some copies show a stray ink blot on the rightmost illustration of exercise 43.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202883,7 +202883,7 @@
    "nature": "wording",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Ancestors become inclusive ancestors (a node counts as its own ancestor).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202900,7 +202900,7 @@
    "nature": "notation",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "An assignment is written with the assignment arrow instead of an equals sign.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202917,7 +202917,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 78 raised from M26 to M27.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202934,7 +202934,7 @@
    "nature": "exercise",
    "concepts": "none",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Difficulty rating of exercise 105 raised from M34 to M38.",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -202951,7 +202951,7 @@
    "nature": "math",
    "concepts": "satisfiability-problem",
    "incorporated": "v4a 1st printing (file note)",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "A literal in the exercise's clause is changed (x3 to x4) to agree with the new formula (60).",
    "_file": "inventory/errata/err4f0.textxt/pfront-46.tsv"
   },
@@ -225095,6 +225095,50 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf4a-facets-confirm/"
   },
   {
+   "path": "research/crosswalk/pf5c-facets-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--pf5c-facets-second-reader: log",
+   "log": "research/crosswalk/pf5c-facets-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "68 of the 70 provisional facets on the 26 concept records defined in pre-fascicle 5c (7.2.2.1) verify against the pinned MSC2020 file and the saved Special:EntityData answer and agree on reading the cited draft pages; they are now observed, as are 3 of the 5 provisional relations.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; data/relation-verdicts.tsv; data/probe.txt",
+     "assumes": "observed facet = code checked in the authority's own file plus the placement agreed by a second reader who read the cited page; the match strength stays a classification judgement"
+    },
+    {
+     "kind": "observation",
+     "finding": "Algorithm 7.2.2.1P's MSC 68R05 facet was relatedMatch while Algorithms C, M, N and Z carry 68R05 broadMatch; corrected to broadMatch and kept provisional.",
+     "evidence": "data/facet-verdicts.tsv; pf5c p.46",
+     "assumes": "broadMatch = the external entry is broader than the concept (inventory/README.md)"
+    },
+    {
+     "kind": "observation",
+     "finding": "The polycube record's MSC 05B50 'Polyominoes' facet was broadMatch although a polycube is the 3D counterpart, not an instance, of a polyomino; corrected to relatedMatch and kept provisional. OEIS A000162 names polycubes '3-dimensional polyominoes', a usage a further reader may weigh.",
+     "evidence": "data/facet-verdicts.tsv; pf5c p.18",
+     "assumes": "relatedMatch = associated but neither broader nor narrower"
+    },
+    {
+     "kind": "gap",
+     "finding": "Exact cover reduces-to satisfiability has no encoding on any page read: pf9b p.9 points to exercise 7.2.2.2-125, and exercise 125 of the free 2015 pf6a draft asks instead for all satisfying assignments of Algorithm B, so the cited exercise is unresolved.",
+     "evidence": "pf9b p.9; pf6a p.144 (fasc6a.ps.gz)",
+     "assumes": "reduces-to = an encoding of A as B is given (inventory/README.md)"
+    },
+    {
+     "kind": "gap",
+     "finding": "Algorithm 7.2.2.1X variant-of Algorithm 7.2.2B is not stated on any pf5c page read; exercise 86 (p.69) sets Algorithm C beside 7.2.2B only by analogy.",
+     "evidence": "pf5c pp.1-6, 69",
+     "assumes": "variant-of requires the variant relation to be read"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/pf5c-facets-second-reader/tools/apply.py",
+    "research/crosswalk/pf5c-facets-second-reader/tools/check.py",
+    "research/crosswalk/pf5c-facets-second-reader/tools/probe.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/crosswalk/pf5c-facets-second-reader/"
+  },
+  {
    "path": "research/crosswalk/pf6a-msc-ccs-second-reading/",
    "programme": "classification-crosswalk",
    "title": "LOG: pf6a MSC2020 / ACM CCS 2012 second reading",
@@ -225678,6 +225722,43 @@
     "research/errata/err4f0-draft-align/tools/page_rows.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f0-draft-align/"
+  },
+  {
+   "path": "research/errata/err4f0-pf0a-upgrade/",
+   "programme": "errata-resolution",
+   "title": "Investigation log: errata-resolution--err4f0-pf0a-upgrade",
+   "log": "research/errata/err4f0-pf0a-upgrade/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Reading each provisional err4f0 entry on the zone-mapped page of the free 2008 drafts raises 28 of 30 rows to observed (16 by the replaced reading, 11 by the named item, 1 by its anchor); err4f0 is now 93 of 95 observed.",
+     "evidence": "research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv; sources/registry.tsv:fasc0a.ps.gz,fasc0c.ps.gz",
+     "assumptions": "zone offsets of research/errata/err4f0-draft-align"
+    },
+    {
+     "kind": "observation",
+     "statement": "Printed v4f0 and pre-fascicle 0a agree line for line, not only page for page, in the Chapter 7 introduction (pp.3-44 = folios 3-44), its answers (pp.135-150 = folios 48-63) and front-matter page ix (= draft folio ix, the end of the draft Preface to Volume 4); pf0c folio 6 matches printed p.102 at line -17, consistent with the +96 text offset.",
+     "evidence": "research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv",
+     "assumptions": "line counts read by eye on pdftotext -layout output, discounting margin-index-only lines and display fragments"
+    },
+    {
+     "kind": "observation",
+     "statement": "Two err4f0 rows have no draft counterpart: printed x line 4 (Harary, Graph Theory, 1968; the draft has no folio x and prints that citation only as the fascicle-preface epigraph on folio iv) and printed 8 line 20 (Annals of Math.; absent from draft folios 7-9).",
+     "evidence": "research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv rows :12, :14",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "The earlier automated page readings of err4f0 (draft-errata-align-4f0-4a) agree with every one of the 11 in-range rows they could decide (10 readings found, :14 not found); the 17 rows they left page-only are decided here by eye.",
+     "evidence": "research/inventory/draft-errata-align-4f0-4a/data/errata-align-4f0-readings.tsv; research/errata/err4f0-pf0a-upgrade/data/verdicts.tsv",
+     "assumptions": "the comparison was made after the verdicts were written"
+    }
+   ],
+   "tools": [
+    "research/errata/err4f0-pf0a-upgrade/tools/apply.py",
+    "research/errata/err4f0-pf0a-upgrade/tools/check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/errata/err4f0-pf0a-upgrade/"
   },
   {
    "path": "research/errata/err4f1/",
@@ -228847,6 +228928,61 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/graceful-digraphs-err4f7/"
   },
   {
+   "path": "research/verify/ibwt-pointer-jumping-census/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--ibwt-pointer-jumping-census",
+   "log": "research/verify/ibwt-pointer-jumping-census/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Across the text layers of all 23 free drafts pinned in sources/registry.tsv and the 14 vendored errata files there is no pointer jumping, list ranking, Wyllie, Burrows-Wheeler, suffix array/tree, doubling along a successor chain, or rank/select on bit vectors; every 'doubling' hit is 7.2.2.2's reluctant-doubling restart schedule or doubled partition parts, every 'select' hit is ordinary English, and pf12a p.36's jump(v,u) is a depth difference.",
+     "evidence": "research/verify/ibwt-pointer-jumping-census/data/census.tsv; README.md attempt 1",
+     "assumptions": "absence in the pdftotext layer, not proven absence on the page; printed volumes (not free) unknown"
+    },
+    {
+     "kind": "observation",
+     "statement": "The free material nearest to LF decoding is: pf1a (90)/(91)/(93) with (62)'s byte-summing multiply (pp.11-12, 20-21); in-word O(1) ancestor-at-height-h jumps in the sideways heap, (136)-(137) p.33, used by Algorithm V (Schieber-Vishkin) pp.34-35 after a sequential preorder pass; permutation-with-inverse maintenance in pf2b exercise 17 p.28 (answer p.41) and answer 85 p.52 (rank a permutation in O(n) via its inverse); pf5b p.12's inverse list over an active prefix (sparse set); inverses of Benes-routed permutations, pf1a answer 62 p.82, and of byte/bit permutations by MOR, p.50.",
+     "evidence": "README.md attempt 1; data/census.tsv rows for those pages",
+     "assumptions": "pages are draft folios of the pinned files"
+    },
+    {
+     "kind": "unknown",
+     "statement": "Volume 1 Section 1.3.3's in-place inversion and cycle-following algorithms are not in any free pinned source: V1F1 (fasc1.ps.gz, folio 51) prints 1.3.3 only as a stub saying its MIX programs will be converted later. Lead 20's 'following or inverting a permutation along a subset of its domain' has no free Knuth treatment beyond pf5b's inverse list.",
+     "evidence": "sources/registry.tsv:fasc1.ps.gz folio 51; README.md attempt 1",
+     "assumptions": "printed Volume 1 not consulted (not free)"
+    },
+    {
+     "kind": "operation",
+     "statement": "Exact branch-free in-word byte rank and select from pf1a: eq = (91) applied to x xor c*l; rank(x,c,i) = (((eq & bytes_below(i)) >> 7) * l mod 2^64) >> 56; select(x,c,k) = ((((93)(P, k*l)) >> 7) * l mod 2^64) >> 56 where P = ((eq >> 7) * l) mod 2^64 holds in-word prefix counts. about 9 and 18 word operations, one and two multiplies. Executed: 0 failures over all 256 c, every prefix and every k; (91) and (93) exhaustive over all byte pairs in sampled lanes.",
+     "evidence": "research/verify/ibwt-pointer-jumping-census/tools/rank_select.py; data/rank-select-run.txt",
+     "assumptions": "composition ours, formulas Knuth's (renders pp.20-21); 64-bit words, byte alphabet; op counts on our restatement, speed not measured"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf1a (90) (Mycroft) cannot be used to count zero bytes: on 200,000 random words with planted zeros its rightmost flag was always right (as printed) but its full flag set differed from the exact one on 1,022 words; a rank must use (91).",
+     "evidence": "data/rank-select-run.txt",
+     "assumptions": "planted-zero density 0.25 per byte; the rate depends on the input distribution"
+    },
+    {
+     "kind": "operation",
+     "statement": "Bridge (ours, not Knuth's): inverse BWT = LF with the word rank above plus per-word cumulative counts, then Wyllie list ranking (pointer jumping) of the LF successor list to the sentinel row; row i's first symbol F[i] goes to text position dist(i)-1 mod n. Reproduced 300 random texts, at most 9 rounds for n <= 401; n lg n work, lg n depth.",
+     "evidence": "tools/rank_select.py ibwt_pointer_jumping; data/rank-select-run.txt",
+     "assumptions": "illustrates depth versus work for mibz2's campaign; not a performance claim"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf1a p.11 credits the first sideways-addition subroutine to Gillies and Miller in Wilkes, Wheeler and Gill's programming text; D. J. Wheeler there is the Wheeler of the Burrows-Wheeler transform, though the draft mentions no transform.",
+     "evidence": "census.tsv: fasc1a.txt pdf 16 (folio 11) and index pdf 122",
+     "assumptions": "identity of persons from the index entry 'Wheeler, David John'"
+    }
+   ],
+   "tools": [
+    "research/verify/ibwt-pointer-jumping-census/tools/census.py",
+    "research/verify/ibwt-pointer-jumping-census/tools/rank_select.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/ibwt-pointer-jumping-census/"
+  },
+  {
    "path": "research/verify/oeis-named-sequences-second-reader/",
    "programme": "reproduce-and-verify",
    "title": "reproduce-and-verify--oeis-named-sequences-second-reader: second reading of the OEIS facets of #87",
@@ -228914,6 +229050,44 @@
     "research/verify/pf0b-content-second-reader/tools/tables.c"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/pf0b-content-second-reader/"
+  },
+  {
+   "path": "research/verify/pf1a-broadword-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--pf1a-broadword-second-reader",
+   "log": "research/verify/pf1a-broadword-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "A second, independent computation reproduces every provisional computed assertion of the pf1a (7.1.3 draft) broadword concept records it attempted: de Bruijn multiplier counts 2^(2^(d-1)-d+1) for d = 2..5, the prefer-one constant #03f79d71b4cb0a89 differing from Martin's printed constant from bit 47, Lynch's test, (62)-(63), Fredman-Willard (95) with answer 106's variant, (86), the SWAR formulas, the Benes routing procedure and the worked masks #11 #00 #02 #13 #05.",
+     "evidence": "research/verify/pf1a-broadword-second-reader/data/check_a-output.txt; data/check_b-output.txt",
+     "assumptions": "fasc1a.ps.gz sha256 9c86bfde...; formulas typed from renders"
+    },
+    {
+     "kind": "observation",
+     "statement": "Answer 94's general clause (pf1a p.86: for any constant l, (90) gives t_j != 0 iff (x_j..x_0) < (l_j..l_0) and x_j < 128) is false, confirmed by a second independent computation: 1069531136 field mismatches over all two-byte x and L, 16384 of 131072 in the byte model, all with l_j >= 128; exact characterisation x_j < 128 and 0 < L_j - X_j <= 128 * 256^j holds with zero failures.",
+     "evidence": "research/verify/pf1a-broadword-second-reader/data/check_b-output.txt",
+     "assumptions": "2008 draft wording; printed Volume 4A wording unknown (not freely available)"
+    },
+    {
+     "kind": "observation",
+     "statement": "In the byte example L = 129, x = 0 for answer 94, only field 0 is a counterexample: t_0 = 0 while t = #8080808080808000 at 64 bits; the record text saying 't = 0' was corrected to 't_0 = 0'.",
+     "evidence": "research/verify/pf1a-broadword-second-reader/data/check_b-output.txt",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "The printed pf1a values re-read on renders and recomputed: decode table (53) from #03f79d71b4ca8b09; Q_1, Q_2, Q_3 = R_2 of answer 10 from its recursion; MXOR constants q_1..q_7 of answer 10 (byte i = 2^i nim-times 2^j); 2(x)2 = 3, 2(x)4 = 8, 4(x)4 = 6, 2(x)8 = 12, 4(x)8 = 11, 8(x)8 = 13; exercise 13's example move (7,5,0,5) -> (7,5,6,3) is the only winning one.",
+     "evidence": "research/verify/pf1a-broadword-second-reader/data/check_a-output.txt; data/check_c-output.txt",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/verify/pf1a-broadword-second-reader/tools/check_a.py",
+    "research/verify/pf1a-broadword-second-reader/tools/check_b.c",
+    "research/verify/pf1a-broadword-second-reader/tools/check_c.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-124/research/verify/pf1a-broadword-second-reader/"
   },
   {
    "path": "research/verify/v4a-printed-units-second-reader/",
