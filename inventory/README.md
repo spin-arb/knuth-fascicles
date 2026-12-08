@@ -87,6 +87,45 @@ evidence = ["sources/registry.tsv:err4f5.textxt", "pf-text-or-owned-copy:locator
 notes = """Own words, a few sentences at most."""
 ```
 
+### Located exercises: `units/<work>/<section>.exercises.tsv`
+
+One row per exercise as located in the work: `item`, `n`, `page`, `answer_page`, `standing`,
+`evidence` are always present; tables built from a readable draft also carry `rating` (as printed,
+e.g. `HM46`), `level` (its number), `recommended` (Knuth's ▸ mark), and, for drafts with a
+preface, the three columns below. Published-fascicle tables aligned to a draft add `draft_item`,
+`fascicle_item`, `fascicle_page` and basis columns instead. Three columns are derived, and mean
+only what follows (decided 8 December 2026 from the records' own disagreements;
+research/ontology/exercise-preface-lists/):
+
+- `research_level`: a function of the printed rating and nothing else, following Knuth's scale
+  (40-45 a term project, 46 and above a research problem): `true` for 46 or more, `project` for
+  40-45, `false` below 40, `unknown` when the rating is unknown, and `placeholder` for a dummy
+  exercise (such as 999) that the draft prints only to hold a place. It does not say a problem is
+  still open.
+- `knuth_lists`: the lists in the draft's **preface** that name this exercise, as `;`-separated
+  tokens `name[(scope)][:people]`, empty when no list names it. Names: `research-problem` (in the
+  list of exercises Knuth classes as research problems), `research-topic` (suggests further
+  research topics), `unsolved-unrated` (stated to be unsolved although rated below 46),
+  `unsolved-in-answer` (the answer mentions or poses further unsolved questions),
+  `historical-question-in-answer` (the answer poses historical questions Knuth could not resolve),
+  `attribution-wanted` (Knuth asks who deserves credit for the ideas), `credited-unpublished`
+  (credited to someone's unpublished work) and `unpublished-cited-in-answer` (the answer cites
+  someone's unpublished work). `scope` is the printed part letters (`b,c,d`), `answer` when the
+  preface names the answer or a remark in it rather than the exercise, or another printed
+  qualifier in kebab-case (`solution-2`); `people` is surnames as printed, `+`-joined. Many
+  prefaces end a list with an ellipsis, so absence from a list is not evidence of anything.
+- `open_markers`: words such as "unknown", "conjecture", "unsolved" or "open" found in the
+  exercise or its answer, with where they were found. They are **leads for a reader, not
+  assertions** that a question is open: in pf8a four of the five markers on exercises rated below
+  40 refer to something else (open knight's tours, minima the answer's census determines, Tait's
+  refuted conjecture, a conjecture of Knuth's that the answer itself refutes). An open-question
+  status is a reading judgement and belongs in the exercise-semantics `task` (`open`) and
+  `result`.
+
+Unit records' `exercises.research_level` lists give each entry's rating in brackets
+(`"52 [40]"`); some include ratings of 40-45, so read the bracket, not membership. They stay
+valid unchanged.
+
 ### Exercise semantics: `units/<work>/<section>.exercise-semantics.tsv` (optional)
 
 The located table `<section>.exercises.tsv` says where each exercise and answer is; this optional

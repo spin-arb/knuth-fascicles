@@ -1,0 +1,1067 @@
+{
+  "head" : {
+    "vars" : [ "item", "label", "desc", "article", "redir" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q332772"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Gray_code"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ordering of binary strings such that subsequent strings differ only in one bit"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gray code"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q380172"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Binary_tree"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tree data structure in which each node has at most two children"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "binary tree"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q431937"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Antichain"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subset of incomparable elements in a partially ordered set"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "antichain"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q541347"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tree_rotation"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "operation that rebalances a binary tree without changing the inorder sequence of its nodes"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tree rotation"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q270513"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Catalan_number"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "recursive integer sequence"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Catalan number"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q272735"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tree_(graph_theory)"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "undirected, connected and acyclic graph"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tree"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189434"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Multiplexer"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "electronic circuit that selects one of its several input signals and forwards it into a single output line"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "multiplexer"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q244761"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Function_composition"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "operation which takes two mathematical functions and makes one function of these"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "function composition"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q150758"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Enigma_machine"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "German cipher machine"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Enigma"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188276"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pigeonhole_principle"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mathematical lemma that, if 𝑛 items are put into 𝑚 containers, with 𝑛>𝑚, then at least one container must contain more than one item"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "pigeonhole principle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q751292"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Random_binary_tree"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "binary tree selected at random"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "random binary tree"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q772067"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Laplacian_matrix"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "matrix representation of a graph"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Laplacian matrix"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q776602"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Expander_graph"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sparse graph used in the combinatorics branch of mathematics"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "expander graph"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q777616"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Narcissistic_number"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "integer expressible as the sum of the (number of digits)th power of each of its digits"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "narcissistic number"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q798554"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Backtracking"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "class of algorithm"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "backtracking"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q831672"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Spanning_tree"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subgraph of an undirected graph G that is a tree which includes all of the vertices of G"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "spanning tree"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7680890"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tamari_lattice"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "mathematical object formed by an order on the way of parenthesing an expression"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tamari lattice"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10854318"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Left-child_right-sibling_binary_tree"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "type of binary tree"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "left-child right-sibling binary tree"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14235582"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Literal_(mathematical_logic)"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "in logic, atomic formula (atom) or its negation"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "literal"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15264444"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Schr%C3%B6der%E2%80%93Hipparchus_number"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "number in combinatorics"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Schröder–Hipparchus number"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17008878"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Conflict-driven_clause_learning"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "SAT solving algorithm"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conflict Driven Clause Learning"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17098063"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Implication_graph"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "directed graph representing a Boolean expression"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "implication graph"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18888837"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Lattice_path"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "sequence of end-to-end vectors across points of a lattice"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "lattice path"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25305410"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Read-once_function"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "special type of Boolean function"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Read-once function"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65067058"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Deletion%E2%80%93contraction_formula"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "formula in graph theory"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Deletion–contraction formula"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q85792806"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Perfect_digital_invariant"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "number in a given number base that is the sum of its own digits each raised to a given power"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "perfect digital invariant"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2345603"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Plastic_ratio"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "unique real number solution to the equation x^3-x-1=0"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "plastic ratio"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3366087"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Hash_consing"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Technique in functional programming"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Hash consing"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4596967"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/2-satisfiability"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theoretical computer science problem"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "2-satisfiability"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4666685"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Abelian_sandpile_model"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "cellular automaton"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abelian sandpile model"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4809117"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Associahedron"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "(𝑛−2)-dimensional convex polytope in which each vertex corresponds to a parenthesization of a word of 𝑛 letters and each edge corresponds to an application of the associativity rule"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "associahedron"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4839679"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Backjumping"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "in backtracking algorithms, technique that reduces search space"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "backjumping"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4976524"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Brownian_excursion"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Stochastic process"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brownian excursion"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5051208"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Catalan%27s_triangle"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Catalan's triangle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5249753"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dedekind_number"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "combinatorial sequence of numbers"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dedekind number"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5282744"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dissection_puzzle"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tiling puzzle where a set of pieces can be assembled in different ways to produce two or more distinct geometric shapes"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "dissection puzzle"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5458529"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Fleischner%27s_theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem on Hamiltonian graphs"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fleischner's theorem"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5597091"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Graph_power"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "graph operation"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "graph power"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6674930"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Look-ahead_(backtracking)"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Look-ahead"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7049245"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Noncrossing_partition"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Concept in combinatorial mathematics"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Noncrossing partition"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7254398"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Pseudo-Boolean_function"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "generalization of binary functions"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pseudo-Boolean function"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7263850"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Ternary_tree"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tree data structure in which each node has at most three child nodes, usually distinguished as \"left\", “mid” and \"right\""
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "ternary tree"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q7454787"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Series%E2%80%93parallel_graph"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "recursively-formed graph with two terminal vertices"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "series-parallel graph"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q875276"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Boolean_satisfiability_problem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "problem of determining if a Boolean formula could be made true"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "boolean satisfiability problem"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q893021"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Boolean_differential_calculus"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "subject field of Boolean algebra discussing changes of Boolean variables and functions"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Boolean differential calculus"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1051925"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Resolution_(logic)"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "in logic, rule of inference"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "resolution"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1210082"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Tree_traversal"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "class of algorithms"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tree traversal"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1268618"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Dyck_language"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "formal language consisting of balanced strings of brackets"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dyck language"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1307834"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Unit_propagation"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "procedure of automated theorem proving"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Unit propagation"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1333055"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Semiring"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algebraic structure similar to a ring, but not necessarily with additive inverses"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "semiring"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1376168"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Memoization"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "software programming optimization technique"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "memoization"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2030088"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/DPLL_algorithm"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "algorithm for solving the CNF-SAT problem"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "DPLL algorithm"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2226691"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Kirchhoff%27s_theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem of computing the number of spanning trees in a graph"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Kirchhoff's theorem"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2226786"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Sperner%27s_theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem on the largest antichain of sets"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Sperner's theorem"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2253746"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Bertrand%27s_ballot_theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem that, in an election where candidate A receives 𝑝 votes and candidate B receives 𝑞 votes (𝑝>𝑞), the probability that A will be strictly ahead of B throughout the count is (𝑝−𝑞)/(𝑝+𝑞)"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Bertrand's ballot theorem"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2277040"
+      },
+      "article" : {
+        "type" : "uri",
+        "value" : "https://en.wikipedia.org/wiki/Boole%27s_expansion_theorem"
+      },
+      "desc" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "theorem in Boolean algebra"
+      },
+      "label" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Shannon's expansion"
+      }
+    } ]
+  }
+}

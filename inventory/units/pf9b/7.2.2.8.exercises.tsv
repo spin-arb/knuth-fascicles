@@ -1,23 +1,23 @@
 item	n	page	rating	level	recommended	answer_page	research_level	knuth_lists	open_markers	standing	evidence
 pf9b:7.2.2.8:ex-1	1	22	18	18	false	29	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
-pf9b:7.2.2.8:ex-2	2	22	M22	22	false	29	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
-pf9b:7.2.2.8:ex-3	3	22	22	22	true	29	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
-pf9b:7.2.2.8:ex-4	4	22	20	20	false	29	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
+pf9b:7.2.2.8:ex-2	2	22	M22	22	false	29	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
+pf9b:7.2.2.8:ex-3	3	22	22	22	true	29	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
+pf9b:7.2.2.8:ex-4	4	22	20	20	false	29	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
 pf9b:7.2.2.8:ex-5	5	22	M20	20	true	29	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
 pf9b:7.2.2.8:ex-6	6	22	05	5	false	29	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
 pf9b:7.2.2.8:ex-7	7	22	21	21	true	29	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.29
 pf9b:7.2.2.8:ex-8	8	22	24	24	false	30	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.30
-pf9b:7.2.2.8:ex-9	9	22	20	20	false	30	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.30
+pf9b:7.2.2.8:ex-9	9	22	20	20	false	30	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.30
 pf9b:7.2.2.8:ex-10	10	22	24	24	false	30	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.30
 pf9b:7.2.2.8:ex-11	11	22	21	21	false	30	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.30
-pf9b:7.2.2.8:ex-12	12	22	M22	22	true	30	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.30
+pf9b:7.2.2.8:ex-12	12	22	M22	22	true	30	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.30
 pf9b:7.2.2.8:ex-13	13	22	20	20	true	31	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.31
 pf9b:7.2.2.8:ex-14	14	22	17	17	false	31	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.31
 pf9b:7.2.2.8:ex-15	15	22	21	21	true	31	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.31
 pf9b:7.2.2.8:ex-16	16	22	24	24	false	31	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.31
 pf9b:7.2.2.8:ex-17	17	22	24	24	false	31	false			observed	sources/registry.tsv:fasc9b.ps.gz p.22; answer p.31
-pf9b:7.2.2.8:ex-18	18	23	25	25	true	31	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.31
-pf9b:7.2.2.8:ex-19	19	23	27	27	false	32	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
+pf9b:7.2.2.8:ex-18	18	23	25	25	true	31	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.31
+pf9b:7.2.2.8:ex-19	19	23	27	27	false	32	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
 pf9b:7.2.2.8:ex-20	20	23	16	16	false	32	false			observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
 pf9b:7.2.2.8:ex-21	21	23	17	17	false	32	false			observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
 pf9b:7.2.2.8:ex-22	22	23	18	18	true	32	false			observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
@@ -25,10 +25,10 @@ pf9b:7.2.2.8:ex-23	23	23	17	17	false	32	false			observed	sources/registry.tsv:fa
 pf9b:7.2.2.8:ex-24	24	23	22	22	false	32	false			observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
 pf9b:7.2.2.8:ex-25	25	23	26	26	true	32	false			observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
 pf9b:7.2.2.8:ex-26	26	23	20	20	false	32	false			observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
-pf9b:7.2.2.8:ex-27	27	23	21	21	false	32	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
-pf9b:7.2.2.8:ex-28	28	23	M29	29	true	32	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
+pf9b:7.2.2.8:ex-27	27	23	21	21	false	32	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
+pf9b:7.2.2.8:ex-28	28	23	M29	29	true	32	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.32
 pf9b:7.2.2.8:ex-29	29	23	20	20	false	33	false			observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.33
-pf9b:7.2.2.8:ex-30	30	23	21	21	false	33	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.33
+pf9b:7.2.2.8:ex-30	30	23	21	21	false	33	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.23; answer p.33
 pf9b:7.2.2.8:ex-31	31	24	M22	22	false	33	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.33
 pf9b:7.2.2.8:ex-32	32	24	10	10	false	33	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.33
 pf9b:7.2.2.8:ex-33	33	24	22	22	true	33	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.33
@@ -36,24 +36,24 @@ pf9b:7.2.2.8:ex-34	34	24	M28	28	false	33	false			observed	sources/registry.tsv:f
 pf9b:7.2.2.8:ex-35	35	24	24	24	false	34	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.34
 pf9b:7.2.2.8:ex-36	36	24	20	20	false	34	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.34
 pf9b:7.2.2.8:ex-37	37	24	M27	27	true	34	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.34
-pf9b:7.2.2.8:ex-38	38	24	M22	22	false	34	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.34
-pf9b:7.2.2.8:ex-39	39	24	M25	25	true	34	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.34
-pf9b:7.2.2.8:ex-40	40	24	HM46	46	false	35	true	preface:research-problem	conjectures	observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
+pf9b:7.2.2.8:ex-38	38	24	M22	22	false	34	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.34
+pf9b:7.2.2.8:ex-39	39	24	M25	25	true	34	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.34
+pf9b:7.2.2.8:ex-40	40	24	HM46	46	false	35	true	research-problem	conjectures	observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
 pf9b:7.2.2.8:ex-41	41	24	M25	25	false	35	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
-pf9b:7.2.2.8:ex-42	42	24	M23	23	true	35	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
+pf9b:7.2.2.8:ex-42	42	24	M23	23	true	35	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
 pf9b:7.2.2.8:ex-48	48	24	M17	17	false	35	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
 pf9b:7.2.2.8:ex-49	49	24	M19	19	false	35	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
 pf9b:7.2.2.8:ex-50	50	24	M19	19	false	35	false			observed	sources/registry.tsv:fasc9b.ps.gz p.24; answer p.35
-pf9b:7.2.2.8:ex-51	51	25	M21	21	false	36	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.36
+pf9b:7.2.2.8:ex-51	51	25	M21	21	false	36	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.36
 pf9b:7.2.2.8:ex-52	52	25	M22	22	true	36	false			observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.36
 pf9b:7.2.2.8:ex-54	54	25	21	21	true	36	false			observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.36
 pf9b:7.2.2.8:ex-55	55	25	M21	21	false	36	false			observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.36
 pf9b:7.2.2.8:ex-56	56	25	30	30	true	36	false			observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.36
-pf9b:7.2.2.8:ex-57	57	25	24	24	false	38	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.38
+pf9b:7.2.2.8:ex-57	57	25	24	24	false	38	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.38
 pf9b:7.2.2.8:ex-58	58	25	24	24	false	38	false			observed	sources/registry.tsv:fasc9b.ps.gz p.25; answer p.38
 pf9b:7.2.2.8:ex-59	59	26	24	24	false	38	false			observed	sources/registry.tsv:fasc9b.ps.gz p.26; answer p.38
 pf9b:7.2.2.8:ex-64	64	26	M24	24	false	38	false			observed	sources/registry.tsv:fasc9b.ps.gz p.26; answer p.38
-pf9b:7.2.2.8:ex-65	65	26	M22	22	false	38	false	preface:attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.26; answer p.38
+pf9b:7.2.2.8:ex-65	65	26	M22	22	false	38	false	attribution-wanted		observed	sources/registry.tsv:fasc9b.ps.gz p.26; answer p.38
 pf9b:7.2.2.8:ex-66	66	26	M20	20	false	39	false			observed	sources/registry.tsv:fasc9b.ps.gz p.26; answer p.39
 pf9b:7.2.2.8:ex-68	68	26	M26	26	true	none found	false			observed	sources/registry.tsv:fasc9b.ps.gz p.26
 pf9b:7.2.2.8:ex-80	80	27	M20	20	false	39	false			observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.39
@@ -63,7 +63,7 @@ pf9b:7.2.2.8:ex-85	85	27	21	21	false	39	false			observed	sources/registry.tsv:fa
 pf9b:7.2.2.8:ex-86	86	27	22	22	false	39	false			observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.39
 pf9b:7.2.2.8:ex-87	87	27	23	23	true	39	false			observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.39
 pf9b:7.2.2.8:ex-88	88	27	M30	30	false	40	false			observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.40
-pf9b:7.2.2.8:ex-89	89	27	M46	46	false	40	true	preface:research-problem	not known;unsolved	observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.40
+pf9b:7.2.2.8:ex-89	89	27	M46	46	false	40	true	research-problem	not known;unsolved	observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.40
 pf9b:7.2.2.8:ex-91	91	27	24	24	true	40	false			observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.40
 pf9b:7.2.2.8:ex-92	92	27	29	29	true	40	false			observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.40
 pf9b:7.2.2.8:ex-93	93	27	29	29	false	40	false			observed	sources/registry.tsv:fasc9b.ps.gz p.27; answer p.40

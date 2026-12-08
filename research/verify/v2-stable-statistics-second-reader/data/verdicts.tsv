@@ -1,0 +1,20 @@
+key	verdict	standing_after	evidence
+online-mean-and-variance#0	agrees	provisional	O1 (S_k = sum (x_i-M_k)^2 on every prefix, exact); err2 2.232 (15)-(16) read: M_0=S_0=0 initialisation; centred-sum reading is a derivation
+online-mean-and-variance#1	agrees	provisional	O12 (E[S_n/(n-1)] = Var exactly over 12 enumerated iid cases, n=2..5; S_n/n biased); O13 (S_1=0); err2 2.232 sigma = sqrt(S_n/(n-1)) read
+online-mean-and-variance#3	agrees	provisional	O2 (delta(x_k-M_k) = (k-1)delta^2/k and M_k-M_(k-1) = delta/k exact, 5000 cases); O3 (binary64: the two evaluation orders differ in 10256 of 20000 trials)
+online-mean-and-variance#4	agrees	provisional	O1 (k M_k = sum, S_k >= 0, M_1 = x_1, S_1 = 0); O13
+online-mean-and-variance#5	agrees	provisional	O4 (each proof step checked exactly on 400 streams)
+online-mean-and-variance#6	agrees	provisional	O5 (merge mean and centred sum exact on 1000 block pairs; singleton block = sequential update)
+online-mean-and-variance#7	agrees	provisional	O6 (each block adds count*shift^2; sum nm delta^2/(n+m))
+online-mean-and-variance#8	agrees	provisional	O7 (identity exact for 600 streams and shifts); O8 (binary64, item #9 data: c=1e12 gives 5.0, c=-1e12 gives -2147483648.0, so the identity is no rounding guarantee)
+online-mean-and-variance#9	agrees	provisional	O9 (inputs exact in binary64; exact S=5; corrected update 5.0; direct raw-moment subtraction 0.0, also with explicit left-to-right order)
+online-mean-and-variance#10	agrees	provisional	O14 reading of err2 2.232 (15)-(16): 7 rounded operations per sample (6 if x_k ominus M_(k-1) is shared), state k, M, S
+online-mean-and-variance#11	agrees	provisional	O10 (finite -1.5e308, 1.5e308: x_2 - M_1 overflows to inf); O11 (forward vs reversed order differ in 2000 of 2000 random streams); err2 2.232 read: no forward-error bound stated
+online-mean-and-variance->requires->floating-point-rounding	agrees	provisional	err2 2.232 read: (15)-(16) are written with the rounded operators oplus, ominus, otimes, oslash; interpretive dependency
+floating-point-rounding#0	agrees	provisional	F1 (11 small models: each binade has (b-1)b^(p-1) values spaced b^(e-p+1)); err2 2.234 read; note the source calls epsilon_0 = b^(1-p) 'one ulp', which is the spacing in the binade [1,b) in this model and the largest relative spacing, consistent with the item
+floating-point-rounding#1	agrees	provisional	F3 (bound holds with either tie choice); F10 (binary64 subnormal 1.5*2^-1074 has relative error 1/3, so subnormals are outside the bound); F11 (overflow outside the model)
+floating-point-rounding#3	agrees	provisional	F2 (every adjacent pair, exponent boundaries included, has gap <= eps0*a); F3 (458556 points); F5 (midpoint at a binade bottom attains the bound)
+floating-point-rounding#4	agrees	provisional	F4 (|delta|, |eta| <= u at every point of F3)
+floating-point-rounding#5	agrees	provisional	F6 (exact grid: (1+u)^n-1 <= nu/(1-nu), lower deviation dominated, random products within bound; one reciprocal factor 1/(1-u)-1 exceeds u); F7 (binary64 chains of 19 products within (1+u)^19-1)
+floating-point-rounding#6	agrees	provisional	F8 (operand-rounding contribution <= u(|a|+|b|) in 5000 near-equal pairs; the rounded subtraction itself exact by Sterbenz; relative error up to 1.1e-4 against u = 1.1e-16)
+floating-point-rounding#7	agrees	provisional	F9 (radix 2, 53 digits, epsilon 2^-52; normal-range worst relative error 1.097e-16 <= 2^-53 over 20000 rationals); F10 (subnormal exception)

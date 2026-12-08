@@ -1,0 +1,242 @@
+file	facet_index	scheme	code	match
+inventory/concepts/abelian-sandpile.toml	2	wikidata	Q4666685	exactMatch
+inventory/concepts/abelian-sandpile.toml	3	wikipedia	en:Abelian sandpile model	exactMatch
+inventory/concepts/algorithm-7-1-1c.toml	0	msc2020	68R07	relatedMatch
+inventory/concepts/algorithm-7-1-1c.toml	1	msc2020	68W40	relatedMatch
+inventory/concepts/algorithm-7-1-1c.toml	2	msc2020	03B05	relatedMatch
+inventory/concepts/algorithm-7-1-1h.toml	0	msc2020	05C85	relatedMatch
+inventory/concepts/algorithm-7-1-1h.toml	1	msc2020	05C75	relatedMatch
+inventory/concepts/algorithm-7-1-4b.toml	2	acm-ccs-2012	10003752.10003809.10011254.10011258	relatedMatch
+inventory/concepts/algorithm-7-1-4c.toml	2	acm-ccs-2012	10002950.10003624.10003625.10003632	relatedMatch
+inventory/concepts/algorithm-7-1-4j.toml	2	acm-ccs-2012	10010583.10010682.10010690	relatedMatch
+inventory/concepts/algorithm-7-1-4r.toml	2	acm-ccs-2012	10003752.10003809.10010031	relatedMatch
+inventory/concepts/algorithm-7-1-4s.toml	2	acm-ccs-2012	10003752.10003809.10010031	relatedMatch
+inventory/concepts/algorithm-7-2-1-6f.toml	2	wikidata	Q831672	relatedMatch
+inventory/concepts/algorithm-7-2-1-6f.toml	3	wikipedia	en:Spanning_tree	relatedMatch
+inventory/concepts/algorithm-7-2-1-6l.toml	3	wikidata	Q541347	relatedMatch
+inventory/concepts/algorithm-7-2-1-6l.toml	4	wikipedia	en:Tree_rotation	relatedMatch
+inventory/concepts/algorithm-7-2-1-6n.toml	3	wikidata	Q332772	broadMatch
+inventory/concepts/algorithm-7-2-1-6n.toml	4	wikipedia	en:Gray code	broadMatch
+inventory/concepts/algorithm-7-2-1-6s.toml	3	wikidata	Q831672	relatedMatch
+inventory/concepts/algorithm-7-2-1-6s.toml	4	wikipedia	en:Spanning_tree	relatedMatch
+inventory/concepts/algorithm-7-2-1-6t.toml	3	wikidata	Q7263850	relatedMatch
+inventory/concepts/algorithm-7-2-1-6t.toml	4	wikipedia	en:Ternary tree	relatedMatch
+inventory/concepts/algorithm-7-2-2-2a.toml	4	wikidata	Q798554	broadMatch
+inventory/concepts/algorithm-7-2-2-2a.toml	5	wikipedia	en:Backtracking	broadMatch
+inventory/concepts/algorithm-7-2-2-2c.toml	2	wikipedia	en:Conflict-driven_clause_learning	closeMatch
+inventory/concepts/algorithm-7-2-2-2c.toml	3	wikidata	Q17008878	closeMatch
+inventory/concepts/algorithm-7-2-2-2d.toml	3	wikipedia	en:DPLL_algorithm	closeMatch
+inventory/concepts/algorithm-7-2-2-2d.toml	4	wikidata	Q2030088	closeMatch
+inventory/concepts/algorithm-7-2-2-2i.toml	3	wikidata	Q1051925	relatedMatch
+inventory/concepts/algorithm-7-2-2-2i.toml	4	wikipedia	en:Resolution_(logic)	relatedMatch
+inventory/concepts/algorithm-7-2-2-2l.toml	4	wikidata	Q2030088	broadMatch
+inventory/concepts/algorithm-7-2-2-2l.toml	5	wikipedia	en:DPLL_algorithm	broadMatch
+inventory/concepts/algorithm-7-2-2-2l.toml	6	wikidata	Q6674930	relatedMatch
+inventory/concepts/algorithm-7-2-2-2l.toml	7	wikipedia	en:Look-ahead_(backtracking)	relatedMatch
+inventory/concepts/algorithm-7-2-2-2x.toml	4	wikidata	Q6674930	broadMatch
+inventory/concepts/algorithm-7-2-2-2x.toml	5	wikipedia	en:Look-ahead_(backtracking)	broadMatch
+inventory/concepts/algorithm-7-2-2-2y.toml	2	wikidata	Q6674930	broadMatch
+inventory/concepts/algorithm-7-2-2-2y.toml	3	wikipedia	en:Look-ahead_(backtracking)	broadMatch
+inventory/concepts/ballot-number.toml	4	wikidata	Q5051208	exactMatch
+inventory/concepts/ballot-number.toml	5	wikipedia	en:Catalan's triangle	exactMatch
+inventory/concepts/ballot-number.toml	6	wikidata	Q2253746	relatedMatch
+inventory/concepts/ballot-number.toml	7	wikipedia	en:Bertrand's ballot theorem	relatedMatch
+inventory/concepts/bdd-base.toml	1	acm-ccs-2012	10002950.10003648.10003649.10003653	relatedMatch
+inventory/concepts/bdd-functional-composition.toml	1	acm-ccs-2012	10010147.10010148.10010149.10010160	relatedMatch
+inventory/concepts/bdd-functional-composition.toml	2	wikidata	Q244761	broadMatch
+inventory/concepts/bdd-functional-composition.toml	3	wikipedia	en:Function_composition	broadMatch
+inventory/concepts/bdd-level-swap.toml	1	acm-ccs-2012	10010583.10010682.10010690	relatedMatch
+inventory/concepts/bdd-melding.toml	2	acm-ccs-2012	10010147.10010148.10010149.10010160	relatedMatch
+inventory/concepts/bdd-semiring-evaluation.toml	2	wikidata	Q1333055	relatedMatch
+inventory/concepts/bdd-semiring-evaluation.toml	3	wikipedia	en:Semiring	relatedMatch
+inventory/concepts/bdd-synthesis-recursion.toml	2	acm-ccs-2012	10003752.10003809.10011254.10011258	relatedMatch
+inventory/concepts/bdd-ternary-operations.toml	1	acm-ccs-2012	10010147.10010148.10010149.10010160	relatedMatch
+inventory/concepts/bdd-ternary-operations.toml	2	wikidata	Q2277040	relatedMatch
+inventory/concepts/bdd-ternary-operations.toml	3	wikipedia	en:Boole's_expansion_theorem	relatedMatch
+inventory/concepts/boolean-function-classification.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/boolean-function-classification.toml	1	msc2020	05A15	relatedMatch
+inventory/concepts/boolean-function-classification.toml	2	msc2020	05E18	relatedMatch
+inventory/concepts/boolean-function-classification.toml	3	oeis	A000370	relatedMatch
+inventory/concepts/boolean-function-classification.toml	4	oeis	A001532	relatedMatch
+inventory/concepts/boolean-function-classification.toml	5	oeis	A008840	relatedMatch
+inventory/concepts/boolean-normal-forms.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/boolean-normal-forms.toml	1	msc2020	03B05	relatedMatch
+inventory/concepts/boolean-normal-forms.toml	2	msc2020	94C11	relatedMatch
+inventory/concepts/boolean-programming-problem.toml	2	acm-ccs-2012	10002950.10003714.10003716.10011141.10010045	relatedMatch
+inventory/concepts/boolean-quantification.toml	2	acm-ccs-2012	10010147.10010148.10010149.10010160	relatedMatch
+inventory/concepts/boolean-quantification.toml	3	wikidata	Q893021	relatedMatch
+inventory/concepts/boolean-quantification.toml	4	wikipedia	en:Boolean_differential_calculus	relatedMatch
+inventory/concepts/catalan-number.toml	5	wikidata	Q270513	exactMatch
+inventory/concepts/catalan-number.toml	6	wikipedia	en:Catalan number	exactMatch
+inventory/concepts/christmas-tree-pattern.toml	4	wikidata	Q2226786	relatedMatch
+inventory/concepts/christmas-tree-pattern.toml	5	wikipedia	en:Sperner's_theorem	relatedMatch
+inventory/concepts/clause-learning.toml	3	wikidata	Q4839679	relatedMatch
+inventory/concepts/clause-learning.toml	4	wikipedia	en:Backjumping	relatedMatch
+inventory/concepts/clause-purging.toml	2	wikidata	Q17008878	relatedMatch
+inventory/concepts/clause-purging.toml	3	wikipedia	en:Conflict-driven_clause_learning	relatedMatch
+inventory/concepts/conflict-driven-clause-learning.toml	2	wikidata	Q17008878	exactMatch
+inventory/concepts/conflict-driven-clause-learning.toml	3	wikipedia	en:Conflict-driven_clause_learning	exactMatch
+inventory/concepts/corollary-7-1-1c.toml	0	msc2020	05C12	relatedMatch
+inventory/concepts/corollary-7-1-4s.toml	2	oeis	A007341	relatedMatch
+inventory/concepts/discrete-dissection.toml	0	msc2020	52C20	relatedMatch
+inventory/concepts/discrete-dissection.toml	1	wikidata	Q5282744	closeMatch
+inventory/concepts/discrete-dissection.toml	2	wikipedia	en:Dissection_puzzle	closeMatch
+inventory/concepts/dpll-procedure.toml	4	wikidata	Q2030088	exactMatch
+inventory/concepts/dpll-procedure.toml	5	wikipedia	en:DPLL_algorithm	exactMatch
+inventory/concepts/enigma-machine.toml	0	msc2020	94A60	broadMatch
+inventory/concepts/enigma-machine.toml	1	wikipedia	en:Enigma_machine	exactMatch
+inventory/concepts/enigma-machine.toml	2	wikidata	Q150758	exactMatch
+inventory/concepts/forest-binary-tree-correspondence.toml	3	wikidata	Q10854318	closeMatch
+inventory/concepts/forest-binary-tree-correspondence.toml	4	wikipedia	en:Left-child right-sibling binary tree	closeMatch
+inventory/concepts/forest-binary-tree-correspondence.toml	5	wikidata	Q380172	relatedMatch
+inventory/concepts/forest-binary-tree-correspondence.toml	6	wikipedia	en:Binary tree	relatedMatch
+inventory/concepts/hidden-weighted-bit-function.toml	2	wikidata	Q2345603	relatedMatch
+inventory/concepts/hidden-weighted-bit-function.toml	3	wikipedia	en:Plastic_ratio	relatedMatch
+inventory/concepts/horn-function.toml	0	msc2020	03B05	relatedMatch
+inventory/concepts/horn-function.toml	1	msc2020	68R07	relatedMatch
+inventory/concepts/horn-function.toml	2	msc2020	06E30	broadMatch
+inventory/concepts/horn-function.toml	3	oeis	A102896	relatedMatch
+inventory/concepts/implication-digraph.toml	0	msc2020	05C20	relatedMatch
+inventory/concepts/implication-digraph.toml	1	msc2020	68R10	relatedMatch
+inventory/concepts/implication-digraph.toml	2	wikidata	Q17098063	exactMatch
+inventory/concepts/implication-digraph.toml	3	wikipedia	en:Implication_graph	exactMatch
+inventory/concepts/kreweras-lattice.toml	2	wikidata	Q7049245	closeMatch
+inventory/concepts/kreweras-lattice.toml	3	wikipedia	en:Noncrossing partition	closeMatch
+inventory/concepts/krom-function.toml	0	msc2020	68R07	relatedMatch
+inventory/concepts/krom-function.toml	1	msc2020	03B05	relatedMatch
+inventory/concepts/krom-function.toml	2	msc2020	06E30	broadMatch
+inventory/concepts/lemma-7-2-2-2b.toml	2	wikidata	Q1051925	relatedMatch
+inventory/concepts/lemma-7-2-2-2b.toml	3	wikipedia	en:Resolution_(logic)	relatedMatch
+inventory/concepts/lookahead-sat-solving.toml	3	wikidata	Q6674930	closeMatch
+inventory/concepts/lookahead-sat-solving.toml	4	wikipedia	en:Look-ahead_(backtracking)	closeMatch
+inventory/concepts/matrix-tree-theorem.toml	3	wikidata	Q2226691	exactMatch
+inventory/concepts/matrix-tree-theorem.toml	4	wikipedia	en:Kirchhoff's theorem	exactMatch
+inventory/concepts/matrix-tree-theorem.toml	5	wikidata	Q772067	relatedMatch
+inventory/concepts/matrix-tree-theorem.toml	6	wikipedia	en:Laplacian matrix	relatedMatch
+inventory/concepts/median-algebra.toml	0	msc2020	08A62	relatedMatch
+inventory/concepts/median-algebra.toml	1	msc2020	06E30	relatedMatch
+inventory/concepts/median-graph.toml	0	msc2020	05C75	relatedMatch
+inventory/concepts/median-graph.toml	1	msc2020	05C12	relatedMatch
+inventory/concepts/median-graph.toml	2	msc2020	08A62	relatedMatch
+inventory/concepts/memo-cache.toml	1	wikidata	Q1376168	broadMatch
+inventory/concepts/memo-cache.toml	2	wikipedia	en:Memoization	broadMatch
+inventory/concepts/monotone-boolean-function.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/monotone-boolean-function.toml	1	msc2020	68Q32	relatedMatch
+inventory/concepts/monotone-boolean-function.toml	2	acm-ccs-2012	10003752.10010070.10010071.10010073	relatedMatch
+inventory/concepts/monotone-boolean-function.toml	3	oeis	A000372	relatedMatch
+inventory/concepts/monotone-boolean-function.toml	4	wikidata	Q5249753	relatedMatch
+inventory/concepts/monotone-boolean-function.toml	5	wikipedia	en:Dedekind number	relatedMatch
+inventory/concepts/monotone-function-function.toml	2	oeis	A000372	relatedMatch
+inventory/concepts/monotone-function-function.toml	3	wikidata	Q5249753	relatedMatch
+inventory/concepts/monotone-function-function.toml	4	wikipedia	en:Dedekind_number	relatedMatch
+inventory/concepts/multiplexer-function.toml	2	wikidata	Q189434	relatedMatch
+inventory/concepts/multiplexer-function.toml	3	wikipedia	en:Multiplexer	relatedMatch
+inventory/concepts/nested-parentheses.toml	4	wikidata	Q1268618	closeMatch
+inventory/concepts/nested-parentheses.toml	5	wikipedia	en:Dyck language	closeMatch
+inventory/concepts/oriented-forest.toml	5	wikidata	Q272735	broadMatch
+inventory/concepts/oriented-forest.toml	6	wikipedia	en:Tree (graph theory)	broadMatch
+inventory/concepts/perfect-digital-invariant.toml	0	msc2020	11A63	broadMatch
+inventory/concepts/perfect-digital-invariant.toml	1	wikipedia	en:Perfect_digital_invariant	exactMatch
+inventory/concepts/perfect-digital-invariant.toml	2	wikidata	Q85792806	exactMatch
+inventory/concepts/perfect-digital-invariant.toml	3	wikidata	Q777616	relatedMatch
+inventory/concepts/perfect-digital-invariant.toml	4	wikipedia	en:Narcissistic_number	relatedMatch
+inventory/concepts/perfect-digital-invariant.toml	5	oeis	A023052	closeMatch
+inventory/concepts/perfect-digital-invariant.toml	6	oeis	A005188	relatedMatch
+inventory/concepts/prepostorder.toml	3	wikidata	Q1210082	broadMatch
+inventory/concepts/prepostorder.toml	4	wikipedia	en:Tree traversal	broadMatch
+inventory/concepts/pure-literal.toml	1	wikidata	Q14235582	broadMatch
+inventory/concepts/pure-literal.toml	2	wikipedia	en:Literal_(mathematical_logic)	broadMatch
+inventory/concepts/quasi-bdd.toml	1	acm-ccs-2012	10002950.10003648.10003649.10003653	relatedMatch
+inventory/concepts/random-binary-tree.toml	4	wikidata	Q751292	closeMatch
+inventory/concepts/random-binary-tree.toml	5	wikipedia	en:Random binary tree	closeMatch
+inventory/concepts/random-k-sat.toml	4	wikidata	Q875276	relatedMatch
+inventory/concepts/random-k-sat.toml	5	wikipedia	en:Boolean_satisfiability_problem	relatedMatch
+inventory/concepts/raney-cycle-lemma.toml	2	wikidata	Q270513	relatedMatch
+inventory/concepts/raney-cycle-lemma.toml	3	wikipedia	en:Catalan_number	relatedMatch
+inventory/concepts/read-once-function.toml	2	wikidata	Q25305410	exactMatch
+inventory/concepts/read-once-function.toml	3	wikipedia	en:Read-once_function	exactMatch
+inventory/concepts/reliability-polynomial.toml	3	acm-ccs-2012	10003033.10003083.10003095	relatedMatch
+inventory/concepts/reliability-polynomial.toml	4	wikidata	Q7254398	relatedMatch
+inventory/concepts/reliability-polynomial.toml	5	wikipedia	en:Pseudo-Boolean_function	relatedMatch
+inventory/concepts/resolution-refutation.toml	3	wikidata	Q1051925	relatedMatch
+inventory/concepts/resolution-refutation.toml	4	wikipedia	en:Resolution_(logic)	relatedMatch
+inventory/concepts/resolution-rule.toml	5	wikidata	Q1051925	exactMatch
+inventory/concepts/resolution-rule.toml	6	wikipedia	en:Resolution_(logic)	exactMatch
+inventory/concepts/rup-certificate.toml	3	wikidata	Q1307834	relatedMatch
+inventory/concepts/rup-certificate.toml	4	wikipedia	en:Unit_propagation	relatedMatch
+inventory/concepts/sat-restarts.toml	3	wikidata	Q17008878	relatedMatch
+inventory/concepts/sat-restarts.toml	4	wikipedia	en:Conflict-driven_clause_learning	relatedMatch
+inventory/concepts/sat-threshold.toml	3	wikidata	Q875276	relatedMatch
+inventory/concepts/sat-threshold.toml	4	wikipedia	en:Boolean_satisfiability_problem	relatedMatch
+inventory/concepts/satisfiability-problem.toml	4	wikipedia	en:Boolean_satisfiability_problem	exactMatch
+inventory/concepts/satisfiability-problem.toml	5	wikidata	Q875276	exactMatch
+inventory/concepts/schroder-tree.toml	3	wikidata	Q15264444	closeMatch
+inventory/concepts/schroder-tree.toml	4	wikipedia	en:Schröder–Hipparchus number	closeMatch
+inventory/concepts/self-dual-boolean-function.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/self-dual-boolean-function.toml	1	oeis	A008840	relatedMatch
+inventory/concepts/series-parallel-graph.toml	3	wikidata	Q7454787	exactMatch
+inventory/concepts/series-parallel-graph.toml	4	wikipedia	en:Series–parallel graph	exactMatch
+inventory/concepts/skeleton-multiplication-puzzle.toml	0	msc2020	00A08	broadMatch
+inventory/concepts/spanning-tree.toml	8	wikidata	Q831672	exactMatch
+inventory/concepts/spanning-tree.toml	9	wikipedia	en:Spanning tree	exactMatch
+inventory/concepts/spanning-tree.toml	10	wikidata	Q65067058	relatedMatch
+inventory/concepts/spanning-tree.toml	11	wikipedia	en:Deletion–contraction formula	relatedMatch
+inventory/concepts/sperners-theorem.toml	2	wikidata	Q2226786	exactMatch
+inventory/concepts/sperners-theorem.toml	3	wikipedia	en:Sperner's theorem	exactMatch
+inventory/concepts/sperners-theorem.toml	4	wikidata	Q431937	relatedMatch
+inventory/concepts/sperners-theorem.toml	5	wikipedia	en:Antichain	relatedMatch
+inventory/concepts/symmetric-boolean-function.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/symmetric-boolean-function.toml	1	msc2020	94C11	relatedMatch
+inventory/concepts/tamari-lattice.toml	3	wikidata	Q7680890	exactMatch
+inventory/concepts/tamari-lattice.toml	4	wikipedia	en:Tamari lattice	exactMatch
+inventory/concepts/tamari-lattice.toml	5	wikidata	Q4809117	relatedMatch
+inventory/concepts/tamari-lattice.toml	6	wikipedia	en:Associahedron	relatedMatch
+inventory/concepts/theorem-7-1-1c.toml	0	msc2020	05C12	relatedMatch
+inventory/concepts/theorem-7-1-1f.toml	0	msc2020	68Q06	relatedMatch
+inventory/concepts/theorem-7-1-1f.toml	1	msc2020	05C60	relatedMatch
+inventory/concepts/theorem-7-1-1f.toml	2	msc2020	94C11	relatedMatch
+inventory/concepts/theorem-7-1-1h.toml	0	msc2020	03B05	relatedMatch
+inventory/concepts/theorem-7-1-1h.toml	1	msc2020	06E30	broadMatch
+inventory/concepts/theorem-7-1-1k.toml	0	msc2020	68R07	relatedMatch
+inventory/concepts/theorem-7-1-1k.toml	1	msc2020	05C20	relatedMatch
+inventory/concepts/theorem-7-1-1p.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/theorem-7-1-1p.toml	1	msc2020	08A40	relatedMatch
+inventory/concepts/theorem-7-1-1s.toml	0	msc2020	68R07	relatedMatch
+inventory/concepts/theorem-7-1-1s.toml	1	msc2020	06E30	broadMatch
+inventory/concepts/theorem-7-1-1t.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/theorem-7-1-4x.toml	0	oeis	A324585	relatedMatch
+inventory/concepts/theorem-7-2-1-6s.toml	3	wikidata	Q5597091	relatedMatch
+inventory/concepts/theorem-7-2-1-6s.toml	4	wikipedia	en:Graph power	relatedMatch
+inventory/concepts/theorem-7-2-1-6s.toml	5	wikidata	Q5458529	relatedMatch
+inventory/concepts/theorem-7-2-1-6s.toml	6	wikipedia	en:Fleischner's theorem	relatedMatch
+inventory/concepts/theorem-7-2-2-2b.toml	3	wikidata	Q188276	relatedMatch
+inventory/concepts/theorem-7-2-2-2b.toml	4	wikipedia	en:Pigeonhole_principle	relatedMatch
+inventory/concepts/theorem-7-2-2-2b.toml	5	wikidata	Q776602	relatedMatch
+inventory/concepts/theorem-7-2-2-2b.toml	6	wikipedia	en:Expander_graph	relatedMatch
+inventory/concepts/theorem-7-2-2-2c.toml	3	wikidata	Q4596967	relatedMatch
+inventory/concepts/theorem-7-2-2-2c.toml	4	wikipedia	en:2-satisfiability	relatedMatch
+inventory/concepts/theorem-7-2-2-2g.toml	3	wikidata	Q1307834	relatedMatch
+inventory/concepts/theorem-7-2-2-2g.toml	4	wikipedia	en:Unit_propagation	relatedMatch
+inventory/concepts/theorem-7-2-2-2r.toml	2	wikidata	Q1051925	relatedMatch
+inventory/concepts/theorem-7-2-2-2r.toml	3	wikipedia	en:Resolution_(logic)	relatedMatch
+inventory/concepts/threshold-function.toml	0	msc2020	06E30	broadMatch
+inventory/concepts/threshold-function.toml	1	msc2020	94C11	relatedMatch
+inventory/concepts/threshold-function.toml	2	msc2020	92B20	relatedMatch
+inventory/concepts/threshold-function.toml	3	msc2020	90C05	relatedMatch
+inventory/concepts/threshold-function.toml	4	oeis	A000609	relatedMatch
+inventory/concepts/tree-rotation.toml	3	wikidata	Q541347	exactMatch
+inventory/concepts/tree-rotation.toml	4	wikipedia	en:Tree rotation	exactMatch
+inventory/concepts/two-sat.toml	0	msc2020	68R07	broadMatch
+inventory/concepts/two-sat.toml	1	msc2020	68Q25	relatedMatch
+inventory/concepts/two-sat.toml	2	wikidata	Q4596967	exactMatch
+inventory/concepts/two-sat.toml	3	wikipedia	en:2-satisfiability	exactMatch
+inventory/concepts/unique-table.toml	2	wikidata	Q3366087	closeMatch
+inventory/concepts/unique-table.toml	3	wikipedia	en:Hash_consing	closeMatch
+inventory/concepts/unit-propagation.toml	2	wikidata	Q1307834	exactMatch
+inventory/concepts/unit-propagation.toml	3	wikipedia	en:Unit_propagation	exactMatch
+inventory/concepts/watched-literals.toml	3	wikidata	Q875276	relatedMatch
+inventory/concepts/watched-literals.toml	4	wikipedia	en:Boolean_satisfiability_problem	relatedMatch
+inventory/concepts/worm-walk.toml	4	wikidata	Q4976524	relatedMatch
+inventory/concepts/worm-walk.toml	5	wikipedia	en:Brownian excursion	relatedMatch
+inventory/concepts/worm-walk.toml	6	wikidata	Q18888837	broadMatch
+inventory/concepts/worm-walk.toml	7	wikipedia	en:Lattice path	broadMatch

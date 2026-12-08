@@ -1,31 +1,31 @@
 item	n	page	rating	level	recommended	answer_page	research_level	knuth_lists	open_markers	standing	evidence
 pf4b:7.2.1.7:ex-1	1	25	15	15	false	28	false			observed	sources/registry.tsv:fasc4b.ps.gz p.25; answer p.28
-pf4b:7.2.1.7:ex-2	2	25	M30	30	true	28	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.25; answer p.28
+pf4b:7.2.1.7:ex-2	2	25	M30	30	true	28	false	attribution-wanted		observed	sources/registry.tsv:fasc4b.ps.gz p.25; answer p.28
 pf4b:7.2.1.7:ex-3	3	26	20	20	false	28	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.28
 pf4b:7.2.1.7:ex-4	4	26	19	19	false	28	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.28
 pf4b:7.2.1.7:ex-5	5	26	16	16	false	28	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.28
-pf4b:7.2.1.7:ex-6	6	26	25	25	false	28	false	unresolved historical problems posed in the answer (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.28
+pf4b:7.2.1.7:ex-6	6	26	25	25	false	28	false	historical-question-in-answer		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.28
 pf4b:7.2.1.7:ex-7	7	26	20	20	false	29	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.29
-pf4b:7.2.1.7:ex-8	8	26	M27	27	true	29	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.29
+pf4b:7.2.1.7:ex-8	8	26	M27	27	true	29	false	attribution-wanted		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.29
 pf4b:7.2.1.7:ex-9	9	26	15	15	false	29	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.29
-pf4b:7.2.1.7:ex-10	10	26	HM27	27	true	29	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.29
+pf4b:7.2.1.7:ex-10	10	26	HM27	27	true	29	false	attribution-wanted		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.29
 pf4b:7.2.1.7:ex-11	11	26	21	21	false	29	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.29
 pf4b:7.2.1.7:ex-12	12	26	M20	20	false	30	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.30
 pf4b:7.2.1.7:ex-13	13	26	21	21	false	30	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.30
 pf4b:7.2.1.7:ex-14	14	26	20	20	true	30	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.30
 pf4b:7.2.1.7:ex-15	15	26	15	15	false	30	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.30
 pf4b:7.2.1.7:ex-16	16	26	20	20	false	30	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.30
-pf4b:7.2.1.7:ex-17	17	26	HM27	27	false	30	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.30
+pf4b:7.2.1.7:ex-17	17	26	HM27	27	false	30	false	attribution-wanted		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.30
 pf4b:7.2.1.7:ex-18	18	26	10	10	false	31	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.31
 pf4b:7.2.1.7:ex-19	19	26	17	17	false	31	false			observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.31
-pf4b:7.2.1.7:ex-20	20	26	M25	25	false	31	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.31
+pf4b:7.2.1.7:ex-20	20	26	M25	25	false	31	false	attribution-wanted		observed	sources/registry.tsv:fasc4b.ps.gz p.26; answer p.31
 pf4b:7.2.1.7:ex-21	21	27	HM30	30	false	31	false			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.31
-pf4b:7.2.1.7:ex-22	22	27	M40	40	true	31	true			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.31
+pf4b:7.2.1.7:ex-22	22	27	M40	40	true	31	project			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.31
 pf4b:7.2.1.7:ex-23	23	27	20	20	false	31	false			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.31
 pf4b:7.2.1.7:ex-24	24	27	23	23	true	32	false			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.32
 pf4b:7.2.1.7:ex-25	25	27	15	15	false	32	false			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.32
-pf4b:7.2.1.7:ex-26	26	27	HM25	25	true	32	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.32
-pf4b:7.2.1.7:ex-27	27	27	HM31	31	true	32	false	credit query (preface p.iv)		observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.32
+pf4b:7.2.1.7:ex-26	26	27	HM25	25	true	32	false	attribution-wanted		observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.32
+pf4b:7.2.1.7:ex-27	27	27	HM31	31	true	32	false	attribution-wanted		observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.32
 pf4b:7.2.1.7:ex-28	28	27	25	25	true	32	false			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.32
 pf4b:7.2.1.7:ex-29	29	27	24	24	true	33	false			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.33
 pf4b:7.2.1.7:ex-30	30	27	M20	20	false	33	false			observed	sources/registry.tsv:fasc4b.ps.gz p.27; answer p.33

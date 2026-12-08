@@ -124,7 +124,7 @@ v4f1:7.1.4:ex-122	122	134	27	27	false	205	false			provisional	pf1b:7.1.4:ex-122 
 v4f1:7.1.4:ex-123	123	134	M20	20	false	205	false			provisional	pf1b:7.1.4:ex-123 sources/registry.tsv:fasc1b.ps.gz p.64 + 70; answer p.97 + 108
 v4f1:7.1.4:ex-124	124	134	27	27	true	205	false			provisional	pf1b:7.1.4:ex-124 sources/registry.tsv:fasc1b.ps.gz p.64 + 70; answer p.97 + 108
 v4f1:7.1.4:ex-125	125	135	HM34	34	true	206	false			provisional	pf1b:7.1.4:ex-125 sources/registry.tsv:fasc1b.ps.gz p.65 + 70; answer p.98 + 108
-v4f1:7.1.4:ex-126	126	135	HM42	42	false	206	true			provisional	pf1b:7.1.4:ex-126 sources/registry.tsv:fasc1b.ps.gz p.65 + 70; answer p.98 + 108
+v4f1:7.1.4:ex-126	126	135	HM42	42	false	206	project			provisional	pf1b:7.1.4:ex-126 sources/registry.tsv:fasc1b.ps.gz p.65 + 70; answer p.98 + 108
 v4f1:7.1.4:ex-127	127	135	46	46	false	207	true			provisional	pf1b:7.1.4:ex-127 sources/registry.tsv:fasc1b.ps.gz p.65 + 70; answer p.99 + 108
 v4f1:7.1.4:ex-128	128	135	25	25	true	207	false			provisional	pf1b:7.1.4:ex-128 sources/registry.tsv:fasc1b.ps.gz p.65 + 70; answer p.99 + 108
 v4f1:7.1.4:ex-129	129	135	M25	25	false	207	false			provisional	pf1b:7.1.4:ex-129 sources/registry.tsv:fasc1b.ps.gz p.65 + 70; answer p.99 + 108
@@ -166,7 +166,7 @@ v4f1:7.1.4:ex-164	164	138	M27	27	true	217	false			provisional	pf1b:7.1.4:ex-164 
 v4f1:7.1.4:ex-165	165	138	M21	21	false	217	false			provisional	pf1b:7.1.4:ex-165 sources/registry.tsv:fasc1b.ps.gz p.68 + 70; answer p.109 + 108
 v4f1:7.1.4:ex-166	166	138	M29	29	false	217	false			provisional	pf1b:7.1.4:ex-166 sources/registry.tsv:fasc1b.ps.gz p.68 + 70; answer p.109 + 108
 v4f1:7.1.4:ex-167	167	138	21	21	false	218	false			provisional	pf1b:7.1.4:ex-167 sources/registry.tsv:fasc1b.ps.gz p.68 + 70; answer p.110 + 108
-v4f1:7.1.4:ex-168	168	138	HM40	40	true	218	true			provisional	pf1b:7.1.4:ex-168 sources/registry.tsv:fasc1b.ps.gz p.68 + 70; answer p.110 + 108; answer err4f1.textxt:103 p.218
+v4f1:7.1.4:ex-168	168	138	HM40	40	true	218	project			provisional	pf1b:7.1.4:ex-168 sources/registry.tsv:fasc1b.ps.gz p.68 + 70; answer p.110 + 108; answer err4f1.textxt:103 p.218
 v4f1:7.1.4:ex-169	169	138	M46	46	false	218	true		conjecture (answer p.110)	provisional	pf1b:7.1.4:ex-169 sources/registry.tsv:fasc1b.ps.gz p.68 + 70; answer p.110 + 108
 v4f1:7.1.4:ex-170	170	138	M25	25	true	218	false			provisional	pf1b:7.1.4:ex-170 sources/registry.tsv:fasc1b.ps.gz p.68 + 70; answer p.110 + 108
 v4f1:7.1.4:ex-171	171	139	M26	26	false	219	false			provisional	pf1b:7.1.4:ex-171 sources/registry.tsv:fasc1b.ps.gz p.69 + 70; answer p.111 + 108
@@ -255,7 +255,7 @@ v4f1:7.1.4:ex-253	253	146	M26	26	true	240	false			provisional	pf1b:7.1.4:ex-253 
 v4f1:7.1.4:ex-254	254	146	M23	23	true	240	false			provisional	pf1b:7.1.4:ex-254 sources/registry.tsv:fasc1b.ps.gz p.76 + 70; answer p.132 + 108
 v4f1:7.1.4:ex-255	255	146	25	25	true	240	false			provisional	pf1b:7.1.4:ex-255 sources/registry.tsv:fasc1b.ps.gz p.76 + 70; answer p.132 + 108; answer err4f1.textxt:116 p.240
 v4f1:7.1.4:ex-256	256	146	M32	32	false	240	false			provisional	pf1b:7.1.4:ex-256 sources/registry.tsv:fasc1b.ps.gz p.76 + 70; answer p.132 + 108; err4f1.textxt:60 p.146
-v4f1:7.1.4:ex-257	257	146	40	40	false	240	true			provisional	pf1b:7.1.4:ex-257 sources/registry.tsv:fasc1b.ps.gz p.76 + 70; answer p.132 + 108
+v4f1:7.1.4:ex-257	257	146	40	40	false	240	project			provisional	pf1b:7.1.4:ex-257 sources/registry.tsv:fasc1b.ps.gz p.76 + 70; answer p.132 + 108
 v4f1:7.1.4:ex-258	258	146	25	25	true	241	false			provisional	pf1b:7.1.4:ex-258 sources/registry.tsv:fasc1b.ps.gz p.76 + 70; answer p.133 + 108
 v4f1:7.1.4:ex-259	259	146	25	25	true	241	false			provisional	pf1b:7.1.4:ex-259 sources/registry.tsv:fasc1b.ps.gz p.76 + 70; answer p.133 + 108; err4f1.textxt:61 p.146
 v4f1:7.1.4:ex-260	260	147	M27	27	true	241	false			provisional	pf1b:7.1.4:ex-260 sources/registry.tsv:fasc1b.ps.gz p.77 + 70; answer p.133 + 108; answer err4f1.textxt:117 p.241; answer err4f1.textxt:118 p.241
