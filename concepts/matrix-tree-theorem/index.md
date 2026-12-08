@@ -58,6 +58,10 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`all1-prepre.ps.gz:564`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-564) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 583, better answer for exercise 21 | answer | Answer 21 is replaced at the end of p.583 by a determinant argument with an added indeterminate, partitioned submatrices and the count of oriented subtrees. | (observed) |
 | [`all4a-pre.ps.gz:216`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-216) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 482, new copy after line 5 of exercise 104 | new-text | Exercise 104 adds that the matrix is called the Laplacian of G, with a pointer to answer 2.3.4.2-19. | (observed) |
+| [`err1-2e.ps.gz:226`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-226) | v1e2 | p. 378, lines 1 and 2 of exercise 19 | history | Exercise 19's attribution is replaced by the name matrix tree theorem. | (observed) |
+| [`err1-2e.ps.gz:451`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-451) | v1e2 | p. 578, answer 19 | answer | Answer 19 corrects a matrix entry and replaces deleted lines by a worked example of the determinant splitting. | (observed) |
+| [`err1-2e.ps.gz:452`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-452) | v1e2 | p. 578, last three lines of answer 19 | history | Answer 19's notes generalize to oriented forests and credit the matrix tree theorem to Tutte and Borchardt rather than Kirchhoff, with Sylvester's earlier work. | (observed) |
+| [`err1-2e.ps.gz:460`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-460) | v1e2 | p. 581, another new answer before Section 2.3.4.3 | answer | New answer 28 counts oriented trees in a bipartite determinant, with Sylvester's 1857 conjecture and its misattribution to Cayley. | (observed) |
 
 ## Research
 

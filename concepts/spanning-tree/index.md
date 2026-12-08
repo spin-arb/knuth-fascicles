@@ -69,6 +69,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err1-2e.ps.gz:227`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-227) | v1e2 | p. 381, new exercise | new-exercise | New exercise 27: oriented subtree sums give a steady state of a random process (Markov chain tree theorem). | (observed) |
 | [`err1.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-98) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 371, line 1 of exercise 11 | exercise | A parenthetical citation to Prim is deleted from exercise 11. | (observed) |
 | [`err1.textxt:99`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-99) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 371, line $-4$ of exercise 11 | wording | Minimal cost tree becomes minimum cost tree. | (observed) |
 | [`err1.textxt:177`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-textxt-177) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 579, new paragraph at end of answer 11 | bibliography | A reference paragraph citing Jarnik and Prim is added at the end of answer 11. | (observed) |

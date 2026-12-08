@@ -48,6 +48,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err1-2e.ps.gz:66`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-66) | v1e2 | p. 65, more to come | new-text | Plan: introduce hypergeometric functions, rename Stirling numbers as cycle and subset numbers with Karamata's 1935 notation, and trim the expansion formulas. | (observed) |
+| [`err1-2e.ps.gz:346`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-346) | v1e2 | p. 496, new answer following line 4 | answer | New answer 20 expresses the coefficient by Stirling subset numbers, Eq. 1.2.6-(41). | (observed) |
 | [`err4a.textxt:46`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-46) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 505, line 15 | notation | "Stirling subset numbers" becomes "Stirling partition numbers". | (observed) |
 | [`err4a.textxt:98`](https://spin-arb.github.io/knuth-fascicles/errata/#err4a-textxt-98) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 824, line 16 | notation | "Stirling subset number" becomes "Stirling partition number" in the notation index. | (observed) |
 | [`err4b.textxt:232`](https://spin-arb.github.io/knuth-fascicles/errata/#err4b-textxt-232) | [v4b](https://spin-arb.github.io/knuth-fascicles/works/v4b/) | p. 662, line 16 | wording | In the index to notations, 'Stirling subset number' becomes 'Stirling partition number'. | (observed) |

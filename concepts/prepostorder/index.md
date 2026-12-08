@@ -60,6 +60,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`err1-2e.ps.gz:438`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-438) | v1e2 | p. 562, replacement for answer 21 | answer | Answer 21 is replaced by Morris's stackless traversal, Robson's method and Lindstrom-Dwyer triple-order traversal, with a pointer to prepostorder. | (observed) |
 | [`err4f4.textxt:23`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f4-textxt-23) | [v4f4](https://spin-arb.github.io/knuth-fascicles/works/v4f4/) | p. 32, {(not an error)} | index | Knuth's note, flagged 'not an error', that the index entry for a resisted pun on this page (the prepostorder discussion; the draft index already has it) means 'preposterous'; no text change. | (observed) |
 
 ## Research

@@ -42,6 +42,15 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 |---|---|---|---|
 | pf3b [§7.2.1.4 exercise 33](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-33-about) | uses | prove, estimate | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err1-2e.ps.gz:56`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-56) | v1e2 | p. 51, new exercise | new-exercise | New exercise 24: simple bounds on n! between powers of n over e. | (observed) |
+| [`err1-2e.ps.gz:131`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-131) | v1e2 | p. 112, new exercise | new-exercise | New exercise 8: the central binomial coefficient asymptotically, in two ways. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

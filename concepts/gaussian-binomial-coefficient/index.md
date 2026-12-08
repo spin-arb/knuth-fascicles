@@ -43,6 +43,14 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 38](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-38-about) | uses | derive | (observed) |
 | pf3b [§7.2.1.4 exercise 40](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-40-about) | uses | derive | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err1-2e.ps.gz:324`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-324) | v1e2 | p. 488, replacement for lines 4--7 of answer 58 | answer | Answer 58 is extended with q-nomial coefficient facts, Gauss's introduction of them, the q-nomial theorem and the Cauchy-Heine formula. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

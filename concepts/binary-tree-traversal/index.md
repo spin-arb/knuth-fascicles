@@ -44,6 +44,16 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 |---|---|---|---|
 | pf3b [§7.2.1.4 exercise 10](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-10-about) | concerns | characterise | (provisional) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err1-2e.ps.gz:437`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-437) | v1e2 | p. 560, better answer to exercise 13 | answer | A better answer to exercise 13 (Araujo) gives postorder traversal with a last-visited pointer. | (observed) |
+| [`err1-2e.ps.gz:438`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-438) | v1e2 | p. 562, replacement for answer 21 | answer | Answer 21 is replaced by Morris's stackless traversal, Robson's method and Lindstrom-Dwyer triple-order traversal, with a pointer to prepostorder. | (observed) |
+| [`err1-2e.ps.gz:439`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-439) | v1e2 | p. 562, replacement for answer 22 (extends to page 563) | program | Answer 22 is replaced by a MIX program for Morris's traversal with its running time. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

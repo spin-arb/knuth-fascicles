@@ -40,6 +40,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 |---|---|---|---|---|---|
 | [`all1-prepre.ps.gz:85`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-85) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 73, line 2 of exercise 56 | math | The representation stated in exercise 56 (n as a sum of three binomial coefficients) is corrected with a different ordering of the parameters (a > b > c >= 0). | (observed) |
 | [`all1-prepre.ps.gz:415`](https://spin-arb.github.io/knuth-fascicles/errata/#all1-prepre-ps-gz-415) | [v1](https://spin-arb.github.io/knuth-fascicles/works/v1/) | p. 489, replacement for answer 56 | answer | Answer 56 is replaced to fit the revised exercise: it lists the representations, describes them as combinations, gives the greedy method and points to Section 7.2.1.3. | (observed) |
+| [`err1-2e.ps.gz:322`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-322) | v1e2 | p. 488, additional material for answer 56 | answer | Answer 56 adds the greedy method for finding the representation and a pointer to Section 7.2.1. | (observed) |
+| [`err1-2e.ps.gz:428`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-428) | v1e2 | p. 556, new answer | answer | New answer 22 allocates tetrahedral arrays via the binomial number system. | (observed) |
 | [`err4f3.textxt:41`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f3-textxt-41) | [v4f3](https://spin-arb.github.io/knuth-fascicles/works/v4f3/) | p. 40, line 3 before {\eq(13)} | bibliography | Adds Comet (1959) as a reference for the representation just defined. | (observed) |
 
 ## Research

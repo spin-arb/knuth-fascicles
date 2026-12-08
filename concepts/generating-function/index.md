@@ -53,6 +53,14 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 | pf3b [§7.2.1.4 exercise 29](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-29-about) | uses | derive | (observed) |
 | pf3b [§7.2.1.4 exercise 49](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-49-about) | uses | derive, estimate | (observed) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`err1-2e.ps.gz:349`](https://spin-arb.github.io/knuth-fascicles/errata/#err1-2e-ps-gz-349) | v1e2 | p. 496, new answers | answer | New answers 23-26: an infinite-product generating function, binomial-sum identities proved by coefficient extraction (with Egorychev's book), and a pointer to Knuth in A Classical Mind. | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
