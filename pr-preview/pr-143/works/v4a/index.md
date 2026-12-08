@@ -1,0 +1,117 @@
+# Volume 4A: Combinatorial Algorithms, Part 1
+
+> Volume 4A of The Art of Computer Programming (v4a): Combinatorial Algorithms, Part 1. 22 section records with their named items, exercises and sources.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/
+
+- **Identifier**: `v4a`
+- **Kind**: Volume
+- **Section span**: 7–7.2.1
+- **Title source**: [`inventory/units/v4a/_work.toml`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v4a/_work.toml)
+- **Edition read**: first edition (2011) located through the err4a.textxt and all4a-pre.ps.gz page keys, the publisher's free sample (contents and pages i-16) and the pf0a-pf4b drafts with segment offsets; the rest of the volume is not freely available and was not read
+- **Body pages**: 1-513 (7 1-46; 7.1.1 47-96, 7.1.2 96-133, 7.1.3 133-202, 7.1.4 202-280, 7.2.1.1 281-319, 7.2.1.2 319-355, 7.2.1.3 355-389, 7.2.1.4 390-415, 7.2.1.5 415-440, 7.2.1.6 440-485, 7.2.1.7 486-513; contents)
+- **Answer pages**: 514-817 (7.1.1 534-561, 7.1.2 561-581, 7.1.3 582-621, 7.1.4 621-678, 7.2.1.1 678-702, 7.2.1.2 703-722, 7.2.1.3 724-746, 7.2.1.4 747-761, 7.2.1.5 761-780, 7.2.1.6 781-810, 7.2.1.7 811-816; provisional)
+- **Index pages**: 818-833 appendices, 834- index and glossary (contents)
+- **Incorporated into**: unknown
+
+Volume 4A keeps each draft section's text page breaks and resets only its start: one offset per section carries every text anchor with a draft counterpart (7.1.1 +46, 7.1.2 +96, 7.1.3 +132, 7.1.4 +202, 7.2.1.1 +280, 7.2.1.2 +318, 7.2.1.3 +354, 7.2.1.4 +390, 7.2.1.5 +390, 7.2.1.6 +440, 7.2.1.7 +486), except one anchor in 7.2.1.6 at +441 (draft folio 16). Answer regions drift by one page in alternation (for example 7.1.1 +483/+484), so unnamed answers between two such segments carry a two-page range. Chapter 7's introduction is pf0a page for page on printed pp.2-16. Fascicles 0-4 are incorporated into 4A (taocp.html; their _work records).
+
+## Contents
+
+| § | Title | Pages | Alg. | Thm. | Exercises | Standing |
+|---|---|---|---|---|---|---|
+| [§appendix-a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-a/) | [Appendix A: Tables of Numerical Quantities](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-a/) | 818-821 | – | – | 0 | (provisional) |
+| [§appendix-b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-b/) | [Appendix B: Index to Notations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-b/) | 822-827 | – | – | 0 | (provisional) |
+| [§appendix-c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-c/) | [Appendix C: Index to Algorithms and Theorems](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-c/) | 828-829 | – | – | 0 | (provisional) |
+| [§appendix-d](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-d/) | [Appendix D: Index to Combinatorial Problems](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/appendix-d/) | 830-833 | – | – | 0 | (provisional) |
+| [§front-matter](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/front-matter/) | [Front matter (title, copyright, contents and other roman pages)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/front-matter/) | unknown (roman pages i-iv and the contents, xv-xvi in the sample) | – | – | 0 | (provisional) |
+| [§index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/index/) | [Index and Glossary](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/index/) | 834- (end unknown) | – | – | 0 | (provisional) |
+| [§notes-on-exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/notes-on-exercises/) | [Notes on the Exercises](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/notes-on-exercises/) | xi-xiv (xiv: the epigraph page the errata place with the Notes) | – | – | 0 | (provisional) |
+| [§preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/preface/) | [Preface](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/preface/) | v-x | – | – | 0 | (provisional) |
+| [§7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7/) | [Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7/) | 1-46 | – | – | unknown | (provisional) |
+| [§7.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.1/) | [Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.1/) | 47-96 | 7 | 13 | unknown | (provisional) |
+| [§7.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.2/) | [Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.2/) | 96-133 | 4 | 2 | unknown | (provisional) |
+| [§7.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.3/) | [Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.3/) | 133-202 | 11 | 10 | unknown | (provisional) |
+| [§7.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.4/) | [Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.1.4/) | 202-280 | 13 | 13 | unknown | (provisional) |
+| [§7.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2/) | [Generating all possibilities](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2/) | 281 | – | – | 0 | (provisional) |
+| [§7.2.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1/) | [Generating basic combinatorial patterns](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1/) | 281 | – | – | 0 | (provisional) |
+| [§7.2.1.1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.1/) | [Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.1/) | 281-319 | 10 | 6 | unknown | (provisional) |
+| [§7.2.1.2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.2/) | [Generating all permutations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.2/) | 319-355 | 9 | 2 | unknown | (provisional) |
+| [§7.2.1.3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.3/) | [Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.3/) | 355-389 | 5 | 8 | unknown | (provisional) |
+| [§7.2.1.4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.4/) | [Generating all partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.4/) | 390-415 | 2 | 5 | unknown | (provisional) |
+| [§7.2.1.5](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.5/) | [Generating all set partitions](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.5/) | 415-440 | 2 | – | unknown | (provisional) |
+| [§7.2.1.6](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.6/) | [Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.6/) | 440-485 | 20 | 1 | unknown | (provisional) |
+| [§7.2.1.7](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.7/) | [History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4a/7.2.1.7/) | 486-513 | 1 | – | unknown | (provisional) |
+
+## Other editions and drafts
+
+| Relation | Work | Basis | Standing |
+|---|---|---|---|
+| incorporates (from draft) | [pf0b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf0b/) | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf0b/7.1.1/) records `incorporated_into = v4a:7.1.1` | (provisional) |
+| incorporates (from draft) | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f0/) | v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f0/7.1.1/) records `incorporated_into = v4a:7.1.1` | (provisional) |
+| incorporates (from draft) | [pf0c](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf0c/) | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf0c/7.1.2/) records `incorporated_into = v4a:7.1.2` | (provisional) |
+| incorporates (from draft) | [pf1a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf1a/) | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf1a/7.1.3/) records `incorporated_into = v4a:7.1.3` | (provisional) |
+| incorporates (from draft) | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f1/) | v4f1 [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f1/7.1.3/) records `incorporated_into = v4a:7.1.3` | (provisional) |
+| incorporates (from draft) | [pf1b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf1b/) | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf1b/7.1.4/) records `incorporated_into = v4a:7.1.4` | (provisional) |
+| incorporates (from draft) | [pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf4a/) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf4a/7.2.1.6/) records `incorporated_into = v4a:7.2.1.6` | (provisional) |
+| incorporates (from draft) | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f4/) | v4f4 [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f4/7.2.1.6/) records `incorporated_into = v4a:7.2.1.6` | (provisional) |
+| incorporates (from draft) | [pf4b](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf4b/) | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf4b/7.2.1.7/) records `incorporated_into = v4a:7.2.1.7` | (provisional) |
+| incorporates (from draft) | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f2/) | v4f2 [§7.2.1.1 Generating all n-tuples](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f2/7.2.1.1/) records `incorporated_into = v4a:7.2.1.1` | (provisional) |
+| incorporates (from draft) | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f3/) | v4f3 [§7.2.1.3 Generating all combinations](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f3/7.2.1.3/) records `incorporated_into = v4a:7.2.1.3` | (provisional) |
+| incorporates | [v4f0](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f0/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| incorporates | [v4f1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f1/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| incorporates | [v4f2](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f2/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| incorporates | [v4f3](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f3/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| incorporates | [v4f4](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/v4f4/) | coverage surface: “Volume 4A: combinatorial algorithms part 1 (incorporates fascicles 0-4)” ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)) | (provisional) |
+| draft material in | [pf4a](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/works/pf4a/) | [errata alignment](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/lineage/v4a/): 26 of 38 printed errata locators found exactly in the drafts | (provisional) |
+
+See the [lineage map](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/lineage/) for the whole series.
+
+## Concepts recorded here
+
+- [Algorithm 7.2.1.1A (Almost-linear bit-shift generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1a/)
+- [Algorithm 7.2.1.1D (Doubly recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1d/)
+- [Algorithm 7.2.1.1F (Prime and preprime string generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1f/)
+- [Algorithm 7.2.1.1G (Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1g/)
+- [Algorithm 7.2.1.1H (Loopless reflected mixed-radix Gray generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1h/)
+- [Algorithm 7.2.1.1K (Loopless reflected subforest generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1k/)
+- [Algorithm 7.2.1.1L (Loopless Gray binary generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1l/)
+- [Algorithm 7.2.1.1M (Mixed-radix generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1m/)
+- [Algorithm 7.2.1.1R (Recursive de Bruijn cycle generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1r/)
+- [Algorithm 7.2.1.1S (Generic shift register generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-1s/)
+- [Algorithm 7.2.1.2C (Permutation generation by cyclic shifts)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2c/)
+- [Algorithm 7.2.1.2E (Ehrlich swaps)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2e/)
+- [Algorithm 7.2.1.2G (General permutation generator)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2g/)
+- [Algorithm 7.2.1.2H (Dual permutation generator)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2h/)
+- [Algorithm 7.2.1.2L (Lexicographic permutation generation)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2l/)
+- [Algorithm 7.2.1.2P (Plain changes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2p/)
+- [Algorithm 7.2.1.2T (Plain change transitions)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2t/)
+- [Algorithm 7.2.1.2V (All topological sorts)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2v/)
+- [Algorithm 7.2.1.2X (Lexicographic permutations with restricted prefixes)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/algorithm-7-2-1-2x/)
+- [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/binary-decision-diagram/)
+- [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/de-bruijn-cycle/)
+- [Gray binary code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/gray-binary-code/)
+- [Gray cycle (binary)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/gray-cycle/)
+- [Reflected mixed-radix Gray code](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/mixed-radix-gray-code/)
+- [Plain changes](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/plain-changes/)
+- [Prime string](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/prime-string/)
+- [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/concepts/zero-suppressed-decision-diagram/)
+
+## Errata
+
+| Source | Title | Entries (heads counted) |
+|---|---|---|
+| [all4a-pre.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/sources/#src-all4a-pre-ps-gz) | [Earliest errata for Volume 4A, before 2022](https://www-cs-faculty.stanford.edu/~knuth/all4a-pre.ps.gz) | PostScript, not counted |
+| [err4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/sources/#src-err4a-ps-gz) | [Errata for Volume 4A (after 2021)](https://www-cs-faculty.stanford.edu/~knuth/err4a.ps.gz) | PostScript, not counted |
+| [all4a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/sources/#src-all4a-ps-gz) | [Errata for Volume 4A (after 2021), long form](https://www-cs-faculty.stanford.edu/~knuth/all4a.ps.gz) | PostScript, not counted |
+| [err4a.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/sources/#src-err4a-textxt) | [Errata for Volume 4A (after 2021), TeX form](https://www-cs-faculty.stanford.edu/~knuth/err4a.textxt); vendored copy [`sources/knuth/errata/err4a.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err4a.textxt) | 98 entries (23 bugs, 58 amendments, 17 improvements, 0 plans); dated 11.01.01–25.09.19 |
+
+559 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/errata/#v4a).
+
+## Declared coverage
+
+- **Inventoried**: 100% of sections, provisional (25 units: front matter, preface, notes on the exercises, 7, 7.1.1-7.1.4, 7.2, 7.2.1, 7.2.1.1-7.2.1.7, appendices A-D, index; printed pages from one draft-to-print text offset per section (7.1.1 +46, 7.1.2 +96, 7.1.3 +132, 7.1.4 +202, 7.2.1.1 +280, 7.2.1.2 +318, 7.2.1.3 +354, 7.2.1.4-5 +390, 7.2.1.6 +440, 7.2.1.7 +486) and one or two alternating answer offsets, carrying all 308 err4a/all4a-pre anchors with a pf0b-pf4b counterpart in span and in order (one 7.2.1.6 anchor at +441); 3,057 draft items aligned, 245 observed by a naming erratum, 12 conjecture; Chapter 7 pp.2-16 = pf0a folios 2-16 from the publisher sample, its items not aligned (pf0a has no unit record); print-only items recorded; exercise sidecars; counts unknown; printed text not read)
+- **Errata resolved**: 100% of err4a.textxt (98 of 98 entries after the 4 page-0.666 worked examples; 102 heads): each located by the Volume 4A contents page ranges or, for answers, by numbering and cross-references (94 observed, 4 provisional: 32 answer rows raised by reading the named answer in the free pre-fascicle drafts pf0a-pf4b, and :49 moved from Chapter 7 to the Notes on the Exercises' answer 3, research/errata/err4a-draft-upgrade), classified, linked (26 rows to concept records) and summarised; incorporation per row unknown (research/errata/err4a/README.md); plus 100% of the archival all4a-pre.ps.gz (461 of 461 entries, 2011 to Feb 2022, all made in later printings; 465 heads with the 4 worked examples): kind from the list's typography, located by the same page ranges or, for answers, by numbering restarts (455 observed, 6 provisional: 159 rows raised by reading the answer or page in the free pre-fascicle drafts pf0a-pf4b (106 by the replaced text, 16 by its anchor, 14 by a page reading, 23 by subject), 2 by the publisher's free front-matter sample, 36 by section bracketing between observed rows, and p.96 line 6 moved from 7.1.2 to 7.1.1's last exercise, research/errata/all4a-pre-draft-upgrade), linked (131 rows) and summarised (research/errata/all4a-pre-resolution/README.md)
+- **State**: provisional record set (fascicle-inventory--v4a-printed-units); errata column: provisional record sets (errata-resolution err4a, err4a-draft-upgrade, all4a-pre); section spans from the publisher's contents sample
+
+As declared on the project's coverage surface ([`frontier/surface.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/frontier/surface.tsv)); see [coverage](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-143/coverage/).
