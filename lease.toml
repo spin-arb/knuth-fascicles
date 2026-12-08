@@ -11,4 +11,4 @@ question = "Which of the 47 provisional err4f7 rows can be upgraded to observed 
 draws_on = ["research/errata/err4f7-resolution/@346d0f6a7aae00cbc883e674afff6720327bb8f9"]
 checkpoint = "claude/project-thread-6ftorw"
 base = "346d0f6a7aae00cbc883e674afff6720327bb8f9"
-released = false
+released = true
