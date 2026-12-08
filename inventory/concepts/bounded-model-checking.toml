@@ -1,0 +1,30 @@
+id = "bounded-model-checking"
+label = "Bounded model checking"
+aliases = ["BMC"]
+type = "technique"
+summary = """Unroll a transition relation r times into clauses and ask a SAT solver for a path with given properties (an error state, a starvation cycle); invariants and simple-path bounds turn the search for counterexamples into proofs of correctness."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A design is a transition relation X -> X' on Boolean state vectors; the questions concern sequences X0 -> X1 -> ... -> Xr (eq. (33)), e.g. whether an initial state can reach an error state.", at = "pf6a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.16" },
+  { kind = "construction", text = "With T(X, X') as m clauses on 2n state variables and q auxiliary variables, the path (33) exists iff the mr clauses T(X0,X1) ^ ... ^ T(X(r-1),Xr) (eq. (34)) on n(r+1) + qr variables are satisfiable; further clauses constrain X0, Xr or the path. 'Bounded' because only r transitions are considered.", at = "pf6a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.17" },
+  { kind = "construction", text = "Starvation is a loop X_p -> ... -> X_r = X_p (47) in which both processes are scheduled at least once (clauses (48) on the scheduling variables) and one process never reaches a 'maybe' or 'critical' state (unit clauses) (exercise 91).", at = "pf6a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.22" },
+  { kind = "theorem", text = "A shortest counterexample repeats no state, so r need not exceed the number of states; clauses can express 'a simple path of length r exists' (exercise 92). For Peterson's protocol (49) the longest simple path has 54 steps.", at = "pf6a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.23" },
+  { kind = "method", text = "Invariants: Phi(X) is invariant if Phi(X) and X -> X' imply Phi(X'), checked by unsatisfiability of Phi(X) ^ (X -> X') ^ ~Phi(X') (51), plus Phi of the initial state; then Phi may be added at every time step (induction).", at = "pf6a:p23", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.23" },
+  { kind = "example", text = "For (49), with invariant (50) the clauses (52) asking for a path of r steps ending with both processes critical, from an arbitrary state satisfying Phi, are unsatisfiable at r = 3; so mutual exclusion need only be checked on paths of length 2 (exercise 93).", at = "pf6a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.24" }
+]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a pp.16-17 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "applied-to", to = "mutual-exclusion-protocol", standing = "observed", evidence = "pf6a pp.20-24 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "applied-to", to = "game-of-life", standing = "observed", evidence = "pf6a pp.17-20 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "tseytin-encoding", standing = "observed", evidence = "pf6a p.17 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q60", match = "broadMatch", standing = "provisional", evidence = "code and label 'Specification and verification (program logics, model checking, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10003790.10011192", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Logic → Verification by model checking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010717.10010721.10003791", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware validation → Functional verification → Model checking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q1569697", match = "broadMatch", standing = "provisional", evidence = "Wikidata item 'model checking' (enwiki sitelink by title) read through the Wikidata Query Service 2026-12-08 (research/inventory/pf6a-sat-applications/data/wqs-20261208.json); match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

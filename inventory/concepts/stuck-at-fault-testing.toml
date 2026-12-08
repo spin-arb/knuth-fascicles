@@ -1,0 +1,33 @@
+id = "stuck-at-fault-testing"
+label = "Single-stuck-at fault testing by SAT (ATPG)"
+aliases = ["single-stuck-at fault", "automatic test pattern generation", "ATPG"]
+type = "problem"
+summary = """Find input patterns that reveal every detectable single-stuck-at fault of a circuit: random biased patterns catch most faults cheaply, and SAT on a good copy plus a faulty copy (with Larrabee's active-path variables) finds the rest or proves them undetectable."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "definition", text = "A single-stuck-at fault: one wire of a circuit has a constant output; a circuit with w wires has 2w such faults. A circuit with m outputs, n inputs and g two-input gates has g + m - n fanout gates and 3g + 2m - n wires (exercise 47).", at = "pf6a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.10" },
+  { kind = "example", text = "Fig. 34, the circuit of chain (23): 15 AND/OR/XOR gates, 15 fanout gates, 50 wires. Table 1 simulates input x = 3, y = 6 (z = 18) bitwise under each of the 100 single faults.", at = "pf6a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.10" },
+  { kind = "data", text = "The Table 1 pattern detects 44 of the 100 faults; e.g. q stuck at 1 is masked because p = 1.", at = "pf6a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.12" },
+  { kind = "theorem", text = "Five patterns detect every detectable single fault of Fig. 34, and 's2 stuck at 1' is undetectable, so gate q can be removed (c2 <- p OR c1) (exercise 49).", at = "pf6a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.12" },
+  { kind = "construction", text = "SAT formulation: clauses F of the good circuit, a faulty copy F' with primed variables only for tarnished wires (the fault and wires downstream of it) and the faulty gate replaced by a constant, and clauses demanding some output differs. Larrabee's sharped variables g# mark the active path: (25) g# implies g != g'; (~v# v g#) for each gate with tarnished input v; (26) ~g# v g1# v g2# at fanouts; assert the fault's g# and the OR of the tarnished outputs' #.", at = "pf6a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.13" },
+  { kind = "data", text = "prod(32,32), the Stanford GraphBase parallel multiplier (depth 33, delay O(log(m+n))): 64 inputs, 64 outputs, 3660 AND, 1203 OR, 2145 XOR and 7008 fanout gates, 21,088 wires, 42,176 single faults. Random patterns biased to bit probability .9: a million inputs leave 243 patterns that detect all but 140 faults.", at = "pf6a:p12", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.12" },
+  { kind = "data", text = "One hard fault of prod(32,32) (W^26_21 stuck at 1) gives 23,194 clauses in 7,082 variables.", at = "pf6a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.13" },
+  { kind = "data", text = "Of the 140 hard faults, 26 are undetectable (only one, Q^46_26 stuck at 0, needing a nontrivial proof); the author's factorizations #87FBC059 * #F0F87817 = 2^63 - 1 and (2^31 - 2^16 + 1)(2^31 + 2^16 + 1) = 2^62 + 1 (eq. 4.5.4-(15)) supplied patterns for most of the toughest; all 42,150 detectable faults are covered by at most 196 patterns (exercise 51).", at = "pf6a:p14", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.14" },
+  { kind = "history", text = "Active-path variables: Tracy Larrabee, IEEE Trans. CAD-11 (1992), 4-15, who found they speed up the solver significantly.", at = "pf6a:p13", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.13" }
+]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a pp.12-13 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "tseytin-encoding", standing = "observed", evidence = "pf6a p.13: F is the 49 clauses of (23) (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "boolean-chain", standing = "observed", evidence = "pf6a p.10 (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "94C12", match = "broadMatch", standing = "provisional", evidence = "code and label 'Fault detection; testing in circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68M15", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Reliability, testing and fault tolerance of networks and computer systems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010737.10010748", match = "broadMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware test → Test-pattern generation and fault simulation' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10010583.10010737.10010745", match = "relatedMatch", standing = "provisional", evidence = "concept 'Hardware → Hardware test → Fault models and test metrics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q7627418", match = "broadMatch", standing = "provisional", evidence = "Wikidata item 'Stuck-at fault' (enwiki sitelink by title) read through the Wikidata Query Service 2026-12-08 (research/inventory/pf6a-sat-applications/data/wqs-20261208.json); match strength is a classification judgement; broadMatch: the item is the fault model, the record the testing problem" },
+  { scheme = "wikidata", code = "Q837455", match = "closeMatch", standing = "provisional", evidence = "Wikidata item 'Automatic test pattern generation' (enwiki sitelink by title) read through the Wikidata Query Service 2026-12-08 (research/inventory/pf6a-sat-applications/data/wqs-20261208.json); match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

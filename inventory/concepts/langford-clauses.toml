@@ -1,0 +1,28 @@
+id = "langford-clauses"
+label = "Langford clauses langford(n) and langford'(n)"
+aliases = ["langford(n)", "langford'(n)"]
+type = "problem"
+summary = """The SAT encoding of the exact cover formulation of Langford pairs: one variable per option, and for each item a clause set saying exactly one chosen option covers it; langford'(n) uses a compact at-most-one encoding with auxiliary variables."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "construction", text = "Exact cover to SAT: a Boolean variable per row ('select row j'); each column becomes S1 of the variables of the rows containing it. For Langford pairs of order 3, rows (11) d_i s_j s_k (digit i in slots j and k; 8 rows, 'd3s2s6' dropped by left-right symmetry) give the nine constraints (12).", at = "pf6a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.5" },
+  { kind = "formula", text = "S1(y1,...,yp) as 1 + C(p,2) clauses: one clause y1 v ... v yp plus a binary clause ~yj v ~yk for every pair (eq. (13)); applied to (12) it gives the 32 clauses langford(3) of (14), only 30 distinct.", at = "pf6a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.6" },
+  { kind = "example", text = "Unit propagation solves langford(3): the unit clause 8 forces x8 = 1, binary clauses then clear rows 1, 3, 5, 6, the ternary clause forces x7, then x4 = 0 and x2 = 1; rows 8, 7, 2 give the pairing 312132.", at = "pf6a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.6" },
+  { kind = "theorem", text = "langford(n) (defined in exercise 13) is satisfiable iff n mod 4 is 0 or 3 (exercise 7-1).", at = "pf6a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.6" },
+  { kind = "construction", text = "An alternative S1 encoding with floor((p-3)/2) new variables needs only 3p - 5 clauses (exercise 12); with p = 5 it uses one new variable t and ten clauses. Langford pairs encoded that way are langford'(n); which family solvers prefer is answered later in the section.", at = "pf6a:p6", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.6" }
+]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a pp.5-6 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "langford-pairs", standing = "observed", evidence = "pf6a p.5 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "exact-cover-problem", standing = "observed", evidence = "pf6a p.5 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "symmetric-boolean-function", standing = "observed", evidence = "pf6a p.6: S1 is the symmetric function [y1+...+yp = 1] (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "cardinality-constraint-clauses", standing = "provisional", evidence = "judgement: (13) and the 3p-5 encoding are the at-most-one/exactly-one cases of the cardinality encodings" }
+]
+facets = [
+  { scheme = "msc2020", code = "68R07", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "05B40", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "00A08", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

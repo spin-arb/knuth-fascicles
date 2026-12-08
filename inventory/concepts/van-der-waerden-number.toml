@@ -1,0 +1,29 @@
+id = "van-der-waerden-number"
+label = "Van der Waerden numbers W(j,k) and the clauses waerden(j,k;n)"
+aliases = ["W(j,k)", "waerden(j,k;n)", "van der Waerden clauses"]
+type = "mathematical-object"
+summary = """W(j,k) is the least n such that every binary string of length n has j equally spaced 0s or k equally spaced 1s; the monotone clause family waerden(j,k;n) is satisfiable iff n < W(j,k), a standard SAT benchmark used to compute these numbers."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "example", text = "Binary strings x1...x8 with no three equally spaced equal bits: exactly six (00110011, 01011010, 01100110, 10011001, 10100101, 11001100), none extendable to length 9; so every string of length 9 has three equally spaced 0s or 1s.", at = "pf6a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.4" },
+  { kind = "construction", text = "waerden(j,k;n) (eq. (10)): for every arithmetic progression i, i+d, ..., i+(j-1)d inside [1,n] a positive clause on those j variables, and for every progression of length k a negative clause on its k variables; waerden(3,3;9) is the 32 clauses of (9).", at = "pf6a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.4" },
+  { kind = "definition", text = "W(j,k) is the least n with waerden(j,k;n) unsatisfiable; van der Waerden's theorem (exercise 2.3.4.3-6) gives the b-ary generalisation W(k0,...,k(b-1)) for strings over b digits.", at = "pf6a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.4" },
+  { kind = "theorem", text = "waerden(j,k;n) is satisfiable iff n < W(j,k); W(1,k) = k and W(2,k) = 2k - [k even].", at = "pf6a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.5" },
+  { kind = "data", text = "Known values: W(3,k) for k = 3..19 is 9, 18, 22, 32, 46, 58, 77, 97, 114, 135, 160, 186, 218, 238, 279, 312, 349; W(4,k) for k = 3..9 is 18, 35, 55, 73, 109, 146, 309; W(5,k) for k = 3..7 is 22, 55, 178, 206, 260; W(6,k) for k = 3..6 is 32, 73, 206, 1132; the rest unknown.", at = "pf6a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.5" },
+  { kind = "data", text = "SAT-derived lower bounds W(3,k) >= 389, 416, 464, 516, 593, 656, 727, 770, 827, 868, 903 for k = 20..30 (possibly exact); they refute the guess W(3,k) < k^2 for k > 4.", at = "pf6a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.5" },
+  { kind = "theorem", text = "Every clause of waerden(j,k;n) is monotone (all literals of one sign), but monotonicity does not make SAT easier: any clause set converts to an equivalent monotone one (exercise 10).", at = "pf6a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.5" },
+  { kind = "history", text = "V. Chvatal began the computation of W(j,k) (all j+k <= 9 and W(3,7), 1970); most large table entries are by SAT solvers (M. Kouril and J. L. Paul 2008; M. Kouril 2012); the k = 20..30 bounds are by T. Ahmed, O. Kullmann and H. Snevily (2014).", at = "pf6a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.5" }
+]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a pp.4-5: waerden(j,k;n) encodes the existence question as SAT (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "05D10", match = "broadMatch", standing = "provisional", evidence = "code and label 'Ramsey theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "11B25", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Arithmetic progressions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68R07", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "wikidata", code = "Q7913892", match = "closeMatch", standing = "provisional", evidence = "Wikidata item 'Van der Waerden number' (enwiki sitelink by title) read through the Wikidata Query Service 2026-12-08 (research/inventory/pf6a-sat-applications/data/wqs-20261208.json); match strength is a classification judgement; the record also holds the clause family, so closeMatch rather than exactMatch" },
+  { scheme = "oeis", code = "A171081", match = "narrowMatch", standing = "provisional", evidence = "OEIS A171081 'Van der Waerden numbers w(3, n)' (offset 3) found by a data search 2026-12-08 (research/inventory/pf6a-sat-applications/data/oeis-search-w3k-20261208.json): data 9,18,22,...,312,349 equal the W(3,k) row printed on pf6a p.5; its references cite Knuth, Satisfiability, Fascicle 6, page 5; narrowMatch because the sequence is the j = 3 row only; match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv

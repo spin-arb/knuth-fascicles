@@ -1,0 +1,25 @@
+id = "dnf-learning-clauses"
+label = "Learning a short DNF from examples by SAT"
+aliases = ["Boolean function learning by SAT"]
+type = "technique"
+summary = """Given points where a hidden Boolean function is 1 or 0, encode 'some DNF with at most M terms agrees with every point' as clauses over term-membership variables; a satisfying assignment is a consistent DNF (Kamath, Karmarkar, Ramakrishnan and Resende)."""
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = []
+content = [
+  { kind = "construction", text = "Variables p_ij = [term i contains x_j] and q_ij = [term i contains ~x_j] (eq. (28)) for M terms and N inputs, plus z_ik for term i at the k-th positive point. A positive point gives the clause z_1k v ... v z_Mk (29) and the binary clauses (30) forbidding term i, if true there, from holding a literal false at that point; a negative point gives, for each term, one clause of length N (31) requiring a literal false at that point.", at = "pf6a:p15", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.15" },
+  { kind = "data", text = "Table 2 (N = 20, 16 positive and 16 negative points) with M = 4 gives 1360 clauses of total length 3904 in 224 variables; the solver returns the 4-term DNF (27).", at = "pf6a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.16" },
+  { kind = "limitation", text = "Consistency with 32 points is no evidence: Table 2 arose another way and (27) has no predictive value (exercise 53), because there are many more than 2^32 short DNFs on 20 variables.", at = "pf6a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.16" },
+  { kind = "data", text = "If the hidden function really has at most M terms, about 100 random training points almost always recover it: typically 3942 clauses in 344 variables, about 100 megamems; one 100-point run gave a near miss (32) agreeing with f more than 97% of the time (exercise 59), and nine further points determine f uniquely (exercise 61).", at = "pf6a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.16" },
+  { kind = "history", text = "A. P. Kamath, N. K. Karmarkar, K. G. Ramakrishnan and M. G. C. Resende, Mathematical Programming 57 (1992), 215-238.", at = "pf6a:p16", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.16" }
+]
+relations = [
+  { rel = "reduces-to", to = "satisfiability-problem", standing = "observed", evidence = "pf6a pp.14-16 (sources/registry.tsv:fasc6a.ps.gz)" },
+  { rel = "requires", to = "boolean-normal-forms", standing = "observed", evidence = "pf6a p.14: DNF (sources/registry.tsv:fasc6a.ps.gz)" }
+]
+facets = [
+  { scheme = "msc2020", code = "68Q32", match = "broadMatch", standing = "provisional", evidence = "code and label 'Computational learning theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "msc2020", code = "68T05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Learning and adaptive systems in artificial intelligence' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched 2026-12-08, digest checked); match strength is a classification judgement" },
+  { scheme = "acm-ccs-2012", code = "10003752.10010070.10010071.10010073", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Theory and algorithms for application domains → Machine learning theory → Boolean function learning' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched 2026-12-08, digest checked); match strength is a classification judgement" }
+]
+merged_into = ""
+# written 2026-12-08 by fascicle-inventory--pf6a-sat-applications from pf6a pp.1-26; the v4f6 locator is by page identity (provisional, printed text not read); v4b handoff: research/inventory/pf6a-sat-applications/data/locators.tsv
