@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify", "fascicle-inventory"]
 question = "Do the 23 provisional content items and 4 provisional relations of the three optimum-BST concept records (optimum-binary-search-tree, optimum-bst-dynamic-programming, optimum-bst-monotone-roots) reproduce under an independent computation and a fresh reading of their pinned secondary sources (Erickson 3.9, cp-algorithms Knuth optimization, err3 p.711)?"
 checkpoint = "claude/project-thread-yxehkz"
 base = "39b43555173faf5fb6655a928e6b26fb11385080"
-released = false
+released = true
