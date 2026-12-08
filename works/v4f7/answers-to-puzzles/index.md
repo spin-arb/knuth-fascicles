@@ -20,7 +20,7 @@ err4f7.textxt:321-324 key changes at p.263, the draft's page for this section (d
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`err4f7.textxt:321`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-321) 4f7.263 a new answer to puzzles from answers (26.07.01) | amendment | 2026-07-01 | v4f7:p263 | answer | Adds a new answer to the puzzles posed in the answers: grids of fillomino-style patterns for several values of d. | (provisional) |
-| [`err4f7.textxt:322`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-322) 4f7.263 replacement for former answer to answer 297 (26.10.17) | amendment | 2026-10-17 | v4f7:p263 | answer | Replaces the former answer to the puzzle in answer 297 with new 9 by 9 grids. | (provisional) |
+| [`err4f7.textxt:322`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-322) 4f7.263 replacement for former answer to answer 297 (26.10.17) | amendment | 2026-10-17 | v4f7:p263 | answer | Replaces the former answer to the puzzle in answer 297 with new 9 by 9 grids. | (observed) |
 | [`err4f7.textxt:323`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-323) 4f7.263 another new answer to puzzles from answers (26.10.10) | amendment | 2026-10-10 | v4f7:p263 | answer | Adds another new answer to the puzzles in the answers: an 8 by 8 grid connected with answer 487. | (provisional) |
 | [`err4f7.textxt:324`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-324) 4f7.263 another new answer to puzzles from answers (26.10.17) | amendment | 2026-10-17 | v4f7:p263 | answer | Adds a further new answer to the puzzles in the answers: a 10 by 10 grid. | (provisional) |
 

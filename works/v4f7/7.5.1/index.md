@@ -68,7 +68,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err4f7.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-11) 4f7.ix line 20 (26.10.05) | amendment | 2026-10-05 | v4f7:pix:l20 | cross-ref | Updates the pointer to pre-fascicle 14a from its PostScript file name to the PDF file name. | (provisional) |
+| [`err4f7.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-11) 4f7.ix line 20 (26.10.05) | amendment | 2026-10-05 | v4f7:pix:l20 | cross-ref | Updates the pointer to pre-fascicle 14a from its PostScript file name to the PDF file name. | (observed) |
 | [`err4f7.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-12) 4f7.ix near the bottom (26.09.04) | amendment | 2026-09-04 | v4f7:pix:l-9 | algorithm | Changes two data-structure ranges in the Hopcroft-Karp foretaste: one index now starts at 0, and the level stack STACK[l] is replaced by an array BOY[l] indexed from 1 to min(M,N). | (observed) |
 | [`err4f7.textxt:13`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-13) 4f7.x line 3 (26.09.04) | amendment | 2026-09-04 | v4f7:px:l3 | algorithm | Adds GLINK to the list of arrays that describe the bipartite graph for Algorithm H. | (observed) |
 | [`err4f7.textxt:14`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-14) 4f7.x in line 13 and step H12 (26.09.04) | amendment | 2026-09-04 | v4f7:7.5.1:alg-H | algorithm | Renames the array STACK to BOY in line 13 of page x and in step H12 of Algorithm H. | (observed) |

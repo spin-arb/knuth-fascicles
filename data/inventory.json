@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "cae7557b12e1c7eb10aeff1c073fd054ec48167e",
+ "generated_from": "01192aa5e5e7cff8c29960d544016d0d9ba24901",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -106696,7 +106696,45 @@
     "research_level": [],
     "sidecar": "inventory/units/pf5a/mpr.exercises.tsv"
    },
-   "defines": [],
+   "defines": [
+    "probability-space",
+    "random-variable",
+    "k-wise-independence",
+    "conditional-probability",
+    "conditional-expectation",
+    "markovs-inequality",
+    "chebyshevs-inequality",
+    "jensens-inequality",
+    "first-moment-principle",
+    "second-moment-principle",
+    "conditional-expectation-inequality",
+    "fkg-inequality",
+    "four-functions-theorem",
+    "martingale",
+    "polya-urn-model",
+    "fair-sequence",
+    "stopping-rule",
+    "optional-stopping-principle",
+    "ace-now",
+    "submartingale",
+    "maximal-inequality",
+    "kolmogorovs-inequality",
+    "hoeffding-azuma-inequality",
+    "doob-martingale",
+    "method-of-bounded-differences",
+    "almost-surely",
+    "quite-surely",
+    "nontransitive-dice",
+    "wald-equation",
+    "paley-zygmund-inequality",
+    "relative-entropy",
+    "importance-sampling",
+    "coupling-of-random-variables",
+    "minwise-independent-permutations",
+    "combinatorial-nullstellensatz",
+    "cantelli-inequality",
+    "union-inequality"
+   ],
    "uses": [],
    "cross_refs": [
     "algorithm 3.4.1P",
@@ -106740,7 +106778,7 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/",
    "_comments": {
     "incorporated_into": "provisional; basis: preface p.iii: material 'that I plan to include at the beginning of Volume 4B'; p.v: Volume 4B 'begins with a special section entitled Mathematical Preliminaries Redux', abbreviated MPR. The fascicle-5 identifier is by date and title match (provisional).",
-    "defines": "existing concept records named by Knuth's identifier of an algorithm printed here",
+    "defines": "concept records written by fascicle-inventory--pf5a-mpr-concepts (research/inventory/pf5a-mpr-concepts/)",
     "uses": "not yet linked"
    },
    "exercise_rows": [
@@ -139598,6 +139636,59 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/abelian-sandpile/"
   },
   {
+   "id": "ace-now",
+   "label": "Ace Now (card game)",
+   "aliases": [
+    "Say Red"
+   ],
+   "type": "puzzle",
+   "summary": "Turn up a shuffled deck one card at a time, deciding before each card whether to stop; stopping wins $12 if the next card is an ace and loses $1 otherwise. The fraction of aces left is a martingale, so every strategy wins exactly $0 on average.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "example",
+     "text": "Rules: before seeing the nth card say Stop or Deal (Stop forced at n = 52); after stopping, win $12 if the next card is an ace, else lose $1. The text asks for the best and worst strategies.",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8"
+    },
+    {
+     "kind": "theorem",
+     "text": "Zn = (4 - X1 - ... - Xn)/(52 - n), with Xn = [the nth card is an ace], is a martingale; hence E Z_N = 1/13 for every stopping rule and all strategies are equally good.",
+     "at": "pf5a:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.19 (exercise 82)"
+    },
+    {
+     "kind": "history",
+     "text": "A variant of R. Connelly's game 'Say Red', Pallbearers Review 9 (1974), 702.",
+     "at": "pf5a:p39",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.39 (answer 82(c))"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "optional-stopping-principle",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): introduced to illustrate it"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:r-connelly",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.39 (sources/registry.tsv:fasc5a.ps.gz): answer 82: variant of Connelly's 'Say Red'"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/ace-now/"
+  },
+  {
    "id": "algorithm-7-1-1c",
    "label": "Algorithm C (Core computation for definite Horn clauses)",
    "aliases": [
@@ -147772,15 +147863,15 @@
      "scheme": "wikidata",
      "code": "Q816319",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Q816319 rev 2576314042 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'depth-first search', description 'algorithm for traversing or searching tree or graph data structures'; the item is the technique; this is Knuth's formulation of it"
+     "standing": "observed",
+     "evidence": "item Q816319 labelled 'depth-first search' (rev 2576314042, enwiki 'Depth-first search'; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json) in the saved Wikidata entity answer; basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.4, p.5: Algorithm D is one specific depth-first search (SGB format, PARENT/PRE/POST); the item is DFS in general, so close rather than exact; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.4: an algorithm that traverses a digraph and builds an oriented spanning forest; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -147809,15 +147900,15 @@
      "scheme": "wikidata",
      "code": "Q907955",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Q907955 rev 2484891731 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'graph traversal', description 'checking and/or changing each vertex in a graph'; graph traversal is broader; our judgement"
+     "standing": "observed",
+     "evidence": "item Q907955 labelled 'graph traversal' (rev 2484891731, enwiki 'Graph traversal'; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json) in the saved Wikidata entity answer; basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.3: Algorithm Q marks every vertex and visits every arc of g, one method of graph traversal; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.3: a digraph search algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -147873,31 +147964,31 @@
     },
     {
      "scheme": "acm-ccs-2012",
-     "code": "10010917",
+     "code": "10002950.10003624.10003633.10010917",
      "match": "broadMatch",
      "standing": "provisional",
-     "evidence": "Wikidata Q1972285 rev 2569474036 property P2179 (ACM CCS id); not checked in the CCS 2012 SKOS file, which was not reachable (dl.acm.org refused, 2026-12-04); match strength our judgement"
+     "evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…) under the identifier 10002950.10003624.10003633.10010917; the earlier code 10010917 came from Wikidata P2179 (Wikidata Q1972285 rev 2569474036 property P2179 (ACM CCS id); not checked in the CCS 2012 SKOS file, which was not reachable (dl.acm.org refused, 2026-12-04); match strength our judgement) and is not an identifier in the file; basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.10; code corrected by second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader; match strength is a classification judgement, one reader since the correction"
     },
     {
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.10: an algorithm determining the strong components of a digraph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.10, p.11: a linear-time graph algorithm with stated memory-access count, the computer-science side of graph theory; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.6, p.10: its output is the strong components, a connectivity notion; the algorithm itself is not connectivity theory, so related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -147944,15 +148035,15 @@
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.14: an extension of Algorithm T that finds the weak components in O(m+n); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.11, p.14: its output, weak components, is a connectivity notion; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -148016,33 +148107,80 @@
      "scheme": "wikidata",
      "code": "Q730933",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "Wikidata Q730933 rev 2569275136 (Special:EntityData, 2026-12-04; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json): label 'Dinic's algorithm', description 'algorithm for computing the maximal flow of a network'; pf14a:7.5.1 p.7 (sources/registry.tsv:fasc14a.ps.gz): Dinitz's algorithm (with Even and Itai's improvements) essentially equivalent in the matching case; our mapping"
+     "standing": "observed",
+     "evidence": "item Q730933 labelled 'Dinic's algorithm' (rev 2569275136, enwiki 'Dinic's algorithm'; research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json) in the saved Wikidata entity answer; basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.7: Dinitz's maximum-flow algorithm by shortest augmenting paths, improved by Even and Itai, is said to be essentially equivalent to Algorithm H in the bipartite-matching special case; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+     "standing": "observed",
+     "evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.4: computes a maximum cardinality matching of a bipartite graph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.4, p.5: a graph algorithm (breadth-first dag construction, depth-first deconstruction); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.3, p.5: data-structure-level implementation and running time on graphs; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/"
+  },
+  {
+   "id": "almost-surely",
+   "label": "Almost surely (a.s.)",
+   "aliases": [
+    "a.s."
+   ],
+   "type": "notation",
+   "summary": "An event An depending on n holds almost surely when Pr(An) tends to 1 as n tends to infinity; MPR's asymptotic convention, abbreviated a.s. Finitely many a.s. events hold together a.s.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "'An a.s.' means lim Pr(An) = 1 as n -> infinity, equivalently Pr(not An) -> 0; n is understood to be large.",
+     "at": "pf5a:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.11"
+    },
+    {
+     "kind": "example",
+     "text": "In n fair coin tosses, .49n < X1 + ... + Xn < .51n a.s.",
+     "at": "pf5a:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.11"
+    },
+    {
+     "kind": "theorem",
+     "text": "If An and Bn are both a.s., so is An intersect Bn, independent or not, since Pr(not Cn) <= Pr(not An) + Pr(not Bn).",
+     "at": "pf5a:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.11"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "union-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.11 (sources/registry.tsv:fasc5a.ps.gz): the combination argument is a union bound"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/almost-surely/"
   },
   {
    "id": "alphametic",
@@ -148137,8 +148275,8 @@
      "scheme": "msc2020",
      "code": "05C70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+     "standing": "observed",
+     "evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.1: alternating paths that enlarge a matching (Berge); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -150522,22 +150660,22 @@
      "scheme": "msc2020",
      "code": "05C70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+     "standing": "observed",
+     "evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.0: matchings in a bipartite graph, maximum cardinality; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05D15",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05D15 Transversal (matching) theory"
+     "standing": "observed",
+     "evidence": "code and label 'Transversal (matching) theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.0: the page presents the same problem as a binary relation between two sets or a 0-1 matrix, the transversal-theory view; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.0, p.4: treated as an algorithmic problem ('one of the great success stories of combinatorial algorithms'); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -152032,6 +152170,65 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/bytewise-comparison/"
   },
   {
+   "id": "cantelli-inequality",
+   "label": "Cantelli's inequality",
+   "aliases": [
+    "one-sided estimate"
+   ],
+   "type": "theorem",
+   "summary": "Pr(X >= E X + a) <= var(X)/(var(X) + a^2) for a >= 0: the one-sided sharpening of Chebyshev's bound, obtained from the second moment principle and known to Chebyshev in the sum form.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Pr(X >= E X + a) <= var(X)/(var(X) + a^2) for a >= 0; the single-variable case of the one-sided estimate of exercise 48.",
+     "at": "pf5a:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.34 (answer 48)"
+    },
+    {
+     "kind": "proof",
+     "text": "Apply the extended second moment principle (exercise 47) to a - X1 - ... - Xn.",
+     "at": "pf5a:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.34 (answer 48)"
+    },
+    {
+     "kind": "history",
+     "text": "Cantelli, Atti del Congresso Internazionale dei Matematici 6 (Bologna, 1928), 47-59, sections 6-7; the sum form was already known to Chebyshev, J. Math. Pures et Appl. (2) 19 (1874), 157-160.",
+     "at": "pf5a:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.34 (answer 48)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "second-moment-principle",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.34 (sources/registry.tsv:fasc5a.ps.gz): answer 48 derives it from exercise 47"
+    },
+    {
+     "rel": "generalises",
+     "to": "chebyshevs-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.16 (sources/registry.tsv:fasc5a.ps.gz): exercise 48 calls it a better one-sided estimate than Chebyshev's"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:f-p-cantelli",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.34 (sources/registry.tsv:fasc5a.ps.gz): answer 48"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/cantelli-inequality/"
+  },
+  {
    "id": "catalan-number",
    "label": "Catalan numbers C_n",
    "aliases": [
@@ -152361,6 +152558,58 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/chases-sequence/"
+  },
+  {
+   "id": "chebyshevs-inequality",
+   "label": "Chebyshev's inequality (Bienaymé-Chebyshev)",
+   "aliases": [
+    "Bienaymé-Chebyshev inequality"
+   ],
+   "type": "theorem",
+   "summary": "Pr(|X - E X| >= r) <= var(X)/r^2: Markov's inequality with f(x) = (x - E X)^2. Kolmogorov's maximal inequality strengthens it for partial sums.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Pr(|X - E X| >= r) <= var(X)/r^2, the 19th-century inequality of Bienaymé and Chebyshev, obtained from Markov's inequality with f(x) = (x - E X)^2.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "limitation",
+     "text": "For a sum of independent zero-mean variables it bounds only the final partial sum; Kolmogorov's inequality gives the same bound 1 - 1/t^2 for all partial sums simultaneously.",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "markovs-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): the case f(x) = (x - E X)^2"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:i-j-bienayme",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Bienaymé and Chebyshev"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:p-l-chebyshev",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Bienaymé and Chebyshev"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/chebyshevs-inequality/"
   },
   {
    "id": "christmas-tree-pattern",
@@ -152806,6 +153055,39 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/combination/"
   },
   {
+   "id": "combinatorial-nullstellensatz",
+   "label": "Combinatorial nullstellensatz",
+   "aliases": [
+    "Nullstellensatz, combinatorial"
+   ],
+   "type": "theorem",
+   "summary": "If a polynomial has a nonzero coefficient on a monomial x1^d1...xn^dn of top total degree, and each variable ranges over a set larger than its exponent, then the polynomial is nonzero at some point of the grid; MPR states it as a lower bound on the probability that a random grid point is a non-root.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If the coefficient of x1^d1 ... xn^dn in f is nonzero, every term has degree <= d1 + ... + dn, and |Sj| > dj, then for independent uniform Xj in Sj, Pr(f(X1, ..., Xn) != 0) >= (|S1| + ... + |Sn| - (d1 + ... + dn + n) + 1)/(|S1| ... |Sn|).",
+     "at": "pf5a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.23 (exercise 114 [M28], hint exercise 4.6.1-16)"
+    },
+    {
+     "kind": "example",
+     "text": "Applied to covering an m x n grid by horizontal, vertical and diagonal lines (exercise 115), and, on p.24, to show that for prime p a multigraph on n vertices with more than (p - 1)n edges has a nonempty subgraph with every degree a multiple of p (exercise 116).",
+     "at": "pf5a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.23 (exercises 115-116)"
+    }
+   ],
+   "relations": [],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-nullstellensatz/"
+  },
+  {
    "id": "combinatorial-number-system",
    "label": "Combinatorial number system",
    "aliases": [
@@ -153007,6 +153289,173 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/"
   },
   {
+   "id": "conditional-expectation-inequality",
+   "label": "Conditional expectation inequality (Ross)",
+   "aliases": [
+    "Ross's conditional expectation inequality"
+   ],
+   "type": "theorem",
+   "summary": "For X a sum of binary random variables Xj, Pr(X > 0) >= sum over j of E Xj / E(X | Xj = 1); always at least the second moment bound, and often easier to evaluate, for example to bound reliability polynomials of monotone Boolean functions from their prime implicants.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If X = X1 + ... + Xm with binary Xj, then Pr(X > 0) >= sum_j E Xj / E(X | Xj = 1); the right side is never smaller than (E X)^2/E(X^2) (exercise 50).",
+     "at": "pf5a:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    },
+    {
+     "kind": "history",
+     "text": "S. M. Ross, Probability, Statistics, and Optimization (Wiley, 1994), 185-190, who named it.",
+     "at": "pf5a:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    },
+    {
+     "kind": "example",
+     "text": "Reliability of f = x1x2x3 or x2x3x4 or x4x5: with X counting the satisfied prime implicants under independent Yj with E Yj = pj, Pr(X > 0) = f(p1, ..., p5); at every pj = 0.9 the bound is about 0.848, the second moment bound about 0.847, the true value 0.9558.",
+     "at": "pf5a:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "reliability-polynomial",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): approximating reliability polynomials of monotone Boolean functions"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:s-m-ross",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): Ross 1994"
+    },
+    {
+     "rel": "requires",
+     "to": "conditional-expectation",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): stated with E(X | Xj = 1)"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation-inequality/"
+  },
+  {
+   "id": "conditional-expectation",
+   "label": "Conditional expectation",
+   "aliases": [
+    "E(X | Y)",
+    "E(X | A)"
+   ],
+   "type": "mathematical-object",
+   "summary": "Expectation restricted to the world where an event holds, E(X | A); and, given another random variable Y, the random variable E(X | Y) whose value at w averages X over the atomic events where Y takes the value Y(w). The identity E X = E(E(X | Y)) is MPR's workhorse and the base of the martingale definitions.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "E(X | A) = sum over w in A of X(w) Pr(w)/Pr(A) = sum over x of x Pr(X = x and A)/Pr(A); if Pr(A) = 0, E(X | A) is E X.",
+     "at": "pf5a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.2 (definition begins p.2, the Pr(A) = 0 convention p.3)"
+    },
+    {
+     "kind": "formula",
+     "text": "E X = sum over y of E(X | Y = y) Pr(Y = y), written compactly as E X = E(E(X | Y)).",
+     "at": "pf5a:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.3"
+    },
+    {
+     "kind": "definition",
+     "text": "E(X | Y) is itself a random variable: at w it is the average of X(w') over the w' with Y(w') = Y(w); likewise for E(X | Y1, ..., Yr). For Boolean Y it does not mean E(X | Y = 1), a misreading the text warns against.",
+     "at": "pf5a:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.3"
+    },
+    {
+     "kind": "example",
+     "text": "For a uniformly random bit vector X1...Xn of weight m: E(X2 | X1) = (m - X1)/(n - 1), and E(Xk | X1, ..., X(k-1)) = (m - nu(X1...X(k-1)))/(n + 1 - k) for 1 <= k <= n.",
+     "at": "pf5a:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.3"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "conditional-probability",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.2 (sources/registry.tsv:fasc5a.ps.gz): built from conditional probabilities"
+    },
+    {
+     "rel": "requires",
+     "to": "random-variable",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.3 (sources/registry.tsv:fasc5a.ps.gz): E(X | Y) is a random variable"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation/"
+  },
+  {
+   "id": "conditional-probability",
+   "label": "Conditional probability",
+   "aliases": [
+    "chain rule for conditional probability"
+   ],
+   "type": "mathematical-object",
+   "summary": "Pr(A | B) = Pr(A and B)/Pr(B), taken to be Pr(A) when Pr(B) = 0; it gives the probabilities in the world where B is true, and is what lets an analysis follow an algorithm into states with different probabilities.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Pr(A | B) = Pr(A intersect B)/Pr(B) when Pr(B) > 0, otherwise Pr(A).",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1 (definition begins p.1 and ends p.2)"
+    },
+    {
+     "kind": "formula",
+     "text": "Pr(A) = Pr(A | B) Pr(B) + Pr(A | not-B) Pr(not-B).",
+     "at": "pf5a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.2"
+    },
+    {
+     "kind": "formula",
+     "text": "Chain rule: Pr(A1 intersect ... intersect An) = Pr(A1) Pr(A2 | A1) ... Pr(An | A1 intersect ... intersect A(n-1)).",
+     "at": "pf5a:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.14 (exercise 14, headed with Thomas Bayes, 1763)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "probability-space",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.2 (sources/registry.tsv:fasc5a.ps.gz): conditioning rescales a probability space"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/"
+  },
+  {
    "id": "conflict-driven-clause-learning",
    "label": "Conflict-driven clause learning (CDCL)",
    "aliases": [
@@ -153192,8 +153641,8 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.1: defined as the classes of reachability in 7.4.1.1; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -153906,8 +154355,8 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.9: characterises the strong components through the depth-first forest; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -153942,15 +154391,15 @@
      "scheme": "msc2020",
      "code": "68W40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.5: a running-time bound O((M+N+E) sqrt s) for Algorithm H; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C85",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.5: the analysed algorithm is a graph algorithm; the corollary itself is analysis; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -154037,6 +154486,67 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/"
+  },
+  {
+   "id": "coupling-of-random-variables",
+   "label": "Coupling",
+   "aliases": [
+    "coupling from the past"
+   ],
+   "type": "technique",
+   "summary": "Redefining random variables from different probability spaces on one common space without changing their individual distributions, so they can be compared directly; the product space always works, but cleverer couplings use fewer events, make X <= Y whenever X is stochastically smaller, or maximise Pr(X = Y).",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "X on Omega' and Y on Omega'' are coupled on Omega when Pr(X = x) = Pr'(X = x) and Pr(Y = y) = Pr''(Y = y) for all x, y; the product Omega' x Omega'' with product probabilities always works.",
+     "at": "pf5a:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 107)"
+    },
+    {
+     "kind": "example",
+     "text": "Two two-event spaces with probabilities p and q can be coupled with three events when p differs from q, and with two when p = q; three-event distributions can always be coupled with five events, and some need five.",
+     "at": "pf5a:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 107)"
+    },
+    {
+     "kind": "theorem",
+     "text": "If Pr'(X >= n) <= Pr''(Y >= n) for all integers n, X and Y can be coupled so that X <= Y always.",
+     "at": "pf5a:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 108)"
+    },
+    {
+     "kind": "theorem",
+     "text": "With rk = min(pk, qk) and r = r1 + ... + rn, every coupling has Pr(X = Y) <= r, and some coupling achieves r.",
+     "at": "pf5a:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.22 (exercise 110, part (a) on p.23)"
+    },
+    {
+     "kind": "method",
+     "text": "'Coupling from the past' is named in answer 103 as the technique of its part (f), in a monotone Monte Carlo setting.",
+     "at": "pf5a:p42",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.42 (answer 103)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "probability-space",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.22 (sources/registry.tsv:fasc5a.ps.gz): constructs a common probability space"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/coupling-of-random-variables/"
   },
   {
    "id": "csp-direct-encoding",
@@ -155472,15 +155982,15 @@
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.4: a digraph traversal method; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.4, p.16: presented for its usefulness in graph algorithms (Hopcroft and Tarjan); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -155719,6 +156229,63 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/"
+  },
+  {
+   "id": "doob-martingale",
+   "label": "Doob martingale",
+   "aliases": [],
+   "type": "mathematical-object",
+   "summary": "Zn = E(Q | X0, ..., Xn) for any random variable Q and any sequence Xn, independent or not; it interpolates from E Q to Q as the inputs of an algorithm are revealed, so tail bounds on martingales become concentration bounds on algorithmic quantities.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Given any sequence Xn and any random variable Q, Zn = E(Q | X0, ..., Xn) is a martingale (exercise 91). In applications Q is an aspect of an algorithm and the Xn are its inputs, for example its random bits.",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    },
+    {
+     "kind": "history",
+     "text": "J. L. Doob, Stochastic Processes (1953), page 92, Example 1; already in Trans. Amer. Math. Soc. 47 (1940), 486.",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    },
+    {
+     "kind": "example",
+     "text": "Hashing t objects into m random lists: Q = number of empty lists, Z0 = E Q = m (m - 1)^t/m^t, Zt = Q.",
+     "at": "pf5a:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.10 (set-up begins p.9)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "martingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): a general class of martingales"
+    },
+    {
+     "rel": "requires",
+     "to": "conditional-expectation",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): defined by E(Q | X0, ..., Xn)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:j-l-doob",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Doob 1940, 1953"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/doob-martingale/"
   },
   {
    "id": "dpll-procedure",
@@ -156433,6 +157000,54 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/"
   },
   {
+   "id": "fair-sequence",
+   "label": "Fair sequence",
+   "aliases": [
+    "martingale differences",
+    "fair with respect to a sequence"
+   ],
+   "type": "mathematical-object",
+   "summary": "A sequence Yn with E(Y(n+1) | Y0, ..., Yn) = 0 (or with respect to auxiliary Xn); the unbiased increments of a martingale. Independent zero-mean variables are fair, and multiplying each term by any function of the past keeps it fair.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Yn is fair with respect to Xn if Yn is a function of X0..Xn and E(Y(n+1) | X0, ..., Xn) = 0; fair if E(Y(n+1) | Y0, ..., Yn) = 0. The text cites exercise 77 for the implications between these forms: an auxiliary sequence is sufficient but not necessary for defining fair sequences and martingales.",
+     "at": "pf5a:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.7"
+    },
+    {
+     "kind": "theorem",
+     "text": "Every sequence of independent mean-zero random variables is fair; if Yn is fair with respect to Xn, so is fn(X0, ..., X(n-1)) Yn for almost any functions fn (small enough for E to exist).",
+     "at": "pf5a:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.7"
+    },
+    {
+     "kind": "theorem",
+     "text": "Fairness and martingales are essentially equivalent: differences of a martingale are fair and partial sums of a fair sequence are a martingale.",
+     "at": "pf5a:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.7"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "martingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.7 (sources/registry.tsv:fasc5a.ps.gz): defined alongside martingales as their increments"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/fair-sequence/"
+  },
+  {
    "id": "family-algebra",
    "label": "Family algebra (join, meet, delta of set families)",
    "aliases": [
@@ -156551,6 +157166,148 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/ferrers-diagram/"
+  },
+  {
+   "id": "first-moment-principle",
+   "label": "First moment principle",
+   "aliases": [
+    "Pr(X > 0) <= E X"
+   ],
+   "type": "theorem",
+   "summary": "For a random variable with nonnegative integer values, Pr(X > 0) <= E X: an expected count below 1 bounds the chance that anything is counted at all.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Pr(X > 0) <= E X when X takes only nonnegative integer values.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "proof",
+     "text": "With pk = Pr(X = k), the left side is p1 + p2 + p3 + ... and the right side p1 + 2p2 + 3p3 + ....",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "example",
+     "text": "Exercise 54 applies the first and second moment principles to random graphs.",
+     "at": "pf5a:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "markovs-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): the integer-valued case of the general tail bound"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/first-moment-principle/"
+  },
+  {
+   "id": "fkg-inequality",
+   "label": "FKG inequality",
+   "aliases": [
+    "Fortuin-Kasteleyn-Ginibre inequality",
+    "positive correlation of monotone set functions",
+    "multivariate total positivity"
+   ],
+   "type": "theorem",
+   "summary": "For a distribution mu on subsets with mu(S) mu(T) <= mu(S union T) mu(S intersect T), any two set functions that both increase (or both decrease) under inclusion are nonnegatively correlated, and one increasing with one decreasing are nonpositively correlated. MPR names it the most significant expectation inequality for the book and proves it from the four functions theorem.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If mu(S) >= 0, mu(S) mu(T) <= mu(S union T) mu(S intersect T) for all S, T, and the union of the supported sets is finite, then f and g both monotone increasing under inclusion imply E(fg) >= (E f)(E g); both decreasing gives the same; one increasing and one decreasing reverses it.",
+     "at": "pf5a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 61(a),(b))"
+    },
+    {
+     "kind": "theorem",
+     "text": "The lattice condition need only be checked on neighbouring sets R + s, R + t, provided the supported sets are closed under union and intersection and connected by single-element chains.",
+     "at": "pf5a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 61(c), continuing on p.18)"
+    },
+    {
+     "kind": "example",
+     "text": "The multivariate Bernoulli distribution (each element j included independently with probability pj) satisfies the condition, with equality.",
+     "at": "pf5a:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.18 (exercise 61(d); answer p.36)"
+    },
+    {
+     "kind": "proof",
+     "text": "Apply the four functions theorem with alpha = f mu, beta = g mu, gamma = f g mu, delta = mu for nonnegative f, g, then shift f and g by their values at the empty set.",
+     "at": "pf5a:p36",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.36 (answer 61(a))"
+    },
+    {
+     "kind": "example",
+     "text": "Further distributions satisfying the condition: products of increasing weights, chains of initial segments (where the inequality becomes Chebyshev's monotonic inequality, exercise 1.2.3-31), products over subuniverses, and mu = c e^(-f) for submodular f.",
+     "at": "pf5a:p36",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.36 (answer 61(e))"
+    },
+    {
+     "kind": "history",
+     "text": "Named for C. M. Fortuin, P. W. Kasteleyn and J. Ginibre; Commun. Math. Physics 22 (1971), 89-103.",
+     "at": "pf5a:p36",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.36 (name on p.17, citation in answer 61)"
+    },
+    {
+     "kind": "example",
+     "text": "Used to show that certain events are correlated (exercise 62).",
+     "at": "pf5a:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "four-functions-theorem",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.36 (sources/registry.tsv:fasc5a.ps.gz): answer 61 derives it from the four functions theorem"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:c-m-fortuin",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:p-w-kasteleyn",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:j-ginibre",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.17 (sources/registry.tsv:fasc5a.ps.gz): exercise 61(a)"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/fkg-inequality/"
   },
   {
    "id": "floating-point-rounding",
@@ -156916,6 +157673,37 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/"
+  },
+  {
+   "id": "four-functions-theorem",
+   "label": "Four functions theorem",
+   "aliases": [],
+   "type": "theorem",
+   "summary": "If four nonnegative sequences satisfy a_j b_k <= c_(j|k) d_(j&k) for all j, k (bitwise or and and of indices), then (sum a)(sum b) <= (sum c)(sum d). Proved by reduction to the two-element case and induction on bits; the source of the FKG inequality.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "For nonnegative a, b, c, d indexed by j, k >= 0: a_j b_k <= c_(j|k) d_(j&k) for all j, k implies (sum_j a_j)(sum_k b_k) <= (sum_j c_j)(sum_k d_k), sums possibly infinite.",
+     "at": "pf5a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 59 [HM30])"
+    },
+    {
+     "kind": "proof",
+     "text": "First the case of two-term sequences, then sequences of length 2^n by induction, then the general case by limits.",
+     "at": "pf5a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 59(a)-(c))"
+    }
+   ],
+   "relations": [],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/four-functions-theorem/"
   },
   {
    "id": "fredman-willard-msb",
@@ -157448,15 +158236,15 @@
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.3: the problem of visiting every vertex and arc of a digraph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68R10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68R10 Graph theory (including graph drawing) in computer science"
+     "standing": "observed",
+     "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.3: posed for a digraph stored in SGB format; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -158067,6 +158855,69 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/hidden-weighted-bit-function/"
   },
   {
+   "id": "hoeffding-azuma-inequality",
+   "label": "Hoeffding-Azuma inequality",
+   "aliases": [],
+   "type": "theorem",
+   "summary": "If a fair sequence has each term confined to an interval [an, bn] given the past, then Pr(Y1 + ... + Yn >= x) <= exp(-2x^2 / sum (bk - ak)^2), and twice that for the absolute value; the exponential tail bound for martingales with bounded increments.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If Yn is fair with an <= Yn <= bn given Y0..Y(n-1), then Pr(Y1 + ... + Yn >= x) <= exp(-2x^2/((b1 - a1)^2 + ... + (bn - an)^2)); the same bound holds for <= -x, so Pr(|Y1 + ... + Yn| >= x) <= 2 exp(-2x^2/sum (bk - ak)^2). The an and bn may depend on Y0..Y(n-1).",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    },
+    {
+     "kind": "proof",
+     "text": "Exponential moment: Pr(sum >= x) <= E e^(t sum)/e^(tx); bound e^(yt) for y in [-p, q] by e^f(t) + y e^g(t), show the resulting f(t) <= t^2/8 by Taylor's formula, multiply through the fair sequence, and optimise t.",
+     "at": "pf5a:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.20 (exercise 90(a)-(f))"
+    },
+    {
+     "kind": "history",
+     "text": "W. Hoeffding, J. Amer. Statistical Association 58 (1963), 13-30; K. Azuma, Tohoku Math. Journal (2) 19 (1967), 357-367.",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "fair-sequence",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): stated for fair sequences"
+    },
+    {
+     "rel": "requires",
+     "to": "markovs-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.20 (sources/registry.tsv:fasc5a.ps.gz): exercise 90(a) is Markov's inequality with f = e^(tx)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:w-hoeffding",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Hoeffding 1963"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:k-azuma",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Azuma 1967"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/hoeffding-azuma-inequality/"
+  },
+  {
    "id": "horn-function",
    "label": "Horn clauses and Horn functions",
    "aliases": [
@@ -158285,6 +159136,51 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/"
   },
   {
+   "id": "importance-sampling",
+   "label": "Importance sampling",
+   "aliases": [],
+   "type": "technique",
+   "summary": "Estimating E f(Y) by sampling X from a convenient distribution x and averaging rho(Xj) f(Xj), where rho = y/x weights each sample by its importance; MPR shows that about 2^D(y||x) samples are needed: c^4 2^D(y||x) samples with c > 1 give a relatively accurate estimate, and fewer than 2^D(y||x) a poor one.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "formula",
+     "text": "E f(Y) = E(rho(X) f(X)); the estimator is En(f) = (rho(X1) f(X1) + ... + rho(Xn) f(Xn))/n with independent Xj distributed as x.",
+     "at": "pf5a:p25",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.25 (exercise 124 [HM22])"
+    },
+    {
+     "kind": "theorem",
+     "text": "With n = c^4 2^D(y||x) and c > 1, |E(f) - En(f)| <= ||f|| (1/c + 2 sqrt(Delta_c)), where ||f|| = (E f(Y)^2)^(1/2) and Delta_c = Pr(rho(Y) > c^2 2^D(y||x)); with c < 1, Pr(En(1) >= a) <= c^2 + (1 - Delta_c)/a for 0 < a < 1.",
+     "at": "pf5a:p25",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.25 (exercise 124; read on a 250 dpi page render)"
+    },
+    {
+     "kind": "example",
+     "text": "Its 'importance' rho(t) measures the X-value t relative to the Y-value t; useful when x is easy to sample and y is not.",
+     "at": "pf5a:p25",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.25 (exercise 124)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "relative-entropy",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.25 (sources/registry.tsv:fasc5a.ps.gz): the sample size is governed by D(y||x)"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/"
+  },
+  {
    "id": "integer-partition",
    "label": "Partition of an integer",
    "aliases": [
@@ -158355,6 +159251,116 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/"
   },
   {
+   "id": "jensens-inequality",
+   "label": "Jensen's inequality",
+   "aliases": [
+    "convex function",
+    "concave function"
+   ],
+   "type": "theorem",
+   "summary": "f(E X) <= E f(X) for f convex on an interval containing the values of X; it reduces to the definition of convexity for a two-valued X.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "f is convex on I (and -f concave) if f(px + qy) <= p f(x) + q f(y) for x, y in I, p, q >= 0, p + q = 1; equivalent to f'' >= 0 on I when f'' exists. Examples: e^(ax) and x^(2n); for x > 0 also x^n for every integer n (including 1/x), ln(1/x) and x ln x.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "theorem",
+     "text": "f(E X) <= E f(X) when f is convex on I and X takes values only in I (proof in exercise 42); hence 1/E X <= E(1/X), ln E X >= E ln X and (E X) ln E X <= E(X ln X) for positive X.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "history",
+     "text": "J. L. W. V. Jensen, Acta Mathematica 30 (1906), 175-193; earlier in TAOCP only as a hint to exercise 6.2.2-36.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "attributed-to",
+     "to": "person:j-l-w-v-jensen",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Acta Mathematica 30 (1906)"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/"
+  },
+  {
+   "id": "k-wise-independence",
+   "label": "Independence and k-wise independence of random variables",
+   "aliases": [
+    "pairwise independence",
+    "independent random variables",
+    "independent events"
+   ],
+   "type": "mathematical-object",
+   "summary": "Random variables are independent when their joint probabilities factor; a system is k-wise independent when every k of its variables are independent. (k+1)-wise independence implies k-wise but not conversely; events are independent when their indicator variables are.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "X1, ..., Xk are independent if Pr(X1 = x1 and ... and Xk = xk) = Pr(X1 = x1) ... Pr(Xk = xk) for all (x1, ..., xk); a system of n variables is k-wise independent if no k of them are dependent.",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1"
+    },
+    {
+     "kind": "theorem",
+     "text": "Pairwise independence does not imply that three variables are independent (exercise 6); k-wise independence does not imply (k+1)-wise independence, but (k+1)-wise does imply k-wise.",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1"
+    },
+    {
+     "kind": "theorem",
+     "text": "Events A1, ..., Ak are independent (their indicators are) if and only if Pr(intersection of Aj, j in J) = product of Pr(Aj), j in J, for every J subset of {1..k} (exercise 20); A and B are independent iff Pr(A | B) = Pr(A).",
+     "at": "pf5a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.2"
+    },
+    {
+     "kind": "example",
+     "text": "The top and bottom cards of a shuffled pack are not independent: Pr(T = t and B = b) differs from 1/52^2 for every t and b.",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "random-variable",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.1 (sources/registry.tsv:fasc5a.ps.gz): defined on random variables"
+    },
+    {
+     "rel": "requires",
+     "to": "conditional-probability",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.2 (sources/registry.tsv:fasc5a.ps.gz): characterised through Pr(A | B)"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/k-wise-independence/"
+  },
+  {
    "id": "knights-tour",
    "label": "Knight's tour",
    "aliases": [],
@@ -158414,6 +159420,56 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/"
+  },
+  {
+   "id": "kolmogorovs-inequality",
+   "label": "Kolmogorov's inequality",
+   "aliases": [],
+   "type": "theorem",
+   "summary": "For sums of independent zero-mean variables with total variance sigma^2, all partial sums stay below t sigma in absolute value with probability at least 1 - 1/t^2; the maximal inequality applied to the squared partial-sum martingale, strengthening Chebyshev.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If Zn = X1 + ... + Xn with independent Xk, E Xk = 0, var Xk = sigma_k^2 and sigma^2 = sigma_1^2 + ... + sigma_n^2, then Pr(|X1| < t sigma, |X1 + X2| < t sigma, ..., |X1 + ... + Xn| < t sigma) >= 1 - 1/t^2.",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    },
+    {
+     "kind": "history",
+     "text": "A. N. Kolmogorov, Math. Annalen 99 (1928), 309-311.",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "maximal-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): the squared-martingale case of the maximal inequality"
+    },
+    {
+     "rel": "generalises",
+     "to": "chebyshevs-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): bounds every partial sum, not just the last"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:a-n-kolmogorov",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.9 (sources/registry.tsv:fasc5a.ps.gz): Kolmogorov 1928"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/kolmogorovs-inequality/"
   },
   {
    "id": "kreweras-lattice",
@@ -159319,8 +160375,8 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.8: structure of the strong components of the seen-but-unsettled subgraph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -159349,8 +160405,8 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.12: a characterisation of weak connectedness by cuts; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -160052,6 +161108,122 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/majorization/"
   },
   {
+   "id": "markovs-inequality",
+   "label": "Markov's inequality",
+   "aliases": [
+    "Pr(X in S) <= E f(X)/s"
+   ],
+   "type": "theorem",
+   "summary": "If f is nonnegative and at least s > 0 on a set S, then Pr(X in S) <= E f(X)/s; the general form of the basic tail bound of Section 1.2.10, from which Chebyshev's inequality and exponential (f = e^(ax)) bounds follow by choosing f.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Pr(X in S) <= E f(X)/s whenever f >= 0 everywhere and f(x) >= s > 0 on S (both sides existing); with f(x) = |x|, Pr(|X| >= m) <= E|X|/m for m > 0.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "proof",
+     "text": "E f(X) >= Pr(X in S) s + Pr(X not in S) 0.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "history",
+     "text": "Named because A. A. Markov treated f(x) = |x|^a in Izvestiya Imp. Akad. Nauk (6) 1 (1907), 707-716.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "attributed-to",
+     "to": "person:a-a-markov",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.4 (sources/registry.tsv:fasc5a.ps.gz): Markov 1907"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/markovs-inequality/"
+  },
+  {
+   "id": "martingale",
+   "label": "Martingale",
+   "aliases": [
+    "martingale with respect to a sequence",
+    "De Moivre's martingale",
+    "Fibonacci martingale"
+   ],
+   "type": "mathematical-object",
+   "summary": "A sequence of real random variables Z0, Z1, ... with E(Z(n+1) | Z0, ..., Zn) = Zn, or defined from auxiliary variables Xn with Zn a function of X0..Xn and E(Z(n+1) | X0, ..., Xn) = Zn. Equality of expectations that nonetheless yields tail inequalities, which is why MPR makes it central to the analysis of algorithms.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "E(Z(n+1) | Z0, ..., Zn) = Zn for all n >= 0, assuming the E Zn are well defined; with respect to a sequence Xn: Zn is a function of X0..Xn and E(Z(n+1) | X0, ..., Xn) = Zn.",
+     "at": "pf5a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.6"
+    },
+    {
+     "kind": "theorem",
+     "text": "Martingales and fair sequences correspond: differences Yn = Zn - Z(n-1) of a martingale are fair, and partial sums of a fair sequence form a martingale (exercise 77 relates the two definitions).",
+     "at": "pf5a:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.7"
+    },
+    {
+     "kind": "history",
+     "text": "Named after a classic betting strategy (exercise 67); featured and developed by J. L. Doob, Stochastic Processes (Wiley, 1953).",
+     "at": "pf5a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.6"
+    },
+    {
+     "kind": "example",
+     "text": "De Moivre's martingale: for independent coin tosses with Pr(heads) = p, q = 1 - p, Zn = (q/p)^(2(X1 + ... + Xn) - n).",
+     "at": "pf5a:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.19 (exercise 79; answer p.38 cites The Doctrine of Chances (1718))"
+    },
+    {
+     "kind": "example",
+     "text": "For random binary search trees built from uniform deviates, the level generating function of external nodes divided by the insertion-cost generating function g(n+1)(z) is a martingale.",
+     "at": "pf5a:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 120)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "conditional-expectation",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): defined by conditional expectations"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:j-l-doob",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Stochastic Processes (1953)"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/martingale/"
+  },
+  {
    "id": "master-profile-chart",
    "label": "Master profile chart",
    "aliases": [
@@ -160281,6 +161453,50 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/matrix-tree-theorem/"
+  },
+  {
+   "id": "maximal-inequality",
+   "label": "Maximal inequality",
+   "aliases": [],
+   "type": "theorem",
+   "summary": "For a nonnegative submartingale, Pr(max(Z0, ..., Zn) >= x) <= E Zn/x; it bounds the whole path by its endpoint. Kolmogorov's inequality is a special case.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If Zn is a nonnegative submartingale, Pr(max(Z0, Z1, ..., Zn) >= x) <= E Zn/x for all x > 0; proved in exercise 86 with a suitable stopping rule.",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8 (statement continues on p.9)"
+    },
+    {
+     "kind": "theorem",
+     "text": "Special cases for a martingale: Pr(max |Zk| >= x) <= E|Zn|/x and Pr(max Zk^2 >= x) <= E Zn^2/x.",
+     "at": "pf5a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.9"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "submartingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): stated for nonnegative submartingales"
+    },
+    {
+     "rel": "requires",
+     "to": "optional-stopping-principle",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): proved by a stopping rule (exercise 86)"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/maximal-inequality/"
   },
   {
    "id": "mcc-problem",
@@ -160749,6 +161965,72 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/memo-cache/"
   },
   {
+   "id": "method-of-bounded-differences",
+   "label": "Method of bounded differences",
+   "aliases": [
+    "Lipschitz condition in a coordinate"
+   ],
+   "type": "technique",
+   "summary": "If changing any one independent input of a function Q changes Q by at most cn, the Doob martingale of Q has bounded increments, so Hoeffding-Azuma gives Pr(Q - E Q >= x) <= exp(-2x^2/sum cn^2). It proves concentration even when E Q is unknown, as for bin packing.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If Q(x1, ..., xt) satisfies a Lipschitz condition in each coordinate n, |change in Q when xn alone changes| <= cn, and the Xn are independent, then for the Doob martingale Pr(Y1 + ... + Yt >= x) <= exp(-2x^2/(c1^2 + ... + ct^2)).",
+     "at": "pf5a:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.10"
+    },
+    {
+     "kind": "example",
+     "text": "Empty lists after hashing t objects into m lists change by at most 1 per object, so the number of empty lists exceeds (m - 1)^t/m^(t-1) + sqrt(t ln f(t)) with probability at most 1/f(t)^2, and likewise below.",
+     "at": "pf5a:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.10"
+    },
+    {
+     "kind": "example",
+     "text": "Bin packing (NP-complete to evaluate; Garey and Johnson, SICOMP 4 (1975)) of t independent sizes into bins of capacity m satisfies the condition with cn = 1, so the optimum is tightly concentrated around its unknown mean; for identically distributed sizes the means are subadditive, so beta_t/t tends to a limit (answer 2.5-39).",
+     "at": "pf5a:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.11 (the example begins p.10)"
+    },
+    {
+     "kind": "history",
+     "text": "The bin-packing example is due to C. McDiarmid, London Math. Soc. Lecture Notes 141 (1989), 148-188, section 8(a); the Lipschitz name echoes R. Lipschitz, Crelle 63 (1864), 296-308.",
+     "at": "pf5a:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.10"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "hoeffding-azuma-inequality",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.10 (sources/registry.tsv:fasc5a.ps.gz): the bound is Hoeffding-Azuma applied to the Doob martingale"
+    },
+    {
+     "rel": "requires",
+     "to": "doob-martingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.10 (sources/registry.tsv:fasc5a.ps.gz): uses the Doob martingale of Q"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:c-mcdiarmid",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.10 (sources/registry.tsv:fasc5a.ps.gz): McDiarmid 1989"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/method-of-bounded-differences/"
+  },
+  {
    "id": "min-cost-exact-cover",
    "label": "Minimum-cost exact cover (and min-cost XCC)",
    "aliases": [
@@ -160999,6 +162281,61 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/minimum-memory-computation/"
+  },
+  {
+   "id": "minwise-independent-permutations",
+   "label": "Minwise independent permutations",
+   "aliases": [
+    "minhash",
+    "Jaccard index"
+   ],
+   "type": "mathematical-object",
+   "summary": "A family of permutations of {1..n} in which every element of every subset is equally likely to map to the subset's minimum; a random member gives set sketches that collide with probability equal to the Jaccard index, the basis of minhash similarity estimation.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A family of N permutations of {1..n} is minwise independent if for every subset {a1, ..., ak} and every j, exactly N/k of the permutations make aj pi the minimum of a1 pi, ..., ak pi; a family of 60 permutations of {1..6} (cyclic shifts of ten listed ones) is an example.",
+     "at": "pf5a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.23 (exercise 111)"
+    },
+    {
+     "kind": "theorem",
+     "text": "With sketch S_A = min of a pi over a in A for a random pi from such a family, Pr(S_A = S_B) = |A intersect B|/|A union B|, and for three sets |A intersect B intersect C|/|A union B union C|.",
+     "at": "pf5a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.23 (exercise 111(b),(c); answer p.43)"
+    },
+    {
+     "kind": "theorem",
+     "text": "The family size is a multiple of every k < n, hence at least lcm(1, 2, ..., n), and minimum-size families can be built by lifting truncated families; a minwise family is also maxwise independent and more.",
+     "at": "pf5a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.23 (exercises 112-113)"
+    },
+    {
+     "kind": "history",
+     "text": "The ratio |A intersect B|/|A union B| is Jaccard's index (Bulletin de la Societe Vaudoise des Sciences Naturelles 37 (1901), 249); minwise independence was introduced by A. Broder in 1997 for web-page similarity; see Broder, Charikar, Frieze and Mitzenmacher, JCSS 60 (2000), 630-659, and independent work of K. Mulmuley, Algorithmica 16 (1996), 450-463. Perfect families are impractical for huge n, but approximate minhash algorithms work well.",
+     "at": "pf5a:p44",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.44 (answer 111, pp.43-44)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "attributed-to",
+     "to": "person:a-z-broder",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.44 (sources/registry.tsv:fasc5a.ps.gz): answer 111"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/minwise-independent-permutations/"
   },
   {
    "id": "mixed-radix-gray-code",
@@ -162860,6 +164197,70 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/nim/"
   },
   {
+   "id": "nontransitive-dice",
+   "label": "Nontransitive dice",
+   "aliases": [
+    "Fibonacci dice",
+    "Lake Wobegon dice",
+    "Nontransitive Bingo",
+    "NanoBingo"
+   ],
+   "type": "puzzle",
+   "summary": "Three dice A, B, C with A beating B, B beating C and C beating A, each with probability 5/9 in MPR's first example; Fibonacci-sized dice approach the optimum 1/phi. Related exercises give Lake Wobegon dice (each likelier than not to beat the average) and a nontransitive Bingo.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "example",
+     "text": "Three six-sided dice with Pr(A > B) = Pr(B > C) = Pr(C > A) = 5/9; part (b) asks for dice exceeding 5/9; Fibonacci dice with Fm faces achieve F(m-1)/Fm for two pairs and F(m-1)/Fm +- 1/Fm^2 for the third.",
+     "at": "pf5a:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.12 (exercise 1)"
+    },
+    {
+     "kind": "theorem",
+     "text": "min(Pr(A > B), Pr(B > C), Pr(C > A)) < 1/phi for any number of faces, so the Fibonacci construction is asymptotically optimal.",
+     "at": "pf5a:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.12 (exercise 2)"
+    },
+    {
+     "kind": "construction",
+     "text": "Fibonacci dice: A has F(m-2) faces 1 and F(m-1) faces 4, B has Fm faces 3, C has F(m-1) faces 2 and F(m-2) faces 5; Pr(C > A) = F(m-2)F(m+1)/Fm^2 with F(m-2)F(m+1) = F(m-1)Fm - (-1)^m. Part (b) has a unique solution using at most six spots per face.",
+     "at": "pf5a:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.27 (answer 1)"
+    },
+    {
+     "kind": "history",
+     "text": "R. P. Savage, Jr., AMM 101 (1994), 429-436 (n faces give 1/phi - O(1/n)); J. Buhler, R. Graham and A. Hales, AMM 125 (2018), 387-399.",
+     "at": "pf5a:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.27 (answer 1)"
+    },
+    {
+     "kind": "example",
+     "text": "Lake Wobegon dice: three dice each beating the average of the three rolls with probability at least 16/27 (exercise 3); Nontransitive Bingo on NanoBingo cards (exercise 4).",
+     "at": "pf5a:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.12 (exercises 3-4)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "attributed-to",
+     "to": "person:r-p-savage",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.27 (sources/registry.tsv:fasc5a.ps.gz): answer 1"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/nontransitive-dice/"
+  },
+  {
    "id": "online-mean-and-variance",
    "label": "Online mean and variance",
    "aliases": [
@@ -163413,6 +164814,59 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/"
   },
   {
+   "id": "optional-stopping-principle",
+   "label": "Optional stopping principle",
+   "aliases": [
+    "no stopping rule changes a martingale's expected outcome"
+   ],
+   "type": "theorem",
+   "summary": "If a stopping rule always stops within m steps, the stopped martingale has E Z_N = E Z_0; for submartingales no bounded stopping rule increases the expected outcome. MPR's route to the maximal inequality.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If Nm is identically zero (stop within m steps), Z'm = Z'N and so E Z'N = E Z'm = E Z'0 = E Z0.",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8"
+    },
+    {
+     "kind": "theorem",
+     "text": "A stopped submartingale is a submartingale, and with stopping guaranteed within m steps E Zm >= E Z_N: no bounded stopping rule increases a submartingale's expected outcome.",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8"
+    },
+    {
+     "kind": "example",
+     "text": "Illustrated by the game Ace Now (exercise 82).",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "stopping-rule",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): stated for stopping rules"
+    },
+    {
+     "rel": "requires",
+     "to": "martingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): a property of martingales"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/optional-stopping-principle/"
+  },
+  {
    "id": "oriented-forest",
    "label": "Oriented forests and trees (unordered rooted)",
    "aliases": [
@@ -163621,6 +165075,63 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/packing-and-unpacking/"
+  },
+  {
+   "id": "paley-zygmund-inequality",
+   "label": "Paley-Zygmund inequality",
+   "aliases": [],
+   "type": "theorem",
+   "summary": "Pr(X >= x) >= (E X - x)^2/E X^2 for 0 <= x <= E X, a consequence of the second moment principle; answer 118 sharpens it and doubts the attribution.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Pr(X >= x) >= (E X - x)^2/E(X^2) when 0 <= x <= E X.",
+     "at": "pf5a:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 118 [M20])"
+    },
+    {
+     "kind": "proof",
+     "text": "Apply the second moment principle to Y = X - x, with exercise 47, obtaining the stronger bound (E X - x)^2/(E X^2 - x(2 E X - x)).",
+     "at": "pf5a:p46",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.46 (answer 118)"
+    },
+    {
+     "kind": "history",
+     "text": "The answer calls the attribution to Paley and Zygmund somewhat dubious.",
+     "at": "pf5a:p46",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.46 (answer 118)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "second-moment-principle",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): exercise 118 asks for a proof from it"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:r-e-a-c-paley",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): named in exercise 118"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:a-zygmund",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): named in exercise 118"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/paley-zygmund-inequality/"
   },
   {
    "id": "partial-boolean-function",
@@ -164609,6 +166120,87 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/"
   },
   {
+   "id": "polya-urn-model",
+   "label": "Pólya's urn model",
+   "aliases": [
+    "Eggenberger-Pólya urn",
+    "Friedman's urn"
+   ],
+   "type": "mathematical-object",
+   "summary": "An urn starting with one red and one black ball; each step draws a ball at random and returns it with another of the same colour. All n+1 compositions at level n are equally likely, yet early imbalances persist; the red fraction is a martingale. Friedman's urn adds the opposite colour instead.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "construction",
+     "text": "Start with (r, b) = (1, 1); repeatedly draw a random ball, replace it, and add a ball of the same colour. Fig. P (p.7) shows the levels with branch probabilities r/(r+b) and b/(r+b).",
+     "at": "pf5a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.6"
+    },
+    {
+     "kind": "theorem",
+     "text": "All n + 1 nodes on level n are reached with probability 1/(n + 1), and at any given step the chance of drawing red is 1/2; after a first black draw the probability that red ever overtakes black is 2 ln 2 - 1, about .386 (exercise 88).",
+     "at": "pf5a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.6"
+    },
+    {
+     "kind": "formula",
+     "text": "The ratio r/(r + b) is a martingale: with X0 = 1 and Xn = [the nth ball is red], Zn = (X0 + ... + Xn)/(n + 2).",
+     "at": "pf5a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.6"
+    },
+    {
+     "kind": "theorem",
+     "text": "In every generalisation that adds kn balls of the chosen colour at step n (kn possibly negative, while balls remain), red/(red + black) is still a martingale.",
+     "at": "pf5a:p39",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.39 (answer 82(a))"
+    },
+    {
+     "kind": "history",
+     "text": "F. Eggenberger and G. Pólya, Zeitschrift für angewandte Math. und Mech. 3 (1923), 279-289.",
+     "at": "pf5a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.6"
+    },
+    {
+     "kind": "construction",
+     "text": "Bernard Friedman's urn: add a ball of the opposite colour; the level probabilities change markedly (exercise 74), and exercise 75 asks for a martingale for it.",
+     "at": "pf5a:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.19 (exercises 74-75)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "martingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): the text's first example of a martingale"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:g-polya",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:f-eggenberger",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.6 (sources/registry.tsv:fasc5a.ps.gz): Eggenberger and Pólya 1923"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/polya-urn-model/"
+  },
+  {
    "id": "polycube",
    "label": "Polycubes (and the Soma cube)",
    "aliases": [
@@ -165261,6 +166853,47 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/"
   },
   {
+   "id": "probability-space",
+   "label": "Probability space (discrete)",
+   "aliases": [
+    "discrete probability space",
+    "atomic events"
+   ],
+   "type": "mathematical-object",
+   "summary": "A finite or countably infinite set of atomic events together with a probability for each, nonnegative and summing to 1; events are subsets and their probability is the sum over their atomic events. MPR's foundation for every probabilistic argument in Volume 4B.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A set Omega of atomic events w with 0 <= Pr(w) <= 1 and sum Pr(w) = 1; an event A is a subset of Omega, with Pr(A) = sum over w in A of Pr(w) = sum over Omega of Pr(w)[w in A].",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1"
+    },
+    {
+     "kind": "example",
+     "text": "All shuffles of a 52-card pack, each with probability 1/52!; the event 'the top card is an ace' has probability 1/13.",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1"
+    },
+    {
+     "kind": "construction",
+     "text": "Conditioning on an event B with 0 < Pr(B) < 1 splits Omega into two new probability spaces, one where B always holds and one where it never does, with probabilities rescaled by Pr(B) and 1 - Pr(B); likened to the two branches of a tree.",
+     "at": "pf5a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.2"
+    }
+   ],
+   "relations": [],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/"
+  },
+  {
    "id": "progress-report",
    "label": "Progress reports and the completion estimate of a backtrack search",
    "aliases": [
@@ -165451,6 +167084,54 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/quasi-bdd/"
+  },
+  {
+   "id": "quite-surely",
+   "label": "Quite surely (q.s.)",
+   "aliases": [
+    "q.s.",
+    "superpolynomially small probability"
+   ],
+   "type": "notation",
+   "summary": "An event holds quite surely when the probability that it fails is superpolynomially small, O(n^-K) for every fixed K; Knuth's abbreviation q.s. Any polynomial number of q.s. events hold together q.s.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "pn is superpolynomially small if pn = O(n^-K) for all fixed K; An holds quite surely (q.s.) when Pr(not An) is superpolynomially small.",
+     "at": "pf5a:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.12"
+    },
+    {
+     "kind": "example",
+     "text": "For n fair coins, Pr(heads <= .49n) <= e^(-.0001n) (exercise 1.2.10-21), so .49n < X1 + ... + Xn < .51n q.s.; if n^4 people each toss n coins, all of them land between .49n and .51n heads q.s.",
+     "at": "pf5a:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.12"
+    },
+    {
+     "kind": "limitation",
+     "text": "Such asymptotic statements can be empty in practice: the failure bound 2 n^4 e^(-.0001n) becomes negligible only for n beyond about 700,000.",
+     "at": "pf5a:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.12"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "almost-surely",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.12 (sources/registry.tsv:fasc5a.ps.gz): q.s. is a stronger form of a.s."
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/quite-surely/"
   },
   {
    "id": "ran-array-generator",
@@ -165873,6 +167554,51 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/random-set-partition/"
   },
   {
+   "id": "random-variable",
+   "label": "Random variable",
+   "aliases": [],
+   "type": "mathematical-object",
+   "summary": "A function assigning a value to every atomic event of a probability space; written in uppercase, its values in lowercase, with Pr(X = x) the total probability of the atomic events mapped to x.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Pr(X = x) = sum over w in Omega of Pr(w)[X(w) = x].",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1"
+    },
+    {
+     "kind": "example",
+     "text": "The top card T of a shuffled pack, with Pr(T = Q-spades) = 1/52; its face value and suit are independent random variables.",
+     "at": "pf5a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.1"
+    },
+    {
+     "kind": "definition",
+     "text": "A binary random variable [A] records the truth of an event A, and E[A] = Pr(A).",
+     "at": "pf5a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.2"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "probability-space",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.1 (sources/registry.tsv:fasc5a.ps.gz): random variables are functions on the atomic events"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/random-variable/"
+  },
+  {
    "id": "raney-cycle-lemma",
    "label": "Raney's cycle lemma",
    "aliases": [
@@ -166191,6 +167917,56 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/read-once-function/"
+  },
+  {
+   "id": "relative-entropy",
+   "label": "Relative entropy (Kullback-Leibler divergence)",
+   "aliases": [
+    "Kullback-Leibler divergence",
+    "D(y||x)",
+    "mutual information",
+    "joint entropy"
+   ],
+   "type": "mathematical-object",
+   "summary": "For distributions x and y with density rho = y/x, D(y||x) = sum y(t) lg(y(t)/x(t)): the bits of information lost when X is used to approximate Y. Nonnegative; mutual information and conditional entropy are built from it, and it sets the sample size of importance sampling.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "With Pr(X = t) = x(t), Pr(Y = t) = y(t) and rho(t) = y(t)/x(t), D(y||x) = E(rho(X) lg rho(X)) = E lg rho(Y) = sum_t y(t) lg(y(t)/x(t)), with 0 lg 0 and 0 lg(0/0) taken as 0.",
+     "at": "pf5a:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 121)"
+    },
+    {
+     "kind": "theorem",
+     "text": "D(y||x) >= 0 (part b); for x uniform on an m-set it is expressed through the entropy of Y (part d); mutual information I(X,Y) = D(z||w) for the joint z and the independent product w satisfies I = H_W - H_Z, so H(X,Y) <= H(X) + H(Y); conditioning on more variables does not increase conditional entropy (part f).",
+     "at": "pf5a:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 121, continuing on p.25)"
+    },
+    {
+     "kind": "example",
+     "text": "A loaded die compared with a fair die (exercise 121(a)); D(y||x) as the expected information gained by Bayesian updating between two hypotheses (exercise 123, p.25).",
+     "at": "pf5a:p24",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.24 (exercises 121(a), 123)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "random-variable",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.24 (sources/registry.tsv:fasc5a.ps.gz): defined for pairs of distributions"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/relative-entropy/"
   },
   {
    "id": "reliability-polynomial",
@@ -167662,6 +169438,60 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/"
   },
   {
+   "id": "second-moment-principle",
+   "label": "Second moment principle",
+   "aliases": [
+    "Pr(X > 0) >= (E X)^2 / E X^2"
+   ],
+   "type": "theorem",
+   "summary": "Pr(X > 0) >= (E X)^2/E(X^2): a lower bound on the probability that a count is positive, valid for real nonnegative X and even for X with negative values provided E X >= 0. It yields Cantelli's one-sided inequality and the Paley-Zygmund inequality.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Pr(X > 0) >= (E X)^2/E(X^2) for nonnegative integer-valued X.",
+     "at": "pf5a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.4"
+    },
+    {
+     "kind": "proof",
+     "text": "E X^2 = E(X^2 | X > 0) Pr(X > 0) >= (E(X | X > 0))^2 Pr(X > 0) = (E X)^2/Pr(X > 0).",
+     "at": "pf5a:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    },
+    {
+     "kind": "theorem",
+     "text": "The bound holds for nonnegative real X (exercise 46), and for X with arbitrary negative values provided E X >= 0 (exercise 47); see also exercise 118.",
+     "at": "pf5a:p5",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.5"
+    },
+    {
+     "kind": "theorem",
+     "text": "For independent zero-mean X1..Xn with variances sigma_k^2 it gives the one-sided estimate Pr(X1 + ... + Xn >= a) <= (sum sigma_k^2)/(a^2 + sum sigma_k^2) for a >= 0, better than Chebyshev's.",
+     "at": "pf5a:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.16 (exercise 48)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "conditional-expectation",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.5 (sources/registry.tsv:fasc5a.ps.gz): proof by conditioning on X > 0"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/second-moment-principle/"
+  },
+  {
    "id": "self-dual-boolean-function",
    "label": "Self-dual Boolean functions",
    "aliases": [
@@ -168981,6 +170811,51 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/"
   },
   {
+   "id": "stopping-rule",
+   "label": "Stopping rule",
+   "aliases": [],
+   "type": "mathematical-object",
+   "summary": "A sequence of 0-1 functions Nn(x0, ..., x(n-1)), with N0 = 1, that once 0 stays 0; the stopping time N is the sum of the Nn evaluated on the observed sequence. Applying it to a martingale freezes the martingale once play stops.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Each Nn(x0, ..., x(n-1)) is 0 or 1, and Nn = 0 implies N(n+1) = 0; N0 = 1. The number of steps before stopping is N = N1(X0) + N2(X0, X1) + N3(X0, X1, X2) + ...; Nn really records 'still going'.",
+     "at": "pf5a:p7",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.7"
+    },
+    {
+     "kind": "construction",
+     "text": "A martingale Zn = Y0 + ... + Yn is stopped by using Y'n = Nn(X0, ..., X(n-1)) Yn; a gambler who quits when ahead uses N(n+1) = [Z'n <= 0].",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8"
+    },
+    {
+     "kind": "theorem",
+     "text": "Wald-type identity: for independent nonnegative Xn and any stopping rule, E S_N = E of the sum of E Xk over k <= N.",
+     "at": "pf5a:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.20 (exercise 83)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "martingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): stopping a martingale"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/stopping-rule/"
+  },
+  {
    "id": "stratified-tree",
    "label": "Stratified tree and Chen subsets",
    "aliases": [
@@ -169107,7 +170982,7 @@
      "rel": "generalises",
      "to": "connected-component",
      "standing": "provisional",
-     "evidence": "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz) treats an undirected graph as a digraph with each edge as two opposite arcs, so mutual reachability there is reachability; the relation is our reading"
+     "evidence": "pf12a:7.4.1.2 p.3 (sources/registry.tsv:fasc12a.ps.gz) treats an undirected graph as a digraph with each edge as two opposite arcs, so mutual reachability there is reachability; the relation is our reading; second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader, pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.3, p.6: kept provisional: the pages state that an undirected graph is a digraph with two opposite arcs per edge (p.3) and define strong components (p.6), from which the identity follows, but no page says strong components generalise connected components"
     },
     {
      "rel": "attributed-to",
@@ -169149,15 +171024,15 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.6: classes of mutual reachability; 'strongly connected'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments"
+     "standing": "observed",
+     "evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.6: defined for any digraph; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -169233,6 +171108,46 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/subcube/"
+  },
+  {
+   "id": "submartingale",
+   "label": "Submartingale and supermartingale",
+   "aliases": [
+    "supermartingale"
+   ],
+   "type": "mathematical-object",
+   "summary": "E(Z(n+1) | Z0, ..., Zn) >= Zn (sub) or <= Zn (super); a martingale is both. Convex functions of martingales are submartingales, which makes them common.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "A submartingale satisfies E(Z(n+1) | Z0, ..., Zn) >= Zn, a supermartingale the reverse; expectations increase (respectively decrease) with n. The names are the reverse of what one might expect.",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8"
+    },
+    {
+     "kind": "theorem",
+     "text": "If Zn is a martingale and f is convex then f(Zn) is a submartingale (exercise 84): so are |Zn|, max(Zn, c), Zn^2 and e^Zn, and for positive Zn also Zn^3, 1/Zn, ln(1/Zn) and Zn ln Zn.",
+     "at": "pf5a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.8"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "martingale",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.8 (sources/registry.tsv:fasc5a.ps.gz): a martingale is both a sub- and a supermartingale"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/submartingale/"
   },
   {
    "id": "submask-enumeration",
@@ -173442,8 +175357,8 @@
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.6: classifies nontree arcs of a depth-first search by PRE and POST; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -173469,8 +175384,8 @@
     {
      "rel": "requires",
      "to": "lemma-7-4-1-2s",
-     "standing": "provisional",
-     "evidence": "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): LOW is introduced as the ingredient missing from Lemma S's structure; the dependency is our reading"
+     "standing": "observed",
+     "evidence": "pf12a:7.4.1.2 p.9 (sources/registry.tsv:fasc12a.ps.gz): LOW is introduced as the ingredient missing from Lemma S's structure; the dependency is our reading; second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader, read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.9, p.34 (answer 60): the proof of Theorem T (answer 60) begins 'According to Lemma S' and rests on it; p.9 introduces LOW as the ingredient missing from Lemma S's structure"
     },
     {
      "rel": "attributed-to",
@@ -173484,15 +175399,15 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.9: identifies the leader of a sink strong component; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C85",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C85 Graph algorithms (graph-theoretic aspects)"
+     "standing": "observed",
+     "evidence": "code and label 'Graph algorithms (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.9: a statement about a depth-first search's LOW values; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -173527,15 +175442,15 @@
      "scheme": "msc2020",
      "code": "05C70",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C70 Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)"
+     "standing": "observed",
+     "evidence": "code and label 'Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.5: bounds the current matching size against the maximum matching; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "68W40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 68W40 Analysis of algorithms"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf14a (sources/registry.tsv:fasc14a.ps.gz, sha256 02a85abb…) p.5: the bound drives Corollary K's running-time analysis; the theorem itself is about matchings; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -174348,6 +176263,44 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/union-find/"
   },
   {
+   "id": "union-inequality",
+   "label": "Union inequality",
+   "aliases": [],
+   "type": "theorem",
+   "summary": "Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An); exercise 22 derives it from the basic identities, and the main text uses it to combine almost-sure events.",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Pr(A1 union ... union An) <= Pr(A1) + ... + Pr(An).",
+     "at": "pf5a:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.14 (exercise 22 [M20])"
+    },
+    {
+     "kind": "example",
+     "text": "Used in the main text to show that the intersection of two a.s. events is a.s.",
+     "at": "pf5a:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.11"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "probability-space",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.14 (sources/registry.tsv:fasc5a.ps.gz): a property of probabilities of events"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/union-inequality/"
+  },
+  {
    "id": "unique-table",
    "label": "Unique table",
    "aliases": [
@@ -174548,6 +176501,50 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/"
   },
   {
+   "id": "wald-equation",
+   "label": "Wald's equation",
+   "aliases": [],
+   "type": "theorem",
+   "summary": "For independent nonnegative random variables with a common mean and any stopping rule, the expected stopped sum equals the expected number of terms times the mean: E S_N = (E N)(E X1).",
+   "defined_in": [
+    "pf5a:mpr"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "For independent nonnegative Xn, Sn = X1 + ... + Xn and a stopping rule with stopping time N, E S_N = E of the sum of E Xk for k <= N; when every E Xn = E X1 this is Wald's equation E S_N = (E N)(E X1).",
+     "at": "pf5a:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.20 (exercise 83 [HM22])"
+    },
+    {
+     "kind": "history",
+     "text": "A. Wald, Annals of Mathematical Statistics 15 (1944), 283-296.",
+     "at": "pf5a:p39",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc5a.ps.gz p.39 (answer 83)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "stopping-rule",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.20 (sources/registry.tsv:fasc5a.ps.gz): stated for an arbitrary stopping rule"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:a-wald",
+     "standing": "observed",
+     "evidence": "pf5a:mpr p.39 (sources/registry.tsv:fasc5a.ps.gz): answer 83"
+    }
+   ],
+   "facets": [],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/wald-equation/"
+  },
+  {
    "id": "walsh-function",
    "label": "Walsh functions",
    "aliases": [
@@ -174742,15 +176739,15 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C40 Connectivity"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.11: Knuth's weak equivalence classes, a connectivity notion; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     },
     {
      "scheme": "msc2020",
      "code": "05C20",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "inventory/vocabularies/msc2020/codes.tsv (from MSC_2020.csv, sha256 f7c88935...d3c78c, retrieved 2026-12-04): code and label verified there; the match strength is our judgement; 05C20 Directed graphs (digraphs), tournaments"
+     "standing": "observed",
+     "evidence": "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf12a (sources/registry.tsv:fasc12a.ps.gz, sha256 95e0d43e…) p.11: defined for digraphs, through reachability; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf12a-pf14a-facets-second-reader)"
     }
    ],
    "merged_into": "",
@@ -214655,7 +216652,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces seven lines about constant relations with a corrected example: a structure with one constant binary relation on two special vertices, whose homomorphisms to a two-element equality/inequality structure decide reachability-type properties.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -214757,7 +216754,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects the cyclic neighbour index in an absolute-difference constraint from (j-1) mod r to (j mod r)+1.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -214859,7 +216856,7 @@
    "nature": "bibliography",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Extends a citation with a later journal paper (Artificial Intelligence 352, 2026).",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -214927,7 +216924,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects a reported running time from 249 to 240 megamems.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -214944,7 +216941,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects an estimated node count on the bottom line from about 10^17 to about 10^27.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -214961,7 +216958,7 @@
    "nature": "math",
    "concepts": "satisfiability-problem",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces lines 8-10 of page 48 with a corrected count of preclusion clauses and a revised display (86) of the two extra clauses in a SAT encoding of a general relation.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -214995,7 +216992,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects a node count from 193,021,021 to 193,032,021.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -215046,7 +217043,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Removes the value 4 from a listed domain {0,...,4}.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -215131,7 +217128,7 @@
    "nature": "math",
    "concepts": "xcc-problem",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Changes the index range of the array SS from s < T0 to s <= T0.",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -215522,7 +217519,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects three integer ranges on line -19 of page 112 ([1..4], [1..1], [3..4] become [1..6], [1..3], [4..6]).",
    "_file": "inventory/errata/err4f7.textxt/p1-112.tsv"
   },
@@ -215760,7 +217757,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Reorders three expressions in a list on line 3 of page 123.",
    "_file": "inventory/errata/err4f7.textxt/p113-157.tsv"
   },
@@ -216576,7 +218573,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects the last dimension of a (2m+1) by (2n+1) by (2t+1) array to 2t-1, on the bottom line of page 163 (answer 29 or 30).",
    "_file": "inventory/errata/err4f7.textxt/p158-209.tsv"
   },
@@ -216593,7 +218590,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces lines 2-10 of page 164 with a corrected procedure for marking the visible faces of cubies in a 3D array.",
    "_file": "inventory/errata/err4f7.textxt/p158-209.tsv"
   },
@@ -216967,7 +218964,7 @@
    "nature": "figure",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects the third and fourth column labels of the chart at the bottom of page 172 (which of B and C contains m, and the order relation).",
    "_file": "inventory/errata/err4f7.textxt/p158-209.tsv"
   },
@@ -217052,7 +219049,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects a parameter in a (d, m-2d+2)-set to (d, m-2d), now on line -2 of page 175 after the preceding replacement.",
    "_file": "inventory/errata/err4f7.textxt/p158-209.tsv"
   },
@@ -217137,7 +219134,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects one number in each of two rows of a numeric display (22 becomes 23, 39 becomes 38), now ending page 176.",
    "_file": "inventory/errata/err4f7.textxt/p158-209.tsv"
   },
@@ -217562,7 +219559,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects an exponent in a set on line 1 of page 191 (p^3 becomes p^e).",
    "_file": "inventory/errata/err4f7.textxt/p158-209.tsv"
   },
@@ -217613,7 +219610,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects a subscript on line 7 of page 193 (x_{ih} becomes x_{hk}).",
    "_file": "inventory/errata/err4f7.textxt/p158-209.tsv"
   },
@@ -218327,7 +220324,7 @@
    "nature": "math",
    "concepts": "satisfiability-problem",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects the first literal index of a clause on line 4 of page 210 (v_1 becomes v_0).",
    "_file": "inventory/errata/err4f7.textxt/p210-261.tsv"
   },
@@ -218480,7 +220477,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects a summand on line 7 of page 217 in an expected-cost formula (1-pq^j)^d becomes 1-(1-pq^j)^d.",
    "_file": "inventory/errata/err4f7.textxt/p210-261.tsv"
   },
@@ -218684,7 +220681,7 @@
    "nature": "math",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Corrects an expression on line -2 of page 221 by adding an Iverson-bracket term for odd m.",
    "_file": "inventory/errata/err4f7.textxt/p210-261.tsv"
   },
@@ -218735,7 +220732,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces lines 2-6 of page 223 with a new display of small fillomino-style patterns for several values of d.",
    "_file": "inventory/errata/err4f7.textxt/p210-261.tsv"
   },
@@ -219840,7 +221837,7 @@
    "nature": "answer",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Replaces the former answer to the puzzle in answer 297 with new 9 by 9 grids.",
    "_file": "inventory/errata/err4f7.textxt/p262-289.tsv"
   },
@@ -219891,7 +221888,7 @@
    "nature": "index",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Collects miscellaneous corrections, amendments and new entries for the index (from page 264 on), occasioned by the new material.",
    "_file": "inventory/errata/err4f7.textxt/p262-289.tsv"
   },
@@ -220197,7 +222194,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Updates the pointer to pre-fascicle 12a from its PostScript file name to the PDF file name.",
    "_file": "inventory/errata/err4f7.textxt/pv-xiii.tsv"
   },
@@ -220282,7 +222279,7 @@
    "nature": "cross-ref",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Updates the pointer to pre-fascicle 14a from its PostScript file name to the PDF file name.",
    "_file": "inventory/errata/err4f7.textxt/pv-xiii.tsv"
   },
@@ -220367,7 +222364,7 @@
    "nature": "new-text",
    "concepts": "none",
    "incorporated": "unknown",
-   "standing": "provisional",
+   "standing": "observed",
    "summary": "Adds a contents entry for a new back-matter section, 'Breaking News', on page 283.",
    "_file": "inventory/errata/err4f7.textxt/pv-xiii.tsv"
   }
@@ -220539,6 +222536,38 @@
     "research/crosswalk/pf0c-facets-second-reader/tools/probe.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0c-facets-second-reader/"
+  },
+  {
+   "path": "research/crosswalk/pf12a-pf14a-facets-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "classification-crosswalk--pf12a-pf14a-facets-second-reader: log",
+   "log": "research/crosswalk/pf12a-pf14a-facets-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "finding": "36 of the 37 provisional facets on the 19 concept records defined in pre-fascicles 12a (Sections 7.4-7.4.1.2) and 14a (Sections 7.5-7.5.1) verify against the pinned MSC2020 file and the saved Wikidata entity answer, and all match strengths agree on reading the cited draft pages (pf12a pp.1-16, 34; pf14a pp.0-7); they are now observed.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; data/probe.txt",
+     "assumes": "observed facet = code checked in the authority's own file plus the placement agreed by a second reader who read the cited page; the match strength stays a classification judgement and the evidence says so"
+    },
+    {
+     "kind": "observation",
+     "finding": "An ACM CCS facet copied from Wikidata P2179 carries the bare leaf id (10010917 for Graph algorithms); the CCS 2012 SKOS file identifies concepts only by dotted paths (10002950.10003624.10003633.10010917). Algorithm 7.4.1.2T's facet is corrected and stays provisional; no other record has a bare-leaf CCS code.",
+     "evidence": "data/check-a.tsv; data/facet-verdicts.tsv; acm_ccs2012-1626988337597.xml sha256 49f79117… line 4368",
+     "assumes": "inventory CCS codes are the SKOS rdf:about identifiers, as in every other CCS facet in inventory/concepts/"
+    },
+    {
+     "kind": "observation",
+     "finding": "The proof of Theorem 7.4.1.2T (answer 60, pf12a p.34) opens 'According to Lemma S' and rests on it, so Theorem T requires Lemma S; the relation is now observed.",
+     "evidence": "data/relation-verdicts.tsv; pf12a p.34",
+     "assumes": "'requires' means understanding A needs B (inventory/README.md)"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/pf12a-pf14a-facets-second-reader/tools/apply.py",
+    "research/crosswalk/pf12a-pf14a-facets-second-reader/tools/check.py",
+    "research/crosswalk/pf12a-pf14a-facets-second-reader/tools/probe.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf12a-pf14a-facets-second-reader/"
   },
   {
    "path": "research/crosswalk/pf1b-msc-second-reader/",
@@ -221560,6 +223589,43 @@
     "research/errata/err4f6-resolution/tools/expand.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f6-resolution/"
+  },
+  {
+   "path": "research/errata/err4f7-pf7a-upgrade/",
+   "programme": "errata-resolution",
+   "title": "Investigation log: errata-resolution--err4f7-pf7a-upgrade",
+   "log": "research/errata/err4f7-pf7a-upgrade/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "All 22 err4f7 page-line entries in 7.2.2.3's text and answers that err4f7-resolution's probe could not match find the replaced reading on the stated line of the same-numbered pf7a folio; with 5 more front-matter, puzzle and index rows, err4f7 now has 317 of 337 rows observed.",
+     "evidence": "research/errata/err4f7-pf7a-upgrade/data/verdicts.tsv; sources/registry.tsv:fasc7a.ps.gz",
+     "assumptions": "printed v4f7 page = pf7a folio (research/errata/err4f7-resolution/README.md)"
+    },
+    {
+     "kind": "observation",
+     "statement": "The page-line correspondence between printed v4f7 and pf7a holds at line level, not just page level, for every checked row in 7.2.2.3 and for preface pages vi and ix, once the draft's footer date, margin-only lines and display-fragment lines of the text layer are discounted.",
+     "evidence": "research/errata/err4f7-pf7a-upgrade/data/verdicts.tsv",
+     "assumptions": "line counts read by eye on pdftotext -layout output and page images"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf7a prints its preface acknowledgments on folio iv, while err4f7.textxt:5 places them on printed p.v; the printed preface pages v and earlier need not match the draft, even though vi and ix match line for line.",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz folio iv; sources/knuth/errata/err4f7.textxt",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "pf7a's Index and Glossary occupies folios 264-281, agreeing with err4f7.textxt:325 that the printed index occupied 264-281 before the additions.",
+     "evidence": "sources/registry.tsv:fasc7a.ps.gz folios 264-281",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/errata/err4f7-pf7a-upgrade/tools/apply.py",
+    "research/errata/err4f7-pf7a-upgrade/tools/check.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/errata/err4f7-pf7a-upgrade/"
   },
   {
    "path": "research/errata/err4f7-resolution/",
@@ -223096,6 +225162,17 @@
     "research/inventory/pf4b-history/tools/structure.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history/"
+  },
+  {
+   "path": "research/inventory/pf5a-mpr-concepts/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf5a-mpr-concepts",
+   "log": "research/inventory/pf5a-mpr-concepts/LOG.md",
+   "findings": [],
+   "tools": [
+    "research/inventory/pf5a-mpr-concepts/tools/build_concepts.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf5a-mpr-concepts/"
   },
   {
    "path": "research/inventory/prefascicles-2a-2b/",

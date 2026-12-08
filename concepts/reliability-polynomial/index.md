@@ -51,6 +51,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 |---|---|---|---|
 | → requires | [Binary decision diagram (BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-decision-diagram/) | (observed) | pf1b p.10 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)) |
 | → specialises | [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/) | (observed) | pf1b p.11 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)) |
+| ← approached by | [Conditional expectation inequality (Ross)](https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation-inequality/) | (observed) | pf5a:mpr p.5 ([fasc5a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5a-ps-gz)): approximating reliability polynomials of monotone Boolean functions |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

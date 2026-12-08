@@ -24,6 +24,46 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf5a/
 
 See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for the whole series.
 
+## Concepts recorded here
+
+- [Ace Now (card game)](https://spin-arb.github.io/knuth-fascicles/concepts/ace-now/)
+- [Almost surely (a.s.)](https://spin-arb.github.io/knuth-fascicles/concepts/almost-surely/)
+- [Cantelli's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/cantelli-inequality/)
+- [Chebyshev's inequality (Bienaymé-Chebyshev)](https://spin-arb.github.io/knuth-fascicles/concepts/chebyshevs-inequality/)
+- [Combinatorial nullstellensatz](https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-nullstellensatz/)
+- [Conditional expectation](https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation/)
+- [Conditional expectation inequality (Ross)](https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation-inequality/)
+- [Conditional probability](https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/)
+- [Coupling](https://spin-arb.github.io/knuth-fascicles/concepts/coupling-of-random-variables/)
+- [Doob martingale](https://spin-arb.github.io/knuth-fascicles/concepts/doob-martingale/)
+- [Fair sequence](https://spin-arb.github.io/knuth-fascicles/concepts/fair-sequence/)
+- [First moment principle](https://spin-arb.github.io/knuth-fascicles/concepts/first-moment-principle/)
+- [FKG inequality](https://spin-arb.github.io/knuth-fascicles/concepts/fkg-inequality/)
+- [Four functions theorem](https://spin-arb.github.io/knuth-fascicles/concepts/four-functions-theorem/)
+- [Hoeffding-Azuma inequality](https://spin-arb.github.io/knuth-fascicles/concepts/hoeffding-azuma-inequality/)
+- [Importance sampling](https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/)
+- [Jensen's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/)
+- [Independence and k-wise independence of random variables](https://spin-arb.github.io/knuth-fascicles/concepts/k-wise-independence/)
+- [Kolmogorov's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/kolmogorovs-inequality/)
+- [Markov's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/markovs-inequality/)
+- [Martingale](https://spin-arb.github.io/knuth-fascicles/concepts/martingale/)
+- [Maximal inequality](https://spin-arb.github.io/knuth-fascicles/concepts/maximal-inequality/)
+- [Method of bounded differences](https://spin-arb.github.io/knuth-fascicles/concepts/method-of-bounded-differences/)
+- [Minwise independent permutations](https://spin-arb.github.io/knuth-fascicles/concepts/minwise-independent-permutations/)
+- [Nontransitive dice](https://spin-arb.github.io/knuth-fascicles/concepts/nontransitive-dice/)
+- [Optional stopping principle](https://spin-arb.github.io/knuth-fascicles/concepts/optional-stopping-principle/)
+- [Paley-Zygmund inequality](https://spin-arb.github.io/knuth-fascicles/concepts/paley-zygmund-inequality/)
+- [Pólya's urn model](https://spin-arb.github.io/knuth-fascicles/concepts/polya-urn-model/)
+- [Probability space (discrete)](https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/)
+- [Quite surely (q.s.)](https://spin-arb.github.io/knuth-fascicles/concepts/quite-surely/)
+- [Random variable](https://spin-arb.github.io/knuth-fascicles/concepts/random-variable/)
+- [Relative entropy (Kullback-Leibler divergence)](https://spin-arb.github.io/knuth-fascicles/concepts/relative-entropy/)
+- [Second moment principle](https://spin-arb.github.io/knuth-fascicles/concepts/second-moment-principle/)
+- [Stopping rule](https://spin-arb.github.io/knuth-fascicles/concepts/stopping-rule/)
+- [Submartingale and supermartingale](https://spin-arb.github.io/knuth-fascicles/concepts/submartingale/)
+- [Union inequality](https://spin-arb.github.io/knuth-fascicles/concepts/union-inequality/)
+- [Wald's equation](https://spin-arb.github.io/knuth-fascicles/concepts/wald-equation/)
+
 ## Sources
 
 | Source | Kind | Title |
@@ -32,7 +72,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 
 ## Declared coverage
 
-- **Inventoried**: 100% of sections (1 of 1: unnumbered MPR unit with 5 run-in subsections; 131 exercises in a sidecar; no named algorithms or theorems printed)
+- **Inventoried**: 100% of sections (1 of 1: unnumbered MPR unit with 5 run-in subsections; 131 exercises in a sidecar; no named algorithms or theorems printed; 37 concept records defined here: probability basics, moment and tail inequalities, martingales, a.s./q.s., and the named exercise results)
 - **Errata resolved**: unknown (no errata source pinned for this pre-fascicle)
 - **State**: provisional record set (fascicle-inventory--prefascicles-5-7)
 

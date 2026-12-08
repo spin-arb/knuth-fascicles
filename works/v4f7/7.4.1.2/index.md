@@ -58,7 +58,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err4f7.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-6) 4f7.vi line 5 (26.10.05) | amendment | 2026-10-05 | v4f7:pvi:l5 | cross-ref | Updates the pointer to pre-fascicle 12a from its PostScript file name to the PDF file name. | (provisional) |
+| [`err4f7.textxt:6`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-6) 4f7.vi line 5 (26.10.05) | amendment | 2026-10-05 | v4f7:pvi:l5 | cross-ref | Updates the pointer to pre-fascicle 12a from its PostScript file name to the PDF file name. | (observed) |
 | [`err4f7.textxt:7`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-7) 4f7.viii line 13 (26.07.24) | amendment | 2026-07-24 | v4f7:pviii:l13 | cross-ref | Renumbers a forward reference to an exercise of Section 7.4.1.2 (from 50 to 60) in the strong-components foretaste. | (observed) |
 | [`err4f7.textxt:8`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-8) 4f7.viii line $-11$ (26.01.31) | improvement | 2026-01-31 | v4f7:pviii:l-11 | algorithm | Drops ROOT from the list of vertex pointer variables used by Tarjan's strong-components algorithm (Algorithm T). | (observed) |
 | [`err4f7.textxt:9`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-9) 4f7.viii line $-4$ (26.01.31) | improvement | 2026-01-31 | v4f7:pviii:l-4 | algorithm | Removes the assignment to ROOT from a step of Algorithm T, leaving only the moves to w and the PARENT sentinel. | (observed) |

@@ -21,6 +21,6 @@ Same section number in other works: v1 [§index Index and Glossary](https://spin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err4f7.textxt:325`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-325) 4f7.264 and following (25.01.01) | amendment | 2025-01-01 | v4f7:p264 | index | Collects miscellaneous corrections, amendments and new entries for the index (from page 264 on), occasioned by the new material. | (provisional) |
+| [`err4f7.textxt:325`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-325) 4f7.264 and following (25.01.01) | amendment | 2025-01-01 | v4f7:p264 | index | Collects miscellaneous corrections, amendments and new entries for the index (from page 264 on), occasioned by the new material. | (observed) |
 
 ← [§front-matter Front matter (title, copyright, contents and the page after them)](@works/v4f7/front-matter/) · [v4f7 contents](@works/v4f7/#contents) · [§index-to-algorithms Index to Algorithms and Theorems](@works/v4f7/index-to-algorithms/) →

@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 96 investigations: their recorded findings (456), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 99 investigations: their recorded findings (463), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 96
-- **Recorded findings**: 456
-- **Tool files**: 244
+- **Investigations**: 99
+- **Recorded findings**: 463
+- **Tool files**: 250
 - **Cited by concept records**: 33
 
 ## classification-crosswalk
@@ -21,6 +21,7 @@ The canonical records cite the investigations that established them. Each invest
 | [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
 | [pf0c-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf0c-facets-second-reader/) | 3 observation | 3 | – |
+| [pf12a-pf14a-facets-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf12a-pf14a-facets-second-reader/) | 3 observation | 3 | – |
 | [pf1b-msc-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1b-msc-second-reader/) | 4 observation, 1 next | 1 | – |
 | [pf4a-facets-confirm: second reading of the pf4a (7.2.1.6) facets](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf4a-facets-confirm/) | 3 observation, 1 obstruction | 1 | 39 |
 | [LOG: pf6a MSC2020 / ACM CCS 2012 second reading](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf6a-msc-ccs-second-reading/) | 3 observation, 3 correction | 3 | – |
@@ -53,6 +54,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err4f5-pf5-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f5-pf5-upgrade/) | 4 observation, 1 open-question | 3 | – |
 | [err4f5-resolution: every entry of Knuth's Volume 4 Fascicle 5 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f5-resolution/) | 4 observation | 5 | – |
 | [err4f6-resolution: every entry of Knuth's Volume 4 Fascicle 6 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f6-resolution/) | 5 observation, 1 open-question | 4 | – |
+| [err4f7-pf7a-upgrade](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f7-pf7a-upgrade/) | 4 observation | 2 | – |
 | [err4f7-resolution: every entry of Knuth's Volume 4 Fascicle 7 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f7-resolution/) | 4 observation, 1 counterexample, 1 open-question | 5 | – |
 
 ## fascicle-inventory
@@ -85,6 +87,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf2-concept-links](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf2-concept-links/) | – | – | – |
 | [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4a-trees/) | 9 observation, 4 next, 2 gap | 6 | 21 |
 | [pf4b-history](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history/) | 7 observation, 1 method, 1 next | 4 | – |
+| [pf5a-mpr-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf5a-mpr-concepts/) | – | 1 | – |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | 4 observation, 1 operation, 1 conjecture | 3 | 22 |
 | [prefascicles-3a-3b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-3a-3b/) | 3 observation, 1 counterexample, 1 operation | 3 | – |
 | [prefascicles-5-7](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-5-7/) | 5 observation, 4 operation, 1 obstruction, 1 oracle, 1 unknown | 6 | – |

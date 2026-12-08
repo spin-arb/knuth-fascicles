@@ -21,6 +21,6 @@ Same section number in other works: v4a [§front-matter Front matter (title, cop
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
-| [`err4f7.textxt:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-16) 4f7.xiii new contents item (26.06.24) | amendment | 2026-06-24 | v4f7:pxiii | new-text | Adds a contents entry for a new back-matter section, 'Breaking News', on page 283. | (provisional) |
+| [`err4f7.textxt:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f7-textxt-16) 4f7.xiii new contents item (26.06.24) | amendment | 2026-06-24 | v4f7:pxiii | new-text | Adds a contents entry for a new back-matter section, 'Breaking News', on page 283. | (observed) |
 
 ← [§breaking-news Breaking News](@works/v4f7/breaking-news/) · [v4f7 contents](@works/v4f7/#contents) · [§index Index and Glossary](@works/v4f7/index/) →
