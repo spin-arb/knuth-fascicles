@@ -52,6 +52,8 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all3-pre.ps.gz:13`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-13) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 34, in exercise 22 | notation | Exercise 22 renames its summation variable from k to p throughout its displayed formulas, avoiding a clash (paired with the same change to answer 22 on p.601, same day). | (observed) |
+| [`all3-pre.ps.gz:96`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-96) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 601, in answer 22 | notation | Answer 22 renames its variable from k to p in seven places (paired with exercise 22 on p.34, same day). | (observed) |
 | [`err3-1e.ps.gz:32`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-32) | v3e1 | p. 32, line 3 of exercise 15 | typo | In exercise 15 a sum of multiplicities equals n, not m. | (observed) |
 | [`err3-1e.ps.gz:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-34) | v3e1 | p. 34, new exercises | new-exercise | New exercises 21-23 on multiset permutations: counting with bounded descents, a correspondence and weighted sums over two-line forms, and DNA strands recombined at random differ more often in an even number of places. | (observed) |
 | [`err3-1e.ps.gz:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-35) | v3e1 | p. 34, new exercise | new-exercise | New exercise 24: sorting two-line arrays with respect to a relation on pairs, generalizing the intercalation-product factorization (Theorem A). | (observed) |

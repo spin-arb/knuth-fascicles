@@ -34,4 +34,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | theorem 5.1.2B |
 | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) | theorem 5.1.2B |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:12`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-12) Page 25 line 3 (01 Oct 2021) | improvement | 2021-10-01 | v3:p25:l3 | wording | A phrase about a multiset's members says elements in common instead of letters in common. | (observed) |
+| [`all3-pre.ps.gz:13`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-13) Page 34 in exercise 22 (13 Apr 2012) | amendment | 2012-04-13 | v3:5.1.2:ex-22 | notation | Exercise 22 renames its summation variable from k to p throughout its displayed formulas, avoiding a clash (paired with the same change to answer 22 on p.601, same day). | (observed) |
+| [`all3-pre.ps.gz:94`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-94) Page 598 line 12 of answer 10 (13 Apr 2012) | amendment | 2012-04-13 | v3:5.1.2:ans-10 | math | Answer 10 says some smallest k>1 rather than some k>1. | (provisional) |
+| [`all3-pre.ps.gz:95`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-95) Page 600 line 7 of answer 18 (10 Oct 2015) | improvement | 2015-10-10 | v3:5.1.2:ans-18 | wording | Answer 18 says each of the n_j elements rather than all elements. | (provisional) |
+| [`all3-pre.ps.gz:96`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-96) Page 601 in answer 22 (13 Apr 2012) | amendment | 2012-04-13 | v3:5.1.2:ans-22 | notation | Answer 22 renames its variable from k to p in seven places (paired with exercise 22 on p.34, same day). | (observed) |
+
 ← [§5.1.1 Inversions](@works/v3/5.1.1/) · [v3 contents](@works/v3/#contents) · [§5.1.3 Runs](@works/v3/5.1.3/) →

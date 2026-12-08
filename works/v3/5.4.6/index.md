@@ -27,4 +27,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|
 | [Theorem A](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.6/#thm-A) | – | 338 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:54`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-54) Page 330 line 6 after the caption to Fig. 85 (19 Aug 2015) | improvement | 2015-08-19 | v3:p330 | cross-ref | A list of figures cited after the caption of Fig. 85 adds Fig. 72. | (observed) |
+| [`all3-pre.ps.gz:55`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-55) Page 339 line 12 (26 Aug 2015) | improvement | 2015-08-26 | v3:p339:l12 | wording | A sentence about keys with the most significant fields first now says the numbers are in year-month-day format. | (observed) |
+| [`all3-pre.ps.gz:56`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-56) Page 342 line 3 of exercise 12 (31 Jul 2019) | bug | 2019-07-31 | v3:5.4.6:ex-12 | typo | A verb agreement error in exercise 12 is corrected. | (observed) |
+
 ← [§5.4.5 The Oscillating Sort](@works/v3/5.4.5/) · [v3 contents](@works/v3/#contents) · [§5.4.7 External Radix Sorting](@works/v3/5.4.7/) →

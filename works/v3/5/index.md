@@ -22,4 +22,12 @@ Title, parent and printed span from the Volume 3 contents pages (scan pinned as 
 | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) | exercise 5-21 |
 | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) | chapter 5 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:11`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-11) Page 8 line 11 (20 Jul 2019) | amendment | 2019-07-20 | v3:p8:l11 | bibliography | The title of McCall's cookbook in the chapter's opening discussion is written as two words, cook book. | (observed) |
+| [`all3-pre.ps.gz:88`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-88) Page 585 additional comments for the code in answer 8 (14 Sep 2019) | amendment | 2019-09-14 | v3:5:ans-8 | program | Answer 8's MIX code gains two comments: a shift by 5 would also work after one instruction, and a sign of a-b note after another. | (provisional) |
+| [`all3-pre.ps.gz:89`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-89) Page 588 line 23, right column (20 Jul 2019) | amendment | 2019-07-20 | v3:p588:l23 | typo | An entry in the right column of an answer's word list is written COOK BOOK, matching the p.8 change of the same day. | (provisional) |
+
 ← [§index Index and Glossary](@works/v3/index/) · [v3 contents](@works/v3/#contents) · [§5.1 Combinatorial Properties of Permutations](@works/v3/5.1/) →

@@ -25,6 +25,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:51`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-51) Page 297 line 13 (07 Jun 2016) | amendment | 2016-06-07 | v3:p297:l13 | history | A sentence is added that Jost Burgi had found very similar ideas before 1592, citing Folkerts, Launert and Thom (2016). | (observed) |
+| [`all3-pre.ps.gz:127`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-127) Page 687 last line of answer 7 (02 Jun 2013) | bug | 2013-06-02 | v3:5.4.3:ans-7 | math | The last line of answer 7 corrects a polyphase figure from 176 to 180. | (provisional) |
 | [`err3.textxt:19`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-19) 3.296 line 12 (26.04.04) | bug | 2026-04-04 | v3:p296:l12 | math | A sign factor (-1)^m is added to the value of q_m(+-2); page 296 lies between 5.4.2 and 5.4.4 item pages. | (observed) |
 
 ← [§5.4.2 The Polyphase Merge](@works/v3/5.4.2/) · [v3 contents](@works/v3/#contents) · [§5.4.4 Reading Tape Backwards](@works/v3/5.4.4/) →

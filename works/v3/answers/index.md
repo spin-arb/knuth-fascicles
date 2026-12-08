@@ -20,6 +20,7 @@ Same section number in other works: v1 [§answers Answers to Exercises](https://
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:90`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-90) Page 589 lines 10 and 11 of answer 19 (16 May 2015) | amendment | 2015-05-16 | v3:p589 | bibliography | The name Jiang Ling in answer 19 is put in given-name-first order as Ling Jiang. | (observed) |
 | [`err3.textxt:34`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-34) 3.584 new answer for Notes on the Exercises (23.11.24) | amendment | 2023-11-24 | v3:p584:ans-2 | new-text | A new answer 2 to the Notes on the Exercises: such exercises often extend the main text's material. | (observed) |
 | [`err3.textxt:35`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-35) 3.594 amplify line 10 of answer 16 (24.09.26) | improvement | 2024-09-26 | v3:p594:ans-16 | new-text | The answer is amplified with a definition of q-factorials and the q-exponential. | (observed) |
 | [`err3.textxt:36`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-36) 3.594 line 2 of answer 20 (26.04.05) | bug | 2026-04-05 | v3:p594:ans-20 | typo | A stray parenthesised marker '(2)' before a bold number in line 2 of the answer is removed. | (observed) |

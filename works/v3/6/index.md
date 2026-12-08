@@ -14,4 +14,10 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §6, pp. 3
 
 Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:61`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-61) Page 392 line -8 (12 Nov 2018) | bug | 2018-11-12 | v3:p392:l-8 | typo | A missing final s is added (sometimes desirable). | (observed) |
+
 ← [§5.5 Summary, History, and Bibliography](@works/v3/5.5/) · [v3 contents](@works/v3/#contents) · [§6.1 Sequential Searching](@works/v3/6.1/) →

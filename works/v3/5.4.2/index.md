@@ -31,4 +31,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 5.4.2 |
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 5.4.2 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:50`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-50) Page 268 line 8 (15 Jun 2015) | improvement | 2015-06-15 | v3:p268:l8 | table | A dash is inserted as the contents of tape T3 in Phase 1 of a table. | (observed) |
+| [`all3-pre.ps.gz:126`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-126) Page 681 replacement for first two lines of answer 7 (28 May 2018) | bug | 2018-05-28 | v3:5.4.2:ans-7 | math | The opening of answer 7 is replaced by a derivation via exercise 1.2.6-25 of a convergent series for alpha_p with its asymptotic expansion. | (provisional) |
+
 ← [§5.4.1 Multiway Merging and Replacement Selection](@works/v3/5.4.1/) · [v3 contents](@works/v3/#contents) · [§5.4.3 The Cascade Merge](@works/v3/5.4.3/) →

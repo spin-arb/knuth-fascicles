@@ -54,6 +54,8 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:114`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-114) Page 642 line 6 of answer 16 (18 Mar 2016) | bug | 2016-03-18 | v3:5.2.3:ans-16 | typo | Answer 16 cites step I4 rather than step 4. | (observed) |
+| [`all3-pre.ps.gz:115`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-115) Page 644 line 2 of answer 28 (24 Apr 2015) | bug | 2015-04-24 | v3:5.2.3:ans-28 | math | A bound in answer 28 has its logarithm made base 3. | (observed) |
 | [`err3.textxt:42`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-42) 3.642 in answer 16 (22.05.22) | bug | 2022-05-22 | v3:p642:ans-16 | math | Two lines of the answer's recurrence are corrected: base case A_1=0, and a term 2^(l+1)-2 becomes 2^(l+1)-l-2. | (observed) |
 
 ← [§5.2.2 Sorting by Exchanging](@works/v3/5.2.2/) · [v3 contents](@works/v3/#contents) · [§5.2.4 Sorting by Merging](@works/v3/5.2.4/) →

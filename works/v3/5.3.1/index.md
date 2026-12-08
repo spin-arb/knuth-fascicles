@@ -25,6 +25,7 @@ Title, parent and printed span from the Volume 3 contents pages (scan pinned as 
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:31`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-31) Page 192 new paragraph to follow line 13 (16 Jan 2022) | amendment | 2022-01-16 | v3:p192 | new-text | A new paragraph records that bounds on the minimum number of comparisons S(n) had reached lg n! plus a linear term, and that Sergeev (2021) proved lg n! plus a sublinear term, an asymptotic breakthrough. | (observed) |
 | [`err3.textxt:12`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-12) 3.192 line 16 (22.08.12) | amendment | 2022-08-12 | v3:p192:l16 | bibliography | The volume number of a Russian computational-mathematics journal citation changes from 62 to 61. | (observed) |
 | [`err3.textxt:13`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-13) 3.197 new exercise (23.12.20) | amendment | 2023-12-20 | v3:5.3.1:ex-37 | new-exercise | New exercise 37 (rating HM39, Stanley 1981): a log-concavity inequality for entries of a graph matrix defined after equation (33); its answer is added on page 658 (entry 47). | (observed) |
 | [`err3.textxt:44`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-44) 3.657 line 2 of answer 28 (23.11.11) | improvement | 2023-11-11 | v3:5.3.1:ans-28 | wording | The word optimal is changed to optimum in line 2 of the answer. | (provisional) |

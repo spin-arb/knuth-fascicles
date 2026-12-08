@@ -35,4 +35,12 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 5.1.1 |
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 5.1.1 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:91`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-91) Page 593 lines 1--4 (21 Mar 2019) | improvement | 2019-03-21 | v3:p593:l1 | math | The first lines of the page are rewritten to list the six vectors, divided by root 2, that stand for adjacent interchanges of the pairs 21, 31, 32, 41, 42, 43, whose sum gives the difference. | (provisional) |
+| [`all3-pre.ps.gz:92`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-92) Page 595 line 2 of answer 23 (31 Mar 2019) | bug | 2019-03-31 | v3:5.1.1:ans-23 | math | In answer 23 a subscript is corrected: 1+2k_2 becomes 1+2k_4. | (provisional) |
+| [`all3-pre.ps.gz:93`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-93) Page 597 line 2 of answer 28 (5 Oct 2015) | improvement | 2015-10-05 | v3:5.1.1:ans-28 | wording | Answer 28 names the quantity as total displacement. | (provisional) |
+
 ← [§5.1 Combinatorial Properties of Permutations](@works/v3/5.1/) · [v3 contents](@works/v3/#contents) · [§5.1.2 Permutations of a Multiset](@works/v3/5.1.2/) →

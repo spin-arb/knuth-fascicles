@@ -22,4 +22,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Algorithm B](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.5/#alg-B) | – | 313–315,691 | – | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 | [Algorithm O](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.5/#alg-O) | – | 691 | – | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:53`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-53) Page 315 bottom line [but only in 17th--28th printings!℄ (27 Mar 2011) | bug | 2011-03-27 | v3:p315 | typo | An extra article "a" is removed from the bottom line; the list says this applies only to the 17th-28th printings. | (observed) |
+
 ← [§5.4.4 Reading Tape Backwards](@works/v3/5.4.4/) · [v3 contents](@works/v3/#contents) · [§5.4.6 Practical Considerations for Tape Merging](@works/v3/5.4.6/) →

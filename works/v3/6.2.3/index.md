@@ -46,6 +46,9 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:70`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-70) Page 460 line 2 of Theorem A (01 Jan 2022) | amendment | 2022-01-01 | v3:6.2.3:thm-A | math | Theorem A's height bound for balanced trees replaces N+2 by N+1.063 in its second line. | (observed) |
+| [`all3-pre.ps.gz:71`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-71) Page 460 replacement for line -8 (01 Jan 2022) | amendment | 2022-01-01 | v3:p460 | math | A line in the proof of Theorem A is replaced by a sharper inequality between N and the Fibonacci number F_(h+2) expressed through powers of phi. | (observed) |
+| [`all3-pre.ps.gz:72`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-72) Page 464 line 16 (03 Apr 2016) | improvement | 2016-04-03 | v3:p464:l16 | notation | C log N is written C lg N. | (observed) |
 | [`err3.textxt:25`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-25) 3.478 line $-14$ (23.05.26) | bug | 2023-05-26 | v3:p478:l-14 | bibliography | A cited page range is corrected at its end (540-546 to 540-545); page 478 lies between 6.2.3 and 6.3 item pages. | (observed) |
 | [`err3.textxt:26`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-26) 3.480 append a sentence to exercise 21 (24.09.30) | amendment | 2024-09-30 | v3:6.2.3:ex-21 | exercise | A condition that N is positive is added to exercise 21. | (observed) |
 

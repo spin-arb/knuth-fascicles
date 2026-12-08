@@ -15,4 +15,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §6.2.4, p
 
 Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:73`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-73) Page 486 line 11 (15 May 2021) | improvement | 2021-05-15 | v3:p486:l11 | typo | A plural is corrected: splits per insertion. | (observed) |
+| [`all3-pre.ps.gz:75`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-75) Page 489 line 21 (04 Apr 2016) | improvement | 2016-04-04 | v3:p489:l21 | wording | A value of ln 2 is restated as approximately 69.3 percent instead of an equality. | (observed) |
+| [`all3-pre.ps.gz:129`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-129) Page 720 top line (20 Feb 2021) | improvement | 2021-02-20 | v3:p720 | wording | The top line says less than half full instead of too empty. | (provisional) |
+| [`all3-pre.ps.gz:130`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-130) Page 721 last line of answer 10 (06 Feb 2021) | amendment | 2021-02-06 | v3:6.2.4:ans-10 | bibliography | Answer 10 adds a citation of Lehman and Yao (ACM Trans. Database Systems 6, 1981). | (provisional) |
+
 ← [§6.2.3 Balanced Trees](@works/v3/6.2.3/) · [v3 contents](@works/v3/#contents) · [§6.3 Digital Searching](@works/v3/6.3/) →

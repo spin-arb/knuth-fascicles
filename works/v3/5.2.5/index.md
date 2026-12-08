@@ -46,6 +46,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:30`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-30) Page 174 line 20 of the MIX program (04 Feb 2012) | bug | 2012-02-04 | v3:p174 | program | A comment in the MIX program says to go to R3 if the pass has not ended, reversing a wrong condition. | (observed) |
 | [`err3.textxt:10`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-10) 3.170 line 9 (25.06.18) | amendment | 2025-06-18 | v3:p170:l9 | bibliography | A citation year (1929) is expanded to a London 1929-1930 publication; page 170 lies between the 5.2.4 and 5.2.5 item pages. | (observed) |
 | [`err3.textxt:11`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-11) 3.179 new quotation for middle of page (23.06.21) | amendment | 2023-06-21 | v3:p179 | history | A new epigraph is added mid-page: Gessner's 1548 Pandectae recipe for making an index by cutting slips and sorting them (with a free translation in the entry). | (observed) |
 

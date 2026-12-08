@@ -20,6 +20,8 @@ Same section number in other works: v1 [§app-b Index to Notations](https://spin
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:136`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-136) Page 753 through page 755 (07 Apr 2012) | amendment | 2012-04-07 | v3:p753 | notation | A conditional-expression notation is replaced by a question-mark form in eleven places across the index to notations. | (observed) |
+| [`all3-pre.ps.gz:137`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-137) Page 755 Bernoulli number entry (21 Mar 2021) | amendment | 2021-03-21 | v3:p755 | notation | The index to notations' Bernoulli-number entry changes the generating function's denominator to 1-e^(-z). | (observed) |
 | [`err3.textxt:58`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-58) 3.752 and continuing through page 756 (25.09.07) | amendment | 2025-09-07 | v3:p752 | index | The Where-defined column of Appendix C (Index to Algorithms and Theorems), pages 752-756, is converted to section-sign form (1.1 becomes section 1.1). | (observed) |
 
 ← [§app-a Tables of Numerical Quantities](@works/v3/app-a/) · [v3 contents](@works/v3/#contents) · [§app-c Index to Algorithms and Theorems](@works/v3/app-c/) →

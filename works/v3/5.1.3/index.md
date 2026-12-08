@@ -27,6 +27,9 @@ Title, parent and printed span from the Volume 3 contents pages (scan pinned as 
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:14`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-14) Page 42 lines -9 and -8 (20 Apr 2019) | improvement | 2019-04-20 | v3:p42 | wording | Two lines restating Simon Newcomb's problem are rewritten to say it asks for the distribution of runs in a random permutation of a given multiset. | (observed) |
+| [`all3-pre.ps.gz:97`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-97) Page 602 replacement for first sentence of answer 3 (22 Mar 2021) | amendment | 2021-03-22 | v3:5.1.3:ans-3 | math | The first sentence of answer 3 is replaced by a generating-function derivation of the alternating sum of Eulerian numbers, giving a closed form in a Bernoulli number. | (provisional) |
+| [`all3-pre.ps.gz:98`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-98) Page 602 last line of answer 3 (22 Mar 2021) | amendment | 2021-03-22 | v3:5.1.3:ans-3 | math | The last line of answer 3 corrects the sign and form of its Bernoulli-number expression. | (provisional) |
 | [`err3.textxt:5`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-5) 3.46 hi-res replacement for Fig.~4 (25.02.03) | improvement | 2025-02-03 | v3:p46 | figure | Figure 4 is replaced by a high-resolution version (the replacement figure file is named levy.471); page 46 falls between the 5.1.2 and 5.1.4 item pages of the index sheet, so the section is not fixed. | (observed) |
 
 ← [§5.1.2 Permutations of a Multiset](@works/v3/5.1.2/) · [v3 contents](@works/v3/#contents) · [§5.1.4 Tableaux and Involutions](@works/v3/5.1.4/) →

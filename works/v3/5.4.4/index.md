@@ -21,4 +21,10 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|---|
 | [Algorithm P](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.4/#alg-P) | – | 308 | – | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:52`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-52) Page 305 lines -2 and -1 (20 Apr 2019) | improvement | 2019-04-20 | v3:p305 | wording | The last two lines of the page are reworded to refer to step i of the tree's growth and to name distinct tapes. | (observed) |
+
 ← [§5.4.3 The Cascade Merge](@works/v3/5.4.3/) · [v3 contents](@works/v3/#contents) · [§5.4.5 The Oscillating Sort](@works/v3/5.4.5/) →

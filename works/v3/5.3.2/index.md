@@ -28,4 +28,13 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 | [Theorem K](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.2/#thm-K) | – | 202 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 | [Theorem M](https://spin-arb.github.io/knuth-fascicles/works/v3/5.3.2/#thm-M) | – | 198 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:32`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-32) Page 202 improvement to proof of Theorem K (16 May 2015) | improvement | 2015-05-16 | v3:5.3.2:thm-K | math | The proof of Theorem K is tightened: a parameter d is fixed to 2, 3 or 4, a restriction on d is dropped, and the upper bound is derived from (4) and (8). | (observed) |
+| [`all3-pre.ps.gz:33`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-33) Page 202 line -16 (16 May 2011) | bug | 2011-05-16 | v3:p202:l-16 | bibliography | F. Hwang's name gains the initial K. | (observed) |
+| [`all3-pre.ps.gz:34`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-34) Page 205 line 1 of exercise 11 (16 May 2011) | bug | 2011-05-16 | v3:5.3.2:ex-11 | bibliography | In exercise 11, F. Hwang's name gains the initial K. | (observed) |
+| [`all3-pre.ps.gz:116`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-116) Page 660 line 9 of answer 23 (26 Feb 2011) | bug | 2011-02-26 | v3:5.3.2:ans-23 | math | In answer 23 an assignment to x_11 sets 0 instead of 1. | (provisional) |
+
 ← [§5.3.1 Minimum-Comparison Sorting](@works/v3/5.3.1/) · [v3 contents](@works/v3/#contents) · [§5.3.3 Minimum-Comparison Selection](@works/v3/5.3.3/) →

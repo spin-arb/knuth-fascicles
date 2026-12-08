@@ -52,6 +52,11 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
+| [`all3-pre.ps.gz:76`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-76) Page 505 line -10 (11 Jan 2021) | amendment | 2021-01-11 | v3:p505:l-10 | wording | Patrician trees are renamed Patricia trees. | (observed) |
+| [`all3-pre.ps.gz:77`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-77) Page 506 line 6 (11 Jan 2021) | amendment | 2021-01-11 | v3:p506:l6 | wording | Patrician trees are renamed Patricia trees. | (observed) |
+| [`all3-pre.ps.gz:78`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-78) Page 510 line 1 of exercise 30 (11 Jan 2021) | amendment | 2021-01-11 | v3:6.3:ex-30 | wording | Exercise 30 speaks of the Patricia generating function, not the Patrician one. | (observed) |
+| [`all3-pre.ps.gz:79`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-79) Page 510 line 1 of exercise 32 (11 Jan 2021) | amendment | 2021-01-11 | v3:6.3:ex-32 | wording | Exercise 32 speaks of a random Patricia tree, not a Patrician one. | (observed) |
+| [`all3-pre.ps.gz:131`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-131) Page 723 line 3 of answer 10 (15 May 2016) | bug | 2016-05-15 | v3:6.3:ans-10 | typo | In answer 10 a capital K is corrected to lowercase k. | (provisional) |
 | [`err3.textxt:27`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-27) 3.493 and page 494 in lines 05, 06, 08 of Program P (24.09.30) | improvement | 2024-09-30 | v3:6.3:prog-T | program | Register letters in three lines of a program change (Q to X) on pages 493-494. The head names Program P while the index sheet puts Program 6.3T on these pages, so the item is the page-matched candidate. | (observed) |
 | [`err3.textxt:28`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-28) 3.510 new rating for exercise 43 (26.05.19) | amendment | 2026-05-19 | v3:6.3:ex-43 | exercise | The rating of exercise 43 is raised from HM40 to HM42; page 510 is after the last 6.3 item page and before the first 6.4 item page. | (observed) |
 
