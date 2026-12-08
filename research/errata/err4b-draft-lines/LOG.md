@@ -52,3 +52,28 @@ corrected only if the draft shows them wrong (each correction counted). Before i
 independent re-check (tool) re-reads every verdict's quoted cue on the stated folio.
 
 **Budget.** This session, within the 6-hour lease; at most two page-image looks per row.
+
+## Reading (2026-12-08 02:00Z-02:40Z)
+
+Drafts fetched; all four digests equal the registry. Ghostscript was installed in the container
+(not previously present). Reading with `tools/workbench.py` and a cue search over the mapped folio
+and one either side. Two counting repairs during reading: margin-only index lines were first
+counted as text lines (fixed: a line whose first 86 columns are blank is not a text line), and the
+answer-number scan first required the number within 3 columns of the margin and missed indented
+answer heads (widened to 8; :112's scan then hit a continuation line beginning "24." and was set by
+hand to answer 66, which the sidecar extent 409-410 confirms). One page image (:199, pf5c folio
+251). Verdicts: 43 confirmed, 3 page, 4 absent, 16 no-draft.
+
+## Checks (2026-12-08 02:45Z)
+
+`tools/check.py`: 66/66 (one first failure, :199, whose cue is a figure label the text layer
+places mid-page; its line is now recorded as read on the image). `software/validate/validate.py`:
+0 problems. The check re-reads every head's page and location from the TeX, so the stop test's
+20-row re-read is exceeded (66 of 66); kind is not changed by this investigation. Author check
+only; no second reader.
+
+## Accounting
+
+66 rows in range, 66 verdicts. 22 field changes in the inventory (21 items, 1 standing), no
+unit, kind, nature, concept or summary changes (none found wrong). Budget: one session, well within
+the lease.
