@@ -8,8 +8,8 @@ occurs_in = ["v4f2:7.2.1.2:ans-1", "v4f2:7.2.1.2:ans-2", "v4f2:7.2.1.2:ans-6", "
 relations = [
 ]
 facets = [
-  { scheme = "wikipedia", code = "en:Permutation#Generation_in_lexicographic_order", match = "closeMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: article Permutation (Wikidata Q161519); section anchor not machine-checked" },
-  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement" }
+  { scheme = "wikipedia", code = "en:Permutation#Generation_in_lexicographic_order", match = "closeMatch", standing = "provisional", evidence = "research/errata/err4f2/authorities/authorities.tsv: article Permutation (Wikidata Q161519); section anchor not machine-checked; match strength is a classification judgement; second reading 2026-12-08: agree, page checked, section anchor not checked (Wikipedia parse API refused this client) (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" },
+  { scheme = "msc2020", code = "68R05", match = "broadMatch", standing = "observed", evidence = "research/errata/err4f2/authorities/authorities.tsv row msc2020 68R05 'Combinatorics in computer science'; the match is a classification judgement; second reading 2026-12-08: code re-read in the authority (MSC_2020.csv sha256 f7c889354c20…, fetched afresh, digest checked); match judged agree (research/crosswalk/printed-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
