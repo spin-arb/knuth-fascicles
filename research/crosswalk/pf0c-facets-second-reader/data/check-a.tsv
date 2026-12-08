@@ -1,0 +1,45 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7-1-2l	msc2020	68W01	broadMatch	yes	General topics in the theory of algorithms
+algorithm-7-1-2l	msc2020	06E30	relatedMatch	yes	Boolean functions
+binary-decoder	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+binary-decoder	wikidata	Q745243	closeMatch	yes	decoder (enwiki 'Binary decoder'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+binary-decoder	wikipedia	en:Binary_decoder	closeMatch	yes	enwiki sitelink of Q745243 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+boolean-chain	msc2020	68Q06	closeMatch	yes	Networks and circuits as models of computation; circuit complexity
+boolean-chain	msc2020	06E30	relatedMatch	yes	Boolean functions
+boolean-chain	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+boolean-chain	wikidata	Q837479	closeMatch	yes	Boolean circuit (enwiki 'Boolean circuit'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+boolean-chain	wikipedia	en:Boolean_circuit	closeMatch	yes	enwiki sitelink of Q837479 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+boolean-chain	wikidata	Q1055112	relatedMatch	yes	circuit complexity (enwiki 'Circuit complexity'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+boolean-chain	wikipedia	en:Circuit_complexity	relatedMatch	yes	enwiki sitelink of Q1055112 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+boolean-complexity-lower-bounds	msc2020	68Q17	closeMatch	yes	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+boolean-complexity-lower-bounds	msc2020	68Q06	relatedMatch	yes	Networks and circuits as models of computation; circuit complexity
+cost-seven-s-box	msc2020	94A60	relatedMatch	yes	Cryptography
+cost-seven-s-box	msc2020	06E30	relatedMatch	yes	Boolean functions
+cost-seven-s-box	wikidata	Q748364	narrowMatch	yes	substitution box (enwiki 'S-box'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+cost-seven-s-box	wikipedia	en:S-box	narrowMatch	yes	enwiki sitelink of Q748364 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+footprint-heuristic	msc2020	68W01	broadMatch	yes	General topics in the theory of algorithms
+footprint-heuristic	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+full-adder	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+full-adder	msc2020	68Q06	relatedMatch	yes	Networks and circuits as models of computation; circuit complexity
+full-adder	wikidata	Q376953	closeMatch	yes	binary adder (enwiki 'Adder (electronics)'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+full-adder	wikipedia	en:Adder_(electronics)	closeMatch	yes	enwiki sitelink of Q376953 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+functional-decomposition	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+functional-decomposition	msc2020	06E30	relatedMatch	yes	Boolean functions
+functional-decomposition	wikidata	Q5215396	relatedMatch	yes	functional decomposition (enwiki 'Functional decomposition'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+functional-decomposition	wikipedia	en:Functional_decomposition	relatedMatch	yes	enwiki sitelink of Q5215396 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+minimum-memory-computation	msc2020	68Q06	relatedMatch	yes	Networks and circuits as models of computation; circuit complexity
+minimum-memory-computation	msc2020	06E30	relatedMatch	yes	Boolean functions
+partial-boolean-function	msc2020	06E30	relatedMatch	yes	Boolean functions
+partial-boolean-function	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+partial-boolean-function	wikidata	Q849185	closeMatch	yes	don't-care term (enwiki 'Don't-care term'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+partial-boolean-function	wikipedia	en:Don't-care_term	closeMatch	yes	enwiki sitelink of Q849185 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+theorem-7-1-2l	msc2020	68Q06	broadMatch	yes	Networks and circuits as models of computation; circuit complexity
+theorem-7-1-2l	msc2020	68Q17	relatedMatch	yes	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+theorem-7-1-2s	msc2020	68Q17	broadMatch	yes	Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)
+theorem-7-1-2s	msc2020	68Q06	relatedMatch	yes	Networks and circuits as models of computation; circuit complexity
+tic-tac-toe-boolean-player	msc2020	91A46	relatedMatch	yes	Combinatorial games
+tic-tac-toe-boolean-player	msc2020	94C11	relatedMatch	yes	Switching theory, applications of Boolean algebras to circuits and networks
+tic-tac-toe-boolean-player	wikidata	Q210339	relatedMatch	yes	tic-tac-toe (enwiki 'Tic-tac-toe'; research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+tic-tac-toe-boolean-player	wikipedia	en:Tic-tac-toe	relatedMatch	yes	enwiki sitelink of Q210339 (research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)
+top-down-bottom-up-chain-search	msc2020	68Q06	relatedMatch	yes	Networks and circuits as models of computation; circuit complexity
+top-down-bottom-up-chain-search	msc2020	68R05	broadMatch	yes	Combinatorics in computer science
