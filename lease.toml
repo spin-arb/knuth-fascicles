@@ -11,4 +11,4 @@ question = "Do the 38 provisional facets and 3 provisional relations on the 17 c
 draws_on = ["research/crosswalk/pf5c-facets-second-reader@3e60d9d9c37d263314b64a1d501841ff55b4ab2f"]
 checkpoint = "claude/project-thread-nwgke3"
 base = "3e60d9d9c37d263314b64a1d501841ff55b4ab2f"
-released = false
+released = true
