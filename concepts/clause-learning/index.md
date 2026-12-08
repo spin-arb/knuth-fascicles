@@ -68,6 +68,14 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f6.textxt:103`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-103) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 184, line 2 of exercise 521 | exercise | Reverses the instruction on line 2 of exercise 521: a learned clause is to be kept, not forgotten. | (observed) |
 | [`err4f6.textxt:44`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f6-textxt-44) | [v4f6](https://spin-arb.github.io/knuth-fascicles/works/v4f6/) | p. 65, replacement for last line of Table 3 | table | Replaces the last line of Table 3 with a note spelling out the previously learned clause denoted ** (seventeen literals). | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
@@ -75,3 +83,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R07`](https://zbmath.org/classification/?q=cc%3A68R07) Computational aspects of satisfiability | related | (observed) | code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p63, match agreed |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68V15`](https://zbmath.org/classification/?q=cc%3A68V15) Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.) | related | (observed) | code and label 'Theorem proving (automated and interactive theorem provers, deduction, resolution, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p63, match agreed |
 | [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10010583.10010717.10010721.10010727` | related | (observed) | concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p63, match agreed |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q4839679`](https://www.wikidata.org/wiki/Q4839679) | related | (provisional) | Wikidata item 'backjumping' (in backtracking algorithms, technique that reduces search space), enwiki sitelink en:Backjumping, fetched from Special:EntityData rev 2565083233 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: alias 'backjumping' |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Backjumping`](https://en.wikipedia.org/wiki/Backjumping) | related | (provisional) | enwiki sitelink of Wikidata Q4839679 ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); same match as the item: alias 'backjumping' |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

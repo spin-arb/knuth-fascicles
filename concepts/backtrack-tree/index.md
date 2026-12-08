@@ -77,6 +77,7 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
 
 ## Classifications
@@ -86,3 +87,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A319283`](https://oeis.org/A319283) | related | (observed) | number of nodes of the n-queens backtrack tree; pinned in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (oeis) |
 | [OEIS](https://spin-arb.github.io/knuth-fascicles/classifications/oeis/) | [`A319284`](https://oeis.org/A319284) | related | (observed) | profiles of the n-queens backtrack tree; pinned in authorities.tsv (oeis) |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68R05`](https://zbmath.org/classification/?q=cc%3A68R05) Combinatorics in computer science | broader external class | (observed) | MSC2020 'Combinatorics in computer science'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q798554`](https://www.wikidata.org/wiki/Q798554) | related | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the tree a backtrack program traverses |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Backtracking`](https://en.wikipedia.org/wiki/Backtracking) | related | (provisional) | enwiki sitelink of Wikidata Q798554 ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); same match as the item: the tree a backtrack program traverses |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

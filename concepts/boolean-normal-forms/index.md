@@ -37,15 +37,15 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Cost and measurements
 
-- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 10 (draft pagination); provisional): Executed: (32) is unsatisfiable, each 7-subset has exactly 2 solutions, and the first seven force x1x2x3 = 001.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 10 (draft pagination); observed): Executed: (32) is unsatisfiable, each 7-subset has exactly 2 solutions, and the first seven force x1x2x3 = 001.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: (32) read on a 300 dpi render of p.10; unsatisfiability, two solutions for each 7-subset and the forced 001 reproduced ([`research/verify/pf0b-content-second-reader/data/readback2-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/readback2-output.txt))
 
 ### Examples
 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 6 (draft pagination); observed): The function with truth table 1100 1001 0000 1111 (22) has 8 true points (28) and 5 maximal subcubes (29), hence 5 prime implicants (30); two of them are interchangeable, so a shortest DNF has 4 terms.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.6-9
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 8 (draft pagination); provisional): Recomputed: the maximal subcubes of (28) are \*100, \*111, 0\*00, 000\*, 11\*\* (position order wxyz) and no 3 of them cover the 8 points, so the minimum DNF has exactly 4 terms.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: (29) re-read on a render of p.8 and the five maximal subcubes and the least cover of 4 reproduced ([`research/verify/pf0b-content-second-reader/data/readback2-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/readback2-output.txt)); minimality is not printed
 
 ### Limitations
 
@@ -90,6 +90,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

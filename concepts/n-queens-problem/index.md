@@ -94,6 +94,7 @@ Investigations whose working records this concept's record cites as evidence: th
 
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
+| [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
 
 ## Classifications
@@ -107,5 +108,6 @@ Investigations whose working records this concept's record cites as evidence: th
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`00A08`](https://zbmath.org/classification/?q=cc%3A00A08) Recreational mathematics | broader external class | (observed) | MSC2020 'Recreational mathematics'; code and label verified in [`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv) (msc2020); match strength is our judgement |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A15`](https://zbmath.org/classification/?q=cc%3A05A15) Exact enumeration problems, generating functions | related | (observed) | MSC2020 'Exact enumeration problems, generating functions'; code and label verified in authorities.tsv (msc2020); match strength is our judgement |
 | [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Eight_queens_puzzle`](https://en.wikipedia.org/wiki/Eight_queens_puzzle) | close match | (provisional) | title judgement; verify the article exists and matches |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q623317`](https://www.wikidata.org/wiki/Q623317) | close match | (provisional) | Wikidata item 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other), enwiki sitelink en:Eight_queens_puzzle, fetched from Special:EntityData rev 2559598561 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Eight_queens_puzzle facet (closeMatch) |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

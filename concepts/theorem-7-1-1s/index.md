@@ -27,8 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Cost and measurements
 
-- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 26 (draft pagination); provisional): Checked: median-closed sets equal 2-clause-definable sets for n \<= 3 and the median-closure counts reproduce Table 3's Krom row for n \<= 5.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt); data/boolcount-n5-output.txt
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 26 (draft pagination); observed): Checked: median-closed sets equal 2-clause-definable sets for n \<= 3 and the median-closure counts reproduce Table 3's Krom row for n \<= 5.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt); data/boolcount-n5-output.txt; second reading 2026-12-08: reproduced (2CNF-definable = median-closed for n <= 3; the Krom row for n <= 5 by top-variable splitting; [`research/verify/pf0b-content-second-reader/data/extras-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/extras-output.txt), tables-output.txt)
 
 ## Where it is treated
 
@@ -54,6 +54,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

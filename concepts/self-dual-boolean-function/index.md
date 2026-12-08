@@ -34,8 +34,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Monotone self-dual functions (Table 3 'both'): 0, 1, 2, 4, 12, 81, 2646 for n = 0..6; up to permutation (Table 4 'both'): 0, 1, 1, 2, 3, 7, 30.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.33
-- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); provisional): Recomputed: self-dual counts and their permutation and complementation classes (Tables 4, 5: 1088 and 83 at n = 5; 6385408 and 109950 at n = 6) by Burnside's lemma with parity union-find; the monotone self-dual 2646 at n = 6 by counting monotone 5-variable f0 with f0 \<= dual(f0).
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/burnside-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/burnside-output.txt)
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Recomputed: self-dual counts and their permutation and complementation classes (Tables 4, 5: 1088 and 83 at n = 5; 6385408 and 109950 at n = 6) by Burnside's lemma with parity union-find; the monotone self-dual 2646 at n = 6 by counting monotone 5-variable f0 with f0 \<= dual(f0).
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/burnside-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/burnside-output.txt); second reading 2026-12-08: 1088, 83, 6385408, 109950 and 2646 re-read on p.33 and reproduced by Burnside with a signed union-find and by f0 <= dual(f0) ([`research/verify/pf0b-content-second-reader/data/tables-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/tables-output.txt))
 
 ## Where it is treated
 
@@ -69,6 +69,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

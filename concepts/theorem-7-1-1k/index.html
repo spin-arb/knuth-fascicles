@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=01192aa5e5e7">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=2b266ce6a6a6">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -1323,6 +1323,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -25649,6 +25653,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -26066,6 +26074,33 @@
     
   
   wikidata-7-2-1-generation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/crosswalk/wikidata-oeis-7-2-2-backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  wikidata-oeis-7-2-2-backtracking
 
     
   </span>
@@ -28272,6 +28307,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../research/verify/pf0b-content-second-reader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  pf0b-content-second-reader
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../research/verify/v4a-printed-units-second-reader/" class="md-nav__link">
         
   
@@ -28741,7 +28803,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> A conjunctive normal form with two literals per clause is satisfiable iff no strong component of the digraph with arcs NOT <i class="kf-v">u</i> → <i class="kf-v">v</i> and NOT <i class="kf-v">v</i> → <i class="kf-v">u</i> for each clause <i class="kf-v">u</i> OR <i class="kf-v">v</i> contains both <i class="kf-v">x</i> and NOT <i class="kf-v">x</i>.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 16 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.16</span></p></div><div class="kf-stmt kf-stmt--proof" id="proof-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#proof-1" title="Link to this statement">proof</a> Paths <i class="kf-v">x</i> → NOT <i class="kf-v">x</i> → <i class="kf-v">x</i> force a contradiction. Otherwise use the antisymmetry <i class="kf-v">u</i> → <i class="kf-v">v</i> iff NOT <i class="kf-v">v</i> → NOT <i class="kf-v">u</i>: the complement of a source component is a sink component; set the sink's literals to 1 and the source's to 0, delete both and repeat; the values satisfy <i class="kf-v">u</i> ≤ <i class="kf-v">v</i> along every arc. Source: Melven Krom (1967), Corollary 2.2.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 16 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.16</span></p></div></div>
 
 <h3 id="content-examples">Examples<a class="headerlink" href="#content-examples" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> Seven comedians at five hotels over three days (37): 16 conflict constraints (38), the Krom clauses (39) and implications (40)-(41) contain the cycle (42) through <i class="kf-v">u</i> and NOT <i class="kf-v">u</i>, so the full schedule is impossible; dropping <i class="kf-v">v</i> removes 5 constraints and leaves 22 implications with the digraph of Fig. 6 (six strong components) and the solution tuwxyz = 110000.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 14 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.14-16</span></p></div><div class="kf-stmt kf-stmt--example" id="example-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-2" title="Link to this statement">example</a> Executed from the schedule (37) itself: 16 clauses, unsatisfiable (strong components and brute force); without <i class="kf-v">v</i>, 22 implications, 6 strong components, Tarjan-order assignment 110000; removing any one comedian other than <i class="kf-v">w</i> restores satisfiability.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 15 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/readback-output.txt</code></a> (tools/readback.py)</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> Seven comedians at five hotels over three days (37): 16 conflict constraints (38), the Krom clauses (39) and implications (40)-(41) contain the cycle (42) through <i class="kf-v">u</i> and NOT <i class="kf-v">u</i>, so the full schedule is impossible; dropping <i class="kf-v">v</i> removes 5 constraints and leaves 22 implications with the digraph of Fig. 6 (six strong components) and the solution tuwxyz = 110000.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 14 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.14-16</span></p></div><div class="kf-stmt kf-stmt--example" id="example-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-2" title="Link to this statement">example</a> Executed from the schedule (37) itself: 16 clauses, unsatisfiable (strong components and brute force); without <i class="kf-v">v</i>, 22 implications, 6 strong components, Tarjan-order assignment 110000; removing any one comedian other than <i class="kf-v">w</i> restores satisfiability.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 15 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/readback-output.txt</code></a> (tools/readback.py); second reading 2026-12-08: reproduced from my own encoding of (37) (16 clauses, unsatisfiable; without v 22 implications, 6 strong components and 110000 the only solution; dropping any comedian but w satisfiable; <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/readback2-output.txt" rel="noopener"><code>research/verify/pf0b-content-second-reader/data/readback2-output.txt</code></a>); the counts and 110000 are printed on pp.15-16, the dropping test is ours</span></p></div></div>
 
 <h2 id="locations">Where it is treated<a class="headerlink" href="#locations" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">How</th><th scope="col">Section</th></tr></thead><tbody><tr><td>defined</td><td><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span> <a href="../../works/pf0b/7.1.1/">§7.1.1 Boolean basics</a></td></tr></tbody></table></div>
@@ -28756,7 +28818,7 @@
 <h2 id="research">Research<a class="headerlink" href="#research" title="Permanent link">&para;</a></h2>
 <p class="kf-aside">Investigations whose working records this concept&#x27;s record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth&#x27;s text and from the canonical records.</p>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/inventory/pf0b-boolean-basics/">pf0b-boolean-basics</a></td><td><code>research/inventory/pf0b-boolean-basics/</code></td><td>6 observation, 4 next, 2 operation</td><td>12</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/inventory/pf0b-boolean-basics/">pf0b-boolean-basics</a></td><td><code>research/inventory/pf0b-boolean-basics/</code></td><td>6 observation, 4 next, 2 operation</td><td>12</td></tr><tr><td><a href="../../research/verify/pf0b-content-second-reader/">pf0b-content-second-reader</a></td><td><code>research/verify/pf0b-content-second-reader/</code></td><td>3 observation</td><td>5</td></tr></tbody></table></div>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A68R07" rel="noopener"><code>68R07</code></a> Computational aspects of satisfiability</td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Computational aspects of satisfiability&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A05C20" rel="noopener"><code>05C20</code></a> Directed graphs (digraphs), tournaments</td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Directed graphs (digraphs), tournaments&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement</td></tr></tbody></table></div>
@@ -28890,13 +28952,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=01192aa5e5e7"></script>
+        <script src="../../assets/javascripts/find-core.js?v=2b266ce6a6a6"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=01192aa5e5e7"></script>
+        <script src="../../assets/javascripts/kf.js?v=2b266ce6a6a6"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=01192aa5e5e7"></script>
+        <script src="../../assets/javascripts/katex.js?v=2b266ce6a6a6"></script>
       
     
   </body>

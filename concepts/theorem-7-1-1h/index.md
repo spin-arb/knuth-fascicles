@@ -27,8 +27,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Cost and measurements
 
-- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 11 (draft pagination); provisional): Checked: for n \<= 3 the AND-closed sets equal the sets definable by conjunctions of Horn clauses (exhaustive), and AND-closure counts reproduce Table 3's Horn row for n \<= 5.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt)
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 11 (draft pagination); observed): Checked: for n \<= 3 the AND-closed sets equal the sets definable by conjunctions of Horn clauses (exhaustive), and AND-closure counts reproduce Table 3's Horn row for n \<= 5.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt); second reading 2026-12-08: reproduced (Horn-CNF-definable = AND-closed for n <= 3; the Horn row of Table 3 for n <= 5 by top-variable splitting; [`research/verify/pf0b-content-second-reader/data/extras-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/extras-output.txt), tables-output.txt)
 
 ## Where it is treated
 
@@ -52,6 +52,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

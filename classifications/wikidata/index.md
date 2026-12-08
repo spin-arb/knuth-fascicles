@@ -6,6 +6,18 @@ Source page: https://spin-arb.github.io/knuth-fascicles/classifications/wikidata
 
 Wikidata: an entity graph; an item is a thing, not a category.
 
+## Q1051925
+
+Authority entry: [https://www.wikidata.org/wiki/Q1051925](https://www.wikidata.org/wiki/Q1051925)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2I (Satisfiability by clause learning; Cook's Method I)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2i/) | algorithm | related | (provisional) | Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: relation implements:resolution-rule |
+| [Lemma 7.2.2.2B (Ben-Sasson-Wigderson: wide refutations imply long ones)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2b/) | theorem | related | (provisional) | Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: a bound on resolution refutations |
+| [Resolution (inference rule on clauses)](https://spin-arb.github.io/knuth-fascicles/concepts/resolution-rule/) | technique | exact match | (provisional) | Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is resolution as a rule of inference, the record's concept |
+| [Resolution refutation (proof of unsatisfiability by resolution)](https://spin-arb.github.io/knuth-fascicles/concepts/resolution-refutation/) | mathematical-object | related | (provisional) | Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: a refutation built from resolution steps (the item) |
+| [Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2r/) | theorem | related | (provisional) | Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: relation requires:resolution-rule |
+
 ## Q1055112
 
 Authority entry: [https://www.wikidata.org/wiki/Q1055112](https://www.wikidata.org/wiki/Q1055112)
@@ -73,6 +85,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1182161](https://www.wikidata.o
 |---|---|---|---|---|
 | [Theorem 7.2.1.4D (Dedekind's functional equation for P(z))](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-4d/) | theorem | related | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); Dedekind eta function; pf3b p.8 says Dedekind wrote eta for z^(1/24)/P(z) |
 
+## Q1192100
+
+Authority entry: [https://www.wikidata.org/wiki/Q1192100](https://www.wikidata.org/wiki/Q1192100)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Multiple covering with colors (MCC)](https://spin-arb.github.io/knuth-fascicles/concepts/mcc-problem/) | problem | related | (provisional) | Wikidata item 'set cover problem' (classical problem in combinatorics), enwiki sitelink en:Set_cover_problem, fetched from Special:EntityData rev 2361565883 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: MCC contains the classical set cover problem |
+
 ## Q1196873
 
 Authority entry: [https://www.wikidata.org/wiki/Q1196873](https://www.wikidata.org/wiki/Q1196873)
@@ -121,6 +141,7 @@ Authority entry: [https://www.wikidata.org/wiki/Q127513779](https://www.wikidata
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.2.4C (CEGAR cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4c/) | algorithm | broader external class | (observed) | item Q127513779 labelled counterexample-guided abstraction refinement (enwiki 'Counterexample-guided abstraction refinement'; [`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)) in the saved Wikidata Query Service answer; basis read on pf8a p.37: p.37 names the method counterexample-guided abstraction refinement (CEGAR); Algorithm C is one instance; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-07, [`research/crosswalk/pf8a-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf8a-second-reader)) |
+| [Counterexample-guided abstraction refinement (CEGAR)](https://spin-arb.github.io/knuth-fascicles/concepts/cegar/) | technique | exact match | (provisional) | Wikidata item 'counterexample-guided abstraction refinement' (technique for symbolic model checking and logic calculi), enwiki sitelink en:Counterexample-guided_abstraction_refinement, fetched from Special:EntityData rev 2565323503 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Counterexample-guided_abstraction_refinement facet (exactMatch) |
 
 ## Q1291626
 
@@ -129,6 +150,16 @@ Authority entry: [https://www.wikidata.org/wiki/Q1291626](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Prime implicants as a ZDD family](https://spin-arb.github.io/knuth-fascicles/concepts/prime-implicant/) | mathematical-object | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Implicant' is about Q1291626 ('implicant') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q1307834
+
+Authority entry: [https://www.wikidata.org/wiki/Q1307834](https://www.wikidata.org/wiki/Q1307834)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Certificate of unsatisfiability (reverse unit propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/rup-certificate/) | mathematical-object | related | (provisional) | Wikidata item 'Unit propagation' (procedure of automated theorem proving), enwiki sitelink en:Unit_propagation, fetched from Special:EntityData rev 1752527097 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: reverse unit propagation |
+| [Theorem 7.2.2.2G (learned clauses form a certificate of unsatisfiability)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2g/) | theorem | related | (provisional) | Wikidata item 'Unit propagation' (procedure of automated theorem proving), enwiki sitelink en:Unit_propagation, fetched from Special:EntityData rev 1752527097 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the certificate is checkable by unit propagation |
+| [Unit propagation](https://spin-arb.github.io/knuth-fascicles/concepts/unit-propagation/) | technique | exact match | (provisional) | Wikidata item 'Unit propagation' (procedure of automated theorem proving), enwiki sitelink en:Unit_propagation, fetched from Special:EntityData rev 1752527097 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is unit propagation, the record's concept |
 
 ## Q1317394
 
@@ -195,6 +226,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q138865](https://www.wikidata.or
 |---|---|---|---|---|
 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | narrower external class | (observed) | Wikidata Q138865 rev 2505894162 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Soma cube', description 'mechanical puzzle'; the Soma cube is treated within this record |
 
+## Q14235582
+
+Authority entry: [https://www.wikidata.org/wiki/Q14235582](https://www.wikidata.org/wiki/Q14235582)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Pure literal](https://spin-arb.github.io/knuth-fascicles/concepts/pure-literal/) | mathematical-object | broader external class | (provisional) | Wikidata item 'literal' (in logic, atomic formula (atom) or its negation), enwiki sitelink en:Literal_(mathematical_logic), fetched from Special:EntityData rev 2526610921 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: a pure literal is a literal (the record's definition) |
+
 ## Q1501387
 
 Authority entry: [https://www.wikidata.org/wiki/Q1501387](https://www.wikidata.org/wiki/Q1501387)
@@ -210,6 +249,7 @@ Authority entry: [https://www.wikidata.org/wiki/Q150758](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Delta tree](https://spin-arb.github.io/knuth-fascicles/concepts/delta-tree/) | data-structure | related | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Enigma machine' is about Q150758 ('Enigma') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: Enigma, the machine whose settings it enumerates |
+| [Enigma machine](https://spin-arb.github.io/knuth-fascicles/concepts/enigma-machine/) | machine | exact match | (provisional) | Wikidata item 'Enigma' (German cipher machine), enwiki sitelink en:Enigma_machine, fetched from Special:EntityData rev 2546751082 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Enigma_machine facet (exactMatch) |
 
 ## Q1516988
 
@@ -218,6 +258,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1516988](https://www.wikidata.o
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.5.1H (Maximum bipartite matching)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/) | algorithm | exact match | (observed) | Wikidata Q1516988 rev 2569406193 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'Hopcroft–Karp algorithm', description 'algorithm for maximum cardinality matching in bipartite graphs' |
+
+## Q1517706
+
+Authority entry: [https://www.wikidata.org/wiki/Q1517706](https://www.wikidata.org/wiki/Q1517706)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.9C (Chen subset sampling)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-9c/) | algorithm | related | (provisional) | Wikidata item 'stratified sampling' (type of sampling), enwiki sitelink en:Stratified_sampling, fetched from Special:EntityData rev 2530569639 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: alias 'stratified sampling of a backtrack tree' |
 
 ## Q15264444
 
@@ -258,6 +306,7 @@ Authority entry: [https://www.wikidata.org/wiki/Q16769588](https://www.wikidata.
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/) | algorithm | related | (provisional) | Wikidata item 'comma-free code' (block code in which no concatenation of two codewords contains a valid codeword that overlaps both), enwiki sitelink en:Comma-free_code, fetched from Special:EntityData rev 2393742624 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the algorithm finds commafree codes |
 | [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/) | mathematical-object | exact match | (provisional) | Wikidata search API 2026-12-04: 'comma-free code', 'block code in which no concatenation of two codewords...' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
 
 ## Q1687147
@@ -277,6 +326,17 @@ Authority entry: [https://www.wikidata.org/wiki/Q16907296](https://www.wikidata.
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2G (General permutation generator)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/) | algorithm | narrower external class | (observed) | Wikidata item 'Heap's algorithm' (combinatorial algorithm), enwiki sitelink en:Heap's_algorithm, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: item of the record's en:Heap's_algorithm facet (narrowMatch); second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wqs.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
+## Q17008878
+
+Authority entry: [https://www.wikidata.org/wiki/Q17008878](https://www.wikidata.org/wiki/Q17008878)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2C (Satisfiability by CDCL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2c/) | algorithm | close match | (provisional) | Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Conflict-driven_clause_learning facet (closeMatch) |
+| [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/concepts/conflict-driven-clause-learning/) | technique | exact match | (provisional) | Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is CDCL, the record's concept |
+| [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/concepts/sat-restarts/) | technique | related | (provisional) | Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: restarts in CDCL |
+| [Purging learned clauses](https://spin-arb.github.io/knuth-fascicles/concepts/clause-purging/) | technique | related | (provisional) | Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: relation applied-to:conflict-driven-clause-learning |
+
 ## Q17048413
 
 Authority entry: [https://www.wikidata.org/wiki/Q17048413](https://www.wikidata.org/wiki/Q17048413)
@@ -292,6 +352,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q17090992](https://www.wikidata.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Cycle cover](https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/) | mathematical-object | broader external class | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Vertex cycle cover' is about Q17090992 ('vertex cycle cover') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: Wikidata label 'vertex cycle cover', description 'problem of finding a set of cycles that contain all vertices'; the same object as pf8a p.37's 'cycle cover'; Q5198154 'Cycle cover' is a disambiguation page and is not used; match corrected exactMatch -> broadMatch 2026-12-07 by a second reading ([`research/verify/facetless-placements-second-reader/data/verdicts.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/facetless-placements-second-reader/data/verdicts.tsv)): the item is typed as a computational problem (P31 Q3435924) and its enwiki article defines a cover by cycles that may share vertices, naming the vertex-disjoint cover as a special case, while pf8a p.37 defines a cycle cover as cycles in which every vertex appears exactly once, so the item is broader |
+
+## Q17098063
+
+Authority entry: [https://www.wikidata.org/wiki/Q17098063](https://www.wikidata.org/wiki/Q17098063)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | mathematical-object | exact match | (provisional) | Wikidata item 'implication graph' (directed graph representing a Boolean expression), enwiki sitelink en:Implication_graph, fetched from Special:EntityData rev 2393738924 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is the implication graph of 2-CNF clauses, the record's concept |
 
 ## Q1759539
 
@@ -317,6 +385,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q1878827](https://www.wikidata.o
 |---|---|---|---|---|
 | [Algorithm 7.2.1.1F (Prime and preprime string generation)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1f/) | algorithm | related | (observed) | Wikidata item 'Lyndon word' (String that is strictly smaller in lexicographic order than all of its rotations), enwiki sitelink en:Lyndon_word, fetched from the Wikidata Query Service 2026-12-07T21:21:15Z ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); match strength is a classification judgement: the record's summary names prime strings (the prime-string record is exactMatch to this item); second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wqs.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 | [Prime string](https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/) | mathematical-object | exact match | (observed) | [`research/errata/err4f2/authorities/authorities.tsv:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv:) wikibase_item of en:Lyndon_word; pf2a p.26 = v4f2 p.26 ([fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz); page zone offset 0, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) equates prime strings with Lyndon words |
+
+## Q188276
+
+Authority entry: [https://www.wikidata.org/wiki/Q188276](https://www.wikidata.org/wiki/Q188276)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2b/) | theorem | related | (provisional) | Wikidata item 'pigeonhole principle' (mathematical lemma that, if 𝑛 items are put into 𝑚 containers, with 𝑛>𝑚, then at least one container must contain more than one item), enwiki sitelink en:Pigeonhole_principle, fetched from Special:EntityData rev 2555854446 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: restricted pigeonhole clauses |
 
 ## Q1886131
 
@@ -417,6 +493,16 @@ Authority entry: [https://www.wikidata.org/wiki/Q202805](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | mathematical-object | exact match | (observed) | Wikidata SPARQL ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); label 'combination', described as a selection where order does not matter |
+
+## Q2030088
+
+Authority entry: [https://www.wikidata.org/wiki/Q2030088](https://www.wikidata.org/wiki/Q2030088)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2D (Satisfiability by cyclic DPLL)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2d/) | algorithm | close match | (provisional) | Wikidata item 'DPLL algorithm' (algorithm for solving the CNF-SAT problem), enwiki sitelink en:DPLL_algorithm, fetched from Special:EntityData rev 2553235178 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:DPLL_algorithm facet (closeMatch) |
+| [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2l/) | algorithm | broader external class | (provisional) | Wikidata item 'DPLL algorithm' (algorithm for solving the CNF-SAT problem), enwiki sitelink en:DPLL_algorithm, fetched from Special:EntityData rev 2553235178 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the record calls Algorithm L a DPLL solver |
+| [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/concepts/dpll-procedure/) | technique | exact match | (provisional) | Wikidata item 'DPLL algorithm' (algorithm for solving the CNF-SAT problem), enwiki sitelink en:DPLL_algorithm, fetched from Special:EntityData rev 2553235178 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is the DPLL algorithm, the record's concept |
 
 ## Q210339
 
@@ -522,6 +608,8 @@ Authority entry: [https://www.wikidata.org/wiki/Q2393251](https://www.wikidata.o
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/) | algorithm | related | (provisional) | Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: relation implements:dancing-links |
+| [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/) | algorithm | related | (provisional) | Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: dancing links for MCC problems |
 | [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/) | technique | related | (observed) | item Q2393251 labelled Dancing Links (enwiki 'Dancing links'; [`research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-entitysearch-2026-12-07.json)) in the saved Wikidata Query Service answer; basis read on pf7a ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz), sha256 24ab2d89…) p.61: the named predecessor: sparse sets replace the doubly linked lists of dancing links, 'exquisite choreography once again'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf7a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf7a-facets-second-reader)); the same placement was agreed earlier by [`research/verify/facetless-placements-second-reader/data/verdicts.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/facetless-placements-second-reader/data/verdicts.tsv) |
 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | technique | exact match | (observed) | Wikidata Q2393251 rev 2572548392 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Dancing Links', description 'a technique for reverting a deleted node from a circular doubly linked list' |
 
@@ -642,6 +730,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q28405345](https://www.wikidata.
 |---|---|---|---|---|
 | [Perfect shuffle and the zipper function x zip y](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-shuffle/) | technique | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Moser–de Bruijn sequence' is about Q28405345 ('Moser–De Bruijn sequence') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## Q2940408
+
+Authority entry: [https://www.wikidata.org/wiki/Q2940408](https://www.wikidata.org/wiki/Q2940408)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/) | puzzle | broader external class | (provisional) | Wikidata item 'word square' (reads both horizonally and vertically), enwiki sitelink en:Word_square, fetched from Special:EntityData rev 2498781225 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Word_square facet (broadMatch) |
+
 ## Q2985052
 
 Authority entry: [https://www.wikidata.org/wiki/Q2985052](https://www.wikidata.org/wiki/Q2985052)
@@ -720,6 +816,7 @@ Authority entry: [https://www.wikidata.org/wiki/Q3503249](https://www.wikidata.o
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2L (Langford pairs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2l/) | algorithm | related | (provisional) | Wikidata item 'Langford pairing' (Sequence of integers), enwiki sitelink en:Langford_pairing, fetched from Special:EntityData rev 2336042988 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the algorithm visits all Langford pairings |
 | [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/) | problem | exact match | (provisional) | Wikidata search API 2026-12-04: label 'Langford pairing' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned |
 
 ## Q3527102
@@ -756,6 +853,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q380172](https://www.wikidata.or
 |---|---|---|---|---|
 | [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/) | technique | related | (provisional) | Wikidata item for the English Wikipedia article 'Binary tree' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
 
+## Q380679
+
+Authority entry: [https://www.wikidata.org/wiki/Q380679](https://www.wikidata.org/wiki/Q380679)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1n/) | algorithm | broader external class | (provisional) | Wikidata item 'dynamic programming' (problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively), enwiki sitelink en:Dynamic_programming, fetched from Special:EntityData rev 2567766024 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the record describes Algorithm N as a dynamic program over item sets |
+
 ## Q381060
 
 Authority entry: [https://www.wikidata.org/wiki/Q381060](https://www.wikidata.org/wiki/Q381060)
@@ -774,8 +879,15 @@ Authority entry: [https://www.wikidata.org/wiki/Q388260](https://www.wikidata.or
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2.1N (counting exact covers by bitwise dynamic programming)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1n/) | algorithm | related | (provisional) | Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: counts exact covers |
+| [Algorithm 7.2.2.1P (preprocessing for exact covering)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1p/) | algorithm | related | (provisional) | Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: preprocessing for exact covering |
 | [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/) | technique | related | (observed) | item Q388260 labelled exact cover (enwiki 'Exact cover'; [`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)) in the saved Wikidata Query Service answer; basis read on pf7a ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz), sha256 24ab2d89…) p.61: the problem family (XCC) that dancing cells serves; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf7a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf7a-facets-second-reader)); the same placement was agreed earlier by [`research/verify/facetless-placements-second-reader/data/verdicts.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/facetless-placements-second-reader/data/verdicts.tsv) |
 | [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/) | problem | close match | (observed) | Wikidata Q388260 rev 1941414171 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'exact cover', description 'disjoint family of sets, drawn from a larger collection, with the same union...'; the item describes the covering family rather than the search problem |
+| [Exact covering with colors (XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/) | problem | related | (provisional) | Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: XCC contains ordinary exact cover (the item is narrower) |
+| [Factoring an exact cover problem](https://spin-arb.github.io/knuth-fascicles/concepts/factoring-an-exact-cover-problem/) | technique | related | (provisional) | Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: necessary conditions for exact cover problems |
+| [Minimum-cost exact cover (and min-cost XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/min-cost-exact-cover/) | problem | related | (provisional) | Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: exact cover with option costs |
+| [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/) | technique | related | (provisional) | Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item split of an exact cover problem |
+| [Theorem 7.2.2.1S (strong solutions exist)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1s/) | theorem | related | (provisional) | Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: a theorem on solutions of exact cover problems |
 
 ## Q3998567
 
@@ -818,6 +930,15 @@ Authority entry: [https://www.wikidata.org/wiki/Q44914](https://www.wikidata.org
 |---|---|---|---|---|
 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | close match | (observed) | Wikidata Q44914 rev 2558013907 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'sudoku', description 'logic-based number-placement puzzle'; the puzzle in general, this record its exact cover formulation |
 
+## Q4596967
+
+Authority entry: [https://www.wikidata.org/wiki/Q4596967](https://www.wikidata.org/wiki/Q4596967)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [2SAT](https://spin-arb.github.io/knuth-fascicles/concepts/two-sat/) | problem | exact match | (provisional) | Wikidata item '2-satisfiability' (theoretical computer science problem), enwiki sitelink en:2-satisfiability, fetched from Special:EntityData rev 2565954515 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is 2-satisfiability, the record's concept |
+| [Theorem 7.2.2.2C (the 2SAT threshold is 1)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2c/) | theorem | related | (provisional) | Wikidata item '2-satisfiability' (theoretical computer science problem), enwiki sitelink en:2-satisfiability, fetched from Special:EntityData rev 2565954515 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the threshold of random 2SAT |
+
 ## Q4666685
 
 Authority entry: [https://www.wikidata.org/wiki/Q4666685](https://www.wikidata.org/wiki/Q4666685)
@@ -834,6 +955,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q4724375](https://www.wikidata.o
 |---|---|---|---|---|
 | [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/) | technique | broader external class | (observed) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Algorithms for calculating variance' is about Q4724375 ('algorithms for calculating variance') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: algorithms for calculating variance, which includes the online (Welford) method; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wqs.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
+## Q480476
+
+Authority entry: [https://www.wikidata.org/wiki/Q480476](https://www.wikidata.org/wiki/Q480476)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bombe](https://spin-arb.github.io/knuth-fascicles/concepts/bombe/) | machine | exact match | (provisional) | Wikidata item 'Bombe' (codebreaking device created at Bletchley Park (United Kingdom)), enwiki sitelink en:Bombe, fetched from Special:EntityData rev 2514298469 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Bombe facet (exactMatch) |
+
 ## Q4809117
 
 Authority entry: [https://www.wikidata.org/wiki/Q4809117](https://www.wikidata.org/wiki/Q4809117)
@@ -842,6 +971,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q4809117](https://www.wikidata.o
 |---|---|---|---|---|
 | [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/) | mathematical-object | related | (provisional) | Wikidata item for the English Wikipedia article 'Associahedron' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
 
+## Q4839679
+
+Authority entry: [https://www.wikidata.org/wiki/Q4839679](https://www.wikidata.org/wiki/Q4839679)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/concepts/clause-learning/) | technique | related | (provisional) | Wikidata item 'backjumping' (in backtracking algorithms, technique that reduces search space), enwiki sitelink en:Backjumping, fetched from Special:EntityData rev 2565083233 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: alias 'backjumping' |
+
 ## Q48970419
 
 Authority entry: [https://www.wikidata.org/wiki/Q48970419](https://www.wikidata.org/wiki/Q48970419)
@@ -849,6 +986,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q48970419](https://www.wikidata.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Basic RAM (abstract reduced-instruction-set computer)](https://spin-arb.github.io/knuth-fascicles/concepts/basic-ram/) | machine | close match | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Word RAM' is about Q48970419 ('Word RAM') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q4904180
+
+Authority entry: [https://www.wikidata.org/wiki/Q4904180](https://www.wikidata.org/wiki/Q4904180)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Bidirected graph](https://spin-arb.github.io/knuth-fascicles/concepts/bidirected-graph/) | mathematical-object | exact match | (provisional) | Wikidata item 'bidirected graph' (graph whose edges are given independent directions at both ends), enwiki sitelink en:Bidirected_graph, fetched from Special:EntityData rev 2251503577 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Bidirected_graph facet (exactMatch) |
 
 ## Q4918660
 
@@ -900,6 +1045,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q5051208](https://www.wikidata.o
 |---|---|---|---|---|
 | [Ballot numbers C_pq (Catalan triangle)](https://spin-arb.github.io/knuth-fascicles/concepts/ballot-number/) | sequence | exact match | (provisional) | Wikidata item for the English Wikipedia article 'Catalan's triangle' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
 
+## Q5148529
+
+Authority entry: [https://www.wikidata.org/wiki/Q5148529](https://www.wikidata.org/wiki/Q5148529)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Color coding](https://spin-arb.github.io/knuth-fascicles/concepts/color-coding/) | technique | exact match | (provisional) | Wikidata item 'Color-coding' (computer science and graph theory method), enwiki sitelink en:Color-coding, fetched from Special:EntityData rev 2183634585 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Color-coding facet (exactMatch); the record notes that the subsection body is not yet written, so the match rests on the heading alone |
+
 ## Q5150829
 
 Authority entry: [https://www.wikidata.org/wiki/Q5150829](https://www.wikidata.org/wiki/Q5150829)
@@ -925,6 +1078,14 @@ Authority entry: [https://www.wikidata.org/wiki/Q5249753](https://www.wikidata.o
 |---|---|---|---|---|
 | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | mathematical-object | related | (provisional) | Wikidata item for the English Wikipedia article 'Dedekind number' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
 | [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-function-function/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Dedekind number' is about Q5249753 ('Dedekind number') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## Q5282744
+
+Authority entry: [https://www.wikidata.org/wiki/Q5282744](https://www.wikidata.org/wiki/Q5282744)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | problem | close match | (provisional) | Wikidata item 'dissection puzzle' (tiling puzzle where a set of pieces can be assembled in different ways to produce two or more distinct geometric shapes), enwiki sitelink en:Dissection_puzzle, fetched from Special:EntityData rev 2537694473 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form |
 
 ## Q5290288
 
@@ -1024,13 +1185,25 @@ Authority entry: [https://www.wikidata.org/wiki/Q581168](https://www.wikidata.or
 |---|---|---|---|---|
 | [Binary logarithm lambda x = floor(lg x)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-logarithm-function/) | mathematical-object | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Binary logarithm' is about Q581168 ('binary logarithm') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## Q623317
+
+Authority entry: [https://www.wikidata.org/wiki/Q623317](https://www.wikidata.org/wiki/Q623317)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [n queens problem](https://spin-arb.github.io/knuth-fascicles/concepts/n-queens-problem/) | problem | close match | (provisional) | Wikidata item 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other), enwiki sitelink en:Eight_queens_puzzle, fetched from Special:EntityData rev 2559598561 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Eight_queens_puzzle facet (closeMatch) |
+
 ## Q6424025
 
 Authority entry: [https://www.wikidata.org/wiki/Q6424025](https://www.wikidata.org/wiki/Q6424025)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | algorithm | related | (provisional) | Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: Algorithm C extends Algorithm X (the item) to colours |
 | [Algorithm 7.2.2.1X (exact cover via dancing links)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x/) | algorithm | exact match | (observed) | Wikidata Q6424025 rev 2570665542 ([`research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-dancing-links/data/wikidata-sparql-2026-12-04.json) (query.wikidata.org, 2026-12-04)): label 'Knuth's Algorithm X', description 'Algorithm for exact cover problem' |
+| [Algorithm 7.2.2.1X$ (min-cost exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1x-dollar/) | algorithm | related | (provisional) | Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the min-cost variant of Algorithm X (the item) |
+| [Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-1d/) | theorem | related | (provisional) | Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: concerns the MRV search tree of Algorithm X (the item) |
+| [Theorem 7.2.2.1E (search-tree size of Algorithm X)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1e/) | theorem | related | (provisional) | Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: bounds the search tree of Algorithm X (the item) |
 
 ## Q65067058
 
@@ -1047,6 +1220,17 @@ Authority entry: [https://www.wikidata.org/wiki/Q65088751](https://www.wikidata.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | broader external class | (observed) | Wikidata Q65088751 rev 2461590346 (Special:EntityData, 2026-12-04; [`research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-graph-traversal-matching/data/wikidata-entities.json)): label 'maximum cardinality matching', description 'a graph theory problem'; the item is maximum cardinality matching in general graphs; Knuth's problem is its bipartite case |
+
+## Q6674930
+
+Authority entry: [https://www.wikidata.org/wiki/Q6674930](https://www.wikidata.org/wiki/Q6674930)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2L (Satisfiability by DPLL with lookahead)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2l/) | algorithm | related | (provisional) | Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the record names its lookahead procedure |
+| [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2x/) | algorithm | broader external class | (provisional) | Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: Algorithm X is Algorithm L's look-ahead procedure |
+| [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2y/) | algorithm | broader external class | (provisional) | Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: a second level of look-ahead |
+| [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/concepts/lookahead-sat-solving/) | technique | close match | (provisional) | Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is look-ahead in backtracking (predicting a branch's effect); the record is its SAT form |
 
 ## Q6675889
 
@@ -1214,6 +1398,22 @@ Authority entry: [https://www.wikidata.org/wiki/Q772067](https://www.wikidata.or
 |---|---|---|---|---|
 | [Matrix tree theorem and graph aspects (Laplacian eigenvalues)](https://spin-arb.github.io/knuth-fascicles/concepts/matrix-tree-theorem/) | theorem | related | (provisional) | Wikidata item for the English Wikipedia article 'Laplacian matrix' (Wikidata Query Service, [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json)); match strength is a classification judgement |
 
+## Q776602
+
+Authority entry: [https://www.wikidata.org/wiki/Q776602](https://www.wikidata.org/wiki/Q776602)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2b/) | theorem | related | (provisional) | Wikidata item 'expander graph' (sparse graph used in the combinatorics branch of mathematics), enwiki sitelink en:Expander_graph, fetched from Special:EntityData rev 2455979121 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the restriction is to a bipartite expander |
+
+## Q777616
+
+Authority entry: [https://www.wikidata.org/wiki/Q777616](https://www.wikidata.org/wiki/Q777616)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Perfect digital invariant (PDI)](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/) | sequence | related | (provisional) | Wikidata item 'narcissistic number' (integer expressible as the sum of the (number of digits)th power of each of its digits), enwiki sitelink en:Narcissistic_number, fetched from Special:EntityData rev 2481126510 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the record lists narcissistic number as an alias, but the item fixes the power to the number of digits, a special case of the record's notion |
+
 ## Q786441
 
 Authority entry: [https://www.wikidata.org/wiki/Q786441](https://www.wikidata.org/wiki/Q786441)
@@ -1222,13 +1422,29 @@ Authority entry: [https://www.wikidata.org/wiki/Q786441](https://www.wikidata.or
 |---|---|---|---|---|
 | [Guo-Hall thinning automaton](https://spin-arb.github.io/knuth-fascicles/concepts/guo-hall-thinning/) | algorithm | related | (provisional) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Topological skeleton' is about Q786441 ('topological skeleton') ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## Q7961996
+
+Authority entry: [https://www.wikidata.org/wiki/Q7961996](https://www.wikidata.org/wiki/Q7961996)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/) | algorithm | close match | (provisional) | Wikidata item 'WalkSAT' (local search algorithm solving boolean satisfiability), enwiki sitelink en:WalkSAT, fetched from Special:EntityData rev 1622963979 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:WalkSAT facet (closeMatch) |
+
 ## Q798554
 
 Authority entry: [https://www.wikidata.org/wiki/Q798554](https://www.wikidata.org/wiki/Q798554)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2a/) | algorithm | broader external class | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: SAT by plain backtracking |
+| [Algorithm 7.2.2B (Basic backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2b/) | algorithm | broader external class | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: Algorithm B is Knuth's basic form of backtracking |
+| [Algorithm 7.2.2C (Four-letter commafree codes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2c/) | algorithm | broader external class | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: a backtrack program (relation implements:backtracking) |
+| [Algorithm 7.2.2L (Langford pairs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2l/) | algorithm | broader external class | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: a backtrack program (relation implements:backtracking) |
+| [Algorithm 7.2.2W (Walker's backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2w/) | algorithm | broader external class | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: Walker's organisation of backtracking |
 | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | technique | exact match | (observed) | Wikidata search API 2026-12-04: label 'backtracking', description 'class of algorithm' ([`research/inventory/concepts-backtracking/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-backtracking/authorities.tsv)); entity not pinned; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wqs.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json)), which gives 'backtracking \| class of algorithm'; match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
+| [Backtrack tree (search tree) and its profile](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-tree/) | mathematical-object | related | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the tree a backtrack program traverses |
+| [Progress reports and the completion estimate of a backtrack search](https://spin-arb.github.io/knuth-fascicles/concepts/progress-report/) | technique | related | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: progress of a backtrack search |
+| [Reversible memory: UNDO stack with stamping](https://spin-arb.github.io/knuth-fascicles/concepts/reversible-memory-stack/) | technique | related | (provisional) | Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: undoing state changes in backtracking |
 
 ## Q8069463
 
@@ -1236,6 +1452,7 @@ Authority entry: [https://www.wikidata.org/wiki/Q8069463](https://www.wikidata.o
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [Algorithm 7.2.2.1Z (dancing with ZDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1z/) | algorithm | related | (provisional) | Wikidata item 'Zero-suppressed decision diagram' (kind of binary decision diagram), enwiki sitelink en:Zero-suppressed_decision_diagram, fetched from Special:EntityData rev 2568977732 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: its output is a ZDD of all solutions |
 | [SIMPATH (ZDDs of simple paths)](https://spin-arb.github.io/knuth-fascicles/concepts/simpath/) | program | related | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Zero-suppressed decision diagram' is about Q8069463 ('Zero-suppressed decision diagram') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: zero-suppressed decision diagram, the structure it builds |
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | exact match | (observed) | Wikidata Query Service 2026-12-04: the English Wikipedia article 'Zero-suppressed decision diagram' is about Q8069463 ('Zero-suppressed decision diagram') ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wqs.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
@@ -1305,6 +1522,7 @@ Authority entry: [https://www.wikidata.org/wiki/Q85792806](https://www.wikidata.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.2.8P (Perfect digital invariants)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-8p/) | algorithm | related | (provisional) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Perfect digital invariant' is about Q85792806 ('perfect digital invariant') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: the numbers the algorithm finds |
+| [Perfect digital invariant (PDI)](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/) | sequence | exact match | (provisional) | Wikidata item 'perfect digital invariant' (number in a given number base that is the sum of its own digits each raised to a given power), enwiki sitelink en:Perfect_digital_invariant, fetched from Special:EntityData rev 2381254910 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Perfect_digital_invariant facet (exactMatch) |
 
 ## Q859174
 
@@ -1337,6 +1555,10 @@ Authority entry: [https://www.wikidata.org/wiki/Q875276](https://www.wikidata.or
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.2.2S (survey propagation SAT solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2s/) | algorithm | related | (observed) | Wikidata Query Service 2026-12-07: the English Wikipedia article 'Boolean satisfiability problem' is about Q875276 ('boolean satisfiability problem') ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: the problem the algorithm addresses; no Wikidata item for survey propagation as a method was found (entity search hits are untitled items, data/wikidata-entitysearch-2026-12-07.json); match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikidata Query Service 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wqs.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wqs.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
+| [Random k-SAT](https://spin-arb.github.io/knuth-fascicles/concepts/random-k-sat/) | mathematical-object | related | (provisional) | Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: random instances of satisfiability |
+| [Satisfiability (SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/satisfiability-problem/) | problem | exact match | (provisional) | Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: item of the record's en:Boolean_satisfiability_problem facet (exactMatch) |
+| [Satisfiability threshold (phase transition of random k-SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/sat-threshold/) | mathematical-object | related | (provisional) | Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the threshold between satisfiable and unsatisfiable random k-SAT |
+| [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/concepts/watched-literals/) | data-structure | related | (provisional) | Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: relation applied-to:satisfiability-problem |
 
 ## Q879126
 

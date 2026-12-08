@@ -74,11 +74,21 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 | [`err4f5.textxt:142`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-142) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 250, new copy following the displayed solutions in answer 109 | answer | Answer 109: adds Windsor's suggestion of an empty-cell item E, so MCC solutions with a bounded number of E's are connected or contain a cycle. | (observed) |
 | [`err4f5.textxt:211`](https://spin-arb.github.io/knuth-fascicles/errata/#err4f5-textxt-211) | [v4f5](https://spin-arb.github.io/knuth-fascicles/works/v4f5/) | p. 355, line 14 of answer 445 | typo | Answer 445: fixes the font span on 'MCC problem'. | (observed) |
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05B40`](https://zbmath.org/classification/?q=cc%3A05B40) Combinatorial aspects of packing and covering | broader external class | (provisional) | code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement |
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`90C10`](https://zbmath.org/classification/?q=cc%3A90C10) Integer programming | related | (provisional) | code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q1192100`](https://www.wikidata.org/wiki/Q1192100) | related | (provisional) | Wikidata item 'set cover problem' (classical problem in combinatorics), enwiki sitelink en:Set_cover_problem, fetched from Special:EntityData rev 2361565883 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: MCC contains the classical set cover problem |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Set_cover_problem`](https://en.wikipedia.org/wiki/Set_cover_problem) | related | (provisional) | enwiki sitelink of Wikidata Q1192100 ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); same match as the item: MCC contains the classical set cover problem |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

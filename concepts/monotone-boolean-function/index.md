@@ -34,8 +34,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Table 3: 2, 3, 6, 20, 168, 7581, 7828354 monotone functions for n = 0..6; Table 4: 2, 3, 5, 10, 30, 210, 16353 up to permutation.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.33
-- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); provisional): Recomputed: up to n = 5 exhaustively (7581 in 210 classes) and 7828354 at n = 6 as the number of pairs f0 \<= f1 of monotone 5-variable functions.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/burnside-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/burnside-output.txt); data/boolcount-n5-output.txt
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Recomputed: up to n = 5 exhaustively (7581 in 210 classes) and 7828354 at n = 6 as the number of pairs f0 \<= f1 of monotone 5-variable functions.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/burnside-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/burnside-output.txt); data/boolcount-n5-output.txt; second reading 2026-12-08: 7581, 210 and 7828354 re-read on p.33 and reproduced ([`research/verify/pf0b-content-second-reader/data/tables-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/tables-output.txt))
 
 ### Limitations
 
@@ -80,6 +80,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
 | [pf4a-trees](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4a-trees/) | `research/inventory/pf4a-trees/` | 9 observation, 4 next, 2 gap | 6 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

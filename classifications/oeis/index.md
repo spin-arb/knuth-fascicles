@@ -242,6 +242,14 @@ Authority entry: [https://oeis.org/A004003](https://oeis.org/A004003)
 |---|---|---|---|---|
 | [Zero-suppressed decision diagram (ZDD)](https://spin-arb.github.io/knuth-fascicles/concepts/zero-suppressed-decision-diagram/) | data-structure | related | (observed) | OEIS A004003 name read 2026-12-04: 'Number of domino tilings (or dimer coverings) of a 2n X 2n square.'; draft values among its terms: 12988816 (pf1b p.49) ([`research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/oeis-entries-2026-12-04.tsv)); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (OEIS entry JSON fetched 2026-12-08, digest in [`research/crosswalk/printed-facets-second-reader/data/pins.sha256`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/pins.sha256)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
+## A005188
+
+Authority entry: [https://oeis.org/A005188](https://oeis.org/A005188)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Perfect digital invariant (PDI)](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/) | sequence | related | (provisional) | OEIS A005188 'Armstrong (or pluperfect, or Plus Perfect, or narcissistic) numbers: m-digit nonnegative numbers equal to sum of the m-th powers of their digits.' (revision 192, fetched 2026-12-08T00:35:31Z, [`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json)); its terms include 153, the record's radix-10 example; match strength is a classification judgement: narcissistic (Armstrong) numbers, the special case where the power equals the number of digits; the record lists 'narcissistic number' as an alias |
+
 ## A006068
 
 Authority entry: [https://oeis.org/A006068](https://oeis.org/A006068)
@@ -372,6 +380,7 @@ Authority entry: [https://oeis.org/A023052](https://oeis.org/A023052)
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Algorithm 7.2.2.8P (Perfect digital invariants)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-8p/) | algorithm | related | (observed) | OEIS A023052 name read 2026-12-07: 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' ([`research/crosswalk/facetless-first-placements/data/oeis/A023052.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/oeis/A023052.json)); pf9b p.11 prints 153, 370, 371, 407 (order 3) and 8208 (order 4) as perfect digital invariants; all are terms of A023052 (data/oeis/A023052.json); OEIS counts each number once across orders and lists Knuth's order-100 example only if within its terms (not checked); second reading 2026-12-07 ([`research/crosswalk/oeis-facets-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/oeis-facets-second-reader/README.md)): 153, 370, 371, 407 and 8208 read on pf9b p.11 (fasc9b.ps.gz digest matches the registry) and all five are terms of A023052 in the oeisdata record |
+| [Perfect digital invariant (PDI)](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/) | sequence | close match | (provisional) | OEIS A023052 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (revision 105, fetched 2026-12-08T00:35:31Z, [`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json)); its terms include 153, the record's radix-10 example; match strength is a classification judgement: the record's concept is this sequence (sum of a fixed power of the digits); OEIS fixes radix 10 while the record's notion takes any radix, so closeMatch |
 
 ## A027686
 

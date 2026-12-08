@@ -61,7 +61,7 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=01192aa5e5e7">
+      <link rel="stylesheet" href="../../assets/stylesheets/kf.css?v=2b266ce6a6a6">
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
     
@@ -1323,6 +1323,10 @@
       
         
           
+        
+      
+        
+      
         
       
         
@@ -25682,6 +25686,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -26099,6 +26107,33 @@
     
   
   wikidata-7-2-1-generation
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research/crosswalk/wikidata-oeis-7-2-2-backtracking/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  wikidata-oeis-7-2-2-backtracking
 
     
   </span>
@@ -28305,6 +28340,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../research/verify/pf0b-content-second-reader/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  pf0b-content-second-reader
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../research/verify/v4a-printed-units-second-reader/" class="md-nav__link">
         
   
@@ -28810,7 +28872,7 @@
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--theorem" id="theorem-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#theorem-1" title="Link to this statement">theorem</a> Every positive threshold function of <i class="kf-v">n</i> variables is the pure majority <i class="kf-v">g</i>(x0, x1…xn) = &lt;x0^(a+<i class="kf-v">b</i>) x1^w1 … xn^wn&gt; (86) with x0 set to 0 or 1, so threshold functions of <i class="kf-v">n</i> variables come from the median-of-odd functions of <i class="kf-v">n</i> + 1 variables; the 12 monotone self-dual functions of Table 2 give all 20 positive threshold functions of three variables (87), and the self-dual majorities of answer 84 give all 150 of four variables.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.30</span></p></div><div class="kf-stmt kf-stmt--formula" id="formula-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#formula-1" title="Link to this statement">formula</a> &lt;<span class="arithmatex" data-src="0^a">\(0^{a}\)</span> <span class="arithmatex" data-src="1^b">\(1^{b}\)</span> x1^w1 … xn^wn&gt; = [<i class="kf-v">b</i> + w.x ≥ <i class="kf-v">b</i> + <i class="kf-v">t</i>] (81) with a = max(0, 2<i class="kf-v">t</i> − 1 − <i class="kf-v">w</i>), <i class="kf-v">b</i> = max(0, <i class="kf-v">w</i> + 1 − 2<i class="kf-v">t</i>), <i class="kf-v">w</i> = w1 + … + wn (82); one of a, <i class="kf-v">b</i> is 0, and the left side is a median of 2T − 1 values with T = <i class="kf-v">b</i> + <i class="kf-v">t</i> = max(<i class="kf-v">t</i>, <i class="kf-v">w</i> + 1 − <i class="kf-v">t</i>) (84); constants cancel in pairs (85).</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 29 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.29-30</span></p></div></div>
 
 <h3 id="content-cost">Cost and measurements<a class="headerlink" href="#content-cost" title="Permanent link">&para;</a></h3>
-<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Executed: (81)-(82) on 300 random positive cases; <i class="kf-v">b</i> = <span class="arithmatex" data-src="2^20">\(2^{20}\)</span> − 2<i class="kf-v">t</i> = 225028 for the 20-bit example; (89) equals the lexicographic test on all <span class="arithmatex" data-src="2^20">\(2^{20}\)</span> inputs (x20 has weight 0, a median of 2173 values); (88) on 64 inputs; 20 and 150 positive threshold functions of 3 and 4 variables by LP.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/readback-output.txt</code></a> (tools/readback.py)</span></p></div><div class="kf-stmt kf-stmt--data" id="data-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-2" title="Link to this statement">data</a> Table 3: 2, 4, 14, 104, 1882, 94572, 15028134 threshold functions for <i class="kf-v">n</i> = 0…6; Table 4 (permutation classes) 2, 4, 10, 34, 178, 1720, 590440; Table 5 (complementation/permutation classes) 1, 2, 3, 6, 15, 63, 567.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.33</span></p></div><div class="kf-stmt kf-stmt--data" id="data-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-3" title="Link to this statement">data</a> Recomputed for <i class="kf-v">n</i> ≤ 5: every threshold function is unate, so complementing its decreasing variables makes it positive; 3287 of the 7581 monotone 5-variable functions pass an LP feasibility test with margin 1 and their variable complementations give 94572 functions in 1720 and 63 classes, as printed; enumerating integer weights |wj| ≤ 5 reaches the same set while |wj| ≤ 4 reaches only 62572.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/boolcount-n5-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/boolcount-n5-output.txt</code></a>; tools/threshold5.py</span></p></div><div class="kf-stmt kf-stmt--data" id="data-4"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-4" title="Link to this statement">data</a> Independent extension: the least B such that every threshold function of <i class="kf-v">n</i> variables has integer weights with max |wj| ≤ B is 1, 1, 2, 3, 5 for <i class="kf-v">n</i> = 1…5; at <i class="kf-v">n</i> = 5 exactly 32000 functions need 5, for example [5x1 + 3x2 + 2x3 + 2x4 + x5 ≥ 9].</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/min_weights-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/min_weights-output.txt</code></a> (tools/min_weights.py)</span></p></div><div class="kf-stmt kf-stmt--data" id="data-5"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-5" title="Link to this statement">data</a> Answer 123: self-dual regular functions number 319,124 for <i class="kf-v">n</i> = 9 (Muroga, Tsuboi and Baugh 1967) and 1,214,554,343 for <i class="kf-v">n</i> = 10; for <i class="kf-v">n</i> &lt; 9 all are threshold functions, with 135 classes for <i class="kf-v">n</i> = 7 and 2470 for <i class="kf-v">n</i> = 8; the threshold test can be restricted to the majorization-minimal true vectors.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/exercises/">§7.1.1, answers</a>, p. 75 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.75</span></p></div></div>
+<div class="kf-stmts"><div class="kf-stmt kf-stmt--data" id="data-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-1" title="Link to this statement">data</a> Executed: (81)-(82) on 300 random positive cases; <i class="kf-v">b</i> = <span class="arithmatex" data-src="2^20">\(2^{20}\)</span> − 2<i class="kf-v">t</i> = 225028 for the 20-bit example; (89) equals the lexicographic test on all <span class="arithmatex" data-src="2^20">\(2^{20}\)</span> inputs (x20 has weight 0, a median of 2173 values); (88) on 64 inputs; 20 and 150 positive threshold functions of 3 and 4 variables by LP.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/readback-output.txt</code></a> (tools/readback.py)</span></p></div><div class="kf-stmt kf-stmt--data" id="data-2"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-2" title="Link to this statement">data</a> Table 3: 2, 4, 14, 104, 1882, 94572, 15028134 threshold functions for <i class="kf-v">n</i> = 0…6; Table 4 (permutation classes) 2, 4, 10, 34, 178, 1720, 590440; Table 5 (complementation/permutation classes) 1, 2, 3, 6, 15, 63, 567.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.33</span></p></div><div class="kf-stmt kf-stmt--data" id="data-3"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-3" title="Link to this statement">data</a> Recomputed for <i class="kf-v">n</i> ≤ 5: every threshold function is unate, so complementing its decreasing variables makes it positive; 3287 of the 7581 monotone 5-variable functions pass an LP feasibility test with margin 1 and their variable complementations give 94572 functions in 1720 and 63 classes, as printed; enumerating integer weights |wj| ≤ 5 reaches the same set while |wj| ≤ 4 reaches only 62572.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 33 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/boolcount-n5-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/boolcount-n5-output.txt</code></a>; tools/threshold5.py; second reading 2026-12-08: 3287 positive (LP), 94572, 1720, 63 and the |w| &lt;= 4 / 5 reach (62572 / 94572) reproduced (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/extras-output.txt" rel="noopener"><code>research/verify/pf0b-content-second-reader/data/extras-output.txt</code></a>, orb6-reach-output.txt, tables-output.txt); 3287 and the reach counts are not printed</span></p></div><div class="kf-stmt kf-stmt--data" id="data-4"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-4" title="Link to this statement">data</a> Independent extension: the least B such that every threshold function of <i class="kf-v">n</i> variables has integer weights with max |wj| ≤ B is 1, 1, 2, 3, 5 for <i class="kf-v">n</i> = 1…5; at <i class="kf-v">n</i> = 5 exactly 32000 functions need 5, for example [5x1 + 3x2 + 2x3 + 2x4 + x5 ≥ 9].</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/min_weights-output.txt" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/min_weights-output.txt</code></a> (tools/min_weights.py); second reading 2026-12-08: 1, 1, 2, 3, 5, the 32000 and the example reproduced (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/orb6-reach-output.txt" rel="noopener"><code>research/verify/pf0b-content-second-reader/data/orb6-reach-output.txt</code></a>, extras-output.txt); an extension, not printed</span></p></div><div class="kf-stmt kf-stmt--data" id="data-5"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#data-5" title="Link to this statement">data</a> Answer 123: self-dual regular functions number 319,124 for <i class="kf-v">n</i> = 9 (Muroga, Tsuboi and Baugh 1967) and 1,214,554,343 for <i class="kf-v">n</i> = 10; for <i class="kf-v">n</i> &lt; 9 all are threshold functions, with 135 classes for <i class="kf-v">n</i> = 7 and 2470 for <i class="kf-v">n</i> = 8; the threshold test can be restricted to the majorization-minimal true vectors.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/exercises/">§7.1.1, answers</a>, p. 75 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.75</span></p></div></div>
 
 <h3 id="content-examples">Examples<a class="headerlink" href="#content-examples" title="Permanent link">&para;</a></h3>
 <div class="kf-stmts"><div class="kf-stmt kf-stmt--example" id="example-1"><p class="kf-stmt__text"><a class="kf-stmt__kind" href="#example-1" title="Link to this statement">example</a> Equivalent weights: &lt;x1^2 x2^3 x3^5 x4^7 x5^11 x6^13&gt; = &lt;x1 x2^2 x3^2 x4^3 x5^4 x6^5&gt; (88); the 20-bit lexicographic test against (01100100100001111110)<span class="arithmatex" data-src="_2">\({}_{2}\)</span> is &lt;<span class="arithmatex" data-src="1^225028">\(1^{225028}\)</span> x1^524288 x2^262144 … x20&gt; and also the much smaller (89); exercise 103 finds minimum weights by linear programming.</p><p class="kf-stmt__src"><a href="../../works/pf0b/"><span class="kf-wid kf-fam-v4 kf-wid--draft">pf0b</span></a> <a href="../../works/pf0b/7.1.1/">§7.1.1</a>, p. 30 (draft pagination) · <span class="kf-st kf-st--observed" title="read in a pinned primary source">observed</span><span class="kf-stmt__ev"><span class="kf-detail__label">Evidence:</span> <a href="../../sources/#src-fasc0b-ps-gz">fasc0b.ps.gz</a> p.30</span></p></div></div>
@@ -28833,7 +28895,7 @@
 <h2 id="research">Research<a class="headerlink" href="#research" title="Permanent link">&para;</a></h2>
 <p class="kf-aside">Investigations whose working records this concept&#x27;s record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth&#x27;s text and from the canonical records.</p>
 
-<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/inventory/pf0b-boolean-basics/">pf0b-boolean-basics</a></td><td><code>research/inventory/pf0b-boolean-basics/</code></td><td>6 observation, 4 next, 2 operation</td><td>12</td></tr></tbody></table></div>
+<div class="kf-table-wrap" tabindex="0"><table class="kf-table"><thead><tr><th scope="col">Investigation</th><th scope="col">Record</th><th scope="col">Findings</th><th scope="col">Tools</th></tr></thead><tbody><tr><td><a href="../../research/inventory/pf0b-boolean-basics/">pf0b-boolean-basics</a></td><td><code>research/inventory/pf0b-boolean-basics/</code></td><td>6 observation, 4 next, 2 operation</td><td>12</td></tr><tr><td><a href="../../research/verify/pf0b-content-second-reader/">pf0b-content-second-reader</a></td><td><code>research/verify/pf0b-content-second-reader/</code></td><td>3 observation</td><td>5</td></tr></tbody></table></div>
 
 <h2 id="classifications">Classifications<a class="headerlink" href="#classifications" title="Permanent link">&para;</a></h2>
 <div class="kf-table-wrap" tabindex="0"><table class="kf-table kf-facets"><thead><tr><th scope="col" class="kf-id">Scheme</th><th scope="col" class="kf-id">Code</th><th scope="col">Match</th><th scope="col">Standing</th></tr></thead><tbody><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A06E30" rel="noopener"><code>06E30</code></a> Boolean functions</td><td>broader external class</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Boolean functions&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A94C11" rel="noopener"><code>94C11</code></a> Switching theory, applications of Boolean algebras to circuits and networks</td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Switching theory, applications of Boolean algebras to circuits and networks&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A92B20" rel="noopener"><code>92B20</code></a> Neural networks for/in biological studies, artificial life and related topics</td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Neural networks for/in biological studies, artificial life and related topics&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/msc2020/">MSC2020</a></td><td class="kf-id"><a href="https://zbmath.org/classification/?q=cc%3A90C05" rel="noopener"><code>90C05</code></a> Linear programming</td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> code and label &#x27;Linear programming&#x27; read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched again 2026-12-06 with the same digest); match strength is a classification judgement</td></tr><tr><td class="kf-id"><a href="../../classifications/oeis/">OEIS</a></td><td class="kf-id"><a href="https://oeis.org/A000609" rel="noopener"><code>A000609</code></a></td><td>related</td><td><span class="kf-st kf-st--provisional" title="a judgement or secondary source not yet checked by a second reader">provisional</span></td></tr><tr class="kf-detail"><td></td><td colspan="3"><span class="kf-detail__label">Evidence:</span> entry name &#x27;Number of threshold functions of n or fewer variables.&#x27; read in the OEIS JSON response of 2026-12-06 (<a href="https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis/A000609.json" rel="noopener"><code>research/inventory/pf0b-boolean-basics/data/oeis/A000609.json</code></a>); terms compared in data/oeis_match-output.txt; match strength is a judgement</td></tr></tbody></table></div>
@@ -28967,13 +29029,13 @@
     
       <script src="../../assets/javascripts/bundle.a2388154.min.js"></script>
       
-        <script src="../../assets/javascripts/find-core.js?v=01192aa5e5e7"></script>
+        <script src="../../assets/javascripts/find-core.js?v=2b266ce6a6a6"></script>
       
-        <script src="../../assets/javascripts/kf.js?v=01192aa5e5e7"></script>
+        <script src="../../assets/javascripts/kf.js?v=2b266ce6a6a6"></script>
       
         <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
       
-        <script src="../../assets/javascripts/katex.js?v=01192aa5e5e7"></script>
+        <script src="../../assets/javascripts/katex.js?v=2b266ce6a6a6"></script>
       
     
   </body>

@@ -34,10 +34,20 @@ Cut one pixel shape into a few pieces that reassemble into another, e.g. a squar
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`52C20`](https://zbmath.org/classification/?q=cc%3A52C20) Tilings in \(2\) dimensions (aspects of discrete geometry) | related | (provisional) | classification judgement; verify against a pinned MSC2020 file |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q5282744`](https://www.wikidata.org/wiki/Q5282744) | close match | (provisional) | Wikidata item 'dissection puzzle' (tiling puzzle where a set of pieces can be assembled in different ways to produce two or more distinct geometric shapes), enwiki sitelink en:Dissection_puzzle, fetched from Special:EntityData rev 2537694473 2026-12-08T00:39:59Z ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); match strength is a classification judgement: the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:Dissection_puzzle`](https://en.wikipedia.org/wiki/Dissection_puzzle) | close match | (provisional) | enwiki sitelink of Wikidata Q5282744 ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); same match as the item: the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form |
 
 A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

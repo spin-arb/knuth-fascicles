@@ -30,7 +30,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 11 (draft pagination); observed): Theorem H: f is a conjunction of Horn clauses iff f(x) = f(y) = 1 implies f(x AND y) = 1 (33).
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.11
 - **theorem** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); provisional): Derived and checked: the true-point sets of Horn functions are the AND-closed families of points; a nonempty AND-closed family either contains 1..1 or stays AND-closed when 1..1 is added, so Horn(n) = 2 \* M(n), M(n) the number of AND-closed families containing 1..1 (Moore families); Table 3's Horn row halved equals OEIS A102896 for n = 0..6, and the n \<= 5 values were recomputed exhaustively.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt); data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt); data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt; second reading 2026-12-08: the halving reproduced for n <= 4 and the Horn row for n <= 5 ([`research/verify/pf0b-content-second-reader/data/extras-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/extras-output.txt), tables-output.txt); OEIS A102896 not re-fetched
 
 ### Cost and measurements
 
@@ -86,6 +86,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

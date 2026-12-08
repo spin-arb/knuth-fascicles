@@ -35,7 +35,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 14 (draft pagination); observed): Seven comedians at five hotels over three days (37): 16 conflict constraints (38), the Krom clauses (39) and implications (40)-(41) contain the cycle (42) through u and NOT u, so the full schedule is impossible; dropping v removes 5 constraints and leaves 22 implications with the digraph of Fig. 6 (six strong components) and the solution tuwxyz = 110000.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.14-16
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 15 (draft pagination); provisional): Executed from the schedule (37) itself: 16 clauses, unsatisfiable (strong components and brute force); without v, 22 implications, 6 strong components, Tarjan-order assignment 110000; removing any one comedian other than w restores satisfiability.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: reproduced from my own encoding of (37) (16 clauses, unsatisfiable; without v 22 implications, 6 strong components and 110000 the only solution; dropping any comedian but w satisfiable; [`research/verify/pf0b-content-second-reader/data/readback2-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/readback2-output.txt)); the counts and 110000 are printed on pp.15-16, the dropping test is ours
 
 ## Where it is treated
 
@@ -60,6 +60,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

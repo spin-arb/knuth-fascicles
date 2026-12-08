@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "01192aa5e5e7cff8c29960d544016d0d9ba24901",
+ "generated_from": "2b266ce6a6a62878d92355e3c4f91ffe1fa54b02",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -144095,6 +144095,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2393251",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: relation implements:dancing-links"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Dancing_links",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2393251 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation implements:dancing-links"
     }
    ],
    "merged_into": "",
@@ -144204,6 +144218,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6424025",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Algorithm C extends Algorithm X (the item) to colours"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Knuth's_Algorithm_X",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Algorithm C extends Algorithm X (the item) to colours"
     }
    ],
    "merged_into": "",
@@ -144320,6 +144348,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2393251",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: dancing links for MCC problems"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Dancing_links",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2393251 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: dancing links for MCC problems"
     }
    ],
    "merged_into": "",
@@ -144408,6 +144450,34 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q380679",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'dynamic programming' (problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively), enwiki sitelink en:Dynamic_programming, fetched from Special:EntityData rev 2567766024 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the record describes Algorithm N as a dynamic program over item sets"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Dynamic_programming",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q380679 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the record describes Algorithm N as a dynamic program over item sets"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: counts exact covers"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Exact_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: counts exact covers"
     }
    ],
    "merged_into": "",
@@ -144504,6 +144574,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: preprocessing for exact covering"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Exact_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: preprocessing for exact covering"
     }
    ],
    "merged_into": "",
@@ -144578,6 +144662,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6424025",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the min-cost variant of Algorithm X (the item)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Knuth's_Algorithm_X",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the min-cost variant of Algorithm X (the item)"
     }
    ],
    "merged_into": "",
@@ -144858,6 +144956,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q8069463",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Zero-suppressed decision diagram' (kind of binary decision diagram), enwiki sitelink en:Zero-suppressed_decision_diagram, fetched from Special:EntityData rev 2568977732 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: its output is a ZDD of all solutions"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Zero-suppressed_decision_diagram",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q8069463 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: its output is a ZDD of all solutions"
     }
    ],
    "merged_into": "",
@@ -145002,6 +145114,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p28, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: SAT by plain backtracking"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: SAT by plain backtracking"
     }
    ],
    "merged_into": "",
@@ -145289,6 +145415,13 @@
      "match": "closeMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17008878",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Conflict-driven_clause_learning facet (closeMatch)"
     }
    ],
    "merged_into": "",
@@ -145439,6 +145572,13 @@
      "match": "closeMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2030088",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'DPLL algorithm' (algorithm for solving the CNF-SAT problem), enwiki sitelink en:DPLL_algorithm, fetched from Special:EntityData rev 2553235178 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:DPLL_algorithm facet (closeMatch)"
     }
    ],
    "merged_into": "",
@@ -145556,6 +145696,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p61, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1051925",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: relation implements:resolution-rule"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Resolution_(logic)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation implements:resolution-rule"
     }
    ],
    "merged_into": "",
@@ -145720,6 +145874,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p38, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2030088",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'DPLL algorithm' (algorithm for solving the CNF-SAT problem), enwiki sitelink en:DPLL_algorithm, fetched from Special:EntityData rev 2553235178 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the record calls Algorithm L a DPLL solver"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:DPLL_algorithm",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2030088 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the record calls Algorithm L a DPLL solver"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6674930",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the record names its lookahead procedure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Look-ahead_(backtracking)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6674930 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the record names its lookahead procedure"
     }
    ],
    "merged_into": "",
@@ -145815,6 +145997,13 @@
      "match": "closeMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q7961996",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'WalkSAT' (local search algorithm solving boolean satisfiability), enwiki sitelink en:WalkSAT, fetched from Special:EntityData rev 1622963979 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:WalkSAT facet (closeMatch)"
     }
    ],
    "merged_into": "",
@@ -145983,6 +146172,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6674930",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Algorithm X is Algorithm L's look-ahead procedure"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Look-ahead_(backtracking)",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6674930 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Algorithm X is Algorithm L's look-ahead procedure"
     }
    ],
    "merged_into": "",
@@ -146072,6 +146275,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p46, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6674930",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a second level of look-ahead"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Look-ahead_(backtracking)",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6674930 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a second level of look-ahead"
     }
    ],
    "merged_into": "",
@@ -147123,6 +147340,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)': heuristic stratification of search trees; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-07; placement is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1517706",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'stratified sampling' (type of sampling), enwiki sitelink en:Stratified_sampling, fetched from Special:EntityData rev 2530569639 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: alias 'stratified sampling of a backtrack tree'"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Stratified_sampling",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1517706 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: alias 'stratified sampling of a backtrack tree'"
     }
    ],
    "merged_into": "",
@@ -147361,6 +147592,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC2020 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Algorithm B is Knuth's basic form of backtracking"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Algorithm B is Knuth's basic form of backtracking"
     }
    ],
    "merged_into": "",
@@ -147482,6 +147727,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a backtrack program (relation implements:backtracking)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a backtrack program (relation implements:backtracking)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q16769588",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'comma-free code' (block code in which no concatenation of two codewords contains a valid codeword that overlaps both), enwiki sitelink en:Comma-free_code, fetched from Special:EntityData rev 2393742624 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the algorithm finds commafree codes"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Comma-free_code",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q16769588 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the algorithm finds commafree codes"
     }
    ],
    "merged_into": "",
@@ -147727,6 +148000,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a backtrack program (relation implements:backtracking)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a backtrack program (relation implements:backtracking)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q3503249",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Langford pairing' (Sequence of integers), enwiki sitelink en:Langford_pairing, fetched from Special:EntityData rev 2336042988 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the algorithm visits all Langford pairings"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Langford_pairing",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q3503249 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the algorithm visits all Langford pairings"
     }
    ],
    "merged_into": "",
@@ -147829,6 +148130,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Walker's organisation of backtracking"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Walker's organisation of backtracking"
     }
    ],
    "merged_into": "",
@@ -148671,6 +148986,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC2020 'Combinatorics in computer science'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the tree a backtrack program traverses"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the tree a backtrack program traverses"
     }
    ],
    "merged_into": "",
@@ -150049,6 +150378,13 @@
      "match": "exactMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4904180",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'bidirected graph' (graph whose edges are given independent directions at both ends), enwiki sitelink en:Bidirected_graph, fetched from Special:EntityData rev 2251503577 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Bidirected_graph facet (exactMatch)"
     }
    ],
    "merged_into": "",
@@ -151136,6 +151472,13 @@
      "match": "exactMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q480476",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Bombe' (codebreaking device created at Bletchley Park (United Kingdom)), enwiki sitelink en:Bombe, fetched from Special:EntityData rev 2514298469 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Bombe facet (exactMatch)"
     }
    ],
    "merged_into": "",
@@ -151391,22 +151734,22 @@
      "kind": "data",
      "text": "Recomputed: every printed value of Tables 3-5 for n <= 5 and (95)'s class sizes, from the definitions (exhaustively over all 2^32 functions at n = 5); for n = 6 every arbitrary, self-dual and canalizing entry of Tables 3-5 (Burnside's lemma over conjugacy classes, with canalizing functions by inclusion-exclusion over the 2n constant-cofactor events and a parity union-find), Table 3's monotone and both entries, and Table 5's both entry. No disagreement.",
      "at": "pf0b:p33",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt; data/table5_both-output.txt"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt; data/table5_both-output.txt; second reading 2026-12-08: every value of Tables 3-5 (p.33) and the class sizes of (95) (p.32) re-read in the pinned draft (text layer; fasc0b.ps.gz digest checked) and reproduced by independent code (lists by top-variable splitting, explicit orbits, Burnside with signed union-find and inclusion-exclusion; research/verify/pf0b-content-second-reader/data/tables-output.txt, extras-output.txt)"
     },
     {
      "kind": "data",
      "text": "The row 'both' means different things in different tables: in Tables 3 and 4 it counts monotone self-dual functions (2646 and 30 at n = 6, OEIS A008840 for Table 4), but in Table 5 it counts self-dual threshold functions (21 classes at n = 6, OEIS A001532, which continues with answer 123's 135 and 2470). The two readings agree for n <= 5 and split at n = 6, where 1684 of the 2646 monotone self-dual functions are threshold, in 21 classes. Answer 123 supports the Table 5 reading.",
      "at": "pf0b:p33",
      "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/table5_both-output.txt; data/oeis_match-output.txt"
+     "evidence": "research/inventory/pf0b-boolean-basics/data/table5_both-output.txt; data/oeis_match-output.txt; second reading 2026-12-08: reproduced independently (2646 monotone self-dual, 1684 threshold among them, 30 and 21 S6-classes, 21 NPN classes; research/verify/pf0b-content-second-reader/data/orb6-classes-*.txt); the reading of 'both' remains an interpretation, not printed"
     },
     {
      "kind": "formula",
      "text": "Horn(n) = 2 M(n), M the number of Moore families (OEIS A102896), and the Table 3 and Table 5 arbitrary rows equal OEIS A000609 (threshold) and A000370 (NPN classes) terms.",
      "at": "pf0b:p33",
      "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt"
+     "evidence": "research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt; second reading 2026-12-08: Horn = 2 x (AND-closed families containing 1..1) reproduced for n <= 4 (research/verify/pf0b-content-second-reader/data/extras-output.txt); the OEIS identifications were not re-fetched"
     },
     {
      "kind": "limitation",
@@ -151554,7 +151897,7 @@
      "text": "Recomputed: the maximal subcubes of (28) are *100, *111, 0*00, 000*, 11** (position order wxyz) and no 3 of them cover the 8 points, so the minimum DNF has exactly 4 terms.",
      "at": "pf0b:p8",
      "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (29) re-read on a render of p.8 and the five maximal subcubes and the least cover of 4 reproduced (research/verify/pf0b-content-second-reader/data/readback2-output.txt); minimality is not printed"
     },
     {
      "kind": "limitation",
@@ -151574,8 +151917,8 @@
      "kind": "data",
      "text": "Executed: (32) is unsatisfiable, each 7-subset has exactly 2 solutions, and the first seven force x1x2x3 = 001.",
      "at": "pf0b:p10",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (32) read on a 300 dpi render of p.10; unsatisfiability, two solutions for each 7-subset and the forced 001 reproduced (research/verify/pf0b-content-second-reader/data/readback2-output.txt)"
     }
    ],
    "relations": [
@@ -152429,6 +152772,13 @@
      "match": "exactMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q127513779",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'counterexample-guided abstraction refinement' (technique for symbolic model checking and logic calculi), enwiki sitelink en:Counterexample-guided_abstraction_refinement, fetched from Special:EntityData rev 2565323503 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Counterexample-guided_abstraction_refinement facet (exactMatch)"
     }
    ],
    "merged_into": "",
@@ -152836,6 +153186,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p63, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4839679",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backjumping' (in backtracking algorithms, technique that reduces search space), enwiki sitelink en:Backjumping, fetched from Special:EntityData rev 2565083233 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: alias 'backjumping'"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backjumping",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4839679 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: alias 'backjumping'"
     }
    ],
    "merged_into": "",
@@ -152941,6 +153305,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p71, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17008878",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: relation applied-to:conflict-driven-clause-learning"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Conflict-driven_clause_learning",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q17008878 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation applied-to:conflict-driven-clause-learning"
     }
    ],
    "merged_into": "",
@@ -152971,6 +153349,13 @@
      "match": "exactMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5148529",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Color-coding' (computer science and graph theory method), enwiki sitelink en:Color-coding, fetched from Special:EntityData rev 2183634585 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Color-coding facet (exactMatch); the record notes that the subsection body is not yet written, so the match rests on the heading alone"
     }
    ],
    "merged_into": "",
@@ -153553,6 +153938,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p62, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17008878",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is CDCL, the record's concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Conflict-driven_clause_learning",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q17008878 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is CDCL, the record's concept"
     }
    ],
    "merged_into": "",
@@ -156037,6 +156436,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "classification judgement; verify against a pinned MSC2020 file"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q5282744",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'dissection puzzle' (tiling puzzle where a set of pieces can be assembled in different ways to produce two or more distinct geometric shapes), enwiki sitelink en:Dissection_puzzle, fetched from Special:EntityData rev 2537694473 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Dissection_puzzle",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q5282744 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is the dissection puzzle (pieces reassembled into another shape); the record is its pixel form"
     }
    ],
    "merged_into": "",
@@ -156378,6 +156791,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Design and analysis of algorithms → Algorithm design techniques → Backtracking' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p32, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2030088",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'DPLL algorithm' (algorithm for solving the CNF-SAT problem), enwiki sitelink en:DPLL_algorithm, fetched from Special:EntityData rev 2553235178 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is the DPLL algorithm, the record's concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:DPLL_algorithm",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q2030088 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is the DPLL algorithm, the record's concept"
     }
    ],
    "merged_into": "",
@@ -156727,6 +157154,13 @@
      "match": "exactMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q150758",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Enigma' (German cipher machine), enwiki sitelink en:Enigma_machine, fetched from Special:EntityData rev 2546751082 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Enigma_machine facet (exactMatch)"
     }
    ],
    "merged_into": "",
@@ -156994,6 +157428,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: necessary conditions for exact cover problems"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Exact_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: necessary conditions for exact cover problems"
     }
    ],
    "merged_into": "",
@@ -158994,7 +159442,7 @@
      "text": "Derived and checked: the true-point sets of Horn functions are the AND-closed families of points; a nonempty AND-closed family either contains 1..1 or stays AND-closed when 1..1 is added, so Horn(n) = 2 * M(n), M(n) the number of AND-closed families containing 1..1 (Moore families); Table 3's Horn row halved equals OEIS A102896 for n = 0..6, and the n <= 5 values were recomputed exhaustively.",
      "at": "pf0b:p33",
      "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt; data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt"
+     "evidence": "research/inventory/pf0b-boolean-basics/data/oeis_match-output.txt; data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt; second reading 2026-12-08: the halving reproduced for n <= 4 and the Horn row for n <= 5 (research/verify/pf0b-content-second-reader/data/extras-output.txt, tables-output.txt); OEIS A102896 not re-fetched"
     }
    ],
    "relations": [
@@ -159130,6 +159578,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Graph theory (including graph drawing) in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17098063",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'implication graph' (directed graph representing a Boolean expression), enwiki sitelink en:Implication_graph, fetched from Special:EntityData rev 2393738924 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is the implication graph of 2-CNF clauses, the record's concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Implication_graph",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q17098063 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is the implication graph of 2-CNF clauses, the record's concept"
     }
    ],
    "merged_into": "",
@@ -159601,8 +160063,8 @@
      "kind": "data",
      "text": "Recomputed exhaustively from the median-closure test for n <= 5 (all 2^32 functions at n = 5): 224716 functions in 3028 permutation classes, as printed; for n <= 3 the median-closed sets coincide with the sets definable by conjunctions of clauses of at most two literals.",
      "at": "pf0b:p33",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt, data/boolcount-n5-output.txt, data/burnside-output.txt; second reading 2026-12-08: 224716 and 3028 re-read on p.33 and reproduced by top-variable splitting (not by testing all 2^32 functions); 2CNF-definable = median-closed for n <= 3 reproduced (research/verify/pf0b-content-second-reader/data/tables-output.txt, extras-output.txt)"
     }
    ],
    "relations": [
@@ -160266,6 +160728,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6424025",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: concerns the MRV search tree of Algorithm X (the item)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Knuth's_Algorithm_X",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: concerns the MRV search tree of Algorithm X (the item)"
     }
    ],
    "merged_into": "",
@@ -160329,6 +160805,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p58, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1051925",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a bound on resolution refutations"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Resolution_(logic)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a bound on resolution refutations"
     }
    ],
    "merged_into": "",
@@ -160742,6 +161232,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p40, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6674930",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Look-ahead' (subprocedure that attempts to predict the effects of choosing a branching variable to evaluate or one of its values), enwiki sitelink en:Look-ahead_(backtracking), fetched from Special:EntityData rev 2257021446 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is look-ahead in backtracking (predicting a branch's effect); the record is its SAT form"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Look-ahead_(backtracking)",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6674930 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is look-ahead in backtracking (predicting a branch's effect); the record is its SAT form"
     }
    ],
    "merged_into": "",
@@ -161591,6 +162095,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1192100",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'set cover problem' (classical problem in combinatorics), enwiki sitelink en:Set_cover_problem, fetched from Special:EntityData rev 2361565883 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: MCC contains the classical set cover problem"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Set_cover_problem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1192100 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: MCC contains the classical set cover problem"
     }
    ],
    "merged_into": "",
@@ -161756,8 +162274,8 @@
      "kind": "data",
      "text": "Checked on bits exhaustively: (50)-(55), (64), (65) for s <= 6 and (67) for m = 2, 3.",
      "at": "pf0b:p19",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (50)-(55), (64), (65) for s <= 6 and (67) for m <= 4 re-read on pp.19-22 and checked on bits (research/verify/pf0b-content-second-reader/data/readback2-output.txt)"
     }
    ],
    "relations": [
@@ -162110,6 +162628,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: exact cover with option costs"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Exact_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: exact cover with option costs"
     }
    ],
    "merged_into": "",
@@ -162458,8 +162990,8 @@
      "kind": "data",
      "text": "Recomputed: up to n = 5 exhaustively (7581 in 210 classes) and 7828354 at n = 6 as the number of pairs f0 <= f1 of monotone 5-variable functions.",
      "at": "pf0b:p33",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/burnside-output.txt; data/boolcount-n5-output.txt"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/burnside-output.txt; data/boolcount-n5-output.txt; second reading 2026-12-08: 7581, 210 and 7828354 re-read on p.33 and reproduced (research/verify/pf0b-content-second-reader/data/tables-output.txt)"
     }
    ],
    "relations": [
@@ -163391,6 +163923,13 @@
      "match": "closeMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q623317",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Eight queens puzzle' (mathematical chess problem of placing eight chess queens on an 8×8 chessboard so that no two queens threaten each other), enwiki sitelink en:Eight_queens_puzzle, fetched from Special:EntityData rev 2559598561 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Eight_queens_puzzle facet (closeMatch)"
     }
    ],
    "merged_into": "",
@@ -165734,6 +166273,41 @@
      "match": "exactMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q85792806",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'perfect digital invariant' (number in a given number base that is the sum of its own digits each raised to a given power), enwiki sitelink en:Perfect_digital_invariant, fetched from Special:EntityData rev 2381254910 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Perfect_digital_invariant facet (exactMatch)"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q777616",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'narcissistic number' (integer expressible as the sum of the (number of digits)th power of each of its digits), enwiki sitelink en:Narcissistic_number, fetched from Special:EntityData rev 2481126510 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the record lists narcissistic number as an alias, but the item fixes the power to the number of digits, a special case of the record's notion"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Narcissistic_number",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q777616 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the record lists narcissistic number as an alias, but the item fixes the power to the number of digits, a special case of the record's notion"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A023052",
+     "match": "closeMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A023052 'Perfect Digital Invariants: numbers that are the sum of some fixed power of their digits.' (revision 105, fetched 2026-12-08T00:35:31Z, research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json); its terms include 153, the record's radix-10 example; match strength is a classification judgement: the record's concept is this sequence (sum of a fixed power of the digits); OEIS fixes radix 10 while the record's notion takes any radix, so closeMatch"
+    },
+    {
+     "scheme": "oeis",
+     "code": "A005188",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "OEIS A005188 'Armstrong (or pluperfect, or Plus Perfect, or narcissistic) numbers: m-digit nonnegative numbers equal to sum of the m-th powers of their digits.' (revision 192, fetched 2026-12-08T00:35:31Z, research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json); its terms include 153, the record's radix-10 example; match strength is a classification judgement: narcissistic (Armstrong) numbers, the special case where the power equals the number of digits; the record lists 'narcissistic number' as an alias"
     }
    ],
    "merged_into": "",
@@ -166622,6 +167196,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item split of an exact cover problem"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Exact_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item split of an exact cover problem"
     }
    ],
    "merged_into": "",
@@ -166952,6 +167540,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: progress of a backtrack search"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: progress of a backtrack search"
     }
    ],
    "merged_into": "",
@@ -167012,6 +167614,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Computational aspects of satisfiability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p29, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q14235582",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'literal' (in logic, atomic formula (atom) or its negation), enwiki sitelink en:Literal_(mathematical_logic), fetched from Special:EntityData rev 2526610921 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a pure literal is a literal (the record's definition)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Literal_(mathematical_logic)",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q14235582 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a pure literal is a literal (the record's definition)"
     }
    ],
    "merged_into": "",
@@ -167488,6 +168104,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p47, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q875276",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: random instances of satisfiability"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Boolean_satisfiability_problem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q875276 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: random instances of satisfiability"
     }
    ],
    "merged_into": "",
@@ -168208,6 +168838,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1051925",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a refutation built from resolution steps (the item)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Resolution_(logic)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a refutation built from resolution steps (the item)"
     }
    ],
    "merged_into": "",
@@ -168334,6 +168978,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Computing methodologies → Symbolic and algebraic manipulation → Symbolic and algebraic algorithms → Theorem proving algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p54, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1051925",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is resolution as a rule of inference, the record's concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Resolution_(logic)",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is resolution as a rule of inference, the record's concept"
     }
    ],
    "merged_into": "",
@@ -168494,6 +169152,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "MSC2020 'Data structures'; code and label verified in research/inventory/concepts-backtracking/authorities.tsv (msc2020); match strength is our judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q798554",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: undoing state changes in backtracking"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Backtracking",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: undoing state changes in backtracking"
     }
    ],
    "merged_into": "",
@@ -168971,6 +169643,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p71, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1307834",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Unit propagation' (procedure of automated theorem proving), enwiki sitelink en:Unit_propagation, fetched from Special:EntityData rev 1752527097 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: reverse unit propagation"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Unit_propagation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1307834 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: reverse unit propagation"
     }
    ],
    "merged_into": "",
@@ -169064,6 +169750,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "entry name 'Number of elements merged by bottom-up merge sort.'; quoted terms compared with the entry data in research/crosswalk/oeis-named-sequences/data/oeis/id-A182105.json (oeis.org JSON, sha256 864152db302f…, 2026-12-07): entry is the reluctant doubling (Luby) sequence: its references cite pre-fascicle 6A Section 7.2.2.2 eq. (97) and Fascicle 6 eq. (130), and its links Luby, Sinclair and Zuckerman 1993; match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q17008878",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: restarts in CDCL"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Conflict-driven_clause_learning",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q17008878 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: restarts in CDCL"
     }
    ],
    "merged_into": "",
@@ -169176,6 +169876,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p50, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q875276",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the threshold between satisfiable and unsatisfiable random k-SAT"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Boolean_satisfiability_problem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q875276 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the threshold between satisfiable and unsatisfiable random k-SAT"
     }
    ],
    "merged_into": "",
@@ -169286,6 +170000,13 @@
      "match": "exactMatch",
      "standing": "provisional",
      "evidence": "title judgement; verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q875276",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Boolean_satisfiability_problem facet (exactMatch)"
     }
    ],
    "merged_into": "",
@@ -169537,8 +170258,8 @@
      "kind": "data",
      "text": "Recomputed: self-dual counts and their permutation and complementation classes (Tables 4, 5: 1088 and 83 at n = 5; 6385408 and 109950 at n = 6) by Burnside's lemma with parity union-find; the monotone self-dual 2646 at n = 6 by counting monotone 5-variable f0 with f0 <= dual(f0).",
      "at": "pf0b:p33",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/burnside-output.txt"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/burnside-output.txt; second reading 2026-12-08: 1088, 83, 6385408, 109950 and 2646 re-read on p.33 and reproduced by Burnside with a signed union-find and by f0 <= dual(f0) (research/verify/pf0b-content-second-reader/data/tables-output.txt)"
     }
    ],
    "relations": [
@@ -171772,8 +172493,8 @@
      "kind": "data",
      "text": "Executed: (91) for all 13 weights with the printed counts; (92) for m = 1..4 on all inputs.",
      "at": "pf0b:p31",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (91) and (92) read on 300 dpi renders of pp.31-32; (91) on all 4096 inputs with the printed 13 counts, (92) for m = 1..4 (research/verify/pf0b-content-second-reader/data/readback2-output.txt)"
     }
    ],
    "relations": [
@@ -172107,8 +172828,8 @@
      "kind": "data",
      "text": "(67) checked on bits for m = 2, 3.",
      "at": "pf0b:p22",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: (67) re-read on p.22 and checked on bits for m = 2, 3, 4 (research/verify/pf0b-content-second-reader/data/readback2-output.txt)"
     }
    ],
    "relations": [
@@ -172326,8 +173047,8 @@
      "kind": "data",
      "text": "Checked: for n <= 3 the AND-closed sets equal the sets definable by conjunctions of Horn clauses (exhaustive), and AND-closure counts reproduce Table 3's Horn row for n <= 5.",
      "at": "pf0b:p11",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt; second reading 2026-12-08: reproduced (Horn-CNF-definable = AND-closed for n <= 3; the Horn row of Table 3 for n <= 5 by top-variable splitting; research/verify/pf0b-content-second-reader/data/extras-output.txt, tables-output.txt)"
     }
    ],
    "relations": [
@@ -172403,7 +173124,7 @@
      "text": "Executed from the schedule (37) itself: 16 clauses, unsatisfiable (strong components and brute force); without v, 22 implications, 6 strong components, Tarjan-order assignment 110000; removing any one comedian other than w restores satisfiability.",
      "at": "pf0b:p15",
      "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: reproduced from my own encoding of (37) (16 clauses, unsatisfiable; without v 22 implications, 6 strong components and 110000 the only solution; dropping any comedian but w satisfiable; research/verify/pf0b-content-second-reader/data/readback2-output.txt); the counts and 110000 are printed on pp.15-16, the dropping test is ours"
     }
    ],
    "relations": [
@@ -172490,8 +173211,8 @@
      "kind": "example",
      "text": "Executed: the nested construction equals <vwxyz> on all 32 inputs and, as a formula, has 2046 = 2^11 - 2 median nodes (each step costs 2 + 2*size of the previous one); (49), (47) for s <= 6 and (65) checked exhaustively.",
      "at": "pf0b:p18",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: g10 = <vwxyz> on all 32 inputs, 2046 printed on p.18 and reproduced, (47), (49), (65) checked (research/verify/pf0b-content-second-reader/data/readback2-output.txt)"
     }
    ],
    "relations": [
@@ -172625,8 +173346,8 @@
      "kind": "data",
      "text": "Checked: median-closed sets equal 2-clause-definable sets for n <= 3 and the median-closure counts reproduce Table 3's Krom row for n <= 5.",
      "at": "pf0b:p26",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt; data/boolcount-n5-output.txt"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/tables_small-output.txt; data/boolcount-n5-output.txt; second reading 2026-12-08: reproduced (2CNF-definable = median-closed for n <= 3; the Krom row for n <= 5 by top-variable splitting; research/verify/pf0b-content-second-reader/data/extras-output.txt, tables-output.txt)"
     }
    ],
    "relations": [
@@ -172701,8 +173422,8 @@
      "kind": "data",
      "text": "Checked exhaustively: every threshold function of 3 and of 4 variables has Chow parameters shared by no other function.",
      "at": "pf0b:p31",
-     "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py)"
+     "standing": "observed",
+     "evidence": "research/inventory/pf0b-boolean-basics/data/readback-output.txt (tools/readback.py); second reading 2026-12-08: Theorem T re-read on p.31 and the n = 3, 4 instances reproduced with LP threshold tests (research/verify/pf0b-content-second-reader/data/extras-output.txt)"
     }
    ],
    "relations": [
@@ -174640,6 +175361,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q6424025",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: bounds the search tree of Algorithm X (the item)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Knuth's_Algorithm_X",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: bounds the search tree of Algorithm X (the item)"
     }
    ],
    "merged_into": "",
@@ -174717,6 +175452,20 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a theorem on solutions of exact cover problems"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Exact_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a theorem on solutions of exact cover problems"
     }
    ],
    "merged_into": "",
@@ -174813,6 +175562,34 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p59, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q188276",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'pigeonhole principle' (mathematical lemma that, if 𝑛 items are put into 𝑚 containers, with 𝑛>𝑚, then at least one container must contain more than one item), enwiki sitelink en:Pigeonhole_principle, fetched from Special:EntityData rev 2555854446 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: restricted pigeonhole clauses"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Pigeonhole_principle",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q188276 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: restricted pigeonhole clauses"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q776602",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'expander graph' (sparse graph used in the combinatorics branch of mathematics), enwiki sitelink en:Expander_graph, fetched from Special:EntityData rev 2455979121 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the restriction is to a bipartite expander"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Expander_graph",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q776602 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the restriction is to a bipartite expander"
     }
    ],
    "merged_into": "",
@@ -174937,6 +175714,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "code and label 'Random graphs (graph-theoretic aspects)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p52, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4596967",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item '2-satisfiability' (theoretical computer science problem), enwiki sitelink en:2-satisfiability, fetched from Special:EntityData rev 2565954515 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the threshold of random 2SAT"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:2-satisfiability",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4596967 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the threshold of random 2SAT"
     }
    ],
    "merged_into": "",
@@ -175025,6 +175816,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p70, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1307834",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Unit propagation' (procedure of automated theorem proving), enwiki sitelink en:Unit_propagation, fetched from Special:EntityData rev 1752527097 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the certificate is checkable by unit propagation"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Unit_propagation",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1307834 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the certificate is checkable by unit propagation"
     }
    ],
    "merged_into": "",
@@ -175107,6 +175912,20 @@
      "match": "broadMatch",
      "standing": "observed",
      "evidence": "concept 'Theory of computation → Computational complexity and cryptography → Proof complexity' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p56, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1051925",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'resolution' (in logic, rule of inference), enwiki sitelink en:Resolution_(logic), fetched from Special:EntityData rev 2463938210 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: relation requires:resolution-rule"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Resolution_(logic)",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1051925 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation requires:resolution-rule"
     }
    ],
    "merged_into": "",
@@ -175527,14 +176346,14 @@
      "text": "Recomputed for n <= 5: every threshold function is unate, so complementing its decreasing variables makes it positive; 3287 of the 7581 monotone 5-variable functions pass an LP feasibility test with margin 1 and their variable complementations give 94572 functions in 1720 and 63 classes, as printed; enumerating integer weights |wj| <= 5 reaches the same set while |wj| <= 4 reaches only 62572.",
      "at": "pf0b:p33",
      "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/boolcount-n5-output.txt; tools/threshold5.py"
+     "evidence": "research/inventory/pf0b-boolean-basics/data/boolcount-n5-output.txt; tools/threshold5.py; second reading 2026-12-08: 3287 positive (LP), 94572, 1720, 63 and the |w| <= 4 / 5 reach (62572 / 94572) reproduced (research/verify/pf0b-content-second-reader/data/extras-output.txt, orb6-reach-output.txt, tables-output.txt); 3287 and the reach counts are not printed"
     },
     {
      "kind": "data",
      "text": "Independent extension: the least B such that every threshold function of n variables has integer weights with max |wj| <= B is 1, 1, 2, 3, 5 for n = 1..5; at n = 5 exactly 32000 functions need 5, for example [5x1 + 3x2 + 2x3 + 2x4 + x5 >= 9].",
      "at": "pf0b:p30",
      "standing": "provisional",
-     "evidence": "research/inventory/pf0b-boolean-basics/data/min_weights-output.txt (tools/min_weights.py)"
+     "evidence": "research/inventory/pf0b-boolean-basics/data/min_weights-output.txt (tools/min_weights.py); second reading 2026-12-08: 1, 1, 2, 3, 5, the 32000 and the example reproduced (research/verify/pf0b-content-second-reader/data/orb6-reach-output.txt, extras-output.txt); an extension, not printed"
     },
     {
      "kind": "data",
@@ -175799,8 +176618,8 @@
      "scheme": "wikipedia",
      "code": "en:Transfer-matrix_method",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "title judgement; verify the article exists and matches"
+     "standing": "unknown",
+     "evidence": "this title now belongs to Wikidata Q130544104, described as a Wikimedia disambiguation page (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/wikidata-pages-lookup.json, 2026-12-08T00:39:59Z), so the article is not the record's concept; no enwiki article on the combinatorial method was found (titles tried in data/titles-2.txt); the statistical-mechanics article (Q7833983) is a different technique. Earlier evidence: title judgement; verify the article exists and matches"
     }
    ],
    "merged_into": "",
@@ -176203,6 +177022,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q4596967",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item '2-satisfiability' (theoretical computer science problem), enwiki sitelink en:2-satisfiability, fetched from Special:EntityData rev 2565954515 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is 2-satisfiability, the record's concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:2-satisfiability",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q4596967 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is 2-satisfiability, the record's concept"
     }
    ],
    "merged_into": "",
@@ -176440,6 +177273,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q1307834",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'Unit propagation' (procedure of automated theorem proving), enwiki sitelink en:Unit_propagation, fetched from Special:EntityData rev 1752527097 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item is unit propagation, the record's concept"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Unit_propagation",
+     "match": "exactMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q1307834 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is unit propagation, the record's concept"
     }
    ],
    "merged_into": "",
@@ -176687,6 +177534,20 @@
      "match": "relatedMatch",
      "standing": "observed",
      "evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-04); match strength is a classification judgement; second reading (crosswalk pf6a-msc-ccs-second-reading): code and scope re-read in the pinned file, concept read on pf6a:p31, match agreed"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q875276",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: relation applied-to:satisfiability-problem"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Boolean_satisfiability_problem",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q875276 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation applied-to:satisfiability-problem"
     }
    ],
    "merged_into": "",
@@ -176873,6 +177734,13 @@
      "match": "broadMatch",
      "standing": "provisional",
      "evidence": "title judgement (a word square is the square, symmetric special case); verify the article exists and matches"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q2940408",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'word square' (reads both horizonally and vertically), enwiki sitelink en:Word_square, fetched from Special:EntityData rev 2498781225 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Word_square facet (broadMatch)"
     }
    ],
    "merged_into": "",
@@ -177108,6 +177976,20 @@
      "match": "relatedMatch",
      "standing": "provisional",
      "evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+    },
+    {
+     "scheme": "wikidata",
+     "code": "Q388260",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: XCC contains ordinary exact cover (the item is narrower)"
+    },
+    {
+     "scheme": "wikipedia",
+     "code": "en:Exact_cover",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: XCC contains ordinary exact cover (the item is narrower)"
     }
    ],
    "merged_into": "",
@@ -222849,6 +223731,60 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/"
   },
   {
+   "path": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/",
+   "programme": "classification-crosswalk",
+   "title": "wikidata-oeis-7-2-2-backtracking: investigation log (append-only)",
+   "log": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Of 76 Section 7.2.2 concept records without a Wikidata facet (excluding 15 held constraint-satisfaction records), 62 now have one (68 facets: 12 mirroring an existing Wikipedia facet, 56 new: 6 exactMatch, 2 closeMatch, 10 broadMatch, 38 relatedMatch); 14 have no fitting item",
+     "evidence": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/placements.tsv; data/items-20261208.json",
+     "assumptions": "match strengths are classification judgements (provisional); search by enwiki title only"
+    },
+    {
+     "kind": "observation",
+     "statement": "The enwiki title Transfer-matrix_method is now a disambiguation page (Wikidata Q130544104); the transfer-matrix-method record's closeMatch to it is set to standing unknown",
+     "evidence": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/wikidata-pages-lookup.json",
+     "assumptions": "as of 2026-12-08"
+    },
+    {
+     "kind": "observation",
+     "statement": "The queen-bee counts H(0..14) stated in pf5b p.27 agree term by term with OEIS A099152",
+     "evidence": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json; inventory/concepts/n-queens-problem.toml",
+     "assumptions": "none; not written as a facet because it counts a relaxation, not n-queens instances"
+    },
+    {
+     "kind": "observation",
+     "statement": "The 4860 ways for five queens to dominate the 8 x 8 board (pf5c p.30) is A002564(8)",
+     "evidence": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json",
+     "assumptions": "a count of an example, not of the MCC problem"
+    },
+    {
+     "kind": "observation",
+     "statement": "Theorem 7.2.2.1E's doomsday values D(0..21) (pf5c p.36) have no OEIS match",
+     "evidence": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/oeis-20261208.json",
+     "assumptions": "OEIS search of 2026-12-08"
+    },
+    {
+     "kind": "obstruction",
+     "statement": "The Wikidata Query Service and the Wikimedia Action APIs answered HTTP 429 from this host on 2026-12-08; single-entity page endpoints still answered",
+     "evidence": "research/crosswalk/wikidata-oeis-7-2-2-backtracking/LOG.md attempts 1-2",
+     "assumptions": "may be transient (an outage rule)"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/accuracy_check.py",
+    "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/check_cues.py",
+    "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/items.py",
+    "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/lookup.py",
+    "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/lookup_pages.py",
+    "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/oeis.py",
+    "research/crosswalk/wikidata-oeis-7-2-2-backtracking/tools/write_facets.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/"
+  },
+  {
    "path": "research/errata/all4a-pre-resolution/",
    "programme": "errata-resolution",
    "title": "errata-resolution--all4a-pre-resolution: Knuth's earliest Volume 4A errata (2011 to Feb 2022), resolved",
@@ -226334,6 +227270,40 @@
     "research/verify/oeis-named-sequences-second-reader/tools/fetch.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/oeis-named-sequences-second-reader/"
+  },
+  {
+   "path": "research/verify/pf0b-content-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--pf0b-content-second-reader",
+   "log": "research/verify/pf0b-content-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "An independent recomputation of pf0b Tables 3-5 (Section 7.1.1 draft, p.33), sharing no code with the first reading, reproduces every printed value for n <= 5 and, at n = 6, the arbitrary, self-dual and canalizing entries of all three tables, Table 3's monotone (7,828,354) and both (2,646), and Table 5's both (21). Horn and Krom rows were built by splitting on the top variable rather than by testing all 2^32 functions; classes by explicit orbits and by Burnside with a signed union-find.",
+     "evidence": "research/verify/pf0b-content-second-reader/data/tables-output.txt; tools/tables.c",
+     "assumptions": "the text layer of fasc0b.ps.gz p.33 renders Tables 3-5 digits faithfully"
+    },
+    {
+     "kind": "observation",
+     "statement": "At n = 6 the 2646 monotone self-dual functions lie in 30 permutation classes, and the 1684 threshold ones among them in 21 permutation classes and 21 NPN classes, so Table 5's 'both' row (21) counts self-dual threshold classes while Table 4's (30) counts monotone self-dual ones; this confirms the first reading's interpretation by a second computation.",
+     "evidence": "research/verify/pf0b-content-second-reader/data/extras-output.txt; data/orb6-classes-both6-output.txt; data/orb6-classes-thr6-output.txt",
+     "assumptions": "scipy HiGHS LP feasibility with margin 1 decides threshold exactly at this size"
+    },
+    {
+     "kind": "observation",
+     "statement": "Integer weights |w_j| <= B reach 812, 8332, 32812, 62572 and 94572 five-variable threshold functions for B = 1..5 (and 56, 104 at n = 3; 218, 986, 1882 at n = 4), so the least sufficient bound is 1, 1, 2, 3, 5 for n = 1..5 and 32,000 functions of 5 variables need weight 5.",
+     "evidence": "research/verify/pf0b-content-second-reader/data/orb6-reach-output.txt; tools/orb6.c",
+     "assumptions": "94572 is the complete count (Table 3, p.33)"
+    }
+   ],
+   "tools": [
+    "research/verify/pf0b-content-second-reader/tools/apply.py",
+    "research/verify/pf0b-content-second-reader/tools/extras.py",
+    "research/verify/pf0b-content-second-reader/tools/orb6.c",
+    "research/verify/pf0b-content-second-reader/tools/readback2.py",
+    "research/verify/pf0b-content-second-reader/tools/tables.c"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/"
   },
   {
    "path": "research/verify/v4a-printed-units-second-reader/",

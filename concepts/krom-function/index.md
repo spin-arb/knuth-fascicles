@@ -34,8 +34,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Table 3 counts Krom functions: 2, 4, 16, 166, 4170, 224716, 24445368 for n = 0..6; Table 4 up to permutation: 2, 4, 12, 48, 308, 3028, 49490.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.33
-- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); provisional): Recomputed exhaustively from the median-closure test for n \<= 5 (all 2^32 functions at n = 5): 224716 functions in 3028 permutation classes, as printed; for n \<= 3 the median-closed sets coincide with the sets definable by conjunctions of clauses of at most two literals.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt), data/boolcount-n5-output.txt, data/burnside-output.txt
+- **data** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 33 (draft pagination); observed): Recomputed exhaustively from the median-closure test for n \<= 5 (all 2^32 functions at n = 5): 224716 functions in 3028 permutation classes, as printed; for n \<= 3 the median-closed sets coincide with the sets definable by conjunctions of clauses of at most two literals.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/tables_small-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/tables_small-output.txt), data/boolcount-n5-output.txt, data/burnside-output.txt; second reading 2026-12-08: 224716 and 3028 re-read on p.33 and reproduced by top-variable splitting (not by testing all 2^32 functions); 2CNF-definable = median-closed for n <= 3 reproduced ([`research/verify/pf0b-content-second-reader/data/tables-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/tables-output.txt), extras-output.txt)
 
 ## Where it is treated
 
@@ -63,6 +63,7 @@ Investigations whose working records this concept's record cites as evidence: th
 |---|---|---|---|
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | `research/crosswalk/oeis-named-sequences/` | 5 gap, 1 observation, 1 lead | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 

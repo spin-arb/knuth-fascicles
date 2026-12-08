@@ -34,8 +34,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 18 (draft pagination); observed): For the median of five, \<vwxyz\>, the ten prime implicants give g10 with 2,046 median-of-3 operations, while (49) \<vwxyz\> = \<v \<xyz\> \<wx \<wyz\>\>\> needs four (Miiller and Winder 1962).
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.18
-- **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 18 (draft pagination); provisional): Executed: the nested construction equals \<vwxyz\> on all 32 inputs and, as a formula, has 2046 = 2^11 - 2 median nodes (each step costs 2 + 2\*size of the previous one); (49), (47) for s \<= 6 and (65) checked exhaustively.
-  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py)
+- **example** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 18 (draft pagination); observed): Executed: the nested construction equals \<vwxyz\> on all 32 inputs and, as a formula, has 2046 = 2^11 - 2 median nodes (each step costs 2 + 2\*size of the previous one); (49), (47) for s \<= 6 and (65) checked exhaustively.
+  Evidence: [`research/inventory/pf0b-boolean-basics/data/readback-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0b-boolean-basics/data/readback-output.txt) (tools/readback.py); second reading 2026-12-08: g10 = <vwxyz> on all 32 inputs, 2046 printed on p.18 and reproduced, (47), (49), (65) checked ([`research/verify/pf0b-content-second-reader/data/readback2-output.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf0b-content-second-reader/data/readback2-output.txt))
 
 ## Where it is treated
 
@@ -60,6 +60,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 
 ## Classifications
 
