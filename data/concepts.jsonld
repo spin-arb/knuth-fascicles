@@ -6100,6 +6100,14 @@
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:90C27"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:90C57",
+    "wikidata:Q2393251",
+    "wikipedia:en:Dancing_links"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6107,8 +6115,8 @@
      "kf:code": "90C27",
      "kf:label": "Combinatorial optimization",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.52: Algorithm C$ is to find the K min-cost solutions of an XCC problem with option costs: a combinatorial optimisation algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -6116,24 +6124,24 @@
      "kf:code": "90C57",
      "kf:label": "Polyhedral combinatorics, branch-and-bound, branch-and-cut",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Polyhedral combinatorics, branch-and-bound, branch-and-cut' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.54: step C3$ jumps to C8$ when a lower bound on the cost of any completion reaches the cutoff T; the bounding half of branch-and-bound, used inside a dancing-links backtrack; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q2393251",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: relation implements:dancing-links"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q2393251, Dancing Links: a technique for reverting a deleted node from a circular doubly linked list (enwiki 'Dancing links', rev 2572548392), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.53: Algorithm C$ generalises covering, purifying, uncovering and unpurifying with a cost threshold, justified as dancing links by exercise 2; an algorithm using the technique, not the technique; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Dancing_links",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q2393251 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation implements:dancing-links"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q2393251 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.53: as for the Wikidata facet: the dancing-links operations with a threshold parameter; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -6253,8 +6261,8 @@
      "kf:target": {
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/branch-and-bound/"
      },
-     "kf:standing": "provisional",
-     "kf:evidence": "pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here"
+     "kf:standing": "observed",
+     "kf:evidence": "read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.54: branching on an item while rejecting any partial solution whose lower-bounded cost reaches the cutoff T (pp.53-54) is the branch-and-bound scheme; Knuth does not use the name here, so the name stays a classification (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf5c:7.2.2.1 pp.53-54 (sources/registry.tsv:fasc5c.ps.gz): cutoff T with lower bounds; the name 'branch and bound' is our classification, not Knuth's word here)"
     },
     {
      "@type": "kf:Relation",
@@ -6290,6 +6298,13 @@
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
+   "skos:relatedMatch": [
+    "wikidata:Q6424025",
+    "wikipedia:en:Knuth's_Algorithm_X"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6297,24 +6312,24 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.26: Algorithm C (Exact covering with colors) visits all solutions of an XCC problem: a combinatorial algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q6424025",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: Algorithm C extends Algorithm X (the item) to colours"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: 'Algorithm C — which extends Algorithm X and solves arbitrary XCC problems'; an extension of the item's algorithm, so related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Knuth's_Algorithm_X",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: Algorithm C extends Algorithm X (the item) to colours"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: as for the Wikidata facet: Algorithm C extends Algorithm X; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -6453,6 +6468,13 @@
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
+   "skos:relatedMatch": [
+    "wikidata:Q2393251",
+    "wikipedia:en:Dancing_links"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6460,24 +6482,24 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.33: Algorithm M (Covering with multiplicities and colors) visits all solutions of an MCC problem: a combinatorial algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q2393251",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'Dancing Links' (a technique for reverting a deleted node from a circular doubly linked list), enwiki sitelink en:Dancing_links, fetched from Special:EntityData rev 2572548392 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: dancing links for MCC problems"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q2393251, Dancing Links: a technique for reverting a deleted node from a circular doubly linked list (enwiki 'Dancing links', rev 2572548392), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: 'in Algorithm M below, we'll see that the dancing links approach can handle it'; an algorithm built on the technique; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Dancing_links",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q2393251 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: dancing links for MCC problems"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q2393251 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.28: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -6622,6 +6644,16 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05A15",
+    "wikidata:Q388260",
+    "wikipedia:en:Exact_cover"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68R05",
+    "wikidata:Q380679",
+    "wikipedia:en:Dynamic_programming"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6629,8 +6661,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.63: exercise 40 counts the solutions of an exact cover problem without constructing them; exact enumeration is related, not the algorithm class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -6638,40 +6670,40 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.64: steps N1-N4 are a bitwise combinatorial algorithm on n-bit item sets; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q380679",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'dynamic programming' (problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively), enwiki sitelink en:Dynamic_programming, fetched from Special:EntityData rev 2567766024 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the record describes Algorithm N as a dynamic program over item sets"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q380679, dynamic programming: problem optimization method that simplifies a complicated problem by decomposing it into simpler subproblems recursively (enwiki 'Dynamic programming', rev 2567766024), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.64: the database of pairs (s_j, c_j) holds the number of ways to cover each item set exactly, extended row by row and merged on equal sets: a dynamic program over subsets (the term is not Knuth's on this page); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Dynamic_programming",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q380679 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the record describes Algorithm N as a dynamic program over item sets"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q380679 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.64: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q388260",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: counts exact covers"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.63: the algorithm counts the solutions of an exact cover problem; related to the problem, not an instance of it; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: counts exact covers"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.63: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -6771,6 +6803,13 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68Q27"
+   ],
+   "skos:relatedMatch": [
+    "wikidata:Q388260",
+    "wikipedia:en:Exact_cover"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6778,33 +6817,33 @@
      "kf:code": "68Q27",
      "kf:label": "Parameterized complexity, tractability and kernelization",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; Knuth calls preprocessing 'kernelization' (p.44)"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Parameterized complexity, tractability and kernelization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: preprocessing 'is often called kernelization', and Algorithm P is 'a case in point'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
-     "kf:match": "skos:relatedMatch",
+     "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.46: match corrected from relatedMatch to broadMatch: Algorithm P (Preprocessing for exact covering) is itself a combinatorial algorithm on the data structures of Algorithm C, an instance of the class as Algorithms C, M, N and Z are (all broadMatch to 68R05); kept provisional (one reader for the correction)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q388260",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: preprocessing for exact covering"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: Algorithm P transforms an XCC problem into one with the same number of solutions; related to the problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: preprocessing for exact covering"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -6913,6 +6952,13 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:90C27"
+   ],
+   "skos:relatedMatch": [
+    "wikidata:Q6424025",
+    "wikipedia:en:Knuth's_Algorithm_X"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -6920,24 +6966,24 @@
      "kf:code": "90C27",
      "kf:label": "Combinatorial optimization",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.48: Algorithm X$ finds a minimum-cost solution and in fact the K least-cost ones: combinatorial optimisation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q6424025",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the min-cost variant of Algorithm X (the item)"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.49: the modifications that convert Algorithm X to Algorithm X$; a variant of the item's algorithm, so related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Knuth's_Algorithm_X",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the min-cost variant of Algorithm X (the item)"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.49: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -7258,6 +7304,14 @@
     "v4b:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05",
+    "wikidata:Q8069463",
+    "wikipedia:en:Zero-suppressed_decision_diagram"
+   ],
+   "skos:broadMatch": [
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -7265,8 +7319,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: Algorithm Z outputs a ZDD and keeps a memo cache of signatures: data structures are related, not its class; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -7274,24 +7328,24 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: Algorithm Z (Dancing with ZDDs) is Algorithm C turned into a ZDD constructor for an XCC problem: a combinatorial algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q8069463",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'Zero-suppressed decision diagram' (kind of binary decision diagram), enwiki sitelink en:Zero-suppressed_decision_diagram, fetched from Special:EntityData rev 2568977732 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: its output is a ZDD of all solutions"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q8069463, Zero-suppressed decision diagram: kind of binary decision diagram (enwiki 'Zero-suppressed decision diagram', rev 2568977732), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: the algorithm outputs a free ZDD for the sets of options that satisfy the problem; it constructs instances of the item; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Zero-suppressed_decision_diagram",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q8069463 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: its output is a ZDD of all solutions"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q8069463 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.56: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -22093,8 +22147,8 @@
      "kf:target": {
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/"
      },
-     "kf:standing": "provisional",
-     "kf:evidence": "pf9b p.20 margin index hints: dancing links"
+     "kf:standing": "observed",
+     "kf:evidence": "read on pf9b (sources/registry.tsv:fasc9b.ps.gz, sha256 d8ebee21…) p.20: the five dissection cases that need it use a rudimentary bipartite matching algorithm, such as dancing links (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf9b p.20 margin index hints: dancing links)"
     },
     {
      "@type": "kf:Relation",
@@ -24126,6 +24180,14 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05B40"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05B45",
+    "wikidata:Q388260",
+    "wikipedia:en:Exact_cover"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -24133,8 +24195,8 @@
      "kf:code": "05B40",
      "kf:label": "Combinatorial aspects of packing and covering",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: weighted sums of the columns of an exact cover matrix give necessary conditions on any solution: a method within combinatorial covering; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -24142,24 +24204,24 @@
      "kf:code": "05B45",
      "kf:label": "Combinatorial aspects of tessellation and tiling problems",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.20: the worked examples are tilings and packings (Soma cube, 21 straight trominoes and a monomino on the chessboard); tiling is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q388260",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: necessary conditions for exact cover problems"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: a technique applied to exact cover problems; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: necessary conditions for exact cover problems"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -28564,6 +28626,14 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68W40"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68T20",
+    "wikidata:Q6424025",
+    "wikipedia:en:Knuth's_Algorithm_X"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28571,8 +28641,8 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.41: Lemma D describes the nodes of the MRV search tree of a direct sum, a statement in the analysis of Algorithm X; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -28580,24 +28650,24 @@
      "kf:code": "68T20",
      "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.41: the consequence drawn is that the MRV heuristic keeps the search focused; search heuristics are related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q6424025",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: concerns the MRV search tree of Algorithm X (the item)"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.40: the search tree is the one traversed by Algorithm X and MRV; a lemma about the item's algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Knuth's_Algorithm_X",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: concerns the MRV search tree of Algorithm X (the item)"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.40: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -29104,6 +29174,9 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05B40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -29111,8 +29184,8 @@
      "kf:code": "05B40",
      "kf:label": "Combinatorial aspects of packing and covering",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.43: bipairs: two pairs of disjoint options covering the same items, so one half can be exchanged for the other in any exact cover; a property of combinatorial covers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -30391,6 +30464,14 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05B40"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:90C10",
+    "wikidata:Q1192100",
+    "wikipedia:en:Set_cover_problem"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -30398,8 +30479,8 @@
      "kf:code": "05B40",
      "kf:label": "Combinatorial aspects of packing and covering",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: MCC: each primary item covered between u_j and v_j times by the chosen options; a covering problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -30407,24 +30488,24 @@
      "kf:code": "90C10",
      "kf:label": "Integer programming",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Integer programming' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; column sums in intervals"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: in matrix terms, all subsets of 0-1 rows whose sum lies in prescribed intervals: an integer feasibility problem, related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q1192100",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'set cover problem' (classical problem in combinatorics), enwiki sitelink en:Set_cover_problem, fetched from Special:EntityData rev 2361565883 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: MCC contains the classical set cover problem"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q1192100, set cover problem: classical problem in combinatorics (enwiki 'Set cover problem', rev 2361565883), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: the special case u_j = 1, v_j = M without secondary items is the classical not-necessarily-exact cover problem; the item (an optimisation problem) is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Set_cover_problem",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q1192100 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: MCC contains the classical set cover problem"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q1192100 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.29: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -31108,6 +31189,14 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:90C27"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:90C09",
+    "wikidata:Q388260",
+    "wikipedia:en:Exact_cover"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -31115,8 +31204,8 @@
      "kf:code": "90C27",
      "kf:label": "Combinatorial optimization",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial optimization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial optimization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: each option is assigned a nonnegative cost and the task is to seek solutions of minimum cost: combinatorial optimisation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -31124,24 +31213,24 @@
      "kf:code": "90C09",
      "kf:label": "Boolean programming",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean programming' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: a minimum-cost choice of a 0-1 vector of options subject to exact covering; Boolean programming is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q388260",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: exact cover with option costs"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: exact cover with costs on the options; related to the plain problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: exact cover with option costs"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.47: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -32148,6 +32237,9 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68T20"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -32155,8 +32247,8 @@
      "kf:code": "68T20",
      "kf:label": "Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.61: exercise 9: branch on an item of minimum LEN, the minimum remaining values heuristic; a search heuristic; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -32231,8 +32323,8 @@
      "kf:target": {
       "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/"
      },
-     "kf:standing": "provisional",
-     "kf:evidence": "pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking"
+     "kf:standing": "observed",
+     "kf:evidence": "read on pf5b (sources/registry.tsv:fasc5b.ps.gz, sha256 0e8695be…) p.26: pf5b p.10 introduces dynamic ordering of choices and p.26 traces the idea of dynamic ordering by branching on variables with the fewest remaining choices (margin: minimum remaining values); pf5c p.61 exercise 9 names that choice MRV (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader; first reading: pf5c:7.2.2.1 exercise 9 (p.61) (sources/registry.tsv:fasc5c.ps.gz) names MRV; pf5b:7.2.2 subsection 'Dynamic ordering of choices' p.10 (sources/registry.tsv:fasc5b.ps.gz); the link is our reading, target owned by fascicle-inventory--concepts-backtracking)"
     },
     {
      "@type": "kf:Relation",
@@ -34744,6 +34836,7 @@
    ],
    "kf:occursInRecord": [],
    "skos:broadMatch": [
+    "msc2020:68Q27",
     "wikidata:Q1759539",
     "wikipedia:en:Kernelization"
    ],
@@ -34754,8 +34847,8 @@
      "kf:code": "68Q27",
      "kf:label": "Parameterized complexity, tractability and kernelization",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Parameterized complexity, tractability and kernelization' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Parameterized complexity, tractability and kernelization' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: 'preprocessing ... is an important paradigm, which is often called kernelization'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -35941,6 +36034,12 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05B50"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:00A08"
+   ],
    "skos:exactMatch": [
     "wikidata:Q247406",
     "wikipedia:en:Pentomino"
@@ -35952,8 +36051,8 @@
      "kf:code": "05B50",
      "kf:label": "Polyominoes",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: pentominoes are the n = 5 polyominoes in Golomb's definition; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -35961,8 +36060,8 @@
      "kf:code": "00A08",
      "kf:label": "Recreational mathematics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: the twelve pentominoes have become the personal friends of millions; recreations are related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -36801,7 +36900,8 @@
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
-    "oeis:A000162"
+    "oeis:A000162",
+    "msc2020:52C22"
    ],
    "skos:exactMatch": [
     "wikidata:Q1317394",
@@ -36825,9 +36925,9 @@
      "kf:scheme": "msc2020",
      "kf:code": "05B50",
      "kf:label": "Polyominoes",
-     "kf:match": "skos:broadMatch",
+     "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement; second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader: code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.18: match corrected from broadMatch to relatedMatch: a polycube is a solid of unit cubes joined face to face, the three-dimensional counterpart of a polyomino (chirality arises at n = 4); polycubes are not polyominoes, so 05B50 is related, not broader; kept provisional (one reader for the correction)"
     },
     {
      "@type": "kf:Mapping",
@@ -36835,8 +36935,8 @@
      "kf:code": "52C22",
      "kf:label": "Tilings in \\(n\\) dimensions (aspects of discrete geometry)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Tilings in n dimensions (aspects of discrete geometry)' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Tilings in \\(n\\) dimensions (aspects of discrete geometry)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.19: packing the Soma pieces into a 3 x 3 x 3 cube is a 3D tiling; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -36975,7 +37075,11 @@
    ],
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
-    "oeis:A000105"
+    "oeis:A000105",
+    "msc2020:05B45"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05B50"
    ],
    "skos:exactMatch": [
     "wikidata:Q1144819",
@@ -36996,8 +37100,8 @@
      "kf:code": "05B50",
      "kf:label": "Polyominoes",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Polyominoes' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); the class is named for this object but classifies research on it, so broadMatch; a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Polyominoes' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: a rookwise-connected region of n square cells, after Golomb; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -37005,8 +37109,8 @@
      "kf:code": "05B45",
      "kf:label": "Combinatorial aspects of tessellation and tiling problems",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of tessellation and tiling problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.15: the section uses polyominoes chiefly for packings of boxes; tiling is related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -37253,6 +37357,13 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05B40"
+   ],
+   "skos:relatedMatch": [
+    "wikidata:Q388260",
+    "wikipedia:en:Exact_cover"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -37260,24 +37371,24 @@
      "kf:code": "05B40",
      "kf:label": "Combinatorial aspects of packing and covering",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.6: secondary items, which must be covered at most once rather than exactly once, introduced for the n queens problem; a refinement within combinatorial covering; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q388260",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: the item split of an exact cover problem"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.6: a refinement of the exact cover problem; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item split of an exact cover problem"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.6: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -37733,6 +37844,11 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68W40",
+    "wikidata:Q798554",
+    "wikipedia:en:Backtracking"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -37740,24 +37856,24 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.9: reports during a long run of Algorithm X with running time in mems; related to analysis of algorithms; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q798554",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: progress of a backtrack search"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q798554, backtracking: class of algorithm (enwiki 'Backtracking', rev 2530029124), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.9: reports on the current state of a backtrack search tree; related to backtracking; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Backtracking",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: progress of a backtrack search"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q798554 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.9: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -43885,7 +44001,11 @@
    "kf:occursInRecord": [],
    "skos:relatedMatch": [
     "oeis:A109741",
-    "oeis:A107739"
+    "oeis:A107739",
+    "msc2020:00A08"
+   ],
+   "skos:broadMatch": [
+    "msc2020:05B15"
    ],
    "skos:closeMatch": [
     "wikidata:Q44914",
@@ -43914,8 +44034,8 @@
      "kf:code": "05B15",
      "kf:label": "Orthogonal arrays, Latin squares, Room squares",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Orthogonal arrays, Latin squares, Room squares' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Orthogonal arrays, Latin squares, Room squares' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.10: a sudoku square is a 9 x 9 array with each digit once in every row, column and box: a Latin square with box constraints; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -43923,8 +44043,8 @@
      "kf:code": "00A08",
      "kf:label": "Recreational mathematics",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Recreational mathematics' verified in the pinned MSC_2020.csv; placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.10: sudoku ranks among the most popular recreations of all time; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -48263,6 +48383,13 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68W40"
+   ],
+   "skos:relatedMatch": [
+    "wikidata:Q6424025",
+    "wikipedia:en:Knuth's_Algorithm_X"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -48270,24 +48397,24 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.36: Theorem E bounds the size of the search tree of a strict exact cover problem with n options: O(4^(n/5)) and Omega(7^(n/8)); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q6424025",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'Knuth's Algorithm X' (Algorithm for exact cover problem), enwiki sitelink en:Knuth's_Algorithm_X, fetched from Special:EntityData rev 2570665542 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: bounds the search tree of Algorithm X (the item)"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q6424025, Knuth's Algorithm X: Algorithm for exact cover problem (enwiki 'Knuth's Algorithm X', rev 2570665542), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.34: the search tree is that of Algorithm X with MRV; a theorem about the item's algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Knuth's_Algorithm_X",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q6424025 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: bounds the search tree of Algorithm X (the item)"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.34: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -48424,6 +48551,13 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05B40"
+   ],
+   "skos:relatedMatch": [
+    "wikidata:Q388260",
+    "wikipedia:en:Exact_cover"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -48431,24 +48565,24 @@
      "kf:code": "05B40",
      "kf:label": "Combinatorial aspects of packing and covering",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: Theorem S: if an exact cover problem has a solution it has a strong one; a statement about covers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q388260",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: a theorem on solutions of exact cover problems"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: a theorem about exact cover problems; related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: a theorem on solutions of exact cover problems"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.44: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
@@ -51765,6 +51899,14 @@
     "pf5c:7.2.2.1"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:05B40"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68R05",
+    "wikidata:Q388260",
+    "wikipedia:en:Exact_cover"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -51772,8 +51914,8 @@
      "kf:code": "05B40",
      "kf:label": "Combinatorial aspects of packing and covering",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorial aspects of packing and covering' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: exact covering with colors, defined from primary and secondary items whose colours must agree; a covering problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
@@ -51781,24 +51923,24 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' verified in MSC_2020.csv (sha256 f7c88935...d3c78c, msc2020.org, retrieved 2026-12-04); placement is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: posed for computer solution (Algorithm C); related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikidata",
      "kf:code": "Q388260",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: XCC contains ordinary exact cover (the item is narrower)"
+     "kf:standing": "observed",
+     "kf:evidence": "item Q388260, exact cover: disjoint family of sets, drawn from a larger collection, with the same union as the whole collection (enwiki 'Exact cover', rev 1941414171), in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: XCC generalises exact cover (several options may share a secondary item of one colour); related; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     },
     {
      "@type": "kf:Mapping",
      "kf:scheme": "wikipedia",
      "kf:code": "en:Exact_cover",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: XCC contains ordinary exact cover (the item is narrower)"
+     "kf:standing": "observed",
+     "kf:evidence": "article title is the enwiki sitelink of Q388260 in the saved Special:EntityData answer (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); basis read on pf5c (sources/registry.tsv:fasc5c.ps.gz, sha256 1d0cb9e9…) p.24: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf5c-facets-second-reader)"
     }
    ],
    "kf:statement": [
