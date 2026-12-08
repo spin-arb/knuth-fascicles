@@ -1,0 +1,7 @@
+concept	draft_page	sha256_checked	read	result
+langford-pairs	pf0a:p1	3fc8eac404c0614918607ac0ec402aff2b4856df744da1b31ef9fa3d881d83c2	Chapter 7 opening: 2n numbers placed with exactly k between the two k's, named Langford pairs; the five basic questions	agree
+langford-pairs	pf0a:p2	3fc8eac404c0614918607ac0ec402aff2b4856df744da1b31ef9fa3d881d83c2	parity argument (n = 4m-1 or 4m), Davies construction, table (1) of L_n, exact cover and dancing links	agree
+langford-pairs	pf0a:p8	3fc8eac404c0614918607ac0ec402aff2b4856df744da1b31ef9fa3d881d83c2	margin index 'Langford pairing', 'Skolem', 'Steiner triple systems', 'Groth'	agree
+two-sat	pf0b:p11	f704c4ba76e86b926709046940b7b2237771f906f88909a5e046ff3cf538f083	margin index 'Krom clause', '2SAT', 'linear time'; 'Simple special cases': satisfiability decided in linear time	agree
+two-sat	pf0b:p14	f704c4ba76e86b926709046940b7b2237771f906f88909a5e046ff3cf538f083	'We turn now to Krom functions and the 2SAT problem' and the comedians' festival (37)	agree
+implication-digraph	pf0b:p15	f704c4ba76e86b926709046940b7b2237771f906f88909a5e046ff3cf538f083	clauses (39) written as implications (40) with contrapositives (41) and the cycle (42); the word 'digraph' and the 2n-vertex, 2m-arc construction follow on p.16 (also inside the draft unit's span), so the section-level locator stands either way	agree
