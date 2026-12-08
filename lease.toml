@@ -7,4 +7,4 @@ expires = "2026-12-08T15:17:54+00:00"
 owned_paths = ["inventory/units/v1/front-matter.toml", "inventory/units/v1f1/front-matter.toml", "inventory/errata/all1-pre.ps.gz/", "inventory/errata/err1f1.textxt/", "inventory/errata/err2.textxt/", "inventory/errata/err4f5.textxt/", "inventory/errata/err4f6.textxt/", "research/errata/err2/", "research/errata/locator-repairs/"]
 mechanisms = ["repair:errata-front-matter-units", "repair:v2-answer-sections", "repair:err4f6-incorporation"]
 base = "e668a14d8a304a590877a8f5ff6f1533685dff79"
-released = false
+released = true
