@@ -11,4 +11,4 @@ question = "Do the 40 provisional facets (MSC2020, Wikidata, Wikipedia) and 3 pr
 draws_on = ["research/crosswalk/pf7a-facets-second-reader@346d0f6a7aae00cbc883e674afff6720327bb8f9"]
 checkpoint = "claude/project-thread-ddvs11"
 base = "346d0f6a7aae00cbc883e674afff6720327bb8f9"
-released = false
+released = true
