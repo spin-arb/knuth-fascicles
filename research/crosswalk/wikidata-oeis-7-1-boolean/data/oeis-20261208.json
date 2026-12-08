@@ -1,0 +1,205 @@
+{
+ "fetched": "2026-12-08T05:17:24Z",
+ "endpoint": "https://oeis.org/search?fmt=json",
+ "queries": [
+  {
+   "concept": "horn-function",
+   "query": "2,4,14,122,4960,2771104,151947502948",
+   "hits": [
+    {
+     "A": "A102897",
+     "name": "Number of ACI algebras (or semilattices) on n generators.",
+     "data": "2,4,14,122,4960,2771104,151947502948,28175296471414704944",
+     "offset": "0,1",
+     "revision": 41,
+     "time": "2025-11-05T15:22:04-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "horn-function",
+   "query": "2,4,10,38,368,29328,216591692",
+   "hits": [
+    {
+     "A": "A193675",
+     "name": "Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions, under permutation of variables.",
+     "data": "2,4,10,38,368,29328,216591692,5592326399531792",
+     "offset": "0,1",
+     "revision": 22,
+     "time": "2019-08-05T07:36:32-04:00"
+    },
+    {
+     "A": "A326904",
+     "name": "Number of unlabeled set-systems (without {}) on n vertices that are closed under intersection.",
+     "data": "1,2,4,10,38,368,29328,216591692,5592326399531792",
+     "offset": "0,2",
+     "revision": 10,
+     "time": "2019-08-09T11:23:57-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "krom-function",
+   "query": "2,4,16,166,4170,224716,24445368",
+   "hits": [
+    {
+     "A": "A109457",
+     "name": "Number of Krom functions on n variables (or 2SAT instances): conjunctions of clauses with two literals per clause.",
+     "data": "2,4,16,166,4170,224716,24445368,5167757614,2061662323954,1517417860795700",
+     "offset": "0,1",
+     "revision": 15,
+     "time": "2026-12-07T09:49:18-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "krom-function",
+   "query": "2,4,12,48,308,3028,49490",
+   "hits": [
+    {
+     "A": "A109458",
+     "name": "Number of inequivalent Krom functions on n variables (or 2SAT instances) under permutations of variables.",
+     "data": "2,4,12,48,308,3028,49490,1350894,62154403",
+     "offset": "0,1",
+     "revision": 6,
+     "time": "2015-08-08T23:59:33-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "self-dual-boolean-function",
+   "query": "2,4,16,256,65536,4294967296",
+   "hits": [
+    {
+     "A": "A001146",
+     "name": "a(n) = 2^(2^n).",
+     "data": "2,4,16,256,65536,4294967296,18446744073709551616,340282366920938463463374607431768211456,115792089237316195423570985008687907853269984665640564039457584007913129639936",
+     "offset": "0,1",
+     "revision": 206,
+     "time": "2026-11-26T16:45:23-05:00"
+    },
+    {
+     "A": "A165420",
+     "name": "a(1) = 1, a(2) = 2, a(n) = product of the previous terms for n >= 3.",
+     "data": "1,2,2,4,16,256,65536,4294967296,18446744073709551616,340282366920938463463374607431768211456,115792089237316195423570985008687907853269984665640564039457584007913129639936",
+     "offset": "1,2",
+     "revision": 22,
+     "time": "2025-11-30T02:24:06-05:00"
+    },
+    {
+     "A": "A171163",
+     "name": "Number of children at height n in a doubly logarithmic tree. Leaves are at height 0.",
+     "data": "0,2,2,4,16,256,65536,4294967296,18446744073709551616,340282366920938463463374607431768211456,115792089237316195423570985008687907853269984665640564039457584007913129639936",
+     "offset": "0,2",
+     "revision": 21,
+     "time": "2025-11-30T02:30:37-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "self-dual-boolean-function",
+   "query": "1,2,4,12,81,2646",
+   "hits": [
+    {
+     "A": "A001206",
+     "name": "Number of self-dual monotone Boolean functions of n variables.",
+     "data": "0,1,2,4,12,81,2646,1422564,229809982112,423295099074735261880",
+     "offset": "0,3",
+     "revision": 119,
+     "time": "2026-05-30T16:39:41-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "self-dual-boolean-function",
+   "query": "1,1,2,3,7,30",
+   "hits": [
+    {
+     "A": "A008840",
+     "name": "Number of monotone self-dual Boolean functions of n variables that are inequivalent under the symmetric group.",
+     "data": "0,1,1,2,3,7,30,716,6001501",
+     "offset": "0,4",
+     "revision": 35,
+     "time": "2026-10-18T23:08:16-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "threshold-function",
+   "query": "2,4,10,34,178,1720,590440",
+   "hits": []
+  },
+  {
+   "concept": "threshold-function",
+   "query": "1,2,3,6,15,63,567",
+   "hits": [
+    {
+     "A": "A001529",
+     "name": "Number of NPN-equivalence classes of threshold functions of n or fewer variables.",
+     "data": "1,2,3,6,15,63,567,14755,1366318,496618456,717645156118",
+     "offset": "0,2",
+     "revision": 38,
+     "time": "2026-12-06T20:36:26-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "threshold-function",
+   "query": "2,4,14,104,1882,94572,15028134",
+   "hits": [
+    {
+     "A": "A000609",
+     "name": "Number of threshold functions of n or fewer variables.",
+     "data": "2,4,14,104,1882,94572,15028134,8378070864,17561539552946,144130531453121108,4728660917276019846718",
+     "offset": "0,1",
+     "revision": 113,
+     "time": "2026-12-07T13:31:08-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "theorem-7-1-2s",
+   "query": "1,1,2,3,5,9,16,29,54,99,184,343,639,1196,2246,4229",
+   "hits": []
+  },
+  {
+   "concept": "theorem-7-1-4x",
+   "query": "4,8,14,31,63,136,315,756,1717,4026,9654,21931",
+   "hits": [
+    {
+     "A": "A324585",
+     "name": "Minimum BDD size of the middle bit Boolean function of multiplication of two n-bit numbers for optimum orderings of variables.",
+     "data": "4,8,14,31,63,136,315,756,1717,4026,9654,21931",
+     "offset": "1,1",
+     "revision": 12,
+     "time": "2020-04-04T10:16:19-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "theorem-7-1-4x",
+   "query": "4,9,24,71,207,649,2019,6791,22185,71999,245055",
+   "hits": []
+  },
+  {
+   "concept": "master-profile-chart",
+   "query": "4,15,46,143,414,1189,3416,9700,27674",
+   "hits": []
+  },
+  {
+   "concept": "master-profile-chart",
+   "query": "4,17,59,212,718,2432,8260,28678,98398",
+   "hits": []
+  },
+  {
+   "concept": "minimum-memory-computation",
+   "query": "2,2,5,20,34,70,69,20",
+   "hits": []
+  },
+  {
+   "concept": "top-down-bottom-up-chain-search",
+   "query": "2,1,2,7,9,24,30,61,45,37,4",
+   "hits": []
+  }
+ ]
+}

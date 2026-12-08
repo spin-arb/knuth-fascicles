@@ -1,0 +1,843 @@
+{
+ "by_title": {
+  "2-satisfiability": "Q4596967",
+  "Algebraic normal form": "Q2154043",
+  "Beneš network": "Q4418086",
+  "Binary decision diagram": "Q864155",
+  "Binary logarithm": "Q581168",
+  "Bit Manipulation Instruction Sets": "Q135956358",
+  "Bit array": "Q1992074",
+  "Bit manipulation": "Q540627",
+  "Bit-reversal permutation": "Q4918660",
+  "Bitwise operation": "Q879126",
+  "Blake canonical form": "Q16843005",
+  "Boolean circuit": "Q837479",
+  "Boolean function": "Q942353",
+  "Branch (computer science)": "Q813911",
+  "Bresenham's line algorithm": "Q549860",
+  "Canalizing function": null,
+  "Canonical normal form": "Q2719417",
+  "Circuit complexity": "Q1055112",
+  "Clos network": "Q4418086",
+  "Combinatorial number system": "Q5150829",
+  "Comparator": "Q1164179",
+  "Conic section": "Q124255",
+  "Conjunctive normal form": "Q846564",
+  "Consensus theorem": "Q948116",
+  "Digital topology": "Q5276205",
+  "Disjunctive normal form": "Q903789",
+  "Family of sets": "Q739925",
+  "Find first set": "Q5449888",
+  "Forward chaining": "Q777433",
+  "Fusion tree": "Q5510283",
+  "HAKMEM": "Q5628905",
+  "Hamming weight": "Q5645805",
+  "Heap (data structure)": "Q274089",
+  "Hidden weighted bit function": null,
+  "Horn clause": "Q933932",
+  "Horn-satisfiability": "Q1239194",
+  "Hypercube graph": "Q958394",
+  "Implicant": "Q1291626",
+  "Implicit data structure": "Q16707838",
+  "Integer programming": "Q6042592",
+  "Kernel (set theory)": "Q687704",
+  "Linear separability": "Q1064600",
+  "Logical matrix": "Q1994977",
+  "MMIX": "Q1322057",
+  "Majority function": "Q1053304",
+  "Mathematical morphology": "Q530242",
+  "Median algebra": "Q6806108",
+  "Median graph": "Q3115592",
+  "Midpoint circle algorithm": "Q3687015",
+  "Monotone Boolean function": "Q194404",
+  "Partial cube": "Q7140363",
+  "Permutation": "Q161519",
+  "Post's lattice": "Q11837622",
+  "Predication (computer architecture)": "Q4956394",
+  "Prime implicant": "Q129263099",
+  "Quine–McCluskey algorithm": "Q621409",
+  "Reachability": "Q1361526",
+  "Read-once function": "Q25305410",
+  "Reduced ordered binary decision diagram": "Q864155",
+  "Reed–Muller expansion": "Q7306612",
+  "Ruler function": "Q111940079",
+  "SWAR": "Q3460296",
+  "Schaefer's dichotomy theorem": "Q7430892",
+  "Self-dual function": null,
+  "Shannon expansion": "Q2277040",
+  "Sharp-SAT": "Q7490283",
+  "Strongly connected component": "Q2003238",
+  "Symmetric Boolean function": "Q2343145",
+  "Thinning (morphology)": "Q7784630",
+  "Threshold function": null,
+  "Topological skeleton": "Q786441",
+  "Truth table": "Q219079",
+  "Unit propagation": "Q1307834",
+  "Variable ordering": null,
+  "Zero-suppressed decision diagram": "Q8069463",
+  "Zhegalkin polynomial": "Q4370006"
+ },
+ "endpoints": [
+  "https://www.wikidata.org/wiki/Special:ItemByTitle/enwiki/",
+  "https://www.wikidata.org/wiki/Special:EntityData/"
+ ],
+ "fetched": "2026-12-08T05:24:30Z",
+ "items": {
+  "Q1053304": {
+   "aliases": [],
+   "description": "boolean function",
+   "enwiki": "Majority function",
+   "id": "Q1053304",
+   "label": "majority function",
+   "lastrevid": 2574347421,
+   "modified": "2026-11-24T07:48:57Z"
+  },
+  "Q1055112": {
+   "aliases": [],
+   "description": "model of computational complexity",
+   "enwiki": "Circuit complexity",
+   "id": "Q1055112",
+   "label": "circuit complexity",
+   "lastrevid": 2573652777,
+   "modified": "2026-11-22T10:51:24Z"
+  },
+  "Q1064600": {
+   "aliases": [],
+   "description": "geometric property of a pair of sets of points in Euclidean geometry",
+   "enwiki": "Linear separability",
+   "id": "Q1064600",
+   "label": "linear separability",
+   "lastrevid": 2541588226,
+   "modified": "2026-09-07T08:19:11Z"
+  },
+  "Q111940079": {
+   "aliases": [],
+   "description": "two closely related integers functions",
+   "enwiki": "Ruler function",
+   "id": "Q111940079",
+   "label": "ruler function",
+   "lastrevid": 2306947427,
+   "modified": "2025-02-04T19:49:17Z"
+  },
+  "Q1164179": {
+   "aliases": [],
+   "description": "device that compares two voltages or currents",
+   "enwiki": "Comparator",
+   "id": "Q1164179",
+   "label": "comparator",
+   "lastrevid": 2547708778,
+   "modified": "2026-09-19T10:02:39Z"
+  },
+  "Q11837622": {
+   "aliases": [],
+   "description": "lattice of all clones (sets of logical connectives closed under composition and containing all projections) on a two-element set {0, 1}, ordered by inclusion",
+   "enwiki": "Post's lattice",
+   "id": "Q11837622",
+   "label": "Post's lattice",
+   "lastrevid": 2579041613,
+   "modified": "2026-12-07T18:54:11Z"
+  },
+  "Q1239194": {
+   "aliases": [
+    "HORNSAT",
+    "Horn-SAT"
+   ],
+   "description": "computational problem",
+   "enwiki": "Horn-satisfiability",
+   "id": "Q1239194",
+   "label": "Horn-satisfiability",
+   "lastrevid": 2307714118,
+   "modified": "2025-02-06T09:04:46Z"
+  },
+  "Q124255": {
+   "aliases": [
+    "conic curve"
+   ],
+   "description": "curve obtained by intersecting a cone and a plane",
+   "enwiki": "Conic section",
+   "id": "Q124255",
+   "label": "conic section",
+   "lastrevid": 2578776115,
+   "modified": "2026-12-07T05:09:06Z"
+  },
+  "Q1291626": {
+   "aliases": [],
+   "description": "\"covering\" of one or more minterms in a sum of products of a boolean function in Boolean logic",
+   "enwiki": "Implicant",
+   "id": "Q1291626",
+   "label": "implicant",
+   "lastrevid": 2575377021,
+   "modified": "2026-11-27T04:18:28Z"
+  },
+  "Q129263099": {
+   "aliases": [],
+   "description": "minimal implicant of a Boolean function",
+   "enwiki": "Prime implicant",
+   "id": "Q129263099",
+   "label": "prime implicant",
+   "lastrevid": 2230553491,
+   "modified": "2024-08-18T13:46:05Z"
+  },
+  "Q1307834": {
+   "aliases": [
+    "UP",
+    "Boolean Constraint propagation",
+    "BCP",
+    "one-literal rule",
+    "OLR"
+   ],
+   "description": "procedure of automated theorem proving",
+   "enwiki": "Unit propagation",
+   "id": "Q1307834",
+   "label": "Unit propagation",
+   "lastrevid": 1752527097,
+   "modified": "2022-10-16T20:49:31Z"
+  },
+  "Q1322057": {
+   "aliases": [],
+   "description": "hypothetical RISC architecture designed by Donald Knuth",
+   "enwiki": "MMIX",
+   "id": "Q1322057",
+   "label": "MMIX",
+   "lastrevid": 2498131275,
+   "modified": "2026-05-27T04:09:40Z"
+  },
+  "Q135956358": {
+   "aliases": [],
+   "description": "hardware-level Bit manipulation instructions",
+   "enwiki": "Bit manipulation instructions",
+   "id": "Q135956358",
+   "label": "Bit manipulation instructions",
+   "lastrevid": 2396534773,
+   "modified": "2025-08-25T18:21:33Z"
+  },
+  "Q1361526": {
+   "aliases": [
+    "reachability relation"
+   ],
+   "description": "whether one vertex can be reached from another in a graph",
+   "enwiki": "Reachability",
+   "id": "Q1361526",
+   "label": "reachability",
+   "lastrevid": 2534816986,
+   "modified": "2026-08-22T13:05:16Z"
+  },
+  "Q161519": {
+   "aliases": [
+    "arrangement",
+    "rearrangement",
+    "shuffle"
+   ],
+   "description": "change of ordering in a (mathematical) set",
+   "enwiki": "Permutation",
+   "id": "Q161519",
+   "label": "permutation",
+   "lastrevid": 2573815137,
+   "modified": "2026-11-22T18:39:59Z"
+  },
+  "Q16707838": {
+   "aliases": [
+    "space-efficient data structure",
+    "space efficient data structure"
+   ],
+   "description": "data structure that stores very little information other than the main or required data",
+   "enwiki": "Implicit data structure",
+   "id": "Q16707838",
+   "label": "implicit data structure",
+   "lastrevid": 2575710166,
+   "modified": "2026-11-28T07:17:57Z"
+  },
+  "Q16843005": {
+   "aliases": [],
+   "description": "Canonical form of Boolean function",
+   "enwiki": "Blake canonical form",
+   "id": "Q16843005",
+   "label": "Blake canonical form",
+   "lastrevid": 1620155198,
+   "modified": "2022-04-16T14:07:33Z"
+  },
+  "Q194404": {
+   "aliases": [
+    "monotone function",
+    "weakly monotonic function",
+    "weakly monotone function",
+    "decreasing or increasing function",
+    "increasing or decreasing function",
+    "Monotonic function"
+   ],
+   "description": "function between ordered sets that preserves or reverses the given order",
+   "enwiki": "Monotonic function",
+   "id": "Q194404",
+   "label": "monotonic function",
+   "lastrevid": 2575799662,
+   "modified": "2026-11-28T14:43:00Z"
+  },
+  "Q1992074": {
+   "aliases": [
+    "bit map",
+    "bit set",
+    "bit string",
+    "bit vector",
+    "bitset",
+    "bitstring",
+    "string of bits",
+    "bit pattern"
+   ],
+   "description": "array data structure that compactly stores bits",
+   "enwiki": "Bit array",
+   "id": "Q1992074",
+   "label": "bit array",
+   "lastrevid": 2574363751,
+   "modified": "2026-11-24T09:11:24Z"
+  },
+  "Q1994977": {
+   "aliases": [
+    "binary matrix",
+    "Boolean matrix",
+    "(0,1) matrix",
+    "relation matrix",
+    "(0,1)-matrix",
+    "Zero-One matrix"
+   ],
+   "description": "matrix with entries from the Boolean domain B = {0, 1}",
+   "enwiki": "Logical matrix",
+   "id": "Q1994977",
+   "label": "logical matrix",
+   "lastrevid": 2564111986,
+   "modified": "2026-11-02T23:54:01Z"
+  },
+  "Q2003238": {
+   "aliases": [],
+   "description": "subgraph of a directed graph containing paths in both directions between each pair of vertices",
+   "enwiki": "Strongly connected component",
+   "id": "Q2003238",
+   "label": "strongly connected component",
+   "lastrevid": 2541428628,
+   "modified": "2026-09-07T01:48:37Z"
+  },
+  "Q2154043": {
+   "aliases": [],
+   "description": "algebraic normal form, closely related to Zhegalkin polynomial",
+   "enwiki": "Algebraic normal form",
+   "id": "Q2154043",
+   "label": "algebraic normal form",
+   "lastrevid": 2307461753,
+   "modified": "2025-02-05T18:30:27Z"
+  },
+  "Q219079": {
+   "aliases": [],
+   "description": "Mathematical table used in logic",
+   "enwiki": "Truth table",
+   "id": "Q219079",
+   "label": "truth table",
+   "lastrevid": 2520270791,
+   "modified": "2026-07-20T15:56:27Z"
+  },
+  "Q2277040": {
+   "aliases": [
+    "Boole's expansion theorem",
+    "decomposition"
+   ],
+   "description": "theorem in Boolean algebra",
+   "enwiki": "Boole's expansion theorem",
+   "id": "Q2277040",
+   "label": "Shannon's expansion",
+   "lastrevid": 2466245671,
+   "modified": "2026-02-24T07:43:27Z"
+  },
+  "Q2343145": {
+   "aliases": [],
+   "description": "",
+   "enwiki": "Symmetric Boolean function",
+   "id": "Q2343145",
+   "label": "Symmetric Boolean function",
+   "lastrevid": 2573643337,
+   "modified": "2026-11-22T10:32:32Z"
+  },
+  "Q25305410": {
+   "aliases": [],
+   "description": "special type of Boolean function",
+   "enwiki": "Read-once function",
+   "id": "Q25305410",
+   "label": "Read-once function",
+   "lastrevid": 2568979653,
+   "modified": "2026-11-14T02:03:47Z"
+  },
+  "Q2719417": {
+   "aliases": [
+    "canonical form"
+   ],
+   "description": "concept in Boolean algebra",
+   "enwiki": "Canonical normal form",
+   "id": "Q2719417",
+   "label": "canonical normal form",
+   "lastrevid": 2557689808,
+   "modified": "2026-10-16T15:51:16Z"
+  },
+  "Q274089": {
+   "aliases": [
+    "heap data structure"
+   ],
+   "description": "tree-based data structure in computer science",
+   "enwiki": "Heap (data structure)",
+   "id": "Q274089",
+   "label": "heap",
+   "lastrevid": 2578575936,
+   "modified": "2026-12-06T13:09:45Z"
+  },
+  "Q3115592": {
+   "aliases": [],
+   "description": "graph with a unique median for each three vertices",
+   "enwiki": "Median graph",
+   "id": "Q3115592",
+   "label": "median graph",
+   "lastrevid": 2541737359,
+   "modified": "2026-09-07T15:02:18Z"
+  },
+  "Q3460296": {
+   "aliases": [],
+   "description": "Parallel processing technique",
+   "enwiki": "SWAR",
+   "id": "Q3460296",
+   "label": "SWAR",
+   "lastrevid": 2565302352,
+   "modified": "2026-11-06T09:19:17Z"
+  },
+  "Q3687015": {
+   "aliases": [],
+   "description": "an algorithm used to determine the points needed for rasterizing a circle",
+   "enwiki": "Midpoint circle algorithm",
+   "id": "Q3687015",
+   "label": "midpoint circle algorithm",
+   "lastrevid": 2570377614,
+   "modified": "2026-11-16T14:16:53Z"
+  },
+  "Q4370006": {
+   "aliases": [],
+   "description": "Closely related to ANF",
+   "enwiki": "Zhegalkin polynomial",
+   "id": "Q4370006",
+   "label": "Zhegalkin polynomial",
+   "lastrevid": 2467724642,
+   "modified": "2026-02-27T22:50:54Z"
+  },
+  "Q4418086": {
+   "aliases": [],
+   "description": "kind of multistage circuit-switching network",
+   "enwiki": "Clos network",
+   "id": "Q4418086",
+   "label": "Clos network",
+   "lastrevid": 2571852225,
+   "modified": "2026-11-19T05:35:49Z"
+  },
+  "Q4596967": {
+   "aliases": [],
+   "description": "theoretical computer science problem",
+   "enwiki": "2-satisfiability",
+   "id": "Q4596967",
+   "label": "2-satisfiability",
+   "lastrevid": 2565954515,
+   "modified": "2026-11-07T15:41:42Z"
+  },
+  "Q4918660": {
+   "aliases": [],
+   "description": "permutation that reverses binary numbers",
+   "enwiki": "Bit-reversal permutation",
+   "id": "Q4918660",
+   "label": "bit-reversal permutation",
+   "lastrevid": 2188827419,
+   "modified": "2024-06-26T02:24:32Z"
+  },
+  "Q4956394": {
+   "aliases": [],
+   "description": "form of conditionals in computer programming",
+   "enwiki": "Predication (computer architecture)",
+   "id": "Q4956394",
+   "label": "branch predication",
+   "lastrevid": 2565975500,
+   "modified": "2026-11-07T16:46:11Z"
+  },
+  "Q5150829": {
+   "aliases": [],
+   "description": "concept in mathematics",
+   "enwiki": "Combinatorial number system",
+   "id": "Q5150829",
+   "label": "Combinatorial number system",
+   "lastrevid": 2381419848,
+   "modified": "2025-07-18T19:01:45Z"
+  },
+  "Q5276205": {
+   "aliases": [],
+   "description": "",
+   "enwiki": "Digital topology",
+   "id": "Q5276205",
+   "label": "Digital topology",
+   "lastrevid": 2446614715,
+   "modified": "2025-12-24T15:50:14Z"
+  },
+  "Q530242": {
+   "aliases": [
+    "MM",
+    "Mathematical morphology、MM",
+    "m.m"
+   ],
+   "description": "theory and technique for the analysis and processing of geometrical structures",
+   "enwiki": "Mathematical morphology",
+   "id": "Q530242",
+   "label": "mathematical morphology",
+   "lastrevid": 2518390559,
+   "modified": "2026-07-16T23:43:34Z"
+  },
+  "Q540627": {
+   "aliases": [],
+   "description": "algorithmically modifying data below the word level",
+   "enwiki": "Bit manipulation",
+   "id": "Q540627",
+   "label": "Bit manipulation",
+   "lastrevid": 2565715545,
+   "modified": "2026-11-07T02:30:43Z"
+  },
+  "Q5449888": {
+   "aliases": [
+    "find first set",
+    "ffs",
+    "find first one",
+    "count trailing zeros",
+    "ctz",
+    "number of trailing zeros",
+    "ntz",
+    "count leading zeros",
+    "clz"
+   ],
+   "description": "family of related bitwise operations on machine words",
+   "enwiki": "Find first set",
+   "id": "Q5449888",
+   "label": "find first set and related operations",
+   "lastrevid": 1970552798,
+   "modified": "2023-09-08T17:12:57Z"
+  },
+  "Q549860": {
+   "aliases": [],
+   "description": "algorithm for rasterizing a straight line",
+   "enwiki": "Bresenham's line algorithm",
+   "id": "Q549860",
+   "label": "Bresenham's line algorithm",
+   "lastrevid": 2542394580,
+   "modified": "2026-09-08T18:08:33Z"
+  },
+  "Q5510283": {
+   "aliases": [],
+   "description": "type of tree data structure that implements an associative array on w-bit integers",
+   "enwiki": "Fusion tree",
+   "id": "Q5510283",
+   "label": "fusion tree",
+   "lastrevid": 2562948526,
+   "modified": "2026-10-31T10:13:23Z"
+  },
+  "Q5628905": {
+   "aliases": [
+    "AI Memo 239",
+    "AIM 239"
+   ],
+   "description": "technical report",
+   "enwiki": "HAKMEM",
+   "id": "Q5628905",
+   "label": "HAKMEM",
+   "lastrevid": 1702525914,
+   "modified": "2022-08-12T16:04:04Z"
+  },
+  "Q5645805": {
+   "aliases": [
+    "population count",
+    "popcount",
+    "popcnt",
+    "sideways sum",
+    "bit summation"
+   ],
+   "description": "number of nonzero symbols in a string",
+   "enwiki": "Hamming weight",
+   "id": "Q5645805",
+   "label": "Hamming weight",
+   "lastrevid": 2528416819,
+   "modified": "2026-08-07T12:24:16Z"
+  },
+  "Q581168": {
+   "aliases": [
+    "lb(x)",
+    "log2(x)",
+    "lg2(x)",
+    "ld(x)",
+    "log(x)",
+    "lg(x)",
+    "log2",
+    "lg2",
+    "binary log",
+    "binary lg",
+    "logarithmus dualis",
+    "base-2 logarithm",
+    "logarithm base 2",
+    "log base 2"
+   ],
+   "description": "mathematical function",
+   "enwiki": "Binary logarithm",
+   "id": "Q581168",
+   "label": "binary logarithm",
+   "lastrevid": 2519354821,
+   "modified": "2026-07-18T21:59:35Z"
+  },
+  "Q6042592": {
+   "aliases": [
+    "ILP",
+    "integer linear programming"
+   ],
+   "description": "mathematical optimization problem in which variables are restricted to be integers",
+   "enwiki": "Integer programming",
+   "id": "Q6042592",
+   "label": "integer programming",
+   "lastrevid": 2433850618,
+   "modified": "2025-11-25T15:06:18Z"
+  },
+  "Q621409": {
+   "aliases": [
+    "Quine-McCluskey algorithm"
+   ],
+   "description": "algorithm",
+   "enwiki": "Quine–McCluskey algorithm",
+   "id": "Q621409",
+   "label": "Quine–McCluskey algorithm",
+   "lastrevid": 2230598703,
+   "modified": "2024-08-18T14:58:39Z"
+  },
+  "Q6806108": {
+   "aliases": [],
+   "description": "algebraic triple product generalising the algebraic properties of the majority function",
+   "enwiki": "Median algebra",
+   "id": "Q6806108",
+   "label": "median algebra",
+   "lastrevid": 2573647136,
+   "modified": "2026-11-22T10:40:54Z"
+  },
+  "Q687704": {
+   "aliases": [],
+   "description": "equivalence relation on the domain of a function such that two elements are equivalent if they have the same image",
+   "enwiki": "Kernel (set theory)",
+   "id": "Q687704",
+   "label": "kernel",
+   "lastrevid": 2541102781,
+   "modified": "2026-09-06T13:45:10Z"
+  },
+  "Q7140363": {
+   "aliases": [
+    "binary Hamming graph"
+   ],
+   "description": "graph isometric to a subgraph of a hypercube",
+   "enwiki": "Partial cube",
+   "id": "Q7140363",
+   "label": "partial cube",
+   "lastrevid": 2407070449,
+   "modified": "2025-09-18T20:36:14Z"
+  },
+  "Q7306612": {
+   "aliases": [],
+   "description": "",
+   "enwiki": "Reed–Muller expansion",
+   "id": "Q7306612",
+   "label": "Reed-Muller expansion",
+   "lastrevid": 2467732498,
+   "modified": "2026-02-27T23:11:49Z"
+  },
+  "Q739925": {
+   "aliases": [
+    "system of sets",
+    "set system",
+    "set family",
+    "set of sets",
+    "set collection",
+    "collection of sets"
+   ],
+   "description": "collection of some of the subsets of a set; collection of any sets whatsoever",
+   "enwiki": "Family of sets",
+   "id": "Q739925",
+   "label": "family of sets",
+   "lastrevid": 2577728869,
+   "modified": "2026-12-04T13:30:46Z"
+  },
+  "Q7430892": {
+   "aliases": [],
+   "description": "theorem about the theory of NP-completeness by Thomas J. Schaefer",
+   "enwiki": "Schaefer's dichotomy theorem",
+   "id": "Q7430892",
+   "label": "Schaefer's dichotomy theorem",
+   "lastrevid": 2217366491,
+   "modified": "2024-07-31T14:19:09Z"
+  },
+  "Q7490283": {
+   "aliases": [],
+   "description": "Problem in computer science",
+   "enwiki": "♯SAT",
+   "id": "Q7490283",
+   "label": "Sharp-SAT",
+   "lastrevid": 2517644585,
+   "modified": "2026-07-15T04:45:21Z"
+  },
+  "Q777433": {
+   "aliases": [
+    "forward reasoning",
+    "forward-chaining"
+   ],
+   "description": "inference engine in an expert system",
+   "enwiki": "Forward chaining",
+   "id": "Q777433",
+   "label": "forward chaining",
+   "lastrevid": 2465851305,
+   "modified": "2026-02-23T04:13:34Z"
+  },
+  "Q7784630": {
+   "aliases": [],
+   "description": "transformation of a digital image into a simplified, but topologically equivalent image",
+   "enwiki": "Thinning (morphology)",
+   "id": "Q7784630",
+   "label": "thinning",
+   "lastrevid": 2446616301,
+   "modified": "2025-12-24T15:53:48Z"
+  },
+  "Q786441": {
+   "aliases": [],
+   "description": "one-dimensional approximation to a given shape",
+   "enwiki": "Topological skeleton",
+   "id": "Q786441",
+   "label": "topological skeleton",
+   "lastrevid": 2565455575,
+   "modified": "2026-11-06T15:48:52Z"
+  },
+  "Q8069463": {
+   "aliases": [],
+   "description": "kind of binary decision diagram",
+   "enwiki": "Zero-suppressed decision diagram",
+   "id": "Q8069463",
+   "label": "Zero-suppressed decision diagram",
+   "lastrevid": 2568977732,
+   "modified": "2026-11-14T01:58:45Z"
+  },
+  "Q813911": {
+   "aliases": [
+    "branch",
+    "jump",
+    "jump instruction"
+   ],
+   "description": "instruction in computer program",
+   "enwiki": "Branch (computer science)",
+   "id": "Q813911",
+   "label": "branch instruction",
+   "lastrevid": 2483649966,
+   "modified": "2026-04-21T11:42:52Z"
+  },
+  "Q837479": {
+   "aliases": [],
+   "description": "model of computation",
+   "enwiki": "Boolean circuit",
+   "id": "Q837479",
+   "label": "Boolean circuit",
+   "lastrevid": 2565455626,
+   "modified": "2026-11-06T15:48:57Z"
+  },
+  "Q846564": {
+   "aliases": [
+    "CNF",
+    "clausal form",
+    "product of sums expression"
+   ],
+   "description": "concept in Boolean logic",
+   "enwiki": "Conjunctive normal form",
+   "id": "Q846564",
+   "label": "conjunctive normal form",
+   "lastrevid": 2543129215,
+   "modified": "2026-09-10T07:37:12Z"
+  },
+  "Q864155": {
+   "aliases": [
+    "BDD",
+    "branching program",
+    "reduced ordered binary decision diagram",
+    "ordered binary decision diagram"
+   ],
+   "description": "data structure",
+   "enwiki": "Binary decision diagram",
+   "id": "Q864155",
+   "label": "binary decision diagram",
+   "lastrevid": 2575499174,
+   "modified": "2026-11-27T14:11:35Z"
+  },
+  "Q879126": {
+   "aliases": [
+    "bitwise",
+    "bitwise arithmetic",
+    "bit arithmetic",
+    "bit manipulation",
+    "bit operation",
+    "bitwise operator"
+   ],
+   "description": "computer operation that operates on values at the level of their individual bits",
+   "enwiki": "Bitwise operation",
+   "id": "Q879126",
+   "label": "bitwise operation",
+   "lastrevid": 2542394762,
+   "modified": "2026-09-08T18:08:59Z"
+  },
+  "Q903789": {
+   "aliases": [
+    "DNF",
+    "sum of products expression"
+   ],
+   "description": "proposition formula of a special form",
+   "enwiki": "Disjunctive normal form",
+   "id": "Q903789",
+   "label": "disjunctive normal form",
+   "lastrevid": 2498364203,
+   "modified": "2026-05-27T17:44:28Z"
+  },
+  "Q933932": {
+   "aliases": [
+    "Horn formula"
+   ],
+   "description": "clause (a disjunction of literals) with at most one positive, i.e. unnegated, literal",
+   "enwiki": "Horn clause",
+   "id": "Q933932",
+   "label": "Horn clause",
+   "lastrevid": 2515888953,
+   "modified": "2026-07-10T14:12:02Z"
+  },
+  "Q942353": {
+   "aliases": [
+    "Boolean operation",
+    "logic function"
+   ],
+   "description": "any mathematical function with Boolean arguments and result",
+   "enwiki": "Boolean function",
+   "id": "Q942353",
+   "label": "Boolean function",
+   "lastrevid": 2547076852,
+   "modified": "2026-09-17T16:00:47Z"
+  },
+  "Q948116": {
+   "aliases": [
+    "rule of consensus"
+   ],
+   "description": "theorem",
+   "enwiki": "Consensus theorem",
+   "id": "Q948116",
+   "label": "consensus theorem",
+   "lastrevid": 2036776270,
+   "modified": "2023-12-25T17:52:29Z"
+  },
+  "Q958394": {
+   "aliases": [],
+   "description": "graphs formed by a hypercube's edges and vertices",
+   "enwiki": "Hypercube graph",
+   "id": "Q958394",
+   "label": "hypercube graph",
+   "lastrevid": 2453756862,
+   "modified": "2026-01-10T21:43:59Z"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "fetched": "2026-12-08T05:18:04Z",
+ "endpoint": "https://oeis.org/search?fmt=json",
+ "queries": [
+  {
+   "concept": "id",
+   "query": "id:A102896",
+   "hits": [
+    {
+     "A": "A102896",
+     "name": "Number of ACI algebras (or semilattices) on n generators with no annihilator.",
+     "data": "1,2,7,61,2480,1385552,75973751474,14087648235707352472",
+     "offset": "0,2",
+     "revision": 71,
+     "time": "2025-12-08T10:43:30-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "id",
+   "query": "id:A102897",
+   "hits": [
+    {
+     "A": "A102897",
+     "name": "Number of ACI algebras (or semilattices) on n generators.",
+     "data": "2,4,14,122,4960,2771104,151947502948,28175296471414704944",
+     "offset": "0,1",
+     "revision": 41,
+     "time": "2025-11-05T15:22:04-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "id",
+   "query": "id:A193675",
+   "hits": [
+    {
+     "A": "A193675",
+     "name": "Number of nonisomorphic systems enumerated by A102897; that is, the number of inequivalent Horn functions, under permutation of variables.",
+     "data": "2,4,10,38,368,29328,216591692,5592326399531792",
+     "offset": "0,1",
+     "revision": 22,
+     "time": "2019-08-05T07:36:32-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "id",
+   "query": "id:A001146",
+   "hits": [
+    {
+     "A": "A001146",
+     "name": "a(n) = 2^(2^n).",
+     "data": "2,4,16,256,65536,4294967296,18446744073709551616,340282366920938463463374607431768211456,115792089237316195423570985008687907853269984665640564039457584007913129639936",
+     "offset": "0,1",
+     "revision": 206,
+     "time": "2026-11-26T16:45:23-05:00"
+    }
+   ]
+  },
+  {
+   "concept": "id",
+   "query": "id:A001206",
+   "hits": [
+    {
+     "A": "A001206",
+     "name": "Number of self-dual monotone Boolean functions of n variables.",
+     "data": "0,1,2,4,12,81,2646,1422564,229809982112,423295099074735261880",
+     "offset": "0,3",
+     "revision": 119,
+     "time": "2026-05-30T16:39:41-04:00"
+    }
+   ]
+  },
+  {
+   "concept": "id",
+   "query": "id:A001529",
+   "hits": [
+    {
+     "A": "A001529",
+     "name": "Number of NPN-equivalence classes of threshold functions of n or fewer variables.",
+     "data": "1,2,3,6,15,63,567,14755,1366318,496618456,717645156118",
+     "offset": "0,2",
+     "revision": 38,
+     "time": "2026-12-06T20:36:26-05:00"
+    }
+   ]
+  }
+ ]
+}
