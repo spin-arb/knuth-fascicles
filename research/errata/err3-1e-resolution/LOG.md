@@ -69,3 +69,16 @@ anchor order check above.
 
 **Budget.** This session (lease to 13:59Z). If the range cannot be finished, rows are built for
 the completed prefix and the exact next ordinal is handed off.
+
+## 08:25Z amendment to the anchor types (after reading the bodies of ords 4-90, pp.viii-95)
+
+Two kinds of naming not covered by A1-A3 occur, and are admitted, decided before any further body is
+read:
+- A4 an entry (typically a plan) whose body names the section it concerns as its subject, not as a
+  cross-reference from new text (ord 76, p.72: a note on tableaux "since Section 5.1.4 was first
+  written"). Anchor of that section at the entry's own position.
+- A5 a page anchor: an entry anywhere names an item with its section and its page in the 1st
+  edition (ord 75: the former exercise 5.2.1-39 on page 105). This fixes that page P contains text
+  of section S, but not where on P. A page anchor bounds entries on pages strictly before or after
+  P; entries on P itself skip it and use the next anchors outward.
+The LCA rule is unchanged otherwise; the anchor order check covers A4/A5 anchors too.

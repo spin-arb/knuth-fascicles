@@ -1,0 +1,49 @@
+4|@p|new-text|none|The preface's explanation of exercise ratings gains a remark: the rating modulo 5 measures the amount of detailed work, so a lower-rated exercise can take longer while a higher-rated one needs more creativity.
+5|@p|exercise|none|The Notes on the Exercises' sample exercise 3 is rerated from a research problem to a higher-mathematics rating below the research level.
+6|@p|new-text|none|A new epigraph for the foot of the page, a nineteenth-century horse-book remark on daily exercise.
+7|@p|new-text|none|Plan: the next edition is to have new sections on randomized data structures (6.2.5) and persistent data structures (6.6).
+8|p|new-text|none|A forward reference to Section 5.3.1 is qualified: it holds for records in random order sorted by pairwise comparisons.
+9|p|wording|none|The closing remark about the problems faced is reworded to refer to the old days when computers had little random-access memory.
+10|p|typo|none|A lowercase roman is capitalised.
+11|p|typo|none|Two misspelt names in a data list are corrected (Madeln capitalised; Weiner to Wiener).
+12|p|wording|none|A list of anagrams gains RECTA.
+13|p|history|none|The line before (8) is replaced to credit the simple form to O. Rodriguez (1839), with reference.
+14|p|notation|none|A remark that no simple direct proof is evident is dropped, and the notation J for the index of a permutation becomes ind, also in (14) and (15).
+15|p|new-text|none|The proof of MacMahon's index theorem is replaced by a stable-sorting correspondence with a worked example, followed by the Foata-Schutzenberger result that inversions and index are equidistributed jointly (pointing to a new exercise).
+16|ex-9|wording|involution|Exercise 9 says involution, defined as a permutation that is its own inverse.
+17|ex-19|exercise|none|Exercise 19 is replaced: C. Meyer's problem expressing the inversions of the multiples-of-m-mod-n permutation by Dedekind sums.
+18|ex-20|typo|none|A Latin title in exercise 20 is corrected (Ellipticarum).
+19|ex-21|new-exercise|none|New exercise 21 (G. D. Knott): a permutation is obtainable with a stack exactly when a stated inequality holds for its inversion-table quantities.
+20|ex-22|new-exercise|none|New exercise 22: a cyclic inversion-like statistic determines the permutation and sums to its index.
+21|ex-23|new-exercise|none|New exercise 23 (Russian roulette): a probabilistic variant of Josephus's elimination whose death-order probability depends only on n, p and an index of the dual permutation.
+22|ex-24|new-exercise|none|New exercises 24 and 25: a generalized index equidistributed with inversions, and the Foata-Schutzenberger bijection taking index to inversions (and a second one exchanging them).
+23|ex-26|new-exercise|none|New exercise 26: the correlation coefficient between inversions and index of a random permutation.
+24|ex-27|new-exercise|none|New exercises 27 and 28: Floyd's total displacement bounded by inversions, and subadditivity of inversions under products.
+25|p|new-text|none|A footnote on the term permutation (sometimes jokingly misspelt) is added after (2).
+26|p|history|none|The history of counting permutations is revised: the Hebrew Book of Formation is dated about 400 A.D., the Sefer Yetzirah citation corrected, and a modern translation (Kaplan, 1993) cited.
+27|p|typo|none|An Indian title (Anuyogadvara) is respelt with its diacritics.
+28|p|typo|none|A number is corrected (45885 to 45855).
+29|p|bibliography|none|Wallis's 1685 work is cited as the Discourse of Combinations, published with his Treatise of Algebra.
+30|p|typo|none|A missing closing parenthesis after a year is added.
+31|p|history|none|A theorem is said to have been proved constructively by Foata, with the 1964 Comptes Rendus reference.
+32|ex-15|typo|multiset-permutation|In exercise 15 a sum of multiplicities equals n, not m.
+33|p|typo|none|A subscript in a determinant is corrected (a_mn to a_mm).
+34|ex-21|new-exercise|multiset-permutation|New exercises 21-23 on multiset permutations: counting with bounded descents, a correspondence and weighted sums over two-line forms, and DNA strands recombined at random differ more often in an even number of places.
+35|ex-24|new-exercise|multiset-permutation|New exercise 24: sorting two-line arrays with respect to a relation on pairs, generalizing the intercalation-product factorization (Theorem A).
+36|p|notation|none|An important notational change begins: Eulerian numbers are defined by descents rather than runs (angle-bracket notation), with the recurrence, boundary conditions and the symmetry rule rewritten.
+37|eq-8|history|none|Identity (8) is restated and credited to Li Shan-Lan (1867), with a reference to Martzloff's history of Chinese mathematics.
+38|p|math|none|A step before (10) is changed to use the symmetry rule (7) under the new Eulerian convention.
+39|eq-11|math|none|Worpitzky-type identity (11) is rewritten in the new Eulerian-number convention.
+40|p|math|none|The consequences of (11) at x = 1 and x = 2 are rewritten in the new convention, with the new formula (12).
+41|eq-13|math|none|The explicit formula (13) for Eulerian numbers is rewritten in the new convention.
+42|eq-14|math|none|The generating function (14) is rewritten in the new convention.
+43|table-1|table|none|Table 1 of Eulerian numbers is shifted one column to the left to match the new convention.
+44|p|math|none|The super generating function (19) and its closed form (20) are rewritten in the new convention.
+45|eq-23|math|none|Formula (23) is rewritten in the new convention.
+46|eq-24|math|none|Formula (24) and the following lines are rewritten, identifying L_k as a coefficient of the generating function from (19).
+47|ex-2|math|none|In exercise 2's displayed formulas the Eulerian-number indices are shifted for the new convention.
+48|ex-6|math|none|In exercise 6's displayed formula an index changes from j to j+1.
+49|ex-11|typo|none|In exercise 11 a lowercase p becomes uppercase P (twice).
+50|ex-18|exercise|none|Exercise 18 is replaced: among sequences with b_j at most n-j, count those with k descents and those with k distinct elements.
+51|p|math|none|A ceiling of a sum of uniform variables becomes a floor.
+52|ex-26|new-exercise|none|New exercise 26: repeated application of the operator z d/dz to 1/(1-z) expressed with Eulerian numbers.
