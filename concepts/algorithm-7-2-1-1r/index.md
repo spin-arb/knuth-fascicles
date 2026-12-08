@@ -40,7 +40,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### Limitations
 
 - **limitation** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 58 (draft pagination); observed): Requires n \>= 2; for n = 1 it also works exactly when m mod 4 != 2 (answer 93), e.g. fails for m = 2, 6, 10.
-  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.58 answer 93; boundary checked for m=2..10 by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py)
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.58 answer 93; boundary checked for m=2..10 by [`research/inventory/debruijn-operative-readback/tools/readback.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/debruijn-operative-readback/tools/readback.py); reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: m = 2..18 ([`research/verify/pf2a-debruijn-computed/data/rd-output.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf2a-debruijn-computed/data/rd-output.tsv))
 
 ### History
 
@@ -88,6 +88,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | `research/crosswalk/wikidata-7-2-1-generation/` | 3 observation | 4 |
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
 | [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/) | `research/inventory/debruijn-operative-readback/` | 4 observation, 1 counterexample | 1 |
+| [pf2a-debruijn-computed](https://spin-arb.github.io/knuth-fascicles/research/verify/pf2a-debruijn-computed/) | `research/verify/pf2a-debruijn-computed/` | 4 observation | 6 |
 
 ## Classifications
 

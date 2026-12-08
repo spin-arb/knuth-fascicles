@@ -30,12 +30,12 @@ Statements in the inventory's own words and notation, each located on a page of 
 ### Results
 
 - **formula** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 58 (draft pagination); observed): Interleaving lemma (answer 95(a)): interleaving sequences of periods p and q gives period pq exactly when gcd(p, q) = 2 (apart from the trivial p = q = 1); this is why (58) asks gcd(m^n - r, m^n + r) = 2.
-  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.58 answer 95(a)
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.58 answer 95(a); reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: exhaustive over binary sequences of exact periods p, q <= 6 ([`research/verify/pf2a-debruijn-computed/data/misc-output.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf2a-debruijn-computed/data/misc-output.tsv))
 
 ### Cost and measurements
 
 - **cost** ([pf2a](https://spin-arb.github.io/knuth-fascicles/works/pf2a/) [§7.2.1.1, answers](https://spin-arb.github.io/knuth-fascicles/works/pf2a/7.2.1.1/exercises/), p. 59 (draft pagination); observed): Combined with R from the order-2 base, a family for order n has S_n = 2^(floor(lg n)-1) base coroutines, D_n = S_n - 1 D's and R_n = n - 2 S_n R's, n - 1 in all (answer 96(a)); usually floor(lg n) - 1 D-activations and nu(n) - 1 R-activations per output digit. The draft's worst-case bound in answer 96(b) is superseded by err4f2.textxt:105: 2 floor(lg n) + 2 nu(n) - 3 activations.
-  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.59 answer 96; [`inventory/errata/err4f2.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/errata/err4f2.textxt) rows 103-105
+  Evidence: [fasc2a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2a-ps-gz) p.59 answer 96; [`inventory/errata/err4f2.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/errata/err4f2.textxt) rows 103-105; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: counts for n = 2..4096; maximum activations equal 2 floor(lg n) + 2 nu(n) - 3 in 40 (m, n); draft bound exceeded (m = 2, n = 7: 7 > 6); the 'usually' per-digit counts not separately measured ([`research/verify/pf2a-debruijn-computed/data/rd-output.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf2a-debruijn-computed/data/rd-output.tsv))
 
 ### Examples
 
@@ -88,6 +88,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [err4f2: every entry of Knuth's Volume 4 Fascicle 2 errata, resolved](https://spin-arb.github.io/knuth-fascicles/research/errata/err4f2/) | `research/errata/err4f2/` | 4 observation, 3 counterexample, 1 operation, 1 unknown | 3 |
 | [debruijn-operative-readback](https://spin-arb.github.io/knuth-fascicles/research/inventory/debruijn-operative-readback/) | `research/inventory/debruijn-operative-readback/` | 4 observation, 1 counterexample | 1 |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | `research/inventory/prefascicles-2a-2b/` | 4 observation, 1 operation, 1 conjecture | 3 |
+| [pf2a-debruijn-computed](https://spin-arb.github.io/knuth-fascicles/research/verify/pf2a-debruijn-computed/) | `research/verify/pf2a-debruijn-computed/` | 4 observation | 6 |
 
 ## Classifications
 

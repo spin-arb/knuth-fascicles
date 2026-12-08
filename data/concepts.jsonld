@@ -2447,7 +2447,7 @@
      "kf:text": "Keep the n bits in a circular buffer with a moving origin k (initially the vector 1 0 ... 0); each step moves k and the tap indices (j = s, and in Case 2 also i = t, h = s+t) down by one mod n and XORs the tapped bits into the new position; the visited window is read from k downwards around the buffer. A counter r of consecutive zero bits ends the run when r = n-1, after which the all-zero vector is visited last.",
      "kf:at": "pf2a:p23",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.23 steps A1-A6 (outline in own words); executed by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.23 steps A1-A6 (outline in own words); executed by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: steps A1-A6 executed literally visit all 2^n tuples for every valid Table 1 entry, n = 3..32 (research/verify/pf2a-debruijn-computed/data/alg_a-table1-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1a/#data-1",
@@ -2456,7 +2456,7 @@
      "kf:text": "Table 1 lists the smallest offsets for n = 3..32 (Stahnke 1973 goes to n = 168); for n = 32 eight (s,t) pairs work. Erratum err4f2.textxt:27: the n = 22 entry is s = 1 alone; the draft's extra pair (1, 7) is not primitive (with it the run closes after 262141 vectors).",
      "kf:at": "pf2a:p23",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.23 Table 1; err4f2.textxt:27; Table 1 entries n=3..18 and both n=22 readings executed by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.23 Table 1; err4f2.textxt:27; Table 1 entries n=3..18 and both n=22 readings executed by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: all 30 printed entries read at 220 dpi; 29 primitive and minimal (lexicographic), n = 22's (1,7) closes after 262141 and s = 1 works (err4f2.textxt:27); n = 32 has exactly eight pairs s<t, s+t<32 (research/verify/pf2a-debruijn-computed/data/alg_a-table1-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1a/#limitation-1",
@@ -2582,7 +2582,7 @@
      "kf:text": "Interleaving lemma (answer 95(a)): interleaving sequences of periods p and q gives period pq exactly when gcd(p, q) = 2 (apart from the trivial p = q = 1); this is why (58) asks gcd(m^n - r, m^n + r) = 2.",
      "kf:at": "pf2a:p58",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.58 answer 95(a)"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.58 answer 95(a); reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: exhaustive over binary sequences of exact periods p, q <= 6 (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1d/#example-1",
@@ -2600,7 +2600,7 @@
      "kf:text": "Combined with R from the order-2 base, a family for order n has S_n = 2^(floor(lg n)-1) base coroutines, D_n = S_n - 1 D's and R_n = n - 2 S_n R's, n - 1 in all (answer 96(a)); usually floor(lg n) - 1 D-activations and nu(n) - 1 R-activations per output digit. The draft's worst-case bound in answer 96(b) is superseded by err4f2.textxt:105: 2 floor(lg n) + 2 nu(n) - 3 activations.",
      "kf:at": "pf2a:p59",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.59 answer 96; inventory/errata/err4f2.textxt rows 103-105"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.59 answer 96; inventory/errata/err4f2.textxt rows 103-105; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: counts for n = 2..4096; maximum activations equal 2 floor(lg n) + 2 nu(n) - 3 in 40 (m, n); draft bound exceeded (m = 2, n = 7: 7 > 6); the 'usually' per-digit counts not separately measured (research/verify/pf2a-debruijn-computed/data/rd-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1d/#history-1",
@@ -2711,7 +2711,7 @@
      "kf:text": "At every visit a1...aj is prime and a1...an is its n-extension; the visited strings increase strictly. After a1 rises from 0 to 1 the remainder of the run is the (m-1)-ary run shifted up by 1 in every position.",
      "kf:at": "pf2a:p27",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.27"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.27; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: invariant, increase and shift property at every visit for 19 (m, n) (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1f/#example-1",
@@ -2729,7 +2729,7 @@
      "kf:text": "Ruskey-Savage-Wang (1992), exercise 107: P_m(n) ~ m^(n+1)/((m-1)n); the work is dominated by the scans in F3 and the refill in F5, n-j per visit, average about 1/(m-1); total about m^(n+1)/((m-1)^2 n), so producing the de Bruijn cycle (62) costs O(m^n), less than outputting its m^n digits.",
      "kf:at": "pf2a:p28",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.28; answer 107 p.62"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.28; answer 107 p.62; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: ratios to the asymptotics fall towards 1 up to n = 256 (observed, not a proof); each of F3 and F5 costs n - j, so the simulated total is twice the printed sum plus O(n) (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1f/#method-2",
@@ -2738,7 +2738,7 @@
      "kf:text": "Decreasing order (exercise 106, answer steps B1-B5; renamed E1-E5 by err4f2.textxt:110): start from (m-1)...(m-1) with j = 1; after each visit stop if a_j = 0, else decrease a_j by one, set every later position to m-1, and recompute j as the length of the first prime factor by Duval's scan (see prime-string). It visits Algorithm F's (string, j) pairs in exactly reverse order.",
      "kf:at": "pf2a:p62",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.62 answer 106; reverse order checked for m=2..4, n=1..6 by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.62 answer 106; reverse order checked for m=2..4, n=1..6 by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: B1-B5 visit F's pairs in exact reverse for 19 (m, n) (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     }
    ],
    "kf:relation": [
@@ -3257,7 +3257,7 @@
      "kf:text": "Requires n >= 2; for n = 1 it also works exactly when m mod 4 != 2 (answer 93), e.g. fails for m = 2, 6, 10.",
      "kf:at": "pf2a:p58",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.58 answer 93; boundary checked for m=2..10 by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.58 answer 93; boundary checked for m=2..10 by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: m = 2..18 (research/verify/pf2a-debruijn-computed/data/rd-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-1r/#history-1",
@@ -3332,7 +3332,7 @@
      "kf:text": "Exactly m!^(m^(n-1))/m^n functions f are valid (exercise 2.3.4.2-23); the text names three efficiently computable families: the almost-linear recurrence (55), Algorithms R and D, and prime concatenation (Algorithm F).",
      "kf:at": "pf2a:p22",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.22"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.22; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: count of cycles (closed successor functions); literal Algorithm S validity admits m times as many f (finding) (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     }
    ],
    "kf:relation": [
@@ -26034,7 +26034,7 @@
      "kf:text": "Count: exactly m!^(m^(n-1))/m^n successor functions f work (exercise 2.3.4.2-23, cited); for m = 2 that is 2^(2^(n-1)-n) (OEIS A016031).",
      "kf:at": "pf2a:p22",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.22"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.22; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: (2,1..5), (3,1..3), (4,1..2), (5,1), (6,1); A016031 form for m = 2 follows (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/#construction-1",
@@ -26043,7 +26043,7 @@
      "kf:text": "Order 2 for every m (54): 0, then for k = 1, 2, ..., m-1 the block 0k 1k ... (k-1)k k; the first m^2 digits (0011021220313233041424344 for m = 5) form the cycle.",
      "kf:at": "pf2a:p22",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.22 (54); checked for m=2..11 by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.22 (54); checked for m=2..11 by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: printed m = 5 digits equal; m = 2..12 de Bruijn (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/#construction-2",
@@ -26070,7 +26070,7 @@
      "kf:text": "Algebraic: for prime m use the almost-linear recurrence (55): new digit = (c1 x1 + ... + cn xn) mod m, x1 being the oldest digit of the window, except that the all-zero window yields c1 and the window 1 0 ... 0 yields 0, where x^n - c_n x^(n-1) - ... - c_1 is primitive mod m; there are phi(m^n - 1)/n such polynomials (Mantel 1897). Non-prime m: exercise 3.2.2-21. Binary instance: Algorithm 7.2.1.1A.",
      "kf:at": "pf2a:p23",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.23 eqs.(55),(56); window orientation and the count of valid coefficient vectors checked for nine (m, n) by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.23 eqs.(55),(56); window orientation and the count of valid coefficient vectors checked for nine (m, n) by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: 17 (m, n); the all-zero window yields c_1 (read at 220 dpi) (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/#construction-4",
@@ -47593,7 +47593,7 @@
      "kf:text": "Counting: every length-n string and its cyclic shifts form a class of d distinct strings, d | n, whose least period block is exactly one prime of length d; hence sum over d|n of d*L_m(d) = m^n (59), and by Moebius inversion L_m(n) = (1/n) sum over d|n of mu(d) m^(n/d) (60). Equivalent generating-function form from unique factorization: 1/(1 - m z) = prod over n>=1 of (1 - z^n)^(-L_m(n)) (answer 102). Special case n = p prime gives m + p L_m(p) = m^p, i.e. Fermat's m^p = m (mod p) (answer 103).",
      "kf:at": "pf2a:p26",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.26 eqs.(59),(60); answers 102-103 p.61; checked by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.26 eqs.(59),(60); answers 102-103 p.61; checked by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: (59), (60), answers 102-103 on the stated ranges (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/#theorem-2",
@@ -47629,7 +47629,7 @@
      "kf:text": "Finding the first prime factor in one left-to-right pass (Duval 1983, answer 106 steps B4-B5): keep j = length of the current candidate prime and scan k = 2, 3, ...; compare a_k with a_(k-j): if a_(k-j) > a_k stop (a1...a_(k-1) is the (k-1)-extension of the prime a1...aj); if a_(k-j) < a_k set j = k (the whole prefix so far is prime); if equal, continue. Repeating on the remainder after removing the floor((k-1)/j) copies of the prime yields the full nonincreasing factorization in linear time.",
      "kf:at": "pf2a:p62",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.62 answer 106; exercised on all ternary 7-strings and ex.101(e) by research/inventory/debruijn-operative-readback/tools/readback.py"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.62 answer 106; exercised on all ternary 7-strings and ex.101(e) by research/inventory/debruijn-operative-readback/tools/readback.py; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: ternary <= 7, binary <= 10 (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)"
     },
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/prime-string/#data-1",
@@ -47638,7 +47638,7 @@
      "kf:text": "Exercise 104: of the 5757 five-letter Stanford GraphBase words, 1274 are prime and 4483 are not; the smallest nonprime is abaca and the largest prime rutty.",
      "kf:at": "pf2a:p61",
      "kf:standing": "observed",
-     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.61 answer 104"
+     "kf:evidence": "sources/registry.tsv:fasc2a.ps.gz p.61 answer 104; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: 1274 / 4483, abaca, rutty exactly (research/verify/pf2a-debruijn-computed/data/ex104-output.tsv)"
     }
    ]
   },
