@@ -218,7 +218,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/) | technique | pf7a | 4 | ACM CCS 2012, MSC2020 |
 | [Doob martingale](https://spin-arb.github.io/knuth-fascicles/concepts/doob-martingale/) | mathematical-object | pf5a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/concepts/dpll-procedure/) | technique | pf6a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/) | technique | pf5b pf7a | 7 | ACM CCS 2012, MSC2020 |
+| [Dynamic ordering of choices](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/) | technique | pf5b pf7a | 7 | ACM CCS 2012, MSC2020 |
 | [Encoding three-valued data in two bits](https://spin-arb.github.io/knuth-fascicles/concepts/ternary-to-two-bit-encoding/) | technique | pf1a | 2 | MSC2020 |
 | [Enigma machine](https://spin-arb.github.io/knuth-fascicles/concepts/enigma-machine/) | machine | pf9b | 7 | MSC2020, Wikidata, Wikipedia |
 | [Euler's pentagonal number theorem](https://spin-arb.github.io/knuth-fascicles/concepts/pentagonal-number-theorem/) | theorem | v4f3 pf3b | 1 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
@@ -322,9 +322,9 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [MMIX trips and traps (interrupts)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-interrupts/) | machine | v1f1 | 2 | MSC2020 |
 | [MMIXAL (the MMIX assembly language)](https://spin-arb.github.io/knuth-fascicles/concepts/mmixal/) | notation | v1f1 | 2 | MSC2020 |
 | [Mobius series (Mobius polynomial) of a graph](https://spin-arb.github.io/knuth-fascicles/concepts/mobius-polynomial-of-graph/) | mathematical-object | pf6a | 5 | ACM CCS 2012, MSC2020 |
-| [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | mathematical-object | pf0b pf4a | 8 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
+| [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | mathematical-object | pf0b pf4a | 9 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Monotone roots and the quadratic optimum-search-tree bound](https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-monotone-roots/) | theorem | – | 3 | MSC2020 |
-| [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-function-function/) | mathematical-object | pf1b | 1 | MSC2020, OEIS, Wikidata, Wikipedia |
+| [Monotone-function function mu_n](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-function-function/) | mathematical-object | pf1b | 2 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/) | mathematical-object | v4f2 pf2a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | technique | pf5b pf9c | 9 | MSC2020, OEIS, Wikidata |
 | [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/) | algorithm | pf1a | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |

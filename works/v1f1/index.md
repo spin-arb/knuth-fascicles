@@ -56,7 +56,7 @@ Section numbers carry a prime (1.3´, 1.4´) because they replace the MIX-based 
 | [all1f1.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-all1f1-ps-gz) | [Errata for Volume 1 Fascicle 1, long form](https://www-cs-faculty.stanford.edu/~knuth/all1f1.ps.gz) | PostScript, not counted |
 | [err1f1.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err1f1-textxt) | [Errata for Volume 1 Fascicle 1, TeX form](https://www-cs-faculty.stanford.edu/~knuth/err1f1.textxt); vendored copy [`sources/knuth/errata/err1f1.textxt`](https://github.com/spin-arb/knuth-fascicles/blob/master/sources/knuth/errata/err1f1.textxt) | 110 entries (30 bugs, 54 amendments, 26 improvements, 0 plans); dated 05.02.25–24.06.20 |
 
-No structured errata rows yet: Knuth's corrections to this work are not yet located, classified and summarised in the inventory. This does not mean the work has no corrections.
+110 structured errata rows are recorded for this work; see [the errata index](https://spin-arb.github.io/knuth-fascicles/errata/#v1f1).
 
 ## Sources
 

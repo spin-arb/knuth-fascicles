@@ -40,7 +40,7 @@ See the [lineage map](https://spin-arb.github.io/knuth-fascicles/lineage/) for t
 - [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/)
 - [Commafree codes](https://spin-arb.github.io/knuth-fascicles/concepts/commafree-code/)
 - [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/)
-- [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/)
+- [Dynamic ordering of choices](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/)
 - [Exact cover problem (XC)](https://spin-arb.github.io/knuth-fascicles/concepts/exact-cover-problem/)
 - [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/)
 - [Langford pairs](https://spin-arb.github.io/knuth-fascicles/concepts/langford-pairs/)

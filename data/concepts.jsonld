@@ -26435,17 +26435,13 @@
     "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/"
    },
    "skos:notation": "dynamic-variable-ordering",
-   "skos:prefLabel": "Dynamic ordering of choices (minimum remaining values)",
+   "skos:prefLabel": "Dynamic ordering of choices",
    "kf:type": "technique",
    "skos:altLabel": [
     "dynamic ordering",
     "search rearrangement",
-    "minimum remaining values",
-    "MRV",
     "fewest remaining choices",
-    "variable ordering heuristics",
-    "FRB",
-    "failure rate based heuristic"
+    "variable ordering heuristics"
    ],
    "skos:scopeNote": "Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first.",
    "kf:definedIn": [
@@ -38574,6 +38570,15 @@
      },
      "kf:standing": "observed",
      "kf:evidence": "pf1b p.21 (sources/registry.tsv:fasc1b.ps.gz)"
+    },
+    {
+     "@type": "kf:Relation",
+     "kf:relation": "requires",
+     "kf:target": {
+      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/"
+     },
+     "kf:standing": "provisional",
+     "kf:evidence": "derived from this record's observed definition at pf1b p.21 eq. (48) (sources/registry.tsv:fasc1b.ps.gz), not re-read here: mu_n is true exactly when its 2^n arguments form the truth table of a monotone Boolean function of n variables (this record's located definition); its solution count is the Dedekind number both records' OEIS A000372 facets name"
     }
    ]
   },

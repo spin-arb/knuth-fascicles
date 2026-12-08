@@ -50,7 +50,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
-| → specialises | [Dynamic ordering of choices (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/) | (observed) | pf7a p.67 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
+| → specialises | [Dynamic ordering of choices](https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variable-ordering/) | (observed) | pf7a p.67 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | → applied-to | [Exact covering with colors (XCC)](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-problem/) | (observed) | pf7a pp.67-68 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 | → applied-to | [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/) | (observed) | pf7a p.68 ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 

@@ -45,6 +45,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
 | → exemplifies | [Algorithm S (Breadth-first synthesis of BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4s/) | (observed) | pf1b p.21 ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)) |
+| → requires | [Monotone Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/monotone-boolean-function/) | (provisional) | derived from this record's observed definition at pf1b p.21 eq. (48) ([fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz)), not re-read here: mu_n is true exactly when its 2^n arguments form the truth table of a monotone Boolean function of n variables (this record's located definition); its solution count is the Dedekind number both records' OEIS A000372 facets name |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

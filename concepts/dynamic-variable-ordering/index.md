@@ -1,4 +1,4 @@
-# Dynamic ordering of choices (minimum remaining values)
+# Dynamic ordering of choices
 
 > Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value l
 
@@ -6,13 +6,13 @@ Source page: https://spin-arb.github.io/knuth-fascicles/concepts/dynamic-variabl
 
 Concept `dynamic-variable-ordering`, type technique.
 
-# Dynamic ordering of choices (minimum remaining values)
+# Dynamic ordering of choices
 
 Letting each node of a backtrack search decide which variable to branch on next (and in what order to try its values) from the current state, rather than fixing the order x1, x2, ..., xn; the classic rule branches on a variable with the fewest remaining legal values, making forced moves (one value left) first.
 
 - **Record**: `dynamic-variable-ordering` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/concepts/dynamic-variable-ordering.toml))
 - **Type**: technique
-- **Aliases**: dynamic ordering, search rearrangement, minimum remaining values, MRV, fewest remaining choices, variable ordering heuristics, FRB, failure rate based heuristic
+- **Aliases**: dynamic ordering, search rearrangement, fewest remaining choices, variable ordering heuristics
 
 ## Content
 
