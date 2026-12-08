@@ -1,0 +1,34 @@
+# §7 Chapter 7 opening page (page 0) · v4f2
+
+> Section 7, Chapter 7 opening page (page 0), in Volume 4, Fascicle 2 (v4f2) of The Art of Computer Programming: its recorded locators, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/v4f2/7/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 2, §7, pp. 0. Inventory record v4f2:7: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/v4f2/7/
+
+- **Record**: `v4f2:7` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v4f2/7.toml))
+- **Pages**: p. 0
+- **Edition**: v4f2 printed fascicle 2005 (err4f2 page keys; errata to 2010)
+- **Incorporated into**: unknown
+- **Standing**: (provisional)
+- **Evidence**: [err4f2.textxt](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/sources/#src-err4f2-textxt)
+
+err4f2.textxt:9 keys lines 3-4 of page 0 and replaces them with a note on where the chapter's opening sections are published. 1 err4f2 rows locate here. Unit exists so errata rows can locate in it.
+
+Same section number in other works: pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/pf0a/7/), v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/v4a/7/), v4f0 [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/v4f0/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/v4f3/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/v4f4/7/). A shared number is a navigation aid, not an established correspondence of pages or items.
+
+## Cited from
+
+| Section | Reference as printed |
+|---|---|
+| v1f1 [§1.3.2´ The MMIX Assembly Language](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/v1f1/1.3.2-prime/) | chapter 7 |
+| pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/pf1a/7.1.3/) | section 7 |
+| pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/works/pf1b/7.1.4/) | section 7 |
+
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`err4f2.textxt:9`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-134/errata/#err4f2-textxt-9) 4f2.0 replacement for lines 3 and 4 (08.10.11) | amendment | 2008-10-11 | v4f2:p0:l3 | new-text | Lines 3-4 of page 0 replaced by a note that the chapter's opening sections are in Fascicles 0 and 1 (2008, 2009). | (provisional) |
+
+← [§preface Preface](@works/v4f2/preface/) · [v4f2 contents](@works/v4f2/#contents) · [§7.2 Generating all possibilities](@works/v4f2/7.2/) →
