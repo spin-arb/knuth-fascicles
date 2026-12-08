@@ -10,4 +10,4 @@ programmes = ["classification-crosswalk"]
 question = "Do the provisional facets and provisional relations on the concept records defined in pre-fascicle 5c (Section 7.2.2.1, dancing links) hold up when a second participant checks each code in its pinned authority file or saved answer and reads the draft pages, so that what checks out can move from provisional to observed?"
 checkpoint = "claude/project-thread-pjqhhm"
 base = "2e90db28414205ac372cd984073774c6fd1d373b"
-released = false
+released = true
