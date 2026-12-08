@@ -1,0 +1,18 @@
+# §3.2 Generating Uniform Random Numbers · v2
+
+> Section 3.2, Generating Uniform Random Numbers, in Volume 2 (v2) of The Art of Computer Programming: its recorded locators, with sources and standing.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-165/works/v2/3.2/
+
+Citation: Donald E. Knuth, The Art of Computer Programming, Volume 2, §3.2, pp. 10-41. Inventory record v2:3.2: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-165/works/v2/3.2/
+
+- **Record**: `v2:3.2` ([TOML](https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/units/v2/3.2.toml))
+- **Pages**: pp. 10–41
+- **Edition**: v2 3rd ed. (1997), pagination as in the scanned contents
+- **Parent**: v2 [§3 Random Numbers](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-165/works/v2/3/)
+- **Standing**: (observed)
+- **Evidence**: [v2-contents-scan](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-165/sources/#src-v2-contents-scan)
+
+Title, parent and printed span from the Volume 2 contents pages (scan pinned as v2-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
+
+← [§3.1 Introduction](@works/v2/3.1/) · [v2 contents](@works/v2/#contents) · [§3.2.1 The Linear Congruential Method](@works/v2/3.2.1/) →
