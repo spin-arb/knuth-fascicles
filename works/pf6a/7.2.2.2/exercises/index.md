@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exerc
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | [1](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-1) | 133 | `10` | 185 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.133; answer p.185 |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-148) | 145 | `21` | 213 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.145; answer p.213 |
 | ▸ [149](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-149) | 145 | `26` | 213 | attribution-wanted | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.145; answer p.213 |
 | [150](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-150) | 145 | `21` | 213 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.145; answer p.213 |
+
+## Exercises 151–300
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | ▸ [151](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-151) | 145 | `26` | 213 | attribution-wanted | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.145; answer p.213 |
 | [152](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-152) | 145 | `22` | 214 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.145; answer p.214 |
 | [153](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-153) | 145 | `17` | 214 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.145; answer p.214 |
@@ -308,6 +315,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [298](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-298) | 158 | `HM22` | 241 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.158; answer p.241 |
 | [299](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-299) | 158 | `HM23` | 241 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.158; answer p.241 |
 | ▸ [300](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-300) | 158 | `25` | 241 | attribution-wanted | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.158; answer p.241 |
+
+## Exercises 301–450
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | ▸ [301](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-301) | 158 | `25` | 241 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.158; answer p.241 |
 | [302](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-302) | 159 | `26` | 242 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.159; answer p.242 |
 | [303](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-303) | 159 | `HM20` | 243 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.159; answer p.243 |
@@ -458,6 +470,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [448](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-448) | 176 | `M25` | 274 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.176; answer p.274 |
 | [449](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-449) | 176 | `21` | 274 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.176; answer p.274 |
 | [450](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-450) | 176 | `25` | 274 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.176; answer p.274 |
+
+## Exercises 451–526
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | ▸ [451](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-451) | 176 | `28` | 275 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.176; answer p.275 |
 | [452](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-452) | 177 | `34` | 275 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.177; answer p.275 |
 | [453](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/exercises/#ex-453) | 177 | `M23` | 275 |  | (observed) | [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.177; answer p.275 |

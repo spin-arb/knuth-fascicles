@@ -22,5 +22,7 @@ Same section number in other works: v1 [§app-c Index to Algorithms and Theorems
 |---|---|---|---|---|---|---|
 | [`all3-pre.ps.gz:138`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-138) Page 757 new entries for Appendix C (17 Apr 2011) | amendment | 2011-04-17 | v3:p757 | index | Appendix C gains entries for Program 5.2.1D' (p.620) and Program 6.1S' (p.702). | (observed) |
 | [`all3-pre.ps.gz:139`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-139) Page 757 and 758 in Appendix C (17 Apr 2011) | bug | 2011-04-17 | v3:p757 | index | Appendix C entries are corrected for Theorem 5.1.2C, Algorithm 5.2.2R, Algorithm 5.4.2A and Program 6.2.3A, and a duplicate entry for Program 5.2C is deleted. | (observed) |
+| [`all3-prepre.ps.gz:493`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-493) Page 757 a new appendix (06 Jan 2011) | amendment | 2011-01-06 | v3:p757 | new-text | From the 27th printing Volume 3 has an Appendix C indexing algorithms and theorems by page, and the main index now begins on p.759. | (observed) |
+| [`all3-prepre.ps.gz:494`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-494) Page 758 quotation for bottom of the page (07 Jan 2011) | amendment | 2011-01-07 | v3:p758 | new-text | A Knuth quotation on 500 deep theorems and 500 deep algorithms is set at the bottom of p.758 (Appendix C's last page). | (observed) |
 
 ← [§app-b Index to Notations](@works/v3/app-b/) · [v3 contents](@works/v3/#contents) · [§index Index and Glossary](@works/v3/index/) →

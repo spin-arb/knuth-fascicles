@@ -59,6 +59,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all3-prepre.ps.gz:464`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-464) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 713, lines 6--8 of answer 49 | answer | Answer 49 credits Bruce Reed and Michael Drmota (JACM 2003) with the average height alpha ln n - (3 alpha ln ln n)/(2 alpha - 2) + O(1) and O(1) variance. | (provisional) |
 | [`all4a-pre.ps.gz:445`](https://spin-arb.github.io/knuth-fascicles/errata/#all4a-pre-ps-gz-445) | [v4a](https://spin-arb.github.io/knuth-fascicles/works/v4a/) | p. 802, end of answer 91 | bibliography | Answer 91 adds a reference on random free trees: H. S. Wilf, Journal of Algorithms 2 (1981). | (observed) |
 | [`err3-1e.ps.gz:323`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-323) | v3e1 | p. 451, new exercise | new-exercise | New exercise 44: the average height of a random binary search tree. | (observed) |
 | [`err3-1e.ps.gz:633`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-633) | v3e1 | p. 674, new answer | answer | New answer 44: history of random binary search tree height, ending with Devroye and Reed's average height and variance. | (observed) |

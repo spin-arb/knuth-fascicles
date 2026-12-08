@@ -27,4 +27,14 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|---|---|---|
 | [Theorem K](https://spin-arb.github.io/knuth-fascicles/works/v3/5.4.8/#thm-K) | – | 354–355 | (observed) | [3-appc.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-3-appc-ps-gz) (Appendix C index) |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-prepre.ps.gz:188`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-188) Page 348 line -13 (18 May 1998) | bug | 1998-05-18 | v3:p348:l-13 | typo | "preform" becomes "perform" (p.348, shared with 5.4.8's start). | (provisional) |
+| [`all3-prepre.ps.gz:189`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-189) Page 349 line -15 (30 Apr 2008) | bug | 2008-04-30 | v3:p349:l-15 | math | A square-root expression on p.349 is corrected. | (observed) |
+| [`all3-prepre.ps.gz:190`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-190) Page 350 in the specification of SORT10 (10 Jan 2003) | improvement | 2003-01-10 | v3:p350 | wording | "Tape 0" is lowercase in the specification of SORT10. | (observed) |
+| [`all3-prepre.ps.gz:191`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-191) Page 353 line -16 (25 Nov 2008) | amendment | 2008-11-25 | v3:p353:l-16 | math | "floor i + 1" becomes "floor i +- 1". | (observed) |
+| [`all3-prepre.ps.gz:192`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-192) Page 356 line 1 of exercise 6 (10 Jan 2003) | bug | 2003-01-10 | v3:5.4.8:ex-6 | cross-ref | Exercise 6 refers to Fig. 88, not Fig. 87 (exercises close 5.4.8). | (observed) |
+
 ← [§5.4.7 External Radix Sorting](@works/v3/5.4.7/) · [v3 contents](@works/v3/#contents) · [§5.4.9 Disks and Drums](@works/v3/5.4.9/) →

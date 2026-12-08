@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exerci
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | [1](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-1) | 317 | – | 549 |  | (provisional) | ex folio 133 +184 (7.2.2.2:text:1); ans folio 185 +364 (7.2.2.2:answers:1); data/items.tsv |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-148) | 329 | – | 577 |  | (provisional) | ex folio 145 +184 (7.2.2.2:text:1); ans folio 213 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [149](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-149) | 329 | – | 577 |  | (provisional) | ex folio 145 +184 (7.2.2.2:text:1); ans folio 213 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [150](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-150) | 329 | – | 577 |  | (provisional) | ex folio 145 +184 (7.2.2.2:text:1); ans folio 213 +364 (7.2.2.2:answers:1); data/items.tsv |
+
+## Exercises 151–300
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [151](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-151) | 329 | – | 577-578 |  | (provisional) | ex folio 145 +184 (7.2.2.2:text:1); ans folio 213 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [152](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-152) | 329 | – | 578 |  | (provisional) | ex folio 145 +184 (7.2.2.2:text:1); ans folio 214 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [153](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-153) | 329 | – | 578 |  | (provisional) | ex folio 145 +184 (7.2.2.2:text:1); ans folio 214 +364 (7.2.2.2:answers:1); data/items.tsv |
@@ -308,6 +315,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [298](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-298) | 342 | – | 605 |  | (provisional) | ex folio 158 +184 (7.2.2.2:text:1); ans folio 241 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [299](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-299) | 342 | – | 605 |  | (provisional) | ex folio 158 +184 (7.2.2.2:text:1); ans folio 241 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [300](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-300) | 342 | – | 605 |  | (provisional) | ex folio 158 +184 (7.2.2.2:text:1); ans folio 241 +364 (7.2.2.2:answers:1); data/items.tsv |
+
+## Exercises 301–450
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [301](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-301) | 342-343 | – | 605-606 |  | (provisional) | ex folio 158 +184 (7.2.2.2:text:1); ans folio 241 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [302](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-302) | 343 | – | 606-607 |  | (provisional) | ex folio 159 +184 (7.2.2.2:text:1); ans folio 242 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [303](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-303) | 343 | – | 607 |  | (provisional) | ex folio 159 +184 (7.2.2.2:text:1); ans folio 243 +364 (7.2.2.2:answers:1); data/items.tsv |
@@ -458,6 +470,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [448](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-448) | 360 | – | 638 |  | (provisional) | ex folio 176 +184 (7.2.2.2:text:1); ans folio 274 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [449](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-449) | 360 | – | 638 |  | (provisional) | ex folio 176 +184 (7.2.2.2:text:1); ans folio 274 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [450](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-450) | 360 | – | 638-639 |  | (provisional) | ex folio 176 +184 (7.2.2.2:text:1); ans folio 274 +364 (7.2.2.2:answers:1); data/items.tsv |
+
+## Exercises 451–526
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [451](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-451) | 360-361 | – | 639 |  | (provisional) | ex folio 176 +184 (7.2.2.2:text:1); ans folio 275 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [452](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-452) | 361 | – | 639 |  | (provisional) | ex folio 177 +184 (7.2.2.2:text:1); ans folio 275 +364 (7.2.2.2:answers:1); data/items.tsv |
 | [453](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.2/exercises/#ex-453) | 361 | – | 639 |  | (provisional) | ex folio 177 +184 (7.2.2.2:text:1); ans folio 275 +364 (7.2.2.2:answers:1); data/items.tsv |

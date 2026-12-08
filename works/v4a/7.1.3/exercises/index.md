@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercise
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | [1](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercises/#ex-1) | 184 | – | 582 |  | (provisional) | ex folio 52 +132 (7.1.3:text:1); ans folio 71 +511 (7.1.3:answers:1); data/items.tsv |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercises/#ex-148) | 196 | – | 605 |  | (provisional) | ex folio 64 +132 (7.1.3:text:1); ans folio 94 +511 (7.1.3:answers:5); data/items.tsv |
 | [149](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercises/#ex-149) | 196 | – | 605-606 |  | (provisional) | ex folio 64 +132 (7.1.3:text:1); ans folio 94 +511 (7.1.3:answers:5); data/items.tsv |
 | [150](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercises/#ex-150) | 196 | – | 606 |  | (provisional) | ex folio 64 +132 (7.1.3:text:1); ans folio 95 +511 (7.1.3:answers:5); data/items.tsv |
+
+## Exercises 151–219
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [151](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercises/#ex-151) | 196 | – | 606 |  | (provisional) | ex folio 64 +132 (7.1.3:text:1); ans folio 95 +511 (7.1.3:answers:5); data/items.tsv |
 | [152](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercises/#ex-152) | 196 | – | 606 |  | (provisional) | ex folio 64 +132 (7.1.3:text:1); ans folio 95 +511 (7.1.3:answers:5); data/items.tsv |
 | [153](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.3/exercises/#ex-153) | 196 | – | 607 |  | (provisional) | ex folio 64 +132 (7.1.3:text:1); ans named: all4a-pre.ps.gz:325 (draft folio 95); data/items.tsv |

@@ -52,6 +52,14 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all3-prepre.ps.gz:49`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-49) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 47, line 1 of exercise 27 | wording | Exercise 27 says an oriented forest rather than a forest (exercises close 5.1.3). | (observed) |
+
 ## Research
 
 Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.

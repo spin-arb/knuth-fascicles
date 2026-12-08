@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercis
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | ▸ [1](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-1) | 127 | `20` | 187 |  | (provisional) | pf1b:7.1.4:ex-1 [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.57 + 70; answer p.79 + 108 |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-148) | 137 | `M21` | 214 |  | (provisional) | pf1b:7.1.4:ex-148 [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.67 + 70; answer p.106 + 108 |
 | [149](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-149) | 137 | `M20` | 214 |  | (provisional) | pf1b:7.1.4:ex-149 [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.67 + 70; answer p.106 + 108 |
 | [150](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-150) | 137 | `30` | 214 |  | (provisional) | pf1b:7.1.4:ex-150 [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.67 + 70; answer p.106 + 108 |
+
+## Exercises 151–265
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [151](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-151) | 137 | `20` | 214 |  | (provisional) | pf1b:7.1.4:ex-151 [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.67 + 70; answer p.106 + 108 |
 | [152](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-152) | 137 | `25` | 214 |  | (provisional) | pf1b:7.1.4:ex-152 [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.67 + 70; answer p.106 + 108; answer err4f1.textxt:100 p.214 |
 | [153](https://spin-arb.github.io/knuth-fascicles/works/v4f1/7.1.4/exercises/#ex-153) | 137 | `30` | 215 |  | (provisional) | pf1b:7.1.4:ex-153 [fasc1b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1b-ps-gz) p.67 + 70; answer p.107 + 108 |

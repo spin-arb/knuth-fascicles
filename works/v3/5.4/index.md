@@ -15,4 +15,10 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 3, §5.4, pp.
 
 Title, parent and printed span from the Volume 3 contents pages (scan pinned as v3-contents-scan, research/errata/v1-v3-contents-units); a span that ends on the start page of the next section shares that page with it. Items not listed by this source stay unknown.
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all3-prepre.ps.gz:155`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-155) Page 250 line 22 (21 Nov 2003) | bug | 2003-11-21 | v3:p250:l22 | typo | The number 15,000000 is printed 15000000. | (observed) |
+
 ← [§5.3.4 Networks for Sorting](@works/v3/5.3.4/) · [v3 contents](@works/v3/#contents) · [§5.4.1 Multiway Merging and Replacement Selection](@works/v3/5.4.1/) →

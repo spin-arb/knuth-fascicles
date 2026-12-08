@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exerc
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–216
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | [1](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exercises/#ex-1) | 49 | `15` | 72 |  | (observed) | [fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz) p.49; answer p.72 |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [213](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exercises/#ex-213) | 62 | `35` | 107 |  | (observed) | [fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz) p.62; answer p.107 |
 | [215](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exercises/#ex-215) | 62 | `21` | 107 | attribution-wanted | (observed) | [fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz) p.62; answer p.107 |
 | [216](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exercises/#ex-216) | 62 | `M20` | 107 | attribution-wanted | (observed) | [fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz) p.62; answer p.107 |
+
+## Exercises 217–999
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | ▸ [217](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exercises/#ex-217) | 62 | `21` | 107 | attribution-wanted | (observed) | [fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz) p.62; answer p.107 |
 | [218](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exercises/#ex-218) | 62 | `27` | 108 | attribution-wanted | (observed) | [fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz) p.62; answer p.108 |
 | [220](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/exercises/#ex-220) | 62 | `32` | 108 |  | (observed) | [fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz) p.62; answer p.108 |

@@ -21,6 +21,7 @@ Same section number in other works: v1 [§index Index and Glossary](https://spin
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`all3-pre.ps.gz:140`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-pre-ps-gz-140) Page 759 and following (01 Jan 2011) | amendment | 2011-01-01 | v3:p759 | index | A block of changed and new index entries, occasioned by the amendments, is collected; the changed index lines also index this list. | (observed) |
+| [`all3-prepre.ps.gz:495`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-495) Page 757 and following (16 Feb 1998) | amendment | 1998-02-16 | v3:p757 | index | Changes to the index of the earlier printings, beginning on p.757: corrected and new entries for the material this list adds. | (observed) |
 | [`err3.textxt:59`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-textxt-59) 3.759 and following (22.02.01) | amendment | 2022-02-01 | v3:p759 | index | A collected list of index changes to Volume 3 beginning on page 759 (new entries and corrections); the entry says deletions are usually not marked. | (observed) |
 
 ← [§app-c Index to Algorithms and Theorems](@works/v3/app-c/) · [v3 contents](@works/v3/#contents) · [§5 Sorting](@works/v3/5/) →

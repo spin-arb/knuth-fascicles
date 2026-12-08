@@ -46,6 +46,10 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all3-prepre.ps.gz:106`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-106) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 152, line 9 | bibliography | A CACM volume number in the heap history is corrected from 12 to 21. | (observed) |
+| [`all3-prepre.ps.gz:107`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-107) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 152, line 14 | bibliography | A citation of M. L. Fredman, JACM 46 (1999), is added to the heap discussion. | (observed) |
+| [`all3-prepre.ps.gz:404`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-404) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 642, answer 16 | algorithm | Answer 16's algorithm steps are labeled I1-I4 with bracketed names (make a new leaf, find parent, done?, sift up). | (observed) |
+| [`all3-prepre.ps.gz:409`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-409) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 644, line -7 | math | A sum's upper limit changes from t-1 to t-2 (t-ary heaps). | (observed) |
 | [`err3-1e.ps.gz:129`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-129) | v3e1 | p. 153, line 4 below the tree | math | A condition becomes if and only if at least one. | (observed) |
 | [`err3-1e.ps.gz:130`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-130) | v3e1 | p. 153, to precede line -3 | bibliography | Plan: newer priority-queue methods to be discussed (binomial queues, pagodas, pairing, skew, Fibonacci and relaxed heaps, calendar queues, Fishspear), with references; leftist trees called obsolete. | (observed) |
 | [`err3-1e.ps.gz:131`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-131) | v3e1 | p. 156, replacement for bottom two lines | math | The asymptotic formulas for two heapsort statistics are replaced by sharper ones. | (observed) |

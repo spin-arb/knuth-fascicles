@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exerc
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | [1](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-1) | 122 | – | 224 |  | (provisional) | draft pf5c:7.2.2.1:ex-1 p.60; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-148) | 141 | – | 266 |  | (provisional) | draft pf5c:7.2.2.1:ex-148 p.79; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
 | [149](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-149) | 141 | – | 266 |  | (provisional) | draft pf5c:7.2.2.1:ex-149 p.79; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
 | [150](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-150) | 141 | – | 266 |  | (provisional) | draft pf5c:7.2.2.1:ex-150 p.79; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
+
+## Exercises 151–300
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [151](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-151) | 141 | – | 267 |  | (provisional) | draft pf5c:7.2.2.1:ex-151 p.79; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
 | [152](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-152) | 141 | – | 267 |  | (observed) | draft pf5c:7.2.2.1:ex-152 p.79; zone offset +62 (observed zone 7.2.2.1:text); answer: errata err4f5.textxt:149 |
 | [153](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-153) | 142 | – | 268 |  | (provisional) | draft pf5c:7.2.2.1:ex-153 p.80; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
@@ -308,6 +315,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [298](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-298) | 157 | – | 302 |  | (observed) | draft pf5c:7.2.2.1:ex-298 p.95; zone offset +62 (observed zone 7.2.2.1:text); answer: errata err4f5.textxt:168 |
 | [299](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-299) | 157 | – | 302 |  | (provisional) | draft pf5c:7.2.2.1:ex-299 p.95; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
 | [300](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-300) | 157 | – | 302 |  | (observed) | draft pf5c:7.2.2.1:ex-300 p.95; zone offset +62 (observed zone 7.2.2.1:text); answer: errata err4f5.textxt:169, err4f5.textxt:170 |
+
+## Exercises 301–450
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [301](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-301) | 158 | – | 303 |  | (provisional) | draft pf5c:7.2.2.1:ex-301 p.96; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
 | [302](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-302) | 158 | – | 304 |  | (provisional) | draft pf5c:7.2.2.1:ex-302 p.96; zone offset +62 (observed zone 7.2.2.1:text); answer: zone offset +104 (observed zone 7.2.2.1:answers) |
 | [303](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/exercises/#ex-303) | 158 | – | 304 |  | (observed) | draft pf5c:7.2.2.1:ex-303 p.96; zone offset +62 (observed zone 7.2.2.1:text); answer: errata err4f5.textxt:171, err4f5.textxt:172 |

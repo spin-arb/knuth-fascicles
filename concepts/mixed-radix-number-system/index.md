@@ -45,6 +45,14 @@ Exercises that the inventory's exercise-semantics records link to this concept, 
 |---|---|---|---|
 | pf3b [§7.2.1.4 exercise 67](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/#ex-67-about) | uses | construct, characterise | (provisional) |
 
+## Errata
+
+Knuth's corrections that the inventory's structured errata rows attach to this concept, summarised in the inventory's own words; the corrections themselves are in his errata files.
+
+| Erratum | Work | Where | Nature | Summary | Standing |
+|---|---|---|---|---|---|
+| [`all3-prepre.ps.gz:187`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-187) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 348, line 3 of exercise 1 | wording | Exercise 1 says "mixed-radix number system" (exercises close 5.4.7). | (observed) |
+
 ## Classifications
 
 | Scheme | Code | Match | Standing | Evidence |

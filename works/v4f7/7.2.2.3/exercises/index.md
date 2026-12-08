@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exerc
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | [1](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-1) | 113 | `01` | 158 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-1; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-148) | 128 | `15` | 191 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-148; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [149](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-149) | 128 | `16` | 191 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-149; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [150](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-150) | 128 | `17` | 191 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-150; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
+
+## Exercises 151–300
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [151](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-151) | 128 | `M21` | 191 |  | (observed) | pf7a sidecar row pf7a:7.2.2.3:ex-151; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv); [err4f7.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f7-textxt) |
 | [152](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-152) | 128 | `27` | 191 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-152; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [153](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-153) | 128 | `22` | 192 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-153; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
@@ -308,6 +315,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [298](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-298) | 142 | `23` | 223 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-298; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [299](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-299) | 142 | `21` | 223 |  | (observed) | pf7a sidecar row pf7a:7.2.2.3:ex-299; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv); [err4f7.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f7-textxt) |
 | [300](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-300) | 142 | `21` | 223 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-300; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
+
+## Exercises 301–450
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [301](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-301) | 142 | `18` | 223 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-301; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [302](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-302) | 142 | `21` | 224 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-302; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [303](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-303) | 142 | `M11` | 224 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-303; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
@@ -458,6 +470,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [448](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-448) | 153 | `M17` | 255 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-448; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [449](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-449) | 153 | `21` | 255 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-449; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [450](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-450) | 153 | `24` | 255 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-450; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
+
+## Exercises 451–486
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [451](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-451) | 153 | `M30` | 255 |  | (observed) | pf7a sidecar row pf7a:7.2.2.3:ex-451; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv); [err4f7.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f7-textxt) |
 | [452](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-452) | 153 | `M31` | 256 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-452; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |
 | [453](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/exercises/#ex-453) | 154 | `M24` | 256 |  | (provisional) | pf7a sidecar row pf7a:7.2.2.3:ex-453; [`research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f6-v4f7-printed-units/data/anchors-v4f7.tsv) |

@@ -48,6 +48,7 @@ Knuth's corrections that the inventory's structured errata rows attach to this c
 
 | Erratum | Work | Where | Nature | Summary | Standing |
 |---|---|---|---|---|---|
+| [`all3-prepre.ps.gz:64`](https://spin-arb.github.io/knuth-fascicles/errata/#all3-prepre-ps-gz-64) | [v3](https://spin-arb.github.io/knuth-fascicles/works/v3/) | p. 69, exercise 32 | wording | Exercise 32 names t_n as the involution number. | (observed) |
 | [`err3-1e.ps.gz:16`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-16) | v3e1 | p. 19, line 2 of exercise 9 | wording | Exercise 9 says involution, defined as a permutation that is its own inverse. | (observed) |
 | [`err3-1e.ps.gz:63`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-63) | v3e1 | p. 65, Eq. (41) | math | The summation in (41) is corrected (its upper limit and form). | (observed) |
 | [`err3-1e.ps.gz:64`](https://spin-arb.github.io/knuth-fascicles/errata/#err3-1e-ps-gz-64) | v3e1 | p. 65, line -9 | math | A claim that the sum has no closed form is softened: none, unless a Hermite polynomial value is regarded as simple. | (observed) |
