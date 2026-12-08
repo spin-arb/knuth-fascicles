@@ -1,0 +1,12 @@
+claim: open-questions--pf5b-ex48-commafree-max
+by: claude-code
+outcome: done
+evidence: research/open-questions/pf5b-ex48-commafree-max/{LOG.md,findings.tsv,tools/,data/}; incident report 2026-12-08T131000Z-e1c4a6 (swarm/incidents)
+
+**What was asked:** (pref open-questions, first record for the pf5b row in this programme) pf5b exercises 46 and 48: the maximum commafree codes the 2019 draft leaves open (binary n = 12; m = 5 with n = 4; and, in answer 48, m = 3 with n = 6). What do free sources now establish, and how far does independent computation reproduce it?
+**What I found:** all three are settled in Knuth's own errata: err4f5's amendments to answers 46 and 48 credit Aaron Windsor (SAT, 2021) with 334 for binary n = 12 (every class but one; Knuth's own SAT run already excluded 335), 139 for m = 5 with 140 impossible, and 113 for ternary n = 6; err4b cites J. Automated Reasoning 67 (2023), 12:1-12:10 (closed access, not read). Independently: a direct-definition checker reproduces answer 47's counts 28, 144 and 2304; SAT then finds verified codes of sizes 139 (3 s), 113 (0.2 s) and 334 (20 s), which prove the lower bounds. 114 for ternary n = 6 is refuted by two solver builds in about two minutes (DRAT proof written, unchecked). The binary 334 code's missing class is not unique: we found codes omitting two other classes, all three in the single reversal/complement orbit of Windsor's [000011001011].
+**What changed:** research/open-questions/pf5b-ex48-commafree-max/ (log, findings, three Python tools, verified codes, all 2304 maximum quaternary codes, run logs).
+**What's next:** check the ternary DRAT proof where drat-trim may run; refute 140 (m = 5) and 335 (binary n = 12) with symmetry breaking or cube-and-conquer (plain CaDiCaL did not finish in 45 minutes); decide whether the omitted binary class must lie in that orbit (40 minutes, no verdict).
+**Caveats:** the upper bounds 139 and 334 are not reproduced here; they rest on Windsor's and Knuth's reports. The article's abstract values are known only from search snippets. err4f5's note asking whether Windsor will publish is stale (err4b already cites the article); nothing outward was done.
+**Incidents:** one new (e1c4a6): running drat-trim was refused by the session's permission check, not retried.
+**Utility:** 2 | supersedes the draft's three "unknown" maxima with located answers, and gives independent verified constructions for all three plus a solver refutation for one; the hard refutations remain.
