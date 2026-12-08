@@ -50,7 +50,9 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → generalises | [Bipartite graph](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-graph/) | (observed) | pf0a:7 p.17: bipartite = 2-colorable ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 | → requires | [Independent sets, vertex covers and cliques](https://spin-arb.github.io/knuth-fascicles/concepts/independent-set/) | (observed) | pf0a:7 p.35 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 | ← specialised by | [Bipartite graph](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-graph/) | (observed) | pf0a:7 p.17 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
+| ← approached by | [Graph colouring as SAT](https://spin-arb.github.io/knuth-fascicles/concepts/graph-coloring-clauses/) | (observed) | pf6a p.6 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← required by | [Independent sets, vertex covers and cliques](https://spin-arb.github.io/knuth-fascicles/concepts/independent-set/) | (observed) | pf0a:7 p.35 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
+| ← exemplified by | [McGregor graph (map of Gardner's 1975 April Fool hoax)](https://spin-arb.github.io/knuth-fascicles/concepts/mcgregor-graph/) | (observed) | pf6a p.7 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← approached by | [Potent set of relations](https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/) | (observed) | pf7a p.91: 3-colouring via a gadget for x != y ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

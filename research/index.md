@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 181 investigations: their recorded findings (786), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 183 investigations: their recorded findings (797), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 181
-- **Recorded findings**: 786
-- **Tool files**: 505
-- **Cited by concept records**: 65
+- **Investigations**: 183
+- **Recorded findings**: 797
+- **Tool files**: 510
+- **Cited by concept records**: 66
 
 ## classification-crosswalk
 
@@ -134,6 +134,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf4b-history](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history/) | 7 observation, 1 method, 1 next | 4 | – |
 | [pf4b-history-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf4b-history-concepts/) | – | 3 | 12 |
 | [pf5a-mpr-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf5a-mpr-concepts/) | – | 1 | – |
+| [pf6a-sat-applications](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf6a-sat-applications/) | 5  | 3 | 22 |
 | [pf7a-tractable-csp](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf7a-tractable-csp/) | 4 observation, 1 operation, 1 counterexample | 4 | 14 |
 | [prefascicles-2a-2b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-2a-2b/) | 4 observation, 1 operation, 1 conjecture | 3 | 22 |
 | [prefascicles-3a-3b](https://spin-arb.github.io/knuth-fascicles/research/inventory/prefascicles-3a-3b/) | 3 observation, 1 counterexample, 1 operation | 3 | – |
@@ -224,5 +225,6 @@ The canonical records cite the investigations that established them. Each invest
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [Coverage synthesis: what the inventory still leaves unlocated or unplaced (8 December 2026)](https://spin-arb.github.io/knuth-fascicles/research/synthesis/coverage-feda89/) | 8 observation | 2 | – |
+| [Edition rewrites: what Knuth's earlier-edition change lists show about Volumes 1-3 (8 December 2026)](https://spin-arb.github.io/knuth-fascicles/research/synthesis/edition-rewrites-28d94c/) | 5 observation, 1 conjecture | 2 | – |
 | [Errata convergence: does a longer fascicle life mean fewer errata in the hardcover? (8 December 2026)](https://spin-arb.github.io/knuth-fascicles/research/synthesis/errata-convergence-feda89/) | 3 observation, 1 conjecture, 1 prediction | 2 | – |
 | [Synthesis: what the inventory now shows (8 December 2026)](https://spin-arb.github.io/knuth-fascicles/research/synthesis/inventory-relations-723c43/) | 9 observation, 1 conjecture | 2 | – |

@@ -575,6 +575,14 @@ Authority entry: [https://oeis.org/A155971](https://oeis.org/A155971)
 |---|---|---|---|---|
 | [Revolving-door Gray code for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/revolving-door-gray-code/) | mathematical-object | related | (observed) | oeis.org A155971 JSON ([`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); counts genlex listings of (s,t)-combination strings with the revolving-door property and cites Fascicle 3 |
 
+## A171081
+
+Authority entry: [https://oeis.org/A171081](https://oeis.org/A171081)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Van der Waerden numbers W(j,k) and the clauses waerden(j,k;n)](https://spin-arb.github.io/knuth-fascicles/concepts/van-der-waerden-number/) | mathematical-object | narrower external class | (provisional) | OEIS A171081 'Van der Waerden numbers w(3, n)' (offset 3) found by a data search 2026-12-08 ([`research/inventory/pf6a-sat-applications/data/oeis-search-w3k-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf6a-sat-applications/data/oeis-search-w3k-20261208.json)): data 9,18,22,...,312,349 equal the W(3,k) row printed on pf6a p.5; its references cite Knuth, Satisfiability, Fascicle 6, page 5; narrowMatch because the sequence is the j = 3 row only; match strength is a classification judgement |
+
 ## A182105
 
 Authority entry: [https://oeis.org/A182105](https://oeis.org/A182105)

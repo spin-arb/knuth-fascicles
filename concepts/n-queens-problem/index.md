@@ -53,6 +53,11 @@ Statements in the inventory's own words and notation, each located on a page of 
 - **data** ([pf5c](https://spin-arb.github.io/knuth-fascicles/works/pf5c/) [§7.2.2.1](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/), p. 8 (draft pagination); observed): 16 queens by Algorithm X: 14,772,512 solutions in 76 G mems (natural item order), 40 G mems (organ-pipe order), against 9 G mems for Algorithm 7.2.2W; making the 2 + 4l longest diagonals primary leaves 18,048 solutions for n = 16, l = 4 (2.7 G mems).
   Evidence: [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz) p.8
 
+### Examples
+
+- **example** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 25 (draft pagination); observed): The 8 queens problem is an 8x8 digital tomography instance: row and column sums 1, diagonal sums at most 1.
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.25
+
 ### Limitations
 
 - **limitation** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 27 (draft pagination); observed): Whether (ln Q(n))/(n ln n) tends to a positive constant is posed as a research problem (rated HM47); Rivin, Vardi and Zimmermann observed the ratio appears to increase.
@@ -74,6 +79,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | pf9c [§7.2.2.9 Estimating backtrack costs](https://spin-arb.github.io/knuth-fascicles/works/pf9c/7.2.2.9/) |
 | occurs | v4f5 [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4f5/7.2.2.1/) |
 | occurs | v4b [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/v4b/7.2.2.1/) |
+| occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| occurs | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -85,6 +92,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← solved by | [Algorithm 7.2.2W (Walker's backtrack)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2w/) | (observed) | pf5b:7.2.2 p.5 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← approached by | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | (observed) | pf5b:7.2.2 pp.18-20 and exercise 6 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← approached by | [Backtrack programming](https://spin-arb.github.io/knuth-fascicles/concepts/backtracking/) | (observed) | pf5b:7.2.2 pp.3-6 ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
+| ← generalised by | [Digital tomography (binary image reconstruction from projections)](https://spin-arb.github.io/knuth-fascicles/concepts/digital-tomography/) | (provisional) | judgement from pf6a p.25: 8 queens is an 8x8 tomography instance with r = c = 1, a, b <= 1 |
 | ← approached by | [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/) | (observed) | pf5c:7.2.2.1 pp.6-8 ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
@@ -108,6 +116,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [prefascicle-corrections-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/prefascicle-corrections-second-reader/) | `research/crosswalk/prefascicle-corrections-second-reader/` | 5 observation, 1 negative | 2 |
 | [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | `research/crosswalk/wikidata-oeis-7-2-2-backtracking/` | 5 observation, 1 obstruction | 7 |
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
+| [pf6a-sat-applications](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf6a-sat-applications/) | `research/inventory/pf6a-sat-applications/` | 5  | 3 |
 | [printed-pf5-pf6-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-concept-locators/) | `research/inventory/printed-pf5-pf6-concept-locators/` | 3  | 2 |
 | [printed-pf5-pf6-draft-unknowns](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf5-pf6-draft-unknowns/) | `research/inventory/printed-pf5-pf6-draft-unknowns/` | 4  | 4 |
 | [unit-concept-backfill: units' defines/uses and concepts' defined_in/occurs_in, made mutual](https://spin-arb.github.io/knuth-fascicles/research/inventory/unit-concept-backfill/) | `research/inventory/unit-concept-backfill/` | – | 1 |

@@ -29,6 +29,8 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.31
 - **formula** ([pf0b](https://spin-arb.github.io/knuth-fascicles/works/pf0b/) [§7.1.1](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/), p. 31 (draft pagination); observed): Sasaki (via Muroga): x0 XOR x1 XOR ... XOR x2m = \<NOT x0 s1 s2 ... s2m\> with sj = \<x0 xj ... x(j+m-1) NOT x(j+m) ... NOT x(j+2m-1)\>, indices of x beyond 2m wrapping to 1 (92); (93) and (94) are m = 1, 2.
   Evidence: [fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz) p.31-32
+- **formula** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 6 (draft pagination); observed): S1(y1..yp) = \[y1+...+yp = 1\] as 1 + C(p,2) clauses (eq. (13)), or 3p - 5 clauses with floor((p-3)/2) auxiliary variables (exercise 12).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.6
 
 ### Cost and measurements
 
@@ -42,6 +44,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | pf0b [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/pf0b/7.1.1/) |
 | defined | v4f0 [§7.1.1 Boolean basics (with the opening of Section 7.1)](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.1/) |
 | defined | v4a [§7.1.1 Boolean basics](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.1/) |
+| occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| occurs | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -50,6 +54,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | → requires | [Threshold functions](https://spin-arb.github.io/knuth-fascicles/concepts/threshold-function/) | (observed) | pf0b p.31 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | → requires | [Sideways addition nu x (population count)](https://spin-arb.github.io/knuth-fascicles/concepts/sideways-addition/) | (observed) | pf0b p.31 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
 | ← required by | [Counting Boolean functions by class (Tables 3-5)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-function-classification/) | (observed) | pf0b p.33 ([fasc0b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0b-ps-gz)) |
+| ← required by | [Cardinality constraints as clauses (Sinz and Bailleux-Boufkhad encodings)](https://spin-arb.github.io/knuth-fascicles/concepts/cardinality-constraint-clauses/) | (observed) | pf6a p.8: S_r threshold functions ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
+| ← required by | [Langford clauses langford(n) and langford'(n)](https://spin-arb.github.io/knuth-fascicles/concepts/langford-clauses/) | (observed) | pf6a p.6: S1 is the symmetric function (y1+...+yp = 1) ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
@@ -73,6 +79,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | [wikidata-oeis-7-1-boolean](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-1-boolean/) | `research/crosswalk/wikidata-oeis-7-1-boolean/` | 4 observation | 10 |
 | [wikidata-oeis-7-1-boolean-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/) | `research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/` | 6 observation, 1 obstruction | 4 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | `research/inventory/pf0b-boolean-basics/` | 6 observation, 4 next, 2 operation | 12 |
+| [pf6a-sat-applications](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf6a-sat-applications/) | `research/inventory/pf6a-sat-applications/` | 5  | 3 |
 | [printed-pf0-pf1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf0-pf1-concept-locators/) | `research/inventory/printed-pf0-pf1-concept-locators/` | 4  | 2 |
 | [pf0b-content-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf0b-content-second-reader/) | `research/verify/pf0b-content-second-reader/` | 3 observation | 5 |
 

@@ -45,6 +45,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **example** ([pf0c](https://spin-arb.github.io/knuth-fascicles/works/pf0c/) [§7.1.2](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/), p. 2 (draft pagination); observed): The pi-function 1100 1001 0000 1111 needs a 10-step DNF (5) but equals (((x2 AND NOT x4) XOR NOT x3) AND NOT x1) XOR x2 (eq. (6)), so its cost is at most 4. S2(x1..x4) has C = 6 via chain (7) with a shared step and L = 7 (formula (8)); every other symmetric 4-variable function has an optimum chain that is a pure tree (Fig. 9).
   Evidence: [fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz) p.2; eq. (6), chain (7) and formula (8) executed and C = 4, C(S2) = 6, L(S2) = 7 recomputed by [`research/inventory/pf0c-boolean-evaluation/tools/checks_text.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/tools/checks_text.py)
+- **example** ([pf6a](https://spin-arb.github.io/knuth-fascicles/works/pf6a/) [§7.2.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/), p. 9 (draft pagination); observed): A chain for multiplication (eq. (23)) converts to clauses step by step (Tseytin encoding, eq. (24)); fault testing treats the chain as a circuit with fanout gates (Fig. 34).
+  Evidence: [fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz) p.9
 
 ### History
 
@@ -58,6 +60,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 | defined | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) |
 | defined | v4f0 [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4f0/7.1.2/) |
 | defined | v4a [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/v4a/7.1.2/) |
+| occurs | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) |
+| occurs | v4f6 [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/v4f6/7.2.2.2/) |
 
 ## Neighbourhood
 
@@ -67,15 +71,18 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← solved by | [Algorithm L (Find normal lengths)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-2l/) | (observed) | pf0c p.4 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← analysed by | [Lower bounds on combinational complexity](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-complexity-lower-bounds/) | (observed) | pf0c p.26 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← exemplified by | [4 x 4-bit S-boxes whose coordinates all have cost 7](https://spin-arb.github.io/knuth-fascicles/concepts/cost-seven-s-box/) | (observed) | pf0c p.33 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
+| ← required by | [Factoring as SAT (factor_fifo, factor_lifo, factor_rand)](https://spin-arb.github.io/knuth-fascicles/concepts/factoring-clauses/) | (observed) | pf6a p.9 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← approached by | [Footprint heuristic (upper bounds U(f) and footprints phi(f))](https://spin-arb.github.io/knuth-fascicles/concepts/footprint-heuristic/) | (observed) | pf0c p.5 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← exemplified by | [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/) | (observed) | pf0c p.11 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← approached by | [Functional (Ashenhurst-Curtis) decomposition](https://spin-arb.github.io/knuth-fascicles/concepts/functional-decomposition/) | (observed) | pf0c p.21 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← approached by | [Minimum-memory evaluation Cm(f)](https://spin-arb.github.io/knuth-fascicles/concepts/minimum-memory-computation/) | (observed) | pf0c p.6 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← generalised by | [Partial Boolean function (don't-cares)](https://spin-arb.github.io/knuth-fascicles/concepts/partial-boolean-function/) | (observed) | pf0c p.17 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
+| ← required by | [Single-stuck-at fault testing by SAT (ATPG)](https://spin-arb.github.io/knuth-fascicles/concepts/stuck-at-fault-testing/) | (observed) | pf6a p.10 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 | ← analysed by | [Theorem L (Shannon-Lupanov: C(n) ~ 2^n/n)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-2l/) | (observed) | pf0c p.15 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← analysed by | [Theorem S (almost every Boolean function costs more than 2^n/n)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-2s/) | (observed) | pf0c p.13 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← exemplified by | [Tic-tac-toe as a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tic-tac-toe-boolean-player/) | (observed) | pf0c p.19 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
 | ← approached by | [Exact minimum cost via top-down, bottom-up and special chains](https://spin-arb.github.io/knuth-fascicles/concepts/top-down-bottom-up-chain-search/) | (observed) | pf0c p.7 ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz)) |
+| ← required by | [Tseytin encoding of a Boolean chain](https://spin-arb.github.io/knuth-fascicles/concepts/tseytin-encoding/) | (observed) | pf6a p.9 ([fasc6a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc6a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
@@ -110,6 +117,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [pf0c-boolean-evaluation](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0c-boolean-evaluation/) | `research/inventory/pf0c-boolean-evaluation/` | 5 observation, 3 next, 1 finding, 1 disagreement | 14 |
+| [pf6a-sat-applications](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf6a-sat-applications/) | `research/inventory/pf6a-sat-applications/` | 5  | 3 |
 | [printed-pf0-pf1-concept-locators](https://spin-arb.github.io/knuth-fascicles/research/inventory/printed-pf0-pf1-concept-locators/) | `research/inventory/printed-pf0-pf1-concept-locators/` | 4  | 2 |
 
 ## Classifications
