@@ -1,0 +1,26 @@
+p.38	found	we can formulate any CSP as an XCC problem
+p.39	found	use the extremely well-developed SAT solvers discussed in Section 7.2.2.2
+p.39	found	This method is called the log encoding
+p.41	found	precisely the problem of coloring a graph with d colors
+p.42	found	Algorithm 7.2.2.2C was applied to the clauses
+p.43	found	Algorithm 7.2.2.2C
+p.47	found	Support encoding
+p.49	found	One way to understand such propagations
+p.49	found	Algorithm 7.1.1C
+p.49	found	support clauses are dual Horn clauses explains why SAT solvers
+p.50	found	weakly viable
+p.51	found	Domain consistency holds at node
+p.52	found	Algorithm D (Domain
+p.53	found	shows that Algorithm D might still make many redundant tests
+p.57	found	One of the most common approaches is therefore to use Floyd's idea of reversible memory
+p.61	found	dancing cells
+p.63	found	Algorithm C (Exact covering with colors)
+p.67	found	heuristic function h
+p.68	found	dom/wdeg
+p.69	found	adding further data structures and mechanisms to the dancing cells technology
+p.70	found	support matrix
+p.71	found	trigger
+p.72	found	Algorithm S (XCC with supports)
+p.77	found	extended Algorithm B to Algorithm F
+p.78	found	SLACK
+25/25
