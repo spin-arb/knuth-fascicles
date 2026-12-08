@@ -3,7 +3,7 @@ label = "FKG inequality"
 aliases = ["Fortuin-Kasteleyn-Ginibre inequality", "positive correlation of monotone set functions", "multivariate total positivity"]
 type = "theorem"
 summary = """For a distribution mu on subsets with mu(S) mu(T) <= mu(S union T) mu(S intersect T), any two set functions that both increase (or both decrease) under inclusion are nonnegatively correlated, and one increasing with one decreasing are nonpositively correlated. MPR names it the most significant expectation inequality for the book and proves it from the four functions theorem."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "theorem", text = "If mu(S) >= 0, mu(S) mu(T) <= mu(S union T) mu(S intersect T) for all S, T, and the union of the supported sets is finite, then f and g both monotone increasing under inclusion imply E(fg) >= (E f)(E g); both decreasing gives the same; one increasing and one decreasing reverses it.", at = "pf5a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 61(a),(b))" },
@@ -30,3 +30,4 @@ facets = [
 ]
 merged_into = ""
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.1S (strong solutions exist)"
 aliases = ["Theorem S", "bipair theorem"]
 type = "theorem"
 summary = """Theorem S: if an exact cover problem has a solution, it has one that avoids, for every canonical bipair, the half not containing the smallest option; so half of each bipair can be forbidden safely."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1:thm-S", "v4b:7.2.2.1:thm-S"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A bipair (alpha, beta; alpha', beta') is four distinct options with alpha, beta disjoint, alpha', beta' disjoint and alpha + beta = alpha' + beta' as 0-1 vectors; solutions with alpha and beta correspond to solutions with alpha' and beta'.", at = "pf5c:p43", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.43" },
@@ -23,3 +23,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

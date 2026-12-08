@@ -3,7 +3,7 @@ label = "Jensen's inequality"
 aliases = ["convex function", "concave function"]
 type = "theorem"
 summary = """f(E X) <= E f(X) for f convex on an interval containing the values of X; it reduces to the definition of convexity for a two-valued X."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "definition", text = "f is convex on I (and -f concave) if f(px + qy) <= p f(x) + q f(y) for x, y in I, p, q >= 0, p + q = 1; equivalent to f'' >= 0 on I when f'' exists. Examples: e^(ax) and x^(2n); for x > 0 also x^n for every integer n (including 1/x), ln(1/x) and x ln x.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "msc2020", code = "26A51", match = "relatedMatch", standing = "observed", evidence = "code and label 'Convexity of real functions in one variable, generalizations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: the inequality is a property of convex functions, which the record's aliases name; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: code and label 'Convexity of real functions in one variable, generalizations' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.4: Jensen's inequality f(E X) <= E f(X) for convex f; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

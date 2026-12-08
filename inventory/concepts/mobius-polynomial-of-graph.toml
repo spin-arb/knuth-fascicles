@@ -3,7 +3,7 @@ label = "Mobius series (Mobius polynomial) of a graph"
 aliases = ["Mobius series", "Mobius polynomial", "M_G", "independence polynomial (signed)"]
 type = "mathematical-object"
 summary = """The signed sum of the independent sets of a graph, as products of their letters; its reciprocal is the sum of all traces for the graph."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "The Mobius function of a trace: mu_G(alpha) = 0 if h_G(alpha) > 1, else (-1)^|alpha| (eq. (140)), analogous to the number-theoretic mu(n). The Mobius series M_G = sum over traces of mu_G(alpha) alpha (eq. (141)) has one nonzero term per independent set of G, so it is a polynomial for finite G.", at = "pf6a:p86", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.86" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003633", match = "relatedMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Graph theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

@@ -3,7 +3,7 @@ label = "Factoring an exact cover problem"
 aliases = ["factoring", "factorization (of exact cover)", "coloring arguments", "weighted column sums"]
 type = "technique"
 summary = """Derive necessary conditions from weighted column sums of the exact cover matrix (every solution must hit each weighted total exactly), then prune options or add constraints; colouring arguments are special cases."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "formula", text = "If x solves the exact cover equations sum_i x_i a_ij = 1, then sum_i x_i b_i = alpha_1 + ... + alpha_N for b_i = sum_j alpha_j a_ij and any weights alpha.", at = "pf5c:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.19" },
@@ -27,3 +27,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

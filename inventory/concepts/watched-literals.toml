@@ -3,7 +3,7 @@ label = "Watched literals (lazy clause data structure)"
 aliases = ["watch lists", "lazy data structure (SAT)", "two-watched-literal scheme"]
 type = "data-structure"
 summary = """Each clause watches one non-false literal; only the clauses watching a literal must be visited when it becomes false, and nothing is updated on backtracking."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "In a consistent partial assignment every clause has a non-false literal; keep one of them first in the clause as its 'watchee'. When the watchee becomes false, swap in another non-false literal of the clause; if none exists the clause has become a unit (or empty).", at = "pf6a:p30", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.30" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Boolean_satisfiability_problem", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q875276 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: relation applied-to:satisfiability-problem; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Boolean satisfiability problem' is an article, not a redirect, with wikibase_item=Q875276 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

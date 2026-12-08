@@ -3,7 +3,7 @@ label = "Corollary 7.2.2.2W (repeated random walks on 3SAT)"
 aliases = ["Corollary W (7.2.2.2)"]
 type = "theorem"
 summary = """K(4/3)^n independent runs of Algorithm P with N = 2n succeed on satisfiable ternary clauses with probability above 1 - e^(-K/2)."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:cor-W", "v4b:7.2.2.2:cor-W"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "When Algorithm P is applied K(4/3)^n times with N = 2n to a satisfiable set of ternary clauses, its success probability exceeds 1 - e^(-K/2).", at = "pf6a:p79", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.79" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10003752.10010061.10010065", match = "broadMatch", standing = "provisional", evidence = "concept 'Theory of computation → Randomness, geometry and discrete structures → Random walks and Markov chains' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

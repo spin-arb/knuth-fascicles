@@ -63,7 +63,7 @@ tables = [
   { id = "v4f5:7.2.2.1:table-2", page = "87", standing = "observed", evidence = "draft pf5c:7.2.2.1:table-2 p.25; errata err4f5.textxt:49, err4f5.textxt:50" },
 ]
 exercises = { count = "unknown", ranges = ["1-450"], sidecar = "inventory/units/v4f5/7.2.2.1.exercises.tsv", note = "draft has 450; err4f5 names exercises up to 433 and answers up to 449, every one at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
-defines = ["dancing-links"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
+defines = ["dancing-links", "algorithm-7-2-2-1n", "algorithm-7-2-2-1p", "algorithm-7-2-2-1x-dollar", "factoring-an-exact-cover-problem", "lemma-7-2-2-1d", "local-equivalence", "mcc-problem", "min-cost-exact-cover", "mrv-heuristic", "option-preprocessing", "pentomino", "polycube", "polyomino", "primary-and-secondary-items", "progress-report", "sudoku", "theorem-7-2-2-1e", "theorem-7-2-2-1s", "xcc-problem"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

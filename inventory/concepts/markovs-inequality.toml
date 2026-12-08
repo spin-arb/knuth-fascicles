@@ -3,7 +3,7 @@ label = "Markov's inequality"
 aliases = ["Pr(X in S) <= E f(X)/s"]
 type = "theorem"
 summary = """If f is nonnegative and at least s > 0 on a set S, then Pr(X in S) <= E f(X)/s; the general form of the basic tail bound of Section 1.2.10, from which Chebyshev's inequality and exponential (f = e^(ax)) bounds follow by choosing f."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Pr(X in S) <= E f(X)/s whenever f >= 0 everywhere and f(x) >= s > 0 on S (both sides existing); with f(x) = |x|, Pr(|X| >= m) <= E|X|/m for m > 0.", at = "pf5a:p4", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.4" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Markov's inequality", match = "exactMatch", standing = "observed", evidence = "article title confirmed as the enwiki sitelink of Q842436 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q842436 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.4: Markov's inequality Pr(X in S) <= E f(X)/s; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

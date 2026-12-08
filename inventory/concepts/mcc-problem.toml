@@ -3,7 +3,7 @@ label = "Multiple covering with colors (MCC)"
 aliases = ["MCC", "covering with multiplicities and colors", "exact cover with multiplicities"]
 type = "problem"
 summary = """Multiple covering with colors: each primary item must be covered a number of times within a prescribed interval [u..v], with colour-consistent secondary items. It contains XCC (u = v = 1) and the classical set cover problem."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
 occurs_in = []
 content = [
   { kind = "definition", text = "N items, N1 primary; primary item j has interval [u_j .. v_j], 0 <= u_j <= v_j, v_j > 0; M options with at least one primary item each, secondary items coloured as in XCC. Find all option sets in which each primary item j occurs between u_j and v_j times and each secondary item has at most one colour. In matrix terms: row subsets whose column sums lie in given intervals.", at = "pf5c:p29", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.29" },
@@ -26,3 +26,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

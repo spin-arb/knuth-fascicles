@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.2F (Cartier-Foata: the sum of all traces is 1/M_G)"
 aliases = ["Theorem F (7.2.2.2)", "Cartier-Foata theorem", "inversion formula for heaps"]
 type = "theorem"
 summary = """For any graph G, the generating function of all traces equals the reciprocal of the Mobius series."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:thm-F", "v4b:7.2.2.2:thm-F"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "The generating function T_G of all traces with respect to any graph G is 1/M_G, in the partially commutative algebra of traces.", at = "pf6a:p86", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.86" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003624.10003625.10003629", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Generating functions' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

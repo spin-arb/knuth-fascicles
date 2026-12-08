@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/
 aliases = ["Theorem B (7.2.2.2)", "restricted pigeonhole principle"]
 type = "theorem"
 summary = """For a bounded-degree bipartite expander G0, the pigeonhole clauses restricted to G0's edges have refutation width at least m/6000; with Lemma B this gives exponential refutation length and Haken's theorem."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:thm-B", "v4b:7.2.2.2:thm-B"]
 occurs_in = []
 content = [
   { kind = "construction", text = "Read x_jk as an edge a_j - b_k of a bipartite graph on A = {a0..am}, B = {b1..bm}. Take G0 with every a_j of degree <= 5 and the expansion property (108): every A' subset of A with |A'| <= m/3000 has |boundary(A')| >= |A'|, the boundary being the b_k with exactly one neighbour in A' (such G0 exists, nonconstructively, exercise 240). alpha(G0) is (106)-(107) conditioned on ~x_jk for every non-edge: width <= 5 and at most 5m + 5 variables.", at = "pf6a:p58", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.58" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Expander_graph", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q776602 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the restriction is to a bipartite expander; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Expander graph' is an article, not a redirect, with wikibase_item=Q776602 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

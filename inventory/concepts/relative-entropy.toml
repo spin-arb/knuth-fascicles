@@ -3,7 +3,7 @@ label = "Relative entropy (Kullback-Leibler divergence)"
 aliases = ["Kullback-Leibler divergence", "D(y||x)", "mutual information", "joint entropy"]
 type = "mathematical-object"
 summary = """For distributions x and y with density rho = y/x, D(y||x) = sum y(t) lg(y(t)/x(t)): the bits of information lost when X is used to approximate Y. Nonnegative; mutual information and conditional entropy are built from it, and it sets the sample size of importance sampling."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "definition", text = "With Pr(X = t) = x(t), Pr(Y = t) = y(t) and rho(t) = y(t)/x(t), D(y||x) = E(rho(X) lg rho(X)) = E lg rho(Y) = sum_t y(t) lg(y(t)/x(t)), with 0 lg 0 and 0 lg(0/0) taken as 0.", at = "pf5a:p24", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.24 (exercise 121)" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikidata", code = "Q1425564", match = "relatedMatch", standing = "observed", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Gibbs' inequality' is about Q1425564 ('Gibbs' inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: Gibbs' inequality is the nonnegativity of D(y||x); second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: item Q1425564 returned as Gibbs' inequality (enwiki 'Gibbs' inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json) in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.24: exercise 121 defines relative entropy, 'also called the Kullback-Leibler divergence', and part (b) proves D(y||x) >= 0; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

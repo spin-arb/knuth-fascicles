@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.2M (Moser-Tardos bound)"
 aliases = ["Theorem M (7.2.2.2)"]
 type = "theorem"
 summary = """Under Lovasz's local condition, Algorithm M resamples Aj at most theta_j/(1 - theta_j) times on average."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:thm-M", "v4b:7.2.2.2:thm-M"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If (133) holds with probabilities satisfying condition (134) of Theorem L, step M3 is performed for Aj at most theta_j/(1 - theta_j) times on average.", at = "pf6a:p83", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.83" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "acm-ccs-2012", code = "10002950.10003648.10003671", match = "broadMatch", standing = "provisional", evidence = "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

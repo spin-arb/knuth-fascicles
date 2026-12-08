@@ -3,7 +3,7 @@ label = "Lemma 7.2.2.2L (the Local Lemma)"
 aliases = ["Lemma L (7.2.2.2)", "Lovasz Local Lemma", "lopsided Local Lemma", "LLL"]
 type = "theorem"
 summary = """If each bad event has small probability given the avoidance of any set of events it is not adjacent to in a graph G, all bad events can be avoided simultaneously when the bounds lie in R(G)."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2:lemma-L", "v4b:7.2.2.2:lemma-L"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Let A1...Am be events, G a graph on {1,...,m}, and p1...pm numbers with Pr(Ai | ~Aj1 ∩ ... ∩ ~Ajk) <= pi whenever k >= 0 and i is adjacent to none of j1...jk (eq. (133)). Then Pr(~A1 ∩ ... ∩ ~Am) > 0 whenever (p1,...,pm) lies in a set R(G).", at = "pf6a:p82", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.82" },
@@ -27,3 +27,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Lovász local lemma", match = "exactMatch", standing = "provisional", evidence = "enwiki sitelink of Q831721 in the same response (research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json); the lemma as stated on p.82 in its lopsided form" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

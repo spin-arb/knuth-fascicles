@@ -27,7 +27,7 @@ figures = [
 tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-131"], sidecar = "inventory/units/v4f5/mpr.exercises.tsv", note = "draft has 131; print has an answer 133 on p.205 (err4f5.textxt:96) and the errata add exercises 135 and 136 as new on p.27 (err4f5.textxt:17-18), so the first printing had 133 or 134; exercises 132-134 are not in the draft and their content is unknown" }  # ranges: draft numbering, provisional
-defines = []  # concepts are recorded against the draft unit pf5a:mpr; not restated here
+defines = ["ace-now", "almost-surely", "cantelli-inequality", "chebyshevs-inequality", "combinatorial-nullstellensatz", "conditional-expectation", "conditional-expectation-inequality", "conditional-probability", "coupling-of-random-variables", "doob-martingale", "fair-sequence", "first-moment-principle", "fkg-inequality", "four-functions-theorem", "hoeffding-azuma-inequality", "importance-sampling", "jensens-inequality", "k-wise-independence", "kolmogorovs-inequality", "markovs-inequality", "martingale", "maximal-inequality", "method-of-bounded-differences", "minwise-independent-permutations", "nontransitive-dice", "optional-stopping-principle", "paley-zygmund-inequality", "polya-urn-model", "probability-space", "quite-surely", "random-variable", "relative-entropy", "second-moment-principle", "stopping-rule", "submartingale", "union-inequality", "wald-equation"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

@@ -3,7 +3,7 @@ label = "Conflict-driven clause learning (CDCL)"
 aliases = ["CDCL solver", "trail", "decision level"]
 type = "technique"
 summary = """SAT solving by building a trail of decisions and forced literals, learning a clause from each conflict and backjumping, instead of exploring a backtrack tree."""
-defined_in = ["pf6a:7.2.2.2"]
+defined_in = ["pf6a:7.2.2.2", "v4f6:7.2.2.2", "v4b:7.2.2.2"]
 occurs_in = []
 content = [
   { kind = "definition", text = "A trail L0 L1 ... L(F-1) is a sequence of strictly distinct literals falsifying no clause. A literal forced by a clause l OR ~a1 OR ... OR ~ak whose a's are on the trail is appended with that clause as its reason; otherwise a new literal is chosen heuristically as a decision (reason Lambda). Decisions split the trail into levels with boundaries 0 = i0 <= i1 < i2 < ...; level 0 holds literals forced by unit clauses, and every other level starts with exactly one decision.", at = "pf6a:p62", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.62" },
@@ -26,3 +26,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Conflict-driven_clause_learning", match = "exactMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q17008878 (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); same match as the item: the item is CDCL, the record's concept; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Conflict-driven clause learning' is an article, not a redirect, with wikibase_item=Q17008878 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

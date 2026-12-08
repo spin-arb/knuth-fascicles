@@ -3,7 +3,7 @@ label = "Conditional expectation inequality (Ross)"
 aliases = ["Ross's conditional expectation inequality"]
 type = "theorem"
 summary = """For X a sum of binary random variables Xj, Pr(X > 0) >= sum over j of E Xj / E(X | Xj = 1); always at least the second moment bound, and often easier to evaluate, for example to bound reliability polynomials of monotone Boolean functions from their prime implicants."""
-defined_in = ["pf5a:mpr"]
+defined_in = ["pf5a:mpr", "v4f5:mpr", "v4b:mpr"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If X = X1 + ... + Xm with binary Xj, then Pr(X > 0) >= sum_j E Xj / E(X | Xj = 1); the right side is never smaller than (E X)^2/E(X^2) (exercise 50).", at = "pf5a:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.5" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "wikidata", code = "Q7443739", match = "relatedMatch", standing = "observed", evidence = "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Second moment method' is about Q7443739 ('second moment method') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: no item by title for Ross's inequality; the record says it always at least matches the second moment bound; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: item Q7443739 returned as second moment method (enwiki 'Second moment method'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json) in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.5: Ross's conditional expectation inequality as a lower bound on Pr(X > 0), compared with the second moment principle; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

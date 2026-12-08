@@ -3,7 +3,7 @@ label = "Theorem 7.2.2.1E (search-tree size of Algorithm X)"
 aliases = ["Theorem E (Eppstein)", "doomsday function bound"]
 type = "theorem"
 summary = """Theorem E (Eppstein): Algorithm X with MRV on a strict n-option exact cover problem explores O(4^{n/5}) search-tree nodes, and Omega(7^{n/8}) can occur."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1:thm-E", "v4b:7.2.2.1:thm-E"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "The search tree of a strict exact cover problem with n options has O(4^{n/5}) = O(1.31951^n) nodes; it may have Omega(7^{n/8}) = Omega(1.27537^n).", at = "pf5c:p36", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.36" },
@@ -28,3 +28,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: person:david-eppstein
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

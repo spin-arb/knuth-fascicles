@@ -3,7 +3,7 @@ label = "Monte Carlo estimation of backtrack cost"
 aliases = ["estimating the size of a search tree", "Knuth's estimator", "estimating the number of solutions"]
 type = "technique"
 summary = """Estimating, before or instead of a full search, the total cost of a backtrack tree (its size, the number of solutions, or any additive property) by following random root-to-leaf paths and weighting each node's cost by the product of the branching degrees above it; unbiased by Theorem 7.2.2E, practical by hand or machine (Algorithm 7.2.2E), and a design aid for choosing cutoffs and data structures."""
-defined_in = ["pf5b:7.2.2"]
+defined_in = ["pf5b:7.2.2", "v4f5:7.2.2", "v4b:7.2.2"]
 occurs_in = ["pf9c:7.2.2.9"]
 content = [
   { kind = "method", text = "Write down the root degree D1, choose X1 uniformly among the legal values, write down D2 for the resulting node, and so on until a node with degree 0 (or a solution). The tree-size estimate is 1 + D1 + D1D2 + ...; the cost estimate weights each node's cost c by the product of degrees above it.", at = "pf5b:p19", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.18-20" },
@@ -43,3 +43,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: importance-sampling
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv

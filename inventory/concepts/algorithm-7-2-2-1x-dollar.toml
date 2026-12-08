@@ -3,7 +3,7 @@ label = "Algorithm 7.2.2.1X$ (min-cost exact cover)"
 aliases = ["Algorithm X$"]
 type = "algorithm"
 summary = """Algorithm X$: the min-cost variant of Algorithm X, finding the K least-cost exact covers; its mechanism is that of Algorithm C$ without colours."""
-defined_in = ["pf5c:7.2.2.1"]
+defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1:alg-X$", "v4b:7.2.2.1:alg-X$"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Given an exact cover problem with option costs and K, find the K least-cost solutions; Knuth describes only Algorithm C$, noting that the same changes convert X into X$ (pp.49, 52).", at = "pf5c:p48", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.48" },
@@ -23,3 +23,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: none
+# printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv
