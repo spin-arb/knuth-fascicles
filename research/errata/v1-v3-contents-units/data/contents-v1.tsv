@@ -1,0 +1,59 @@
+unit	start	title
+1	1	Basic Concepts (chapter)
+1.1	1	Algorithms
+1.2	10	Mathematical Preliminaries
+1.2.1	11	Mathematical Induction
+1.2.2	21	Numbers, Powers, and Logarithms
+1.2.3	27	Sums and Products
+1.2.4	39	Integer Functions and Elementary Number Theory
+1.2.5	45	Permutations and Factorials
+1.2.6	52	Binomial Coefficients
+1.2.7	75	Harmonic Numbers
+1.2.8	79	Fibonacci Numbers
+1.2.9	87	Generating Functions
+1.2.10	96	Analysis of an Algorithm
+1.2.11	107	Asymptotic Representations
+1.2.11.1	107	The O-notation
+1.2.11.2	111	Euler's summation formula
+1.2.11.3	116	Some asymptotic calculations
+1.3	124	MIX
+1.3.1	124	Description of MIX
+1.3.2	144	The MIX Assembly Language
+1.3.3	164	Applications to Permutations
+1.4	186	Some Fundamental Programming Techniques
+1.4.1	186	Subroutines
+1.4.2	193	Coroutines
+1.4.3	200	Interpretive Routines
+1.4.3.1	202	A MIX simulator
+1.4.3.2	212	Trace routines
+1.4.4	215	Input and Output
+1.4.5	229	History and Bibliography
+2	232	Information Structures (chapter)
+2.1	232	Introduction
+2.2	238	Linear Lists
+2.2.1	238	Stacks, Queues, and Deques
+2.2.2	244	Sequential Allocation
+2.2.3	254	Linked Allocation
+2.2.4	273	Circular Lists
+2.2.5	280	Doubly Linked Lists
+2.2.6	298	Arrays and Orthogonal Lists
+2.3	308	Trees
+2.3.1	318	Traversing Binary Trees
+2.3.2	334	Binary Tree Representation of Trees
+2.3.3	348	Other Representations of Trees
+2.3.4	362	Basic Mathematical Properties of Trees
+2.3.4.1	363	Free trees
+2.3.4.2	372	Oriented trees
+2.3.4.3	382	The infinity lemma
+2.3.4.4	386	Enumeration of trees
+2.3.4.5	399	Path length
+2.3.4.6	406	History and bibliography
+2.3.5	408	Lists and Garbage Collection
+2.4	424	Multilinked Structures
+2.5	435	Dynamic Storage Allocation
+2.6	457	History and Bibliography
+answers	466	Answers to Exercises
+app-a	619	Tables of Numerical Quantities
+app-b	623	Index to Notations
+app-c	628	Index to Algorithms and Theorems
+index	630	Index and Glossary

@@ -1,0 +1,30 @@
+p.80	found	Every CSP P whose onstraints all are impli ational an be solved
+p.82	found	Theorem I tells us how to nd one solution qui kly
+p.82	found	Max- losed onstraints
+p.83	found	This on ept is alled a
+p.83	found	The running time of this ba ktra k-free pro ess is learly polynomial
+p.84	found	Row onvexity helps us if our CSP is path onsistent
+p.84	found	that an be found in O(n2 ) steps
+p.85	found	If a satis able CSP has only CRC onstraints
+p.85	found	kingwise onne ted
+p.86	found	they are alled polymorphisms
+p.86	found	give us a key to understanding why CSPs an sometimes be solved
+p.87	found	is itself a CSP, alled the indi ator
+p.90	found	potent for D
+p.90	found	the family of all CSPs based on S is NP- omplete
+p.91	found	is potent for D if and only if the indi ator problem
+p.92	found	Polarities and lones
+p.93	found	Galois onne
+p.93	found	There is a one-to-one orresponden e between the
+p.94	found	the lone of O is the set C of all operations expressible
+p.95	found	the set of poly-
+p.97	found	near unanimity operator
+p.97	found	follows from advan ed theories of universal algebra
+p.98	found	and q are alled a lax Mar
+p.99	found	Lemma N. If R has a k-ary NU polymorphism f
+p.102	found	Algorithm N (Near unanimity CSP solver
+p.103	found	Algorithm N learly runs in polynomial time
+p.103	found	f (x; x; y) = y = f (y; x; x)
+p.104	found	Lemma M. If R has a Maltsev polymorphism f
+p.106	found	Algorithm V (Visiting every solution to a CSP
+29/29

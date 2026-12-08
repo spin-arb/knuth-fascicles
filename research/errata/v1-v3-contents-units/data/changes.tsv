@@ -1,0 +1,182 @@
+id	page	old_unit	old_item	old_standing	unit	item	standing	rule
+err1.textxt:5	1	v1:1.1	v1:p1	provisional	v1:1.1	v1:p1	observed	R1 interior
+err1.textxt:6	8	v1:1.1	v1:p8	provisional	v1:1.1	v1:p8	observed	R1 interior
+err1.textxt:10	16	v1:1.2.1	v1:p16	provisional	v1:1.2.1	v1:p16	observed	R1 interior
+err1.textxt:11	17	v1:1.2.1	v1:p17	provisional	v1:1.2.1	v1:p17	observed	R1 interior
+err1.textxt:13	22	v1:1.2.2	v1:p22	provisional	v1:1.2.2	v1:p22	observed	R1 interior
+err1.textxt:14	22	v1:1.2.2	v1:p22	provisional	v1:1.2.2	v1:p22	observed	R1 interior
+err1.textxt:17	34	v1:1.2.3	v1:1.2.3:ex-8	provisional	v1:1.2.3	v1:1.2.3:ex-8	observed	R1 interior
+err1.textxt:18	35	v1:1.2.3	v1:1.2.3:ex-17	provisional	v1:1.2.3	v1:1.2.3:ex-17	observed	R1 interior
+err1.textxt:20	57	v1:1.2.6	v1:p57	provisional	v1:1.2.6	v1:p57	observed	R1 interior
+err1.textxt:21	59	v1:1.2.6	v1:1.2.6:eq-26	provisional	v1:1.2.6	v1:1.2.6:eq-26	observed	R1 interior
+err1.textxt:22	60	v1:1.2.6	v1:p60	provisional	v1:1.2.6	v1:p60	observed	R1 interior
+err1.textxt:23	62	v1:1.2.6	v1:p62	provisional	v1:1.2.6	v1:p62	observed	R1 interior
+err1.textxt:24	63	v1:1.2.6	v1:p63	provisional	v1:1.2.6	v1:p63	observed	R1 interior
+err1.textxt:25	63	v1:1.2.6	v1:p63	provisional	v1:1.2.6	v1:p63	observed	R1 interior
+err1.textxt:26	64	v1:1.2.6	v1:1.2.6:eq-35	provisional	v1:1.2.6	v1:1.2.6:eq-35	observed	R1 interior
+err1.textxt:27	66	v1:1.2.6	v1:p66	provisional	v1:1.2.6	v1:p66	observed	R1 interior
+err1.textxt:28	68	v1:1.2.6	v1:1.2.6:eq-56	provisional	v1:1.2.6	v1:1.2.6:eq-56	observed	R1 interior
+err1.textxt:29	70	v1:1.2.6	v1:1.2.6:ex-22	provisional	v1:1.2.6	v1:1.2.6:ex-22	observed	R1 interior
+err1.textxt:30	70	v1:1.2.6	v1:1.2.6:ex-25	provisional	v1:1.2.6	v1:1.2.6:ex-25	observed	R1 interior
+err1.textxt:31	70	v1:1.2.6	v1:1.2.6:ex-25	provisional	v1:1.2.6	v1:1.2.6:ex-25	observed	R1 interior
+err1.textxt:36	80	v1:1.2.8	v1:p80	provisional	v1:1.2.8	v1:p80	observed	R1 interior
+err1.textxt:37	80	v1:1.2.8	v1:p80	provisional	v1:1.2.8	v1:p80	observed	R1 interior
+err1.textxt:39	85	v1:1.2.8	v1:1.2.8:ex-22	provisional	v1:1.2.8	v1:1.2.8:ex-22	observed	R1 interior
+err1.textxt:40	85	v1:1.2.8	v1:1.2.8:ex-29a	provisional	v1:1.2.8	v1:1.2.8:ex-29a	observed	R1 interior
+err1.textxt:41	86	v1:1.2.8	v1:1.2.8:ex-31	provisional	v1:1.2.8	v1:1.2.8:ex-31	observed	R1 interior
+err1.textxt:42	88	v1:1.2.9	v1:p88	provisional	v1:1.2.9	v1:p88	observed	R1 interior
+err1.textxt:43	92	v1:1.2.9	v1:1.2.9:eq-33	provisional	v1:1.2.9	v1:1.2.9:eq-33	observed	R1 interior
+err1.textxt:44	93	v1:1.2.9	v1:1.2.9:eq-39	provisional	v1:1.2.9	v1:1.2.9:eq-39	observed	R1 interior
+err1.textxt:45	93	v1:1.2.9	v1:p93	provisional	v1:1.2.9	v1:p93	observed	R1 interior
+err1.textxt:46	94	v1:1.2.9	v1:1.2.9:ex-10	provisional	v1:1.2.9	v1:1.2.9:ex-10	observed	R1 interior
+err1.textxt:47	94	v1:1.2.9	v1:1.2.9:ex-13	provisional	v1:1.2.9	v1:1.2.9:ex-13	observed	R1 interior
+err1.textxt:49	100	v1:1.2.10	v1:p100	provisional	v1:1.2.10	v1:p100	observed	R1 interior
+err1.textxt:51	102	v1:1.2.10	v1:p102	provisional	v1:1.2.10	v1:p102	observed	R1 interior
+err1.textxt:52	103	v1:1.2.10	v1:p103	provisional	v1:1.2.10	v1:p103	observed	R1 interior
+err1.textxt:53	104	v1:1.2.10	v1:p104	provisional	v1:1.2.10	v1:p104	observed	R1 interior
+err1.textxt:54	104	v1:1.2.10	v1:p104	provisional	v1:1.2.10	v1:p104	observed	R1 interior
+err1.textxt:55	105	v1:1.2.10	v1:p105	provisional	v1:1.2.10	v1:p105	observed	R1 interior
+err1.textxt:56	106	v1:1.2.10	v1:1.2.10:ex-21	provisional	v1:1.2.10	v1:1.2.10:ex-21	observed	R1 interior
+err1.textxt:57	107	v1:1.2.10	v1:1.2.10:ex-22	provisional	v1:1.2.10	v1:1.2.10:ex-22	observed	R2 boundary: exercise closes the previous section
+err1.textxt:58	107	v1:1.2.10	v1:1.2.10:ex-23	provisional	v1:1.2.10	v1:1.2.10:ex-23	observed	R2 boundary: exercise closes the previous section
+err1.textxt:59	110	v1:1.2.11.1	v1:p110	provisional	v1:1.2.11.1	v1:p110	observed	R1 interior
+err1.textxt:60	112	v1:1.2.11.2	v1:p112	provisional	v1:1.2.11.2	v1:p112	observed	R1 interior
+err1.textxt:61	112	v1:1.2.11.2	v1:p112	provisional	v1:1.2.11.2	v1:p112	observed	R1 interior
+err1.textxt:62	114	v1:1.2.11.2	v1:p114	provisional	v1:1.2.11.2	v1:p114	observed	R1 interior
+err1.textxt:63	114	v1:1.2.11.2	v1:1.2.11.2:ex-4	provisional	v1:1.2.11.2	v1:1.2.11.2:ex-4	observed	R1 interior
+err1.textxt:64	116	v1:1.2.11.2	v1:1.2.11.2:ex-6	provisional	v1:1.2.11.2	v1:1.2.11.2:ex-6	observed	R2 boundary: exercise closes the previous section
+err1.textxt:65	116	v1:1.2.11.2	v1:1.2.11.2:ex-7	provisional	v1:1.2.11.2	v1:1.2.11.2:ex-7	observed	R2 boundary: exercise closes the previous section
+err1.textxt:66	118	v1:1.2.11.3	v1:p118	provisional	v1:1.2.11.3	v1:p118	observed	R1 interior
+err1.textxt:67	118	v1:1.2.11.3	v1:p118	provisional	v1:1.2.11.3	v1:p118	observed	R1 interior
+err1.textxt:68	118	v1:1.2.11.3	v1:p118	provisional	v1:1.2.11.3	v1:p118	observed	R1 interior
+err1.textxt:71	135	v1:1.3.1	v1:p135	provisional	v1:1.3.1	v1:p135	observed	R1 interior
+err1.textxt:72	142	v1:1.3.1	v1:1.3.1:ex-18	provisional	v1:1.3.1	v1:1.3.1:ex-18	observed	R1 interior
+err1.textxt:75	149	v1:1.3.2	v1:p149	provisional	v1:1.3.2	v1:p149	observed	R1 interior
+err1.textxt:78	181	v1:1.3.3	v1:1.3.3:eq-25	provisional	v1:1.3.3	v1:1.3.3:eq-25	observed	R1 interior
+err1.textxt:79	182	v1:1.3.3	v1:p182	provisional	v1:1.3.3	v1:p182	observed	R1 interior
+err1.textxt:80	183	v1:1.3.3	v1:p183	provisional	v1:1.3.3	v1:p183	observed	R1 interior
+err1.textxt:81	185	v1:1.3.3	v1:1.3.3:ex-38	provisional	v1:1.3.3	v1:1.3.3:ex-38	observed	R1 interior
+err1.textxt:82	212	v1:1.4.3.1	v1:1.4.3.1:ex-9	provisional	v1:1.4.3.1	v1:1.4.3.1:ex-9	observed	R2 boundary: exercise closes the previous section
+err1.textxt:84	231	v1:1.4.5	v1:p231	provisional	v1:1.4.5	v1:p231	observed	R1 interior
+err1.textxt:85	241	v1:2.2.1	v1:p241	provisional	v1:2.2.1	v1:p241	observed	R1 interior
+err1.textxt:86	245	v1:2.2.2	v1:p245	provisional	v1:2.2.2	v1:p245	observed	R1 interior
+err1.textxt:87	268	v1:2.2.3	v1:p268	provisional	v1:2.2.3	v1:p268	observed	R1 interior
+err1.textxt:91	297	v1:2.2.6	v1:2.2.6:ex-8	provisional	v1:2.2.5	v1:2.2.5:ex-8	observed	R1 interior: unit changed
+err1.textxt:92	300	v1:2.2.6	v1:p300	provisional	v1:2.2.6	v1:p300	observed	R1 interior
+err1.textxt:94	330	v1:2.3.1	v1:p330	provisional	v1:2.3.1	v1:p330	observed	R1 interior
+err1.textxt:95	336	v1:2.3.2	v1:p336	provisional	v1:2.3.2	v1:p336	observed	R1 interior
+err1.textxt:96	349	v1:2.3.3	v1:p349	provisional	v1:2.3.3	v1:p349	observed	R1 interior
+err1.textxt:98	371	v1:2.3.4.1	v1:2.3.4.1:ex-11	provisional	v1:2.3.4.1	v1:2.3.4.1:ex-11	observed	R1 interior
+err1.textxt:99	371	v1:2.3.4.1	v1:2.3.4.1:ex-11	provisional	v1:2.3.4.1	v1:2.3.4.1:ex-11	observed	R1 interior
+err1.textxt:100	374	v1:2.3.4.2	v1:p374	provisional	v1:2.3.4.2	v1:p374	observed	R1 interior
+err1.textxt:104	387	v1:2.3.4.4	v1:p387	provisional	v1:2.3.4.4	v1:p387	observed	R1 interior
+err1.textxt:105	388	v1:2.3.4.4	v1:p388	provisional	v1:2.3.4.4	v1:p388	observed	R1 interior
+err1.textxt:107	408	unknown	v1:p408	unknown	v1:2.3.4.6	v1:2.3.4.6:ex-2	observed	override
+err1.textxt:108	421	v1:2.3.5	v1:p421	provisional	v1:2.3.5	v1:p421	observed	R1 interior
+err1.textxt:110	433	v1:2.4	v1:p433	provisional	v1:2.4	v1:p433	observed	R1 interior
+err1.textxt:112	458	v1:2.6	v1:p458	provisional	v1:2.6	v1:p458	observed	R1 interior
+err1.textxt:113	460	v1:2.6	v1:p460	provisional	v1:2.6	v1:p460	observed	R1 interior
+err1.textxt:114	460	v1:2.6	v1:p460	provisional	v1:2.6	v1:p460	observed	R1 interior
+err1.textxt:115	460	v1:2.6	v1:p460	provisional	v1:2.6	v1:p460	observed	R1 interior
+err1.textxt:116	461	v1:2.6	v1:p461	provisional	v1:2.6	v1:p461	observed	R1 interior
+err1.textxt:117	462	v1:2.6	v1:p462	provisional	v1:2.6	v1:p462	observed	R1 interior
+err1.textxt:118	462	v1:2.6	v1:p462	provisional	v1:2.6	v1:p462	observed	R1 interior
+err1.textxt:119	462	v1:2.6	v1:p462	provisional	v1:2.6	v1:p462	observed	R1 interior
+err1.textxt:166	533	unknown	v1:p533	unknown	v1:answers	v1:p533	observed	R3 answers zone
+err1.textxt:173	562	unknown	v1:p562	unknown	v1:answers	v1:p562	observed	R3 answers zone
+err1.textxt:175	574	unknown	v1:p574	unknown	v1:answers	v1:p574	observed	R3 answers zone
+err1.textxt:181	598	unknown	v1:p598	unknown	v1:answers	v1:p598	observed	R3 answers zone
+err1.textxt:182	598	unknown	v1:p598	unknown	v1:answers	v1:p598	observed	R3 answers zone
+err1.textxt:183	600	unknown	v1:p600	unknown	v1:answers	v1:p600	observed	R3 answers zone
+err1.textxt:187	625	v1:app-b	v1:p625	provisional	v1:app-b	v1:p625	observed	R1 interior
+err2.textxt:25	198	v2:4.1	v2:p198:l22	provisional	v2:4.1	v2:p198:l22	observed	R1 interior
+err2.textxt:26	199	v2:4.1	v2:p199:l9	provisional	v2:4.1	v2:p199:l9	observed	R1 interior
+err2.textxt:27	200	v2:4.1	v2:p200:l13	provisional	v2:4.1	v2:p200:l13	observed	R1 interior
+err2.textxt:28	200	v2:4.1	v2:p200:l17	provisional	v2:4.1	v2:p200:l17	observed	R1 interior
+err2.textxt:29	200	v2:4.1	v2:p200:l-18	provisional	v2:4.1	v2:p200:l-18	observed	R1 interior
+err2.textxt:30	200	v2:4.1	v2:p200:l-13	provisional	v2:4.1	v2:p200:l-13	observed	R1 interior
+err2.textxt:31	200	v2:4.1	v2:p200	provisional	v2:4.1	v2:p200	observed	R1 interior
+err2.textxt:32	201	v2:4.1	v2:p201:l1	provisional	v2:4.1	v2:p201:l1	observed	R1 interior
+err2.textxt:33	201	v2:4.1	v2:p201	provisional	v2:4.1	v2:p201	observed	R1 interior
+err2.textxt:34	202	v2:4.1	v2:p202:l5	provisional	v2:4.1	v2:p202:l5	observed	R1 interior
+err2.textxt:35	209	v2:4.1	v2:p209:l25	provisional	v2:4.1	v2:p209:l25	observed	R1 interior
+err2.textxt:36	209	v2:4.1	v2:p209	provisional	v2:4.1	v2:p209	observed	R1 interior
+err2.textxt:37	213	v2:4.1	v2:p213:l2	provisional	v2:4.1	v2:p213:l2	observed	R1 interior
+err2.textxt:38	226	v2:4.2.1	v2:p226:l17	provisional	v2:4.2.1	v2:p226:l17	observed	R1 interior
+err2.textxt:39	232	v2:4.2.2	v2:4.2.2:eq-15	provisional	v2:4.2.2	v2:4.2.2:eq-15	observed	R1 interior
+err2.textxt:40	234	v2:4.2.2	v2:4.2.2:eq-37	provisional	v2:4.2.2	v2:4.2.2:eq-37	observed	R1 interior
+err2.textxt:41	245	v2:4.2.2	v2:4.2.2:ex-28	provisional	v2:4.2.2	v2:4.2.2:ex-28	observed	R1 interior
+err2.textxt:42	263	v2:4.2.4	v2:4.2.4:ex-12	provisional	v2:4.2.4	v2:4.2.4:ex-12	observed	R1 interior
+err2.textxt:52	324	unknown	v2:p324:l10	provisional	v2:4.4	v2:p324:l10	observed	R1 interior: unit changed
+err2.textxt:53	327	v2:4.4	v2:p327:l3	provisional	v2:4.4	v2:p327:l3	observed	R1 interior
+err2.textxt:54	328	v2:4.4	v2:4.4:ex-9	provisional	v2:4.4	v2:4.4:ex-9	observed	R1 interior
+err2.textxt:5	3	v2:3.1	v2:p3:l12	provisional	v2:3.1	v2:p3:l12	observed	R1 interior
+err2.textxt:6	3	v2:3.1	v2:p3:l-8	provisional	v2:3.1	v2:p3:l-8	observed	R1 interior
+err2.textxt:7	27	v2:3.2.2	v2:p27:l20	provisional	v2:3.2.2	v2:p27:l20	observed	R1 interior
+err2.textxt:9	35	v2:3.2.2	v2:p35:l11	provisional	v2:3.2.2	v2:p35:l11	observed	R1 interior
+err2.textxt:10	39	v2:3.2.2	v2:p39:l-4	provisional	v2:3.2.2	v2:p39:l-4	observed	R1 interior
+err2.textxt:11	57	v2:3.3.1	v2:p57:l3	provisional	v2:3.3.1	v2:p57:l3	observed	R1 interior
+err2.textxt:12	57	v2:3.3.1	v2:p57	provisional	v2:3.3.1	v2:p57	observed	R1 interior
+err2.textxt:16	140	v2:3.4.1	v2:3.4.1:ex-25	provisional	v2:3.4.1	v2:3.4.1:ex-25	observed	R1 interior
+err2.textxt:21	182	v2:3.5	v2:3.5:ex-26	provisional	v2:3.5	v2:3.5:ex-26	observed	R1 interior
+err2.textxt:23	185	v2:3.6	v2:p185:l2	provisional	v2:3.6	v2:p185:l2	observed	R1 interior
+err2.textxt:24	190	unknown	v2:p190	provisional	v2:3.6	v2:3.6:ex-5	observed	override
+err2.textxt:57	359	v2:4.5.3	v2:p359:l5	provisional	v2:4.5.3	v2:p359:l5	observed	R1 interior
+err2.textxt:61	431	v2:4.6.1	v2:4.6.1:table-1	provisional	v2:4.6.1	v2:4.6.1:table-1	observed	R1 interior
+err2.textxt:62	432	v2:4.6.1	v2:4.6.1:eq-23	provisional	v2:4.6.1	v2:4.6.1:eq-23	observed	R1 interior
+err2.textxt:71	485	v2:4.6.3	v2:4.6.3:ex-37	provisional	v2:4.6.3	v2:4.6.3:ex-37	observed	R2 boundary: exercise closes the previous section
+err2.textxt:72	485	v2:4.6.3	v2:4.6.3:ex-43	provisional	v2:4.6.3	v2:4.6.3:ex-43	observed	R2 boundary: exercise closes the previous section
+err2.textxt:74	537	v2:4.7	v2:4.7:ex-29	provisional	v2:4.7	v2:4.7:ex-29	observed	R1 interior
+err2.textxt:75	537	unknown	v2:p537	provisional	v2:answers	v2:p537	provisional	override
+err2.textxt:76	538	unknown	v2:p538	provisional	v2:answers	v2:p538	observed	R3 answers zone
+err2.textxt:77	539	unknown	v2:p539:l10	provisional	v2:answers	v2:p539:l10	observed	R3 answers zone
+err2.textxt:78	543	unknown	v2:p543:l2	provisional	v2:answers	v2:p543:l2	observed	R3 answers zone
+err2.textxt:79	545	unknown	v2:p545:l-5	provisional	v2:answers	v2:p545:l-5	observed	R3 answers zone
+err2.textxt:80	552	unknown	v2:p552:l1	provisional	v2:answers	v2:p552:l1	observed	R3 answers zone
+err2.textxt:81	555	unknown	v2:p555:l1	provisional	v2:answers	v2:p555:l1	observed	R3 answers zone
+err2.textxt:86	586	unknown	v2:p586	provisional	v2:answers	v2:p586	observed	R3 answers zone
+err2.textxt:90	628	unknown	v2:p628	provisional	v2:answers	v2:p628	observed	R3 answers zone
+err2.textxt:91	629	unknown	v2:p629:l-1	provisional	v2:answers	v2:p629:l-1	observed	R3 answers zone
+err2.textxt:92	645	unknown	v2:p645	provisional	v2:answers	v2:p645	observed	R3 answers zone
+err2.textxt:101	679	unknown	v2:p679	provisional	v2:answers	v2:p679	observed	R3 answers zone
+err2.textxt:102	686	unknown	v2:p686	provisional	v2:answers	v2:p686	observed	R3 answers zone
+err2.textxt:105	698	unknown	v2:p698:l2	provisional	v2:answers	v2:p698:l2	observed	R3 answers zone
+err2.textxt:112	730	unknown	v2:p730	provisional	v2:app-b	v2:p730	observed	R1 interior: unit changed
+err2.textxt:113	734	unknown	v2:p734	provisional	v2:app-b	v2:p734	observed	R1 interior: unit changed
+err2.textxt:114	735	unknown	v2:p735	provisional	v2:app-c	v2:p735	observed	R1 interior: unit changed
+err2.textxt:115	737	unknown	v2:p737	provisional	v2:index	v2:p737	observed	R1 interior: unit changed
+err3.textxt:19	296	v3	v3:p296:l12	provisional	v3:5.4.3	v3:p296:l12	observed	R1 interior: unit changed
+err3.textxt:20	369	v3	v3:p369:l-19	provisional	v3:5.4.9	v3:p369:l-19	observed	R1 interior: unit changed
+err3.textxt:21	379	v3	v3:p379:ex-27	provisional	v3:5.4.9	v3:5.4.9:ex-27	observed	R1 interior: unit changed
+err3.textxt:24	457	v3	v3:p457:ex-29	provisional	v3:6.2.2	v3:6.2.2:ex-29	observed	R1 interior: unit changed
+err3.textxt:25	478	v3	v3:p478:l-14	provisional	v3:6.2.3	v3:p478:l-14	observed	R1 interior: unit changed
+err3.textxt:26	480	v3	v3:p480:ex-21	provisional	v3:6.2.3	v3:6.2.3:ex-21	observed	R1 interior: unit changed
+err3.textxt:27	493	v3:6.3	v3:6.3:prog-T	provisional	v3:6.3	v3:6.3:prog-T	observed	R1 interior
+err3.textxt:28	510	v3	v3:p510:ex-43	provisional	v3:6.3	v3:6.3:ex-43	observed	R1 interior: unit changed
+err3.textxt:33	562	v3	v3:p562:l-11	provisional	v3:6.5	v3:p562:l-11	observed	R1 interior: unit changed
+err3.textxt:5	46	v3	v3:p46	provisional	v3:5.1.3	v3:p46	observed	R1 interior: unit changed
+err3.textxt:10	170	v3	v3:p170:l9	provisional	v3:5.2.5	v3:p170:l9	observed	R1 interior: unit changed
+err3.textxt:11	179	v3	v3:p179	provisional	v3:5.2.5	v3:p179	observed	R1 interior: unit changed
+err3.textxt:12	192	v3	v3:p192:l16	provisional	v3:5.3.1	v3:p192:l16	observed	R1 interior: unit changed
+err3.textxt:13	197	v3	v3:p197	provisional	v3:5.3.1	v3:5.3.1:ex-37	observed	override
+err3.textxt:18	246	v3	v3:p246:ex-67	provisional	v3:5.3.4	v3:5.3.4:ex-67	observed	R1 interior: unit changed
+err3.textxt:34	584	v3	v3:p584:ans-2	provisional	v3:answers	v3:p584:ans-2	observed	R3 answers zone
+err3.textxt:35	594	v3	v3:p594:ans-16	provisional	v3:answers	v3:p594:ans-16	observed	R3 answers zone
+err3.textxt:36	594	v3	v3:p594:ans-20	provisional	v3:answers	v3:p594:ans-20	observed	R3 answers zone
+err3.textxt:37	595	v3	v3:p595	provisional	v3:answers	v3:p595	observed	R3 answers zone
+err3.textxt:38	610	v3	v3:p610:ans-22	provisional	v3:answers	v3:p610:ans-22	observed	R3 answers zone
+err3.textxt:43	649	v3	v3:p649:ans-18	provisional	v3:answers	v3:p649:ans-18	observed	R3 answers zone
+err3.textxt:44	657	v3	v3:p657:ans-28	provisional	v3:5.3.1	v3:5.3.1:ans-28	provisional	override
+err3.textxt:45	657	v3	v3:p657:ans-31	provisional	v3:5.3.1	v3:5.3.1:ans-31	provisional	override
+err3.textxt:46	657	v3	v3:p657:ans-32	provisional	v3:5.3.1	v3:5.3.1:ans-32	provisional	override
+err3.textxt:47	658	v3	v3:p658:ans-37	provisional	v3:5.3.1	v3:5.3.1:ans-37	observed	override
+err3.textxt:48	659	v3	v3:p659:ans-12	provisional	v3:answers	v3:p659:ans-12	observed	R3 answers zone
+err3.textxt:49	660	v3	v3:p660:ans-18	provisional	v3:answers	v3:p660:ans-18	observed	R3 answers zone
+err3.textxt:50	680	v3	v3:p680:ans-1	provisional	v3:answers	v3:p680:ans-1	observed	R3 answers zone
+err3.textxt:51	690	v3	v3:p690:ans-25	provisional	v3:answers	v3:p690:ans-25	observed	R3 answers zone
+err3.textxt:52	697	v3	v3:p697:ans-15	provisional	v3:answers	v3:p697:ans-15	observed	R3 answers zone
+err3.textxt:55	719	v3	v3:p719:ans-1	provisional	v3:answers	v3:p719:ans-1	observed	R3 answers zone
+err3.textxt:56	727	v3	v3:p727:ans-34	provisional	v3:answers	v3:p727:ans-34	observed	R3 answers zone
+err3.textxt:57	736	v3	v3:p736:ans-43	provisional	v3:answers	v3:p736:ans-43	observed	R3 answers zone
+err3.textxt:58	752	v3	v3:p752	observed	v3:app-b	v3:p752	observed	R1 interior: work level refined
+err3.textxt:59	759	v3	v3:p759	observed	v3:index	v3:p759	observed	R1 interior: work level refined

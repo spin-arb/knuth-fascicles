@@ -1,0 +1,44 @@
+unit	start	title
+5	1	Sorting (chapter)
+5.1	11	Combinatorial Properties of Permutations
+5.1.1	11	Inversions
+5.1.2	22	Permutations of a Multiset
+5.1.3	35	Runs
+5.1.4	47	Tableaux and Involutions
+5.2	73	Internal Sorting
+5.2.1	80	Sorting by Insertion
+5.2.2	105	Sorting by Exchanging
+5.2.3	138	Sorting by Selection
+5.2.4	158	Sorting by Merging
+5.2.5	168	Sorting by Distribution
+5.3	180	Optimum Sorting
+5.3.1	180	Minimum-Comparison Sorting
+5.3.2	197	Minimum-Comparison Merging
+5.3.3	207	Minimum-Comparison Selection
+5.3.4	219	Networks for Sorting
+5.4	248	External Sorting
+5.4.1	252	Multiway Merging and Replacement Selection
+5.4.2	267	The Polyphase Merge
+5.4.3	288	The Cascade Merge
+5.4.4	299	Reading Tape Backwards
+5.4.5	311	The Oscillating Sort
+5.4.6	317	Practical Considerations for Tape Merging
+5.4.7	343	External Radix Sorting
+5.4.8	348	Two-Tape Sorting
+5.4.9	356	Disks and Drums
+5.5	380	Summary, History, and Bibliography
+6	392	Searching (chapter)
+6.1	396	Sequential Searching
+6.2	409	Searching by Comparison of Keys
+6.2.1	409	Searching an Ordered Table
+6.2.2	426	Binary Tree Searching
+6.2.3	458	Balanced Trees
+6.2.4	481	Multiway Trees
+6.3	492	Digital Searching
+6.4	513	Hashing
+6.5	559	Retrieval on Secondary Keys
+answers	584	Answers to Exercises
+app-a	748	Tables of Numerical Quantities
+app-b	752	Index to Notations
+app-c	757	Index to Algorithms and Theorems
+index	759	Index and Glossary
