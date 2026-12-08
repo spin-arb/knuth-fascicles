@@ -11,4 +11,4 @@ question = "Do the 7 provisional pf0b readback items left unattempted by the pf0
 draws_on = ["research/verify/pf0b-content-second-reader@239fca856d451a80579ea37caff6824ffe9ce9df"]
 checkpoint = "claude/project-thread-qglmo3"
 base = "239fca856d451a80579ea37caff6824ffe9ce9df"
-released = false
+released = true
