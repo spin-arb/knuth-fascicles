@@ -1,0 +1,416 @@
+fascicle_unit	hardcover_unit	erratum	kind	nature	item	page	class	basis_or_reason	fascicle_errata_on_counterpart	standing
+v4f0:7	v4a:7	all4a-pre.ps.gz:229	amendment	math	v4a:p515:l12	515	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:235	improvement	math	v4a:p517:l-3	517	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:238	amendment	history	v4a:7:ans-54	522	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:239	bug	math	v4a:7:ans-63	522	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:240	bug	program	v4a:7:ans-71	523	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:241	amendment	new-text	v4a:p524	524	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:243	improvement	cross-ref	v4a:7:ans-90	526	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:245	bug	math	v4a:7:ans-97	526	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:246	bug	math	v4a:7:ans-101	527	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:247	improvement	math	v4a:7:ans-105	527	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:248	bug	math	v4a:p528:l4	528	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:249	bug	algorithm	v4a:7:ans-108	528	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:250	amendment	math	v4a:7:ans-110	528	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:251	amendment	answer	v4a:7:ans-114	529	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:252	bug	answer	v4a:7:ans-122	529	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:253	bug	bibliography	v4a:7:ans-126	530	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:255	bug	math	v4a:7:ans-135	531	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:258	improvement	cross-ref	v4a:7:ans-142	533	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:259	amendment	bibliography	v4a:7:ans-145	534	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:12	amendment	history	v4a:p1:l18	1	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:18	bug	bibliography	v4a:p9:l19	9	carried-untouched	page map 9 -> v4f0 p.9 via pf0a folio 9 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:19	bug	typo	v4a:p10:l16	10	carried-untouched	page map 10 -> v4f0 p.10 via pf0a folio 10 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:20	bug	cross-ref	v4a:p10:l-12	10	carried-untouched	page map 10 -> v4f0 p.10 via pf0a folio 10 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:22	improvement	bibliography	v4a:p12:l18	12	carried-untouched	page map 12 -> v4f0 p.12 via pf0a folio 12 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:23	bug	math	v4a:7:eq-13	12	carried-untouched	page map 12 -> v4f0 p.12 via pf0a folio 12 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:24	improvement	wording	v4a:p13:l14	13	carried-amended	page map 13 -> v4f0 p.13 via pf0a folio 13 (segment observed)	err4f0.textxt:16	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:26	improvement	notation	v4a:p15:l-19	15	carried-untouched	page map 15 -> v4f0 p.15 via pf0a folio 15 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:30	bug	math	v4a:p16:l26	16	carried-untouched	page map 16 -> v4f0 p.16 via pf0a folio 16 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:31	bug	math	v4a:p16:l29	16	carried-untouched	page map 16 -> v4f0 p.16 via pf0a folio 16 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:32	bug	typo	v4a:p16	16	carried-untouched	page map 16 -> v4f0 p.16 via pf0a folio 16 (segment observed)	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:33	amendment	history	v4a:p17:l5	17	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:35	amendment	history	v4a:7:fig-3	19	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:36	bug	typo	v4a:7:fig-3	19	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:39	improvement	typo	v4a:p23:l-11	23	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:40	bug	program	v4a:p24:l9	24	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:42	bug	notation	v4a:p25:l28	25	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:44	improvement	wording	v4a:p26:l11	26	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:45	improvement	math	v4a:p29:l6	29	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:46	bug	program	v4a:p31:l13	31	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:49	amendment	math	v4a:p32:l-8	32	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:50	bug	cross-ref	v4a:p35:l15	35	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:54	amendment	exercise	v4a:7:ex-114	44	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7	v4a:7	all4a-pre.ps.gz:57	bug	exercise	v4a:7:ex-142	46	unknown	no integrated exercise table for v4a:7	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:264	bug	math	v4a:p540:l2	540	carried-untouched	page map 540 -> v4f0 p.160 via pf0b folio 57 (segment observed)	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:265	amendment	cross-ref	v4a:7.1.1:ans-33	540	unknown	exercise 33 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:271	bug	cross-ref	v4a:p545:l3	545	carried-untouched	page map 545 -> v4f0 p.165 via pf0b folio 62 (segment observed)	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:272	amendment	answer	v4a:7.1.1:ans-67	546	unknown	exercise 67 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:273	improvement	math	v4a:p547:l-5	547	carried-untouched	page map 547 -> v4f0 p.167 via pf0b folio 64 (segment observed)	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:274	amendment	answer	v4a:7.1.1:ans-77	548	unknown	exercise 77 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:276	bug	cross-ref	v4a:7.1.1:ans-102	552	unknown	exercise 102 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:277	improvement	wording	v4a:7.1.1:ans-111	554	unknown	exercise 111 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:278	amendment	answer	v4a:7.1.1:ans-111	555	unknown	exercise 111 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:281	bug	math	v4a:7.1.1:ans-127	559	unknown	exercise 127 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:282	improvement	math	v4a:7.1.1:ans-132	560	unknown	exercise 132 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:58	improvement	wording	v4a:p48	48	carried-untouched	page map 48 -> v4f0 p.48 via pf0b folio 2 (segment observed)	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:59	bug	typo	v4a:p49	49	carried-amended	page map 49 -> v4f0 p.49 via pf0b folio 3 (segment observed)	err4f0.textxt:31,err4f0.textxt:32	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:62	bug	math	v4a:p52:l2	52	carried-amended	page map 52 -> v4f0 p.52 via pf0b folio 6 (segment observed)	err4f0.textxt:33	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:64	amendment	cross-ref	v4a:p56:l4	56	carried-touched	page map 56 -> v4f0 p.56 via pf0b folio 10 (segment observed)	err4f0.textxt:36	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:65	amendment	math	v4a:7.1.1:eq-32	56	carried-touched	page map 56 -> v4f0 p.56 via pf0b folio 10 (segment observed)	err4f0.textxt:36	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:67	bug	typo	v4a:p60:l-19	60	carried-amended	page map 60 -> v4f0 p.60 via pf0b folio 14 (segment observed)	err4f0.textxt:37	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:70	improvement	math	v4a:p68:l-2	68	carried-untouched	page map 68 -> v4f0 p.68 via pf0b folio 22 (segment observed)	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:71	bug	algorithm	v4a:7.1.1:alg-I	70	new	alg-I not among v4f0:7.1.1 algorithms/theorems or errata items	none	conjecture
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:73	bug	math	v4a:p74:l7	74	carried-untouched	page map 74 -> v4f0 p.74 via pf0b folio 28 (segment observed)	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:74	bug	wording	v4a:7.1.1:eq-74	74	carried-untouched	page map 74 -> v4f0 p.74 via pf0b folio 28 (segment observed)	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:75	bug	exercise	v4a:7.1.1:ex-26	81	unknown	exercise 26 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:78	amendment	exercise	v4a:7.1.1:ex-67	89	unknown	exercise 67 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:79	bug	exercise	v4a:7.1.1:ex-110	93	unknown	exercise 110 has no fascicle_item in the v4a:7.1.1 table	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:80	bug	notation	v4a:p94:l5	94	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7.1.1	v4a:7.1.1	all4a-pre.ps.gz:81	improvement	math	v4a:p96:l6	96	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:285	amendment	answer	v4a:7.1.2:ans-15	562	unknown	exercise 15 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:286	bug	typo	v4a:p563	563	carried-untouched	page map 563 -> v4f0 p.183 via pf0c folio 40 (segment observed)	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:288	amendment	math	v4a:7.1.2:ans-20	564	unknown	exercise 20 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:289	amendment	answer	v4a:7.1.2:ans-21	564	unknown	exercise 21 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:295	bug	math	v4a:7.1.2:ans-42	568	unknown	exercise 42 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:296	amendment	answer	v4a:7.1.2:ans-57	572	unknown	exercise 57 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:297	bug	notation	v4a:7.1.2:ans-62	573	unknown	exercise 62 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:298	bug	notation	v4a:7.1.2:ans-67	574	unknown	exercise 67 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:299	bug	math	v4a:7.1.2:ans-69	574	unknown	exercise 69 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:300	bug	math	v4a:7.1.2:ans-76	576	unknown	exercise 76 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:301	bug	math	v4a:p576	576	carried-untouched	page map 576 -> v4f0 p.196 via pf0c folio 53 (segment observed)	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:302	bug	answer	v4a:p577	577	carried-untouched	page map 577 -> v4f0 p.196 via pf0c folio 53 (segment observed)	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:304	bug	math	v4a:7.1.2:ans-80	578	unknown	exercise 80 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:306	bug	answer	v4a:7.1.2:ans-86	580	unknown	exercise 86 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:83	improvement	wording	v4a:p103	103	carried-untouched	page map 103 -> v4f0 p.103 via pf0c folio 7 (segment observed)	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:87	bug	bibliography	v4a:p110	110	carried-untouched	page map 110 -> v4f0 p.110 via pf0c folio 14 (segment observed)	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:88	amendment	math	v4a:7.1.2:eq-45	114	carried-untouched	page map 114 -> v4f0 p.114 via pf0c folio 18 (segment observed)	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:94	amendment	new-exercise	v4a:7.1.2:ex-15	126	unknown	exercise 15 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:95	amendment	exercise	v4a:7.1.2:ex-42	128	unknown	exercise 42 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:96	amendment	bibliography	v4a:7.1.2:ex-58	129	unknown	exercise 58 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:97	amendment	exercise	v4a:7.1.2:ex-76	131	unknown	exercise 76 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:98	bug	math	v4a:7.1.2:ex-76	131	unknown	exercise 76 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:99	improvement	exercise	v4a:7.1.2:ex-76	131	unknown	exercise 76 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:101	amendment	exercise	v4a:7.1.2:ex-80	132	unknown	exercise 80 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:102	amendment	exercise	v4a:7.1.2:ex-86	133	unknown	exercise 86 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f0:7.1.2	v4a:7.1.2	all4a-pre.ps.gz:103	amendment	exercise	v4a:7.1.2:ex-87	133	unknown	exercise 87 has no fascicle_item in the v4a:7.1.2 table	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:309	amendment	math	v4a:7.1.3:ans-10	583	carried-touched	exercise table: v4f1:7.1.3:ex-10	err4f1.textxt:65	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:310	bug	math	v4a:7.1.3:ans-13	584	carried-untouched	exercise table: v4f1:7.1.3:ex-13	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:313	amendment	math	v4a:7.1.3:ans-41	589	carried-untouched	exercise table: v4f1:7.1.3:ex-41	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:314	bug	math	v4a:7.1.3:ans-58	592	carried-amended	exercise table: v4f1:7.1.3:ex-58	err4f1.textxt:72,err4f1.textxt:73,err4f1.textxt:26,err4f1.textxt:27	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:315	bug	math	v4a:7.1.3:ans-71	594	carried-untouched	exercise table: v4f1:7.1.3:ex-71	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:316	amendment	cross-ref	v4a:7.1.3:ans-72	594	carried-amended	exercise table: v4f1:7.1.3:ex-72	err4f1.textxt:75,err4f1.textxt:28	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:317	bug	math	v4a:7.1.3:ans-72	594	carried-amended	exercise table: v4f1:7.1.3:ex-72	err4f1.textxt:75,err4f1.textxt:28	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:318	bug	math	v4a:7.1.3:ans-75	595	carried-amended	exercise table: v4f1:7.1.3:ex-75	err4f1.textxt:76	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:323	bug	math	v4a:7.1.3:ans-124	602	carried-touched	exercise table: v4f1:7.1.3:ex-124	err4f1.textxt:79	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:326	bug	math	v4a:p608:l3	608	carried-untouched	page map 608 -> v4f1 p.174 via pf1a folio 96 (segment observed)	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:327	amendment	answer	v4a:7.1.3:ans-159	608	carried-untouched	exercise table: v4f1:7.1.3:ex-159	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:328	bug	math	v4a:7.1.3:ans-159	608	carried-untouched	exercise table: v4f1:7.1.3:ex-159	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:329	amendment	wording	v4a:7.1.3:ans-161	608	carried-untouched	exercise table: v4f1:7.1.3:ex-161	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:330	bug	algorithm	v4a:7.1.3:ans-168	610	carried-untouched	exercise table: v4f1:7.1.3:ex-168	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:331	improvement	answer	v4a:7.1.3:ans-168	610	carried-untouched	exercise table: v4f1:7.1.3:ex-168	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:333	bug	answer	v4a:7.1.3:ans-176	611	carried-untouched	exercise table: v4f1:7.1.3:ex-176	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:335	amendment	algorithm	v4a:p612	612	carried-amended	page map 612 -> v4f1 p.178 via pf1a folio 100 (segment observed)	err4f1.textxt:83,err4f1.textxt:84	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:336	bug	math	v4a:7.1.3:ans-181	613	carried-untouched	exercise table: v4f1:7.1.3:ex-181	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:337	bug	cross-ref	v4a:7.1.3:ans-185	614	carried-untouched	exercise table: v4f1:7.1.3:ex-185	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:338	bug	math	v4a:p615:l1	615	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:339	bug	math	v4a:7.1.3:ans-192	617	carried-untouched	exercise table: v4f1:7.1.3:ex-192	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:340	bug	math	v4a:p618:l5	618	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:343	amendment	answer	v4a:7.1.3:ans-218	620	unknown	exercise 218 has no fascicle_item in the v4a:7.1.3 table	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:344	amendment	answer	v4a:p621	621	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:104	improvement	wording	v4a:p134:l20	134	carried-untouched	page map 134 -> v4f1 p.2 via pf1a folio 2 (segment observed)	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:108	bug	math	v4a:7.1.3:thm-R	157	carried-untouched	same item v4f1:7.1.3:thm-R in the fascicle unit record	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:110	improvement	cross-ref	v4a:7.1.3:fig-15	171	carried-untouched	page map 171 -> v4f1 p.39 via pf1a folio 39 (segment observed)	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:112	bug	math	v4a:7.1.3:fig-16	173	carried-amended	page map 173 -> v4f1 p.41 via pf1a folio 41 (segment observed)	err4f1.textxt:19	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:114	amendment	exercise	v4a:7.1.3:ex-71	189	carried-untouched	exercise table: v4f1:7.1.3:ex-71	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:115	bug	typo	v4a:7.1.3:ex-127	194	carried-untouched	exercise table: v4f1:7.1.3:ex-127	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:117	amendment	exercise	v4a:7.1.3:ex-176	198	carried-untouched	exercise table: v4f1:7.1.3:ex-176	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:118	amendment	exercise	v4a:7.1.3:ex-184	198	carried-untouched	exercise table: v4f1:7.1.3:ex-184	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:119	amendment	exercise	v4a:7.1.3:ex-185	198	carried-untouched	exercise table: v4f1:7.1.3:ex-185	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:120	amendment	exercise	v4a:7.1.3:ex-189	199	carried-untouched	exercise table: v4f1:7.1.3:ex-189	none	provisional
+v4f1:7.1.3	v4a:7.1.3	all4a-pre.ps.gz:121	improvement	math	v4a:7.1.3:ex-196	200	carried-untouched	exercise table: v4f1:7.1.3:ex-196	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:349	bug	math	v4a:7.1.4:ans-77	632	carried-untouched	exercise table: v4f1:7.1.4:ex-77	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:364	bug	typo	v4a:p670:l20	670	carried-untouched	page map 670 -> v4f1 p.235 via pf1b folio 127 (segment observed)	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:124	improvement	wording	v4a:p207:l-6	207	carried-untouched	page map 207 -> v4f1 p.75 via pf1b folio 5 (segment observed)	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:126	improvement	wording	v4a:p208:l-5	208	carried-touched	page map 208 -> v4f1 p.76 via pf1b folio 6 (segment observed)	err4f1.textxt:33	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:127	improvement	wording	v4a:7.1.4:alg-B	209	carried-untouched	same item v4f1:7.1.4:alg-B in the fascicle unit record	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:128	amendment	new-text	v4a:7.1.4:thm-M	214	carried-untouched	same item v4f1:7.1.4:thm-M in the fascicle unit record	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:130	improvement	cross-ref	v4a:7.1.4:eq-86	235	carried-untouched	page map 235 -> v4f1 p.103 via pf1b folio 33 (segment observed)	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:132	bug	math	v4a:p243:l5	243	carried-untouched	page map 243 -> v4f1 p.111 via pf1b folio 41 (segment observed)	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:134	bug	math	v4a:p248:l-3	248	carried-untouched	page map 248 -> v4f1 p.116 via pf1b folio 46 (segment observed)	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:140	bug	typo	v4a:p256:l-10	256	carried-touched	page map 256 -> v4f1 p.124 via pf1b folio 54 (segment observed)	err4f1.textxt:49	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:144	amendment	exercise	v4a:7.1.4:ex-77	263	carried-untouched	exercise table: v4f1:7.1.4:ex-77	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:146	bug	math	v4a:7.1.4:ex-130	267	carried-untouched	exercise table: v4f1:7.1.4:ex-130	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:147	improvement	exercise	v4a:7.1.4:ex-131	267	carried-untouched	exercise table: v4f1:7.1.4:ex-131	none	provisional
+v4f1:7.1.4	v4a:7.1.4	all4a-pre.ps.gz:151	bug	math	v4a:7.1.4:ex-253	278	carried-untouched	exercise table: v4f1:7.1.4:ex-253	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:152	improvement	wording	v4a:p283	283	carried-touched	page map 283 -> v4f2 p.3 via pf2a folio 3 (segment observed)	err4f2.textxt:11	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:154	improvement	wording	v4a:p286:l8	286	carried-amended	page map 286 -> v4f2 p.6 via pf2a folio 6 (segment observed)	err4f2.textxt:15	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:155	amendment	algorithm	v4a:7.2.1.1:alg-G	286	carried-untouched	same item v4f2:7.2.1.1:alg-G in the fascicle unit record	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:157	improvement	typo	v4a:p288	288	carried-amended	page map 288 -> v4f2 p.8 via pf2a folio 8 (segment observed)	err4f2.textxt:16	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:158	bug	math	v4a:7.2.1.1:alg-W	291	new	alg-W not among v4f2:7.2.1.1 algorithms/theorems or errata items	none	conjecture
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:159	bug	math	v4a:7.2.1.1:alg-W	291	new	alg-W not among v4f2:7.2.1.1 algorithms/theorems or errata items	none	conjecture
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:160	improvement	wording	v4a:p292:l-8	292	carried-touched	page map 292 -> v4f2 p.12 via pf2a folio 12 (segment observed)	err4f2.textxt:20	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:161	bug	algorithm	v4a:7.2.1.1:alg-D	304	carried-touched	same item v4f2:7.2.1.1:alg-D in the fascicle unit record	err4f2.textxt:29	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:162	improvement	math	v4a:7.2.1.1:eq-58	304	carried-touched	page map 304 -> v4f2 p.24 via pf2a folio 24 (segment observed)	err4f2.textxt:28	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:163	amendment	math	v4a:7.2.1.1:eq-59	306	carried-amended	page map 306 -> v4f2 p.26 via pf2a folio 26 (segment observed)	err4f2.textxt:30	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:164	amendment	exercise	v4a:7.2.1.1:ex-5	308	carried-amended	exercise table: v4f2:7.2.1.1:ex-5	err4f2.textxt:69,err4f2.textxt:70	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:165	amendment	notation	v4a:7.2.1.1:ex-12	308	carried-touched	exercise table: v4f2:7.2.1.1:ex-12	err4f2.textxt:71	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:166	amendment	notation	v4a:7.2.1.1:ex-13	309	carried-untouched	exercise table: v4f2:7.2.1.1:ex-13	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:167	bug	notation	v4a:7.2.1.1:ex-28	311	carried-untouched	exercise table: v4f2:7.2.1.1:ex-28	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:168	bug	math	v4a:7.2.1.1:ex-40	312	carried-amended	exercise table: v4f2:7.2.1.1:ex-40	err4f2.textxt:37	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:169	amendment	exercise	v4a:7.2.1.1:ex-43	313	carried-untouched	exercise table: v4f2:7.2.1.1:ex-43	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:170	amendment	new-exercise	v4a:7.2.1.1:ex-74	315	carried-touched	exercise table: v4f2:7.2.1.1:ex-74	err4f2.textxt:97	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:171	amendment	exercise	v4a:7.2.1.1:ex-95	317	carried-touched	exercise table: v4f2:7.2.1.1:ex-95	err4f2.textxt:102	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:373	amendment	history	v4a:7.2.1.1:ans-10	679	carried-untouched	exercise table: v4f2:7.2.1.1:ex-10	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:375	amendment	algorithm	v4a:7.2.1.1:ans-12	679	carried-touched	exercise table: v4f2:7.2.1.1:ex-12	err4f2.textxt:71	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:376	amendment	algorithm	v4a:p680	680	carried-touched	page map 680 -> v4f2 p.78 via pf2a folio 42 (segment observed)	err4f2.textxt:72,err4f2.textxt:73,err4f2.textxt:74,err4f2.textxt:75,err4f2.textxt:76	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:377	amendment	notation	v4a:7.2.1.1:ans-13	680	carried-untouched	exercise table: v4f2:7.2.1.1:ex-13	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:378	amendment	answer	v4a:7.2.1.1:ans-33	684	carried-untouched	exercise table: v4f2:7.2.1.1:ex-33	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:379	amendment	history	v4a:7.2.1.1:ans-33	684	carried-untouched	exercise table: v4f2:7.2.1.1:ex-33	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:382	amendment	history	v4a:7.2.1.1:ans-43	686	carried-untouched	exercise table: v4f2:7.2.1.1:ex-43	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:385	bug	math	v4a:7.2.1.1:ans-74	692	carried-touched	exercise table: v4f2:7.2.1.1:ex-74	err4f2.textxt:97	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:386	amendment	cross-ref	v4a:7.2.1.1:ans-74	692	carried-touched	exercise table: v4f2:7.2.1.1:ex-74	err4f2.textxt:97	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:387	bug	typo	v4a:7.2.1.1:ans-84	694	carried-untouched	exercise table: v4f2:7.2.1.1:ex-84	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:389	bug	answer	v4a:7.2.1.1:ans-91	696	carried-touched	exercise table: v4f2:7.2.1.1:ex-91	err4f2.textxt:101	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:390	bug	answer	v4a:7.2.1.1:ans-95	697	carried-touched	exercise table: v4f2:7.2.1.1:ex-95	err4f2.textxt:102	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:391	bug	math	v4a:7.2.1.1:ans-99	699	carried-untouched	exercise table: v4f2:7.2.1.1:ex-99	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:392	bug	answer	v4a:7.2.1.1:ans-105	700	carried-untouched	exercise table: v4f2:7.2.1.1:ex-105	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:393	amendment	answer	v4a:7.2.1.1:ans-108	701	carried-untouched	exercise table: v4f2:7.2.1.1:ex-108	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:394	amendment	bibliography	v4a:7.2.1.1:ans-108	701	carried-untouched	exercise table: v4f2:7.2.1.1:ex-108	none	provisional
+v4f2:7.2.1.1	v4a:7.2.1.1	all4a-pre.ps.gz:396	bug	math	v4a:7.2.1.1:ans-110	701	carried-amended	exercise table: v4f2:7.2.1.1:ex-110	err4f2.textxt:111	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:173	amendment	history	v4a:p324:l23	324	carried-touched	page map 324 -> v4f2 p.44 via pf2b folio 6 (segment observed)	err4f2.textxt:48	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:174	improvement	typo	v4a:p326:l-15	326	carried-untouched	page map 326 -> v4f2 p.46 via pf2b folio 8 (segment observed)	none	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:175	bug	bibliography	v4a:p327	327	carried-untouched	page map 327 -> v4f2 p.47 via pf2b folio 9 (segment observed)	none	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:177	bug	cross-ref	v4a:p336:l25	336	carried-untouched	page map 336 -> v4f2 p.56 via pf2b folio 18 (segment observed)	none	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:178	amendment	algorithm	v4a:7.2.1.2:alg-C	336	carried-untouched	same item v4f2:7.2.1.2:alg-C in the fascicle unit record	none	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:181	amendment	exercise	v4a:7.2.1.2:ex-101	353	carried-untouched	exercise table: v4f2:7.2.1.2:ex-101	none	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:397	bug	math	v4a:7.2.1.2:ans-17	705	carried-touched	exercise table: v4f2:7.2.1.2:ex-17	err4f2.textxt:123,err4f2.textxt:124	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:400	amendment	math	v4a:7.2.1.2:ans-55	711	carried-touched	exercise table: v4f2:7.2.1.2:ex-55	err4f2.textxt:135	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:403	improvement	wording	v4a:p717:l2	717	carried-untouched	page map 717 -> v4f2 p.115 via pf2b folio 52 (segment observed)	none	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:404	improvement	math	v4a:p718	718	carried-touched	page map 718 -> v4f2 p.116 via pf2b folio 53 (segment observed)	err4f2.textxt:147,err4f2.textxt:148,err4f2.textxt:149	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:405	improvement	answer	v4a:7.2.1.2:ans-95	719	carried-untouched	exercise table: v4f2:7.2.1.2:ex-95	none	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:406	bug	notation	v4a:7.2.1.2:ans-100	719	carried-amended	exercise table: v4f2:7.2.1.2:ex-100	err4f2.textxt:150	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:407	amendment	algorithm	v4a:p720	720	carried-touched	page map 720 -> v4f2 p.118 via pf2b folio 55 (segment observed)	err4f2.textxt:151	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:408	amendment	math	v4a:p720:l11	720	carried-touched	page map 720 -> v4f2 p.118 via pf2b folio 55 (segment observed)	err4f2.textxt:151	provisional
+v4f2:7.2.1.2	v4a:7.2.1.2	all4a-pre.ps.gz:412	amendment	history	v4a:7.2.1.2:ans-111	722	carried-touched	exercise table: v4f2:7.2.1.2:ex-111	err4f2.textxt:154,err4f2.textxt:155	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:182	improvement	wording	v4a:7.2.1.3:table-1	357	carried-untouched	page map 357 -> v4f3 p.3 via pf3a folio 3 (segment observed)	none	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:184	bug	math	v4a:p359:l18	359	carried-touched	page map 359 -> v4f3 p.5 via pf3a folio 5 (segment observed)	err4f3.textxt:15	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:186	amendment	algorithm	v4a:7.2.1.3:alg-R	363	carried-untouched	same item v4f3:7.2.1.3:alg-R in the fascicle unit record	none	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:187	improvement	algorithm	v4a:7.2.1.3:alg-R	363	carried-untouched	same item v4f3:7.2.1.3:alg-R in the fascicle unit record	none	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:188	improvement	typo	v4a:p365:l13	365	carried-untouched	page map 365 -> v4f3 p.11 via pf3a folio 11 (segment observed)	none	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:189	amendment	exercise	v4a:7.2.1.3:ex-23	381	carried-untouched	exercise table: v4f3:7.2.1.3:ex-23	none	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:190	amendment	exercise	v4a:7.2.1.3:ex-56	384	carried-untouched	exercise table: v4f3:7.2.1.3:ex-56	none	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:413	bug	answer	v4a:7.2.1.3:ans-23	728	carried-untouched	exercise table: v4f3:7.2.1.3:ex-23	none	provisional
+v4f3:7.2.1.3	v4a:7.2.1.3	all4a-pre.ps.gz:414	amendment	bibliography	v4a:7.2.1.3:ans-53	734	carried-untouched	exercise table: v4f3:7.2.1.3:ex-53	none	provisional
+v4f3:7.2.1.4	v4a:7.2.1.4	all4a-pre.ps.gz:194	amendment	bibliography	v4a:p399:l11	399	carried-touched	page map 399 -> v4f3 p.45 via pf3b folio 9 (segment observed)	err4f3.textxt:51	provisional
+v4f3:7.2.1.4	v4a:7.2.1.4	all4a-pre.ps.gz:419	bug	typo	v4a:7.2.1.4:ans-27	751	carried-amended	exercise table: v4f3:7.2.1.4:ex-27	err4f3.textxt:152,err4f3.textxt:69	provisional
+v4f3:7.2.1.4	v4a:7.2.1.4	all4a-pre.ps.gz:420	amendment	answer	v4a:7.2.1.4:ans-54	755	carried-amended	exercise table: v4f3:7.2.1.4:ex-54	err4f3.textxt:162,err4f3.textxt:163,err4f3.textxt:164,err4f3.textxt:165,err4f3.textxt:76	provisional
+v4f3:7.2.1.4	v4a:7.2.1.4	all4a-pre.ps.gz:422	amendment	bibliography	v4a:7.2.1.4:ans-73	761	unknown	exercise 73 has no fascicle_item in the v4a:7.2.1.4 table	none	provisional
+v4f3:7.2.1.5	v4a:7.2.1.5	all4a-pre.ps.gz:423	amendment	bibliography	v4a:7.2.1.5:ans-19	765	carried-untouched	exercise table: v4f3:7.2.1.5:ex-19	none	provisional
+v4f3:7.2.1.5	v4a:7.2.1.5	all4a-pre.ps.gz:425	bug	math	v4a:7.2.1.5:ans-34	770	carried-untouched	exercise table: v4f3:7.2.1.5:ex-34	none	provisional
+v4f3:7.2.1.5	v4a:7.2.1.5	all4a-pre.ps.gz:426	bug	wording	v4a:7.2.1.5:ans-34	770	carried-untouched	exercise table: v4f3:7.2.1.5:ex-34	none	provisional
+v4f3:7.2.1.5	v4a:7.2.1.5	all4a-pre.ps.gz:428	bug	typo	v4a:7.2.1.5:ans-53	775	carried-touched	exercise table: v4f3:7.2.1.5:ex-53	err4f3.textxt:181	provisional
+v4f3:7.2.1.5	v4a:7.2.1.5	all4a-pre.ps.gz:429	amendment	bibliography	v4a:7.2.1.5:ans-62	777	carried-untouched	exercise table: v4f3:7.2.1.5:ex-62	none	provisional
+v4f3:7.2.1.5	v4a:7.2.1.5	all4a-pre.ps.gz:431	amendment	answer	v4a:7.2.1.5:ans-66	778	carried-untouched	exercise table: v4f3:7.2.1.5:ex-66	none	provisional
+v4f4:7.2.1.6	v4a:7.2.1.6	all4a-pre.ps.gz:203	improvement	wording	v4a:p456:l-3	456	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f4:7.2.1.6	v4a:7.2.1.6	all4a-pre.ps.gz:204	amendment	wording	v4a:7.2.1.6:eq-33	457	carried-untouched	page map 457 -> v4f4 p.18 via pf4a folio 16 (segment provisional)	none	provisional
+v4f4:7.2.1.6	v4a:7.2.1.6	all4a-pre.ps.gz:206	amendment	algorithm	v4a:p462:l16	462	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f4:7.2.1.6	v4a:7.2.1.6	all4a-pre.ps.gz:213	bug	math	v4a:7.2.1.6:ex-31	475	carried-untouched	exercise table: v4f4:7.2.1.6:ex-31	none	provisional
+v4f4:7.2.1.6	v4a:7.2.1.6	all4a-pre.ps.gz:435	amendment	bibliography	v4a:7.2.1.6:ans-22	785	carried-untouched	exercise table: v4f4:7.2.1.6:ex-22	none	provisional
+v4f4:7.2.1.6	v4a:7.2.1.6	all4a-pre.ps.gz:438	amendment	history	v4a:7.2.1.6:ans-36	790	carried-untouched	exercise table: v4f4:7.2.1.6:ex-36	none	provisional
+v4f4:7.2.1.7	v4a:7.2.1.7	all4a-pre.ps.gz:220	improvement	wording	v4a:p495:l-13	495	carried-touched	page map 495 -> v4f4 p.57 via pf4b folio 9 (segment observed)	err4f4.textxt:32	provisional
+v4f4:7.2.1.7	v4a:7.2.1.7	all4a-pre.ps.gz:222	amendment	history	v4a:p501:l-6	501	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f4:7.2.1.7	v4a:7.2.1.7	all4a-pre.ps.gz:223	amendment	history	v4a:p502:l-9	502	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f4:7.2.1.7	v4a:7.2.1.7	all4a-pre.ps.gz:225	bug	bibliography	v4a:p509:l7	509	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f4:7.2.1.7	v4a:7.2.1.7	all4a-pre.ps.gz:446	amendment	history	v4a:7.2.1.7:ans-8	812	carried-touched	exercise table: v4f4:7.2.1.7:ex-8	err4f4.textxt:69,err4f4.textxt:70	provisional
+v4f4:7.2.1.7	v4a:7.2.1.7	all4a-pre.ps.gz:449	amendment	wording	v4a:p817	817	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:16	bug	typo	v4b:7.2.2:eq-5	33	carried-untouched	page map 33 -> v4f5 p.31 via pf5b folio 5 (segment observed)	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:17	improvement	algorithm	v4b:7.2.2:alg-W	33	carried-untouched	same item v4f5:7.2.2:alg-W in the fascicle unit record	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:18	amendment	history	v4b:p34:l19	34	carried-untouched	page map 34 -> v4f5 p.32 via pf5b folio 6 (segment observed)	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:19	bug	typo	v4b:p37:l17	37	carried-touched	page map 37 -> v4f5 p.35 via pf5b folio 9 (segment observed)	err4f5.textxt:20	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:20	bug	table	v4b:7.2.2:table-1	42	carried-touched	page map 42 -> v4f5 p.40 via pf5b folio 14 (segment observed)	err4f5.textxt:25	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:21	bug	math	v4b:p43	43	carried-untouched	page map 43 -> v4f5 p.41 via pf5b folio 15 (segment observed)	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:22	amendment	algorithm	v4b:7.2.2:alg-E	49	carried-untouched	same item v4f5:7.2.2:alg-E in the fascicle unit record	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:23	amendment	new-text	v4b:7.2.2:alg-E	49	carried-untouched	same item v4f5:7.2.2:alg-E in the fascicle unit record	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:24	bug	typo	v4b:p50	50	carried-amended	page map 50 -> v4f5 p.48 via pf5b folio 22 (segment observed)	err4f5.textxt:29,err4f5.textxt:30,err4f5.textxt:31	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:25	amendment	exercise	v4b:7.2.2:ex-15	55	carried-amended	exercise table: v4f5:7.2.2:ex-15	err4f5.textxt:100,err4f5.textxt:33	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:26	bug	math	v4b:7.2.2:ex-41	58	carried-untouched	exercise table: v4f5:7.2.2:ex-41	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:27	amendment	exercise	v4b:7.2.2:ex-58	59	carried-untouched	exercise table: v4f5:7.2.2:ex-58	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:108	amendment	bibliography	v4b:7.2.2:ans-15	399	carried-amended	exercise table: v4f5:7.2.2:ex-15	err4f5.textxt:100,err4f5.textxt:33	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:109	amendment	bibliography	v4b:7.2.2:ans-48	406	carried-amended	exercise table: v4f5:7.2.2:ex-48	err4f5.textxt:111	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:110	bug	answer	v4b:7.2.2:ans-58	407	carried-untouched	exercise table: v4f5:7.2.2:ex-58	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:111	amendment	answer	v4b:7.2.2:ans-58	408	carried-untouched	exercise table: v4f5:7.2.2:ex-58	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:112	bug	typo	v4b:7.2.2:ans-66	410	carried-untouched	exercise table: v4f5:7.2.2:ex-66	none	provisional
+v4f5:7.2.2	v4b:7.2.2	err4b.textxt:113	amendment	answer	v4b:7.2.2:ans-69	411	carried-amended	exercise table: v4f5:7.2.2:ex-69	err4f5.textxt:37	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:28	improvement	wording	v4b:p68	68	carried-touched	page map 68 -> v4f5 p.66 via pf5c folio 4 (segment observed)	err4f5.textxt:42,err4f5.textxt:43	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:29	amendment	algorithm	v4b:7.2.2.1:alg-X	69	carried-untouched	same item v4f5:7.2.2.1:alg-X in the fascicle unit record	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:30	bug	wording	v4b:p88:l-10	88	carried-untouched	page map 88 -> v4f5 p.86 via pf5c folio 24 (segment observed)	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:31	improvement	cross-ref	v4b:p90	90	carried-amended	page map 90 -> v4f5 p.88 via pf5c folio 26 (segment observed)	err4f5.textxt:51,err4f5.textxt:52,err4f5.textxt:53	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:32	bug	math	v4b:p91:l-6	91	carried-untouched	page map 91 -> v4f5 p.89 via pf5c folio 27 (segment observed)	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:34	bug	math	v4b:7.2.2.1:eq-86	102	carried-touched	page map 102 -> v4f5 p.100 via pf5c folio 38 (segment observed)	err4f5.textxt:56	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:35	amendment	math	v4b:7.2.2.1:eq-86	102	carried-touched	page map 102 -> v4f5 p.100 via pf5c folio 38 (segment observed)	err4f5.textxt:56	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:36	bug	algorithm	v4b:7.2.2.1:eq-103	109	carried-touched	page map 109 -> v4f5 p.107 via pf5c folio 45 (segment observed)	err4f5.textxt:58	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:37	bug	algorithm	v4b:7.2.2.1:eq-105	109	carried-touched	page map 109 -> v4f5 p.107 via pf5c folio 45 (segment observed)	err4f5.textxt:58	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:39	bug	algorithm	v4b:7.2.2.1:alg-P	110	carried-untouched	same item v4f5:7.2.2.1:alg-P in the fascicle unit record	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:40	bug	math	v4b:p111:l11	111	carried-untouched	page map 111 -> v4f5 p.109 via pf5c folio 47 (segment observed)	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:41	improvement	wording	v4b:7.2.2.1:eq-108	112	carried-amended	page map 112 -> v4f5 p.110 via pf5c folio 48 (segment observed)	err4f5.textxt:59	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:44	improvement	typo	v4b:7.2.2.1:ex-103	135	carried-touched	exercise table: v4f5:7.2.2.1:ex-103	err4f5.textxt:139	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:46	amendment	cross-ref	v4b:7.2.2.1:ex-111	136	carried-untouched	exercise table: v4f5:7.2.2.1:ex-111	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:47	bug	exercise	v4b:7.2.2.1:ex-121	138	carried-untouched	exercise table: v4f5:7.2.2.1:ex-121	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:48	improvement	wording	v4b:7.2.2.1:ex-141	142	carried-untouched	exercise table: v4f5:7.2.2.1:ex-141	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:49	improvement	wording	v4b:7.2.2.1:ex-162	145	carried-untouched	exercise table: v4f5:7.2.2.1:ex-162	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:50	bug	typo	v4b:7.2.2.1:ex-165	145	carried-untouched	exercise table: v4f5:7.2.2.1:ex-165	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:51	amendment	exercise	v4b:7.2.2.1:ex-171	145	carried-untouched	exercise table: v4f5:7.2.2.1:ex-171	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:52	amendment	wording	v4b:7.2.2.1:ex-172	145	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:53	amendment	exercise	v4b:7.2.2.1:ex-175	146	carried-untouched	exercise table: v4f5:7.2.2.1:ex-175	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:54	bug	notation	v4b:7.2.2.1:ex-175	146	carried-untouched	exercise table: v4f5:7.2.2.1:ex-175	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:56	amendment	exercise	v4b:7.2.2.1:ex-300	159	carried-amended	exercise table: v4f5:7.2.2.1:ex-300	err4f5.textxt:169,err4f5.textxt:170	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:57	bug	exercise	v4b:7.2.2.1:ex-303	160	carried-touched	exercise table: v4f5:7.2.2.1:ex-303	err4f5.textxt:171,err4f5.textxt:172	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:58	amendment	exercise	v4b:7.2.2.1:ex-305	160	carried-untouched	exercise table: v4f5:7.2.2.1:ex-305	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:59	amendment	exercise	v4b:7.2.2.1:ex-306	161	carried-untouched	exercise table: v4f5:7.2.2.1:ex-306	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:60	amendment	wording	v4b:7.2.2.1:ex-306	161	carried-untouched	exercise table: v4f5:7.2.2.1:ex-306	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:62	amendment	exercise	v4b:7.2.2.1:ex-372	172	carried-amended	exercise table: v4f5:7.2.2.1:ex-372	err4f5.textxt:190,err4f5.textxt:83	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:63	amendment	wording	v4b:7.2.2.1:ex-372	172	carried-amended	exercise table: v4f5:7.2.2.1:ex-372	err4f5.textxt:190,err4f5.textxt:83	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:64	bug	exercise	v4b:7.2.2.1:ex-398	175	carried-amended	exercise table: v4f5:7.2.2.1:ex-398	err4f5.textxt:198	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:65	amendment	exercise	v4b:7.2.2.1:ex-399	176	carried-untouched	exercise table: v4f5:7.2.2.1:ex-399	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:66	improvement	wording	v4b:7.2.2.1:ex-408	177	carried-untouched	exercise table: v4f5:7.2.2.1:ex-408	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:67	amendment	wording	v4b:7.2.2.1:ex-417	178	carried-untouched	exercise table: v4f5:7.2.2.1:ex-417	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:68	amendment	exercise	v4b:7.2.2.1:ex-429	181	carried-untouched	exercise table: v4f5:7.2.2.1:ex-429	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:115	bug	math	v4b:7.2.2.1:ans-23	420	carried-untouched	exercise table: v4f5:7.2.2.1:ex-23	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:116	bug	answer	v4b:7.2.2.1:ans-30	421	carried-untouched	exercise table: v4f5:7.2.2.1:ex-30	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:118	bug	math	v4b:7.2.2.1:ans-34	422	carried-untouched	exercise table: v4f5:7.2.2.1:ex-34	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:119	amendment	answer	v4b:7.2.2.1:ans-73	431	carried-untouched	exercise table: v4f5:7.2.2.1:ex-73	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:120	amendment	bibliography	v4b:7.2.2.1:ans-75	432	carried-untouched	exercise table: v4f5:7.2.2.1:ex-75	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:121	bug	answer	v4b:7.2.2.1:ans-98	438	carried-untouched	exercise table: v4f5:7.2.2.1:ex-98	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:123	amendment	math	v4b:7.2.2.1:ans-109	442	carried-amended	exercise table: v4f5:7.2.2.1:ex-109	err4f5.textxt:141,err4f5.textxt:142	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:124	bug	math	v4b:7.2.2.1:ans-111	443	carried-untouched	exercise table: v4f5:7.2.2.1:ex-111	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:125	bug	math	v4b:7.2.2.1:ans-112	443	carried-untouched	exercise table: v4f5:7.2.2.1:ex-112	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:126	bug	answer	v4b:7.2.2.1:ans-112	443	carried-untouched	exercise table: v4f5:7.2.2.1:ex-112	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:127	amendment	math	v4b:7.2.2.1:ans-113	444	carried-untouched	exercise table: v4f5:7.2.2.1:ex-113	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:128	bug	answer	v4b:7.2.2.1:ans-113	444	carried-untouched	exercise table: v4f5:7.2.2.1:ex-113	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:129	amendment	answer	v4b:7.2.2.1:ans-114	444	carried-untouched	exercise table: v4f5:7.2.2.1:ex-114	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:130	amendment	notation	v4b:7.2.2.1:ans-115	444	carried-untouched	exercise table: v4f5:7.2.2.1:ex-115	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:131	bug	answer	v4b:7.2.2.1:ans-121	446	carried-untouched	exercise table: v4f5:7.2.2.1:ex-121	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:132	bug	cross-ref	v4b:7.2.2.1:ans-123	446	carried-touched	exercise table: v4f5:7.2.2.1:ex-123	err4f5.textxt:70	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:133	bug	answer	v4b:7.2.2.1:ans-133	450	carried-untouched	exercise table: v4f5:7.2.2.1:ex-133	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:134	amendment	math	v4b:7.2.2.1:ans-136	451	carried-amended	exercise table: v4f5:7.2.2.1:ex-136	err4f5.textxt:145	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:135	bug	math	v4b:7.2.2.1:ans-143	455	carried-touched	exercise table: v4f5:7.2.2.1:ex-143	err4f5.textxt:147	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:138	amendment	wording	v4b:7.2.2.1:ans-147	457	carried-untouched	exercise table: v4f5:7.2.2.1:ex-147	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:139	amendment	cross-ref	v4b:7.2.2.1:ans-151	459	carried-untouched	exercise table: v4f5:7.2.2.1:ex-151	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:141	bug	math	v4b:7.2.2.1:ans-162	462	carried-untouched	exercise table: v4f5:7.2.2.1:ex-162	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:142	bug	answer	v4b:7.2.2.1:ans-162	462	carried-untouched	exercise table: v4f5:7.2.2.1:ex-162	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:143	bug	typo	v4b:7.2.2.1:ans-166	463	carried-untouched	exercise table: v4f5:7.2.2.1:ex-166	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:144	bug	answer	v4b:7.2.2.1:ans-171	463	carried-untouched	exercise table: v4f5:7.2.2.1:ex-171	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:145	amendment	answer	v4b:7.2.2.1:ans-172	464	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:146	amendment	wording	v4b:7.2.2.1:ans-172	464	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:147	amendment	math	v4b:7.2.2.1:ans-172	464	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:148	bug	answer	v4b:7.2.2.1:ans-172	464	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:149	bug	math	v4b:7.2.2.1:ans-172	465	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:150	amendment	math	v4b:7.2.2.1:ans-172	465	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:151	bug	math	v4b:7.2.2.1:ans-172	465	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:152	bug	answer	v4b:7.2.2.1:ans-172	465	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:154	amendment	history	v4b:7.2.2.1:ans-172	465	carried-untouched	exercise table: v4f5:7.2.2.1:ex-172	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:155	amendment	figure	v4b:7.2.2.1:fig-A-3	466	carried-untouched	page map 466 -> v4f5 p.274 via pf5c folio 170 (segment observed)	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:156	amendment	notation	v4b:7.2.2.1:ans-175	467	carried-untouched	exercise table: v4f5:7.2.2.1:ex-175	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:157	amendment	cross-ref	v4b:7.2.2.1:ans-185	468	carried-untouched	exercise table: v4f5:7.2.2.1:ex-185	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:159	bug	typo	v4b:7.2.2.1:ans-266	485	carried-untouched	exercise table: v4f5:7.2.2.1:ex-266	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:160	bug	wording	v4b:7.2.2.1:ans-268	485	carried-untouched	exercise table: v4f5:7.2.2.1:ex-268	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:161	bug	wording	v4b:7.2.2.1:ans-270	486	carried-touched	exercise table: v4f5:7.2.2.1:ex-270	err4f5.textxt:164	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:164	bug	wording	v4b:7.2.2.1:ans-298	494	carried-amended	exercise table: v4f5:7.2.2.1:ex-298	err4f5.textxt:168	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:165	bug	wording	v4b:7.2.2.1:ans-300	494	carried-amended	exercise table: v4f5:7.2.2.1:ex-300	err4f5.textxt:169,err4f5.textxt:170	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:167	bug	answer	v4b:7.2.2.1:ans-305	497	carried-untouched	exercise table: v4f5:7.2.2.1:ex-305	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:168	amendment	wording	v4b:7.2.2.1:ans-306	498	carried-untouched	exercise table: v4f5:7.2.2.1:ex-306	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:169	bug	answer	v4b:7.2.2.1:ans-306	498	carried-untouched	exercise table: v4f5:7.2.2.1:ex-306	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:170	bug	math	v4b:7.2.2.1:ans-308	499	carried-amended	exercise table: v4f5:7.2.2.1:ex-308	err4f5.textxt:174	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:171	bug	math	v4b:7.2.2.1:ans-309	500	carried-untouched	exercise table: v4f5:7.2.2.1:ex-309	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:172	bug	math	v4b:7.2.2.1:ans-315	502	carried-untouched	exercise table: v4f5:7.2.2.1:ex-315	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:173	bug	figure	v4b:7.2.2.1:ans-319	503	carried-touched	exercise table: v4f5:7.2.2.1:ex-319	err4f5.textxt:79	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:174	amendment	bibliography	v4b:7.2.2.1:ans-323	506	carried-untouched	exercise table: v4f5:7.2.2.1:ex-323	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:175	amendment	answer	v4b:7.2.2.1:ans-325	506	carried-amended	exercise table: v4f5:7.2.2.1:ex-325	err4f5.textxt:177,err4f5.textxt:178,err4f5.textxt:179	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:177	amendment	answer	v4b:7.2.2.1:ans-336	509	carried-untouched	exercise table: v4f5:7.2.2.1:ex-336	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:179	bug	math	v4b:7.2.2.1:ans-342	512	carried-untouched	exercise table: v4f5:7.2.2.1:ex-342	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:180	bug	answer	v4b:7.2.2.1:ans-343	512	carried-untouched	exercise table: v4f5:7.2.2.1:ex-343	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:181	bug	answer	v4b:7.2.2.1:ans-345	513	carried-untouched	exercise table: v4f5:7.2.2.1:ex-345	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:183	amendment	wording	v4b:7.2.2.1:ans-372	522	carried-amended	exercise table: v4f5:7.2.2.1:ex-372	err4f5.textxt:190,err4f5.textxt:83	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:184	bug	answer	v4b:7.2.2.1:ans-390	529	carried-untouched	exercise table: v4f5:7.2.2.1:ex-390	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:185	bug	answer	v4b:7.2.2.1:ans-390	529	carried-untouched	exercise table: v4f5:7.2.2.1:ex-390	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:186	bug	answer	v4b:7.2.2.1:ans-398	532	carried-amended	exercise table: v4f5:7.2.2.1:ex-398	err4f5.textxt:198	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:187	amendment	answer	v4b:7.2.2.1:ans-399	532	carried-untouched	exercise table: v4f5:7.2.2.1:ex-399	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:188	amendment	answer	v4b:7.2.2.1:ans-400	533	carried-untouched	exercise table: v4f5:7.2.2.1:ex-400	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:189	amendment	answer	v4b:7.2.2.1:ans-401	533	carried-amended	exercise table: v4f5:7.2.2.1:ex-401	err4f5.textxt:199	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:190	amendment	answer	v4b:7.2.2.1:ans-402	533	carried-untouched	exercise table: v4f5:7.2.2.1:ex-402	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:191	amendment	answer	v4b:7.2.2.1:ans-403	533	carried-untouched	exercise table: v4f5:7.2.2.1:ex-403	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:192	bug	answer	v4b:7.2.2.1:ans-404	534	carried-untouched	exercise table: v4f5:7.2.2.1:ex-404	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:193	bug	math	v4b:7.2.2.1:ans-404	534	carried-untouched	exercise table: v4f5:7.2.2.1:ex-404	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:194	amendment	answer	v4b:7.2.2.1:ans-408	535	carried-untouched	exercise table: v4f5:7.2.2.1:ex-408	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:195	amendment	history	v4b:7.2.2.1:ans-411	535	carried-untouched	exercise table: v4f5:7.2.2.1:ex-411	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:196	improvement	wording	v4b:7.2.2.1:ans-413	536	carried-amended	exercise table: v4f5:7.2.2.1:ex-413	err4f5.textxt:200	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:197	bug	math	v4b:7.2.2.1:ans-422	539	carried-untouched	exercise table: v4f5:7.2.2.1:ex-422	none	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:198	amendment	history	v4b:7.2.2.1:ans-425	540	carried-amended	exercise table: v4f5:7.2.2.1:ex-425	err4f5.textxt:206	provisional
+v4f5:7.2.2.1	v4b:7.2.2.1	err4b.textxt:200	amendment	answer	v4b:7.2.2.1:ans-449	548	carried-amended	exercise table: v4f5:7.2.2.1:ex-449	err4f5.textxt:212	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:95	amendment	bibliography	v4b:mpr:ans-1	370	carried-untouched	exercise table: v4f5:mpr:ex-1	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:98	bug	typo	v4b:mpr:ans-100	385	carried-untouched	exercise table: v4f5:mpr:ex-100	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:100	bug	cross-ref	v4b:mpr:ans-133	394	unknown	exercise 133 has no fascicle_item in the v4b:mpr table	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:101	bug	math	v4b:mpr:ans-135	394	unknown	exercise 135 has no fascicle_item in the v4b:mpr table	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:102	bug	math	v4b:mpr:ans-135	395	unknown	exercise 135 has no fascicle_item in the v4b:mpr table	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:103	bug	typo	v4b:mpr:ans-140	396	unknown	exercise 140 has no fascicle_item in the v4b:mpr table	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:104	bug	cross-ref	v4b:p397:l3	397	unknown	hardcover page outside every integrated segment of the section	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:105	bug	typo	v4b:mpr:ans-144	397	unknown	exercise 144 has no fascicle_item in the v4b:mpr table	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:10	amendment	math	v4b:mpr:eq-9	2	carried-untouched	page map 2 -> v4f5 p.2 via pf5a folio 2 (segment observed)	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:13	bug	notation	v4b:mpr:ex-103	21	carried-untouched	exercise table: v4f5:mpr:ex-103	none	provisional
+v4f5:mpr	v4b:mpr	err4b.textxt:15	amendment	math	v4b:mpr:ex-135	27	unknown	exercise 135 has no fascicle_item in the v4b:mpr table	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:69	amendment	wording	v4b:p187:l-8	187	carried-touched	page map 187 -> v4f6 p.3 via pf6a folio 3 (segment observed)	err4f6.textxt:15,err4f6.textxt:16	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:70	improvement	wording	v4b:p192:l1	192	carried-untouched	page map 192 -> v4f6 p.8 via pf6a folio 8 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:71	amendment	math	v4b:7.2.2.2:eq-20	192	carried-untouched	page map 192 -> v4f6 p.8 via pf6a folio 8 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:72	bug	bibliography	v4b:p193:l-12	193	carried-touched	page map 193 -> v4f6 p.9 via pf6a folio 9 (segment observed)	err4f6.textxt:19	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:73	amendment	algorithm	v4b:p214:l26	214	carried-amended	page map 214 -> v4f6 p.30 via pf6a folio 30 (segment observed)	err4f6.textxt:24	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:74	amendment	new-text	v4b:p214:l-1	214	carried-amended	page map 214 -> v4f6 p.30 via pf6a folio 30 (segment observed)	err4f6.textxt:24	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:75	amendment	wording	v4b:p215:l-7	215	carried-untouched	page map 215 -> v4f6 p.31 via pf6a folio 31 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:76	improvement	notation	v4b:p247:l-19	247	carried-untouched	page map 247 -> v4f6 p.63 via pf6a folio 63 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:77	bug	algorithm	v4b:p252:l-1	252	carried-touched	page map 252 -> v4f6 p.68 via pf6a folio 68 (segment observed)	err4f6.textxt:48	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:78	improvement	wording	v4b:p266	266	carried-untouched	page map 266 -> v4f6 p.82 via pf6a folio 82 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:79	improvement	math	v4b:p280:l19	280	carried-touched	page map 280 -> v4f6 p.96 via pf6a folio 96 (segment observed)	err4f6.textxt:56	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:80	amendment	cross-ref	v4b:p281:l7	281	carried-untouched	page map 281 -> v4f6 p.97 via pf6a folio 97 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:81	improvement	notation	v4b:p283	283	carried-untouched	page map 283 -> v4f6 p.99 via pf6a folio 99 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:82	amendment	wording	v4b:7.2.2.2:eq-172	286	carried-untouched	page map 286 -> v4f6 p.102 via pf6a folio 102 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:83	bug	table	v4b:7.2.2.2:table-5	291	carried-untouched	page map 291 -> v4f6 p.107 via pf6a folio 107 (segment observed)	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:84	bug	bibliography	v4b:p297:l16	297	carried-touched	page map 297 -> v4f6 p.113 via pf6a folio 113 (segment observed)	err4f6.textxt:57	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:85	improvement	typo	v4b:p313:l-18	313	carried-touched	page map 313 -> v4f6 p.129 via pf6a folio 129 (segment observed)	err4f6.textxt:64	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:86	amendment	exercise	v4b:7.2.2.2:ex-5	317	carried-amended	exercise table: v4f6:7.2.2.2:ex-5	err4f6.textxt:104	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:87	improvement	typo	v4b:7.2.2.2:ex-44	320	carried-untouched	exercise table: v4f6:7.2.2.2:ex-44	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:88	amendment	exercise	v4b:7.2.2.2:ex-68	322	carried-untouched	exercise table: v4f6:7.2.2.2:ex-68	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:89	amendment	exercise	v4b:7.2.2.2:ex-264	339	carried-untouched	exercise table: v4f6:7.2.2.2:ex-264	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:90	amendment	exercise	v4b:7.2.2.2:ex-318	344	carried-untouched	exercise table: v4f6:7.2.2.2:ex-318	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:91	amendment	wording	v4b:7.2.2.2:ex-363	350	carried-touched	exercise table: v4f6:7.2.2.2:ex-363	err4f6.textxt:85	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:92	amendment	exercise	v4b:7.2.2.2:ex-415	357	carried-amended	exercise table: v4f6:7.2.2.2:ex-415	err4f6.textxt:181	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:93	bug	math	v4b:7.2.2.2:ex-486	364	carried-untouched	exercise table: v4f6:7.2.2.2:ex-486	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:201	amendment	answer	v4b:7.2.2.2:ans-5	549	carried-amended	exercise table: v4f6:7.2.2.2:ex-5	err4f6.textxt:104	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:202	bug	wording	v4b:7.2.2.2:ans-10	549	carried-untouched	exercise table: v4f6:7.2.2.2:ex-10	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:203	bug	answer	v4b:7.2.2.2:ans-17	551	carried-touched	exercise table: v4f6:7.2.2.2:ex-17	err4f6.textxt:112	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:204	bug	wording	v4b:7.2.2.2:ans-19	552	carried-untouched	exercise table: v4f6:7.2.2.2:ex-19	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:205	bug	math	v4b:7.2.2.2:ans-19	552	carried-untouched	exercise table: v4f6:7.2.2.2:ex-19	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:206	bug	bibliography	v4b:7.2.2.2:ans-31	554	carried-touched	exercise table: v4f6:7.2.2.2:ex-31	err4f6.textxt:71	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:207	bug	math	v4b:7.2.2.2:ans-35	555	carried-amended	exercise table: v4f6:7.2.2.2:ex-35	err4f6.textxt:115	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:208	bug	math	v4b:7.2.2.2:ans-49	557	carried-untouched	exercise table: v4f6:7.2.2.2:ex-49	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:209	amendment	answer	v4b:7.2.2.2:ans-68	561	carried-untouched	exercise table: v4f6:7.2.2.2:ex-68	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:210	amendment	history	v4b:7.2.2.2:ans-84	565	carried-untouched	exercise table: v4f6:7.2.2.2:ex-84	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:211	amendment	bibliography	v4b:7.2.2.2:ans-205	588	carried-amended	exercise table: v4f6:7.2.2.2:ex-205	err4f6.textxt:78,err4f6.textxt:138	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:212	bug	algorithm	v4b:7.2.2.2:ans-263	598	carried-touched	exercise table: v4f6:7.2.2.2:ex-263	err4f6.textxt:152,err4f6.textxt:153	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:213	amendment	cross-ref	v4b:7.2.2.2:ans-283	602	carried-untouched	exercise table: v4f6:7.2.2.2:ex-283	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:214	improvement	wording	v4b:7.2.2.2:ans-313	610	carried-untouched	exercise table: v4f6:7.2.2.2:ex-313	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:215	bug	answer	v4b:7.2.2.2:ans-313	610	carried-untouched	exercise table: v4f6:7.2.2.2:ex-313	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:216	bug	math	v4b:7.2.2.2:ans-318	611	carried-untouched	exercise table: v4f6:7.2.2.2:ex-318	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:217	bug	notation	v4b:7.2.2.2:ans-367	621	carried-untouched	exercise table: v4f6:7.2.2.2:ex-367	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:218	bug	answer	v4b:7.2.2.2:ans-379	624	carried-touched	exercise table: v4f6:7.2.2.2:ex-379	err4f6.textxt:89	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:219	improvement	wording	v4b:7.2.2.2:ans-388	626	carried-untouched	exercise table: v4f6:7.2.2.2:ex-388	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:220	bug	bibliography	v4b:7.2.2.2:ans-392	627	carried-touched	exercise table: v4f6:7.2.2.2:ex-392	err4f6.textxt:92	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:221	bug	answer	v4b:7.2.2.2:ans-410	632	carried-untouched	exercise table: v4f6:7.2.2.2:ex-410	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:222	bug	answer	v4b:7.2.2.2:ans-415	633	carried-amended	exercise table: v4f6:7.2.2.2:ex-415	err4f6.textxt:181	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:223	amendment	answer	v4b:7.2.2.2:ans-436	635	carried-amended	exercise table: v4f6:7.2.2.2:ex-436	err4f6.textxt:187,err4f6.textxt:188	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:224	bug	math	v4b:7.2.2.2:ans-436	635	carried-amended	exercise table: v4f6:7.2.2.2:ex-436	err4f6.textxt:187,err4f6.textxt:188	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:225	bug	math	v4b:7.2.2.2:ans-456	639	carried-untouched	exercise table: v4f6:7.2.2.2:ex-456	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:226	bug	math	v4b:7.2.2.2:ans-480	644	carried-untouched	exercise table: v4f6:7.2.2.2:ex-480	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:227	bug	math	v4b:7.2.2.2:ans-483	645	carried-amended	exercise table: v4f6:7.2.2.2:ex-483	err4f6.textxt:99,err4f6.textxt:197	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:228	bug	bibliography	v4b:7.2.2.2:ans-488	647	carried-amended	exercise table: v4f6:7.2.2.2:ex-488	err4f6.textxt:202	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:229	amendment	bibliography	v4b:7.2.2.2:ans-495	648	carried-untouched	exercise table: v4f6:7.2.2.2:ex-495	none	provisional
+v4f6:7.2.2.2	v4b:7.2.2.2	err4b.textxt:230	amendment	bibliography	v4b:7.2.2.2:ans-521	653	carried-touched	exercise table: v4f6:7.2.2.2:ex-521	err4f6.textxt:103	provisional
