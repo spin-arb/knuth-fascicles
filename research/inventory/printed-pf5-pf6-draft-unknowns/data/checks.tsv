@@ -1,0 +1,49 @@
+check	concept	locator	verdict	detail
+b	8 carried pages	pf5a	v4b - fascicle = 0	conditional-probability@1, conditional-probability@2, conditional-probability@14, probability-space@1, probability-space@2, fkg-inequality@5 ...
+b	12 carried pages	pf5b	v4b - fascicle = 2	dynamic-variable-ordering@11, dynamic-variable-ordering@24, dynamic-variable-ordering@26, dynamic-variable-ordering@30, n-queens-problem@3, n-queens-problem@4 ...
+b	12 carried pages	pf5c	v4b - fascicle = 2	polyomino@15, polyomino@16, polyomino@17, polyomino@18, polyomino@42, dynamic-variable-ordering@5 ...
+b	5 carried pages	pf6a	v4b - fascicle = 184	conditional-probability@82, probability-space@81, probability-space@82, probability-space@89, fkg-inequality@89
+b	1 carried pages	pf6a	v4b - fascicle = 364	conditional-probability@254
+c	conditional-probability	v4f5:mpr	1 keys, 0 deletion-worded	
+c	conditional-probability	v4b:mpr	1 keys, 0 deletion-worded	
+c	conditional-probability	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	conditional-probability	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	probability-space	v4f5:mpr	0 keys, 0 deletion-worded	
+c	probability-space	v4b:mpr	1 keys, 0 deletion-worded	
+c	probability-space	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	probability-space	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	fkg-inequality	v4f5:mpr	0 keys, 0 deletion-worded	
+c	fkg-inequality	v4b:mpr	0 keys, 0 deletion-worded	
+c	fkg-inequality	v4f6:7.2.2.2	0 keys, 0 deletion-worded	
+c	fkg-inequality	v4b:7.2.2.2	0 keys, 0 deletion-worded	
+c	polyomino	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	polyomino	v4b:7.2.2.1	0 keys, 0 deletion-worded	
+c	polyomino	v4f5:7.2.2	3 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4f5:7.2.2	1 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4b:7.2.2	1 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4f7:7.2.2.3	1 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	dynamic-variable-ordering	v4b:7.2.2.1	1 keys, 0 deletion-worded	
+c	n-queens-problem	v4f5:7.2.2	1 keys, 0 deletion-worded	
+c	n-queens-problem	v4b:7.2.2	3 keys, 0 deletion-worded	
+c	n-queens-problem	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	n-queens-problem	v4b:7.2.2.1	0 keys, 0 deletion-worded	
+c	word-rectangle	v4f5:7.2.2	1 keys, 0 deletion-worded	
+c	word-rectangle	v4b:7.2.2	1 keys, 0 deletion-worded	
+c	word-rectangle	v4f5:7.2.2.1	0 keys, 0 deletion-worded	
+c	word-rectangle	v4b:7.2.2.1	1 keys, 0 deletion-worded	
+e	conditional-probability	pf6a:p82	agree	running head folio matches; /Pr\(|chain rule/ x4
+e	conditional-probability	pf6a:p254	agree	running head folio matches; /Pr\(|chain rule/ x25
+e	probability-space	pf6a:p81	agree	running head folio matches; /probability space/ x1
+e	probability-space	pf6a:p82	agree	running head folio matches; /probability space/ x1
+e	probability-space	pf6a:p89	agree	running head folio matches; /probability space/ x1
+e	fkg-inequality	pf6a:p89	agree	running head folio matches; /FKG/ x2
+e	polyomino	pf5b:p34	agree	running head folio matches; /omino/ x2
+e	polyomino	pf5b:p52	agree	running head folio matches; /omino/ x2
+e	dynamic-variable-ordering	pf5c:p5	agree	running head folio matches; /MRV|minimum length/ x2
+e	dynamic-variable-ordering	pf5c:p61	agree	running head folio matches; /MRV|minimum length/ x6
+e	dynamic-variable-ordering	pf5c:p8	agree	running head folio matches; /MRV|minimum length/ x1
+e	n-queens-problem	pf5c:p6	agree	running head folio matches; /queen/ x7
+e	n-queens-problem	pf5c:p8	agree	running head folio matches; /queen/ x5
+e	word-rectangle	pf5c:p27	agree	running head folio matches; /word\s+rectangle|rectangle/ x2
+e	word-rectangle	pf5c:p30	agree	running head folio matches; /word\s+rectangle|rectangle/ x4

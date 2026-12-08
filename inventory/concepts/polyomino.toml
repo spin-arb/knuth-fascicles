@@ -4,14 +4,16 @@ aliases = ["n-omino", "monomino", "domino", "tromino", "tetromino", "pentomino",
 type = "mathematical-object"
 summary = """Rookwise-connected sets of n unit squares (Golomb's n-ominoes); packing them is the classic geometric exact cover problem, with one item per piece and per cell and one option per placement."""
 defined_in = ["pf5c:7.2.2.1", "v4f5:7.2.2.1", "v4b:7.2.2.1"]
-occurs_in = ["pf5b:7.2.2"]
+occurs_in = ["pf5b:7.2.2", "v4f5:7.2.2"]
 content = [
   { kind = "definition", text = "An n-omino is a rookwise-connected region of n square cells (S. W. Golomb, AMM 61 (1954), 675-682); monominoes, dominoes, trominoes, tetrominoes, pentominoes, hexominoes for n = 1..6, polyominoes in general.", at = "pf5c:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.15" },
   { kind = "data", text = "Shapes counted with mirror images identified (pieces may be flipped): one domino, two trominoes (straight, bent), five tetrominoes, twelve pentominoes (p.15).", at = "pf5c:p15", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.15" },
   { kind = "construction", text = "Packing as exact cover: one primary item per piece and per board cell; one option per placement of a piece in any rotation or reflection, listing the piece and its cells (generated as in exercise 266).", at = "pf5c:p16", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.16" },
   { kind = "method", text = "Symmetry of the board is removed by restricting the placements of one piece; placements isolating a region whose area is not a multiple of the piece size can be discarded beforehand.", at = "pf5c:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.17" },
   { kind = "limitation", text = "Early programs (J. G. Fletcher, CACM 1965; N. G. de Bruijn) generated placements on the fly and always filled the first empty cell; the cell order then decides between 71,191 and 1.5 billion nodes for 3 x 20; MRV eventually wins on larger problems.", at = "pf5c:p18", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.18" },
-  { kind = "data", text = "45 Y pentominoes tile a 15 x 15 square (first found by J. Haselgrove, 1973, when only even-area rectangles were known); 212 incongruent tilings.", at = "pf5c:p42", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.42" }
+  { kind = "data", text = "45 Y pentominoes tile a 15 x 15 square (first found by J. Haselgrove, 1973, when only even-area rectangles were known); 212 incongruent tilings.", at = "pf5c:p42", standing = "observed", evidence = "sources/registry.tsv:fasc5c.ps.gz p.42" },
+  { kind = "method", text = "Exercise 75 asks for a backtrack algorithm listing the n-element connected subsets of a graph that contain a given vertex v, in a canonical breadth-first order; in the 3 x 3 grid exactly 21 connected five-element subsets contain the corner. The margin index terms are 'polyominoes' and 'pentominoes'; the draft's index lists 'Polyominoes, 34, 52'.", at = "pf5b:p34", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.34 (exercise 75); index p.57" },
+  { kind = "data", text = "Answer 76: the connected n-element subsets of the n x n grid (n-omino placements) number 1, 4, 22, 113, 571, 2816, 13616, 64678, 302574 for n = 1..9; larger n are deferred to Section 7.2.3.", at = "pf5b:p52", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz p.52 (answer 76); n = 1..6 recomputed by exhaustive enumeration in research/inventory/printed-pf5-pf6-draft-unknowns/data/checks-run.txt" },
 ]
 relations = [
   { rel = "exemplifies", to = "exact-cover-problem", standing = "observed", evidence = "pf5c:7.2.2.1 pp.15-18 (sources/registry.tsv:fasc5c.ps.gz)" },
@@ -28,3 +30,4 @@ merged_into = ""
 # targets not (yet) recorded as concepts: person:solomon-w-golomb
 # locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
 # printed v4f5/v4f6/v4b locators added 2026-12-08 from the printed units' draft-item alignment or observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf5-pf6-concept-locators/data/locators.tsv
+# draft content in pf5b/pf5c/pf6a read 2026-12-08 and carried to v4f5/v4f6/v4b by the #178 rule; readings and per-locator standing: research/inventory/printed-pf5-pf6-draft-unknowns/data/readings.tsv, research/inventory/printed-pf5-pf6-draft-unknowns/data/locators.tsv
