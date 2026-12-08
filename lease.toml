@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify"]
 question = "Do the Zarankiewicz numbers Z(m,n) (minimum number of 1s forcing a 2x2 all-ones submatrix) of Section 7.2.2.2 Table 5 (pf6a p.107, m=2..16, n=2..27; v4b p.291) agree with independent computation, and is err4b.textxt:83's correction of Z(13,22) from 80 to 70 right?"
 checkpoint = "claude/project-thread-lxnbuz"
 base = "27f536c9814102a6274e9020b956974073e4e192"
-released = false
+released = true
