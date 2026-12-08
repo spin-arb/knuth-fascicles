@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 176 investigations: their recorded findings (765), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 179 investigations: their recorded findings (775), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 176
-- **Recorded findings**: 765
-- **Tool files**: 485
-- **Cited by concept records**: 64
+- **Investigations**: 179
+- **Recorded findings**: 775
+- **Tool files**: 498
+- **Cited by concept records**: 65
 
 ## classification-crosswalk
 
@@ -45,6 +45,7 @@ The canonical records cite the investigations that established them. Each invest
 | [wikidata-7-2-1-generation](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-7-2-1-generation/) | 3 observation | 4 | 40 |
 | [wikidata-oeis-7-1-boolean](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-1-boolean/) | 4 observation | 10 | 70 |
 | [wikidata-oeis-7-1-boolean-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/) | 6 observation, 1 obstruction | 4 | 70 |
+| [wikidata-oeis-7-2-2-3-7-2-1-7](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/) | 4 observation | 6 | 42 |
 | [wikidata-oeis-7-2-2-backtracking](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/wikidata-oeis-7-2-2-backtracking/) | 5 observation, 1 obstruction | 7 | 64 |
 
 ## errata-resolution
@@ -176,6 +177,7 @@ The canonical records cite the investigations that established them. Each invest
 |---|---|---|---|
 | [exercise-preface-lists](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-preface-lists/) | 4 observation, 1 schema | 3 | – |
 | [exercise-semantics](https://spin-arb.github.io/knuth-fascicles/research/ontology/exercise-semantics/) | 2 observation, 1 schema, 1 operation | 2 | – |
+| [person-identifiers (ontology-design)](https://spin-arb.github.io/knuth-fascicles/research/ontology/person-identifiers/) | 2 observation, 1 schema | 3 | – |
 
 ## open-questions
 
@@ -206,6 +208,7 @@ The canonical records cite the investigations that established them. Each invest
 | [pf2a-debruijn-computed](https://spin-arb.github.io/knuth-fascicles/research/verify/pf2a-debruijn-computed/) | 4 observation | 6 | 7 |
 | [pf5-pf6-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf5-pf6-concept-locators-second-reader/) | 2 observation, 1 method | 1 | – |
 | [pf7a-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf7a-concept-locators-second-reader/) | 2 observation, 1 method | 2 | – |
+| [pf8a-knight-tours-4x8](https://spin-arb.github.io/knuth-fascicles/research/verify/pf8a-knight-tours-4x8/) | 3 observation | 4 | – |
 | [v2-arithmetic-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-arithmetic-second-reader/) | 4 observation | 5 | – |
 | [v2-lagged-generators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-lagged-generators-second-reader/) | 2 observation | 4 | 3 |
 | [v2-stable-statistics-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-stable-statistics-second-reader/) | 3 observation | 1 | 2 |

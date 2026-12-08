@@ -6811,6 +6811,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Combinatorial aspects of partitions of integers' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.26: compositions (ordered partitions) of n with bounded parts; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3302331",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'composition' (mathematical concept), enwiki sitelink en:Composition_(combinatorics), fetched from Special:EntityData rev 2489321935 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm visits compositions with bounded parts; the item is compositions in general"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Composition_(combinatorics)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3302331 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm visits compositions with bounded parts; the item is compositions in general"
     }
    ],
    "kf:statement": [
@@ -10732,6 +10748,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics → Combinatorial algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.63: a combinatorial search algorithm visiting all solutions of a covering problem; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q388260",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm solves exact covering with colours, a generalisation of the item's problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Exact_cover",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm solves exact covering with colours, a generalisation of the item's problem"
     }
    ],
    "kf:statement": [
@@ -10885,6 +10917,38 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.52: reduces CSP domains by revising constraints over their scopes, a constraint-processing algorithm; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm solves (filters) CSPs; the item is the problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm solves (filters) CSPs; the item is the problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm establishes domain consistency, one of the local consistency conditions of the item's article (enwiki 'Arc consistency' redirects there)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm establishes domain consistency, one of the local consistency conditions of the item's article (enwiki 'Arc consistency' redirects there)"
     }
    ],
    "kf:statement": [
@@ -10989,6 +11053,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.102: a CSP solver; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.102: an online solver taking f-invariant constraints one at a time and maintaining a compact stub of all solutions: a constraint-solving method; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm solves NU-closed CSPs; the item is the problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm solves NU-closed CSPs; the item is the problem"
     }
    ],
    "kf:statement": [
@@ -11133,6 +11213,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.69-70: maintains domain consistency, a constraint-processing technique, on XCC problems; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q388260",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm solves XCC, a generalisation of the item's problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Exact_cover",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm solves XCC, a generalisation of the item's problem"
     }
    ],
    "kf:statement": [
@@ -11273,6 +11369,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.106: enumerating solutions of a CSP; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.106: enumerates the solutions of a CSP (steps V1-V4); match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm visits CSP solutions; the item is the problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm visits CSP solutions; the item is the problem"
     }
    ],
    "kf:statement": [
@@ -20032,6 +20144,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'History of mathematics in the 18th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.21: 1747-1748; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1082910",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'integer partition' (decomposition of an integer as a sum of positive integers), enwiki sitelink en:Integer_partition, fetched from Special:EntityData rev 2552845175 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm generates integer partitions"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Integer_partition",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1082910 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm generates integer partitions"
     }
    ],
    "kf:statement": [
@@ -22022,6 +22150,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.95-96: clones and relational clones in CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.95-96: Pol(Gamma) is always a clone and closed sets of relations are relational clones, used for CSP tractability (pp.95-96): a secondary, computer-science placement; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q838048",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'clone' (term in algebra), enwiki sitelink en:Clone_(algebra), fetched from Special:EntityData rev 2575879580 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the item (enwiki 'Clone (algebra)') is the record's concept: operations closed under projections and composition"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Clone_(algebra)",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q838048 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the item (enwiki 'Clone (algebra)') is the record's concept: operations closed under projections and composition"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q11837622",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Post's lattice' (lattice of all clones (sets of logical connectives closed under composition and containing all projections) on a two-element set {0, 1}, ordered by inclusion), enwiki sitelink en:Post's_lattice, fetched from Special:EntityData rev 2579041613 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: Post's lattice is the lattice of clones on {0,1}, named in the record's aliases and content (Post 1920); narrower than the record"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Post's_lattice",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q11837622 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: Post's lattice is the lattice of clones on {0,1}, named in the record's aliases and content (Post 1920); narrower than the record"
     }
    ],
    "kf:statement": [
@@ -23379,6 +23539,38 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: a family of constraints for CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.85: a binary constraint family (rows and columns convex, 1s kingwise connected) for which CSPs are tractable; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a constraint class whose CSPs are a tractable special case of the item"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a constraint class whose CSPs are a tractable special case of the item"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6806108",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'median algebra' (algebraic triple product generalising the algebraic properties of the majority function), enwiki sitelink en:Median_algebra, fetched from Special:EntityData rev 2573647136 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: CRC constraints are exactly the binary relations closed under the median (exercise 381)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Median_algebra",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6806108 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: CRC constraints are exactly the binary relations closed under the median (exercise 381)"
     }
    ],
    "kf:statement": [
@@ -23543,6 +23735,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.50: solving a CSP is viewed as a search tree over finite current domains; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the item is the record's concept (label and enwiki title equal the record's label)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the item is the record's concept (label and enwiki title equal the record's label)"
     }
    ],
    "kf:statement": [
@@ -25255,6 +25463,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.39: the clauses are input to a SAT solver; CCS's only SAT-solving concept sits under Hardware validation, but its label names SAT solving (as judged in research/crosswalk/pf6a-msc-ccs-second-reading); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: an encoding of CSPs into SAT"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: an encoding of CSPs into SAT"
     }
    ],
    "kf:statement": [
@@ -25387,6 +25611,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.87: a CSP constructed from a constraint language; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.87: 'the problem of finding all polymorphisms for a given CSP is itself a CSP, called the indicator problem'; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the indicator problem is itself a CSP"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the indicator problem is itself a CSP"
     }
    ],
    "kf:statement": [
@@ -25501,6 +25741,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.39, p.42: an input form for SAT solvers, measured with Algorithm 7.2.2.2C; CCS's only SAT-solving concept, under Hardware validation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: an encoding of CSPs into SAT"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: an encoding of CSPs into SAT"
     }
    ],
    "kf:statement": [
@@ -25624,6 +25880,38 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.46: an input form for SAT solvers; CCS's only SAT-solving concept, under Hardware validation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: an encoding of CSPs into SAT"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: an encoding of CSPs into SAT"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2606",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'unary coding' (entropy encoding), enwiki sitelink en:Unary_coding, fetched from Special:EntityData rev 2576719338 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the record's alias; the item is unary representation of numbers as a code, the representation the order encoding uses"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Unary_coding",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q2606 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the record's alias; the item is unary representation of numbers as a code, the representation the order encoding uses"
     }
    ],
    "kf:statement": [
@@ -25923,6 +26211,54 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Graph theory → Graph coloring' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.41-42: graph colouring is the benchmark CSP for the nine encodings; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q875276",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the translation targets SAT"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Boolean_satisfiability_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q875276 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the translation targets SAT"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the translation's source problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the translation's source problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q504843",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'graph coloring' (assignment of colors to elements of a graph subject to certain constraints), enwiki sitelink en:Graph_coloring, fetched from Special:EntityData rev 2547633277 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the record names graph colouring as the benchmark CSP family"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Graph_coloring",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q504843 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the record names graph colouring as the benchmark CSP family"
     }
    ],
    "kf:statement": [
@@ -26127,6 +26463,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Hardware → Hardware validation → Functional verification → Theorem proving and SAT solving' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.49: 'support clauses are dual Horn clauses', which 'explains why SAT solvers handle them efficiently'; CCS's only SAT-solving concept, under Hardware validation; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: an encoding of CSPs into SAT"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: an encoding of CSPs into SAT"
     }
    ],
    "kf:statement": [
@@ -27104,6 +27456,38 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.50-51: a definition of constraint consistency (FC, DC) used by CSP solvers; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: forward and domain consistency are local consistency conditions; the record does not name the general notion, so not broadMatch"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: forward and domain consistency are local consistency conditions; the record does not name the general notion, so not broadMatch"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a definition about CSP search"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a definition about CSP search"
     }
    ],
    "kf:statement": [
@@ -27935,6 +28319,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Heuristic function construction' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.67: WTD is the heuristic function h(i) = SIZE(i)/WT(i), (122); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a CSP branching heuristic"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a CSP branching heuristic"
     }
    ],
    "kf:statement": [
@@ -28059,6 +28459,38 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) pp.49, 52: constraint propagation, revise(c, v) over a constraint's scope; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the record's alias; enwiki 'Constraint propagation' redirects to the item's article"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the record's alias; enwiki 'Constraint propagation' redirects to the item's article"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a CSP technique"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a CSP technique"
     }
    ],
    "kf:statement": [
@@ -31800,6 +32232,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.95: the Pol-Inv correspondence used for CSP complexity; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.95: the Pol-Inv polarity ('relation x is preserved by operation y') pairs closed sets of relations with clones in the CSP theory; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1491747",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Galois connection' (pair of adjoint functors between two preordered sets seen as categories), enwiki sitelink en:Galois_connection, fetched from Special:EntityData rev 2542201129 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the record's polarity is the antitone Galois connection induced by a relation; the item's article covers both monotone and antitone forms"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Galois_connection",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1491747 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the record's polarity is the antitone Galois connection induced by a relation; the item's article covers both monotone and antitone forms"
     }
    ],
    "kf:statement": [
@@ -31998,6 +32446,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Computing methodologies → Artificial intelligence → Search methodologies → Discrete space search' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.54: a look-ahead that shrinks the search tree, traded against time per node; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the item's article (target of enwiki 'Arc consistency') defines generalised arc consistency as one local consistency; the record does not name the general notion, so not broadMatch"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the item's article (target of enwiki 'Arc consistency') defines generalised arc consistency as one local consistency; the record does not name the general notion, so not broadMatch"
     }
    ],
    "kf:statement": [
@@ -32233,6 +32697,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "OEIS A016098 name read 2026-12-08: 'Number of crossing set partitions of {1,2,...,n}.' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); its comments cite the genji-ko chapter heads for Bell(5) = 52 and their crossing cases; pf4b p.23 counts the 42 noncrossing ones, the complement (52 - 42 = 10 crossing)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1797580",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'kōdō' (art of appreciating Japanese incense), enwiki sitelink en:Kōdō, fetched from Special:EntityData rev 2343949727 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: genji-ko is a game of kodo, the item's art of Japanese incense; the record does not name kodo, so not broadMatch"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Kōdō",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1797580 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: genji-ko is a game of kodo, the item's art of Japanese incense; the record does not name kodo, so not broadMatch"
     }
    ],
    "kf:statement": [
@@ -34852,6 +35332,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: a family of binary constraints for CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.80: a family of binary constraints (complete, correspondence, two-fan; '0/1/all'); match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a constraint class whose CSPs are a tractable special case of the item"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a constraint class whose CSPs are a tractable special case of the item"
     }
    ],
    "kf:statement": [
@@ -35133,6 +35629,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "OEIS A098742 name read 2026-12-08: 'Number of indecomposable set partitions of [1..n] without singletons.' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); a'_n of answer 26 (0, 1, 1, 3, 9, 33, 135), the complete indecomposable subclass; terms agree with the brute force to n = 9"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3264652",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'rhyme scheme' (pattern of rhymes at the end of each line of a poem or song), enwiki sitelink en:Rhyme_scheme, fetched from Special:EntityData rev 2554013845 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the record's alias and Knuth's interpretation of set partitions"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Rhyme_scheme",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3264652 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the record's alias and Knuth's interpretation of set partitions"
     }
    ],
    "kf:statement": [
@@ -35362,6 +35874,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.1: ranking and unranking of binary n-tuples in antiquity; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q15904388",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Sanskrit prosody' (Vedic-era study of poetic metre and verse, one of six Vedangas), enwiki sitelink en:Sanskrit_prosody, fetched from Special:EntityData rev 2517487104 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the procedures are those of the Sanskrit prosodists (Pingala, Kedara)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Sanskrit_prosody",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q15904388 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the procedures are those of the Sanskrit prosodists (Pingala, Kedara)"
     }
    ],
    "kf:statement": [
@@ -36409,6 +36937,38 @@
      "kf:match": "skos:exactMatch",
      "kf:standing": "observed",
      "kf:evidence": "OEIS A102241 name read 2026-12-08: 'Hexagrams of the Yi Jing [or I Ching] interpreted in base 10, with the top line = 2^5 (most significant bit) and the bottom line as 2^0 (least significant bit).' (research/inventory/pf4b-history-concepts/data/oeis-20261208.json); its terms are the hexagrams in the popular (King Wen) book order and it cites TAOCP Volume 4A Section 7.2.1.7; the pairing rule of pf4b p.0 holds on all 64 terms (research/inventory/pf4b-history-concepts/data/recompute.txt)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3511080",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'King Wen sequence' (an arrangement of the 64 hexagrams in I Ching), enwiki sitelink en:King_Wen_sequence, fetched from Special:EntityData rev 2532520787 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the item is the record's concept (alias and enwiki title equal)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:King_Wen_sequence",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3511080 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the item is the record's concept (alias and enwiki title equal)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1572403",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'I Ching hexagram' (figure composed of six stacked horizontal broken or unbroken lines, used in Chinese divination), enwiki sitelink en:Hexagram_(I_Ching), fetched from Special:EntityData rev 2529353552 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the ordering is of the 64 I Ching hexagrams"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hexagram_(I_Ching)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1572403 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the ordering is of the 64 I Ching hexagrams"
     }
    ],
    "kf:statement": [
@@ -38504,6 +39064,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.84: a polynomial-time solvability lemma for a CSP class; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.84: path consistent row convex binary CSPs have a global solution 'found in O(n^2) steps'; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the lemma's hypothesis is path consistency, one of the item's local consistency conditions"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the lemma's hypothesis is path consistency, one of the item's local consistency conditions"
     }
    ],
    "kf:statement": [
@@ -39549,6 +40125,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'History of mathematics in Late Antiquity and medieval Europe' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.7: a 10th-century game; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1148012",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'coupon collector's problem' (probability Theory), enwiki sitelink en:Coupon_collector's_problem, fetched from Special:EntityData rev 2553134779 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: Knuth's exercise 10 on the game is a coupon-collector problem with unequal probabilities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Coupon_collector's_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1148012 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: Knuth's exercise 10 on the game is a coupon-collector problem with unequal probabilities"
     }
    ],
    "kf:statement": [
@@ -40903,6 +41495,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.82: a family of constraints for CSP solving; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.82: a family of constraints on ordered domains closed under componentwise max; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1128326",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'constraint satisfaction problem' (mathematical problems defined as a set of objects whose state must satisfy a number of constraints or limitations), enwiki sitelink en:Constraint_satisfaction_problem, fetched from Special:EntityData rev 2552335332 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a constraint class whose CSPs are a tractable special case of the item"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Constraint_satisfaction_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1128326 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a constraint class whose CSPs are a tractable special case of the item"
     }
    ],
    "kf:statement": [
@@ -44289,6 +44897,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'History of Indian mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.1-2: Indian prosody as the source of the concept; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q47577",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Fibonacci number' (integer in the infinite Fibonacci sequence), enwiki sitelink en:Fibonacci_number, fetched from Special:EntityData rev 2547940216 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: there are F(m+1) Morse code sequences of m beats"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Fibonacci_number",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q47577 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: there are F(m+1) Morse code sequences of m beats"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q15904388",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Sanskrit prosody' (Vedic-era study of poetic metre and verse, one of six Vedangas), enwiki sitelink en:Sanskrit_prosody, fetched from Special:EntityData rev 2517487104 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the meters were studied in Sanskrit prosody"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Sanskrit_prosody",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q15904388 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the meters were studied in Sanskrit prosody"
     }
    ],
    "kf:statement": [
@@ -45674,6 +46314,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.97: polymorphism conditions for CSP tractability; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: LWNU polymorphisms are the tractability criterion of Theorem D; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1053304",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'majority function' (boolean function), enwiki sitelink en:Majority_function, fetched from Special:EntityData rev 2574347421 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the record's alias; the ternary NU operation generalises the Boolean majority function"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Majority_function",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1053304 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the record's alias; the ternary NU operation generalises the Boolean majority function"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6806108",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'median algebra' (algebraic triple product generalising the algebraic properties of the majority function), enwiki sitelink en:Median_algebra, fetched from Special:EntityData rev 2573647136 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the median is the ternary NU (majority) operation of a median algebra"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Median_algebra",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6806108 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the median is the ternary NU (majority) operation of a median algebra"
     }
    ],
    "kf:statement": [
@@ -48958,6 +49630,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.84: constraint propagation; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.84: constraint propagation on binary relations between every pair of variables; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: enwiki 'Path consistency' redirects to the item's article, which treats it as one local consistency; the redirect is not used as an exact match"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: enwiki 'Path consistency' redirects to the item's article, which treats it as one local consistency; the redirect is not used as an exact match"
     }
    ],
    "kf:statement": [
@@ -50934,6 +51622,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Applications of universal algebra in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.90: universal-algebraic criterion for hardness; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Applications of universal algebra in computer science' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.90: defined through polymorphisms and indicator problems: a universal-algebraic criterion for hardness; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q875276",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: CSPs over a potent set are NP-complete through 3SAT gadgets"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Boolean_satisfiability_problem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q875276 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: CSPs over a potent set are NP-complete through 3SAT gadgets"
     }
    ],
    "kf:statement": [
@@ -56631,6 +57335,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.6: generation of even and odd permutations; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q178546",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'determinant' (sum of signed terms of n factors from n×n matrix with no two factors sharing row or column), enwiki sitelink en:Determinant, fetched from Special:EntityData rev 2578526179 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: Seki's rule lists permutations to write out determinants"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Determinant",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q178546 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: Seki's rule lists permutations to write out determinants"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1064405",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'parity of a permutation' (group homomorphism from the symmetric group over a finite set to the two-element group {±1}), enwiki sitelink en:Parity_of_a_permutation, fetched from Special:EntityData rev 2542200231 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the rule's 'alive' and 'dead' permutations are the even and odd ones"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Parity_of_a_permutation",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1064405 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the rule's 'alive' and 'dead' permutations are the even and odd ones"
     }
    ],
    "kf:statement": [
@@ -67195,6 +67931,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.97: complexity classification of constraint languages; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.97: a complexity classification of constraint languages; relatedMatch, since the theorem's subject is complexity rather than constraint programming as such; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5156628",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'complexity of constraint satisfaction' (the computational complexity class of a given constraint satisfaction), enwiki sitelink en:Complexity_of_constraint_satisfaction, fetched from Special:EntityData rev 2343531835 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the item's article (complexity of constraint satisfaction) treats the dichotomy theorem; the item is the topic, not the theorem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Complexity_of_constraint_satisfaction",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q5156628 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the item's article (complexity of constraint satisfaction) treats the dichotomy theorem; the item is the topic, not the theorem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7430892",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Schaefer's dichotomy theorem' (theorem about the theory of NP-completeness by Thomas J. Schaefer), enwiki sitelink en:Schaefer's_dichotomy_theorem, fetched from Special:EntityData rev 2217366491 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: Schaefer's dichotomy theorem is the record's {0,1} case (Schaefer 1978), a special case (narrowMatch is not admitted for new placements by the frozen rule)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Schaefer's_dichotomy_theorem",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q7430892 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: Schaefer's dichotomy theorem is the record's {0,1} case (Schaefer 1978), a special case (narrowMatch is not admitted for new placements by the frozen rule)"
     }
    ],
    "kf:statement": [
@@ -67451,6 +68219,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Logic → Constraint and logic programming': ACM CCS 2012 concept id and label as already used and verified in the pinned SKOS file by earlier records (e.g. inventory/concepts/definition-7-2-2-3v.toml); not re-read here; basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz) p.80: solving a class of constraint problems; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: concept 'Theory of computation → Logic → Constraint and logic programming' re-read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) pp.80-81: solving implicational CSPs by domain refinement, an implication digraph and Tarjan's strong components; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4596967",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item '2-satisfiability' (theoretical computer science problem), enwiki sitelink en:2-satisfiability, fetched from Special:EntityData rev 2565954515 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the theorem generalises the linear-time 2SAT algorithm"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:2-satisfiability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q4596967 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the theorem generalises the linear-time 2SAT algorithm"
     }
    ],
    "kf:statement": [
@@ -67573,6 +68357,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Galois correspondences, closure operators (in relation to ordered sets)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.93: the correspondence theorem for Galois connections; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Galois correspondences, closure operators (in relation to ordered sets)' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.93: one-to-one inclusion-reversing correspondence between closed subsets of A and of B, 'called a Galois connection'; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1491747",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Galois connection' (pair of adjoint functors between two preordered sets seen as categories), enwiki sitelink en:Galois_connection, fetched from Special:EntityData rev 2542201129 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the theorem is the closed-set correspondence of a polarity (Galois connection)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Galois_connection",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1491747 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the theorem is the closed-set correspondence of a polarity (Galois connection)"
     }
    ],
    "kf:statement": [
@@ -67641,6 +68441,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "observed",
      "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.85: tractability of CRC constraint networks; match strength is a classification judgement; second reading 2026-12-08, research/crosswalk/pf7a-tractable-csp-facets-second-reader: code and label 'Analysis of algorithms and problem complexity' re-read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, fetched afresh, digest checked); read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…, fetched afresh, digest checked) p.85: after path consistency, satisfiable CRC CSPs meet Lemma R's hypotheses, so a solution follows without backtracking in polynomial time; match judged agree (match strength remains a classification judgement)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the theorem enforces path consistency, one of the item's local consistency conditions"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the theorem enforces path consistency, one of the item's local consistency conditions"
     }
    ],
    "kf:statement": [
@@ -68813,6 +69629,22 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.14-17: 1617-1713 attempts; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q798554",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'backtracking' (class of algorithm), enwiki sitelink en:Backtracking, fetched from Special:EntityData rev 2530029124 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: Bernoulli's count was found by the backtrack method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Backtracking",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q798554 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: Bernoulli's count was found by the backtrack method"
     }
    ],
    "kf:statement": [
@@ -70470,6 +71302,22 @@
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'History of mathematics in the 17th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.19: Wallis 1685; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q6935002",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'multiplicative partition' (way to write a number as a product of other numbers), enwiki sitelink en:Multiplicative_partition, fetched from Special:EntityData rev 2437500974 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the algorithm lists all factorizations (multiplicative partitions) of an integer; the item is the notion, not the listing method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Multiplicative_partition",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q6935002 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the algorithm lists all factorizations (multiplicative partitions) of an integer; the item is the notion, not the listing method"
     }
    ],
    "kf:statement": [
@@ -71475,6 +72323,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "observed",
      "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Data structures design and analysis' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…); basis read on pf7a (sources/registry.tsv:fasc7a.ps.gz, sha256 24ab2d89…) p.72: trigger stacks sorted by age, 'a rather elaborate mechanism' (Algorithm O+); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf7a-facets-second-reader)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q388260",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'exact cover' (disjoint family of sets, drawn from a larger collection, with the same union as the whole collection), enwiki sitelink en:Exact_cover, fetched from Special:EntityData rev 1941414171 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a data structure for XCC search, which generalises the item's problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Exact_cover",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q388260 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a data structure for XCC search, which generalises the item's problem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3407510",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'local consistency' (no English description), enwiki sitelink en:Local_consistency, fetched from Special:EntityData rev 2577669908 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the structure maintains domain consistency, one of the item's local consistency conditions"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Local_consistency",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q3407510 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the structure maintains domain consistency, one of the item's local consistency conditions"
     }
    ],
    "kf:statement": [
@@ -71597,6 +72477,38 @@
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.3: a word containing every 3-letter binary word once; match strength is a classification judgement, not yet second-read"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1953457",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'De Bruijn sequence' (circular sequence of symbols that contains each possible length-k contiguous subsequence exactly once), enwiki sitelink en:De_Bruijn_sequence, fetched from Special:EntityData rev 2420471305 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: the mnemonic's quantities form a binary de Bruijn cycle of order 3, so the item is a superclass the record names"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:De_Bruijn_sequence",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q1953457 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: the mnemonic's quantities form a binary de Bruijn cycle of order 3, so the item is a superclass the record names"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q15904388",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata item 'Sanskrit prosody' (Vedic-era study of poetic metre and verse, one of six Vedangas), enwiki sitelink en:Sanskrit_prosody, fetched from Special:EntityData rev 2517487104 2026-12-08T12:02:37Z (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); match strength is a classification judgement: a mnemonic of Sanskrit prosody"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Sanskrit_prosody",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "enwiki sitelink of Wikidata Q15904388 (research/crosswalk/wikidata-oeis-7-2-2-3-7-2-1-7/data/items-20261208.json); same match as the item: a mnemonic of Sanskrit prosody"
     }
    ],
    "kf:statement": [

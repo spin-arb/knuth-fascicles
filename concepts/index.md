@@ -67,7 +67,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Algorithm 7.2.1.6W (Uniformly random strings of nested parentheses)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6w/) | algorithm | v4a v4f4 pf4a | 2 | ACM CCS 2012, MSC2020 |
 | [Algorithm 7.2.1.6X (Christmas tree row ends, answer 77)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6x/) | algorithm | v4a v4f4 pf4a | 2 | MSC2020 |
 | [Algorithm 7.2.1.6Z (Index codes of nested parentheses, answer 2)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-6z/) | algorithm | v4a v4f4 pf4a | 2 | ACM CCS 2012, MSC2020 |
-| [Algorithm 7.2.1.7N (compositions with parts at most q)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-7n/) | algorithm | v4a v4f4 pf4b | 3 | MSC2020 |
+| [Algorithm 7.2.1.7N (compositions with parts at most q)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-7n/) | algorithm | v4a v4f4 pf4b | 3 | MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.1C (exact covering with colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c/) | algorithm | v4b pf5c | 9 | MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.1C$ (min-cost covers)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1c-dollar/) | algorithm | v4b pf5c | 6 | MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.1M (covering with multiplicities and colors)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-1m/) | algorithm | v4b pf5c | 5 | MSC2020, Wikidata, Wikipedia |
@@ -88,8 +88,8 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Algorithm 7.2.2.2W (WalkSAT)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2w/) | algorithm | v4b v4f6 pf6a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.2X (Lookahead for Algorithm L)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2x/) | algorithm | v4b v4f6 pf6a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.2Y (Double lookahead for Algorithm X)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2y/) | algorithm | v4b v4f6 pf6a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Algorithm 7.2.2.3N (near unanimity CSP solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3n/) | algorithm | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020 |
-| [Algorithm 7.2.2.3V (visiting every solution to a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3v/) | algorithm | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020 |
+| [Algorithm 7.2.2.3N (near unanimity CSP solver)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3n/) | algorithm | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Algorithm 7.2.2.3V (visiting every solution to a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3v/) | algorithm | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4b/) | algorithm | pf8a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.4C (CEGAR cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4c/) | algorithm | pf8a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm 7.2.2.4E (Enumerate Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4e/) | algorithm | pf8a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -115,15 +115,15 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Algorithm B (Solutions of maximum weight)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4b/) | algorithm | v4a v4f1 pf1b | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm C (Core computation for definite Horn clauses)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1c/) | algorithm | v4a v4f0 pf0b | 3 | MSC2020, Wikidata, Wikipedia |
 | [Algorithm C (Count solutions)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4c/) | algorithm | v4a v4f1 pf1b | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Algorithm C (Exact covering with colors, dancing cells)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3c/) | algorithm | v4f7 pf7a | 5 | ACM CCS 2012, MSC2020 |
-| [Algorithm D (Domain filtering)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/) | algorithm | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020 |
+| [Algorithm C (Exact covering with colors, dancing cells)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3c/) | algorithm | v4f7 pf7a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Algorithm D (Domain filtering)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3d/) | algorithm | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm E (Find maximal subcubes)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1e/) | algorithm | v4a v4f0 pf0b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Algorithm H (Median labels)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-1h/) | algorithm | v4a v4f0 pf0b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Algorithm J (Sifting a variable)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4j/) | algorithm | v4a v4f1 pf1b | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm L (Find normal lengths)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-2l/) | algorithm | v4a v4f0 pf0c | 3 | MSC2020 |
 | [Algorithm R (Reduction to a BDD)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4r/) | algorithm | v4a v4f1 pf1b | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm S (Breadth-first synthesis of BDDs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4s/) | algorithm | v4a v4f1 pf1b | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Algorithm S (XCC with supports)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/) | algorithm | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020 |
+| [Algorithm S (XCC with supports)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-3s/) | algorithm | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Algorithm U (Unique table lookup)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-1-4u/) | algorithm | v4a v4f1 pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Almost surely (a.s.)](https://spin-arb.github.io/knuth-fascicles/concepts/almost-surely/) | notation | v4b v4f5 pf5a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Alphametic](https://spin-arb.github.io/knuth-fascicles/concepts/alphametic/) | puzzle | v4a v4f2 pf2b | 0 | MSC2020, Wikidata, Wikipedia |
@@ -157,7 +157,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Bonferroni inequalities](https://spin-arb.github.io/knuth-fascicles/concepts/bonferroni-inequalities/) | theorem | v4a v4f3 pf3b | 0 | MSC2020 |
 | [Boolean chain (straight-line Boolean computation)](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-chain/) | mathematical-object | v4a v4f0 pf0c | 13 | MSC2020, Wikidata, Wikipedia |
 | [Boolean quantifiers and the Boolean difference on BDDs](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-quantification/) | technique | v4a v4f1 pf1b | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Boscovich's partition generation](https://spin-arb.github.io/knuth-fascicles/concepts/boscovich-partition-algorithm/) | algorithm | v4a v4f4 pf4b | 3 | MSC2020 |
+| [Boscovich's partition generation](https://spin-arb.github.io/knuth-fascicles/concepts/boscovich-partition-algorithm/) | algorithm | v4a v4f4 pf4b | 3 | MSC2020, Wikidata, Wikipedia |
 | [Bottom-up BDD evaluation over a distributive algebra (fully elaborated truth table)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-semiring-evaluation/) | technique | v4a v4f1 pf1b | 6 | MSC2020, Wikidata, Wikipedia |
 | [Branch and bound](https://spin-arb.github.io/knuth-fascicles/concepts/branch-and-bound/) | technique | v4b v4f5 pf5c | 2 | MSC2020 |
 | [Branchless computation](https://spin-arb.github.io/knuth-fascicles/concepts/branchless-computation/) | technique | v4a v4f1 pf1a | 1 | MSC2020, Wikidata, Wikipedia |
@@ -173,7 +173,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Chebyshev's inequality (Bienaymé-Chebyshev)](https://spin-arb.github.io/knuth-fascicles/concepts/chebyshevs-inequality/) | theorem | v4b v4f5 pf5a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Christmas tree pattern](https://spin-arb.github.io/knuth-fascicles/concepts/christmas-tree-pattern/) | mathematical-object | v4a v4f4 pf4a | 6 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Clause learning (conflict analysis)](https://spin-arb.github.io/knuth-fascicles/concepts/clause-learning/) | technique | v4b v4f6 pf6a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Clone of operations (and relational clone)](https://spin-arb.github.io/knuth-fascicles/concepts/clone-of-operations/) | mathematical-object | v4f7 pf7a | 5 | MSC2020 |
+| [Clone of operations (and relational clone)](https://spin-arb.github.io/knuth-fascicles/concepts/clone-of-operations/) | mathematical-object | v4f7 pf7a | 5 | MSC2020, Wikidata, Wikipedia |
 | [Color coding](https://spin-arb.github.io/knuth-fascicles/concepts/color-coding/) | technique | pf8a | 1 | Wikidata, Wikipedia |
 | [Combination ((s,t)-combination)](https://spin-arb.github.io/knuth-fascicles/concepts/combination/) | mathematical-object | v4a v4f3 pf3a pf3b pf4a pf4b pf5b | 12 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Combination of a multiset (multicombination)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-combination/) | mathematical-object | v4a v4f3 pf3a pf4b | 3 | ACM CCS 2012, MSC2020, Wikidata |
@@ -187,8 +187,8 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Conflict-driven clause learning (CDCL)](https://spin-arb.github.io/knuth-fascicles/concepts/conflict-driven-clause-learning/) | technique | v4b v4f6 pf6a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/) | mathematical-object | v4a v4f3 pf3b | 5 | MSC2020, Wikidata, Wikipedia |
 | [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/) | mathematical-object | pf12a | 3 | MSC2020, Wikidata, Wikipedia |
-| [Connected row convex (CRC) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/connected-row-convex-constraint/) | mathematical-object | v4f7 pf7a | 7 | ACM CCS 2012, MSC2020 |
-| [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/) | problem | v4f7 pf5c pf7a | 24 | ACM CCS 2012, MSC2020 |
+| [Connected row convex (CRC) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/connected-row-convex-constraint/) | mathematical-object | v4f7 pf7a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Constraint satisfaction problem (CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/constraint-satisfaction-problem/) | problem | v4f7 pf5c pf7a | 24 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Corollary 7.1.3I (functions no 2-adic chain computes)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3i/) | theorem | v4a v4f1 pf1a | 2 | MSC2020 |
 | [Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3l/) | theorem | v4a v4f1 pf1a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Corollary 7.1.3M (multiplication by constants needs Omega(log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-1-3m/) | theorem | v4a v4f1 pf1a | 2 | MSC2020 |
@@ -213,19 +213,19 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Dancing links](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-links/) | technique | v4b v4f5 pf0a pf4a pf5c pf6a pf9b | 19 | MSC2020, Wikidata, Wikipedia |
 | [de Bruijn cycle](https://spin-arb.github.io/knuth-fascicles/concepts/de-bruijn-cycle/) | mathematical-object | v4a v4f1 v4f2 pf1a pf2a pf2b pf4b pf5c | 5 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Decorated binary trees (Remy's construction)](https://spin-arb.github.io/knuth-fascicles/concepts/decorated-binary-tree/) | mathematical-object | v4f4 pf4a | 2 | ACM CCS 2012, MSC2020, OEIS |
-| [Definition V (viable and weakly viable bindings; forward and domain consistency)](https://spin-arb.github.io/knuth-fascicles/concepts/definition-7-2-2-3v/) | mathematical-object | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020 |
+| [Definition V (viable and weakly viable bindings; forward and domain consistency)](https://spin-arb.github.io/knuth-fascicles/concepts/definition-7-2-2-3v/) | mathematical-object | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Delta tree](https://spin-arb.github.io/knuth-fascicles/concepts/delta-tree/) | data-structure | pf9b | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Delta-swap](https://spin-arb.github.io/knuth-fascicles/concepts/delta-swap/) | technique | v4a v4f1 pf1a | 3 | MSC2020 |
 | [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/) | technique | v4b v4f0 v4f5 pf0a pf5b pf12a | 10 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
 | [Detecting all occurrences of 0 1^r (Paterson-Knuth)](https://spin-arb.github.io/knuth-fascicles/concepts/pattern-01r-detection/) | algorithm | v4a v4f1 pf1a | 1 | MSC2020 |
 | [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/) | problem | pf12a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Dilogarithm Li2(x)](https://spin-arb.github.io/knuth-fascicles/concepts/dilogarithm/) | mathematical-object | v4a v4f3 pf3b | 0 | MSC2020 |
-| [Direct encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020 |
+| [Direct encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-direct-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Directed graph (digraph)](https://spin-arb.github.io/knuth-fascicles/concepts/directed-graph/) | mathematical-object | v4a v4f0 pf0a | 3 | MSC2020 |
 | [Discrete dissections](https://spin-arb.github.io/knuth-fascicles/concepts/discrete-dissection/) | problem | pf9b | 5 | MSC2020, Wikidata, Wikipedia |
 | [Disjunctive and conjunctive normal forms](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-normal-forms/) | mathematical-object | v4a v4f0 pf0b | 6 | MSC2020, Wikidata, Wikipedia |
-| [Domain consistency (DC)](https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/) | technique | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020 |
-| [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/) | technique | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020 |
+| [Domain consistency (DC)](https://spin-arb.github.io/knuth-fascicles/concepts/generalized-arc-consistency/) | technique | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Domain filtering (constraint propagation)](https://spin-arb.github.io/knuth-fascicles/concepts/domain-filtering/) | technique | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Doob martingale](https://spin-arb.github.io/knuth-fascicles/concepts/doob-martingale/) | mathematical-object | v4b v4f5 pf5a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Doubly linked list](https://spin-arb.github.io/knuth-fascicles/concepts/doubly-linked-list/) | data-structure | v4a v4b v4f3 v4f4 v4f5 v4f7 pf3a pf4a pf5c pf7a | 1 | MSC2020 |
 | [DPLL algorithm (SAT by partial assignment and backtracking)](https://spin-arb.github.io/knuth-fascicles/concepts/dpll-procedure/) | technique | v4b v4f6 pf6a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -263,7 +263,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Functional composition of BDDs (COMPOSE)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-functional-composition/) | technique | v4a v4f1 pf1b | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Gale-Ryser theorem](https://spin-arb.github.io/knuth-fascicles/concepts/gale-ryser-theorem/) | theorem | v4a v4f3 pf3b | 2 | MSC2020 |
 | [Generating function](https://spin-arb.github.io/knuth-fascicles/concepts/generating-function/) | technique | v4a v4f3 pf3b | 0 | MSC2020 |
-| [Genji-ko diagrams (set partitions of five)](https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/) | historical-note | v4a v4f4 pf4b | 3 | MSC2020, OEIS |
+| [Genji-ko diagrams (set partitions of five)](https://spin-arb.github.io/knuth-fascicles/concepts/genji-ko/) | historical-note | v4a v4f4 pf4b | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Gosper's hack](https://spin-arb.github.io/knuth-fascicles/concepts/gospers-hack/) | algorithm | v4a v4f1 pf1a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Graph (simple undirected graph)](https://spin-arb.github.io/knuth-fascicles/concepts/graph/) | mathematical-object | v4a v4f0 pf0a pf6a pf12a | 10 | MSC2020 |
 | [Graph algebra: complements, line graphs, sums, joins and products](https://spin-arb.github.io/knuth-fascicles/concepts/graph-algebra/) | technique | v4a v4f0 pf0a | 2 | MSC2020 |
@@ -286,13 +286,13 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Horn clauses and Horn functions](https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/) | mathematical-object | v4a v4f0 pf0b | 7 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Hypergraph](https://spin-arb.github.io/knuth-fascicles/concepts/hypergraph/) | mathematical-object | v4a v4f0 pf0a | 4 | MSC2020 |
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | mathematical-object | v4a v4b v4f0 v4f6 pf0b pf6a | 5 | MSC2020, Wikidata, Wikipedia |
-| [Implicational (0/1/all) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/implicational-constraint/) | mathematical-object | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020 |
+| [Implicational (0/1/all) constraint](https://spin-arb.github.io/knuth-fascicles/concepts/implicational-constraint/) | mathematical-object | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Importance sampling](https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/) | technique | v4b v4f5 pf5a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Indecomposable set partition (complete rhyme scheme)](https://spin-arb.github.io/knuth-fascicles/concepts/indecomposable-set-partition/) | mathematical-object | v4a v4f4 pf4b | 2 | MSC2020, OEIS |
+| [Indecomposable set partition (complete rhyme scheme)](https://spin-arb.github.io/knuth-fascicles/concepts/indecomposable-set-partition/) | mathematical-object | v4a v4f4 pf4b | 2 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Independence and k-wise independence of random variables](https://spin-arb.github.io/knuth-fascicles/concepts/k-wise-independence/) | mathematical-object | v4b v4f5 pf5a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Independent sets, vertex covers and cliques](https://spin-arb.github.io/knuth-fascicles/concepts/independent-set/) | mathematical-object | v4a v4f0 pf0a pf6a | 4 | MSC2020 |
 | [Index (major index) of a permutation](https://spin-arb.github.io/knuth-fascicles/concepts/major-index/) | mathematical-object | v4a v4f3 pf3b | 1 | MSC2020 |
-| [Indicator problem I_k(Gamma)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-indicator-problem/) | problem | v4f7 pf7a | 5 | ACM CCS 2012, MSC2020 |
+| [Indicator problem I_k(Gamma)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-indicator-problem/) | problem | v4f7 pf7a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | technique | v2 | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Interpretive routine (interpreter)](https://spin-arb.github.io/knuth-fascicles/concepts/interpretive-routine/) | technique | v1f1 | 3 | MSC2020 |
 | [Interval dynamic programming for optimum binary search trees](https://spin-arb.github.io/knuth-fascicles/concepts/optimum-bst-dynamic-programming/) | algorithm | – | 3 | MSC2020 |
@@ -302,7 +302,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Jacobi's triple product identity](https://spin-arb.github.io/knuth-fascicles/concepts/jacobi-triple-product/) | theorem | v4a v4f3 pf3b | 2 | MSC2020 |
 | [Jensen's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/) | theorem | v4b v4f5 pf5a | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Joint partition](https://spin-arb.github.io/knuth-fascicles/concepts/joint-partition/) | mathematical-object | v4a v4f3 pf3b | 1 | MSC2020 |
-| [King Wen ordering of the I Ching hexagrams](https://spin-arb.github.io/knuth-fascicles/concepts/king-wen-ordering/) | historical-note | v4a v4f4 pf4b | 0 | MSC2020, OEIS |
+| [King Wen ordering of the I Ching hexagrams](https://spin-arb.github.io/knuth-fascicles/concepts/king-wen-ordering/) | historical-note | v4a v4f4 pf4b | 0 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Knight's tour](https://spin-arb.github.io/knuth-fascicles/concepts/knights-tour/) | puzzle | v4a v4f2 pf2b pf8a | 6 | MSC2020, Wikidata, Wikipedia |
 | [Kolmogorov's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/kolmogorovs-inequality/) | theorem | v4b v4f5 pf5a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | v4a v4f4 pf4a | 2 | MSC2020, Wikidata, Wikipedia |
@@ -317,7 +317,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Lemma 7.2.2.2L (the Local Lemma)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-2l/) | theorem | v4b v4f6 pf6a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Lemma 7.2.2.3M (Maltsev seeds: equal forkings suffice)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3m/) | theorem | v4f7 pf7a | 2 | MSC2020 |
 | [Lemma 7.2.2.3N (NU seeds: equal (k-1)-wise projections suffice)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3n/) | theorem | v4f7 pf7a | 3 | MSC2020 |
-| [Lemma 7.2.2.3R (row convex path consistent binary CSPs extend greedily)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3r/) | theorem | v4f7 pf7a | 3 | MSC2020 |
+| [Lemma 7.2.2.3R (row convex path consistent binary CSPs extend greedily)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-3r/) | theorem | v4f7 pf7a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Lemma 7.4.1.2S (structure of the unsettled vertices)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/) | theorem | pf12a | 6 | MSC2020 |
 | [Lemma 7.4.1.2W (weak connectivity by cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/) | theorem | pf12a | 1 | MSC2020 |
 | [Lemma 7M (majorized degree sequences stay graphical)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7m/) | theorem | v4a v4f0 pf0a | 3 | MSC2020 |
@@ -328,11 +328,11 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Literal block distance (signature of a learned clause)](https://spin-arb.github.io/knuth-fascicles/concepts/literal-block-distance/) | mathematical-object | v4b v4f6 pf6a | 2 | MSC2020 |
 | [Literal flushing and restarts in CDCL](https://spin-arb.github.io/knuth-fascicles/concepts/sat-restarts/) | technique | v4b v4f6 pf6a | 3 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Llull's combinatorial art (ars combinatoria)](https://spin-arb.github.io/knuth-fascicles/concepts/llull-combinatorial-art/) | historical-note | v4a v4f4 pf4b | 2 | MSC2020 |
-| [Log encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-log-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020 |
+| [Log encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-log-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Lookahead (for SAT branching)](https://spin-arb.github.io/knuth-fascicles/concepts/lookahead-sat-solving/) | technique | v4b v4f6 pf6a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Loopless generation](https://spin-arb.github.io/knuth-fascicles/concepts/loopless-generation/) | technique | v4a v4f2 pf2a pf4a | 6 | MSC2020, Wikidata, Wikipedia |
 | [Lower bounds on combinational complexity](https://spin-arb.github.io/knuth-fascicles/concepts/boolean-complexity-lower-bounds/) | theorem | v4a v4f0 pf0c | 1 | MSC2020, Wikidata, Wikipedia |
-| [Ludus Clericalis (Wibold's game of virtues)](https://spin-arb.github.io/knuth-fascicles/concepts/ludus-clericalis/) | puzzle | v4a v4f4 pf4b | 1 | MSC2020 |
+| [Ludus Clericalis (Wibold's game of virtues)](https://spin-arb.github.io/knuth-fascicles/concepts/ludus-clericalis/) | puzzle | v4a v4f4 pf4b | 1 | MSC2020, Wikidata, Wikipedia |
 | [Magic masks mu_k](https://spin-arb.github.io/knuth-fascicles/concepts/magic-masks/) | mathematical-object | v4a v4f1 pf1a | 13 | MSC2020 |
 | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | v4a v4f3 pf0a pf3b | 9 | MSC2020, Wikidata, Wikipedia |
 | [Maltsev operation (and Maltsev stubs)](https://spin-arb.github.io/knuth-fascicles/concepts/maltsev-operation/) | mathematical-object | v4f7 pf7a | 5 | MSC2020 |
@@ -341,7 +341,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Martingale](https://spin-arb.github.io/knuth-fascicles/concepts/martingale/) | mathematical-object | v4b v4f5 pf5a | 8 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Master profile chart](https://spin-arb.github.io/knuth-fascicles/concepts/master-profile-chart/) | mathematical-object | v4a v4f1 pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Matrix tree theorem and graph aspects (Laplacian eigenvalues)](https://spin-arb.github.io/knuth-fascicles/concepts/matrix-tree-theorem/) | theorem | v4a v4f4 pf4a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Max-closed constraint](https://spin-arb.github.io/knuth-fascicles/concepts/max-closed-constraint/) | mathematical-object | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020 |
+| [Max-closed constraint](https://spin-arb.github.io/knuth-fascicles/concepts/max-closed-constraint/) | mathematical-object | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Maximal inequality](https://spin-arb.github.io/knuth-fascicles/concepts/maximal-inequality/) | theorem | v4b v4f5 pf5a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | v4b v4f5 v4f6 pf5c pf6a pf14a | 6 | MSC2020, MathWorld, NIST DADS, Wikidata, Wikipedia |
 | [Median algebras and the median operation](https://spin-arb.github.io/knuth-fascicles/concepts/median-algebra/) | mathematical-object | v4a v4f0 pf0b pf7a | 8 | MSC2020, Wikidata, Wikipedia |
@@ -368,7 +368,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Monotonic Gray path](https://spin-arb.github.io/knuth-fascicles/concepts/monotonic-gray-code/) | mathematical-object | v4a v4f2 pf2a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Monte Carlo estimation of backtrack cost](https://spin-arb.github.io/knuth-fascicles/concepts/backtrack-cost-estimation/) | technique | v4b v4f5 pf5b pf9c | 9 | MSC2020, OEIS, Wikidata |
 | [Moody-Hollis bitwise maximal-clique algorithm](https://spin-arb.github.io/knuth-fascicles/concepts/moody-hollis-maximal-cliques/) | algorithm | v4a v4f1 pf1a | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Morse code sequence (meters of m beats)](https://spin-arb.github.io/knuth-fascicles/concepts/morse-code-sequence/) | mathematical-object | v4a v4f4 pf4b | 3 | MSC2020 |
+| [Morse code sequence (meters of m beats)](https://spin-arb.github.io/knuth-fascicles/concepts/morse-code-sequence/) | mathematical-object | v4a v4f4 pf4b | 3 | MSC2020, Wikidata, Wikipedia |
 | [MRV heuristic (minimum remaining values)](https://spin-arb.github.io/knuth-fascicles/concepts/mrv-heuristic/) | technique | v4b v4f5 pf5c | 10 | MSC2020 |
 | [Muirhead's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/muirhead-inequality/) | theorem | v4a v4f3 pf3b | 1 | MSC2020 |
 | [Multilinear representation (Zhegalkin polynomial)](https://spin-arb.github.io/knuth-fascicles/concepts/multilinear-representation/) | mathematical-object | v4a v4f0 pf0b | 1 | MSC2020, Wikidata, Wikipedia |
@@ -379,7 +379,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Natural correspondence between forests and binary trees](https://spin-arb.github.io/knuth-fascicles/concepts/forest-binary-tree-correspondence/) | technique | v4a v4f4 pf4a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Navigation pile](https://spin-arb.github.io/knuth-fascicles/concepts/navigation-pile/) | data-structure | v4a v4f1 pf1a | 2 | ACM CCS 2012, MSC2020 |
 | [Near-perfect (and homogeneous, perfect) schemes for combinations](https://spin-arb.github.io/knuth-fascicles/concepts/near-perfect-combination-scheme/) | mathematical-object | v4a v4f3 pf3a pf4a | 5 | ACM CCS 2012, MSC2020 |
-| [Near-unanimity (NU) operation and its weakenings](https://spin-arb.github.io/knuth-fascicles/concepts/near-unanimity-operation/) | mathematical-object | v4f7 pf7a | 5 | MSC2020 |
+| [Near-unanimity (NU) operation and its weakenings](https://spin-arb.github.io/knuth-fascicles/concepts/near-unanimity-operation/) | mathematical-object | v4f7 pf7a | 5 | MSC2020, Wikidata, Wikipedia |
 | [Nearest common ancestor problem](https://spin-arb.github.io/knuth-fascicles/concepts/nearest-common-ancestor-problem/) | problem | v4a v4f1 pf1a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [NegaFibonacci number system](https://spin-arb.github.io/knuth-fascicles/concepts/negafibonacci-number-system/) | notation | v4a v4f1 pf1a | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Nim (game)](https://spin-arb.github.io/knuth-fascicles/concepts/nim/) | puzzle | v4a v4f1 pf1a | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -389,7 +389,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/) | technique | v2 | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Optimally balanced partition](https://spin-arb.github.io/knuth-fascicles/concepts/optimally-balanced-partition/) | mathematical-object | v4a v4f3 pf3b | 2 | MSC2020 |
 | [Optional stopping principle](https://spin-arb.github.io/knuth-fascicles/concepts/optional-stopping-principle/) | theorem | v4b v4f5 pf5a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Order encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020 |
+| [Order encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-order-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Oriented forests and trees (unordered rooted)](https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/) | mathematical-object | v4a v4f4 pf4a | 2 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
 | [Orthogonal latin squares](https://spin-arb.github.io/knuth-fascicles/concepts/orthogonal-latin-squares/) | mathematical-object | v4a v4f0 pf0a | 2 | MSC2020 |
 | [P-partition](https://spin-arb.github.io/knuth-fascicles/concepts/p-partition/) | mathematical-object | v4a v4f3 pf3b | 2 | MSC2020 |
@@ -403,7 +403,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Partition with restricted parts](https://spin-arb.github.io/knuth-fascicles/concepts/restricted-partition/) | mathematical-object | v4a v4f3 pf3b | 1 | MSC2020 |
 | [Partitions of a multiset (multipartitions)](https://spin-arb.github.io/knuth-fascicles/concepts/multiset-partition/) | mathematical-object | v4a v4f3 pf3b | 4 | MSC2020 |
 | [Partitions of n into m parts](https://spin-arb.github.io/knuth-fascicles/concepts/partition-into-m-parts/) | sequence | v4a v4f3 pf3b | 5 | ACM CCS 2012, MSC2020, OEIS, Wikidata, Wikipedia |
-| [Path consistency](https://spin-arb.github.io/knuth-fascicles/concepts/path-consistency/) | technique | v4f7 pf7a | 6 | ACM CCS 2012, MSC2020 |
+| [Path consistency](https://spin-arb.github.io/knuth-fascicles/concepts/path-consistency/) | technique | v4f7 pf7a | 6 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Pentagrid (right-angled pentagon tiling of the hyperbolic plane)](https://spin-arb.github.io/knuth-fascicles/concepts/pentagrid/) | mathematical-object | v4a v4f1 pf1a | 2 | MSC2020, Wikidata, Wikipedia |
 | [Pentominoes](https://spin-arb.github.io/knuth-fascicles/concepts/pentomino/) | puzzle | v4b v4f5 pf5c | 3 | MSC2020, Wikidata, Wikipedia |
 | [Perfect digital invariant (PDI)](https://spin-arb.github.io/knuth-fascicles/concepts/perfect-digital-invariant/) | sequence | pf9b | 2 | MSC2020, OEIS, Wikidata, Wikipedia |
@@ -415,11 +415,11 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Pixel algebra on bitmaps (one-pixel shifts and custering)](https://spin-arb.github.io/knuth-fascicles/concepts/pixel-algebra/) | technique | v4a v4f1 pf1a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/) | technique | v4a v4f2 pf2b pf4a pf4b | 3 | MSC2020, Wikidata, Wikipedia |
 | [Poisson summation formula](https://spin-arb.github.io/knuth-fascicles/concepts/poisson-summation-formula/) | theorem | v4a v4f3 pf3b | 0 | MSC2020 |
-| [Polarity and Galois connection](https://spin-arb.github.io/knuth-fascicles/concepts/galois-connection/) | mathematical-object | v4f7 pf7a | 5 | MSC2020 |
+| [Polarity and Galois connection](https://spin-arb.github.io/knuth-fascicles/concepts/galois-connection/) | mathematical-object | v4f7 pf7a | 5 | MSC2020, Wikidata, Wikipedia |
 | [Polycubes (and the Soma cube)](https://spin-arb.github.io/knuth-fascicles/concepts/polycube/) | mathematical-object | v4b v4f5 pf5c | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Polymorphism of a relation (or of a CSP)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-polymorphism/) | mathematical-object | v4f7 pf7a | 10 | ACM CCS 2012, MSC2020 |
 | [Polyominoes (and their packing as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/polyomino/) | mathematical-object | v4b v4f5 pf5b pf5c | 5 | MSC2020, OEIS, Wikidata, Wikipedia |
-| [Potent set of relations](https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/) | mathematical-object | v4f7 pf7a | 6 | MSC2020 |
+| [Potent set of relations](https://spin-arb.github.io/knuth-fascicles/concepts/potent-relation-set/) | mathematical-object | v4f7 pf7a | 6 | MSC2020, Wikidata, Wikipedia |
 | [Prepostorder and postpreorder traversal](https://spin-arb.github.io/knuth-fascicles/concepts/prepostorder/) | technique | v4a v4f4 pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Preprocessing exact cover options (blocking and forcing)](https://spin-arb.github.io/knuth-fascicles/concepts/option-preprocessing/) | technique | v4b v4f5 pf5c | 3 | MSC2020, Wikidata, Wikipedia |
 | [Primary and secondary items](https://spin-arb.github.io/knuth-fascicles/concepts/primary-and-secondary-items/) | technique | v4b v4f5 pf5c | 5 | MSC2020, Wikidata, Wikipedia |
@@ -444,7 +444,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Raney's cycle lemma](https://spin-arb.github.io/knuth-fascicles/concepts/raney-cycle-lemma/) | theorem | v4a v4f4 pf4a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Range minimum query problem](https://spin-arb.github.io/knuth-fascicles/concepts/range-minimum-query/) | problem | v4a v4f1 pf1a | 3 | MSC2020, Wikidata, Wikipedia |
 | [Ranking and unranking](https://spin-arb.github.io/knuth-fascicles/concepts/ranking-and-unranking/) | technique | v4a v4f3 pf3b | 1 | MSC2020 |
-| [Ranking and unranking of poetic meters (Indian prosody)](https://spin-arb.github.io/knuth-fascicles/concepts/indian-prosody-ranking/) | historical-note | v4a v4f4 pf4b | 5 | MSC2020 |
+| [Ranking and unranking of poetic meters (Indian prosody)](https://spin-arb.github.io/knuth-fascicles/concepts/indian-prosody-ranking/) | historical-note | v4a v4f4 pf4b | 5 | MSC2020, Wikidata, Wikipedia |
 | [Reachability problem in a digraph](https://spin-arb.github.io/knuth-fascicles/concepts/reachability-problem/) | problem | v4a v4f1 pf1a | 1 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Read-once function](https://spin-arb.github.io/knuth-fascicles/concepts/read-once-function/) | mathematical-object | v4a v4f1 pf1b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Reflected mixed-radix Gray code](https://spin-arb.github.io/knuth-fascicles/concepts/mixed-radix-gray-code/) | mathematical-object | v4a v4f2 pf2a | 2 | MSC2020, Wikidata, Wikipedia |
@@ -467,7 +467,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Scattered accumulator arithmetic](https://spin-arb.github.io/knuth-fascicles/concepts/scattered-accumulator/) | technique | v4a v4f1 pf1a | 2 | MSC2020 |
 | [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/) | mathematical-object | v4a v4f4 pf4a | 2 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Second moment principle](https://spin-arb.github.io/knuth-fascicles/concepts/second-moment-principle/) | theorem | v4b v4f5 pf5a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Seki's rule for live and dead permutations](https://spin-arb.github.io/knuth-fascicles/concepts/seki-permutation-rule/) | historical-note | v4a v4f4 pf4b | 1 | MSC2020 |
+| [Seki's rule for live and dead permutations](https://spin-arb.github.io/knuth-fascicles/concepts/seki-permutation-rule/) | historical-note | v4a v4f4 pf4b | 1 | MSC2020, Wikidata, Wikipedia |
 | [Self-conjugate partition](https://spin-arb.github.io/knuth-fascicles/concepts/self-conjugate-partition/) | mathematical-object | v4a v4f3 pf3b | 2 | MSC2020 |
 | [Self-dual Boolean functions](https://spin-arb.github.io/knuth-fascicles/concepts/self-dual-boolean-function/) | mathematical-object | v4a v4f0 pf0b | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Series-parallel graphs and their decomposition trees](https://spin-arb.github.io/knuth-fascicles/concepts/series-parallel-graph/) | mathematical-object | v4a v4f4 pf4a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -500,8 +500,8 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Subtractive lagged Fibonacci generator (lags 100 and 37)](https://spin-arb.github.io/knuth-fascicles/concepts/subtractive-lagged-fibonacci-generator/) | algorithm | v2 | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Sudoku (as exact cover)](https://spin-arb.github.io/knuth-fascicles/concepts/sudoku/) | puzzle | v4b v4f5 pf5c | 4 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Sum of divisors sigma(n)](https://spin-arb.github.io/knuth-fascicles/concepts/sum-of-divisors-function/) | sequence | v4a v4f3 pf3b | 1 | MSC2020 |
-| [Support encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-support-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020 |
-| [Support matrix and trigger stacks for XCC](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-supports/) | technique | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020 |
+| [Support encoding (CSP to SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-support-encoding/) | technique | v4f7 pf7a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Support matrix and trigger stacks for XCC](https://spin-arb.github.io/knuth-fascicles/concepts/xcc-supports/) | technique | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Surroundedness tree of a bitmap's components](https://spin-arb.github.io/knuth-fascicles/concepts/surroundedness-tree/) | mathematical-object | v4a v4f1 pf1a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Survey propagation](https://spin-arb.github.io/knuth-fascicles/concepts/survey-propagation/) | technique | v4b v4f6 pf6a | 4 | ACM CCS 2012, MSC2020, Wikidata |
 | [Swapping adjacent levels of a BDD base (Rudell's swap in place)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-level-swap/) | technique | v4a v4f1 pf1b | 5 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -511,7 +511,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/) | mathematical-object | v4a v4f4 pf4a | 3 | MSC2020, OEIS, Wikidata, Wikipedia |
 | [Ternary BDD operations (MUX, ANDAND)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-ternary-operations/) | technique | v4a v4f1 pf1b | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [The MMIX simulator written in MMIX (Section 1.4.3´)](https://spin-arb.github.io/knuth-fascicles/concepts/mmix-simulator/) | program | v1f1 | 4 | MSC2020 |
-| [The tot-tibi problem (Proteus verse enumeration)](https://spin-arb.github.io/knuth-fascicles/concepts/tot-tibi-problem/) | puzzle | v4a v4f4 pf4b | 3 | MSC2020 |
+| [The tot-tibi problem (Proteus verse enumeration)](https://spin-arb.github.io/knuth-fascicles/concepts/tot-tibi-problem/) | puzzle | v4a v4f4 pf4b | 3 | MSC2020, Wikidata, Wikipedia |
 | [The Twelvefold Way](https://spin-arb.github.io/knuth-fascicles/concepts/twelvefold-way/) | problem | v4a v4f3 pf3b | 1 | MSC2020 |
 | [Theorem 7.1.3P (bit reversal needs Omega(log n) steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p/) | theorem | v4a v4f1 pf1a | 5 | MSC2020, Wikidata, Wikipedia |
 | [Theorem 7.1.3P′ (bit reversal on a basic RAM)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-1-3p-prime/) | theorem | v4a v4f1 pf1a | 3 | MSC2020, Wikidata, Wikipedia |
@@ -542,11 +542,11 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Theorem 7.2.2.2R (refutation trees for 'no maximal element' need 2^(m-1) - 1 steps)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2r/) | theorem | v4b v4f6 pf6a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Theorem 7.2.2.2S (Shearer's exact region for the Local Lemma)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2s/) | theorem | v4b v4f6 pf6a | 3 | MSC2020 |
 | [Theorem 7.2.2.2U (random walk on satisfiable 3SAT)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2u/) | theorem | v4b v4f6 pf6a | 3 | ACM CCS 2012, MSC2020 |
-| [Theorem 7.2.2.3D (the CSP dichotomy theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3d/) | theorem | v4f7 pf7a | 7 | ACM CCS 2012, MSC2020 |
+| [Theorem 7.2.2.3D (the CSP dichotomy theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3d/) | theorem | v4f7 pf7a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Theorem 7.2.2.3F (one indicator problem decides potency)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3f/) | theorem | v4f7 pf7a | 3 | MSC2020 |
-| [Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3i/) | theorem | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020 |
-| [Theorem 7.2.2.3P (closed sets of a polarity correspond)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3p/) | theorem | v4f7 pf7a | 2 | MSC2020 |
-| [Theorem 7.2.2.3R (path consistency makes CRC CSPs backtrack-free)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3r/) | theorem | v4f7 pf7a | 4 | MSC2020 |
+| [Theorem 7.2.2.3I (implicational CSPs are solvable in linear time)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3i/) | theorem | v4f7 pf7a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [Theorem 7.2.2.3P (closed sets of a polarity correspond)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3p/) | theorem | v4f7 pf7a | 2 | MSC2020, Wikidata, Wikipedia |
+| [Theorem 7.2.2.3R (path consistency makes CRC CSPs backtrack-free)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-3r/) | theorem | v4f7 pf7a | 4 | MSC2020, Wikidata, Wikipedia |
 | [Theorem 7.2.2.9V (variance of Chen's estimator via critical pairs and hefts)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-9v/) | theorem | pf9c | 4 | MSC2020 |
 | [Theorem 7.2.2E and Corollary 7.2.2E (unbiased Monte Carlo cost of a backtrack tree)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2e/) | theorem | v4b v4f5 pf5b pf9c | 6 | MSC2020, Wikidata |
 | [Theorem 7.4.1.2D (classifying nontree arcs by PRE and POST)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-4-1-2d/) | theorem | pf12a | 2 | MSC2020 |
@@ -581,7 +581,7 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Top-down BDD synthesis with memoization (AND(f, g) and its kin)](https://spin-arb.github.io/knuth-fascicles/concepts/bdd-synthesis-recursion/) | technique | v4a v4f1 pf1b | 6 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Trace (partially commutative word) and its empilement](https://spin-arb.github.io/knuth-fascicles/concepts/trace-monoid/) | mathematical-object | v4b v4f6 pf6a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Transfer-matrix method](https://spin-arb.github.io/knuth-fascicles/concepts/transfer-matrix-method/) | technique | pf8a | 2 | MSC2020, Wikipedia |
-| [Translating CSP to SAT (domain encodings)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-sat-translation/) | technique | v4f7 pf7a | 7 | ACM CCS 2012, MSC2020 |
+| [Translating CSP to SAT (domain encodings)](https://spin-arb.github.io/knuth-fascicles/concepts/csp-sat-translation/) | technique | v4f7 pf7a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Tree traversal order (preorder of a binary tree)](https://spin-arb.github.io/knuth-fascicles/concepts/binary-tree-traversal/) | technique | v4a v4f3 pf3b | 0 | MSC2020 |
 | [Two-leading-digit quotient estimate](https://spin-arb.github.io/knuth-fascicles/concepts/two-leading-digit-quotient-estimate/) | technique | v2 | 3 | MSC2020 |
 | [Uniformly random binary trees and forests: shape](https://spin-arb.github.io/knuth-fascicles/concepts/random-binary-tree/) | mathematical-object | v4f4 pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
@@ -591,15 +591,15 @@ The inventory's own semantic layer: one record per algorithm, data structure, pr
 | [Unit propagation](https://spin-arb.github.io/knuth-fascicles/concepts/unit-propagation/) | technique | v4b v4f6 pf6a | 11 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Universal cycle of permutations](https://spin-arb.github.io/knuth-fascicles/concepts/universal-cycle-of-permutations/) | mathematical-object | v4a v4f2 pf2b | 2 | MSC2020, Wikidata, Wikipedia |
 | [Wald's equation](https://spin-arb.github.io/knuth-fascicles/concepts/wald-equation/) | theorem | v4b v4f5 pf5a | 2 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [Wallis's algorithm for listing factorizations](https://spin-arb.github.io/knuth-fascicles/concepts/wallis-factorization-algorithm/) | algorithm | v4a v4f4 pf4b | 3 | MSC2020 |
+| [Wallis's algorithm for listing factorizations](https://spin-arb.github.io/knuth-fascicles/concepts/wallis-factorization-algorithm/) | algorithm | v4a v4f4 pf4b | 3 | MSC2020, Wikidata, Wikipedia |
 | [Walsh functions](https://spin-arb.github.io/knuth-fascicles/concepts/walsh-function/) | mathematical-object | v4a v4f2 pf2a | 1 | MSC2020, Wikidata, Wikipedia |
 | [Watched literals (lazy clause data structure)](https://spin-arb.github.io/knuth-fascicles/concepts/watched-literals/) | data-structure | v4b v4f6 pf6a | 7 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | pf12a | 3 | MSC2020, MathWorld, Wikidata, Wikipedia |
 | [Weighted binary search tree optimization](https://spin-arb.github.io/knuth-fascicles/concepts/optimum-binary-search-tree/) | problem | v3 | 2 | MSC2020 |
 | [Word rectangles](https://spin-arb.github.io/knuth-fascicles/concepts/word-rectangle/) | puzzle | v4b v4f5 pf5b pf5c | 3 | MSC2020, Wikidata, Wikipedia |
 | [Worm walk (depth sequence) of a forest](https://spin-arb.github.io/knuth-fascicles/concepts/worm-walk/) | mathematical-object | v4f4 pf4a | 4 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
-| [WTD (weighted) variable ordering, dom/wdeg](https://spin-arb.github.io/knuth-fascicles/concepts/dom-wdeg-heuristic/) | technique | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020 |
-| [yamatarajabhanasalagam (mnemonic de Bruijn cycle)](https://spin-arb.github.io/knuth-fascicles/concepts/yamatarajabhanasalagam/) | historical-note | v4a v4f4 pf4b | 2 | MSC2020 |
+| [WTD (weighted) variable ordering, dom/wdeg](https://spin-arb.github.io/knuth-fascicles/concepts/dom-wdeg-heuristic/) | technique | v4f7 pf7a | 3 | ACM CCS 2012, MSC2020, Wikidata, Wikipedia |
+| [yamatarajabhanasalagam (mnemonic de Bruijn cycle)](https://spin-arb.github.io/knuth-fascicles/concepts/yamatarajabhanasalagam/) | historical-note | v4a v4f4 pf4b | 2 | MSC2020, Wikidata, Wikipedia |
 | [z-nomial (Gaussian binomial) coefficient](https://spin-arb.github.io/knuth-fascicles/concepts/gaussian-binomial-coefficient/) | mathematical-object | v4a v4f3 pf3b | 0 | MSC2020 |
 | [z-nomial (q-binomial) theorem](https://spin-arb.github.io/knuth-fascicles/concepts/z-nomial-theorem/) | theorem | v4a v4f3 pf3b | 0 | MSC2020 |
 | [Zead](https://spin-arb.github.io/knuth-fascicles/concepts/zead/) | mathematical-object | v4a v4f1 pf1b | 2 | MSC2020, Wikidata, Wikipedia |
