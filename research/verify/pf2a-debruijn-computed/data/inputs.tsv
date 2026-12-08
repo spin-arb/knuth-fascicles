@@ -1,0 +1,3 @@
+input	url	bytes	sha256	note
+fasc2a.ps.gz	https://www-cs-faculty.stanford.edu/~knuth/fasc2a.ps.gz	521664	461aa5bc6ea7cb58f3a50a47f22d235f0fcf306a6d46149895ffc68d690caa3f	fetched 2026-12-08 into /tmp; equals sources/registry.tsv:fasc2a.ps.gz; rendered with Ghostscript 'gs -sDEVICE=pdfwrite', read with pdftotext -layout and pdftoppm (Table 1 at 220 dpi, answer 107 at 200 dpi); printed p.23 = PDF page 27
+sgb-words.txt	https://www-cs-faculty.stanford.edu/~knuth/sgb-words.txt	34542	52a04f4fb860953c2a29c2769014bd8b12d090a19e7577a460a2a2586bd6d4ce	fetched 2026-12-08; Last-Modified Thu, 01 Mar 2007 07:27:53 GMT; 5757 lines; not vendored (Knuth's freely available Stanford GraphBase five-letter word list, the list exercise 104 names)

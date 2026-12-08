@@ -1,0 +1,62 @@
+section	m	n	debruijn	starts_zeros	periodic	R	D	S	counts_match	max_act	bound	max_eq_bound	max_le_bound
+rd_family	2	2	1	1	1	0	0	1	1	1	1	1	1
+rd_family	2	3	1	1	1	1	0	1	1	3	3	1	1
+rd_family	2	4	1	1	1	0	1	2	1	3	3	1	1
+rd_family	2	5	1	1	1	1	1	2	1	5	5	1	1
+rd_family	2	6	1	1	1	2	1	2	1	5	5	1	1
+rd_family	2	7	1	1	1	3	1	2	1	7	7	1	1
+rd_family	2	8	1	1	1	0	3	4	1	5	5	1	1
+rd_family	2	9	1	1	1	1	3	4	1	7	7	1	1
+rd_family	2	10	1	1	1	2	3	4	1	7	7	1	1
+rd_family	2	11	1	1	1	3	3	4	1	9	9	1	1
+rd_family	2	12	1	1	1	4	3	4	1	7	7	1	1
+rd_family	2	13	1	1	1	5	3	4	1	9	9	1	1
+rd_family	2	14	1	1	1	6	3	4	1	9	9	1	1
+rd_family	3	2	1	1	1	0	0	1	1	1	1	1	1
+rd_family	3	3	1	1	1	1	0	1	1	3	3	1	1
+rd_family	3	4	1	1	1	0	1	2	1	3	3	1	1
+rd_family	3	5	1	1	1	1	1	2	1	5	5	1	1
+rd_family	3	6	1	1	1	2	1	2	1	5	5	1	1
+rd_family	3	7	1	1	1	3	1	2	1	7	7	1	1
+rd_family	3	8	1	1	1	0	3	4	1	5	5	1	1
+rd_family	3	9	1	1	1	1	3	4	1	7	7	1	1
+rd_family	4	2	1	1	1	0	0	1	1	1	1	1	1
+rd_family	4	3	1	1	1	1	0	1	1	3	3	1	1
+rd_family	4	4	1	1	1	0	1	2	1	3	3	1	1
+rd_family	4	5	1	1	1	1	1	2	1	5	5	1	1
+rd_family	4	6	1	1	1	2	1	2	1	5	5	1	1
+rd_family	4	7	1	1	1	3	1	2	1	7	7	1	1
+rd_family	5	2	1	1	1	0	0	1	1	1	1	1	1
+rd_family	5	3	1	1	1	1	0	1	1	3	3	1	1
+rd_family	5	4	1	1	1	0	1	2	1	3	3	1	1
+rd_family	5	5	1	1	1	1	1	2	1	5	5	1	1
+rd_family	5	6	1	1	1	2	1	2	1	5	5	1	1
+rd_family	6	2	1	1	1	0	0	1	1	1	1	1	1
+rd_family	6	3	1	1	1	1	0	1	1	3	3	1	1
+rd_family	6	4	1	1	1	0	1	2	1	3	3	1	1
+rd_family	6	5	1	1	1	1	1	2	1	5	5	1	1
+rd_family	7	2	1	1	1	0	0	1	1	1	1	1	1
+rd_family	7	3	1	1	1	1	0	1	1	3	3	1	1
+rd_family	7	4	1	1	1	0	1	2	1	3	3	1	1
+rd_family	7	5	1	1	1	1	1	2	1	5	5	1	1
+
+section	m	R_on_order1_debruijn	m_mod_4_ne_2
+r_n1	2	0	0
+r_n1	3	1	1
+r_n1	4	1	1
+r_n1	5	1	1
+r_n1	6	0	0
+r_n1	7	1	1
+r_n1	8	1	1
+r_n1	9	1	1
+r_n1	10	0	0
+r_n1	11	1	1
+r_n1	12	1	1
+r_n1	13	1	1
+r_n1	14	0	0
+r_n1	15	1	1
+r_n1	16	1	1
+r_n1	17	1	1
+r_n1	18	0	0
+
+counts	n=2..4096	mismatches	0

@@ -7,7 +7,7 @@ defined_in = ["pf2a:7.2.1.1:alg-S", "v4a:7.2.1.1"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Generic shift-register generation: given a successor function f of n m-ary digits, start from the all-zero window, repeatedly append a_k = f(previous n digits) and visit the window of the last n digits; it visits all m^n n-tuples (stopping after m^n visits) exactly when f defines a de Bruijn cycle.", at = "pf2a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.22 Algorithm S" },
-  { kind = "data", text = "Exactly m!^(m^(n-1))/m^n functions f are valid (exercise 2.3.4.2-23); the text names three efficiently computable families: the almost-linear recurrence (55), Algorithms R and D, and prime concatenation (Algorithm F).", at = "pf2a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.22" }
+  { kind = "data", text = "Exactly m!^(m^(n-1))/m^n functions f are valid (exercise 2.3.4.2-23); the text names three efficiently computable families: the almost-linear recurrence (55), Algorithms R and D, and prime concatenation (Algorithm F).", at = "pf2a:p22", standing = "observed", evidence = "sources/registry.tsv:fasc2a.ps.gz p.22; reproduced 2026-12-08 (reproduce-and-verify--pf2a-debruijn-computed, independent code from the printed text; fasc2a.ps.gz fetched afresh, sha256 461aa5bc... checked): agrees: count of cycles (closed successor functions); literal Algorithm S validity admits m times as many f (finding) (research/verify/pf2a-debruijn-computed/data/misc-output.tsv)" }
 ]
 relations = [
   { rel = "requires", to = "de-bruijn-cycle", standing = "observed", evidence = "pf2a p.22 (sources/registry.tsv:fasc2a.ps.gz): valid f correspond to de Bruijn cycles" }
