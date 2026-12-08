@@ -19,7 +19,7 @@ txt = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, te
 P = re.compile(r"^\s*(x?)\s*Page ([0-9ivxlc]+)\b")
 # poppler drops the Type 3 glyph c, so December and October print as `De` and `O t`
 ALIAS = {"De": "Dec", "O t": "Oct"}
-D = re.compile(r"(\d\d) (%s) (\d{4})\s*$" % "|".join(list(MONTHS) + list(ALIAS)))
+D = re.compile(r"(\d{1,2}) (%s) (\d{4})\s*$" % "|".join(list(MONTHS) + list(ALIAS)))
 got = []
 for i, line in enumerate(txt):
     m = P.match(line)
@@ -45,7 +45,7 @@ for i, line in enumerate(txt):
     # the mark may stand alone on the previous line, end it, or share it with the previous
     # entry's large summation sign (poppler prints that pair as `xX`)
     bug = bool(m.group(1)) or prev.strip() in ("x", "xX") or prev.endswith("  x")
-    date = "%s-%02d-%s" % (dm.group(3), MONTHS[ALIAS.get(dm.group(2), dm.group(2))], dm.group(1)) if dm else "unknown"
+    date = "%s-%02d-%02d" % (dm.group(3), MONTHS[ALIAS.get(dm.group(2), dm.group(2))], int(dm.group(1))) if dm else "unknown"
     got.append((m.group(2), date, bug))
 heads = [(r["page"], r["date"], r["kind"] == "bug")
          for r in csv.DictReader(open("research/errata/all3-pre-resolution/data/heads.tsv"),

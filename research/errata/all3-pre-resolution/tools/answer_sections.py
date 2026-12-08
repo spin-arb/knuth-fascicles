@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Volume 2 answer-page anchors and the frozen sandwich rule (LOG.md, 2026-12-08 10:20Z).
+"""Volume 3 answer-page anchors and the frozen sandwich rule (LOG.md, 2026-12-08 10:55Z).
 
 An anchor is (page, section): independent evidence that the answer page carries part of that
 section's answers.
-  A1  Appendix C (Knuth's free 2-appc.ps.gz, as tabulated in
+  A1  Appendix C (Knuth's free 3-appc.ps.gz, as tabulated in
       research/inventory/initial-research-surface/data/appc-index.tsv): an algorithm, program or
-      theorem labelled with section S stated on an answer page (538-725); every page of a range.
-      Also the Appendix C amendments of all2-pre itself (pp.735-736 entries), listed in EXTRA.
+      theorem labelled with section S stated on an answer page (584-747); every page of a range.
+      Also the Appendix C additions of all3-pre itself (p.757 entry), listed in EXTRA.
   A2  data/pairs.tsv: an answer entry tied to a text-page entry of the same list for the same
       exercise number, changed in a matching way.
-  A3  err2.textxt rows already `observed` in a section on an answer page (their own evidence), read
+  A3  err3.textxt rows already `observed` in a section on an answer page (their own evidence), read
       from the base commit given on the command line, so this investigation's own upgrades are
       never used as anchors.
 T1: anchors must be monotone (contents order never decreases as the page grows). Violations are
@@ -24,16 +24,14 @@ import io
 import subprocess
 import sys
 
-CONTENTS = "research/errata/v1-v3-contents-units/data/contents-v2.tsv"
+CONTENTS = "research/errata/v1-v3-contents-units/data/contents-v3.tsv"
 APPC = "research/inventory/initial-research-surface/data/appc-index.tsv"
-PAIRS = "research/errata/all2-pre-resolution/data/pairs.tsv"
-FIRST, LAST = 538, 725
-# Appendix C entries added or corrected by all2-pre (pp.735-736 new entries, p.735 corrections), each
-# observed in the list: (section, label, pages on answer pages, source row)
-EXTRA = [("4.3.1", "Program A'", [623], "all2-pre.ps.gz:167"),
-         ("4.3.1", "Program B", [624], "all2-pre.ps.gz:167"),
-         ("4.3.1", "Program D", [626], "all2-pre.ps.gz:168"),
-         ("4.5.4", "Algorithm F", [659, 660], "all2-pre.ps.gz:168")]
+PAIRS = "research/errata/all3-pre-resolution/data/pairs.tsv"
+FIRST, LAST = 584, 747
+# Appendix C entries added by all3-pre (p.757 new entries), each observed in the list:
+# (section, label, pages on answer pages, source row)
+EXTRA = [("5.2.1", "Program D'", [620], "all3-pre.ps.gz:138"),
+         ("6.1", "Program S'", [702], "all3-pre.ps.gz:138")]
 
 
 def order():
@@ -59,7 +57,7 @@ def pages_of(spec):
 def anchors(base):
     out = []
     for r in csv.DictReader(open(APPC), delimiter="\t"):
-        if r["work"] != "v2":
+        if r["work"] != "v3":
             continue
         for p in pages_of(r["pages"]):
             if FIRST <= p <= LAST:
@@ -70,13 +68,13 @@ def anchors(base):
     for r in csv.DictReader(open(PAIRS), delimiter="\t"):
         out.append((int(r["answer_page"]), r["section"], "A2",
                     "%s ~ %s (exercise %s)" % (r["answer_row"], r["text_row"], r["exercise"])))
-    for f in ("p537-737.tsv",):
-        txt = subprocess.run(["git", "show", "%s:inventory/errata/err2.textxt/%s" % (base, f)],
+    for f in ("p584-700.tsv", "p701-759.tsv"):
+        txt = subprocess.run(["git", "show", "%s:inventory/errata/err3.textxt/%s" % (base, f)],
                              capture_output=True, text=True, check=True).stdout
         for r in csv.DictReader(io.StringIO(txt), delimiter="\t"):
             p = int(r["page"])
             if (FIRST <= p <= LAST and r["standing"] == "observed"
-                    and r["unit"] not in ("v2:answers",)):
+                    and r["unit"] not in ("v3:answers",)):
                 out.append((p, r["unit"][3:], "A3", "%s observed at base" % r["id"]))
     return sorted(out, key=lambda a: (a[0], a[1]))
 

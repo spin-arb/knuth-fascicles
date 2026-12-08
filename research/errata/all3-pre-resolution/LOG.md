@@ -50,3 +50,15 @@ second extraction; a seeded sample of 20 entries (seed 20261208) re-read on page
 kind and location in at least 18; validator 0 problems.
 
 **Budget.** One session (about six hours), no paid sources; stop with an exact handoff if not done.
+
+## 2026-12-08 11:00Z, after reading the entries and building rows
+
+All 136 entry bodies read once from a `pdftotext -layout` dump (scratch), with Ghostscript page
+images for bodies the dump garbled. Anchors: 47 for 17 sections, T1 holds (0 violations). Pairs
+formed under A2: 4 (data/pairs.tsv); the 5.3.4 pair ties answer 4 to the p.229 text that cites it
+on the same day rather than to exercise 4 itself, which the README names. The build script's skip
+of the four worked examples was changed from "page 666" to "ordinals 1-4", because p.666 is also a
+real answer page here (ord 118); no rule changed. 136 rows, 104 observed, 32 provisional. Checks:
+140/140 heads agree with the poppler extraction; 20/20 seeded entries agree on page images (kind,
+page, location); four summaries were corrected from the images before integration; validator 0
+problems.

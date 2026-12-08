@@ -1,25 +1,24 @@
 #!/usr/bin/env python3
-"""Build inventory/errata/all2-pre.ps.gz/*.tsv from the head table and the annotations.
+"""Build inventory/errata/all3-pre.ps.gz/*.tsv from the head table and the annotations.
 
 Head fields (printed_key, kind, date, page, location) come from data/heads.tsv, which heads.py
 extracts mechanically from the locally rendered, digest-checked archival list.
 Located and interpreted fields come from data/annotations.psv: ord|spec|nature|concepts|summary.
 
-spec, resolved against the Volume 2 contents (research/errata/v1-v3-contents-units/data/contents-v2.tsv):
+spec, resolved against the Volume 3 contents (research/errata/v1-v3-contents-units/data/contents-v3.tsv):
   p        unit from the contents spans; item = the page (and line, when the head is just `line N`);
   K-N      an item (ex-5, eq-13, fig-12, prog-T, alg-C) of the unit given by the spans;
   S:K-N    an item of an explicitly named unit S (answer pages; a shared start page's earlier side);
   S:p      an explicitly named unit with a page locator;
-  @p       front matter (roman pages, the dust jacket's page 0): work-level unit v2, page item.
+  @p       front matter (roman pages, the dust jacket's page 0): work-level unit v3, page item.
 Suffixes: `!` = decided by a matched pair (data/pairs.tsv) on an answer page, or by an item the
 head names on a shared text page; `?` = provisional anywhere.
-Standing (LOG.md frozen rule of 10:20Z):
+Standing (LOG.md frozen rule of 10:55Z):
   text pages: observed, except a shared start page (the previous section ends on it) where the
     spec is a bare page with no `!`, which is provisional;
-  answer pages (538-725): observed if the unit is `answers` (zone only), if `!` (pair; checked
+  answer pages (584-747): observed if the unit is `answers` (zone only), if `!` (pair; checked
     against data/pairs.tsv), if rule S decides it (anchors of the section strictly on both sides),
     or by item identity (ITEM_IDENTITY below); otherwise provisional;
-  p.537, the last page of 4.7's span, may be the answers' opening page: its rows carry `?`;
   appendices, index, front matter: observed.
 Usage (repository root): build_rows.py BASE_COMMIT
 """
@@ -32,22 +31,25 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import answer_sections as AS  # noqa: E402
 
-D = "research/errata/all2-pre-resolution/data/"
+D = "research/errata/all3-pre-resolution/data/"
 HEADS, ANN, PAIRS = D + "heads.tsv", D + "annotations.psv", D + "pairs.tsv"
-CACHE = "sources/cache/all2-pre.ps.gz"
-SRC = "all2-pre.ps.gz"
-OUT = "inventory/errata/all2-pre.ps.gz"
+CACHE = "sources/cache/all3-pre.ps.gz"
+SRC = "all3-pre.ps.gz"
+OUT = "inventory/errata/all3-pre.ps.gz"
 HEADER = ["id", "printed_key", "kind", "date", "work", "page", "location", "unit", "item",
           "nature", "concepts", "incorporated", "standing", "summary"]
 NATURES = set("typo math algorithm program exercise answer new-exercise history bibliography "
               "index cross-ref notation wording figure table new-text".split())
 INCORPORATED = ("later printing (file note: all of these corrections have been made in subsequent "
-                "printings; the list covers the 26th printing of 2011 to the 45th of 2022)")
-NEW_PAGE = {"3", "4", "answers", "app-a", "app-b", "app-c", "index"}
-ITEM_IDENTITY = {154: "answer 41 of 4.5.4 on p.667 is observed by err2.textxt:97 and :98"}
-ZONES = [("0-xiii", lambda p: p is None or p < 1), ("1-193", lambda p: 1 <= p <= 193),
-         ("194-537", lambda p: 194 <= p <= 537), ("538-725", lambda p: 538 <= p <= 725),
-         ("726-737", lambda p: p >= 726)]
+                "printings; the list covers the 27th printing of 2011 to the 45th of 2022)")
+NEW_PAGE = {"5", "6", "answers", "app-a", "app-b", "app-c", "index"}
+ITEM_IDENTITY = {
+    105: "steps D5'-D7' of answer 13 replace Algorithm 5.2D' steps; Appendix C places Algorithm 5.2D' on p.618 and err3.textxt:41 observes it there",
+    114: "answer 16 of 5.2.3 on p.642 is observed by err3.textxt:42",
+    132: "step A7 belongs to the Algorithm 6.4A that Appendix C places on pp.729-730"}
+ZONES = [("0-xiv", lambda p: p is None or p < 1), ("1-391", lambda p: 1 <= p <= 391),
+         ("392-583", lambda p: 392 <= p <= 583), ("584-747", lambda p: 584 <= p <= 747),
+         ("748-782", lambda p: p >= 748)]
 
 
 def contents():
@@ -75,8 +77,8 @@ def shared_prev(cs, p):
 def page_item(page, loc):
     m = re.match(r"^lines? (-?\d+)\b", loc)
     if m and not re.match(r"^lines? -?\d+ (of|in|after|before|and|--|thru)\b", loc):
-        return "v2:p%s:l%s" % (page, m.group(1))
-    return "v2:p%s" % page
+        return "v3:p%s:l%s" % (page, m.group(1))
+    return "v3:p%s" % page
 
 
 def main():
@@ -100,8 +102,8 @@ def main():
     tally = {}
     for h in heads:
         n = int(h["ord"])
-        if h["page"] == "666":
-            assert n <= 4
+        if n <= 4:  # the introduction's four worked examples, all on the fictitious page 666
+            assert h["page"] == "666"
             continue
         a = ann.pop(n)
         rid = "%s:%d" % (SRC, n)
@@ -114,17 +116,17 @@ def main():
         num = int(page) if page.isdigit() else None
         if spec == "@p" or num is None or num == 0:
             assert spec == "@p", n
-            unit, item, basis = "v2", "v2:p%s" % page, "front"
+            unit, item, basis = "v3", "v3:p%s" % page, "front"
         else:
             if ":" in spec:
                 u, rest = spec.split(":", 1)
             else:
                 u, rest = unit_of_page(cs, num), spec
-            unit = "v2:" + u
-            item = page_item(page, h["location"]) if rest == "p" else "v2:%s:%s" % (u, rest)
+            unit = "v3:" + u
+            item = page_item(page, h["location"]) if rest == "p" else "v3:%s:%s" % (u, rest)
             basis = None
         standing = "observed"
-        if basis is None and 538 <= num <= 725:
+        if basis is None and 584 <= num <= 747:
             sec = unit[3:]
             if sec == "answers":
                 basis = "answers zone"
@@ -143,7 +145,7 @@ def main():
             prev = shared_prev(cs, num)
             assert unit[3:] in (pm, prev), (n, unit, pm, prev)
             if doubt:
-                basis = "possible answers opening page" if num == 537 else "shared page"
+                basis = "shared page"
             elif prev and rest == "p" and not bang:
                 standing, basis = "provisional", "shared page"
             else:
@@ -153,7 +155,7 @@ def main():
             standing = "provisional"
         tally[(standing, basis)] = tally.get((standing, basis), 0) + 1
         row = {"id": rid, "printed_key": h["printed_key"],
-               "kind": h["kind"], "date": h["date"], "work": "v2", "page": page,
+               "kind": h["kind"], "date": h["date"], "work": "v3", "page": page,
                "location": h["location"], "unit": unit, "item": item, "nature": a["nature"],
                "concepts": a["concepts"], "incorporated": INCORPORATED, "standing": standing,
                "summary": a["summary"]}

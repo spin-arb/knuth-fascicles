@@ -1,0 +1,136 @@
+5|@p|typo|none|A misspelling of "background" on the back of the dust jacket (the list's page 0) is corrected.
+6|@p|history|none|The Livy epigraph quoted through Burton's Anatomy of Melancholy is reset to match the 1624 punctuation and spelling.
+7|@p|wording|none|A remark just before the author's signature in the preface now says nobody else noticed, rather than nobody.
+8|@p|exercise|none|In the notes on the exercises, the example of a rating changes from 45 to 40.
+9|@p|new-text|none|The notes on the exercises add that ratings of 46 and above mark open research problems, graded by how many different attacks they have resisted.
+10|@p|typo|none|A contents line gains a capital: the subsection title for internal sorting is capitalised as a heading.
+11|p|bibliography|none|The title of McCall's cookbook in the chapter's opening discussion is written as two words, cook book.
+12|p|wording|none|A phrase about a multiset's members says elements in common instead of letters in common.
+13|ex-22|notation|multiset-permutation|Exercise 22 renames its summation variable from k to p throughout its displayed formulas, avoiding a clash (paired with the same change to answer 22 on p.601, same day).
+14|p|wording|none|Two lines restating Simon Newcomb's problem are rewritten to say it asks for the distribution of runs in a random permutation of a given multiset.
+15|p|wording|none|A list of the quantities a step keeps current adds the index i to j and x_i.
+16|ex-23|exercise|none|Exercise 23 adds that the permutations it counts are called alternating or up-down permutations.
+17|ex-45|new-exercise|none|New exercise 45 (Steingrimsson and Williams, 2007): a 0-1 array of a given staircase shape satisfying two conditions is decorated into a tiling of non-crossing paths that yields a permutation; parts ask to prove the excedances are the rightward steps, invert the construction, and count permutations by excedances.
+18|p|notation|none|The hyphenation of an h-sorting term in the Shellsort discussion is corrected.
+19|p|math|none|A Shellsort running-time constant is corrected from 0.15 to 0.16 times n to the 3/2.
+20|alg-L|typo|none|Steps L3 and L4 of the list-insertion algorithm name the record with its subscript, R_j, in two places.
+21|ex-6|exercise|none|The last line of exercise 6 speaks of N records instead of N+1.
+22|p|new-text|none|A sentence is added saying that modern computers revived this exchange sort for short files because it is cache-friendly and avoids branch-prediction errors.
+23|fig-17|figure|none|An arrow label in Fig. 17 uses a bitwise-and symbol in place of a logical-and in the test on p and r.
+24|eq-33|math|none|Formula (33) gains a sign factor (-1)^j on the Bernoulli number B_j.
+25|eq-36|math|none|The summation range in (36) is shifted from 0<=t<m to 0<t<=m.
+26|p|cross-ref|none|A vague reference to something used before now names its place, the end of Section 5.1.4.
+27|p|wording|none|The line after (48) says to ignore the small oscillations, the "wobbles", of delta(n), rather than delta(n) itself.
+28|ex-35|wording|none|Exercise 35 speaks of quantities rather than frequencies.
+29|ex-49|cross-ref|none|Exercise 49 cites equation (50) instead of (47).
+30|p|program|none|A comment in the MIX program says to go to R3 if the pass has not ended, reversing a wrong condition.
+31|p|new-text|none|A new paragraph records that bounds on the minimum number of comparisons S(n) had reached lg n! plus a linear term, and that Sergeev (2021) proved lg n! plus a sublinear term, an asymptotic breakthrough.
+32|thm-K|math|none|The proof of Theorem K is tightened: a parameter d is fixed to 2, 3 or 4, a restriction on d is dropped, and the upper bound is derived from (4) and (8).
+33|p|bibliography|none|F. Hwang's name gains the initial K.
+34|ex-11|bibliography|none|In exercise 11, F. Hwang's name gains the initial K.
+35|eq-6|math|none|The condition in (6) changes from n>=t to 1<=t<=n.
+36|p|history|none|Before (14), a new sentence reports Kirkpatrick's discovery that V_3(42)=50, possibly the only other counterexample, with its 2013 Lecture Notes in Computer Science citation.
+37|p|notation|none|A logarithm in the text before the exercises is written log rather than lg.
+38|fig-48|figure|none|Fig. 48 is redrawn as the odd-even merge with m=7 and n=4, and the following lines name Batcher's (m,n)-merging network and remark on harmless placements of some outputs.
+39|p|history|none|After (11), the statement that values of S-hat(n) beyond n=8 are unknown now cites Codish, Cruz-Filipe, Frank and Schneider-Kamp (2016), who verified the values through n=10.
+40|p|history|none|An amendment to the previous amendment adds that J. Harder settled n=11 and n=12 in a 2020 preprint.
+41|p|wording|none|The claim about values for n<=10 is replaced: all values given are now known to be exact, citing the answer to exercise 4 (paired with answer 4's new last lines on p.666, same day).
+42|p|history|none|The account of Andrew Yao's asymptotics for the t-th largest selection network is rewritten with its SICOMP 1980 citation and explicit formulas for t=3 and general fixed t.
+43|ex-37|wording|none|Exercise 37 says performed in alternation instead of performed alternatively.
+44|ex-44|exercise|none|Exercise 44's range is changed from some n>8 to some n>12.
+45|ex-52|typo|none|The complexity class is written coNP-complete without a hyphen.
+46|fig-62|figure|none|A sentence is added to the caption of Fig. 62 giving the number of external nodes, P=12.
+47|p|wording|none|Two lines after the caption of Fig. 62 are reworded into active verbs (replaces, changes).
+48|p|notation|none|A symbol X is replaced by K six times across p.261's second-to-last line and p.262's first line.
+49|ex-17|math|none|Exercise 17's key condition becomes strictly decreasing instead of non-increasing.
+50|p|table|none|A dash is inserted as the contents of tape T3 in Phase 1 of a table.
+51|p|history|none|A sentence is added that Jost Burgi had found very similar ideas before 1592, citing Folkerts, Launert and Thom (2016).
+52|p|wording|none|The last two lines of the page are reworded to refer to step i of the tree's growth and to name distinct tapes.
+53|p|typo|none|An extra article "a" is removed from the bottom line; the list says this applies only to the 17th-28th printings.
+54|p|cross-ref|none|A list of figures cited after the caption of Fig. 85 adds Fig. 72.
+55|p|wording|none|A sentence about keys with the most significant fields first now says the numbers are in year-month-day format.
+56|ex-12|typo|none|A verb agreement error in exercise 12 is corrected.
+57|p|wording|none|A phrase about reading from tape D and writing is turned into active verbs.
+58|p|new-text|none|A sentence calling a sorting technique of no apparent merit is replaced: it was once thought to have no redeeming features, but modern caches implement it efficiently.
+59|p|wording|none|A phrase changes from one or more to two or more.
+60|table-5.5-1|table|none|Footnote d of Table 5.5-1 adds that its N^(7/6) estimate is not rigorous.
+61|p|typo|none|A missing final s is added (sometimes desirable).
+62|alg-B|algorithm|none|Step B2 of binary search gains a note that for very large N the midpoint is safer computed as l plus half of u-l, avoiding overflow.
+63|prog-B|program|none|A comment is added to Program B noting that overflow cannot occur when l+u is formed.
+64|p|cross-ref|none|A remark about searching by comparisons now says by comparisons alone, as in Section 5.3.1.
+65|p|typo|none|A lowercase n is corrected to the capital N of the table size.
+66|ex-8|math|none|In exercise 8 a summation's lower limit changes from j=0 to j=1.
+67|6.2.1:ex-28!|math|none|Exercise 28 interchanges the two bracketings of a product of three copies of x in a displayed pair.
+68|p|algorithm|none|An assignment Q <- LLINK(P) or RLINK(P) is written with Q repeated in both alternatives.
+69|p|math|none|The claim that x lg(1/x) is concave gains the condition x>0.
+70|thm-A|math|none|Theorem A's height bound for balanced trees replaces N+2 by N+1.063 in its second line.
+71|p|math|none|A line in the proof of Theorem A is replaced by a sharper inequality between N and the Fibonacci number F_(h+2) expressed through powers of phi.
+72|p|notation|none|C log N is written C lg N.
+73|p|typo|none|A plural is corrected: splits per insertion.
+74|6.2.2:ex-50!|new-exercise|none|New exercise 50: after inserting a permutation into an initially empty binary tree by Algorithm T (with the key stored as the node), compute all the links in O(n) steps (paired with new answer 50 on p.713). The head is printed out of page order, after p.486.
+75|p|wording|none|A value of ln 2 is restated as approximately 69.3 percent instead of an equality.
+76|p|wording|none|Patrician trees are renamed Patricia trees.
+77|p|wording|none|Patrician trees are renamed Patricia trees.
+78|ex-30|wording|none|Exercise 30 speaks of the Patricia generating function, not the Patrician one.
+79|ex-32|wording|none|Exercise 32 speaks of a random Patricia tree, not a Patrician one.
+80|p|cross-ref|none|A citation of a section of another book is renumbered from 2.3 to II.3.
+81|p|history|none|A historical remark drops the attribution to botanists; the list's index changes add Bravais at p.518.
+82|p|wording|none|"or if" becomes "or".
+83|p|wording|none|Superimposed coding is called superimposed random coding.
+84|p|bibliography|none|A citation adds U.S. Patent 3521034 (1970).
+85|p|wording|none|Superimposed coding is called superimposed random coding.
+86|p|math|none|A percentage computed from 286/8008 is corrected from about 3.5 to about 3.6.
+87|p|bibliography|none|A journal citation's volume is corrected from Information and Control 63 to 64.
+88|5:ans-8?|program|none|Answer 8's MIX code gains two comments: a shift by 5 would also work after one instruction, and a sign of a-b note after another.
+89|5:p?|typo|none|An entry in the right column of an answer's word list is written COOK BOOK, matching the p.8 change of the same day.
+90|answers:p|bibliography|none|The name Jiang Ling in answer 19 is put in given-name-first order as Ling Jiang.
+91|5.1.1:p?|math|none|The first lines of the page are rewritten to list the six vectors, divided by root 2, that stand for adjacent interchanges of the pairs 21, 31, 32, 41, 42, 43, whose sum gives the difference.
+92|5.1.1:ans-23?|math|none|In answer 23 a subscript is corrected: 1+2k_2 becomes 1+2k_4.
+93|5.1.1:ans-28?|wording|none|Answer 28 names the quantity as total displacement.
+94|5.1.2:ans-10?|math|none|Answer 10 says some smallest k>1 rather than some k>1.
+95|5.1.2:ans-18?|wording|none|Answer 18 says each of the n_j elements rather than all elements.
+96|5.1.2:ans-22!|notation|multiset-permutation|Answer 22 renames its variable from k to p in seven places (paired with exercise 22 on p.34, same day).
+97|5.1.3:ans-3?|math|none|The first sentence of answer 3 is replaced by a generating-function derivation of the alternating sum of Eulerian numbers, giving a closed form in a Bernoulli number.
+98|5.1.3:ans-3?|math|none|The last line of answer 3 corrects the sign and form of its Bernoulli-number expression.
+99|5.1.4:ans-23?|bibliography|none|Answer 23 adds an 1879 Comptes Rendus citation before the journal it already cited.
+100|5.1.4:ans-23?|answer|none|A line is added to answer 23 explaining that row n counts up-down permutations by their last element.
+101|5.1.4:ans-30?|bibliography|none|A citation in answer 30 adds page and section numbers to a paper number.
+102|5.1.4:ans-40|bibliography|none|Answer 40 adds a pointer to Dan Romik's 2014 book on longest increasing subsequences, Chapter 4.
+103|5.1.4:ans-45!|answer|none|New answer 45 solves the Steingrimsson-Williams exercise part by part, identifies the count by excedances with Eulerian numbers, and cites further results (JCTA 2007; Postnikov 2006).
+104|5.2:ans-10|bibliography|none|The surname MacLeod in answer 10 is spelled Macleod.
+105|5.2:ans-13|algorithm|none|The first lines of answer 13 are replaced by new steps D5'-D7' that finish the in-place distribution counting sort by permuting cycles.
+106|5.2.1:ans-10?|wording|none|Two remarks after the program in answer 10 are reworded: the time saved is usually insignificant, only O(log N), unless a condition holds.
+107|5.2.1:ans-16|math|none|Line 7 of answer 16 is replaced by a corrected formula for the increment sequence entries a_(i+jh).
+108|5.2.2:ans-12?|program|none|A line of the program in answer 12 jumps to 8B instead of 4B.
+109|5.2.2:ans-15|cross-ref|none|Answer 15 adds that the function defined in Eq. 5.3.4-(10) is identical to this one.
+110|5.2.2:ans-18|typo|none|A quoted symbol in answer 18 is corrected.
+111|5.2.2:p|bibliography|none|M. Regnier's name gains its accent.
+112|5.2.2:ans-44|math|none|A Kronecker-delta term is deleted from line 1 of answer 44.
+113|5.2.2:ans-51|math|none|The value of zeta(-n) in answer 51 is corrected to -B_(n+1)/(n+1), dropping a sign factor.
+114|5.2.3:ans-16|typo|none|Answer 16 cites step I4 rather than step 4.
+115|5.2.3:ans-28|math|none|A bound in answer 28 has its logarithm made base 3.
+116|5.3.2:ans-23?|math|none|In answer 23 an assignment to x_11 sets 0 instead of 1.
+117|5.3.3:p?|wording|none|A phrase about the first t-1 steps is made explicit as steps 1, 2, ..., t-1.
+118|5.3.4:ans-4!|answer|none|The last three lines of answer 4 are replaced: further values have been found by Bundala and Zavodny by satisfiability encoding (Section 7.2.2.2), and one value remains unknown (paired with the p.229 change citing this answer, same day).
+119|5.3.4:ans-13?|wording|none|Answer 13 says alternately rather than alternatively.
+120|5.3.4:ans-24?|cross-ref|none|Answer 24 cites exercise 22(a) instead of exercise 21.
+121|5.3.4:ans-27?|bibliography|none|Answer 27 adds a citation of B. E. Tenner (Annals of Combinatorics 11, 2007).
+122|5.3.4:ans-32?|bibliography|none|Answer 32 gains a citation in the Princeton Conference on Information Sciences and Systems 6 (1972).
+123|5.3.4:ans-35?|wording|none|Answer 35 says remove instead of strike out.
+124|5.3.4:ans-38?|answer|none|Line 11 of answer 38 is replaced by a corrected pair of tableaux P and Q.
+125|5.4.1:ans-11?|answer|none|Answer 11 adds that the probability is 1/2 given that LASTKEY is finite.
+126|5.4.2:ans-7?|math|none|The opening of answer 7 is replaced by a derivation via exercise 1.2.6-25 of a convergent series for alpha_p with its asymptotic expansion.
+127|5.4.3:ans-7?|math|none|The last line of answer 7 corrects a polyphase figure from 176 to 180.
+128|6.2.2:ans-50!|answer|none|New answer 50 points to R. E. Tarjan's bottom-up solution in the author's downloadable program OFFLINE-TREE-INSERTION (paired with new exercise 50 on p.458).
+129|6.2.4:p?|wording|none|The top line says less than half full instead of too empty.
+130|6.2.4:ans-10?|bibliography|none|Answer 10 adds a citation of Lehman and Yao (ACM Trans. Database Systems 6, 1981).
+131|6.3:ans-10?|typo|none|In answer 10 a capital K is corrected to lowercase k.
+132|6.4:alg-A|algorithm|none|Step A7 of the algorithm in an answer indexes TABLE by j instead of i.
+133|6.4:ans-30?|math|none|A subscript in an inequality between q values in answer 30 is corrected (j-k-1 becomes j-k+1).
+134|6.4:p?|math|none|A numerical value 1-e^-1-e^-2 is stated as approximately, not exactly, 0.4968.
+135|p|table|none|Table 3's value of B_1 is changed from -1/2 to +1/2, following the sign convention change.
+136|p|notation|none|A conditional-expression notation is replaced by a question-mark form in eleven places across the index to notations.
+137|p|notation|none|The index to notations' Bernoulli-number entry changes the generating function's denominator to 1-e^(-z).
+138|p|index|none|Appendix C gains entries for Program 5.2.1D' (p.620) and Program 6.1S' (p.702).
+139|p|index|none|Appendix C entries are corrected for Theorem 5.1.2C, Algorithm 5.2.2R, Algorithm 5.4.2A and Program 6.2.3A, and a duplicate entry for Program 5.2C is deleted.
+140|p|index|none|A block of changed and new index entries, occasioned by the amendments, is collected; the changed index lines also index this list.
