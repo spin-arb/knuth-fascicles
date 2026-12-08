@@ -1,0 +1,20 @@
+PASS  A1 brute force = cubic DP: cost and full minimizing-root set, every interval, n=0..6, w in {0,1,2}  vectors=1093 tree-scores=241257 interval-roots=19956
+PASS  A2 largest minimizing roots satisfy R(i,j-1)<=R(i,j)<=R(i+1,j)  
+PASS  A3 restricted DP (upward scan, replace on tie) = cubic DP cost and largest root  
+PASS  A4 per-length candidate count = R(m+1,n)-R(1,l-1)+m, m=n-l+1  
+PASS  A5 brute-force maximum cost = chain recurrence M(i,j)=W(i,j)+max(M(i+1,j),M(i,j-1))  
+PASS  A6 maximum cost attained by a degenerate (chain) tree  
+PASS  A7 restriction of any BST to a key interval keeps exactly those keys and never increases a depth  
+PASS  B1 E satisfies E(a,c)+E(b,d)<=E(a,d)+E(b,c) for all a<=b<=c+1<=d+1 (empty intervals included)  weight vectors=22384 (n=1..7 all of {0..3}^n, n=8 sampled, 300 random rational n=9..14)
+PASS  B2 for p<q, B_p-B_q nondecreasing under right extension and nonincreasing under left extension  
+PASS  B3 largest-root monotonicity on the wider domain  
+PASS  B4 restricted DP = cubic DP on the wider domain  
+PASS  B5 maximum cost = chain recurrence and attained by a chain, 200 random rational vectors n=7..8 (brute force)  
+PASS  C1 weights (4,3,4): optimum 19, unique root 2; best endpoint-rooted tree 21; 5 trees  
+PASS  C2 all-zero weights: every root minimizes; R(1,2)=2,R(1,3)=1 breaks R(1,2)<=R(1,3); largest rule gives R(i,j)=j  
+PASS  C3 sum_{l=1}^n l(n-l+1) = n(n+1)(n+2)/6 (n=0..199)  
+PASS  C4 reconstruction from the root table yields exactly n nodes and attains E(1,n) (500 random)  
+PASS  C5 W=0: every tree on 1..5 costs 0  
+INFO  complete-tree scores (interval 1..n only): 107725
+INFO  domain n=0..6, w in {0,1,2}: 1093 weight vectors, 241257 interval-tree scores, 19956 interval roots
+SUMMARY 17 of 17 checks pass

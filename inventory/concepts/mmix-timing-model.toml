@@ -1,0 +1,19 @@
+id = "mmix-timing-model"
+label = "MMIX running-time model (mems and oops)"
+aliases = ["mems and oops", "upsilon and mu", "Table 1 timing"]
+type = "technique"
+summary = """TAOCP's fixed-cost estimate of MMIX running time: every opcode costs an integer number of oops (upsilon, a pipelined clock cycle) plus mu for each memory reference (mem), so a run is reported as a mu + b upsilon."""
+defined_in = ["v1f1:1.3.1´"]
+occurs_in = ["v1f1:1.3.2´", "v1f1:1.4.1´", "v1f1:1.4.2´", "v1f1:1.4.3´"]
+content = [
+  { kind = "definition", text = "Upsilon ('oops') is the clock cycle of a pipelined implementation; mu is the average cost of a memory reference; a mem is one load or store. Times are written like 35mu + 1000upsilon, and the two units are kept separate because their ratio keeps changing with technology.", at = "v1f1:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.22 (symbols checked on the rendered page)" },
+  { kind = "cost", text = "Table 1 defaults: most instructions 1 upsilon; loads and stores mu + upsilon; branches 1 if predicted correctly and 3 if not; floating operations mostly 4, FDIV and FSQRT 40; integer MUL 10, DIV 60; GO, PUSHGO and POP 3; TRAP and TRIP 5; RESUME 5; SAVE/UNSAVE 20 plus.", at = "v1f1:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.20, 22" },
+  { kind = "limitation", text = "Real times depend on instruction ordering, caching and fetch grouping (a DIV may cost one cycle if 60 other things can be done meanwhile; several LDBs may need one memory access), so mu is not constant; only the MMIXware meta-simulator, configured with cache, pipeline and prediction parameters, gives reliable behaviour, at the price of infinitely many configurations.", at = "v1f1:p22", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz pp.22-23" },
+  { kind = "data", text = "Applied to Program P: steps P1-P8 cost 641543 upsilon and steps P9-P11 124559 upsilon as printed, both recomputed exactly from line counts and Table 1. Total mems recompute to 12840 = 10037 + 2803; the draft prints the split as 10036mu and 2804mu (sum 12840), and Section 1.4.3´ reports the simulated rC as 12840mu + 766097upsilon, which is the two oops figures less the 5 of the final TRAP Halt.", at = "v1f1:p37", standing = "observed", evidence = "sources/registry.tsv:fasc1.ps.gz p.37, p.76; research/inventory/v1f1-concepts/data/checks-run.txt" },
+]
+relations = []
+facets = [
+  { scheme = "msc2020", code = "68W40", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Analysis of algorithms'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "68M20", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Performance evaluation, queueing, and scheduling in the context of computer systems'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+]
+merged_into = ""
