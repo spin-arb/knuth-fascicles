@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--pf0b-content-second-reader"
+holder = "claude-code"
+instance = "9c57e8996e64536a"
+session = "5e17bb40744d"
+claimed_at = "2026-12-08T00:28:32+00:00"
+expires = "2026-12-08T08:28:32+00:00"
+owned_paths = ["research/verify/pf0b-content-second-reader/", "research/inventory/pf0b-content-second-reader/", "inventory/concepts/algorithm-7-1-1c.toml", "inventory/concepts/algorithm-7-1-1h.toml", "inventory/concepts/boolean-function-classification.toml", "inventory/concepts/boolean-normal-forms.toml", "inventory/concepts/corollary-7-1-1c.toml", "inventory/concepts/horn-function.toml", "inventory/concepts/krom-function.toml", "inventory/concepts/median-algebra.toml", "inventory/concepts/median-graph.toml", "inventory/concepts/monotone-boolean-function.toml", "inventory/concepts/self-dual-boolean-function.toml", "inventory/concepts/symmetric-boolean-function.toml", "inventory/concepts/theorem-7-1-1c.toml", "inventory/concepts/theorem-7-1-1f.toml", "inventory/concepts/theorem-7-1-1h.toml", "inventory/concepts/theorem-7-1-1k.toml", "inventory/concepts/theorem-7-1-1p.toml", "inventory/concepts/theorem-7-1-1s.toml", "inventory/concepts/theorem-7-1-1t.toml", "inventory/concepts/threshold-function.toml"]
+mechanisms = ["verify:pf0b:concept-content"]
+programmes = ["reproduce-and-verify", "fascicle-inventory"]
+question = "Do the 27 provisional pf0b (7.1.1) concept content items, resting on one computation run, reproduce under an independent implementation sharing no code, and do their printed values match the pinned fasc0b draft pages they cite?"
+draws_on = ["research/inventory/pf0b-boolean-basics@66f125d9c8b2d87a53834d18f93166787b581a3d"]
+checkpoint = "claude/project-thread-beb60l"
+base = "66f125d9c8b2d87a53834d18f93166787b581a3d"
+released = false
