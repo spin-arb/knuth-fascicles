@@ -1,13 +1,13 @@
 # Research
 
-> The inventory's 131 investigations: their recorded findings (598), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 132 investigations: their recorded findings (604), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 131
-- **Recorded findings**: 598
+- **Investigations**: 132
+- **Recorded findings**: 604
 - **Tool files**: 357
 - **Cited by concept records**: 49
 
@@ -147,6 +147,7 @@ The canonical records cite the investigations that established them. Each invest
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [pf8a-ex225-sb-m3](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf8a-ex225-sb-m3/) | 3 observation, 1 oracle, 1 operation, 1 conjecture | 6 | – |
+| [pf8a-ex225-sb3-lean-rerun](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf8a-ex225-sb3-lean-rerun/) | 5 observation, 1 obstruction | – | – |
 | [pf9b-ex40-pdi-counts](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf9b-ex40-pdi-counts/) | 4 observation, 1 operation, 1 oracle | 2 | – |
 
 ## reproduce-and-verify
