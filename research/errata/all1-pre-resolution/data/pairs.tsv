@@ -1,0 +1,17 @@
+answer_row	text_row	section	answer_page	exercise	match
+all1-pre.ps.gz:124	all1-pre.ps.gz:25	1.2.1	468	2	exercise 2's line 5 and answer 2 both replaced on 2019-04-19: the faulty proof's division by zero
+all1-pre.ps.gz:125	all1-pre.ps.gz:29	1.2.1	468	9	exercise 9 gains its quantifier over all integers n and answer 9 is newly written, both on 2019-09-13
+all1-pre.ps.gz:130	all1-pre.ps.gz:38	1.2.3	471	18	exercise 18's summation-condition line replaced and new answer 18 restating those conditions, both 2019-12-22
+all1-pre.ps.gz:135	all1-pre.ps.gz:43	1.2.4	480	50	new exercise 50 (p.45, 2021-06-03) and its new answer 50 (2021-06-03)
+all1-pre.ps.gz:138	all1-pre.ps.gz:60	1.2.6	485	25	exercise 25 reworded and answer 25 lines 2-3 reworded, both 2013-10-07
+all1-pre.ps.gz:145	all1-pre.ps.gz:63	1.2.7	493	25	new exercise 25 for Section 1.2.7 and new answer for Section 1.2.7, both 2013-02-11
+all1-pre.ps.gz:152	all1-pre.ps.gz:87	1.2.11.2	503	4	exercise 4's sum and range and answer 4's formula replaced together on 2021-03-21 (Bernoulli sign change)
+all1-pre.ps.gz:154	all1-pre.ps.gz:89	1.2.11.2	504	8	the same correction to exercise 8 line 2 and answer 8 last line, both 2012-02-18
+all1-pre.ps.gz:162	all1-pre.ps.gz:104	2.2.3	547	13	exercise 13 reworded as an HM48 asymptotic question and new answer 13 citing the bounds, both 2018-03-15
+all1-pre.ps.gz:163	all1-pre.ps.gz:105	2.2.3	551	30	exercise 30 replaced (Xie's queue with a blank rear node) and answer 30 replaced, both 2021-08-17
+all1-pre.ps.gz:164	all1-pre.ps.gz:108	2.2.4	551	4	exercise 4 replaced (Xie's mobile list head) and answer 4 replaced, 2021-08-16 and 2021-08-17
+err1.textxt:136	err1.textxt:30	1.2.6	485	25	exercise 25 and answers 25 and 26 amended together on 2025-09-05
+err1.textxt:153	err1.textxt:56	1.2.10	502	21	exercise 21's last line and answer 21's line 5 changed together on 2023-04-25
+err1.textxt:165	err1.textxt:81	1.3.3	527	38	new exercise 38 (p.185) and new answer (p.527), both 2023-03-24
+err1.textxt:177	err1.textxt:98	2.3.4.1	579	11	exercise 11 line 1 and a new paragraph at the end of answer 11, both 2023-11-17
+all1-pre.ps.gz:150	all1-pre.ps.gz:80	1.2.11.2	503	1	the replaced text of p.113 lines 1-12 derives formula (7) and sends the reader to exercise 1; answer 1 is replaced the same day (2021-03-21, the Bernoulli sign change)

@@ -1,0 +1,183 @@
+5|@p|typo|none|A misspelling of "background" in the blurb on the back flap of the dust jacket (the list's page 0) is corrected.
+6|@p|bibliography|none|The preface's citation of a cookbook gets the book's actual title, Cook Book in two words.
+7|@p|bibliography|none|The preface's journal citation gets the full title with its leading article, The American Mathematical Monthly.
+8|@p|new-text|none|A new paragraph of the preface thanks the publisher's editor Peter Gordon and the managing editor John Fuller for their long guidance and production care.
+9|@p|wording|none|A remark just before the author's signature in the preface now says nobody else noticed, rather than nobody.
+10|@p|history|none|The year attached to the Herbert quotation in the front matter changes from 1640 to 1651.
+11|@p|history|none|The Vauvenargues quotation in the front matter is replaced by a different maxim of his, with its source and year (1746).
+12|@p|exercise|none|The Notes on the Exercises' description of the rating scale changes a quoted example rating from 45 to 40.
+13|@p|new-text|none|The Notes on the Exercises add that ratings of 46 and above mark open research problems, graded by how many attacks they have resisted.
+14|p|history|none|The Epictetus epigraph opening Chapter 1 gets a precise source (Discourses IV.i, about A.D. 110) and is moved above the Ada Augusta quotation.
+15|p|wording|none|A phrase about where a word usually appears is reworded in the discussion of the term algorithm.
+16|p|notation|none|Set-brace notation for the pair of inputs is replaced by plain "m and n" and "n and r" in the description of Euclid's algorithm.
+17|p|math|none|The formal definition of a computational method now says Q is a set with I and Omega as subsets of it, rather than a set containing them.
+18|p|wording|none|The sentence on the effectiveness of a computational method is recast so that each step's effectiveness and the pattern-matching rules are stated separately.
+19|p|math|none|The string-matching rule in the formal definition of an algorithm quantifies over some strings alpha and omega in A*.
+20|ex-7|exercise|none|Exercise 7 of Section 1.1 is re-rated from M21 to HM21.
+21|1.2:p|wording|none|The pointer at the start of the mathematical preliminaries to a fuller treatment elsewhere is reworded as a more leisurely presentation of the material and related concepts.
+22|p|math|none|After (3) of the induction section a chain of inequalities for F_2 is simplified to F_2 = 1 < phi.
+23|p|wording|none|A phrase describing what a proof by induction does is changed to say that it constructs a proof.
+24|p|bibliography|none|A volume number in a citation dated 1838 is corrected from 11 to 12.
+25|ex-2|exercise|none|Line 5 of exercise 2, the fallacious induction about powers of a, is replaced by a corrected display that defines the auxiliary quantity b.
+26|ex-4|exercise|none|Exercise 4 now states that the Fibonacci inequality is to be proved for all positive integers n.
+27|ex-5|exercise|none|Exercise 5 speaks of positive integer divisors instead of exact divisors.
+28|ex-5|exercise|none|Exercise 5 adds the explicit form of a factorization into primes, a product p_1...p_k with k at least 1.
+29|ex-9|exercise|none|Exercise 9 adds that the claimed inequality is meant for all integers n.
+30|p|math|none|After (8) of Section 1.2.2 two occurrences of a power of 10 become the general base b.
+31|p|math|none|After (8) a statement about a decimal value is corrected to say that it begins with 1.999...
+32|p|history|none|The method of computing logarithms credited after (13) is now attributed to Ernesto Trucco (1956) instead of Edward M. Reingold.
+33|ex-11|exercise|none|Exercise 11 is reworded as how many decimal places of x guarantee determining the required digits, with x approximately log_10 2.
+34|ex-18|exercise|none|Exercise 18's identity about lg x is stated for all real x > 0.
+35|1.2.2:p|math|none|A condition at the top of p.27 is tightened from n > 1 to n > 1 with n different from e.
+36|p|math|none|Five lines after (9) of Section 1.2.3 are rewritten to explain what the derived summation conditions S'(j) and R'(i,j) mean, with a worked double-sum example.
+37|p|wording|none|The last line of Example 1 in Section 1.2.3 says the method simplifies rather than consists of simplifying.
+38|ex-18|exercise|none|Line 2 of exercise 18 is replaced to state the summation conditions R(i) and S(i,j) in words.
+39|p|math|none|In the second set of exercises' preamble a sign formula is corrected to cover the case n = 1 separately.
+40|p|typo|none|Vertical dots are added to the second column of three displayed matrices so that they match the other columns.
+41|ex-40|exercise|none|The last line of exercise 40 corrects an entry for j = n to the signed value (-1)^(n-1).
+42|1.2.4:ex-48|exercise|none|Exercise 48 restricts a ceiling identity to n different from 0.
+43|1.2.4:ex-50|new-exercise|none|New exercise 50 [M20] asks whether a ceiling and floor relation with pi, noticed by J. H. Quick for 1000 and 3142, holds for all integers.
+44|eq-7|math|none|Stirling's approximation (7) is displayed afresh in two forms, one with exponent n+1/2.
+45|p|bibliography|none|An Italian academy name in a citation is corrected to delle Scienze.
+46|1.2.5:ex-24|exercise|none|The last line of exercise 24 restricts a ratio k/(k-1) to k > 1.
+47|p|history|none|The history of binomial coefficients is rewritten to begin with Virahanka in India about 700 and his source Pingala, citing Halayudha's tenth-century commentary and G. Chakravarti (1932).
+48|eq-5|math|none|Definition (5) of binomial coefficients by factorials is replaced with its range of validity, r at least an integer k at least 0.
+49|eq-10|math|none|The condition n >= 0 in (10) is dropped so the identity holds for all n.
+50|p|math|none|A derivation's reference to two applications of Eq. (6) is changed to a single use alongside another identity.
+51|p|math|none|Three summations on p.60 get the explicit lower limit k >= 0.
+52|p|math|none|Three summations on p.61 get the explicit lower limit k >= 0.
+53|p|math|none|The bottom of p.61 is rewritten: since Eq. (20) no longer applies, the worked example replaces a binomial by a sum and invokes Eq. (25) with stated substitutions.
+54|p|math|none|The top of p.62 is rewritten to finish that worked example through a new display (29), ending with the binomial (n-1 choose m-1) and pointing to exercise 30 for a shorter route via Eq. (26).
+55|p|math|none|A remark is inserted on p.63 assuming nt different from r+s.
+56|p|math|none|Four summations on p.63 get the lower limit k >= 0, and one also the condition m >= 0.
+57|eq-40|math|none|Equation (40) adds the condition that k is an integer at least 0.
+58|p|wording|none|The second line after (40) speaks of each factor rather than each term.
+59|ex-10|exercise|none|Exercise 10 adds that n is an integer.
+60|ex-25|exercise|none|Exercise 25 gets two rewordings: a reference now names Example 4 and Eq. (30), and the identity is described as multiples of a special case of (34).
+61|ex-25|exercise|none|Exercise 25 corrects its convergence condition to x close enough to 1 instead of z small enough.
+62|ex-67|exercise|none|Exercise 67's range becomes n >= k > 0.
+63|1.2.7:ex-25|new-exercise|none|New exercise 25 [M21] for Section 1.2.7 defines a two-parameter harmonic sum and asks for its edge values and a product identity.
+64|p!|history|none|The gloss on the title of Fibonacci's Liber Abaci, three lines after (2) of Section 1.2.8, becomes Book of Calculation instead of Book of the Abacus.
+65|p|history|none|Line 6 of p.80 adds that Virahanka stated the rule for computing these (Fibonacci) numbers about 700.
+66|eq-15|math|none|Display (15) is rewritten as F_n = phi^n/sqrt 5 rounded to the nearest integer, for all n >= 0.
+67|ex-24|exercise|none|The displayed formula in exercise 24 gets a det before the matrix.
+68|eq-29|math|none|Display (29), the generating function involving Bernoulli numbers, is rewritten in the new sign convention z/(1-e^(-z)).
+69|p|bibliography|none|A missing comma is restored in a citation to Roes in CACM.
+70|p|wording|none|A random variable becomes a random integer in the analysis of an algorithm.
+71|p|history|none|A new sentence before the exercises of Section 1.2.10 credits S. Bernstein (1924) with key ideas.
+72|eq-10|math|none|The bottom line, formula (10) of the O-notation section, now says O(f g) = f O(g) only when f is never zero.
+73|eq-18|math|none|A new display (18) gives the expansion of the n-th root of n with an O((log n/n)^2) error, with a remark that the logarithm's base inside O does not matter.
+74|1.2.11.2:fig-12|figure|none|Fig. 12, comparing a sum with an integral, is redrawn for n = 7 with the lines around it, and Euler's 1732 and 1735 papers are cited.
+75|eq-3|math|none|Euler's summation formula in its first form (3) is replaced to use the Bernoulli polynomial B_1 of the fractional part.
+76|eq-4|math|none|The Bernoulli numbers are redefined in (4) by the generating function z/(1-e^(-z)).
+77|eq-5|math|none|In (5) the value of B_1 changes from -1/2 to +1/2.
+78|p|math|none|Line -3 of p.112 replaces an identity to fit the new definition of Bernoulli numbers.
+79|p|new-text|none|A footnote explains the change of sign convention for B_1, citing Peter Luschny's 2013 Bernoulli Manifesto and the original works of Seki and Bernoulli.
+80|p|math|none|The first twelve lines of p.113 rederive the recurrence (7) and redefine Bernoulli polynomials (8) in the new convention, referring to exercise 1.
+81|eq-10|math|none|Euler's summation formula (10) is rewritten with the new convention.
+82|p|math|none|A bound on the remainder is stated in absolute value.
+83|eq-14|math|none|The asymptotic series (14) for harmonic numbers is rewritten with the new Bernoulli convention.
+84|eq-15|math|none|The expression (15) for Euler's constant is rewritten with the new Bernoulli convention.
+85|p|math|none|In the lower half of p.114, H_(n-1) becomes H_n twice and a step about adding 1/n is removed.
+86|eq-17|math|none|Stirling's series (17) for ln n! is rewritten with the new Bernoulli convention.
+87|ex-4|exercise|none|Exercise 4's sum of powers runs over 0 <= k <= n instead of 0 <= k < n.
+88|1.2.11.2:ex-6|cross-ref|none|The last line of exercise 6 refers to Eq. 1.2.5-(15) instead of Section 1.2.5 in general.
+89|1.2.11.2:ex-8|exercise|none|Line 2 of exercise 8 corrects the bracketing of a power of a binomial coefficient.
+90|1.3.1:p|wording|none|Line 2 of p.144 adds that the overflow toggle is cleared when the machine is started.
+91|p|notation|none|The equivalence between X[i] and CONTENTS(X+i) is written the other way round.
+92|p|wording|none|A register is said to be set to positive zero rather than to zero.
+93|p|algorithm|none|A step of the algorithm on p.161 adds a stop when r = 0.
+94|p|wording|none|A note after the table on p.173 says the unknown destination of e is shown there with a parenthesis rather than a question mark.
+95|p|program|none|The ALF field of a MIX line on p.196 gets its trailing blanks shown.
+96|p|program|none|A program comment says that rI4 as well as rI1 may be changed.
+97|p|cross-ref|none|In the 32nd to 40th printings only, a figure reference reads Fig. 24 where Fig. 27 is meant.
+98|1.4.5:p|bibliography|none|A title in a citation of the history section is spelled Mechanisation.
+99|1.4.5:p|bibliography|none|The citations of B. E. Carpenter and of H. D. Huskey's mention of reversion storage are reordered.
+100|p|wording|none|A list of names for the ends of a linear list adds bottom.
+101|p|wording|none|An alternative is described as more efficient rather than more natural, and as discussed rather than given.
+102|prog-T|program|none|Line 71 of Program T writes QLINK[F] with brackets.
+103|p|cross-ref|none|Lines -5 and -4 of p.268 point to Section 7.2.1.2 for an efficient way to generate all topological sorts.
+104|ex-13|exercise|none|Exercise 13 is reworded as an HM48 research question asking for a sharp asymptotic estimate of the number of topological orderings of the subsets.
+105|2.2.3:ex-30|exercise|none|Exercise 30 is replaced by a new one (X. Xie, 2021) on queues whose rear pointer addresses a blank node.
+106|p|wording|none|A list is said to need, not merely have, a certain property.
+107|p|new-text|none|Lines 10-13 of p.275 are rewritten: a fixed list head loses the pointer to the right end, so a mobile list head is proposed (exercise 4).
+108|ex-4|exercise|none|Exercise 4 is replaced by a new one (X. Xie, 2021) on output-restricted deque operations with a mobile list head.
+109|p|table|none|A table entry for time 4820, column D3, changes from 0 to X.
+110|p|history|none|A citation of M. H. Doolittle (1878) is added for the transformation before (13).
+111|ex-14|exercise|none|Exercise 14 is re-rated from 22 to 20.
+112|eq-21|math|none|Display (21) for D(y) is corrected.
+113|p|cross-ref|none|A forward reference becomes Section 7.4.1.1.
+114|p|math|none|Near the top of p.364 the vertex sequences of two paths, and of their combination, are written out correctly.
+115|p|bibliography|none|A J. London Math. Soc. citation becomes series (2), volume 21, 1946.
+116|p|math|none|Line 5 of p.385 replaces the four-letter names of four tile types, renaming B to epsilon in later lines.
+117|p|history|catalan-number|The paragraph on the many occurrences of Catalan numbers now cites Stanley's book Catalan Numbers (2015, 214 interpretations) with Igor Pak's historical appendix.
+118|p|wording|none|A method is said to use just one of something.
+119|p|new-text|none|The bottom line of p.443 adds that the user must know k from context because a reserved block has no KVAL field.
+120|answers:p|history|none|A Lewis Carroll quotation on trees growing head-downwards, from Symbolic Logic (1896), is added to the epigraphs before the Answers.
+121|1.1:ans-6|answer|none|A new answer 6 averages the number of executions of step E1 of Algorithm E for n = 5 over residues of m.
+122|1.1:ans-7|answer|none|Answer 7 gains a worked example for m = 5 giving average 3.6.
+123|1.1:ans-8|answer|none|Answer 8 adds why the iteration terminates: each pass decreases m, or keeps m and decreases n.
+124|1.2.1:ans-2!|answer|none|Answer 2 is rewritten: the formula for b divides by zero when n = 1, so the proof fails at n + 1 = 2.
+125|1.2.1:ans-9!|answer|none|A new answer 9 says the statement holds for n = 0 and spreads from n+1 or n-1.
+126|1.2.2:ans-8|answer|none|Answer 8 adds why the construction cannot make all later digits 9.
+127|1.2.2:ans-9|answer|none|Line 1 of answer 9 adds that (6) is used twice.
+128|1.2.2:ans-11|answer|none|Answer 11 says a power of ten begins with 1.99999... rather than equals it.
+129|1.2.2:ans-28|algorithm|none|Step E1 of the algorithm in answer 28 is restated to initialise x, y and k with the largest value of x and the nearest approximation y0.
+130|1.2.3:ans-18!|answer|none|A new answer 18 states the derived summation conditions for exercise 18.
+131|1.2.3:ans-26|answer|none|The last line of answer 26 is replaced by the closed form of the product with its justification.
+132|1.2.3:ans-31|answer|none|Answer 31 gains a consequence, Chebyshev's monotonic inequality, with its 1882 reference.
+133|1.2.3:ans-43|answer|none|Lines 3-5 of answer 43 give a new derivation via exercise 40 at x = 1 and exercise 33.
+134|1.2.4:ans-4|answer|none|Answer 4 is replaced by a two-line proof using parts (e) and (f).
+135|1.2.4:ans-50!|answer|none|A new answer 50 says no, by a counterexample, and states one-sided implications depending on whether alpha is at least or at most 1.
+136|1.2.6:ans-10|answer|none|Two occurrences of terms become factors in answer 10.
+137|1.2.6:ans-22|answer|none|Answer 22 is replaced by a proof that the sum vanishes because the summand is a polynomial of degree n-1 in k, by Eq. (34).
+138|1.2.6:ans-25!|answer|none|Lines 2-3 of answer 25 replace an alternative argument with a condition for small w.
+139|1.2.6:ans-30|answer|none|The last line of answer 30 adds a sign factor to the answer.
+140|1.2.6:ans-62|answer|none|Line 5 of answer 62 speaks of factorial factors instead of factorial signs.
+141|1.2.6:ans-64|answer|none|Line 2 of answer 64 moves the base case from n = 1 to n = 0.
+142|1.2.6:ans-66|answer|none|Line 2 of answer 66 changes a strict inequality y > n-1 to y >= n-1.
+143|1.2.6:ans-67|answer|none|The last line of answer 67 adds a sharper but less memorable lower bound for a binomial coefficient.
+144|1.2.7:ans-16|answer|none|Answer 16 is replaced by a short closed form in harmonic numbers.
+145|1.2.7:ans-25!|answer|none|A new answer 25 for Section 1.2.7 gives the edge values and notes that the identity generalises (8), citing Euler (1775).
+146|1.2.8:ans-34|cross-ref|none|The last line of answer 34 points to exercises 4.5.3-52 and 5.4.2-10 and Section 7.1.3 for generalisations.
+147|1.2.9:ans-21|bibliography|none|A reference in answer 21 is to the second edition (Blackie, 1951) rather than a 1956 Dover printing.
+148|1.2.9:ans-23|bibliography|none|A volume number in answer 23 changes from 27 to 17 (1965).
+149|1.2.10:ans-6|math|none|Line -2 of answer 6 rewrites a generating function with 1/(1-e^(-t)).
+150|1.2.11.2:ans-1!|answer|none|Answer 1 is replaced by an identity for the new Bernoulli generating function, using Eq. 1.2.9-(11).
+151|1.2.11.2:ans-3|bibliography|none|A year in the last line of answer 3 changes from 1937 to 1927.
+152|1.2.11.2:ans-4!|answer|none|Answer 4's formula for the power sum S_m(n) is replaced in terms of Bernoulli polynomials under the new convention.
+153|1.2.11.2:p|math|none|In the top half of p.504 three lines of answers are corrected (ln n! with n+1/2, a function's definition, and a summation range in answer 7).
+154|1.2.11.2:ans-8!|answer|none|The last line of answer 8 corrects the bracketing of a power of a binomial coefficient, as in exercise 8.
+155|1.3.1:ans-23|program|none|A new answer 23 gives two short MIX programs, by R. D. Dixon and George Wahid.
+156|1.3.2:p|program|none|Line 5 of a MIX program in the answers is replaced to start at row 9.
+157|1.3.2:p|program|none|Lines 19-20 of the same MIX program are replaced to set up the row search correctly in its second phase.
+158|1.3.2:p|history|none|A place name in the answers becomes Victorius of Aquitaine.
+159|2.2.1:ans-14|answer|none|Lines 2-6 of answer 14 give a clearer two-stack implementation of a queue, with each element pushed and popped at most twice.
+160|2.2.3:ans-3|program|none|A MIX instruction in answer 3 loads INFO through rI3 rather than rI1.
+161|2.2.3:ans-9|history|none|The closing remark of answer 9 is put in the past tense, about automatic programming systems of old.
+162|2.2.3:ans-13!|answer|none|A new answer 13 cites upper bounds by Sha and Kleitman (1987) and Brightwell and Tetali (2003), a lower bound, and OEIS A046873 for initial values.
+163|2.2.3:ans-30!|answer|none|Answer 30 is replaced by insertion and deletion procedures for the new exercise 30's queue with a blank rear node.
+164|2.2.4:ans-4!|answer|none|Answer 4 is replaced by operations for the new exercise 4's mobile list head.
+165|2.2.4:ans-12|answer|none|Two numbers in answer 12 are corrected (29p becomes 27p, and a fraction becomes 78%).
+166|2.3.1:ans-30|answer|none|A new sentence in answer 30 identifies LOC(T) with HEAD and the first node in symmetric order.
+167|2.3.1:ans-30|cross-ref|none|Answer 30 refers to Algorithm U in answer 21 instead of the algorithm of exercise 21.
+168|2.3.3:ans-10|cross-ref|none|A reference in answer 10 becomes Section 7.4.1.1.
+169|2.3.3:ans-14|bibliography|none|New answers 14 and 15 cite Ward and Zedan's FermaT derivation paper (2014).
+170|2.3.4.1:ans-6|cross-ref|none|A reference in answer 6 becomes Section 7.4.1.2.
+171|2.3.4.1:ans-8|answer|none|Answer 8 adds that the unit flow in edge e0 need not be measured.
+172|2.3.4.3:p|math|none|The top eight lines of p.587 replace the display of tile types on the main diagonal.
+173|2.3.4.3:p|cross-ref|none|Line 12 of p.587 adds that six of the 92 tile types can be omitted, citing exercise 7.2.2.1-121.
+174|2.3.4.4:ans-4|cross-ref|none|Answer 4 adds a pointer to exercise 7.2.2.2-348.
+175|2.3.4.4:ans-6|answer|none|Answer 6 adds that a count also enumerates oriented trees with n leaves and in-degree 2 at the other nodes.
+176|2.3.4.4:ans-7|math|none|Answer 7 adds the equation that the constant alpha (about 2.4833) satisfies.
+177|answers:p|cross-ref|none|The last line of answer 3 on p.598 points to exercises 7.2.1.6-26 through 34.
+178|2.4:alg-C′|algorithm|none|Some printings dropped the primes from the step names of Algorithm C' (for example C5' printed as C5).
+179|2.5:p|algorithm|none|An inner loop is named A2.5* instead of A3*.
+180|2.5:ans-28|program|none|The last line of answer 28 assigns to AVAILF[k] instead of AVAIL[k].
+181|2.5:ans-33|bibliography|none|Answer 33 gives the initials of J. Cohen and A. Nicolau.
+182|p|table|none|Table 3's value of B_1 becomes +1/2.
+183|p|notation|none|Eleven entries of the index to notations write the conditional expression as (R? x: y).
+184|p|notation|none|The Bernoulli-number entry of the index to notations uses 1-e^(-z) in place of e^z-1.
+185|p|index|none|Appendix C gains entries for Programs 1.2.10M, 1.4.3.1M, 2.1A, 2.1B and 2.3.1S with their pages.
+186|p|index|none|Appendix C's pages for Algorithms 2.4B' and 2.4B'' and for Algorithm 2.5G are corrected.
+187|p|index|none|A collection of corrections and new entries for the index, occasioned by the new material.
