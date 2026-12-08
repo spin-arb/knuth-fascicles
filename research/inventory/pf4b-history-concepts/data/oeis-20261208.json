@@ -1,0 +1,297 @@
+{
+ "retrieved": "2026-12-08",
+ "endpoint": "https://oeis.org/search?fmt=json&q=<query>",
+ "note": "OEIS entries (CC BY-SA 4.0) kept whole for the A-numbers these records cite; other hits of each search dropped",
+ "entries": [
+  {
+   "number": 102241,
+   "data": "63,0,17,34,23,58,2,16,55,59,7,56,61,47,4,8,25,38,3,48,41,37,32,1,57,39,33,30,18,45,28,14,60,15,40,5,53,43,20,10,35,49,31,62,24,6,26,22,29,46,9,36,52,11,13,44,54,27,50,19,51,12,21,42",
+   "name": "Hexagrams of the Yi Jing [or I Ching] interpreted in base 10, with the top line = 2^5 (most significant bit) and the bottom line as 2^0 (least significant bit).",
+   "comment": [
+    "Traditionalists insist that the hexagrams were built from trigrams, which were in turn built from single lines. Historians point out that this is not supported by facts, the hexagrams came first and the rest has evolved from commentary.",
+    "There are at least 5 orderings: The popular book order (known as the Wen-Wan ordering, this sequence), the MaWangDui order (A125638), the Lian-Shan ordering (partial), the Kuei-Tsan ordering (partial) and the most recent binary ordering, known as the Fu-Hsi ordering (probably by Shao Yung, +1000 most certainly influenced by Yang Hsiung's Tai Hsuan Jing +10).",
+    "In a similar vein the Tai-Hsuan Jing (Han Dynasty, Yang Tze-Yun or Yang Hsiung about +10). This book uses four layers of unbroken, broken once and twice-broken lines that result in the numbers 00 - 80 arranged in a base-three number system order. This book may have also influenced Leibniz.",
+    "To my knowledge the orderings of the hexagrams have not been explained mathematically (apart from the obvious fact that each hexagram is followed by its binary reversal or binary complement if it is a binary palindrome).",
+    "Among perfect matchings in which each hexagram is paired with its bit reversal or its bitwise complement, the pairs (a(2k-1), a(2k)), k = 1..32, uniquely minimize total Hamming distance (total cost 120, versus 192 for the complement-only matching). Allowing also the composition of complement and reversal lowers the pure Hamming minimum to 96, but the King Wen matching is the unique optimum when failures of Hamming-weight preservation are minimized before Hamming distance. See the Radisic link. - _Alejandro Radisic_, Aug 15 2026"
+   ],
+   "reference": [
+    "D. E. Knuth, The Art of Computer Programming, vol. 4A, Combinatorial Algorithms, Section 7.2.1.7 (p. 486).",
+    "Unknown author, Yi Jing (also known as the Chou Yi). Translation by Richard Wilhelm (Chinese to German) and Cary F. Baynes (German to English).",
+    "Unknown author, Yi Jing, English Translation of the MaWangDui text (which has a different ordering)."
+   ],
+   "link": [
+    "Alejandro Radisic, <a href=\"https://arxiv.org/abs/2601.07175\">Optimal equivariant matchings on the 6-cube with an application to the King Wen sequence</a>, arXiv:2601.07175 [math.GM], 2026.",
+    "Andreas Schoeter, <a href=\"http://www.yijing.co.uk/\">Yi Jing Algebra</a>",
+    "Greg Whincup, <a href=\"http://pacificcoast.net/~wh/Index.html\">The I Ching on the Net</a>",
+    "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/I_Ching\">I Ching</a>"
+   ],
+   "example": [
+    "The original hexagrams (in binary) are 111111, 000000, 010001, 100010, 010111, 111010, 000010, 010000, 110111, 111011, 000111, 111000, 111101, 101111, 000100, 001000, 011001, 100110, 000011, 110000, 101001, 100101, 100000, 000001, 111001, 100111, 100001, 011110, 010010, 101101, 011100, 001110, 111100, 001111, 101000, 000101, 110101, 101011, 010100, 001010, 100011, 110001, 011111, 111110, 011000, 000110, 011010, 010110, 011101, 101110, 001001, 100100, 110100, 001011, 001101, 101100, 110110, 011011, 110010, 010011, 110011, 001100, 010101, 101010."
+   ],
+   "xref": [
+    "Cf. A125638."
+   ],
+   "keyword": "nonn,fini,full",
+   "offset": "1,1",
+   "author": "Patrick A. Kirol [Sun Wu Kong] (sunwukong(AT)hananet.net), Feb 18 2005, Nov 28 2008",
+   "ext": [
+    "Corrected by _David Applegate_, Nov 28 2006"
+   ],
+   "references": 3,
+   "revision": 18,
+   "time": "2026-08-20T17:01:52-04:00",
+   "created": "2005-02-20T03:00:00-05:00",
+   "_query": "King Wen"
+  },
+  {
+   "number": 74664,
+   "data": "1,1,2,6,22,92,426,2146,11624,67146,411142,2656052,18035178,128318314,954086192,7396278762,59659032142,499778527628,4341025729290,39035256389026,362878164902216,3482882959111530,34472032118214598,351444606388445108,3686834538319818762,39758653019075650282",
+   "name": "Number of algebraically independent elements of degree n in the algebra of symmetric polynomials in noncommuting variables.",
+   "comment": [
+    "Also the number of irreducible set partitions of size n (see A055105) {1}; {1,2}; {1,2,3}, {1,23}; ...; and also the number of set partitions of n which do not have a proper subset of parts with a union equal to a subset {1,2,...,j} with j < n (atomic set partitions, see A087903) {1}; {12}; {13,2}, {123}; ...",
+    "Also the number of non-nesting permutations on n elements (see He et al.). - _Chad Brewbaker_, Apr 11 2010",
+    "The Chen-Li-Wang link presents a bijection from indecomposable (= atomic) partitions to irreducible partitions. - _David Callan_, May 13 2014",
+    "From _David Callan_, Jul 21 2017: (Start)",
+    "The \"non-nesting\" permutations in Definition 2.2 of the He et al. reference seem to be the permutations whose inverses avoid all four of the patterns 14-23, 23-14, 32-41, and 41-32 (no nested ascents or descents), counted by 1, 2, 6, 20, 68, 240, 848, 3048, ... .",
+    "a(n) is the number of permutations of [n-1] with no nested descents, that is, permutations of [n-1] that avoid both of the dashed patterns 32-41 and 41-32. For example, for p = 823751694, the descents 82 and 75 are nested, as are the descents 75 and 94, but 82 and 94 are not because neither of the intervals [2,8] and [4,9] is contained in the other. Since 82 and 75 are nested, 8275 is a 41-32 pattern in p. (End)"
+   ],
+   "reference": [
+    "D. E. Knuth, The Art of Computer Programming, Vol. 4, Section 7.2.1.7, Problem 26."
+   ],
+   "link": [
+    "Vaclav Kotesovec, <a href=\"/A074664/b074664.txt\">Table of n, a(n) for n = 1..573</a> (terms 1..100 from T. D. Noe)",
+    "Vsevolod E. Adler, <a href=\"https://arxiv.org/abs/1510.02900\">Set partitions and integrable hierarchies</a>, arXiv:1510.02900 [nlin.SI], 2015.",
+    "Marcelo Aguiar and Swapneel Mahajan, <a href=\"https://pi.math.cornell.edu/~maguiar/hadamard.pdf\">On the Hadamard product of Hopf monoids</a>.",
+    "Kassie Archer and Robert P. Laudone, <a href=\"https://arxiv.org/abs/2603.04218\">Arrow pattern avoidance in permutations: structure and enumeration</a>, arXiv:2603.04218 [math.CO], 2026. See p. 10.",
+    "Jean-Luc Baril, Toufik Mansour, and Armen Petrossian, <a href=\"https://jl.baril.u-bourgogne.fr/equival.pdf\">Equivalence classes of permutations modulo excedances</a>, 2014.",
+    "Nantel Bergeron, Christophe Reutenauer, Mercedes Rosas, and Mike Zabrocki, <a href=\"https://arxiv.org/abs/math/0502082\">Invariants and Coinvariants of the Symmetric Group in Noncommuting Variables</a>, arXiv:math/0502082 [math.CO], 2005.",
+    "Daniel Birmajer, Juan B. Gil, and Michael D. Weiner, <a href=\"https://arxiv.org/abs/1803.07727\">A family of Bell transformations</a>, arXiv:1803.07727 [math.CO], 2018.",
+    "David Callan, <a href=\"https://arxiv.org/abs/1405.2064\">On permutations avoiding the dashed patterns 32-41 and 41-32</a>, arXiv preprint arXiv:1405.2064 [math.CO], 2014",
+    "William Y.C. Chen, Teresa X.S. Li, and David G.L. Wang, <a href=\"https://doi.org/10.37236/494\">A Bijection between Atomic Partitions and Unsplitable Partitions</a>, Electron. J. Combin. 18 (2011), no. 1, Paper 7.",
+    "Alice L. L. Gao, Sergey Kitaev, and Philip B. Zhang, <a href=\"https://arxiv.org/abs/1605.05490\">On pattern avoiding indecomposable permutations</a>, arXiv:1605.05490 [math.CO], 2016.",
+    "Ignas Gasparavičius, Andrius Grigutis, and Juozas Petkelis, <a href=\"https://arxiv.org/abs/2507.23619\">Picturesque convolution-like recurrences and partial sums' generation</a>, arXiv:2507.23619 [math.NT], 2025. See p. 27.",
+    "Meng He, J. Ian Munro, and S. Srinivasa Rao, <a href=\"https://web.cs.dal.ca/~mhe/publications/soda05_suffixarray.pdf\">A Categorization Theorem on Suffix Arrays with Applications to Space Efficient Text Indexes</a>, SODA 2005, Definition 2.2.",
+    "Aoife Hennessy, <a href=\"https://web.archive.org/web/20211104102848/http://repository.wit.ie/1693/1/AoifeThesis.pdf\">A Study of Riordan Arrays with Applications to Continued Fractions, Orthogonal Polynomials and Lattice Paths</a>, Ph. D. Thesis, Waterford Institute of Technology, Oct. 2011.",
+    "Martin Klazar, <a href=\"https://kam.mff.cuni.cz/~klazar/bell.pdf\">Bell numbers, their relatives and algebraic differential equations</a>",
+    "Martin Klazar, <a href=\"https://doi.org/10.1016/S0097-3165(03)00014-1\">Bell numbers, their relatives and algebraic differential equations</a>, Journal of Combinatorial Theory, Series A, Volume 102, Issue 1, April 2003, pp. 63-87.",
+    "Margarete C. Wolf, <a href=\"https://doi.org/10.1215/S0012-7094-36-00253-3\">Symmetric Functions of Non-commutative Elements</a>, Duke Math. J., 2 (1936), 626-637.",
+    "Chunyan Yan and Zhicong Lin, <a href=\"https://arxiv.org/abs/1912.03674\">Inversion sequences avoiding pairs of patterns</a>, arXiv:1912.03674 [math.CO], 2019."
+   ],
+   "formula": [
+    "G.f.: 1 - 1 / B(x) where B(x) = g.f. for A000110 the Bell numbers.",
+    "a(n) = Sum_{k=1..n-1} A087903(n,k). a(n+1) = Sum_{k=0..n} A086329(n,k). a(n+2) = Sum_{k=0..n} A086211(n,k). - _Philippe Deléham_, Jun 13 2004",
+    "G.f.: x / (1 - (x - x^2) / (1 - x - (x - 2*x^2) / (1 - 2*x - (x - 3*x^2) / ...))) (a continued fraction). - _Michael Somos_, Sep 22 2005",
+    "Hankel transform is A000142. - _Philippe Deléham_, Jun 21 2007",
+    "From _Paul Barry_, Nov 26 2009: (Start)",
+    "G.f.: (of 1,1,2,6,...) 1/(1-x-x^2/(1-3x-2x^2/(1-4x-3x^2/(1-5x-4x^2/(1-6x-5x^2/(1-... (continued fraction);",
+    "G.f.: (of 1,2,6,...) 1/(1-2x-2x^2/(1-3x-3x^2/(1-4x-4x^2/(1-5x-5x^2/(1-... (continued fraction). (End)",
+    "G.f.: 1/(1-x/(1-x/(1-2x/(1-x/(1-3x/(1-x/(1-4x/(1-x/(1-5x/(1-x/(1-... (continued fraction). - _Paul Barry_, Mar 03 2010",
+    "G.f. satisfies: A(x) = x/(1 - (1-x)*A( x/(1-x) )). - _Paul D. Hanna_, Aug 15 2010",
+    "a(n) = upper left term in M^(n-1), where M is the following infinite square production matrix:",
+    "  1, 1, 0, 0, 0, 0, ...",
+    "  1, 2, 1, 0, 0, 0, ...",
+    "  1, 1, 3, 1, 0, 0, ...",
+    "  1, 1, 1, 4, 1, 0, ...",
+    "  1, 1, 1, 1, 5, 1, ...",
+    "  1, 1, 1, 1, 1, 6, ...",
+    "  ...",
+    "a(n) = sum of top row terms in M^(n-2). Example: top row of M^4 = (22, 31, 28, 10, 1, 0, 0, 0, ...), where 22 = a(5) and (22 + 31 + 28 + 10 + 1) = 92 = a(6). - _Gary W. Adamson_, Jul 11 2011",
+    "From _Sergei N. Gladkovskii_, Sep 28 2012 to May 19 2013: (Start)",
+    "Continued fractions:",
+    "G.f.: (2+(x^2-4)/(U(0)-x^2+4))/x where U(k) = k*(2*k+3)*x^2 + x - 2 - (2 - x + 2*k*x)*(2 + 3*x + 2*k*x)*(k+1)*x^2/U(k+1).",
+    "G.f.: (1+U(0))/x where U(k) = +x*k - 1 + x - x^2*(k+1)/U(k+1).",
+    "G.f.: 1 + 1/x - U(0)/x where U(k) = 1 + x - x*(k+1)/(1 - x/U(k+1)).",
+    "G.f.: 1/U(0) where U(k) = 1 - x*(k+1)/(1 - x/U(k+1)).",
+    "G.f.: 1/x - ((1+x)/x)/G(0) where G(k) = 1 - 2*x*(k+1)/((2*k+1)*(2*x*k-1) - x*(2*k+1)*(2*k+3)*(2*x*k-1)/(x*(2*k+3) - 2*(k+1)*(2*x*k+x-1)/G(k+1))).",
+    "G.f.: (1 - G(0))/x where G(k) = 1 - x/(1 - x*(k + 1)/G(k+1)).",
+    "G.f.: 1/Q(0) where Q(k) = 1 + x/(x*k - 1)/Q(k+1).",
+    "G.f.: Q(0) where Q(k) = 1 + x/(1 - x + x*(k+1)/(x - 1/Q(k+1))). (End)"
+   ],
+   "example": [
+    "G.f. = x + x^2 + 2*x^3 + 6*x^4 + 22*x^5 + 92*x^6 + 426*x^7 + 2146*x^8 + ...",
+    "m{1} = x1 + x2 + x3 + ..., so a(1) = 1.",
+    "m{1,2} = x1 x2 + x2 x1 + x2 x3 + x3 x2 + x1 x3 + ..., m{12} = x1 x1 + x2 x2 + x3 x3 + ... where m{1} m{1} = m{1,2} + m{12}, so a(2) = 2-1 = 1.",
+    "m{1,2,3} = x1 x2 x3 + x1 x2 x4 + x1 x3 x4 + ..., m{12,3} = x1 x1 x2 + x2 x2 x1 + ..., m{13,2} = x1 x2 x1 + x2 x1 x2 + ..., m{1,23} = x1 x2 x2 + x2 x1 x1 + ..., m{123} = x1 x1 x1 + x2 x2 x2 + ... and there are 3 independent relations among these 5 elements m{12} m{1} = m{123} + m{12,3}, m{1} m{12} = m{123} + m{1,23}, m{1} m{1,1} = m{1,2,3} + m{12,3} + m{13,2} so a(3) = 5-3 = 2."
+   ],
+   "maple": [
+    "T := proc(n, k) option remember; local j;",
+    "    if k=n then 1",
+    "  elif k<0 then 0",
+    "  else k*T(n-1,k) + add(T(n-1,j), j=k-1..n-1)",
+    "    fi end:",
+    "A074664 := n -> T(n, 0);",
+    "seq(A074664(n), n=0..22); # _Peter Luschny_, May 13 2014"
+   ],
+   "mathematica": [
+    "nmax = 23; A087903[n_, k_] := A087903[n, k] = StirlingS2[n-1, k] + Sum[ (k-d-1)*A087903[n-j-1, k-d]*StirlingS2[j, d], {d, 0, k-1}, {j, 0, n-2}]; a[n_] := Sum[ A087903[n, k], {k, 1, n-1}]; a[1] = 1; Table[a[n], {n, 1, nmax}](* _Jean-François Alcover_, Oct 04 2011, after _Philippe Deléham_ *)",
+    "(* Alternative: *)",
+    "Clear[t, n, k, i, nn, x]; coeff = ConstantArray[1, 23]; mp[m_,e_] := If[e==0, IdentityMatrix@ Length@ m, MatrixPower[m, e]]; nn = Length[coeff]; cc = Range[nn]*0 + 1; Monitor[ Do[Clear[t]; t[n_, 1] := t[n, 1] = cc[[n]];",
+    "  t[n_, k_] := t[n, k] = If[n >= k,",
+    "     Sum[t[n - i, k - 1], {i, 1, 2 - 1}] +",
+    "      Sum[t[n - i, k], {i, 1, 2 - 1}], 0];",
+    "  A4 = Table[Table[t[n, k], {k, 1, nn}], {n, 1, nn}];",
+    "  A5 = A4[[1 ;; nn - 1]]; A5 = Prepend[A5, ConstantArray[0, nn]];",
+    "  cc = Total[",
+    "    Table[coeff[[n]]*mp[A5, n - 1][[All, 1]], {n, 1,",
+    "      nn}]];, {i, 1, nn}], i]; cc",
+    "(* _Mats Granvik_, Jul 11 2015 *)"
+   ],
+   "program": [
+    "(PARI) {a(n) = if( n<0, 0, polcoeff( 1 - 1 / serlaplace( exp( exp( x + x * O(x^n)) - 1)), n))};",
+    "(PARI) x='x+O('x^100); B=exp(exp(x) - 1); Vec( 1-1/serlaplace(B)) \\\\ _Joerg Arndt_, Aug 13 2015"
+   ],
+   "xref": [
+    "Row sums of A055105, A055106, A055107. Cf. A098742, A003319.",
+    "Row sums of A087903, A055105, A055106, A055107."
+   ],
+   "keyword": "nonn,easy,nice,changed",
+   "offset": "1,3",
+   "author": "_Michael Somos_, Aug 29 2002",
+   "ext": [
+    "Edited by _Mike Zabrocki_, Sep 03 2005"
+   ],
+   "references": 40,
+   "revision": 174,
+   "time": "2026-12-05T08:19:12-05:00",
+   "created": "2003-05-16T03:00:00-04:00",
+   "_query": "1,1,2,6,22,92,426,2146,11624"
+  },
+  {
+   "number": 98742,
+   "data": "0,0,1,1,3,9,33,135,609,2985,15747,88761,531561,3366567,22462017,157363329,1154257683,8841865833,70573741857,585753925047,5046128460801,45044554041897,416005748766771,3969321053484921,39077616720410409",
+   "name": "Number of indecomposable set partitions of [1..n] without singletons.",
+   "comment": [
+    "After a(3) = 1, always divisible by 3. a(n) is 3 times a prime (A001748) when n = 5, 6, 11, 14, 15, 16, 19. - _Jonathan Vos Post_, Jun 22 2008"
+   ],
+   "reference": [
+    "D. E. Knuth, TAOCP, Vol. 4, Section 7.2.1.7, Problem 26.",
+    "George Puttenham, The Arte of English Poesie (1589), page 72, can be said to have stated the problem; but he omitted one case for n=5 and 22 cases for n=6, so he must have had other constraints in mind!"
+   ],
+   "link": [
+    "Alois P. Heinz, <a href=\"/A098742/b098742.txt\">Table of n, a(n) for n = 0..500</a>"
+   ],
+   "formula": [
+    "If f(z) is the generating function for A074664, then a(z)=zf(z)/(1+z-f(z)).",
+    "Also, if g(z) is the generating function for A000296, then a(z) = 1-1/g(z).",
+    "O.g.f.: x^2/(1-x-2*x^2/(1-2*x-3*x^2/(1-3*x-4*x^2/(1-... -n*x-(n+1)*x^2/(1- ...)))))) (continued fraction). - _Paul D. Hanna_, Jan 17 2006",
+    "From _Sergei N. Gladkovskii_, Sep 20 2012, Nov 04 2012, Feb 04 2013, Feb 23 2013, Apr 18 2013, May 12 2013: (Start) Continued fractions:",
+    "G.f.: -x + 2*x/E(0) where E(k)= 1 + 1/(1 + 2*x/(1 - 2*(k+2)*x/E(k+1))).",
+    "G.f.: 1 - x*U(0,1/x) where U(k,x)= x - k - (k+1)/U(k+1,x).",
+    "G.f.: (1+x)*x/G(0) - x where G(k) = 1 + x - x*(k+1)/(1 - x/G(k+1)).",
+    "G.f.: x/Q(0) - x where Q(k)= 1 + x/(x*k-x-1)/Q(k+1).",
+    "G.f.: 1 - Q(0) where Q(k)= 1 + x - x/(1 - x*(k+1)/Q(k+1)).",
+    "G.f.: 1-x-1/Q(0) where Q(k)= 1 + x/(1 - x - x*(k+1)/(x + 1/Q(k+1))). (End)"
+   ],
+   "example": [
+    "a(5)=9 because of the set partitions 135|24, 134|25, 125|34, 145|23, 15|234, 13|245, 124|35, 12345, 14|235. [Puttenham missed the last of these.]"
+   ],
+   "maple": [
+    "F:= proc(n) option remember; convert(series(1 -1/add(coeff(series(exp(exp(x)-1), x,n+1), x,j)*j!*x^j, j=0..n), x,n+1), polynom) end: a:= n-> coeff(series(x*F(n)/(1+x-F(n)), x,n+1), x,n): seq(a(n), n=0..24); # _Alois P. Heinz_, Sep 05 2008"
+   ],
+   "mathematica": [
+    "f[n_] := f[n] = Normal[ Series[ 1-1/Sum[ SeriesCoefficient[ Series[ Exp[Exp[x] - 1], {x, 0, n + 1}], {x, 0, j}]*j!*x^j, {j, 0, n}], {x, 0, n + 1}]]; a[0] = 0; a[n_] := SeriesCoefficient[ Series[ x*(f[n]/(1 + x - f[n])), {x, 0, n + 1}], {x, 0, n}]; Table[a[n], {n, 0, 24}] (* _Jean-François Alcover_, translated from Maple *)"
+   ],
+   "program": [
+    "(SageMath)",
+    "def A098742_list(dim):",
+    "    T = matrix(ZZ,dim,dim)",
+    "    for n in range(dim): T[n,n] = 1",
+    "    for n in (1..dim-1):",
+    "        for k in (0..n-1):",
+    "            T[n,k] = T[n-1,k-1]+(k+1)*T[n-1,k]+(k+2)*T[n-1,k+1]",
+    "    return [0,0]+list(T.column(0))",
+    "A098742_list(23) # - _Peter Luschny_, Sep 20 2012"
+   ],
+   "xref": [
+    "Cf. A000296, A074664, A001748, A008585."
+   ],
+   "keyword": "nice,nonn,easy",
+   "offset": "0,5",
+   "author": "_Don Knuth_, Oct 01 2004",
+   "ext": [
+    "More terms from _Vladeta Jovovic_, Oct 21 2004"
+   ],
+   "references": 4,
+   "revision": 59,
+   "time": "2025-09-22T16:00:45-04:00",
+   "created": "2005-02-20T03:00:00-05:00",
+   "_query": "1,1,3,9,33,135,609,2985"
+  },
+  {
+   "number": 16098,
+   "data": "0,0,0,0,1,10,71,448,2710,16285,99179,619784,4005585,26901537,188224882,1373263700,10444784477,82735225014,681599167459,5830974941867,51717594114952,474845349889731,4506624255883683,44151662795470696,445957579390657965",
+   "name": "Number of crossing set partitions of {1,2,...,n}.",
+   "comment": [
+    "A partition p of the set N_n = {1,2,...,n}, whose elements are arranged in their natural order, is crossing if there exist four numbers 1 <= i < k < j < l <= n such that i and j are in the same block, k and l are in the same block, but i,j and k,l belong to two different blocks. Noncrossing partitions are also called \"planar rhyme schemes\". - _Peter Luschny_, Apr 28 2011",
+    "Consider a set of A000217(n) balls of n colors in which, for each integer k = 1 to n, exactly one color appears in the set a total of k times. (Each ball has exactly one color and is indistinguishable from other balls of the same color.) a(n+1) equals the number of ways to choose 0 or more balls of each color while satisfying the following conditions:",
+    "1. No two colors are chosen the same positive number of times.",
+    "2. Among colors chosen at least once, there exists at least one pair of colors (c, d) such that color c is chosen more times than color d, but color d appears more times in the original set than color c.",
+    "If the second requirement is removed, the number of acceptable ways to choose equals A000110(n+1). The number of ways that meet the first requirement, but fail to meet the second, equals A000108(n+1). See related comment for A085082. - _Matthew Vandermast_, Nov 22 2010",
+    "In the May 1978 Scientific American, Martin Gardner mentions Lady Murasaki's The Tale of Genji in which chapter heads illustrate A000110(5) = 52. These are the \"crossing\" cases mentioned there as being discussed by JoAnne Growney's 1970 thesis. - _Alford Arnold_, expanded by _Charles R Greathouse IV_, Jun 21 2021"
+   ],
+   "reference": [
+    "JoAnne (Simpson) Growney, Structure Inherent in a Free Groupoid, PhD Dissertation, The University of Oklahoma, 1970."
+   ],
+   "link": [
+    "T. D. Noe, <a href=\"/A016098/b016098.txt\">Table of n, a(n) for n = 0..100</a>",
+    "H. W. Becker, <a href=\"https://doi.org/10.1090/S0002-9904-1952-09547-1\">Planar rhyme schemes</a>, in The October meeting in Washington, Bull. Amer. Math. Soc. 58 (1952) p. 39.",
+    "Martin Gardner, <a href=\"https://www.jstor.org/stable/24955724\">Mathematical Games</a>, Scientific American (May 1978), pp. 24-32.",
+    "G. Kreweras, <a href=\"https://doi.org/10.1016/0012-365X(72)90041-6\">Sur les partitions non croisées d'un cycle</a>, (French) Discrete Math. 1 (1972), no. 4, 333-350. MR0309747 (46 #8852).",
+    "Wikipedia, <a href=\"https://en.wikipedia.org/wiki/Noncrossing_partition\">Noncrossing partition</a>"
+   ],
+   "formula": [
+    "a(n) = A000110(n) - A000108(n).",
+    "a(n) = Sum_{k=0..n} S2(n,k) - binomial(2*n,n)/(n+1); S2(n,k) Stirling numbers of the second kind.",
+    "E.g.f.: exp(exp(x)-1) - (BesselI(0,2*x) - BesselI(1,2*x))*exp(2*x). - _Ilya Gutkovskiy_, Aug 31 2016"
+   ],
+   "example": [
+    "13|24 is the only crossing partition of {1,2,3,4}.",
+    "G.f. = x^4 + 10*x^5 + 71*x^6 + 448*x^7 + 2710*x^8 + 16285*x^9 + ...",
+    "From _Gus Wiseman_, Feb 15 2019: (Start)",
+    "The a(5) = 10 crossing set partitions:",
+    "  {{1,2,4},{3,5}}",
+    "  {{1,3},{2,4,5}}",
+    "  {{1,3,4},{2,5}}",
+    "  {{1,3,5},{2,4}}",
+    "  {{1,4},{2,3,5}}",
+    "  {{1},{2,4},{3,5}}",
+    "  {{1,3},{2,4},{5}}",
+    "  {{1,3},{2,5},{4}}",
+    "  {{1,4},{2},{3,5}}",
+    "  {{1,4},{2,5},{3}}",
+    "(End)"
+   ],
+   "maple": [
+    "A016098 := n -> combinat[bell](n) - binomial(2*n,n)/(n+1):",
+    "seq(A016098(n),n=0..22); # _Peter Luschny_, Apr 28 2011"
+   ],
+   "mathematica": [
+    "Table[Sum[StirlingS2[n, k], {k, 0, n}] - Binomial[2*n, n]/(n + 1), {n, 0, 25}] (* _T. D. Noe_, May 29 2012 *)",
+    "Table[BellB[n] - CatalanNumber[n], {n, 0, 40}] (* _Vincenzo Librandi_, Aug 31 2016 *)",
+    "sps[{}]:={{}};sps[set:{i_,___}]:=Join@@Function[s,Prepend[#,s]&/@sps[Complement[set,s]]]/@Cases[Subsets[set],{i,___}];",
+    "croXQ[stn_]:=MatchQ[stn,{___,{___,x_,___,y_,___},___,{___,z_,___,t_,___},___}/;x<z<y<t||z<x<t<y];",
+    "Table[Length[Select[sps[Range[n]],croXQ]],{n,0,10}] (* _Gus Wiseman_, Feb 17 2019 *)"
+   ],
+   "program": [
+    "(MuPAD) combinat::bell(n)-combinat::catalan(n) $ n = 0..26 // _Zerinvary Lajos_, May 10 2008",
+    "(SageMath) [bell_number(i)-catalan_number(i) for i in range(23)] # _Zerinvary Lajos_, Mar 14 2009",
+    "(Magma) [Bell(n)-Catalan(n): n in [0..25]]; // _Vincenzo Librandi_, Aug 31 2016"
+   ],
+   "xref": [
+    "Cf. A000108, A000110, A001006, A001263, A080107, A125181, A134264, A194560, A306417, A306437."
+   ],
+   "keyword": "nonn",
+   "offset": "0,6",
+   "author": "_Robert G. Wilson v_",
+   "ext": [
+    "Offset corrected by _Matthew Vandermast_, Nov 22 2010",
+    "New name from _Peter Luschny_, Apr 28 2011"
+   ],
+   "references": 55,
+   "revision": 67,
+   "time": "2026-06-28T15:47:50-04:00",
+   "created": "1999-12-11T03:00:00-05:00",
+   "_query": "genji"
+  }
+ ]
+}

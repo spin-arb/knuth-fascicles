@@ -1,0 +1,57 @@
+king-wen-ordering                0 p.0   King Wen                   ok
+king-wen-ordering                1 p.0   reﬂection                  ok
+king-wen-ordering                2 p.1   Shao Yung                  ok
+king-wen-ordering                3 p.1   tetragrams                 ok
+king-wen-ordering                4 p.28  34 through 54              ok
+morse-code-sequence              0 p.2   Morse code                 ok
+morse-code-sequence              1 p.2   Fibonacci numbers          ok
+morse-code-sequence              2 p.28  314159                     ok
+morse-code-sequence              3 p.2   compositions               ok
+morse-code-sequence              4 p.22  Morse code                 ok
+indian-prosody-ranking           0 p.1   unrank                     ok
+indian-prosody-ranking           1 p.2   Ked                        ok
+indian-prosody-ranking           2 p.2   code-names                 ok
+indian-prosody-ranking           3 p.21  Ked                        ok
+yamatarajabhanasalagam           0 p.3   ya m                       ok
+yamatarajabhanasalagam           1 p.3   Brown                      ok
+algorithm-7-2-1-7n               0 p.30  N1.                        ok
+algorithm-7-2-1-7n               1 p.30  N4.                        ok
+algorithm-7-2-1-7n               2 p.30  F                          ok
+algorithm-7-2-1-7n               3 p.30  sutras 79 and 80           ok
+seki-permutation-rule            0 p.6   basic permutations         ok
+seki-permutation-rule            1 p.6   1342                       ok
+seki-permutation-rule            2 p.29  both alive and dead        ok
+seki-permutation-rule            3 p.29  ﬂipping the ends           ok
+ludus-clericalis                 0 p.7   56 virtues                 ok
+ludus-clericalis                 1 p.29  546:6                      ok
+ludus-clericalis                 2 p.8   Chaunce of the Dyse        ok
+tot-tibi-problem                 0 p.15  sidera                     ok
+tot-tibi-problem                 1 p.31  3312                       ok
+tot-tibi-problem                 2 p.16  2580                       ok
+tot-tibi-problem                 3 p.17  backtrack                  ok
+tot-tibi-problem                 4 p.31  24480                      ok
+genji-ko                         0 p.17  genji-ko                   ok
+genji-ko                         1 p.23  intersecting lines         ok
+genji-ko                         2 p.18  Matsunaga                  ok
+genji-ko                         3 p.32  not well deﬁned            ok
+indecomposable-set-partition     0 p.27  Arte of English Poesie     ok
+indecomposable-set-partition     1 p.32  426                        ok
+indecomposable-set-partition     2 p.32  Bell numbers               ok
+indecomposable-set-partition     3 p.32  14j235                     ok
+indecomposable-set-partition     4 p.32  vacillating                ok
+wallis-factorization-algorithm   0 p.32  colexico                   ok
+wallis-factorization-algorithm   1 p.27  cbbaaa                     ok
+wallis-factorization-algorithm   2 p.33  (7; 11; 13)                ok
+wallis-factorization-algorithm   3 p.19  multiset partitions        ok
+boscovich-partition-algorithm    0 p.21  Boscovich                  ok
+boscovich-partition-algorithm    1 p.21  Algorithm 7.2.1.4H         ok
+boscovich-partition-algorithm    2 p.33  successor                  ok
+boscovich-partition-algorithm    3 p.20  Montmort                   ok
+hindenburg-combinatorial-school  0 p.21  Hindenburg                 ok
+hindenburg-combinatorial-school  1 p.22  Klugel                    ok
+hindenburg-combinatorial-school  2 p.22  Ettingshausen              ok
+llull-combinatorial-art          0 p.8   sixteen attributes         ok
+llull-combinatorial-art          1 p.9   K16                        ok
+llull-combinatorial-art          2 p.11  wheels                     ok
+llull-combinatorial-art          3 p.12  Schillinger                ok
+agree 56 of 56

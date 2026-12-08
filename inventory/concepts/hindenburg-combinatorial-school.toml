@@ -1,0 +1,20 @@
+id = "hindenburg-combinatorial-school"
+label = "Hindenburg's combinatorial school"
+aliases = ["Hindenburg's Combinatorial School", "kombinatorische Schule"]
+type = "historical-note"
+summary = """C. F. Hindenburg and about a dozen followers (Leipzig, 1776-c.1800) who promoted combinatorial lists and formalism; they found Algorithm 7.2.1.4H, rediscovered Narayana's Algorithm 7.2.1.2L, and contributed Rothe's Morse-sequence successor and Klugel's permutation method (later Ord-Smith's), but little new mathematics, and gave combinatorics a bad name."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "history", text = "Hindenburg invented Algorithm 7.2.1.4H (partitions into m parts) and rediscovered Narayana's Algorithm 7.2.1.2L for multiset permutations; his 1776 booklet gave combinatorial meaning to decimal digits and ended with tables of 0000-9999.", at = "pf4b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.21 (pp.21-22)" },
+  { kind = "history", text = "His 1796 Sammlung called de Moivre's multinomial theorem the most important proposition in analysis; Rothe's successor rule for Morse code sequences and Burkhardt's listing by number of dashes served to enumerate continuant terms; on its p.53 Klugel gave the permutation listing now called Ord-Smith's algorithm (7.2.1.2, Eqs. (23)-(26)).", at = "pf4b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.22" },
+  { kind = "history", text = "Mittag-Leffler later shelved the school's work as 'Dekadenter'; Ettingshausen's Die combinatorische Analysis (1826) was the first text to treat generation methods perspicuously (lexicographic principles, permutations, combinations, partitions).", at = "pf4b:p22", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.22" },
+]
+relations = [
+  { rel = "attributed-to", to = "person:carl-friedrich-hindenburg", standing = "observed", evidence = "pf4b:7.2.1.7 p.21: founder of the school (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "01A50", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of mathematics in the 18th century' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.21-22: Leipzig, 1776-1800; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "05-03", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.21-22: a school of combinatorial analysis; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""

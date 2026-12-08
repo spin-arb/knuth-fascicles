@@ -1,0 +1,23 @@
+id = "llull-combinatorial-art"
+label = "Llull's combinatorial art (ars combinatoria)"
+aliases = ["Ars Magna", "Llullian circles", "Lullian art", "ars combinatoria"]
+type = "historical-note"
+summary = """Ramon Llull's method (c. 1274 onward) of identifying basic principles, coding them by letters and contemplating all their pairwise and triple combinations, drawn as complete graphs, stair-step charts and movable concentric wheels; extended by Kircher (1669) to complete bipartite graphs and echoed in Schillinger's musical system."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "history", text = "Ars Compendiosa Inveniendi Veritatem (c. 1274): sixteen attributes of God give C(16,2) = 120 short essays; seven virtues and seven vices give C(14,2) = 91 subchapters; other chapters split into 28, 105, 6 and 120. Wibold's 56 virtues would have needed C(56,2) = 1540.", at = "pf4b:p8", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.8 (pp.8-9); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 120, 91, 28, 105, 6, 1540" },
+  { kind = "construction", text = "Fig. 44 (1280) draws the sixteen letter-coded attributes as the complete graph K16 and the virtues and vices as two independent K7s; Fig. 45 (c. 1325) reduces to nine (B..K) with the C(9,2) = 36 pairs in a stair-step chart, triangles as three-valued logics, and a vertical table that exercise 11 deciphers as the C(6,3) = 20 combinations of (b,c,d,B,C,D) in lexicographic order, with two typographic errors.", at = "pf4b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.9 (Figs. 44-45; answer 11 pp.29-30); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: 36 and 20" },
+  { kind = "history", text = "Movable concentric wheels let several letter sets be combined at once; Kircher's Ars Magna Sciendi (1669) added five wheels and drew complete bipartite graphs K(m,n) (Fig. 46, K(9,9)).", at = "pf4b:p11", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.11 (Fig. 46)" },
+  { kind = "example", text = "Schillinger's System of Musical Composition (1946), the most extensive modern Llull-like work, lists the 24 permutations of {a,b,c,d} in plain-changes order and gives (13), a universal cycle of 2-combinations of {0,...,6}: an Eulerian trail in K7 using each of the 21 pairs once.", at = "pf4b:p12", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.12 (display (13)); recomputed in research/inventory/pf4b-history-concepts/data/recompute.txt: the 21 cyclically adjacent pairs of (13) are all distinct and exhaust the 2-subsets of 7" },
+]
+relations = [
+  { rel = "attributed-to", to = "person:ramon-llull", standing = "observed", evidence = "pf4b:7.2.1.7 p.8: c. 1232-1316 (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "exemplifies", to = "combination", standing = "observed", evidence = "pf4b:7.2.1.7 p.8: systematic contemplation of all pairs and triples (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "01A35", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of mathematics in Late Antiquity and medieval Europe' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.8-11: Llull's 13th-14th century works; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "05-03", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.8-12: combinations as a method of inquiry; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "00A65", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Mathematics and music' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.12: Schillinger's combinatorial composition; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""

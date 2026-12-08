@@ -1,0 +1,102 @@
+== Morse code sequences
+count of m-beat sequences equals F(m+1) for m = 1..15: ok
+m = 7: Prakrta Paingala unranking k = 1..21 is a bijection onto the 21 sequences
+  k=1..21: .--- -.-- ...-- --.- ..-.- .-..- -...- .....- ---. ..--. .-.-. -..-. ....-. .--.. -.-.. ...-.. --... ..-... .-.... -..... .......
+  equals colex order with long < short (compare from the right): True
+  5th element: d = 21 - 5 = 16 = F7+F4 -> ..-.-
+rank(unrank(k)) = k for every m <= 12: ok
+ex.3: F31 = 1346269 ; F31 - 10^6 = 346269 = F28+F22+F20+F18+F16+F14+F9 (answer p.28 prints F28+F22+F20+F18+F16+F14+F9)
+  millionth 30-beat meter: .......-...-----....-.. ; rank back: 1000000
+  F31 - (F5+F8+F10+F16+F18+F27+F30) = 314159 (answer p.28: 314159)
+continuant K(x1..xn) has F(n+1) terms for n = 1..14: True
+
+== yamatarajabhanasalagam
+quantities forced by (3): SLLLSLSSSL (la short, gam long)
+eight windows distinct and exhaustive: True
+
+== Algorithm 7.2.1.7N
+n=7, q=3: 44 compositions; equal to the list printed in answer 16 (p.30): True
+for q <= 5, n <= 15: visits every composition with parts <= q exactly once, in decreasing lexicographic order
+V_n = F^(q)_(n+q-1) for q = 2..5, n = 1..15: True
+  answer 17 relation X_n = V_0+...+V_n : True
+  answer 17 relation X_n = X_(n-1)+...+X_(n-q)+1 : True
+  answer 17 relation Y_n = X_(n-q) : True
+  answer 17 relation #(r=0 at N2) = V_(n-q) : True
+
+== Seki's permutation rule
+n=3 original rule: alive all even, dead all odd, all n! covered: True; alive∩dead = 0
+n=4 original rule: alive all even, dead all odd, all n! covered: True; alive∩dead = 0
+n=5 original rule: alive all even, dead all odd, all n! covered: False; alive∩dead = 60
+n=6 original rule: alive all even, dead all odd, all n! covered: False; alive∩dead = 360
+n=5 basic permutations: 12345 14523 15432 13254 12453 15324 13542 14235 12534 13425 14352 15243
+  same set as the twelve basic permutations of answer 7: True
+n=3 patched rule (answer 8: ends exchanged, middle rotated): exact even/odd split of all n!: True
+n=4 patched rule (answer 8: ends exchanged, middle rotated): exact even/odd split of all n!: True
+n=5 patched rule (answer 8: ends exchanged, middle rotated): exact even/odd split of all n!: True
+n=6 patched rule (answer 8: ends exchanged, middle rotated): exact even/odd split of all n!: True
+n=7 patched rule (answer 8: ends exchanged, middle rotated): exact even/odd split of all n!: True
+n=8 patched rule (answer 8: ends exchanged, middle rotated): exact even/odd split of all n!: True
+
+== Ludus Clericalis
+56 rolls: 56 ; multiplicity classes (ways out of 216 -> number of rolls): {1: 6, 3: 30, 6: 20}
+56 H_56 = 258.24 ; 216 H_216 = 1286.24
+expected rolls (Poissonised integral, Simpson to t=8000): 546.56 ; ratio to 216 H_216 = 0.425
+love + humility, chastity + intelligence: pairs whose six dice total 21 are complementary triples (7-x)
+
+== tot-tibi (Proteus verse)
+permutations of the eight words admitting a hexameter scansion: 3312 (Bernoulli 3312; answer 21 total 3312)
+  scansion kinds (tibi, Virgo, 5th foot starts mid-word): (('SS', 'LL', False),) -> 1704
+  scansion kinds (tibi, Virgo, 5th foot starts mid-word): (('SS', 'LL', False), ('SS', 'LS', False)) -> 600
+  scansion kinds (tibi, Virgo, 5th foot starts mid-word): (('SS', 'LL', True),) -> 456
+  scansion kinds (tibi, Virgo, 5th foot starts mid-word): (('SL', 'LS', False),) -> 432
+  scansion kinds (tibi, Virgo, 5th foot starts mid-word): (('SS', 'LL', True), ('SS', 'LS', True)) -> 120
+  verse  107 scans: True; tibi as ['SS']
+  verse  270 scans: True; tibi as ['SS']
+  verse  329 scans: True; tibi as ['SL']
+  verse  384 scans: True; tibi as ['SS']
+  verse  725 scans: True; tibi as ['SS']
+  verse  949 scans: True; tibi as ['SS']
+  verse 1022 scans: True; tibi as ['SL']
+  verse   19 scans: True; tibi as ['SS']
+Dresden verse, with assumed quantities Dant/jam/ceu/sol/dat long, tria SS, Dresdae LL, lumina LSS, lucem LL: 24480 (answer 20: 24480)
+
+== set partitions, genji-ko, indecomposable
+Bell numbers n=1..9: [1, 2, 5, 15, 52, 203, 877, 4140, 21147] (Bell 5 = 52; Bell 11 = see below )
+indecomposable a_n, n=1..9: [1, 1, 2, 6, 22, 92, 426, 2146, 11624] (answer 26: 1,1,2,6,22,92,426)
+indecomposable and complete a'_n: [0, 1, 1, 3, 9, 33, 135, 609, 2985] (answer 26: 0,1,1,3,9,33,135)
+noncrossing partitions n=1..8: [1, 2, 5, 14, 42, 132, 429, 1430] (5 -> 42 = C_5)
+Bell(11) = 678570 (Arima's problem 56: answer n = 11 for 678570)
+A(z) B(z) = B(z) - 1: True
+z (B(z) - 1) / (1 + z B(z)) coefficients: [0, 0, 1, 1, 3, 9, 33, 135, 609] vs a'_n [0, 0, 1, 1, 3, 9, 33, 135, 609]
+5-line schemes complete+indecomposable+not single block: 8 ['124|35', '125|34', '134|25', '135|24', '13|245', '145|23', '14|235', '15|234']
+  contains 14|235: True
+
+== Wallis factorizations of a^3 b^2 c
+Wallis's list: 52 factorizations, 52 distinct
+answer 28's rule (divisors by number of prime factors then colex; first factor in decreasing order; rest with first factor <= it): 52 factorizations
+  same sequence as Wallis's list: True
+  divisor order numerical when (a,b,c) = (7,11,13): True
+
+== partition orders and Boscovich
+(31) de Montmort is the reverse of Algorithm P's order: True
+(32) Boscovich is the reverse of Algorithm P's order: True
+(30) de Moivre is increasing colex (parts nonincreasing, compared from the right):  True
+partitions of 20 into parts 1, 7, 10 by the successor rule: [(0, 0, 20), (0, 1, 13), (0, 2, 6), (1, 0, 10), (1, 1, 3), (2, 0, 0)]
+answer 32's successor rule visits every partition of n into {1,7,10} exactly once, n = 1..299: True
+
+== Llull and Schillinger
+C(16,2), C(14,2), C(8,2), C(15,2), C(4,2), C(56,2), C(9,2), C(6,3): [120, 91, 28, 105, 6, 1540, 36, 20]
+Schillinger's cycle (13): 21 cyclic adjacent pairs all distinct and = all 2-subsets of 7: True
+
+== odds and ends
+14! = 87178291200 ; Mersenne's m14 = 8778291200 (answer 6)
+64! = 1.269e+89
+al-Samaw'al: C(10,6) = 210
+  his solution gives the printed right-hand sides 65, 70, 75, 91, 100: [65, 70, 75, 91, 100]
+Yang Hsiung: 3^4 tetragrams = 81 ; 3*3*3*3*9 appraisals = 729
+
+== King Wen order (hexagram values from the saved OEIS A102241 answer; top line = 2^5)
+64 distinct values covering 0..63: True
+reflection-symmetric hexagrams (by King Wen number): [1, 2, 27, 28, 29, 30, 61, 62]
+each odd-numbered hexagram is followed by its top-bottom reflection, or (if symmetric) its complement: True {'reflection': 28, 'complement': 4}
+hexagram 1 pure yang, 2 pure yin, 64 has yang on top: True True True

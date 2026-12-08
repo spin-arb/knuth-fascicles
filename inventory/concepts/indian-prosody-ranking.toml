@@ -1,0 +1,24 @@
+id = "indian-prosody-ranking"
+label = "Ranking and unranking of poetic meters (Indian prosody)"
+aliases = ["Pingala's prastara", "uddishta and nashta", "Chandahsastra enumeration", "Kedara's listing of meters"]
+type = "historical-note"
+summary = """Pingala's Chandahsastra (before A.D. 400) gave procedures to find the index of any n-syllable pattern of short and long syllables and the pattern of any index, the earliest known ranking and unranking of binary n-tuples; Kedara (8th century) gave a step-by-step listing procedure, possibly the first explicit algorithm for combinatorial generation."""
+defined_in = ["pf4b:7.2.1.7"]
+occurs_in = []
+content = [
+  { kind = "history", text = "Sanskrit syllables are short or long; Vedic verses have n syllables per line (n <= 8 typically), so prosodists classified all 2^n patterns. Pingala's Chandahsastra (written before A.D. 400, date uncertain) explained how to rank a pattern and unrank an index, going beyond Yang Hsiung's ranking-only scheme; his methods were also related to exponentiation (Algorithm 4.6.3A).", at = "pf4b:p1", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.1 (pp.1-2)" },
+  { kind = "history", text = "Kedara's Vrttaratnakara (thought to be 8th century) gave a step-by-step listing of all n-tuples of shorts and longs, essentially Algorithm 7.2.1.1M for radix 2; perhaps the first explicit algorithm for combinatorial sequence generation.", at = "pf4b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.2" },
+  { kind = "history", text = "Pingala's code names for the eight three-syllable meters (3) are memorised through the nonsense word yamatarajabhanasalagam (see that record).", at = "pf4b:p2", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.2 (display (3))" },
+  { kind = "history", text = "Of all pre-computer authors surveyed, only Kedara and Narayana explained a way of passing directly from one pattern to its successor without auxiliary tables.", at = "pf4b:p21", standing = "observed", evidence = "sources/registry.tsv:fasc4b.ps.gz p.21" },
+]
+relations = [
+  { rel = "variant-of", to = "algorithm-7-2-1-1m", standing = "observed", evidence = "pf4b:7.2.1.7 p.2: Kedara's procedure is essentially Algorithm 7.2.1.1M with radix 2 (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "applied-to", to = "morse-code-sequence", standing = "provisional", evidence = "pf4b:7.2.1.7 p.2: the m-beat ranking of Prakrta Paingala extends the n-syllable ranking (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "attributed-to", to = "person:pingala", standing = "observed", evidence = "pf4b:7.2.1.7 p.1: Chandahsastra (sources/registry.tsv:fasc4b.ps.gz)" },
+  { rel = "attributed-to", to = "person:kedara", standing = "observed", evidence = "pf4b:7.2.1.7 p.2: Vrttaratnakara (sources/registry.tsv:fasc4b.ps.gz)" },
+]
+facets = [
+  { scheme = "msc2020", code = "01A32", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of Indian mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) pp.1-2: Pingala, Kedara and Prakrta Paingala; match strength is a classification judgement, not yet second-read" },
+  { scheme = "msc2020", code = "05-03", match = "broadMatch", standing = "provisional", evidence = "code and label 'History of combinatorics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf4b (sources/registry.tsv:fasc4b.ps.gz, sha256 95204027…) p.1: ranking and unranking of binary n-tuples in antiquity; match strength is a classification judgement, not yet second-read" },
+]
+merged_into = ""
