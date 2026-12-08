@@ -1,14 +1,13 @@
-id = "fascicle-inventory--printed-mcr-unit-mirror"
+id = "open-questions--pf14a-ex16-tchoukaillon-graphs"
 holder = "claude-code"
-instance = "2d954dc26414db53"
-session = "7c8ad6bc8ae2"
-claimed_at = "2026-12-08T11:53:28+00:00"
-expires = "2026-12-08T14:53:28+00:00"
-owned_paths = ["research/inventory/printed-mcr-unit-mirror/", "inventory/units/v4a/7.1.1.toml", "inventory/units/v4a/7.1.3.toml", "inventory/units/v4a/7.2.1.2.toml", "inventory/units/v4a/7.2.1.3.toml", "inventory/units/v4a/7.2.1.4.toml", "inventory/units/v4a/7.2.1.5.toml", "inventory/units/v4a/7.2.1.6.toml", "inventory/units/v4b/7.2.2.toml", "inventory/units/v4b/7.2.2.1.toml", "inventory/units/v4b/7.2.2.2.toml", "inventory/units/v4f0/7.toml", "inventory/units/v4f0/7.1.1.toml", "inventory/units/v4f1/7.1.3.toml", "inventory/units/v4f2/7.2.1.2.toml", "inventory/units/v4f3/7.2.1.3.toml", "inventory/units/v4f3/7.2.1.4.toml", "inventory/units/v4f3/7.2.1.5.toml", "inventory/units/v4f4/7.2.1.6.toml", "inventory/units/v4f5/7.2.2.toml", "inventory/units/v4f5/7.2.2.1.toml", "inventory/units/v4f6/7.2.2.2.toml", "inventory/units/v4f7/7.2.2.3.toml"]
-mechanisms = ["concept-locators:mcr-unit-mirror"]
-programmes = ["fascicle-inventory"]
-question = "Mirror the printed locators added by printed-mcr-concept-locators into the 22 printed unit records defines/uses lists (unit-concept-backfill rule), so concept and unit stay mutual."
-draws_on = ["research/inventory/unit-concept-backfill@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"]
-checkpoint = "claude/project-thread-ayj41j"
+instance = "e69269c0cfe6631c"
+session = "aa2f55497f1f"
+claimed_at = "2026-12-08T11:57:17+00:00"
+expires = "2026-12-08T19:57:17+00:00"
+owned_paths = ["research/open-questions/pf14a-ex16-tchoukaillon-graphs/"]
+mechanisms = ["oq:pf14a:ex-16"]
+programmes = ["open-questions"]
+question = "pf14a exercise 16 [46]: does a Tchoukaillon graph (one that may drive Hopcroft-Karp Algorithm H to satisfy exercise 15(a)'s equal-length, minimum-SAP assumption every round) exist for every s? Formalise the condition, verify answer 15(d)'s s=16 example mechanically, establish free literature status, and search small s computationally."
+checkpoint = "claude/project-thread-lpvrb3"
 base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
 released = false
