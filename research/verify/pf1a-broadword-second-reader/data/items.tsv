@@ -1,0 +1,25 @@
+key	concept	index	kind	at	evidence_head
+binary-logarithm-function#6	binary-logarithm-function	6	theorem	pf1a:p11	derived by fascicle-inventory--broadword-operative-readback; checked in research
+bit-permutation-by-delta-swaps#2	bit-permutation-by-delta-swaps	2	method	pf1a:p13	editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.13 (71), p.14-
+bytewise-comparison#8	bytewise-comparison	8	limitation	pf1a:p86	research/inventory/swar-byte-comparison/tools/swar.py, run in data/swar-run.txt;
+bytewise-comparison#9	bytewise-comparison	9	theorem	pf1a:p86	research/inventory/swar-byte-comparison/tools/swar.py: exhaustive for (b,n) = (3
+bytewise-comparison#10	bytewise-comparison	10	limitation	pf1a:p21	research/inventory/swar-byte-comparison/tools/swar.py: every byte value at every
+bytewise-comparison#11	bytewise-comparison	11	data	pf1a:p21	research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (dat
+fredman-willard-msb#3	fredman-willard-msb	3	data	pf1a:p22	derived by fascicle-inventory--broadword-operative-readback; checked in research
+nim-multiplication#3	nim-multiplication	3	formula	pf1a:p72	research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt 
+nim-multiplication#6	nim-multiplication	6	assumption	pf1a:p72	research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt 
+nim-multiplication#8	nim-multiplication	8	formula	pf1a:p73	research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt
+nim-multiplication#11	nim-multiplication	11	data	pf1a:p73	research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt
+nim#5	nim	5	data	pf1a:p52	research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt
+nim#6	nim	6	formula	pf1a:p52	research/inventory/nim-field-operative/tools/nimfield.py; data/readback-run.txt
+permutation-network#4	permutation-network	4	method	pf1a:p14	editorial reconstruction from sources/registry.tsv:fasc1a.ps.gz p.14-15 and p.80
+permutation-network#7	permutation-network	7	example	pf1a:p14	derived by research/inventory/benes-operative-readback/tools/benes.py from the p
+ruler-function#5	ruler-function	5	theorem	pf1a:p10	derived by fascicle-inventory--broadword-operative-readback; checked in research
+ruler-function#6	ruler-function	6	history	pf1a:p10	derived by fascicle-inventory--broadword-operative-readback; checked in research
+scattered-accumulator#2	scattered-accumulator	2	data	pf1a:p19	derived by fascicle-inventory--broadword-operative-readback; checked in research
+sideways-addition#4	sideways-addition	4	data	pf1a:p11	derived by fascicle-inventory--broadword-operative-readback; checked in research
+sideways-addition#5	sideways-addition	5	limitation	pf1a:p33	full-text search of the pdftotext layer of sources/registry.tsv:fasc1a.ps.gz by 
+swar#6	swar	6	data	pf1a:p19	research/inventory/swar-byte-comparison/tools/swar.py, 59 of 59 checks pass (res
+zero-byte-test#2	zero-byte-test	2	data	pf1a:p20	derived by fascicle-inventory--broadword-operative-readback; checked in research
+zero-byte-test#3	zero-byte-test	3	formula	pf1a:p21	derived by fascicle-inventory--broadword-operative-readback; checked in research
+zero-byte-test#4	zero-byte-test	4	limitation	pf1a:p86	derived by fascicle-inventory--broadword-operative-readback; checked in research
