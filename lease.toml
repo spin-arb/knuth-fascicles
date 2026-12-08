@@ -11,4 +11,4 @@ question = "Are the archival files err1-2e, err2-2e and err3-1e errata to a prin
 draws_on = ["frontier/claims/errata-v2-v3-earlier-changes.toml@44dc47e4476578c2d2fb887d2180803e8e4cd492"]
 checkpoint = "claude/project-thread-46x65q"
 base = "44dc47e4476578c2d2fb887d2180803e8e4cd492"
-released = false
+released = true
