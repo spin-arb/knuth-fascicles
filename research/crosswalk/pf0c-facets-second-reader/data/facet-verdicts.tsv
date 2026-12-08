@@ -1,0 +1,45 @@
+concept	scheme	code	match	verdict	new_match	page	note
+algorithm-7-1-2l	msc2020	68W01	broadMatch	agree		p.4	Algorithm L is an exhaustive algorithm computing L(f) for every normal truth table by building lists of functions of each length; a general-algorithms class is broader
+algorithm-7-1-2l	msc2020	06E30	relatedMatch	agree		p.4	its objects are normal Boolean functions of n variables represented by truth tables
+binary-decoder	msc2020	94C11	relatedMatch	agree		p.13	'electrical engineers call this function an n-to-2^n binary decoder', built from 2^n AND gates by divide and conquer
+binary-decoder	wikidata	Q745243	closeMatch	agree		p.13	the n-to-2^n binary decoder converting n bits into 2^n bits of which exactly one is 1; the record adds its cost t(n) and the multiplexer use
+binary-decoder	wikipedia	en:Binary_decoder	closeMatch	agree		p.13	the n-to-2^n binary decoder converting n bits into 2^n bits of which exactly one is 1
+boolean-chain	msc2020	68Q06	closeMatch	agree		p.0, p.1	a Boolean chain is a straight-line computation that 'corresponds naturally to electronic circuits', gates of fan-in 2 and unlimited fan-out; C(f) is its combinational complexity
+boolean-chain	msc2020	06E30	relatedMatch	agree		p.0, p.4	chains evaluate Boolean functions of n variables, normalised via f(0,...,0)
+boolean-chain	msc2020	94C11	relatedMatch	agree		p.1	electrical engineers draw the chains as circuit diagrams of gates; the book sets hardware constraints aside
+boolean-chain	wikidata	Q837479	closeMatch	agree		p.1	'our Boolean chains boil down to circuits in which all gates have fan-in 2 and unlimited fan-out'
+boolean-chain	wikipedia	en:Boolean_circuit	closeMatch	agree		p.1	'our Boolean chains boil down to circuits in which all gates have fan-in 2 and unlimited fan-out'
+boolean-chain	wikidata	Q1055112	relatedMatch	agree		p.1, p.5	the cost C(f) is called combinational complexity; Table 1 tabulates it for n = 4
+boolean-chain	wikipedia	en:Circuit_complexity	relatedMatch	agree		p.1, p.5	the cost C(f) is called combinational complexity; Table 1 tabulates it for n = 4
+boolean-complexity-lower-bounds	msc2020	68Q17	closeMatch	disagree	broadMatch	p.26, p.28, p.29	the concept is lower bounds on the cost of Boolean chains (Blum's 3n, Red'kin, Stockmeyer-Meyer, Razborov's monotone bound); 68Q17 covers lower bounds in every model plus completeness and approximation hardness, so it is broader, not close
+boolean-complexity-lower-bounds	msc2020	68Q06	relatedMatch	agree		p.26, p.29	the bounds are on combinational complexity, the circuit-complexity measure of chains
+cost-seven-s-box	msc2020	94A60	relatedMatch	agree		p.33	exercise 58: 4x4-bit S-boxes 'are used as components of well-known cryptographic systems such as the Russian standard GOST 28147 (1989)'
+cost-seven-s-box	msc2020	06E30	relatedMatch	agree		p.33	each S-box is a sequence of four Boolean functions f1..f4 of x1..x4, here all of cost 7
+cost-seven-s-box	wikidata	Q748364	narrowMatch	disagree	broadMatch	p.33	the concept is the S-boxes of exercise 58 whose four coordinates all cost 7, a special class of 4x4-bit S-boxes; the substitution-box item is the general notion, broader than the concept, so the SKOS direction is broadMatch (inventory/README.md: broadMatch says the external entry is broader)
+cost-seven-s-box	wikipedia	en:S-box	narrowMatch	disagree	broadMatch	p.33	as for the Wikidata item: the S-box article is the general notion, broader than the cost-7 class of exercise 58
+footprint-heuristic	msc2020	68W01	broadMatch	agree		p.5, p.17	the footprint heuristic extends Algorithm L with upper bounds U(f) and footprints; greedy footprints synthesise chains
+footprint-heuristic	msc2020	94C11	relatedMatch	agree		p.16, p.17	applied to the seven-segment display logic, one 22-step chain for segments a..g
+full-adder	msc2020	94C11	relatedMatch	agree		p.11	'electrical engineers traditionally call a circuit for (21) a full adder'; half adder likewise
+full-adder	msc2020	68Q06	relatedMatch	agree		p.11, p.12	multiple-output cost C(z1z0) = 5 and the 5n-3 cost of n-bit addition, with O(log n)-depth circuits
+full-adder	wikidata	Q376953	closeMatch	agree		p.11, p.12	full and half adders and their chaining into n-bit binary addition; the record also carries sideways addition built from them
+full-adder	wikipedia	en:Adder_(electronics)	closeMatch	agree		p.11, p.12	full and half adders and their chaining into n-bit binary addition
+functional-decomposition	msc2020	94C11	relatedMatch	agree		p.21, p.22	Ashenhurst's disjoint decomposition f = g(y, h(z)) and the Shen-McKellar-Weiner test (IEEE Transactions C-20), switching-circuit design
+functional-decomposition	msc2020	06E30	relatedMatch	agree		p.21, p.22	decomposition of a Boolean function tested on its 2^k x 2^(n-k) truth-table array
+functional-decomposition	wikidata	Q5215396	relatedMatch	agree		p.21, p.22	the general notion of expressing a function through simpler functions; the record is its Boolean disjoint (Ashenhurst) form
+functional-decomposition	wikipedia	en:Functional_decomposition	relatedMatch	agree		p.21, p.22	the general notion of expressing a function through simpler functions; the record is its Boolean disjoint (Ashenhurst) form
+minimum-memory-computation	msc2020	68Q06	relatedMatch	agree		p.5, p.6	evaluation in n registers by steps x_j <- x_j op x_k; Cm(f) versus the chain cost C(f)
+minimum-memory-computation	msc2020	06E30	relatedMatch	agree		p.6	backward computation on truth tables of Boolean functions
+partial-boolean-function	msc2020	06E30	relatedMatch	agree		p.18	truth tables with asterisks for inputs that never arise
+partial-boolean-function	msc2020	94C11	relatedMatch	agree		p.18	'a quaint term that could only have been invented by an electrical engineer'; seven-segment logic with don't-cares
+partial-boolean-function	wikidata	Q849185	closeMatch	agree		p.18	'Asterisks in truth tables are generally known as don't-cares'
+partial-boolean-function	wikipedia	en:Don't-care_term	closeMatch	agree		p.18	'Asterisks in truth tables are generally known as don't-cares'
+theorem-7-1-2l	msc2020	68Q06	broadMatch	agree		p.15	Theorem L: the cost C(n) of the most expensive n-variable functions is asymptotically 2^n/n (Shannon-Lupanov), a circuit-complexity result
+theorem-7-1-2l	msc2020	68Q17	relatedMatch	agree		p.15, p.16	the lower half (39) is a lower bound, proved from Theorem S; the upper half is a construction
+theorem-7-1-2s	msc2020	68Q17	broadMatch	agree		p.13, p.14	Theorem S: almost every Boolean function costs more than 2^n/n, a counting lower bound
+theorem-7-1-2s	msc2020	68Q06	relatedMatch	agree		p.13, p.14	the bound is on Boolean chain cost, counted via permuted normal chains
+tic-tac-toe-boolean-player	msc2020	91A46	relatedMatch	agree		p.19, p.21	a Boolean machine playing tic-tac-toe optimally from x1..x9, o1..o9; the game is combinatorial, the record is a chain design
+tic-tac-toe-boolean-player	msc2020	94C11	relatedMatch	agree		p.19, p.21	variables govern lamps; a 396-gate design, 445 gates when corrected (exercise 65)
+tic-tac-toe-boolean-player	wikidata	Q210339	relatedMatch	agree		p.19	the game itself, which the chain plays
+tic-tac-toe-boolean-player	wikipedia	en:Tic-tac-toe	relatedMatch	agree		p.19	the game itself, which the chain plays
+top-down-bottom-up-chain-search	msc2020	68Q06	relatedMatch	agree		p.7	exact C(f) from top-down, bottom-up and special chains
+top-down-bottom-up-chain-search	msc2020	68R05	broadMatch	agree		p.7	exhaustive listing of special chains (25 for n = 4, r = 6) and 5^r operator assignments, a combinatorial search
