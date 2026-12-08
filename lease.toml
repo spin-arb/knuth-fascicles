@@ -11,4 +11,4 @@ question = "Second reading of the provisional MSC2020 placements written by miss
 draws_on = ["research/inventory/missing-concept-records/@e668a14d8a304a590877a8f5ff6f1533685dff79"]
 checkpoint = "claude/project-thread-nhdckb"
 base = "e668a14d8a304a590877a8f5ff6f1533685dff79"
-released = false
+released = true
