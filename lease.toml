@@ -10,4 +10,4 @@ programmes = ["open-questions"]
 question = "pf5b exercises 46 and 48 and answer 48's ternary n=6 case: maximum commafree codes (binary n=12, m=5 n=4, m=3 n=6). What do free sources establish since the 2019 draft, and can independent SAT/search reproduce codes of the reported sizes (334, 139, 113) under a separately validated commafree checker?"
 checkpoint = "claude/project-thread-iqv3nn"
 base = "27f536c9814102a6274e9020b956974073e4e192"
-released = false
+released = true
