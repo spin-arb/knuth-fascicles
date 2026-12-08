@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 186 investigations: their recorded findings (808), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 187 investigations: their recorded findings (815), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 186
-- **Recorded findings**: 808
-- **Tool files**: 524
+- **Investigations**: 187
+- **Recorded findings**: 815
+- **Tool files**: 527
 - **Cited by concept records**: 67
 
 ## classification-crosswalk
@@ -189,6 +189,7 @@ The canonical records cite the investigations that established them. Each invest
 | Investigation | Findings | Tools | Concepts citing |
 |---|---|---|---|
 | [pf14a-ex16-tchoukaillon-graphs](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf14a-ex16-tchoukaillon-graphs/) | 4 observation, 2 result, 1 obstruction, 1 conjecture | 6 | – |
+| [pf5b exercises 46 and 48: maximum commafree codes](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf5b-ex48-commafree-max/) | 4 computation, 2 observation, 1 obstruction | 3 | – |
 | [pf8a-ex225-sb-m3](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf8a-ex225-sb-m3/) | 3 observation, 1 oracle, 1 operation, 1 conjecture | 6 | – |
 | [pf8a-ex225-sb3-lean-rerun](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf8a-ex225-sb3-lean-rerun/) | 5 observation, 1 obstruction | – | – |
 | [pf9b-ex40-pdi-counts](https://spin-arb.github.io/knuth-fascicles/research/open-questions/pf9b-ex40-pdi-counts/) | 4 observation, 1 operation, 1 oracle | 2 | – |
