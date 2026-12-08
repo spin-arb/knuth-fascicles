@@ -1,0 +1,13 @@
+id = "ontology-design--unit-lineage"
+holder = "claude-code"
+instance = "cab1c4f179ddd7f4"
+session = "abfe240bb5e4"
+claimed_at = "2026-12-08T12:57:52+00:00"
+expires = "2026-12-08T16:57:52+00:00"
+owned_paths = ["research/ontology/unit-lineage/", "research/inventory/unit-lineage/", "inventory/README.md", "inventory/units/v1/", "inventory/units/v2/", "inventory/units/v3/", "inventory/units/v4a/", "inventory/units/v4b/", "inventory/units/pf0b/", "inventory/units/pf0c/", "inventory/units/pf1a/", "inventory/units/pf1b/", "inventory/units/pf2a/", "inventory/units/pf2b/", "inventory/units/pf3a/", "inventory/units/pf3b/", "inventory/units/pf4a/", "inventory/units/pf4b/", "inventory/units/pf7a/", "inventory/units/pf8a/", "inventory/units/pf8b/", "inventory/units/pf9b/", "inventory/units/pf9c/", "inventory/units/pf12a/", "inventory/units/pf14a/", "inventory/units/v4f2/", "inventory/units/v4f7/", "inventory/units/v1f1/"]
+mechanisms = ["ontology:unit-lineage"]
+programmes = ["ontology-design", "fascicle-inventory"]
+question = "Draft, fascicle and hardcover lineage between units is recorded inconsistently (incorporated_into sometimes skipping the printed fascicle; 'unknown' for terminal, pending and undetermined alike; '' for v1-v3; undocumented draft_predecessor/fascicle_predecessor/aligned_from). Can one documented rule (immediate next stage; locator | none | pending | unknown; backward fields as checked inverses) hold every existing unit record, migrated and validated in one contribution?"
+checkpoint = "claude/project-thread-6cy51r"
+base = "27f536c9814102a6274e9020b956974073e4e192"
+released = false
