@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "2a55bbffb991f202fe3a43914d7bbe75e0db21ff",
+ "generated_from": "66f125d9c8b2d87a53834d18f93166787b581a3d",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -137996,15 +137996,15 @@
      "scheme": "msc2020",
      "code": "90C09",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "90C39",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -138100,15 +138100,15 @@
      "scheme": "msc2020",
      "code": "05A15",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68R05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -138205,15 +138205,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68W40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -138296,15 +138296,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68W40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -138400,15 +138400,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68W40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -138470,15 +138470,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68P10",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -146749,8 +146749,8 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -146833,8 +146833,8 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -146940,8 +146940,8 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -147024,15 +147024,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -147122,15 +147122,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -147205,15 +147205,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "16Y60",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Semirings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Semirings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "wikidata",
@@ -147311,15 +147311,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68W40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -147396,8 +147396,8 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -147718,22 +147718,22 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -149214,15 +149214,15 @@
      "scheme": "msc2020",
      "code": "90C09",
      "match": "closeMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "90C10",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -149322,15 +149322,15 @@
      "scheme": "msc2020",
      "code": "03B05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -151415,15 +151415,15 @@
      "scheme": "msc2020",
      "code": "05C40",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "05C05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "oeis",
@@ -151481,8 +151481,8 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -154163,14 +154163,14 @@
      "code": "05A18",
      "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 05A18 covers partitions of a set into blocks, while family algebra is the algebra of families of subsets (union, join, meet, delta), which are not partitions; no narrower 05 code was found in the file, so no replacement is proposed (research/crosswalk/pf1b-msc-second-reader); left provisional"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -155716,15 +155716,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "wikidata",
@@ -157834,22 +157834,22 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -158405,8 +158405,8 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "wikidata",
@@ -158912,15 +158912,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06A07",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "oeis",
@@ -159429,15 +159429,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "wikidata",
@@ -163116,8 +163116,8 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -163842,15 +163842,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "wikidata",
@@ -163933,22 +163933,22 @@
      "scheme": "msc2020",
      "code": "90B25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Reliability, availability, maintenance, inspection in operations research' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Reliability, availability, maintenance, inspection in operations research' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "62N05",
      "match": "relatedMatch",
      "standing": "provisional",
-     "evidence": "code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "evidence": "code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 62N05 sits under 62Nxx Survival analysis and censored data (statistical inference on lifetimes), while the draft (pp.9-10) treats the reliability polynomial as an exact probability computed from the BDD by Boole's law of development, with no statistical estimation; 90B25, which 62N05 itself cross-references, already carries the placement (research/crosswalk/pf1b-msc-second-reader); left provisional"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -167488,8 +167488,8 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -168934,15 +168934,15 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169000,15 +169000,15 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169073,15 +169073,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169133,15 +169133,15 @@
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68P05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169202,15 +169202,15 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "05A05",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169269,15 +169269,15 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "94C11",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169328,8 +169328,8 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169394,15 +169394,15 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169454,15 +169454,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169549,15 +169549,15 @@
      "scheme": "msc2020",
      "code": "68Q17",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -169608,15 +169608,15 @@
      "scheme": "msc2020",
      "code": "68Q06",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68Q25",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -171716,15 +171716,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68R15",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -172066,15 +172066,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68P10",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "wikidata",
@@ -172939,15 +172939,15 @@
      "scheme": "msc2020",
      "code": "06E30",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "68R15",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "merged_into": "",
@@ -173162,15 +173162,15 @@
      "scheme": "msc2020",
      "code": "68P05",
      "match": "broadMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "msc2020",
      "code": "05A15",
      "match": "relatedMatch",
-     "standing": "provisional",
-     "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "standing": "observed",
+     "evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "scheme": "acm-ccs-2012",
@@ -218185,6 +218185,53 @@
     "research/crosswalk/oeis-named-sequences/tools/verify.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/"
+  },
+  {
+   "path": "research/crosswalk/pf1b-msc-second-reader/",
+   "programme": "classification-crosswalk",
+   "title": "Log: pf1b-msc-second-reader",
+   "log": "research/crosswalk/pf1b-msc-second-reader/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "subject": "pf1b-msc-placements",
+     "statement": "Of the 82 msc2020 facets on the 44 concept records first defined in pf1b:7.1.4, all 82 codes exist in the pinned MSC_2020.csv with the label each record quotes, and 80 placements pass a second reading of class scope and match strength; they are raised to observed. The 44 records use 23 codes, led by 06E30 (Boolean functions, 20 facets), 68P05 (Data structures, 16) and the 68Q complexity classes 68Q25, 68Q06 and 68Q17 (18 together).",
+     "standing": "observed",
+     "evidence": "data/mechanical.tsv; data/verdicts.tsv; MSC_2020.csv sha256 f7c88935…d3c78c"
+    },
+    {
+     "kind": "observation",
+     "subject": "family-algebra:05A18",
+     "statement": "Disputed and left provisional: 05A18 (Partitions of sets) does not cover Knuth's family algebra, whose objects are families of subsets combined by union, join, meet and delta (pf1b p.51, re-read; exercise 203, p.70 per the record), not partitions of a set into blocks. The file has no 05 class for algebras of set families; 06E30 (agreed) carries the placement meanwhile.",
+     "standing": "provisional",
+     "evidence": "data/verdicts.tsv; pf1b p.51 re-read; MSC_2020.csv 05A18, 05D05"
+    },
+    {
+     "kind": "observation",
+     "subject": "reliability-polynomial:62N05",
+     "statement": "Disputed and left provisional: 62N05 sits under 62Nxx (Survival analysis and censored data), statistical inference on lifetimes; the draft (pp.9-10) treats the reliability polynomial as an exact probability computed on the BDD by Boole's law of development. 90B25 (agreed), which 62N05 cross-references, carries the placement.",
+     "standing": "provisional",
+     "evidence": "data/verdicts.tsv; pf1b pp.9-10 re-read"
+    },
+    {
+     "kind": "observation",
+     "subject": "placements-checked-on-draft",
+     "statement": "Placements that turn on what the draft discusses were checked on its pages: 68W40 for Algorithm J (the draft counts its swaps, about n to 2.5n, and gives a cutoff speedup, p.42); 68Q17 for the master profile chart (finding the best ordering is NP-complete, p.38); 16Y60 for the sweeping generalisation (two associative operators with both distributive laws, p.10); 68R15 for beads (the draft itself calls a bead a primitive string, p.2); 06A07 for the monotone-function function (it counts monotone Boolean functions, p.22).",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc1b.ps.gz via the pf1b-bdd text route"
+    },
+    {
+     "kind": "next",
+     "subject": "pf1b-msc-disputes",
+     "statement": "A third reading, or the next crosswalk pass over Section 7.1.4, decides whether to drop 05A18 from family-algebra and 62N05 from reliability-polynomial; the second reading proposes no replacement code.",
+     "standing": "provisional",
+     "evidence": "this findings file"
+    }
+   ],
+   "tools": [
+    "research/crosswalk/pf1b-msc-second-reader/tools/second_read.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/crosswalk/pf1b-msc-second-reader/"
   },
   {
    "path": "research/crosswalk/pf4a-facets-confirm/",

@@ -991,6 +991,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:90C09",
+    "msc2020:90C39"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -998,8 +1002,8 @@
      "kf:code": "90C09",
      "kf:label": "Boolean programming",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1007,8 +1011,8 @@
      "kf:code": "90C39",
      "kf:label": "Dynamic programming",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Dynamic programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1108,6 +1112,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05A15",
+    "msc2020:68R05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -1115,8 +1123,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1124,8 +1132,8 @@
      "kf:code": "68R05",
      "kf:label": "Combinatorics in computer science",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics in computer science' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1244,6 +1252,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05",
+    "msc2020:68W40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -1251,8 +1263,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1260,8 +1272,8 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1379,6 +1391,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05",
+    "msc2020:68W40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -1386,8 +1402,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1395,8 +1411,8 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1496,6 +1512,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05",
+    "msc2020:68W40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -1503,8 +1523,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1512,8 +1532,8 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1631,6 +1651,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05",
+    "msc2020:68P10"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -1638,8 +1662,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -1647,8 +1671,8 @@
      "kf:code": "68P10",
      "kf:label": "Searching and sorting",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -12736,6 +12760,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -12743,8 +12770,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -12854,6 +12881,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -12861,8 +12891,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -12981,6 +13011,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -12988,8 +13021,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13099,6 +13132,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05",
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -13106,8 +13143,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13115,8 +13152,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13217,6 +13254,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q25",
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -13224,8 +13265,8 @@
      "kf:code": "68Q25",
      "kf:label": "Analysis of algorithms and problem complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13233,8 +13274,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -13336,6 +13377,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:16Y60"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -13343,8 +13388,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13352,8 +13397,8 @@
      "kf:code": "16Y60",
      "kf:label": "Semirings",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Semirings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Semirings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13465,6 +13510,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05",
+    "msc2020:68W40"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -13472,8 +13521,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13481,8 +13530,8 @@
      "kf:code": "68W40",
      "kf:label": "Analysis of algorithms",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13593,6 +13642,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -13600,8 +13652,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13935,7 +13987,12 @@
     "v4f1:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
    "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:94C11",
     "oeis:A007341"
    ],
    "kf:mapping": [
@@ -13945,8 +14002,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13954,8 +14011,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -13963,8 +14020,8 @@
      "kf:code": "94C11",
      "kf:label": "Switching theory, applications of Boolean algebras to circuits and networks",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -15940,6 +15997,12 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:closeMatch": [
+    "msc2020:90C09"
+   ],
+   "skos:broadMatch": [
+    "msc2020:90C10"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -15947,8 +16010,8 @@
      "kf:code": "90C09",
      "kf:label": "Boolean programming",
      "kf:match": "skos:closeMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -15956,8 +16019,8 @@
      "kf:code": "90C10",
      "kf:label": "Integer programming",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Integer programming' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -16043,6 +16106,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:03B05",
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -16050,8 +16117,8 @@
      "kf:code": "03B05",
      "kf:label": "Classical propositional logic",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Classical propositional logic' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -16059,8 +16126,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -18840,6 +18907,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:05C40",
+    "msc2020:05C05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -18847,8 +18918,8 @@
      "kf:code": "05C40",
      "kf:label": "Connectivity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Connectivity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -18856,8 +18927,8 @@
      "kf:code": "05C05",
      "kf:label": "Trees",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Trees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -18935,6 +19006,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q06"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -18942,8 +19016,8 @@
      "kf:code": "68Q06",
      "kf:label": "Networks and circuits as models of computation; circuit complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -22450,6 +22524,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -22458,7 +22535,7 @@
      "kf:label": "Partitions of sets",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:evidence": "code and label 'Partitions of sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 05A18 covers partitions of a set into blocks, while family algebra is the algebra of families of subsets (union, join, meet, delta), which are not partitions; no narrower 05 code was found in the file, so no replacement is proposed (research/crosswalk/pf1b-msc-second-reader); left provisional"
     },
     {
      "@type": "kf:Mapping",
@@ -22466,8 +22543,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -24419,6 +24496,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:68Q06"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -24426,8 +24507,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -24435,8 +24516,8 @@
      "kf:code": "68Q06",
      "kf:label": "Networks and circuits as models of computation; circuit complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -27186,6 +27267,11 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q25",
+    "msc2020:06E30",
+    "msc2020:68Q17"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -27193,8 +27279,8 @@
      "kf:code": "68Q25",
      "kf:label": "Analysis of algorithms and problem complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -27202,8 +27288,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -27211,8 +27297,8 @@
      "kf:code": "68Q17",
      "kf:label": "Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -27992,6 +28078,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -27999,8 +28088,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -28649,6 +28738,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:06A07"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -28656,8 +28749,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -28665,8 +28758,8 @@
      "kf:code": "06A07",
      "kf:label": "Combinatorics of partially ordered sets",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics of partially ordered sets' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -29318,6 +29411,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:94C11"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -29325,8 +29422,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -29334,8 +29431,8 @@
      "kf:code": "94C11",
      "kf:label": "Switching theory, applications of Boolean algebras to circuits and networks",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -34130,6 +34227,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -34137,8 +34237,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -35081,6 +35181,12 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:06E30"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:94C11"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35088,8 +35194,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -35097,8 +35203,8 @@
      "kf:code": "94C11",
      "kf:label": "Switching theory, applications of Boolean algebras to circuits and networks",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -35189,6 +35295,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:90B25",
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -35196,8 +35306,8 @@
      "kf:code": "90B25",
      "kf:label": "Reliability, availability, maintenance, inspection in operations research",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Reliability, availability, maintenance, inspection in operations research' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Reliability, availability, maintenance, inspection in operations research' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -35206,7 +35316,7 @@
      "kf:label": "Reliability and life testing",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:evidence": "code and label 'Reliability and life testing' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 disputes the scope: 62N05 sits under 62Nxx Survival analysis and censored data (statistical inference on lifetimes), while the draft (pp.9-10) treats the reliability polynomial as an exact probability computed from the BDD by Boole's law of development, with no statistical estimation; 90B25, which 62N05 itself cross-references, already carries the placement (research/crosswalk/pf1b-msc-second-reader); left provisional"
     },
     {
      "@type": "kf:Mapping",
@@ -35214,8 +35324,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -39899,6 +40009,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -39906,8 +40019,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -41798,6 +41911,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q06",
+    "msc2020:68Q25"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -41805,8 +41922,8 @@
      "kf:code": "68Q06",
      "kf:label": "Networks and circuits as models of computation; circuit complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -41814,8 +41931,8 @@
      "kf:code": "68Q25",
      "kf:label": "Analysis of algorithms and problem complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -41885,6 +42002,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q17",
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -41892,8 +42013,8 @@
      "kf:code": "68Q17",
      "kf:label": "Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -41901,8 +42022,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -41972,6 +42093,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q25",
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -41979,8 +42104,8 @@
      "kf:code": "68Q25",
      "kf:label": "Analysis of algorithms and problem complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -41988,8 +42113,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42068,6 +42193,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q25",
+    "msc2020:68P05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42075,8 +42204,8 @@
      "kf:code": "68Q25",
      "kf:label": "Analysis of algorithms and problem complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42084,8 +42213,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42149,6 +42278,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q17",
+    "msc2020:05A05"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42156,8 +42289,8 @@
      "kf:code": "68Q17",
      "kf:label": "Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42165,8 +42298,8 @@
      "kf:code": "05A05",
      "kf:label": "Permutations, words, matrices",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42236,6 +42369,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q06",
+    "msc2020:94C11"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42243,8 +42380,8 @@
      "kf:code": "68Q06",
      "kf:label": "Networks and circuits as models of computation; circuit complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42252,8 +42389,8 @@
      "kf:code": "94C11",
      "kf:label": "Switching theory, applications of Boolean algebras to circuits and networks",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Switching theory, applications of Boolean algebras to circuits and networks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42323,6 +42460,9 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42330,8 +42470,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42392,6 +42532,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q17",
+    "msc2020:06E30"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42399,8 +42543,8 @@
      "kf:code": "68Q17",
      "kf:label": "Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42408,8 +42552,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42488,6 +42632,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:68Q25"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42495,8 +42643,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42504,8 +42652,8 @@
      "kf:code": "68Q25",
      "kf:label": "Analysis of algorithms and problem complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42566,6 +42714,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q17",
+    "msc2020:68Q06"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42581,8 +42733,8 @@
      "kf:code": "68Q17",
      "kf:label": "Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42590,8 +42742,8 @@
      "kf:code": "68Q06",
      "kf:label": "Networks and circuits as models of computation; circuit complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -42688,6 +42840,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:68Q06",
+    "msc2020:68Q25"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -42695,8 +42851,8 @@
      "kf:code": "68Q06",
      "kf:label": "Networks and circuits as models of computation; circuit complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Networks and circuits as models of computation; circuit complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -42704,8 +42860,8 @@
      "kf:code": "68Q25",
      "kf:label": "Analysis of algorithms and problem complexity",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Analysis of algorithms and problem complexity' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -45532,6 +45688,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:68R15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -45539,8 +45699,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -45548,8 +45708,8 @@
      "kf:code": "68R15",
      "kf:label": "Combinatorics on words",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -46004,6 +46164,12 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:68P10"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -46011,8 +46177,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -46020,8 +46186,8 @@
      "kf:code": "68P10",
      "kf:label": "Searching and sorting",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -47161,6 +47327,10 @@
     "pf1b:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:relatedMatch": [
+    "msc2020:06E30",
+    "msc2020:68R15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -47168,8 +47338,8 @@
      "kf:code": "06E30",
      "kf:label": "Boolean functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Boolean functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -47177,8 +47347,8 @@
      "kf:code": "68R15",
      "kf:label": "Combinatorics on words",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Combinatorics on words' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     }
    ],
    "kf:statement": [
@@ -47358,6 +47528,12 @@
     "v4f1:7.1.4"
    ],
    "kf:occursInRecord": [],
+   "skos:broadMatch": [
+    "msc2020:68P05"
+   ],
+   "skos:relatedMatch": [
+    "msc2020:05A15"
+   ],
    "kf:mapping": [
     {
      "@type": "kf:Mapping",
@@ -47365,8 +47541,8 @@
      "kf:code": "68P05",
      "kf:label": "Data structures",
      "kf:match": "skos:broadMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Data structures' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
@@ -47374,8 +47550,8 @@
      "kf:code": "05A15",
      "kf:label": "Exact enumeration problems, generating functions",
      "kf:match": "skos:relatedMatch",
-     "kf:standing": "provisional",
-     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement"
+     "kf:standing": "observed",
+     "kf:evidence": "code and label 'Exact enumeration problems, generating functions' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement; second reading 2026-12-07 (research/crosswalk/pf1b-msc-second-reader): code and label re-read in MSC_2020.csv (sha256 f7c889354c20…); class scope, parent headings and cross-references checked against the record's located content; placement agreed"
     },
     {
      "@type": "kf:Mapping",
