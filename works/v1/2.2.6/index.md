@@ -33,6 +33,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Section | Reference as printed |
 |---|---|
+| pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) | section 2.2.6 |
 | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) | section 2.2.6 |
 
 ## Errata

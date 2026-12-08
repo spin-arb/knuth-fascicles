@@ -92,6 +92,7 @@ Every exercise is listed with its page, rating and answer page on [the exercises
 | Section | Reference as printed |
 |---|---|
 | pf5a [§mpr Mathematical Preliminaries Redux](https://spin-arb.github.io/knuth-fascicles/works/pf5a/mpr/) | exercise 7.2.1.6-36 |
+| pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) | exercise 7.2.1.6-124 |
 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 7.2.1.6 |
 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | algorithm 7.2.1.6O |
 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | algorithm 7.2.1.6P |

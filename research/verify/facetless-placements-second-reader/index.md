@@ -17,7 +17,7 @@ An investigation's working record: independent research, distinct from Knuth's t
 
 ## Records that cite it
 
-Concepts: [Cycle cover](https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/).
+Concepts: [Cycle cover](https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/), [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/).
 
 ## Findings
 

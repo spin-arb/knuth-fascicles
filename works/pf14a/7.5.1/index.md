@@ -73,6 +73,7 @@ Knuth cites by section number, not by edition; every inventoried edition carryin
 
 | Section | Reference as printed |
 |---|---|
+| pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) | section 7.5.1 |
 | pf0c [§7.1.2 Boolean evaluation](https://spin-arb.github.io/knuth-fascicles/works/pf0c/7.1.2/) | section 7.5.1 |
 | pf1b [§7.1.4 Binary decision diagrams](https://spin-arb.github.io/knuth-fascicles/works/pf1b/7.1.4/) | section 7.5.1 |
 | pf6a [§7.2.2.2 Satisfiability](https://spin-arb.github.io/knuth-fascicles/works/pf6a/7.2.2.2/) | section 7.5.1 |

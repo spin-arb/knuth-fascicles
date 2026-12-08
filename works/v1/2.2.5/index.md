@@ -33,6 +33,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 |---|---|
 | v1f1 [§1.4.2´ Coroutines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.2-prime/) | section 2.2.5 |
 | v1f1 [§1.4.3´ Interpretive Routines](https://spin-arb.github.io/knuth-fascicles/works/v1f1/1.4.3-prime/) | section 2.2.5 |
+| pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) | section 2.2.5 |
 | pf7a [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/pf7a/7.2.2.3/) | section 2.2.5 |
 | v4f7 [§7.2.2.3 Constraint satisfaction](https://spin-arb.github.io/knuth-fascicles/works/v4f7/7.2.2.3/) | section 2.2.5 |
 

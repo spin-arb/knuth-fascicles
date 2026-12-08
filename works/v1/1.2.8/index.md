@@ -26,6 +26,7 @@ Item list from Knuth's "Index to Algorithms and Theorems" for this volume. Every
 
 | Section | Reference as printed |
 |---|---|
+| pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) | exercise 1.2.8-36 |
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/works/pf1a/7.1.3/) | exercise 1.2.8-34 |
 | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) | section 1.2.8 |
 | pf4b [§7.2.1.7 History and further references](https://spin-arb.github.io/knuth-fascicles/works/pf4b/7.2.1.7/) | section 1.2.8 |

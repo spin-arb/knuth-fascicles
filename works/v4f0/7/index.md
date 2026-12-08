@@ -12,12 +12,13 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Volume 4, Fascicle 0
 - **Answers**: pp. 135–155
 - **Edition**: v4f0 printed fascicle 2008 (err4f0 page keys, final errata 2010-11)
 - **Incorporated into**: v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/) — provisional; section-number match
+- **Drafted in**: pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) (provisional)
 - **Standing**: (provisional)
 - **Evidence**: [err4f0.textxt](https://spin-arb.github.io/knuth-fascicles/sources/#src-err4f0-textxt); [`research/inventory/v4f0-published-unit-records/data/page-zones.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/v4f0-published-unit-records/data/page-zones.tsv)
 
 Printed pages from the pf0a zone offset 0; the introduction's own draft has no unit record, so this record states only the located span and the errata count (18 entries on pages 3-44). Contents unknown.
 
-Same section number in other works: v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/). A shared number is a navigation aid, not an established correspondence of pages or items.
+Same section number in other works: pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), v4a [§7 Combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/v4a/7/), v4f2 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f2/7/), v4f3 [§7 Chapter 7 opening page (page 0)](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7/), v4f4 [§7 Chapter 7 note (page 1)](https://spin-arb.github.io/knuth-fascicles/works/v4f4/7/). A shared number is a navigation aid, not an established correspondence of pages or items.
 
 ## Cited from
 

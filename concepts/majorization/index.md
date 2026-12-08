@@ -73,6 +73,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | `pf3b:7.2.1.4:ex-58` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:ex-63` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:fig-32` (no unit record yet) |
+| defines (unit record) | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 
 ## Neighbourhood
 
