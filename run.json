@@ -5,11 +5,11 @@
   "custodian": "d2cae59c68f6f7d6",
   "custody_deadline": "2026-12-08T02:26:16Z",
   "mode": "swarm",
-  "reason": "custodian launch/refill 03:07; native archives=0; outstanding custody=38",
+  "reason": "draining 03:10Z on owner correction: launches after the original two-hour custody deadline were refills into this batch and should have been a fresh run; no further launches into this run. 38 starts in total, never all concurrent. native archives=0; verified terminal retirements=31; outstanding custody=7 (live peers finishing; close as stopped when all accounted for)",
   "requested": 7,
   "started": 38,
   "started_at": "2026-12-08T00:26:16Z",
-  "state": "active",
+  "state": "draining",
   "unarchived": 38,
-  "updated_at": "2026-12-08T03:08:00Z"
+  "updated_at": "2026-12-08T03:09:12Z"
 }
