@@ -49,6 +49,26 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [mpr-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-first-placements/) | `research/crosswalk/mpr-first-placements/` | – | 1 |
+
 ## Classifications
 
-No external classifications recorded yet.
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68W20`](https://zbmath.org/classification/?q=cc%3A68W20) Randomized algorithms | broader external class | (provisional) | code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a randomized technique for set sketches |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`68P20`](https://zbmath.org/classification/?q=cc%3A68P20) Information storage and retrieval of data | related | (provisional) | code and label 'Information storage and retrieval of data' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: used for similarity of documents in retrieval |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`05A05`](https://zbmath.org/classification/?q=cc%3A05A05) Permutations, words, matrices | related | (provisional) | code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a family of permutations |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10003752.10003809.10010055.10010057` | broader external class | (provisional) | concept 'Theory of computation → Design and analysis of algorithms → Streaming, sublinear and near linear time algorithms → Sketching and sampling' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a sketching technique |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10002951.10003317.10003338.10003342` | related | (provisional) | concept 'Information systems → Information retrieval → Retrieval models and ranking → Similarity measures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: estimates the Jaccard similarity |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q11091745`](https://www.wikidata.org/wiki/Q11091745) | close match | (provisional) | Wikidata Query Service 2026-12-08: the English Wikipedia article 'MinHash' is about Q11091745 ('MinHash') ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: MinHash rests on min-wise independent permutation families; the record's alias |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | [`en:MinHash`](https://en.wikipedia.org/wiki/MinHash) | close match | (provisional) | article title confirmed as the enwiki sitelink of Q11091745 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q865360`](https://www.wikidata.org/wiki/Q865360) | related | (provisional) | Wikidata Query Service 2026-12-08: the English Wikipedia article 'Jaccard index' is about Q865360 ('Jaccard index') ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the Jaccard index is what the sketches estimate (record alias) |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | `en:Jaccard index` | related | (provisional) | article title confirmed as the enwiki sitelink of Q865360 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

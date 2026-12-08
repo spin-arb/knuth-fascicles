@@ -48,6 +48,23 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
+## Research
+
+Investigations whose working records this concept's record cites as evidence: their findings, checks and executable tools. They are independent research, kept apart from Knuth's text and from the canonical records.
+
+| Investigation | Record | Findings | Tools |
+|---|---|---|---|
+| [mpr-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-first-placements/) | `research/crosswalk/mpr-first-placements/` | – | 1 |
+
 ## Classifications
 
-No external classifications recorded yet.
+| Scheme | Code | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`60G40`](https://zbmath.org/classification/?q=cc%3A60G40) Stopping times; optimal stopping problems; gambling theory | broader external class | (provisional) | code and label 'Stopping times; optimal stopping problems; gambling theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: an optimal stopping problem; 60G40 includes gambling theory |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`91A60`](https://zbmath.org/classification/?q=cc%3A91A60) Probabilistic games; gambling | related | (provisional) | code and label 'Probabilistic games; gambling' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a gambling game |
+| [MSC2020](https://spin-arb.github.io/knuth-fascicles/classifications/msc2020/) | [`00A08`](https://zbmath.org/classification/?q=cc%3A00A08) Recreational mathematics | related | (provisional) | code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a card game |
+| [ACM CCS 2012](https://spin-arb.github.io/knuth-fascicles/classifications/acm-ccs-2012/) | `10002950.10003648.10003700` | broader external class | (provisional) | concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: illustrates martingales and stopping |
+| [Wikidata](https://spin-arb.github.io/knuth-fascicles/classifications/wikidata/) | [`Q7098950`](https://www.wikidata.org/wiki/Q7098950) | related | (provisional) | Wikidata Query Service 2026-12-08: the English Wikipedia article 'Optimal stopping' is about Q7098950 ('optimal stopping') ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the problem class; no item for the game was found by entity search |
+| [Wikipedia](https://spin-arb.github.io/knuth-fascicles/classifications/wikipedia/) | `en:Optimal stopping` | related | (provisional) | article title confirmed as the enwiki sitelink of Q7098950 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+A provisional mapping is a classification judgement not yet checked against the authority's pinned file; its link is offered for checking, not as a verified entry.

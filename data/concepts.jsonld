@@ -137,6 +137,59 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G40",
+     "kf:label": "Stopping times; optimal stopping problems; gambling theory",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Stopping times; optimal stopping problems; gambling theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: an optimal stopping problem; 60G40 includes gambling theory"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "91A60",
+     "kf:label": "Probabilistic games; gambling",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic games; gambling' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a gambling game"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:label": "Recreational mathematics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a card game"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: illustrates martingales and stopping"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7098950",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Optimal stopping' is about Q7098950 ('optimal stopping') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the problem class; no item for the game was found by entity search"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Optimal stopping",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q7098950 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/ace-now/#example-1",
@@ -9026,6 +9079,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -13567,6 +13621,66 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: MPR's a.s. is the asymptotic 'with probability tending to 1' of probabilistic combinatorics"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a general convention of probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probabilistic convention"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q19600404",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'With high probability' is about Q19600404 ('with high probability') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: MPR's a.s. (Pr(An) -> 1 as n -> infinity) is what the article calls 'with high probability' in the weak sense"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:With high probability",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q19600404 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1434353",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Almost surely' is about Q1434353 ('almost surely') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: measure-theoretic almost surely (probability 1), a different notion with the same name; the article notes the asymptotic usage"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Almost surely",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1434353 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/almost-surely/#definition-1",
@@ -19172,6 +19286,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3711841",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Cantelli's inequality' is about Q3711841 ('Cantelli's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Cantelli's inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q3711841 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/cantelli-inequality/#theorem-1",
@@ -19712,6 +19861,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q249514",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Chebyshev's inequality' is about Q249514 ('Chebyshev's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Chebyshev's inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q249514 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/chebyshevs-inequality/#theorem-1",
@@ -20560,6 +20744,43 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: MSC2020's own label names the combinatorial Nullstellensatz"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05E40",
+     "kf:label": "Combinatorial aspects of commutative algebra",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial aspects of commutative algebra' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: combinatorial aspects of commutative algebra"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "11C08",
+     "kf:label": "Polynomials in number theory",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Polynomials in number theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: polynomials in number theory, where it proves Cauchy–Davenport-type results"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a combinatorial theorem"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/combinatorial-nullstellensatz/#theorem-1",
@@ -20880,6 +21101,42 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a lower bound on Pr(X > 0) for counts, used like the second moment method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7443739",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Second moment method' is about Q7443739 ('second moment method') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: no item by title for Ross's inequality; the record says it always at least matches the second moment bound"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation-inequality/#theorem-1",
@@ -20960,6 +21217,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a foundational construction; MPR defines it on discrete spaces"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: MPR introduces E(X|Y) chiefly to define martingales"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: basic notion in the CCS probability subtree"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q772232",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Conditional expectation' is about Q772232 ('conditional expectation') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: same notion; MPR's is the discrete case"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Conditional expectation",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q772232 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation/#definition-1",
@@ -21039,6 +21340,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a foundational definition of probability theory"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: basic notion in the CCS probability subtree"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q327069",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Conditional probability' is about Q327069 ('conditional probability') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the same definition Pr(A|B) = Pr(A and B)/Pr(B)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Conditional probability",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q327069 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/#definition-1",
@@ -22960,6 +23296,83 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: couplings prove stochastic orderings"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60J10",
+     "kf:label": "Markov chains (discrete-time Markov processes on discrete state spaces)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Markov chains (discrete-time Markov processes on discrete state spaces)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: coupling from the past (an alias) samples Markov chains"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a general construction on probability spaces"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probabilistic technique"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003670.10003677",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Markov-chain Monte Carlo methods' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: coupling from the past is an exact MCMC sampler"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1784133",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Coupling (probability)' is about Q1784133 ('coupling') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: same notion"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Coupling (probability)",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1784133 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5178037",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Coupling from the past' is about Q5178037 ('Coupling from the past') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: coupling from the past, the record's alias"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Coupling from the past",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q5178037 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/coupling-of-random-variables/#definition-1",
@@ -25768,6 +26181,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: martingales with discrete parameter, MPR's only kind"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a class of stochastic processes"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1972209",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Doob martingale' is about Q1972209 ('Doob martingale') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: Zn = E(Q | X0..Xn), the same construction"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Doob martingale",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1972209 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/doob-martingale/#definition-1",
@@ -26873,6 +27321,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: martingales with discrete parameter, MPR's only kind"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a class of stochastic processes"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3707378",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Martingale difference sequence' is about Q3707378 ('Martingale difference sequence') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: fair sequences are martingale differences (the record's alias)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Martingale difference sequence",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q3707378 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fair-sequence/#definition-1",
@@ -27101,6 +27584,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: the first moment method of the probabilistic method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: it is Markov's inequality at s = 1 for integer-valued X"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: used to bound combinatorial counts"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q3333679",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Probabilistic method' is about Q3333679 ('probabilistic method') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the probabilistic method, of which the first moment method is a basic tool; no item for the first moment method was found by title"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Probabilistic method",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q3333679 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/first-moment-principle/#theorem-1",
@@ -27164,6 +27691,59 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a correlation inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06D99",
+     "kf:label": "Distributive lattices",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Distributive lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: stated on the distributive lattice of subsets"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a standard tool of the probabilistic method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a combinatorial correlation inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1784730",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'FKG inequality' is about Q1784730 ('FKG inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:FKG inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1784730 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/fkg-inequality/#theorem-1",
@@ -27781,6 +28361,59 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A20",
+     "kf:label": "Combinatorial inequalities",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial inequalities' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a combinatorial inequality on the subset lattice"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "06D99",
+     "kf:label": "Distributive lattices",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Distributive lattices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: stated on the distributive lattice of subsets (bitwise and/or of indices)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: yields the FKG correlation inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a combinatorial inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q4695203",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Ahlswede–Daykin inequality' is about Q4695203 ('Ahlswede–Daykin inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the Ahlswede–Daykin inequality is the four functions theorem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Ahlswede–Daykin inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q4695203 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/four-functions-theorem/#theorem-1",
@@ -30039,6 +30672,74 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2410467",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Azuma's inequality' is about Q2410467 ('Azuma's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: MPR's form for fair sequences bounded in intervals [an,bn] is the Hoeffding refinement the article also states; name differs"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Azuma's inequality",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2410467 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: MPR's form for fair sequences bounded in intervals [an,bn] is the Hoeffding refinement the article also states; name differs"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a tail bound for martingales with bounded differences"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1622794",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Hoeffding's inequality' is about Q1622794 ('Hoeffding's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: Hoeffding's inequality is the independent-summand case"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Hoeffding's inequality",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1622794 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q5158328",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Concentration inequality' is about Q5158328 ('concentration inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: concentration inequalities in general"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/hoeffding-azuma-inequality/#theorem-1",
@@ -30680,6 +31381,59 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "65C05",
+     "kf:label": "Monte Carlo methods",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Monte Carlo methods' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a Monte Carlo variance-reduction method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "62D05",
+     "kf:label": "Sampling theory, sample surveys",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Sampling theory, sample surveys' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: sampling theory"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "94A17",
+     "kf:label": "Measures of information, entropy",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Measures of information, entropy' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: MPR measures its cost in relative entropy, about 2^D(y||x) samples"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003671",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Probabilistic algorithms' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probabilistic algorithm"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1539564",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Importance sampling' is about Q1539564 ('importance sampling') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: same method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Importance sampling",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1539564 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/#formula-1",
@@ -31054,6 +31808,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q518131",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Jensen's inequality' is about Q518131 ('Jensen's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Jensen's inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q518131 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "26A51",
+     "kf:label": "Convexity of real functions in one variable, generalizations",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Convexity of real functions in one variable, generalizations' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: the inequality is a property of convex functions, which the record's aliases name"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/#definition-1",
@@ -31117,6 +31915,66 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: independence is a foundational notion of probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: k-wise independence is used to derandomise or cheapen randomized algorithms"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10010061.10010062",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Randomness, geometry and discrete structures → Pseudorandomness and derandomization' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: limited independence is a standard derandomisation tool"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q625303",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Independence (probability theory)' is about Q625303 ('independent events') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article treats independence in general; the record adds k-wise independence"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Independence (probability theory)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q625303 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q17104952",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Pairwise independence' is about Q17104952 ('pairwise independence') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: pairwise independence is the record's k = 2 case (an alias of the record)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Pairwise independence",
+     "kf:match": "skos:narrowMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q17104952 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/k-wise-independence/#definition-1",
@@ -31278,6 +32136,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1747439",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Kolmogorov's inequality' is about Q1747439 ('Kolmogorov's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Kolmogorov's inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1747439 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G50",
+     "kf:label": "Sums of independent random variables; random walks",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Sums of independent random variables; random walks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a bound on partial sums of independent random variables"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/kolmogorovs-inequality/#theorem-1",
@@ -32639,6 +33541,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -34392,6 +35295,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q842436",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Markov's inequality' is about Q842436 ('Markov's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Markov's inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q842436 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/markovs-inequality/#theorem-1",
@@ -34455,6 +35393,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: martingales with discrete parameter, MPR's only kind"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a class of stochastic processes"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q534112",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Martingale (probability theory)' is about Q534112 ('martingale') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article treats continuous time too; MPR's are discrete"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Martingale (probability theory)",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q534112 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/martingale/#definition-1",
@@ -35013,6 +35986,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: Doob's maximal inequality for discrete-parameter submartingales"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: an inequality about a stochastic process"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1242402",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Doob's martingale inequality' is about Q1242402 ('Doob's martingale inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's first inequality is this one for nonnegative submartingales; it states continuous-time forms too"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Doob's martingale inequality",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1242402 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/maximal-inequality/#theorem-1",
@@ -35724,6 +36741,59 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a concentration inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: proved through the Doob martingale"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W40",
+     "kf:label": "Analysis of algorithms",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Analysis of algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: used to analyse algorithms' costs"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probabilistic technique"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q113127691",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'McDiarmid's inequality' is about Q113127691 ('McDiarmid's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: McDiarmid's inequality is the bounded-differences inequality the method yields"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:McDiarmid's inequality",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q113127691 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/method-of-bounded-differences/#theorem-1",
@@ -36174,6 +37244,83 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68W20",
+     "kf:label": "Randomized algorithms",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Randomized algorithms' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a randomized technique for set sketches"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "68P20",
+     "kf:label": "Information storage and retrieval of data",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Information storage and retrieval of data' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: used for similarity of documents in retrieval"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05A05",
+     "kf:label": "Permutations, words, matrices",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a family of permutations"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10003752.10003809.10010055.10010057",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Theory of computation → Design and analysis of algorithms → Streaming, sublinear and near linear time algorithms → Sketching and sampling' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a sketching technique"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002951.10003317.10003338.10003342",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Information systems → Information retrieval → Retrieval models and ranking → Similarity measures' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: estimates the Jaccard similarity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q11091745",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'MinHash' is about Q11091745 ('MinHash') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: MinHash rests on min-wise independent permutation families; the record's alias"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:MinHash",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q11091745 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q865360",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Jaccard index' is about Q865360 ('Jaccard index') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the Jaccard index is what the sketches estimate (record alias)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Jaccard index",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q865360 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/minwise-independent-permutations/#definition-1",
@@ -37049,6 +38196,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C31",
+     "kf:label": "Graph polynomials",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Graph polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -39764,6 +40912,59 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60C05",
+     "kf:label": "Combinatorial probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: combinatorial probability of dice"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "00A08",
+     "kf:label": "Recreational mathematics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Recreational mathematics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a recreational subject"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "91A60",
+     "kf:label": "Probabilistic games; gambling",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic games; gambling' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: probabilistic games"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability example"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q591254",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Intransitive dice' is about Q591254 ('intransitive dice') (research/crosswalk/mpr-first-placements/data/wikidata-entitysearch-2026-12-08.json); match strength is a judgement: intransitive dice, the same phenomenon; found by entity search for 'Nontransitive dice'"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Intransitive dice",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q591254 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-entitysearch-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/nontransitive-dice/#example-1",
@@ -40559,6 +41760,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G40",
+     "kf:label": "Stopping times; optimal stopping problems; gambling theory",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Stopping times; optimal stopping problems; gambling theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: stopping times and martingales"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a theorem about discrete martingales"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a theorem about stochastic processes"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2027347",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Optional stopping theorem' is about Q2027347 ('optional stopping theorem') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: MPR states the bounded-stopping case of the theorem"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Optional stopping theorem",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2027347 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/optional-stopping-principle/#theorem-1",
@@ -41052,6 +42297,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2718608",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Paley–Zygmund inequality' is about Q2718608 ('Paley–Zygmund inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Paley–Zygmund inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2718608 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's subject is the same inequality"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/paley-zygmund-inequality/#theorem-1",
@@ -42650,6 +43930,58 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: the red fraction is MPR's example martingale"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60C05",
+     "kf:label": "Combinatorial probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Combinatorial probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: an urn model of combinatorial probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a stochastic process"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q2120628",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Pólya urn model' is about Q2120628 ('Pólya urn model') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the same urn model"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Pólya urn model",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q2120628 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q36938",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Urn problem' is about Q36938 ('urn problem') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: urn problems in general"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/polya-urn-model/#construction-1",
@@ -43802,6 +45134,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -43810,6 +45143,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D10",
+     "kf:label": "Ramsey theory",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Ramsey theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -43910,6 +45244,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: MPR's discrete axiomatic foundation; 60A05 covers axioms and general questions of probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: the foundation of the CCS probability subtree"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q623472",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Probability space' is about Q623472 ('probability space') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: same notion; MPR restricts it to finite or countable atomic events, the article is measure-theoretic"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Probability space",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q623472 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/#definition-1",
@@ -44261,6 +45630,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: an asymptotic convention for probabilistic combinatorics"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a general convention of probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probabilistic convention"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q19600404",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'With high probability' is about Q19600404 ('with high probability') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: superpolynomially small failure is one of the strong forms of 'with high probability'; Knuth's term is his own"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:With high probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q19600404 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/quite-surely/#definition-1",
@@ -44913,6 +46326,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a basic notion of probability's foundations"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: basic notion in the CCS probability subtree"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q176623",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Random variable' is about Q176623 ('random variable') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: same notion; MPR's is a function on a discrete space"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Random variable",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q176623 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/random-variable/#definition-1",
@@ -45417,6 +46865,58 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "94A17",
+     "kf:label": "Measures of information, entropy",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Measures of information, entropy' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: measures of information, entropy"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "62B10",
+     "kf:label": "Statistical aspects of information-theoretic topics",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Statistical aspects of information-theoretic topics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: statistical information-theoretic topics"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003712",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Information theory' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: an information-theoretic quantity"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q255166",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Kullback–Leibler divergence' is about Q255166 ('Kullback–Leibler divergence') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: D(y||x) is the Kullback–Leibler divergence (the record's alias)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Kullback–Leibler divergence",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q255166 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1425564",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Gibbs' inequality' is about Q1425564 ('Gibbs' inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: Gibbs' inequality is the nonnegativity of D(y||x)"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/relative-entropy/#definition-1",
@@ -47739,6 +49239,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: the second moment method of the probabilistic method"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003624.10003625",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Discrete mathematics → Combinatorics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: used to bound combinatorial counts"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q7443739",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Second moment method' is about Q7443739 ('second moment method') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article's method rests on the same bound Pr(X>0) >= (E X)^2/E X^2"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Second moment method",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q7443739 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/second-moment-principle/#theorem-1",
@@ -49867,6 +51411,41 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G40",
+     "kf:label": "Stopping times; optimal stopping problems; gambling theory",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Stopping times; optimal stopping problems; gambling theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: stopping times"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a notion about stochastic processes"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q1288707",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Stopping time' is about Q1288707 ('stopping time') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: MPR's 0-1 functions Nn define a stopping time"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Stopping time",
+     "kf:match": "skos:closeMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q1288707 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/stopping-rule/#definition-1",
@@ -50275,6 +51854,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G42",
+     "kf:label": "Martingales with discrete parameter",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Martingales with discrete parameter' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: martingales with discrete parameter, MPR's only kind"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a class of stochastic processes"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G48",
+     "kf:label": "Generalizations of martingales",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Generalizations of martingales' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: sub- and supermartingales generalise martingales"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q534112",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Martingale (probability theory)' is about Q534112 ('martingale') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the article on martingales defines sub- and supermartingales"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Martingale (probability theory)",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q534112 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/submartingale/#definition-1",
@@ -51022,6 +52645,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "82B44",
+     "kf:label": "Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Disordered systems (random Ising models, random Schrödinger operators, etc.) in equilibrium statistical mechanics' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -51030,6 +52654,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68T37",
+     "kf:label": "Reasoning under uncertainty in the context of artificial intelligence",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Reasoning under uncertainty in the context of artificial intelligence' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -55996,6 +57621,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "20M05",
+     "kf:label": "Free semigroups, generators and relations, word problems",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Free semigroups, generators and relations, word problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -56233,6 +57859,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -56348,6 +57975,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -56455,6 +58083,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -56560,6 +58189,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -56771,6 +58401,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05D40",
+     "kf:label": "Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -56779,6 +58410,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "05C31",
+     "kf:label": "Graph polynomials",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Graph polynomials' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -56887,6 +58519,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "60G50",
+     "kf:label": "Sums of independent random variables; random walks",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Sums of independent random variables; random walks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -58583,6 +60216,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "20M05",
+     "kf:label": "Free semigroups, generators and relations, word problems",
      "kf:match": "skos:broadMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Free semigroups, generators and relations, word problems' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -58591,6 +60225,7 @@
      "@type": "kf:Mapping",
      "kf:scheme": "msc2020",
      "kf:code": "68Q70",
+     "kf:label": "Algebraic theory of languages and automata",
      "kf:match": "skos:relatedMatch",
      "kf:standing": "provisional",
      "kf:evidence": "code and label 'Algebraic theory of languages and automata' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); match strength is a classification judgement"
@@ -59431,6 +61066,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60E15",
+     "kf:label": "Inequalities; stochastic orderings",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Inequalities; stochastic orderings' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: a probability inequality; 60E15's scope is inequalities in probability"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a probability inequality; CCS has no finer class for inequalities"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q517378",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Boole's inequality' is about Q517378 ('Boole's inequality') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the union bound Pr(A1 or ... or An) <= sum Pr(Aj), which the article names Boole's inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Boole's inequality",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q517378 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: the union bound Pr(A1 or ... or An) <= sum Pr(Aj), which the article names Boole's inequality"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60A05",
+     "kf:label": "Axioms; other general questions in probability",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Axioms; other general questions in probability' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: follows from the axioms (MPR exercise 22)"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/union-inequality/#theorem-1",
@@ -59779,6 +61458,50 @@
     "pf5a:mpr"
    ],
    "kf:occursInRecord": [],
+   "kf:mapping": [
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G50",
+     "kf:label": "Sums of independent random variables; random walks",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Sums of independent random variables; random walks' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: sums of independent random variables"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "msc2020",
+     "kf:code": "60G40",
+     "kf:label": "Stopping times; optimal stopping problems; gambling theory",
+     "kf:match": "skos:relatedMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "code and label 'Stopping times; optimal stopping problems; gambling theory' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-08); placement is a classification judgement: concerns sums stopped by a stopping rule"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "acm-ccs-2012",
+     "kf:code": "10002950.10003648.10003700",
+     "kf:match": "skos:broadMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "concept 'Mathematics of computing → Probability and statistics → Stochastic processes' read in the ACM CCS 2012 SKOS file (dl.acm.org, sha256 49f791172553…, 2026-12-08); match strength is a classification judgement: a theorem about stochastic processes"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikidata",
+     "kf:code": "Q937458",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "Wikidata Query Service 2026-12-08: the English Wikipedia article 'Wald's equation' is about Q937458 ('Wald's equation') (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: E S_N = (E N)(E X1)"
+    },
+    {
+     "@type": "kf:Mapping",
+     "kf:scheme": "wikipedia",
+     "kf:code": "en:Wald's equation",
+     "kf:match": "skos:exactMatch",
+     "kf:standing": "provisional",
+     "kf:evidence": "article title confirmed as the enwiki sitelink of Q937458 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet"
+    }
+   ],
    "kf:statement": [
     {
      "@id": "https://spin-arb.github.io/knuth-fascicles/concepts/wald-equation/#theorem-1",

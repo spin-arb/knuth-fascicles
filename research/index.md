@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 132 investigations: their recorded findings (604), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 135 investigations: their recorded findings (614), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 132
-- **Recorded findings**: 604
-- **Tool files**: 357
-- **Cited by concept records**: 49
+- **Investigations**: 135
+- **Recorded findings**: 614
+- **Tool files**: 360
+- **Cited by concept records**: 50
 
 ## classification-crosswalk
 
@@ -17,7 +17,9 @@ The canonical records cite the investigations that established them. Each invest
 |---|---|---|---|
 | [Correction: cycle-cover's Wikidata and Wikipedia match strength](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/cycle-cover-match-correction/) | – | – | – |
 | [facetless-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/facetless-first-placements/) | – | 1 | 25 |
+| [mpr-first-placements: log](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/mpr-first-placements/) | – | 1 | 36 |
 | [Regenerated MSC2020 codes extract](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-facetless/) | – | – | – |
+| [Regenerated MSC2020 codes extract (after the MPR first placements)](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-mpr/) | – | – | – |
 | [Regenerated MSC2020 codes extract (after the pf7a tractable-CSP records)](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/msc-codes-extract-pf7a-tractable/) | – | – | – |
 | [oeis-facets-second-reader](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-facets-second-reader/) | 3 observation, 1 operation | 3 | 5 |
 | [oeis-named-sequences](https://spin-arb.github.io/knuth-fascicles/research/crosswalk/oeis-named-sequences/) | 5 gap, 1 observation, 1 lead | 4 | 6 |
@@ -172,3 +174,9 @@ The canonical records cite the investigations that established them. Each invest
 | [v4b-printed-units-second-reader: second reading of the printed Volume 4B alignment](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-printed-units-second-reader/) | 3 observation | 3 | – |
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |
 | [wikidata-7-2-1-second-reader: second reading of the #89 Wikidata facets](https://spin-arb.github.io/knuth-fascicles/research/verify/wikidata-7-2-1-second-reader/) | 3 observation | 1 | – |
+
+## research/synthesis/
+
+| Investigation | Findings | Tools | Concepts citing |
+|---|---|---|---|
+| [Synthesis: what the inventory now shows (8 December 2026)](https://spin-arb.github.io/knuth-fascicles/research/synthesis/inventory-relations-723c43/) | 9 observation, 1 conjecture | 2 | – |

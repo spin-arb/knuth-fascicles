@@ -29,6 +29,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Adder_(electronics)](https://en.
 |---|---|---|---|---|
 | [Full adder, half adder and sideways addition chains](https://spin-arb.github.io/knuth-fascicles/concepts/full-adder/) | mathematical-object | close match | (observed) | article title is the enwiki sitelink of Q376953 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.11, p.12: full and half adders and their chaining into n-bit binary addition; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
+## en:Ahlswede–Daykin inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Four functions theorem](https://spin-arb.github.io/knuth-fascicles/concepts/four-functions-theorem/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q4695203 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Algorithmic Lovász local lemma
 
 | Concept | Type | Match | Standing | Evidence |
@@ -40,6 +46,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Adder_(electronics)](https://en.
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Online mean and variance](https://spin-arb.github.io/knuth-fascicles/concepts/online-mean-and-variance/) | technique | broader external class | (observed) | article title confirmed as the enwiki sitelink of Q4724375 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q4724375; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
+
+## en:Almost surely
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Almost surely (a.s.)](https://spin-arb.github.io/knuth-fascicles/concepts/almost-surely/) | notation | related | (provisional) | article title confirmed as the enwiki sitelink of Q1434353 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Antichain
 
@@ -56,6 +68,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Associahedron](https://en.wikipe
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Tamari lattice of forests (and the associahedron)](https://spin-arb.github.io/knuth-fascicles/concepts/tamari-lattice/) | mathematical-object | related | (observed) | article title confirmed as a sitelink of Q4809117 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Associahedron' is an article, not a redirect, with wikibase_item=Q4809117 (Wikipedia pageprops 2026-12-08, [`research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
+
+## en:Azuma's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Hoeffding-Azuma inequality](https://spin-arb.github.io/knuth-fascicles/concepts/hoeffding-azuma-inequality/) | theorem | close match | (provisional) | article title confirmed as the enwiki sitelink of Q2410467 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: MPR's form for fair sequences bounded in intervals (an,bn) is the Hoeffding refinement the article also states; name differs |
 
 ## en:Backjumping
 
@@ -197,6 +215,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Bombe](https://en.wikipedia.org/
 |---|---|---|---|---|
 | [Bombe](https://spin-arb.github.io/knuth-fascicles/concepts/bombe/) | machine | exact match | (provisional) | title judgement; verify the article exists and matches |
 
+## en:Boole's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Union inequality](https://spin-arb.github.io/knuth-fascicles/concepts/union-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q517378 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the union bound Pr(A1 or ... or An) <= sum Pr(Aj), which the article names Boole's inequality |
+
 ## en:Boole's_expansion_theorem
 
 Authority entry: [https://en.wikipedia.org/wiki/Boole's_expansion_theorem](https://en.wikipedia.org/wiki/Boole's_expansion_theorem)
@@ -252,6 +276,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Bézier_curve](https://en.wikipe
 |---|---|---|---|---|
 | [Squine (quadratic Bezier spline)](https://spin-arb.github.io/knuth-fascicles/concepts/squine/) | mathematical-object | broader external class | (observed) | 'Bézier curve' is the enwiki sitelink of Q214728 in the Wikidata wbgetentities answer of 2026-12-08 ([`research/crosswalk/pf1a-facets-second-reader/data/wd-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader/data/wd-0.json)) (the Wikipedia API refused this run); basis read on pf1a ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz), sha256 9c86bfde…) p.48: squines are 'quadratic Bezier splines', a special case of Bezier curves; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf1a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader)); first reading: article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
 
+## en:Cantelli's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Cantelli's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/cantelli-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q3711841 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the article's subject is the same inequality |
+
 ## en:Cartesian_tree
 
 Authority entry: [https://en.wikipedia.org/wiki/Cartesian_tree](https://en.wikipedia.org/wiki/Cartesian_tree)
@@ -303,6 +333,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Change_ringing](https://en.wikip
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Plain changes](https://spin-arb.github.io/knuth-fascicles/concepts/plain-changes/) | technique | related | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q461406); pf2b p.5 = v4f2 p.43 ([fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2b-ps-gz); page zone offset +38, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)) Fig. 18; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
+
+## en:Chebyshev's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Chebyshev's inequality (Bienaymé-Chebyshev)](https://spin-arb.github.io/knuth-fascicles/concepts/chebyshevs-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q249514 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the article's subject is the same inequality |
 
 ## en:Circuit_complexity
 
@@ -362,6 +398,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Component_(graph_theory)](https:
 |---|---|---|---|---|
 | [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q2997928 (rev 2538172054), title resolved by the Wikipedia API on 2026-12-04 |
 
+## en:Conditional expectation
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Conditional expectation](https://spin-arb.github.io/knuth-fascicles/concepts/conditional-expectation/) | mathematical-object | close match | (provisional) | article title confirmed as the enwiki sitelink of Q772232 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Conditional probability
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Conditional probability](https://spin-arb.github.io/knuth-fascicles/concepts/conditional-probability/) | mathematical-object | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q327069 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Conflict-driven_clause_learning
 
 Authority entry: [https://en.wikipedia.org/wiki/Conflict-driven_clause_learning](https://en.wikipedia.org/wiki/Conflict-driven_clause_learning)
@@ -402,6 +450,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Counterexample-guided_abstractio
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Counterexample-guided abstraction refinement (CEGAR)](https://spin-arb.github.io/knuth-fascicles/concepts/cegar/) | technique | exact match | (provisional) | title judgement; verify the article exists and matches |
+
+## en:Coupling (probability)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Coupling](https://spin-arb.github.io/knuth-fascicles/concepts/coupling-of-random-variables/) | technique | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q1784133 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Coupling from the past
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Coupling](https://spin-arb.github.io/knuth-fascicles/concepts/coupling-of-random-variables/) | technique | narrower external class | (provisional) | article title confirmed as the enwiki sitelink of Q5178037 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Cyclic_redundancy_check
 
@@ -513,6 +573,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Don't-care_term](https://en.wiki
 |---|---|---|---|---|
 | [Partial Boolean function (don't-cares)](https://spin-arb.github.io/knuth-fascicles/concepts/partial-boolean-function/) | mathematical-object | close match | (observed) | article title is the enwiki sitelink of Q849185 ([`research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0c-boolean-evaluation/data/wikidata-enwiki-titles-2026-12-06.json)); basis read on pf0c ([fasc0c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0c-ps-gz), sha256 413e1f3b…) p.18: 'Asterisks in truth tables are generally known as don't-cares'; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0c-facets-second-reader)) |
 
+## en:Doob martingale
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Doob martingale](https://spin-arb.github.io/knuth-fascicles/concepts/doob-martingale/) | mathematical-object | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q1972209 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Doob's martingale inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Maximal inequality](https://spin-arb.github.io/knuth-fascicles/concepts/maximal-inequality/) | theorem | close match | (provisional) | article title confirmed as the enwiki sitelink of Q1242402 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Dyck language
 
 | Concept | Type | Match | Standing | Evidence |
@@ -587,6 +659,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Expander_graph](https://en.wikip
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Theorem 7.2.2.2B (restricted pigeonhole axioms need refutation width m/6000)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-2b/) | theorem | related | (observed) | enwiki sitelink of Wikidata Q776602 ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); same match as the item: the restriction is to a bipartite expander; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Expander graph' is an article, not a redirect, with wikibase_item=Q776602 (Wikipedia pageprops 2026-12-08, [`research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
+
+## en:FKG inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [FKG inequality](https://spin-arb.github.io/knuth-fascicles/concepts/fkg-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q1784730 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Ferrers_diagram
 
@@ -751,6 +829,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Heap's_algorithm](https://en.wik
 |---|---|---|---|---|
 | [Algorithm 7.2.1.2G (General permutation generator)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-1-2g/) | algorithm | narrower external class | (observed) | [`research/errata/err4f2/authorities/authorities.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/errata/err4f2/authorities/authorities.tsv) (Wikidata Q16907296); pf2b p.13 = v4f2 p.51 ([fasc2b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc2b-ps-gz); page zone offset +38, [`research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/prefascicles-2a-2b/data/errata-align-4f2.tsv)): Heap's method as a Sims-table choice; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 
+## en:Hoeffding's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Hoeffding-Azuma inequality](https://spin-arb.github.io/knuth-fascicles/concepts/hoeffding-azuma-inequality/) | theorem | related | (provisional) | article title confirmed as the enwiki sitelink of Q1622794 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Hopcroft–Karp_algorithm
 
 Authority entry: [https://en.wikipedia.org/wiki/Hopcroft–Karp_algorithm](https://en.wikipedia.org/wiki/Hopcroft–Karp_algorithm)
@@ -783,6 +867,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Implication_graph](https://en.wi
 |---|---|---|---|---|
 | [Implication digraph of 2SAT clauses](https://spin-arb.github.io/knuth-fascicles/concepts/implication-digraph/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q17098063 ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); same match as the item: the item is the implication graph of 2-CNF clauses, the record's concept; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Implication graph' is an article, not a redirect, with wikibase_item=Q17098063 (Wikipedia pageprops 2026-12-08, [`research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
 
+## en:Importance sampling
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Importance sampling](https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/) | technique | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q1539564 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Independence (probability theory)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Independence and k-wise independence of random variables](https://spin-arb.github.io/knuth-fascicles/concepts/k-wise-independence/) | mathematical-object | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q625303 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Integer_partition
 
 Authority entry: [https://en.wikipedia.org/wiki/Integer_partition](https://en.wikipedia.org/wiki/Integer_partition)
@@ -802,11 +898,29 @@ Authority entry: [https://en.wikipedia.org/wiki/Integer_partition#Ferrers_diagra
 |---|---|---|---|---|
 | [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/) | mathematical-object | related | (observed) | enwiki sitelink of Wikidata Q20202373 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: transposing the rows and columns of a Ferrers diagram; match strength is a classification judgement; second reading 2026-12-08: en:Ferrers_diagram is a redirect to this section ([`research/crosswalk/printed-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json)); corrected, one reader only ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)); further reading 2026-12-08, [`research/crosswalk/prefascicle-corrections-second-reader:`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-corrections-second-reader:) article 'Integer partition' heading or anchor 'Ferrers diagram' found in its raw wikitext (rev 1383144942, sha256 09c3de7c3b49…, 2026-12-08; [`research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-corrections-second-reader/data/wikipedia-structure.tsv)); read on pf3b ([fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz), sha256 27406c17…, digest checked) p.4: the anchor is the heading 'Ferrers diagram' in the raw wikitext (en:Ferrers_diagram redirects to it); p.4 obtains the conjugate by transposing the Ferrers diagram, so the diagram section is related; en:Conjugate_partition redirects to the anchor 'Conjugate partitions' of the section 'Conjugate and self-conjugate partitions', a candidate closer facet for a further reader, not added; match agreed by this further reader, so the placement now has two readers; match strength is a classification judgement |
 
+## en:Intransitive dice
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Nontransitive dice](https://spin-arb.github.io/knuth-fascicles/concepts/nontransitive-dice/) | puzzle | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q591254 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-entitysearch-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-entitysearch-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Involution (mathematics)
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Fullswap](https://spin-arb.github.io/knuth-fascicles/concepts/fullswap/) | mathematical-object | broader external class | (observed) | article title is the enwiki sitelink of Q846862 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); basis read on pf9b ([fasc9b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc9b-ps-gz), sha256 d8ebee21…) p.1: as for the Wikidata item: fixed-point-free involutions are a subclass; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf0b-pf9b-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf0b-pf9b-facets-second-reader)) |
+
+## en:Jaccard index
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Minwise independent permutations](https://spin-arb.github.io/knuth-fascicles/concepts/minwise-independent-permutations/) | mathematical-object | related | (provisional) | article title confirmed as the enwiki sitelink of Q865360 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Jensen's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Jensen's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/jensens-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q518131 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the article's subject is the same inequality |
 
 ## en:Jordan_curve_theorem
 
@@ -856,6 +970,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Knuth's_Algorithm_X](https://en.
 | [Lemma 7.2.2.1D (dominant nodes of a direct-sum search tree)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-2-2-1d/) | theorem | related | (observed) | article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); basis read on pf5c ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz), sha256 1d0cb9e9…) p.40: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf5c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf5c-facets-second-reader)) |
 | [Theorem 7.2.2.1E (search-tree size of Algorithm X)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-2-1e/) | theorem | related | (observed) | article title is the enwiki sitelink of Q6424025 in the saved Special:EntityData answer ([`research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json)); basis read on pf5c ([fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5c-ps-gz), sha256 1d0cb9e9…) p.34: as for the Wikidata facet; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf5c-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf5c-facets-second-reader)) |
 
+## en:Kolmogorov's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Kolmogorov's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/kolmogorovs-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q1747439 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the article's subject is the same inequality |
+
 ## en:Kruskal–Katona_theorem
 
 Authority entry: [https://en.wikipedia.org/wiki/Kruskal–Katona_theorem](https://en.wikipedia.org/wiki/Kruskal–Katona_theorem)
@@ -865,6 +985,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Kruskal–Katona_theorem](https:
 | [Shadow (and upper shadow) of a set of combinations](https://spin-arb.github.io/knuth-fascicles/concepts/shadow/) | mathematical-object | related | (observed) | enwiki sitelink of Wikidata Q3527102 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's text: minimal shadow sizes are given by Kruskal's function (the Kruskal-Katona theorem); match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
 | [Theorem 7.2.1.3K (Kruskal-Katona theorem)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3k/) | theorem | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same theorem |
 | [Theorem 7.2.1.3M (Macaulay's theorem for multicombinations)](https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-2-1-3m/) | theorem | related | (observed) | enwiki sitelink of Wikidata Q3527102 ([`research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/wikidata-7-2-1-generation/data/items-20261207.json)); same match as the item: the record's summary: the multiset analogue of Theorem 7.2.1.3K; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
+
+## en:Kullback–Leibler divergence
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Relative entropy (Kullback-Leibler divergence)](https://spin-arb.github.io/knuth-fascicles/concepts/relative-entropy/) | mathematical-object | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q255166 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Lagged Fibonacci generator
 
@@ -974,6 +1100,25 @@ Authority entry: [https://en.wikipedia.org/wiki/Majorization](https://en.wikiped
 |---|---|---|---|---|
 | [Majorization of partitions](https://spin-arb.github.io/knuth-fascicles/concepts/majorization/) | mathematical-object | broader external class | (observed) | enwiki sitelink of Q1994695 ([`research/inventory/concept-majorization/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concept-majorization/data/authority-pins.tsv)) |
 
+## en:Markov's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Markov's inequality](https://spin-arb.github.io/knuth-fascicles/concepts/markovs-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q842436 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the article's subject is the same inequality |
+
+## en:Martingale (probability theory)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Martingale](https://spin-arb.github.io/knuth-fascicles/concepts/martingale/) | mathematical-object | close match | (provisional) | article title confirmed as the enwiki sitelink of Q534112 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+| [Submartingale and supermartingale](https://spin-arb.github.io/knuth-fascicles/concepts/submartingale/) | mathematical-object | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q534112 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Martingale difference sequence
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Fair sequence](https://spin-arb.github.io/knuth-fascicles/concepts/fair-sequence/) | mathematical-object | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q3707378 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Maximum-cardinality_matching
 
 Authority entry: [https://en.wikipedia.org/wiki/Maximum-cardinality_matching](https://en.wikipedia.org/wiki/Maximum-cardinality_matching)
@@ -981,6 +1126,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Maximum-cardinality_matching](ht
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Maximum bipartite matching](https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-matching/) | problem | broader external class | (observed) | enwiki sitelink of Wikidata Q65088751 (rev 2461590346), title resolved by the Wikipedia API on 2026-12-04 |
+
+## en:McDiarmid's inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Method of bounded differences](https://spin-arb.github.io/knuth-fascicles/concepts/method-of-bounded-differences/) | technique | close match | (provisional) | article title confirmed as the enwiki sitelink of Q113127691 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Memoization
 
@@ -997,6 +1148,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Mex_(mathematics)](https://en.wi
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Minimal excludant mex](https://spin-arb.github.io/knuth-fascicles/concepts/minimal-excludant/) | mathematical-object | exact match | (observed) | 'Mex (mathematics)' is the enwiki sitelink of Q6825699 in the Wikidata wbgetentities answer of 2026-12-08 ([`research/crosswalk/pf1a-facets-second-reader/data/wd-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader/data/wd-0.json)) (the Wikipedia API refused this run); basis read on pf1a ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz), sha256 9c86bfde…) p.52: mex, the minimal excludant, in exercise 8 with nim sums (the Sprague-Grundy rule); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf1a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader)); first reading: article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:MinHash
+
+Authority entry: [https://en.wikipedia.org/wiki/MinHash](https://en.wikipedia.org/wiki/MinHash)
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Minwise independent permutations](https://spin-arb.github.io/knuth-fascicles/concepts/minwise-independent-permutations/) | mathematical-object | close match | (provisional) | article title confirmed as the enwiki sitelink of Q11091745 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Mixed_radix
 
@@ -1062,6 +1221,18 @@ Authority entry: [https://en.wikipedia.org/wiki/Nimber](https://en.wikipedia.org
 |---|---|---|---|---|
 | [Kreweras lattice of forests (noncrossing partitions)](https://spin-arb.github.io/knuth-fascicles/concepts/kreweras-lattice/) | mathematical-object | close match | (observed) | article title confirmed as a sitelink of Q7049245 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Noncrossing partition' is an article, not a redirect, with wikibase_item=Q7049245 (Wikipedia pageprops 2026-12-08, [`research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json)); match judged agree with a note: the article treats the noncrossing partition lattice in a section; closeMatch holds ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
 
+## en:Optimal stopping
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Ace Now (card game)](https://spin-arb.github.io/knuth-fascicles/concepts/ace-now/) | puzzle | related | (provisional) | article title confirmed as the enwiki sitelink of Q7098950 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Optional stopping theorem
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Optional stopping principle](https://spin-arb.github.io/knuth-fascicles/concepts/optional-stopping-principle/) | theorem | close match | (provisional) | article title confirmed as the enwiki sitelink of Q2027347 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:Order-4_pentagonal_tiling
 
 Authority entry: [https://en.wikipedia.org/wiki/Order-4_pentagonal_tiling](https://en.wikipedia.org/wiki/Order-4_pentagonal_tiling)
@@ -1077,6 +1248,18 @@ Authority entry: [https://en.wikipedia.org/wiki/P-adic_number](https://en.wikipe
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [2-adic integers (as the domain of bitwise arithmetic)](https://spin-arb.github.io/knuth-fascicles/concepts/two-adic-integers/) | mathematical-object | broader external class | (observed) | 'P-adic number' is the enwiki sitelink of Q311627 in the Wikidata wbgetentities answer of 2026-12-08 ([`research/crosswalk/pf1a-facets-second-reader/data/wd-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader/data/wd-0.json)) (the Wikipedia API refused this run); basis read on pf1a ([fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc1a-ps-gz), sha256 9c86bfde…) p.2: 2-adic integers, infinite binary strings, as the domain of the bitwise operations; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, [`research/crosswalk/pf1a-facets-second-reader`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/pf1a-facets-second-reader)); first reading: article title confirmed to exist by the same query ([`research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement |
+
+## en:Pairwise independence
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Independence and k-wise independence of random variables](https://spin-arb.github.io/knuth-fascicles/concepts/k-wise-independence/) | mathematical-object | narrower external class | (provisional) | article title confirmed as the enwiki sitelink of Q17104952 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
+## en:Paley–Zygmund inequality
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Paley-Zygmund inequality](https://spin-arb.github.io/knuth-fascicles/concepts/paley-zygmund-inequality/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q2718608 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: the article's subject is the same inequality |
 
 ## en:Partition_function_(number_theory)
 
@@ -1178,7 +1361,14 @@ Authority entry: [https://en.wikipedia.org/wiki/Polyomino](https://en.wikipedia.
 
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
+| [First moment principle](https://spin-arb.github.io/knuth-fascicles/concepts/first-moment-principle/) | theorem | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q3333679 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 | [Probabilistic method](https://spin-arb.github.io/knuth-fascicles/concepts/probabilistic-method/) | technique | exact match | (provisional) | enwiki sitelink of Q3333679 in the same response ([`research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-satisfiability-monte-carlo/data/wqs-20261208.json)); the same technique, credited to Erdos on p.81 |
+
+## en:Probability space
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Probability space (discrete)](https://spin-arb.github.io/knuth-fascicles/concepts/probability-space/) | mathematical-object | close match | (provisional) | article title confirmed as the enwiki sitelink of Q623472 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Pseudo-Boolean_function
 
@@ -1187,6 +1377,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Pseudo-Boolean_function](https:/
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Reliability polynomial (multilinear representation)](https://spin-arb.github.io/knuth-fascicles/concepts/reliability-polynomial/) | mathematical-object | related | (observed) | article title confirmed to exist by the same query ([`research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json)); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Pseudo-Boolean function' is an article, not a redirect, with wikibase_item=Q7254398 (Wikipedia pageprops 2026-12-08, [`research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json)); match judged agree with a note: the multilinear representation is a pseudo-Boolean function, so broadMatch would also be defensible ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
+
+## en:Pólya urn model
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Pólya's urn model](https://spin-arb.github.io/knuth-fascicles/concepts/polya-urn-model/) | mathematical-object | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q2120628 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Random binary tree
 
@@ -1199,6 +1395,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Pseudo-Boolean_function](https:/
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Initialization and separation of lagged-generator streams](https://spin-arb.github.io/knuth-fascicles/concepts/lagged-generator-stream-separation/) | technique | related | (observed) | article title confirmed as the enwiki sitelink of Q1886131 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q1886131; match strength is a classification judgement; second reading 2026-12-08: code re-read in the authority (Wikipedia pageprops 2026-12-08, [`research/crosswalk/printed-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/wp-0.json)); match judged agree ([`research/crosswalk/printed-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/printed-facets-second-reader/data/judgements.tsv)) |
+
+## en:Random variable
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Random variable](https://spin-arb.github.io/knuth-fascicles/concepts/random-variable/) | mathematical-object | close match | (provisional) | article title confirmed as the enwiki sitelink of Q176623 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Range_minimum_query
 
@@ -1272,6 +1474,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Schreier–Sims_algorithm](https
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Schroder trees and Schroder numbers](https://spin-arb.github.io/knuth-fascicles/concepts/schroder-tree/) | mathematical-object | close match | (observed) | article title confirmed as a sitelink of Q15264444 in [`research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf4a-trees/data/wikidata-enwiki-titles-pf4a.json); match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Schröder–Hipparchus number' is an article, not a redirect, with wikibase_item=Q15264444 (Wikipedia pageprops 2026-12-08, [`research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json)); match judged agree with a note: the article is the number sequence the trees are counted by; closeMatch holds ([`research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)) |
+
+## en:Second moment method
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Second moment principle](https://spin-arb.github.io/knuth-fascicles/concepts/second-moment-principle/) | theorem | close match | (provisional) | article title confirmed as the enwiki sitelink of Q7443739 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Semiring
 
@@ -1358,6 +1566,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Stirling_numbers_of_the_second_k
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Stirling numbers of the second kind (set partitions into m blocks)](https://spin-arb.github.io/knuth-fascicles/concepts/stirling-subset-number/) | sequence | exact match | (observed) | enwiki sitelink of the Wikidata item (Wikidata SPARQL, [`research/inventory/concepts-combinations-partitions/data/authority-pins.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/concepts-combinations-partitions/data/authority-pins.tsv)); same numbers |
+
+## en:Stopping time
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Stopping rule](https://spin-arb.github.io/knuth-fascicles/concepts/stopping-rule/) | mathematical-object | close match | (provisional) | article title confirmed as the enwiki sitelink of Q1288707 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Stratified_sampling
 
@@ -1524,6 +1738,12 @@ Authority entry: [https://en.wikipedia.org/wiki/Verbal_arithmetic](https://en.wi
 |---|---|---|---|---|
 | [Cycle cover](https://spin-arb.github.io/knuth-fascicles/concepts/cycle-cover/) | mathematical-object | broader external class | (provisional) | article title confirmed as the enwiki sitelink of Q17090992 by the Wikidata Query Service, 2026-12-07 ([`research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)); match strength is a judgement: enwiki sitelink of Q17090992; match corrected exactMatch -> broadMatch 2026-12-07 by a second reading ([`research/verify/facetless-placements-second-reader/data/verdicts.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/facetless-placements-second-reader/data/verdicts.tsv)): the article's lead (revision 1336677582) defines a vertex cycle cover without disjointness and names the disjoint case separately; pf8a p.37's cycle cover is the disjoint case |
 
+## en:Wald's equation
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Wald's equation](https://spin-arb.github.io/knuth-fascicles/concepts/wald-equation/) | theorem | exact match | (provisional) | article title confirmed as the enwiki sitelink of Q937458 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+
 ## en:WalkSAT
 
 Authority entry: [https://en.wikipedia.org/wiki/WalkSAT](https://en.wikipedia.org/wiki/WalkSAT)
@@ -1547,6 +1767,13 @@ Authority entry: [https://en.wikipedia.org/wiki/Weak_component](https://en.wikip
 | Concept | Type | Match | Standing | Evidence |
 |---|---|---|---|---|
 | [Weak component (Knuth's sense)](https://spin-arb.github.io/knuth-fascicles/concepts/weak-component/) | mathematical-object | exact match | (observed) | enwiki sitelink of Wikidata Q110612946 (rev 1567649210), title resolved by the Wikipedia API on 2026-12-04; article lead (rev 1354582825, 2026-05-17) read 2026-12-04: partition of a digraph's vertices into subsets totally ordered by reachability, the finest such |
+
+## en:With high probability
+
+| Concept | Type | Match | Standing | Evidence |
+|---|---|---|---|---|
+| [Almost surely (a.s.)](https://spin-arb.github.io/knuth-fascicles/concepts/almost-surely/) | notation | close match | (provisional) | article title confirmed as the enwiki sitelink of Q19600404 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
+| [Quite surely (q.s.)](https://spin-arb.github.io/knuth-fascicles/concepts/quite-surely/) | notation | related | (provisional) | article title confirmed as the enwiki sitelink of Q19600404 by the Wikidata Query Service, 2026-12-08 ([`research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json)); match strength is a judgement: as for the Wikidata facet |
 
 ## en:Word_RAM
 
