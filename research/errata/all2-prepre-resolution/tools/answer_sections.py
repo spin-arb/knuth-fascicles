@@ -1,17 +1,13 @@
 #!/usr/bin/env python3
-"""Volume 2 answer-page anchors and the frozen sandwich rule (LOG.md, 2026-12-08 10:20Z).
+"""Volume 2 answer-page anchors for all2-prepre and the frozen sandwich rule (LOG.md, 11:20Z and 12:40Z).
 
 An anchor is (page, section): independent evidence that the answer page carries part of that
 section's answers.
-  A1  Appendix C (Knuth's free 2-appc.ps.gz, as tabulated in
-      research/inventory/initial-research-surface/data/appc-index.tsv): an algorithm, program or
-      theorem labelled with section S stated on an answer page (538-725); every page of a range.
-      Also the Appendix C amendments of all2-pre itself (pp.735-736 entries), listed in EXTRA.
-  A2  data/pairs.tsv: an answer entry tied to a text-page entry of the same list for the same
-      exercise number, changed in a matching way.
-  A3  err2.textxt rows already `observed` in a section on an answer page (their own evidence), read
-      from the base commit given on the command line, so this investigation's own upgrades are
-      never used as anchors.
+  B1  every anchor of research/errata/all2-pre-resolution/data/answer-anchors.tsv as committed at
+      the base commit given on the command line (Appendix C, all2-pre's pairs, err2's observed rows).
+  B2  data/pairs.tsv: an answer entry of this list tied to a text-page entry of this list for the
+      same exercise number, changed in a matching way.
+  B3  a head of this list that names the section of the answer it changes (SELF_NAMED).
 T1: anchors must be monotone (contents order never decreases as the page grows). Violations are
 printed and the run fails.
 Rule S: a row on answer page p is decided for section S iff S has anchors at pages a < p < b.
@@ -26,14 +22,11 @@ import sys
 
 CONTENTS = "research/errata/v1-v3-contents-units/data/contents-v2.tsv"
 APPC = "research/inventory/initial-research-surface/data/appc-index.tsv"
-PAIRS = "research/errata/all2-pre-resolution/data/pairs.tsv"
+PAIRS = "research/errata/all2-prepre-resolution/data/pairs.tsv"
+PRIOR = "research/errata/all2-pre-resolution/data/answer-anchors.tsv"
 FIRST, LAST = 538, 725
-# Appendix C entries added or corrected by all2-pre (pp.735-736 new entries, p.735 corrections), each
-# observed in the list: (section, label, pages on answer pages, source row)
-EXTRA = [("4.3.1", "Program A'", [623], "all2-pre.ps.gz:167"),
-         ("4.3.1", "Program B", [624], "all2-pre.ps.gz:167"),
-         ("4.3.1", "Program D", [626], "all2-pre.ps.gz:168"),
-         ("4.5.4", "Algorithm F", [659, 660], "all2-pre.ps.gz:168")]
+# B3: (section, page, source row, head)
+SELF_NAMED = [("4.5.1", 638, "all2-prepre.ps.gz:451", "Page 638 answer 4.5.1-1")]
 
 
 def order():
@@ -58,26 +51,16 @@ def pages_of(spec):
 
 def anchors(base):
     out = []
-    for r in csv.DictReader(open(APPC), delimiter="\t"):
-        if r["work"] != "v2":
-            continue
-        for p in pages_of(r["pages"]):
-            if FIRST <= p <= LAST:
-                out.append((p, r["section"], "A1", "appc %s %s" % (r["kind"], r["label"])))
-    for sec, label, pages, src in EXTRA:
-        for p in pages:
-            out.append((p, sec, "A1", "appc amendment %s (%s)" % (label, src)))
+    txt = subprocess.run(["git", "show", "%s:%s" % (base, PRIOR)],
+                         capture_output=True, text=True, check=True).stdout
+    for r in csv.DictReader(io.StringIO(txt), delimiter="\t"):
+        out.append((int(r["page"]), r["section"], "B1",
+                    "all2-pre anchor %s: %s" % (r["kind"], r["evidence"])))
     for r in csv.DictReader(open(PAIRS), delimiter="\t"):
-        out.append((int(r["answer_page"]), r["section"], "A2",
+        out.append((int(r["answer_page"]), r["section"], "B2",
                     "%s ~ %s (exercise %s)" % (r["answer_row"], r["text_row"], r["exercise"])))
-    for f in ("p537-737.tsv",):
-        txt = subprocess.run(["git", "show", "%s:inventory/errata/err2.textxt/%s" % (base, f)],
-                             capture_output=True, text=True, check=True).stdout
-        for r in csv.DictReader(io.StringIO(txt), delimiter="\t"):
-            p = int(r["page"])
-            if (FIRST <= p <= LAST and r["standing"] == "observed"
-                    and r["unit"] not in ("v2:answers",)):
-                out.append((p, r["unit"][3:], "A3", "%s observed at base" % r["id"]))
+    for sec, p, src, head in SELF_NAMED:
+        out.append((p, sec, "B3", "%s names the section (%s)" % (src, head)))
     return sorted(out, key=lambda a: (a[0], a[1]))
 
 

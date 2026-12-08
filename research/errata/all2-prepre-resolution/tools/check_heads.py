@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Second, independent extraction of the all2-pre heads with `pdftotext -layout` (poppler, not
+"""Second, independent extraction of the all2-prepre heads with `pdftotext -layout` (poppler, not
 pdfminer), compared with data/heads.tsv on page, date and bug mark.
 
 In poppler's text the bug mark is an `x` glyph that may sit on the line before the head; a head
-is a line starting `Page <p>` (or `x Page`); its date `dd Mon yyyy` ends that line or one of the next two,
+is a line starting `Page <p>` (or `x Page`; poppler may set several spaces after `Page`); its date `dd Mon yyyy` ends that line or one of the next two,
 or, for the slanted improvement heads of this list, one of the three lines above it.
 Usage (repository root): check_heads.py [sources/cache/all2-prepre.pdf]
 """
@@ -16,7 +16,9 @@ MONTHS = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct No
 pdf = sys.argv[1] if len(sys.argv) > 1 else "sources/cache/all2-prepre.pdf"
 txt = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True,
                      check=True).stdout.splitlines()
-P = re.compile(r"^\s*(x?)\s*Page ([0-9ivxlc]+)\b")
+# an arabic page may run into the next word (poppler prints `Page 620Xnear` for p.620), and a
+# stray glyph of a neighbouring formula may follow `Page` (`Pagep 641`)
+P = re.compile(r"^\s*(x?)\s*Page[a-z]?\s+(\d+|[ivxlc]+\b)")
 # poppler drops the Type 3 glyph c, so December and October print as `De` and `O t`
 ALIAS = {"De": "Dec", "O t": "Oct"}
 D = re.compile(r"(\d\d) (%s) (\d{4})\s*$" % "|".join(list(MONTHS) + list(ALIAS)))

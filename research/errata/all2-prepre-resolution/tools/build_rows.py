@@ -13,7 +13,7 @@ spec, resolved against the Volume 2 contents (research/errata/v1-v3-contents-uni
   @p       front matter (roman pages, the dust jacket's page 0): work-level unit v2, page item.
 Suffixes: `!` = decided by a matched pair (data/pairs.tsv) on an answer page, or by an item the
 head names on a shared text page; `?` = provisional anywhere.
-Standing (LOG.md frozen rule of 10:20Z):
+Standing (LOG.md frozen rule of 11:20Z, amended 12:40Z):
   text pages: observed, except a shared start page (the previous section ends on it) where the
     spec is a bare page with no `!`, which is provisional;
   answer pages (538-725): observed if the unit is `answers` (zone only), if `!` (pair; checked
@@ -42,10 +42,14 @@ HEADER = ["id", "printed_key", "kind", "date", "work", "page", "location", "unit
 NATURES = set("typo math algorithm program exercise answer new-exercise history bibliography "
               "index cross-ref notation wording figure table new-text".split())
 INCORPORATED = ("later printing (file note: all of these corrections have been made in subsequent "
-                "printings; the list covers the 26th printing of 2011 to the 45th of 2022)")
+                "printings; the list runs from the first printing of 1997 to January 2011)")
 NEW_PAGE = {"3", "4", "answers", "app-a", "app-b", "app-c", "index"}
-ITEM_IDENTITY = {154: "answer 41 of 4.5.4 on p.667 is observed by err2.textxt:97 and :98"}
-ZONES = [("0-xiii", lambda p: p is None or p < 1), ("1-193", lambda p: 1 <= p <= 193),
+ITEM_IDENTITY = {456: "answer 34 of 4.5.2 on p.645 is all2-pre's pair anchor all2-pre.ps.gz:145",
+                 451: "the head names answer 4.5.1-1 (anchor B3)"}
+# LOG 12:40Z: in the printings this list covers the index began on p.735 (the list's p.735 entry of
+# 6 Jan 2011 moves it to p.737 when Appendix C was added in the 26th printing).
+EARLY_INDEX = {545}
+ZONES = [("iv-xiii", lambda p: p is None or p < 1), ("1-193", lambda p: 1 <= p <= 193),
          ("194-537", lambda p: 194 <= p <= 537), ("538-725", lambda p: 538 <= p <= 725),
          ("726-737", lambda p: p >= 726)]
 
@@ -100,8 +104,8 @@ def main():
     tally = {}
     for h in heads:
         n = int(h["ord"])
-        if h["page"] == "666":
-            assert n <= 4
+        if n <= 4:      # the introduction's four worked examples, all on the fictitious p.666
+            assert h["page"] == "666"
             continue
         a = ann.pop(n)
         rid = "%s:%d" % (SRC, n)
@@ -115,6 +119,9 @@ def main():
         if spec == "@p" or num is None or num == 0:
             assert spec == "@p", n
             unit, item, basis = "v2", "v2:p%s" % page, "front"
+        elif n in EARLY_INDEX:
+            assert spec == "index:p" and num == 735, n
+            unit, item, basis = "v2:index", "v2:p735", "early index page"
         else:
             if ":" in spec:
                 u, rest = spec.split(":", 1)
@@ -141,14 +148,15 @@ def main():
         elif basis is None:
             pm = unit_of_page(cs, num)
             prev = shared_prev(cs, num)
-            assert unit[3:] in (pm, prev), (n, unit, pm, prev)
+            here = {u for st, u in cs if st == num}
+            assert unit[3:] in (pm, prev) or unit[3:] in here, (n, unit, pm, prev)
             if doubt:
                 basis = "possible answers opening page" if num == 537 else "shared page"
             elif prev and rest == "p" and not bang:
                 standing, basis = "provisional", "shared page"
             else:
                 basis = "contents" + (" (shared page, named item)" if prev else "")
-            assert unit[3:] == pm or prev, n
+            assert unit[3:] == pm or prev or unit[3:] in here, n
         if doubt:
             standing = "provisional"
         tally[(standing, basis)] = tally.get((standing, basis), 0) + 1

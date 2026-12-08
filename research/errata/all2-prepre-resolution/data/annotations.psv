@@ -1,0 +1,541 @@
+5|@p|bibliography|none|The page count in the Library of Congress cataloguing data is updated from xiv+762 to xiv+764 pages.
+6|@p|wording|none|In the preface the reward for finding errors is described as an award rather than a payment.
+7|@p|wording|none|A sentence in the preface on mixing terminology is reworded to call the mixture motley and often unfortunate.
+8|@p|wording|none|A preface sentence clarifies that it is the distinction just drawn that is not being made.
+9|@p|wording|none|The notes on the exercises refer to later printings rather than later editions.
+10|@p|typo|none|The contents give Section 3.3.1 (General Test Procedures) the starting page 42 instead of 41.
+11|@p|typo|none|The contents hyphenate the title of Section 4.3 as Multiple-Precision Arithmetic.
+12|@p|new-text|none|The bottom line of the contents is replaced by entries for Appendix C (Index to Algorithms and Theorems, p.735) and the Index and Glossary (p.737).
+13|p|new-text|none|A new application paragraph on cryptography (unbiased random bits for secure communication) is added to the list of uses of random numbers, and the later paragraphs are relabelled.
+14|p|history|none|The historical references are restructured to cite F. N. David's book on the early history of probability before the Kendall and Lavington references.
+15|p|typo|none|Punctuation spacing is corrected after a floor expression involving X/10^9.
+16|ex-19|exercise|none|Exercise 19 is rerated from an open research problem M48 to HM47 and restricted to asymptotic solutions of exercises 11-15.
+17|ex-21|exercise|none|Exercise 21 is rerated from 42 to 40.
+18|p|cross-ref|none|A parenthetical reference to exercise 3 is deleted.
+19|p|typo|none|A doubled word in "do not to provide" is removed.
+20|p|bibliography|none|A page range in a citation is corrected from 383-389 to 163-167.
+21|p|typo|none|A typographical change to the word "then" (font or spacing).
+22|p|wording|none|The phrase "length lambda of" is clarified to "length lambda of the period of".
+23|p|notation|none|The term "order of a modulo m" is set in a different (defining) typeface.
+24|p|typo|none|A spurious dot near the left margin between lines 1 and 2 is removed.
+25|3.2.1.3:ex-8|exercise|none|Exercise 8's description is rewritten: Y_n = floor(20 X_n / 2^35), triples of consecutive values should cover all 8000 possibilities nearly uniformly, but in a million trials many never occurred.
+26|p|typo|none|The page number at the top of p.28 was blurry and is reset.
+27|p|math|none|A parenthetical remark notes that j and k cannot both be zero, after the condition k <= 55.
+28|p|typo|none|A missing article is inserted: "came as a shock".
+29|p|cross-ref|none|A cross-reference to Section 7.1 is narrowed to Section 7.1.3.
+30|p|cross-ref|none|An equation reference is corrected from (12) to (13).
+31|p|bibliography|none|A page reference 222 is extended to the range 222-227.
+32|p|cross-ref|none|A reference to Lemma 3.2.1.2Q and the trick of exercise 7 is replaced by a reference to the results of exercises 7 and 13.
+33|p|history|none|Donald C. Rehkopf is credited alongside the fictional Dr. I. J. Matrix.
+34|p|typo|none|"fracton" is corrected to "fraction" four lines after Fig. 3.
+35|fig-4|figure|none|The caption of Fig. 4 adds that the x value marked 5% is the point where F(x) = 0.05.
+36|eq-11|math|none|In display (11) max is replaced by sup in two places.
+37|p|wording|none|"maximum" is replaced by "least upper bound", matching the change to (11).
+38|p|wording|none|A time scale is corrected from every few microseconds to every few milliseconds.
+39|p|math|none|A sign or exponent error in a matrix expression involving C inverse is corrected.
+40|p|math|none|The approximation for V is restated in matrix form as Q^T C^{-1} Q/(n-6) with Q the column of the Q_j, citing (10).
+41|p|bibliography|none|A journal volume number is corrected from 8 to 9 (1990).
+42|p|bibliography|none|A citation's place of publication (Paris) is moved inside the volume and year parentheses.
+43|p|typo|none|A parenthesis before "Proc. Royal" is changed to a bracket.
+44|ex-24|exercise|none|Exercise 24 is rerated from HM35 to HM37, and a squared quantity N is corrected in two places on line 7.
+45|eq-6|math|none|Display (6) is replaced: delta(x) = floor(x) + 1 - ceiling(x), the indicator that x is an integer.
+46|p|cross-ref|none|A reference to exercise 2 is replaced by references to exercises 1.2.4-38 and 1.2.4-39(a,b,g).
+47|p|bibliography|none|A publication year is corrected from 1978 to 1977.
+48|p|math|none|In a sum over j from 1 to t, the summand a_t is corrected to a_j.
+49|ex-3|new-exercise|none|Exercise 3 is renumbered 2, the old exercise 2 is deleted, and a new exercise 3 (M23, after N. J. Fine) asks for a bound below 1 on a sum of cosines of doubling angles.
+50|ex-22|exercise|none|Exercise 22 specifies that x is a random real number, uniformly distributed.
+51|ex-23|exercise|none|Exercise 23 is rerated from 28 to M28.
+52|alg-S|algorithm|none|Lines 6-8 of step S7 of the spectral test algorithm now say |z_j| is usually at most 1, but Killingbeck found in 1999 that larger values occur for about 0.00001 of multipliers when m = 2^64.
+53|table-1|table|none|An addition to Table 1 reports Killingbeck's exhaustive search of multipliers a = 1 mod 4 for m = 2^32, finding a = 2650845021 with outstanding nu and mu scores.
+54|table-1|table|none|An entry in line 25 of the table is corrected from 15.6 to 14.6.
+55|p|bibliography|none|A redundant "p." before page number 332 is removed.
+56|p|typo|none|A typographical change to the equation number (44).
+57|eq-49|math|none|The factor 1/N is removed from display (49) in three places.
+58|p|math|none|The factor 1/N is removed from (52), (53) and the following line, and a range 0 < k < m becomes 0 <= k < m.
+59|thm-N|math|none|Theorem N's hypothesis is strengthened to require length m > 1.
+60|ex-8|exercise|none|Exercise 8 is rerated from M16 to M18 and its line reference changes from 18 to 10.
+61|ex-26|exercise|none|Exercise 26 drops an N^{-1} factor on line 2 and deletes a question about the case m = 1 on line 3.
+62|ex-23|history|none|The name Alekseev is respelled Alexeev in the last line of exercise 23.
+63|p|math|none|A numerical constant is corrected from 0.587 to 0.590.
+64|alg-P|algorithm|none|Line -3 is replaced: step P4 of the polar method sets X1 and X2 to zero when S = 0.
+65|p|math|none|An equals sign is changed to an assignment arrow in two places.
+66|fig-9|figure|none|Figure 9 is replaced by a redrawn plot of the functions f_1 to f_31.
+67|p|wording|none|"Concave downward" and "concave upward" are replaced by "concave" and "convex".
+68|p|math|none|A range of j is corrected from 15 <= j <= 31 to 16 <= j <= 31.
+69|table-1|table|none|Values of Y_4, Y_5, Z_4, Z_5 in Table 1 are corrected and the zero values of Y_9 and Z_9 are deleted.
+70|p|algorithm|none|Lines -3 and -2 are replaced, specifying when to draw a new uniform deviate V and repeat step F4, and otherwise to replace U by a new uniform deviate and return to F3.
+71|p|new-text|none|A new paragraph cites J. L. Leva's improved acceptance region (1992), reducing the expected number of logarithm computations to 0.012.
+72|p|math|none|An expression 1 - 2 nu is corrected to 1 - 2/nu.
+73|p|wording|none|A distribution is described as nonzero only at integer values rather than consisting only of integer values.
+74|ex-3|exercise|none|Exercise 3 asks for computing a remainder mod k rather than dividing by k.
+75|ex-9|exercise|none|Exercise 9 uses "concave" and "convex" instead of "concave downward/upward".
+76|ex-12|math|none|An inequality in exercise 12 is reversed: f(x) > f(y).
+77|p|notation|none|Boolean operators in a formula on X1..X5 are written with bitwise | and & symbols instead of logical ones.
+78|ex-27|cross-ref|none|Exercise 27 refers to Section 7.1.3 rather than 7.1.
+79|ex-29|exercise|none|Exercise 29 begins with the missing verb "Find".
+80|p|wording|none|The advice on computing k is restated as not taking a remainder modulo j, rather than not using division by j.
+81|p|cross-ref|none|A reference to Algorithm S is corrected to Algorithm P.
+82|ex-14|typo|none|A missing article is inserted in exercise 14: "to a sequence".
+83|ex-18|new-exercise|none|New exercise 18 (M32): the naive shuffle that swaps each X_j with a uniformly random X_{k_j}; characterize the digraphs j -> k_j yielding three given permutations and conclude their probabilities differ wildly.
+84|ex-19|new-exercise|none|New exercise 19 (M28) on priority sampling: weights w_k, keys q_k = U_k/w_k, threshold estimators; prove unbiasedness of products, zero covariance, and a one-pass reservoir method with a priority queue of size n.
+85|p|new-text|none|A quotation from Cervantes' Don Quixote (1605), about judging the ball of yarn by a sample of thread, is added after the exercises of Section 3.4.2.
+86|p|notation|none|An end-of-definition mark is placed after each Definition throughout Section 3.5 (pages 150-171), as for theorems and algorithms.
+87|p|typo|none|A spacing or typeface change to the initials "H. S.".
+88|p|bibliography|none|A citation's place of publication (Paris) is moved inside the volume parentheses: A285 (Paris, 1977).
+89|p|math|none|A list of four-bit patterns is corrected: 0001 becomes 0011.
+90|p|wording|none|"Walsh transform" is renamed "Hadamard transform".
+91|p|wording|none|Two rates are qualified as per Gregorian year and per Gregorian second.
+92|p|math|none|An approximate equation is corrected to approximately 3R = 600000.
+93|p|math|none|An estimate is corrected from 53.5 to 535 teraMIP-years.
+94|p|history|none|The account of Borel is rewritten: he defined numbers entirely normal to base b and stated Theorem C informally without seeing it needed proof, citing Rendiconti Circ. Mat. Palermo 27 (1909).
+95|p|history|none|Algorithm L is credited to Charles Rackoff refining earlier methods, with a citation of L. Levin in J. Symbolic Logic 58 (1993).
+96|p|bibliography|none|Two conference citations (STOC 1989, 1990) are replaced by the journal version in SICOMP 28 (1999).
+97|p|wording|none|A remark that a topic is not surveyed here because of its relevance to practical generation is shortened to "beyond the scope of this book".
+98|ex-31|math|none|In exercise 31 a subscript is corrected from U_n to U_j in a comparison with 1/2.
+99|ex-42|math|none|Exercise 42 adds the condition c != c' on the k-bit vectors.
+100|p|program|ran-array-generator|Two casts to long in the C random-number code near the bottom of p.185 are removed (MM/AA and X/QQ).
+101|p|program|ran-array-generator|Two casts to long in the C code on p.186 are removed (MMM/AAA and Y/QQQ).
+102|p|program|ran-array-generator|Lines 12-15 of the C code on p.186 change Z+=MM to Z+=MM-1 and the accompanying comment and modulus (2^31 - 1), as recommended by Liviu Lalescu.
+103|p|program|ran-array-generator|The declaration line of ran_array is replaced, adding a comment that it puts n new values in aa.
+104|p|program|ran-array-generator|A now-redundant line of the C program is deleted.
+105|p|program|ran-array-generator|Lines 12-35 of p.187 are replaced by a new ran_start initialization (bootstrap buffer from the seed, repeated squaring and multiplying by z, then warm-up), incorporating improvements by Richard Brent and Pedro Gimeno (November 2001).
+106|p|wording|ran-array-generator|"different sets" is sharpened to "disjoint sets".
+107|p|program|ran-array-generator|The test program's void main() is corrected to int main().
+108|p|program|ran-array-generator|The test program adds return 0 at the end of main.
+109|p|program|ran-array-generator|The expected output value of the test program changes from 461390032 to 995235265, reflecting the new ran_start.
+110|p|bibliography|none|A page range is corrected from 125-136 to 125-137.
+111|p|wording|none|An idiom is corrected from "in a shot" to "by a shot".
+112|ex-14|notation|none|A separator in the pair (a,200) in exercise 14 is changed to a semicolon.
+113|p|notation|none|Line -13 is replaced to list the hexadecimal digits as either lowercase a-f or uppercase A-F after 0-9.
+114|p|wording|none|A note (not an error) that the spelling archaeologists with the ae ligature on line 2 is intentionally archaic.
+115|p|bibliography|none|A citation's year and page range are corrected (1941, pp.37-67).
+116|p|bibliography|none|A forthcoming article on ancient Mesoamerican computing is replaced by its published Italian version in Storia della Scienza 2 (2001), 976-990.
+117|p|history|none|A date is hedged from A.D. 501 to A.D. 500 or 501.
+118|p|history|none|A date range is corrected from 1596-1610 to 1586-1610.
+119|p|history|none|The history of decimal fractions in Europe is rewritten: the Turkish method, Bianchini before 1450, Rudolff and Viete, Stevin's popular text of 1585, with references to Smith, Katz and Rosinska.
+120|p|history|none|A name is corrected from de Seuil to du Seuil.
+121|p|wording|none|"people would" is shortened to "people".
+122|p|bibliography|none|Punctuation in an imprint is changed to (London: 1687).
+123|p|history|none|A name is corrected to Caramuel de Lobkowitz.
+124|p|bibliography|none|Punctuation in an imprint is changed to (Paris, 1703).
+125|p|history|none|A name is corrected from Colenne to Collenne.
+126|p|bibliography|none|A citation of CACM 2 is completed with the issue number 12.
+127|p|typo|none|"signed-magnitude" loses its hyphen.
+128|p|math|none|A sentence about the p-digit negative number 500...0 is reworded so it no longer calls it the largest negative number representable.
+129|p|typo|none|A hyphen is removed from "signed".
+130|p|history|none|A name is respelled Marczynski.
+131|p|bibliography|none|A page range is corrected from 274-276 to 274-277.
+132|p|bibliography|none|A citation adds a further item: volume 4 (1961), 355.
+133|p|math|none|A digit string is shortened from 1 1 0 1 0 to 1 1 0 1.
+134|p|bibliography|none|Imprints on lines 17 and 23-24 become 11 (Paris, 1840).
+135|p|history|none|Thomas Fowler's independent balanced ternary calculator (about 1840) is added, with references to the British Association reports.
+136|p|history|none|The number system is noted to have been known in 13th-century India.
+137|p|cross-ref|none|A reference to Algorithm 3.3.2P is extended to Algorithms 3.3.2P and 3.4.2P.
+138|p|typo|none|A closing parenthesis and period are transposed.
+139|ex-6|typo|none|"signed-magnitude" in exercise 6 loses its hyphen.
+140|ex-12|math|none|An index in exercise 12 is corrected from b_{n+1} to b_{n+2}.
+141|p|math|none|Digits of physical constants on lines 19, 20, -8 and -7 are updated (2252 to 2214, 6256 to 6261, twice each).
+142|p|new-text|none|A plan for the next edition: redefine the fraction part so |f| < b, shifting the excess-q convention to excess q+1, to match IEEE conventions and the ulp of p.232.
+143|fig-2|figure|none|In Fig. 2 the label on the branch from A4 to A7 becomes e_u >= e_v + p + 2.
+144|p|program|none|Program lines 26-28 are replaced by six lines testing for opposite signs before normalizing, with the following lines renumbered and three later instructions adjusted.
+145|p|program|none|Two line-number references in the text are updated after the program renumbering (26 to 40; 58 uses).
+146|p|program|none|A line-number range is updated from 30-34 to 33-37 after the program renumbering.
+147|ex-16|exercise|none|Exercise 16 adds the condition c + di != 0.
+148|p|cross-ref|none|Two references (15) and (16) are typeset differently.
+149|p|math|none|An inequality is applied to |x| rather than x: b^{e-1} <= |x| < b^e.
+150|p|math|none|Digits of Avogadro's number and Planck's constant near the bottom of p.238 are updated (60225 to 60221, 66256 to 66261, 2252 to 2214).
+151|p|math|none|A misplaced delta and parenthesis in a rounding-error expression is corrected.
+152|p|notation|none|An interval written with a comma is rewritten with the double-dot interval notation.
+153|p|math|none|The bottom two lines are replaced by interval representations of N and h with updated constants.
+154|p|math|none|Lines 2 and 3 are replaced by the interval sum and product of N and h with updated constants.
+155|p|math|none|Lines 15-17 are replaced by three test cases (c)-(e) with u = (24, +.60221400).
+156|ex-19|math|none|In exercise 19 s_n is corrected to s_n - c_n.
+157|p|math|none|An ordering of signed zeros is completed to -0 < 0 < +0.
+158|p|wording|floating-point-rounding|"denormal numbers" is changed to "subnormal numbers".
+159|p|wording|floating-point-rounding|The description of special values is reworded so that infinities are named separately from the NaNs, which represent undefined or unusual quantities.
+160|p|wording|none|"as much more time" is corrected to "as much time".
+161|p|typo|none|"signed-magnitude" loses its hyphen.
+162|p|wording|none|"from different sources" becomes "from many different sources".
+163|p|bibliography|none|A reference to Berger, Bunimovich and Hill, Trans. Amer. Math. Soc. 357 (2004), is added on the leading-digit phenomenon.
+164|p|typo|none|"signed-magnitude" loses its hyphen.
+165|p|algorithm|none|An algorithm step's instruction "To A3 if j = n" becomes "Exit the loop if j = n".
+166|p|program|none|A MIX instruction STA W,1 is corrected to STA W+N,1.
+167|p|math|none|A radix subscript b is added to the product of (u_{m-1}...u_1 u_0) by v_j.
+168|p|wording|none|"it is best" is toned down to "it is simpler".
+169|p|typo|none|A missing comma is inserted in the list w_{m-2}, ..., w_0.
+170|p|typo|none|A stray period after 84 is removed.
+171|p|typo|none|A period after "Program M" is removed.
+172|p|math|multiple-precision-division|On lines 10 and 23 the normalizing factor is corrected from floor(b(b-1)/v_{n-1}) to floor(b/(v_{n-1}+1)).
+173|alg-D|algorithm|multiple-precision-division|In step D3 the test on the trial quotient becomes q-hat >= b instead of q-hat = b.
+174|p|math|multiple-precision-division|The product of q-hat with the divisor is written with a leading zero digit, (0 v_{n-1}...v_1 v_0)_b.
+175|alg-D|algorithm|multiple-precision-division|In steps D4 and D6 a mistyped digit sequence u_{n+j}u_{j+n-1} is corrected to u_{j+n}u_{j+n-1}.
+176|alg-D|cross-ref|multiple-precision-division|Step D6 adds a reference to exercise 22.
+177|prog-D|program|multiple-precision-division|Program line 041 of the division program: q is corrected to q-hat.
+178|prog-D|program|multiple-precision-division|Program line 044's comment becomes quotient >= b, matching step D3.
+179|prog-D|program|multiple-precision-division|Program line 046: a subscript is corrected to u_{j+n-1}.
+180|p|program|multiple-precision-division|An address U+B-1,2 is corrected to U+N-1,2.
+181|p|program|multiple-precision-division|A running-time count is corrected from 106 to 111 cycles.
+182|p|typo|none|"signed-magnitude" loses its hyphen.
+183|p|bibliography|none|A citation is extended by a second part, 24 (1998), 359-367.
+184|p|bibliography|none|An imprint is rewritten as (Paris, 1719).
+185|p|history|none|A note (not an error) that the source itself prints J. C. V. Hoffmann for Immanuel C. V. Hoffmann.
+186|p|typo|none|"millenium" is corrected to "millennium".
+187|ex-16|typo|none|In exercise 16 "a algorithm" is corrected to "an algorithm".
+188|ex-20|exercise|multiple-precision-division|Exercise 20 adds the condition q-hat < b.
+189|ex-23|math|multiple-precision-division|Line 2 of exercise 23 is replaced by a chain of inequalities bounding v floor(b/(v+1)) between floor(b/2) and b.
+190|p|typo|none|"of the Section 4.3.1" loses its article.
+191|p|bibliography|none|A title spelling is corrected to Civilisation.
+192|p|bibliography|none|A title is capitalized: Its Applications.
+193|ex-5|exercise|none|Exercise 5 adds a question: the largest product of moduli when each residue must fit in eight bits.
+194|p|math|none|A phrase is corrected to multiplications of q-bit numbers.
+195|eq-25|math|none|An exponent in display (25) is refined from 1.63 to 1.631.
+196|p|math|none|The positive integers e and f are required to be relatively prime.
+197|p|table|none|Column headings referring to Table 1 are corrected (2^7 u^s, and the column for v^s).
+198|p|math|none|A condition r >= 2 is added to the definition of omega_r.
+199|eq-50|math|none|Line 15 is replaced by a new display (50) bounding the error of the computed roots of unity.
+200|p|cross-ref|none|Subsequent equations on p.310 are renumbered (50) to (51) and (51) to (52).
+201|p|math|none|A value is corrected from m = 44 to m = 144.
+202|p|cross-ref|none|An equation reference (52) is renumbered (53).
+203|p|math|none|An iterated-logarithm bound is corrected from 1 to 2.
+204|p|typo|none|"than" is corrected to "then".
+205|p|typo|none|A missing period after "constant factor" is added.
+206|ex-5|cross-ref|none|Exercise 5's equation reference is corrected from (21) to (20).
+207|p|cross-ref|none|A reference to Section 7.1 is narrowed to Section 7.1.3.
+208|p|notation|none|A hexadecimal constant is corrected from CE-11 to EC-11.
+209|p|math|none|Two digits of a decimal expansion are transposed (.95246 to .95264).
+210|ex-9|exercise|none|Exercise 9 is replaced (M29): computing floor(u/10) with shifts and additions via iterates v_k(u), asking for the smallest u where the approximation fails.
+211|ex-19|notation|none|Exercise 19 writes bitwise and as & rather than a wedge, on lines 3 and 4.
+212|4.5:p|new-text|none|A quotation from Douglas Hofstadter's Metamagical Themas (1983) on irrationality is added near the top of p.330.
+213|p|bibliography|none|A page range 29-47 is split into 29-38 and 39-47.
+214|p|wording|none|"let F be a divisor" becomes "suppose that F is a divisor".
+215|p|history|none|The title of Aryabhata's work is given with its proper diacritics, Aryabhatiya (A.D. 499).
+216|p|history|none|Bhaskara I is placed in the seventh century rather than the sixth, and his name's diacritics corrected.
+217|p|wording|none|"integer variables only" becomes "integer values only".
+218|p|typo|binary-gcd-algorithm|"of the Algorithm B's behavior" loses its article.
+219|p|wording|none|"has discovered" becomes "discovered".
+220|eq-36|math|none|In (36) the range of x becomes 0 < x <= 1.
+221|p|history|binary-gcd-algorithm|The remark that some work was in progress is deleted.
+222|p|history|binary-gcd-algorithm|A sentence is added: Vallee has analyzed Algorithm B rigorously with dynamical methods (Algorithmica 22, 1998).
+223|ex-32|exercise|none|Exercise 32 is rerated from HM47 to HM42.
+224|p|math|none|A missing division sign is inserted before (x_{n-1}.
+225|p|bibliography|none|Imprints on lines 17 and 25-26 become 11 (Paris, 1733) and 19 (Paris, 1844).
+226|p|typo|none|"a interesting" is corrected to "an interesting".
+227|p|typo|none|The statement of Corollary L should be set in slanted type.
+228|eq-25|math|none|In (25) the power of x after zeta(5) is corrected from 5 to 4.
+229|p|bibliography|none|A forthcoming lecture-notes reference is replaced by Combinatorics, Probability and Computing 6 (1997) and Flajolet and Vallee, Theoretical Computer Science 194 (1998).
+230|thm-E|math|none|The first lines of Theorem E are replaced, defining p_k(a,n) as the probability that the (k+1)st quotient in Euclid's algorithm equals a, for u = n and v uniform on 0..n-1.
+231|p|math|none|Four equals signs become approximately-equal signs on lines 15-18.
+232|p|math|none|Three equals signs become approximately-equal signs on lines 12-13.
+233|p|math|none|A value is corrected from 55.6 to 5.6.
+234|eq-57|math|none|Line 3 is replaced by display (57), a double sum T(m,n) expressed through the T_n.
+235|p|history|none|Gustav Lochs (Monatshefte fur Math. 65, 1961) is credited before Dixon and Heilbronn for the average number of division steps, a result long overlooked.
+236|p|history|none|Dixon's work is described as confirming Lochs's work.
+237|p|math|none|An approximately-equal sign becomes an equals sign.
+238|p|new-text|none|New text after (62) cites D. Hensley (J. Number Theory 49, 1994): the variance of tau_n is proportional to log n.
+239|ex-13|exercise|none|Exercise 13's hypothesis is restated: a polynomial with exactly one real root xi > 1, xi irrational and f'(xi) != 0.
+240|ex-34|math|none|In exercise 34 a summation's limits are corrected.
+241|p|typo|none|A semicolon is added after F(alpha) = 1.
+242|p|math|none|Two equals signs become approximately-equal signs.
+243|p|bibliography|none|The Erdos-Kac citation is corrected to Amer. J. Math. 62, and the umlaut in Erdos fixed.
+244|p|bibliography|none|A reference is replaced by Knuth's Selected Papers on Analysis of Algorithms (2000), pages listed, for the literature.
+245|p|bibliography|none|A reference to Arney and Bender, Pacific J. Math. 103 (1982), is added.
+246|p|new-text|none|Lines 19-24 are replaced by Oliveira e Silva's experiments on m(p) (average about 2 sqrt p, maxima for p < 10^9), implying 18-digit numbers usually factor in under 64,000 iterations of Algorithm B.
+247|p|history|none|Narayana Pandita's Ganita Kaumudi (1356) is noted as having used an equivalent idea, citing Parmanand Singh (2000).
+248|p|wording|none|"division:" becomes "multiplication or division:".
+249|alg-C|algorithm|none|The variables x and y of Algorithm C are renamed a and b, to avoid confusion with (12) and (13).
+250|alg-C|algorithm|none|Step C5 returns to step C4 rather than C3.
+251|p|new-text|none|A remark is added that individual primes p and q are preferable to moduli like p^2 unless p is small.
+252|p|notation|none|A wedge in a MIX program comment is replaced by &.
+253|p|wording|none|"is composite" becomes "cannot be prime".
+254|p|math|none|"is prime" is corrected to "is nonprime".
+255|alg-P|algorithm|none|Step P3 is reworded: terminate with "probably prime" if y = n-1 or (y = 1 and j = 0); go to P5 if y = 1 and j > 0.
+256|p|wording|none|A statement is corrected: about its input rather than about n, and tested a billion different numbers rather than certified a billion primes.
+257|p|wording|none|"cosmic radiations" becomes "cosmic radiation".
+258|p|history|none|The test is described as proposed (not first proposed) and as independently discovered by J. L. Selfridge.
+259|p|new-text|none|A paragraph is replaced by an account of the Agrawal-Kayal-Saxena deterministic polynomial-time primality test (2002), stated as Theorem A, with Granville's exposition and the Lenstra-Pomerance and later refinements.
+260|p|table|none|Lines 5 and 6 of the worked table of the factoring algorithm are replaced by a new row after step E1.
+261|alg-E|algorithm|none|Step E1 is rewritten to initialize U, U', V, V', A, P, P', S explicitly, explaining that the algorithm follows the continued fraction procedure of exercise 4.5.3-12 applied to sqrt(kN).
+262|p|bibliography|none|A citation of Annals of Math. adds the series number (2).
+263|p|bibliography|none|An exposition of the elliptic curve method by Silverman and Tate, Rational Points on Elliptic Curves (1992), Chapter 4, is cited.
+264|p|bibliography|none|A forthcoming citation is completed as 68 (1999), 429-451.
+265|p|bibliography|none|A forthcoming citation is completed as Math. Comp. 69 (2000), 1297-1304.
+266|p|wording|none|"take cube roots" becomes "take cube roots quickly".
+267|p|history|none|"considered" is replaced by "published".
+268|p|history|none|A historical note is added: Clifford Cocks had considered encoding by x^{pq} mod pq in 1973, but his work was secret until 1997.
+269|p|history|none|The name Joel Armengaud is given its diaeresis.
+270|p|history|none|A plan and running record: Mersenne primes found by GIMPS since 1997 are listed here (exponents 3021377 to 43112609 with discoverers and dates), with only an abbreviated update on p.409 of later printings.
+271|p|bibliography|none|A citation of Annals of Math. adds the series number (2).
+272|p|bibliography|none|A reference after "are prime" is moved to line 6, citing Picutti (Historia Math. 16, 1989) and H. C. Williams's book on Lucas and primality testing (1998).
+273|ex-11|typo|none|A typographical change in line 1 of exercise 11 (197209, k = 5, m = 1).
+274|ex-22|exercise|none|Exercise 22 specifies n as an odd integer >= 3.
+275|p|typo|none|A typographical change in "of t primes".
+276|ex-41|math|none|In exercise 41 f(1000,10) is corrected to f_2(1000,10).
+277|ex-43|math|none|In exercise 43 the set S_m is corrected to Q_m.
+278|p|history|none|The name Pablo Nunez is corrected to Pedro Nunez.
+279|p|math|none|A product of three binomial terms is corrected to two.
+280|p|bibliography|none|An imprint is rewritten as (Paris, 1835).
+281|ex-17|math|none|In exercise 17 deg(u) is corrected to deg(U).
+282|ex-20|exercise|none|Exercise 20 asks also to investigate approximate polynomial gcds.
+283|alg-B|algorithm|none|Steps B1-B4 of the algorithm should each get a short summary, as in the usual algorithm format.
+284|p|history|none|The name Pestovani is given its final diacritic (Pestovani with accent).
+285|p|typo|none|A stray comma in a list is removed.
+286|alg-D|algorithm|none|Steps D1-D3 (continuing to p.448) should each get a short summary in the usual format.
+287|p|bibliography|none|The text on faster distinct-degree factorization is revised: von zur Gathen, Shoup and Kaltofen, O(n^{2+eps} + n^{1+eps} log p), with the forthcoming references completed.
+288|p|bibliography|none|Three imprints on p.449 are rewritten with Paris inside the parentheses.
+289|p|history|none|The history of polynomial factoring is extended: N. Bernoulli (1708) and Friedrich von Schubert (1793), citing Mignotte and Stefanescu (2001), before Kronecker's rediscovery.
+290|p|notation|none|An interval with a comma is rewritten with the double-dot notation (-169/2 .. 169/2).
+291|alg-F|algorithm|none|Steps F1-F3 should each get a short summary in the usual format.
+292|p|bibliography|none|A book title is corrected to Effective Polynomial Computation.
+293|ex-20|math|none|In exercise 20 the cofactor u(x) is corrected to w(x) in both factorizations.
+294|p|math|none|A condition is corrected from v_j != 0 to u_j != 0.
+295|p|math|none|A superscript or subscript 1 is corrected to 2.
+296|ex-29|math|none|In exercise 29 an exponent d is corrected to 2d in 1/2 - 1/(2p^d).
+297|p|history|none|Pingala's work is dated before A.D. 400 and titled Chandahshastra, and "next 1000 years" becomes "next several centuries".
+298|alg-A|algorithm|none|Step A2 is reworded: set t to N mod 2 and halve N; if t = 0 skip.
+299|p|typo|none|The number 100,000 is written with a comma separator.
+300|p|new-text|none|Examples l(1) = 0, l(2) = 1, l(3) = l(4) = 2 are inserted before "Our goal".
+301|p|math|none|A list of values is extended by 199.
+302|p|history|none|The remark on omitting even numbers in the first row is credited to Wattel and Jensen (1968) as well as Thurber (1973).
+303|p|notation|none|An unnamed Corollary is labelled Corollary A.
+304|p|math|none|Exponents in a sum of four powers of 2 are corrected (2^m + 2^{m-1} + ...).
+305|p|notation|none|An unnamed Corollary is labelled Corollary E.
+306|p|math|none|The list of multisets is completed to M_j, S_i, M_ij.
+307|p|bibliography|none|A journal abbreviation is capitalized: des Math.
+308|p|math|none|A count is corrected from 948 cases to 102 cases.
+309|p|history|none|Neill Clift's discoveries are added: l(n) = l(2n) = l(4n) = 31 for n = 30958077 (2007), and l(n) > l(2n) = 34 for n = 375494703 (2008).
+310|p|history|none|An earlier version of the same addition: Clift's 2007 example n = 30958077.
+311|p|table|none|The bottom ten lines are replaced by a table of c(r), the least n with l(n) = r, for r = 1 to 39.
+312|p|typo|none|A stray bracket is removed.
+313|p|history|none|Values c(29) through c(33) are credited to Neill Clift.
+314|p|table|none|Lines 19-25 are replaced by a table of d(r) for r = 1 to 30, according to Flammenkamp and Clift.
+315|p|history|none|The three lines after (49) are replaced: Clift's computations show l(2^n - 1) = n - 1 + l(n) for n <= 64, and Thurber (1976) computed some cases by hand.
+316|p|wording|none|"certain of the elements" becomes "some of the elements".
+317|p|wording|none|The introduction of Hansen's theorem is reworded, noting that the chain of Theorem F is an l0-chain.
+318|p|new-text|none|New lines note Clift's computation that l(n) < l0(n) for n = 5784689, the smallest case where (49) is in doubt.
+319|ex-5|typo|none|"(k+1)-st" is written "(k+1)st" in exercise 5.
+320|ex-14|math|none|Exercise 14 defines m = lambda(a_{r-1}) in the bound.
+321|ex-19|math|none|In exercise 19 a product over p in N is corrected.
+322|ex-27|exercise|none|Exercise 27 is rerated from M21 to M23, and "six" becomes "eight".
+323|p|bibliography|none|A page range is corrected from 105-107 to 97-107.
+324|4.6.3:ex-42|new-exercise|none|Exercise 42 is replaced by Clift's 2005 example of a chain that is not an l0-chain (rated 22), and a new research problem 43 (M50) asks whether l(2^n - 1) <= n - 1 + l(n) always.
+325|p|math|none|A justification is added: n - 1 divisions, since v_n = u_n.
+326|p|math|none|A bound ceil(n/2) is corrected to ceil(n/2) - 1.
+327|p|typo|none|A thin rule above "F. Yates" is removed.
+328|p|history|none|Lines 8-18 credit the transform to Hadamard (Bull. Sci. Math. 1893) as well as Walsh, and refer to Section 7.2.1.1 for Hadamard-Walsh coefficients.
+329|eq-45|math|none|The bottom line is replaced by display (45), the barycentric form of the interpolating polynomial.
+330|eq-53|math|none|In the 4th printing only, the bottom line is replaced by display (53), three 0-1 matrices A, B, C.
+331|ex-56|math|none|In exercise 56 an index is corrected from x_k to x_j.
+332|ex-60|typo|none|"and only" becomes "and only if" in exercise 60.
+333|p|math|none|Problems are described as of the respective sizes m x n x s and s x m x n.
+334|ex-67|typo|none|A surplus closing parenthesis is removed in exercise 67.
+335|p|new-text|none|After (4) a remark is added that when alpha is not an integer there is more than one choice for V(z)^alpha.
+336|p|typo|none|A spurious line just before Algorithm N, present only in the 15th-17th printings, is removed.
+337|p|notation|none|"U =" is written "U(z) =".
+338|ex-26|typo|none|A missing plus sign is inserted after U_2 z^2 in exercise 26.
+339|3.1:p|answer|none|The top three lines are replaced: taking ten readings and outputting the index of a strict minimum is almost legitimate, but the parameter is not really constant in practice.
+340|3.1:p|answer|none|An answer about betting on a horse adds the exception of knowing, say, the jockey.
+341|3.1:ans-6|bibliography|none|Answer 6 adds a citation of G. Frobenius (Sitzungsberichte, 1895) for the functional equation f(x) = ax.
+342|3.1:p|math|none|A formula in mu and lambda is simplified to lambda(ceil(mu/lambda) + delta_{mu0}).
+343|3.1:p|math|none|A formula is completed to e(n) = rho(n+1) = ...
+344|3.1:p|math|none|A condition on (mu, lambda) is restated as the pairs (1,1) or (0,2).
+345|3.1:ans-12|bibliography|none|A title is capitalized: Its Applications, in answer 12.
+346|3.1:ans-19!|answer|none|New answer 19: the probability that no final cycle has length 1, Pemantle's results (J. Algorithms 54, 2005) on the cycle length distribution, and k-dimensional analogs left unsolved.
+347|3.1:ans-21|answer|none|Answer 21 is updated with Scott Fluhrer's further fixed point 5008502835 and a 3-cycle of Algorithm K, seven cycles in all.
+348|answers:p|math|none|Answer 5 on p.543 adds the hypothesis b = a - 1 to its general statement; the section is not decided.
+349|answers:p|math|none|A constant on p.546 is corrected (9999999000 to 999999900); the section is not decided.
+350|answers:p|wording|none|"word size w" becomes "word size" on p.546.
+351|answers:p|math|none|A sign is corrected from +b_n to -b_n on p.546.
+352|answers:p|math|none|Line -4 of p.546 is replaced by the subtract-with-borrow recurrence x_n = (x_{n-3} - x_{n-10} - b_n) mod 10.
+353|answers:p|math|none|A subscript is corrected from x-bar_{n-1} to x-bar_{n+1} on p.546.
+354|answers:p|math|none|In answer 14 on p.547 an index is corrected from k to j.
+355|3.2.1.2:p|math|none|Lines 3-6 of p.549 are replaced by a full argument that the order of a1 a2 is lambda1 lambda2 when the orders are coprime.
+356|3.2.1.2:ans-16|bibliography|none|Answer 16 adds a citation of Lagrange (Mem. Acad. Roy. Sci. Berlin 24, 1768) for the count of distinct roots.
+357|answers:p|wording|none|"is unfeasible" becomes "isn't feasible" on p.550.
+358|answers:p|typo|none|"succeed in find" is corrected to "succeed in finding" on p.550.
+359|3.2.1.3:p|answer|none|Line 2 of p.551 is replaced by an approximate recurrence for Y_{n+2} mod 20 with error terms, matching the rewritten exercise 3.2.1.3-8 of the same day.
+360|3.2.2:p|math|none|A subscript d is added to an expression X_{n+p}^{f+1}.
+361|3.2.2:p|math|none|A double subscript is corrected from X_{(n-2)2} to X_{(n-2)1}.
+362|3.2.2:ans-18|answer|none|Answer 18 now starts from exercise 16 and the most significant bit, not the third-most-significant.
+363|3.2.2:p|math|none|An expression <sX_n + Y_n> is corrected to <(X_n + Y_n) mod rs>.
+364|3.2.2:p|math|none|Three occurrences of i are corrected to j on lines 3-4 of p.557.
+365|3.2.2:ans-29|history|none|The last lines of answer 29 credit H. Fredricksen and J. Maiorana (Discrete Math. 23, 1978), who essentially discovered Algorithm 7.2.1.1F.
+366|3.2.2:ans-30|typo|none|Answer 30 begins with a part label (a).
+367|3.2.2:p|math|none|Two signs are corrected from x - u_2, x - u_d to x + u_2, x + u_d.
+368|3.3.2:ans-24!|answer|none|Answer 24 adds that N(alpha) = n where the sum is over strings of length t.
+369|3.3.2:ans-24!|answer|none|The last two lines of answer 24 are replaced by a corrected difference of K values with new arguments.
+370|3.3.2:p|history|none|The Whitworth citation is shortened to refer to problem 667 of Choice and Chance.
+371|3.3.2:p|notation|none|An exponent is regrouped from -ic^3 t^3 to -i c3 t on p.569.
+372|3.3.2:p|math|none|A range is corrected from j >= 8 to j >= 3 on p.569.
+373|3.3.2:p|bibliography|none|A year is corrected from 1093 to 1953 on p.570.
+374|3.3.2:ans-32|answer|none|Answer 32 gives an explicit example: X and Y taking values -n and m with given probabilities, and an explanation in terms of golf.
+375|3.3.3:ans-3!|new-exercise|none|Answer 3 is renumbered 2, the old answer 2 is deleted, and a new answer 3 evaluates Fine's sum, citing Trans. Amer. Math. Soc. 65 (1949).
+376|3.3.3:ans-9|bibliography|none|A journal abbreviation is capitalized in answer 9.
+377|3.3.4:ans-3|answer|none|The last three lines of answer 3 are replaced by cases m = 9 and m = 9q with their multipliers and spectral values.
+378|3.3.4:ans-8!|cross-ref|none|Answer 8 cites bound (40) instead of (39), with the corrected line reference of exercise 8.
+379|3.3.4:ans-20|math|none|Lines 2-3 and 9 of answer 20 are corrected, introducing t = X0 mod 4 into the formulas.
+380|3.3.4:ans-26!|answer|none|Answer 26 adds that N may be replaced by N mod (m/d), and its first sentence about m = 1 is deleted.
+381|3.4.1:ans-3|math|none|In answer 3 a strict inequality U > k floor(m/k) becomes U >= k floor(m/k).
+382|3.4.1:fig-A-4|figure|none|Fig. A-4 is improved, showing the unit circle and regions A1, A2.
+383|3.4.1:p|math|none|"absolute minimum" is corrected to "absolute maximum".
+384|3.4.1:ans-19|notation|none|In answer 19 step labels B1, B2 become N1, N2 to avoid conflict with answer 27.
+385|3.4.1:ans-19|algorithm|none|Lines -13 and -12 of p.587 are replaced by step N2 (Iterate) of the answer's algorithm.
+386|3.4.1:p|math|none|An expression involving (a - bu)^{5/2} is completed with a missing term.
+387|3.4.1:p|math|none|An integral I is corrected by a factor 2.
+388|3.4.1:ans-21|math|none|In answer 21 a factor 2 is added to an integral E.
+389|3.4.1:ans-22|typo|none|The bracket and period at the end of answer 22 are transposed.
+390|3.4.1:ans-25|notation|none|Answer 25 uses | and & in place of logical or and and.
+391|3.4.1:ans-29|history|none|A name is corrected to David Seneschal in answer 29.
+392|3.4.1:ans-31|bibliography|none|A preprint is replaced by Lecture Notes in Comp. Sci. 1470 (1998) at the end of answer 31.
+393|answers:p|typo|none|In printings 5-14 only, the top line of p.591 duplicated the bottom line of p.590.
+394|3.4.2:ans-8|algorithm|none|Answer 8 sets n to n - 1 and N to N - X - 1 instead of decreasing both by 1.
+395|3.4.2:ans-13|math|none|A factor (x+1) is corrected to (x-1) in answer 13.
+396|3.4.2:ans-18|answer|none|New answer 18 to the naive shuffle exercise: (a) merging oriented trees, (b) collections of 1- and 2-cycles, (c) binary search trees, with counts, citing Robbins-Bolker (1981) and Goldstein-Moews (2003).
+397|3.4.2:ans-19!|answer|none|New answer 19 cites Duffield, Lund and Thorup (JACM 54, 2007) for priority sampling.
+398|3.5:ans-6|cross-ref|none|Answer 6 refers to exercise 4 rather than 5.
+399|3.5:p|typo|none|A stray period before "We" is removed on p.596.
+400|3.6:ans-7|bibliography|none|Lines 3-4 of answer 7 drop a reference to L. Blum and others, keeping J. Boyar.
+401|3.6:ans-9|typo|none|Answer 9 begins with a part label (a).
+402|3.6:p|program|ran-array-generator|Lines 15-41 of p.601 are replaced by the FORTRAN version of the new ran_start initialization (squaring and multiplying by z).
+403|3.6:p|program|ran-array-generator|Two new lines warm up the FORTRAN generator by ten calls of RNARRY before END.
+404|3.6:ans-11|program|ran-array-generator|Answer 11's comment "copy in ul" becomes "copy in x".
+405|3.6:ans-11|program|ran-array-generator|The rest of answer 11 from line 28 is replaced by the floating-point ranf_start initialization in C, matching the new integer version.
+406|3.6:ans-12|math|none|A value in the last line of answer 12 is corrected from 9387 to 24130.
+407|3.6:ans-15|program|ran-array-generator|In the program of answer 15 the buffer is declared with size KK instead of 100.
+408|3.6:ans-15|program|ran-array-generator|A new line at the end of answer 15 says to reset the buffer pointer to the sentinel if ran_start is used again.
+409|4.1:ans-10|math|none|The last line of answer 10 now requires a doubly infinite sequence of integers with k_{j+1} > k_j and k_0 = 0.
+410|4.1:ans-12|cross-ref|none|Answer 12 refers to exercise 7.1.3-7 instead of 7.1-18.
+411|4.1:ans-18|notation|none|A list y1, y2, ... in answer 18 is written as a set.
+412|4.1:ans-18|math|none|In answer 18 the condition becomes |x| and |y| sufficiently small rather than fixed.
+413|4.1:ans-21|typo|none|"the test" is corrected to "the text" in answer 21.
+414|4.1:ans-21|typo|none|"the systems" becomes "the system" in answer 21.
+415|4.1:ans-24|typo|none|A stray bracket is removed at the end of answer 24.
+416|4.1:ans-25|math|none|A repeated aaaaa is corrected to a single a in answer 25.
+417|4.1:p|history|none|A citation is added: A. D. Booth (1951) applied this principle to two's complement multiplication.
+418|4.1:ans-31|math|none|Answer 31(c) adds the qualification "for sufficiently large r".
+419|4.1:ans-34|wording|none|Answer 34 names the result the canonical signed bit representation.
+420|4.1:ans-34|cross-ref|none|Answer 34 adds a reference to exercise 7.1.3-35.
+421|4.2.1:ans-1|answer|none|Answer 1 is replaced, giving floating-point forms of Avogadro's number and Planck's constant with updated digits, and of 10h.
+422|4.2.1:ans-5|math|none|In answer 5 a relation x ~ y is corrected to bx ~ by.
+423|4.2.1:ans-12|math|none|In answer 12 a strict inequality 1/b < becomes 1/b <=.
+424|4.2.1:ans-16!|answer|none|Answer 16 is replaced: Smith's complex division algorithm with the cases |c| >= |d| and otherwise, gradual underflow, and references to Wynn and Friedland.
+425|4.2.1:ans-19|answer|none|Answer 19 is replaced by a new running-time formula for the floating-point addition program, maximum 84u, average under 47u.
+426|4.2.2:ans-14|math|none|In answer 14 a bound b^{2-p} is corrected to (1 + b^{-p}) b^{2-p}.
+427|4.2.2:ans-16|math|none|A binary value in answer 16 is corrected from 101.11111 to 101.11110.
+428|4.2.2:p|new-text|none|Kahan's observation on the error of s_n minus c_n is added before "For another".
+429|4.2.2:p|wording|none|"can combine them" becomes "may be able to match them up".
+430|4.2.2:ans-21|math|none|In answer 21 e_u = e_u = p is corrected to e_u = e_v = p.
+431|4.2.2:ans-27|math|none|A nested expression is corrected in answer 27.
+432|4.2.4:p|math|none|Near the top of p.620 a summation range and an argument F(10^k 4^k) are corrected.
+433|4.2.4:ans-18|math|none|An exponent in answer 18 is corrected.
+434|4.2.4:ans-19|notation|none|In answer 19 logs base 10 are written without the base subscript.
+435|4.3.1:ans-16|notation|none|In answer 16 step names S1-S3 become Q1-Q3.
+436|4.3.1:ans-22|answer|none|Answer 22 adds a binary example (b = 2) with given hexadecimal u and v.
+437|4.3.1:ans-23!|answer|multiple-precision-division|Answer 23 is replaced by a proof of the bounds on v floor(b/(v+1)).
+438|4.3.1:ans-25|program|multiple-precision-division|Lines 1-5 of answer 25 are replaced by a MIX normalization sequence that handles v_{n-1} = b-1 and v_{n-1} = 0, with later lines renumbered.
+439|4.3.1:p|wording|none|"convex function" is corrected to "concave function".
+440|4.3.1:ans-40|bibliography|none|Answer 40's references become Schonhage and Vetter (1994) and Krandick and Jebelean (1996).
+441|4.3.1:ans-41|new-text|none|Answer 41 adds a 2-adic Newton iteration for the inverse w when b is a power of 2.
+442|4.3.1:ans-41|typo|none|"signed-magnitude" loses its hyphen in answer 41.
+443|4.3.1:ans-43|math|none|In answer 43 xy/255 is corrected to uv/255 twice.
+444|4.3.2:ans-5|math|none|The displayed formula of answer 5 is corrected (p prime).
+445|4.3.2:ans-5!|answer|none|Answer 5 ends with the product of prime powers obtained with 256 and even moduli allowed, about 1.67 x 10^109.
+446|4.3.2:ans-14|bibliography|none|Answer 14 cites Colin Percival (Math. Comp. 72, 2002) for error bounds and moduli k 2^n +- 1.
+447|4.3.3:ans-1|typo|none|In answer 1 a +03 is shifted one column left.
+448|4.4:ans-1|notation|none|"Bj system" becomes "BJ system" in answer 1.
+449|4.4:ans-9!|answer|none|Answer 9 is replaced by a proof for the new exercise 9, giving minimal counterexamples for the shift-and-add division by 10, based on R. A. Vowels (1992).
+450|4.4:ans-18|answer|none|An open question at the end of answer 18 is replaced by the smallest example, found by Fred J. Tydeman.
+451|4.5.1:ans-1|cross-ref|none|Answer 4.5.1-1 adds a reference to the answer to exercise 4.5.3-39.
+452|4.5.2:ans-10|math|none|Answer 10's hypotheses become m <= n, f(m) = O(m) and g(n) = O(n).
+453|4.5.2:ans-14|math|none|In answer 14 a factor (2^p - 1) is corrected to (p^2 - 1).
+454|4.5.2:ans-17|math|none|In answer 17 u = 1 is corrected to u = u'.
+455|4.5.2:ans-32!|answer|none|New answer 32 cites G. Maze (J. Discrete Algorithms 5, 2007).
+456|4.5.2:ans-34|answer|binary-gcd-algorithm|New answer 34 reports Vallee's rigorous analysis of Algorithm B (Algorithmica 22, 1998), not yet reconciled with Brent's model.
+457|4.5.2:ans-36|math|none|Lines 4-5 of answer 36 define u and v differently.
+458|4.5.2:ans-39|algorithm|none|In answer 39 step Y6 tests t1 <= 0 and the invariant gains 0 < u3 <= u, 0 < v3 <= v.
+459|4.5.2:ans-39|cross-ref|none|Two references in answer 39 are corrected from step Y2 to step Y1.
+460|4.5.3:ans-7|math|none|In answer 7 F_k F_{n-k} is corrected to F_k F_{n+1-k}.
+461|4.5.3:p|history|none|Hurwitz's method for multiplication by an arbitrary positive integer (Zurich, 1896) is cited.
+462|4.5.3:ans-15|bibliography|none|Answer 15 ends with a reference to J. Vuillemin (1988).
+463|4.5.3:p|math|none|A spurious n! is removed from an expression in 2F0.
+464|4.5.3:p|math|none|A summation is corrected on line -3 of p.650.
+465|4.5.3:ans-29|answer|none|Answer 29 is replaced, using Euler summation and the von Mangoldt function to obtain the estimate.
+466|4.5.3:ans-32|history|none|Answer 32 notes that Morse code was really invented by F. C. Gerke in 1848.
+467|4.5.3:ans-34|math|none|Lines 5 and 6 of answer 34 add the Mobius factor and fix a sum.
+468|4.5.3:ans-35|bibliography|none|A title is capitalized: Its Applications, in answer 35.
+469|4.5.3:ans-39|math|none|A clause about fractions with denominator < 287 is deleted from answer 39.
+470|4.5.3:p|bibliography|none|A citation's volume and year are corrected to 3 (1861).
+471|4.5.3:p|new-text|none|A sentence adds that the Jacobi symbol equals 1 - 2d_n, before the remark on the dragon curve.
+472|4.5.3:ans-45|cross-ref|none|Answer 45 refers to Corollary L rather than Theorem L.
+473|4.5.3:p|math|none|A sign exponent is corrected to (-1)^{j-1}.
+474|answers:p|history|none|Near the top of p.658 an observation is credited to Brent, and Cohen's book is cited for the analysis; the section is not decided.
+475|4.5.4:ans-8|algorithm|none|Answer 8's sieve uses X[M-1] and strict bounds k < M, j < M.
+476|4.5.4:ans-8|algorithm|none|Answer 8 initializes k as well as j.
+477|4.5.4:p|cross-ref|none|A reference to Section 7.1 is narrowed to Section 7.1.3.
+478|4.5.4:ans-9|typo|none|Brackets in answer 9's citation are rearranged.
+479|4.5.4:ans-17|bibliography|none|A citation in answer 17 is corrected to SICOMP 4 (1975).
+480|4.5.4:ans-22|math|none|Answer 22's p_n is restated with a nonprime indicator and bound in terms of the number of bad x.
+481|4.5.4:ans-22|typo|none|A stray bracket is removed at the end of answer 22.
+482|4.5.4:ans-27|bibliography|none|An imprint in answer 27 is rewritten as 87 (Paris, 1878).
+483|4.5.4:ans-27|cross-ref|none|Answer 27 says "small" and refers to exercise 4.3.2-14.
+484|4.5.4:p|bibliography|none|A forthcoming citation is completed as Math. Comp. 67 (1998), 1735-1738.
+485|4.5.4:ans-29|wording|none|"solutions to the equation" becomes "solutions to the inequality" in answer 29.
+486|4.5.4:ans-32|math|none|In answer 32 an upper bound becomes strict, y < M.
+487|4.5.4:p|math|none|A symbol condition = 1 is corrected to >= 0 on line -2 of p.664.
+488|4.5.4:p|math|none|Lines 2-4 of p.665 are replaced: the chosen square root is the even one with nonnegative Jacobi symbol, since the other roots are excluded by parity or symbol.
+489|4.5.4:ans-40|typo|none|A typographical change to an assignment s <- r in answer 40.
+490|4.5.4:p|math|none|An argument of f on line 4 of p.667 gains a second parameter p_{j-1}.
+491|4.5.4:ans-41|history|none|The end of answer 41 is replaced: refinements by Deleglise, Rivat, Gourdon and Oliveira e Silva give pi(10^23), and Lagarias-Odlyzko's analytic O(N^{1/2+eps}) method is noted as impractical.
+492|4.5.4:ans-43|math|none|Two formulas in answer 43 are corrected (a missing plus sign, and an exponent of epsilon).
+493|4.5.4:p|bibliography|none|A lecture-notes reference is replaced by J. Cryptology 13 (2000), 221-244.
+494|4.5.4:ans-45|math|none|An exponent is corrected in the congruence x^2 - a y^2 = 1 of answer 45.
+495|4.5.4:ans-46|math|none|A modulus in answer 46 is corrected from p to p - 1.
+496|4.6.1:ans-18|notation|none|In answer 18 step names C1-C4 become S1-S4.
+497|4.6.1:ans-18|math|none|In answer 18 u1 v1 = u1 v2 is corrected to u1 v1 = u2 v2.
+498|4.6.1:p|math|none|UV = 1 is corrected to UV = I (identity matrix).
+499|4.6.1:p|math|none|A subscript of T is corrected from (j+1)j to (i+1)j.
+500|4.6.1:ans-20!|answer|none|New answer 20 cites V. Y. Pan (Information and Computation 167, 2001).
+501|4.6.2:p|typo|none|A missing closing parenthesis is added before "; see".
+502|4.6.2:ans-15|answer|none|Lines 4-9 of answer 15 are replaced: gcds of x^2 - u with (x+s)^{(p-1)/2} - 1 for successive s find a square root mod p in expected O(log p) time.
+503|4.6.2:p|bibliography|none|A forthcoming citation is completed (International Press, 1998), 1-11.
+504|4.6.2:ans-20|math|none|Lines 4-5 of answer 20 are replaced, identifying u_j via an elementary symmetric function and bounding |u_j|.
+505|4.6.2:ans-21|math|none|An exponent is corrected in answer 21(e).
+506|4.6.2:ans-22|notation|none|A product c l(v) is written with an explicit dot.
+507|4.6.2:p|history|none|A citation date is corrected to 1863, and T. Schonemann's independent discovery of Hensel's lemma with uniqueness (Crelle 32, 1846) is added.
+508|4.6.2:ans-26|notation|none|Answer 26 writes bitwise or as | and the shift as << rather than special symbols.
+509|4.6.2:p|math|none|A symbol is corrected from a to alpha in (alpha + t^2).
+510|4.6.2:ans-32|math|none|Lines 10-11 of answer 32 are replaced: zeta is a root of g(x^p), so f(x) divides g(x^p), and by (5) f divides g(x)^p.
+511|4.6.3:ans-2|math|none|A value 09 is corrected to 08 in answer 2.
+512|4.6.3:ans-15|wording|none|Answer 15 says "precisely by not matching any of the" rather than "precisely by the".
+513|4.6.3:p|math|none|An interval (j_i..i_1] is corrected to (j_1..i_1].
+514|4.6.3:ans-27|answer|none|Lines 2-3 of answer 27 are replaced, giving answers 3, 7, 29, 127, 1903, 65131, 4169527 via c(r) and noting c(36) will probably need 8.
+515|4.6.3:ans-28|notation|none|Answer 28 writes bitwise or and and as | and &.
+516|4.6.3:ans-37|answer|none|Lines 1-5 of answer 37 are replaced by D. J. Bernstein's solution using a 2^k-ary variant for computing several powers.
+517|4.6.3:p|wording|none|"proved a comprehensive generalization" becomes "considerably extended".
+518|4.6.3:ans-42!|answer|none|New answer 42: the l0-chain condition fails at 128 (and at 32768 in the dual); only two reduced digraphs of cost 27 exist, so l0(5784689) = 28, and l0(n) = l(n) for all smaller n.
+519|4.6.4:p|typo|none|A parenthesis is removed from the displayed equation on line 2 of p.699.
+520|4.6.4:ans-10|bibliography|none|A citation in answer 10 is corrected to J. Algebra 3 (1966), 1-27.
+521|4.6.4:p|history|none|Lines 9-12 of p.700 now cite Markus Blaser's lower bounds on nonscalar multiplications for matrix products (Computational Complexity 8, 1999).
+522|4.6.4:ans-14|answer|none|Answer 14 adds an argument reordering in (40) for in-situ work.
+523|4.6.4:ans-16|cross-ref|none|Answer 16 refers to step T8 rather than C8.
+524|4.6.4:ans-34|math|none|An index is corrected from lambda_j to lambda_i in answer 34.
+525|4.6.4:ans-41|wording|none|"Beware numerical" becomes "Beware of numerical" in answer 41.
+526|4.6.4:ans-41|bibliography|none|A title is capitalized: Its Applications, in answer 41.
+527|4.6.4:ans-42|typo|none|A stray bracket is removed at the end of answer 42.
+528|4.6.4:ans-47|typo|none|"Ph. D." is written "Ph.D." in answer 47.
+529|4.6.4:p|bibliography|none|A title is capitalized: Its Applications.
+530|4.6.4:p|typo|none|A stray parenthesis after "bit-reversal" is removed.
+531|4.6.4:ans-60|answer|none|Answer 60 names the index triple [k,i,j] and works with an (mn+sm) x (ns+mn) x (sm+ns) tensor.
+532|4.6.4:ans-64|typo|none|A typographical change to z_{k3} in answer 64.
+533|4.6.4:ans-66|math|none|In answer 66 "sufficiently large N" is corrected to "sufficiently large n".
+534|4.6.4:p|history|none|Lines 12-15 of p.718 are reordered and Kaltofen's division-free determinant evaluation (1992) is described.
+535|4.7:ans-16|math|none|A derivative in answer 16 is corrected from R_{k+1}/V^n to R_k/V^{n+1}.
+536|4.7:ans-19|history|none|Answer 19 names the coefficients partial Bell polynomials, citing Annals of Math. (2) 35 (1934).
+537|4.7:ans-20|bibliography|none|An imprint in answer 20 is rewritten as 224 (Paris, 1947).
+538|4.7:ans-26|bibliography|none|A forthcoming citation in answer 26 is completed as J. Symbolic Computation 26 (1998), 339-341.
+539|table-2|table|none|A plan for the next edition: give the constants of Table 2 to 36 hexadecimal places instead of 45 octal places.
+540|p|index|none|The index-to-notations entry for the Kronecker delta cites Section 1.2.3 instead of 1.2.6.
+541|p|index|none|The entry for imaginary part reads "imaginary part of z".
+542|p|index|none|The entry for exp x cites Section 1.2.9 instead of 1.2.2.
+543|p|new-text|none|Beginning with the 26th printing, Volume 2 gains an Appendix C (Index to Algorithms and Theorems), as in Volume 4A, and the main index now begins on p.737.
+544|p|new-text|none|A quotation from Karsten Homann and Jacques Calmet (1995) is placed at the bottom of p.736.
+545|index:p|index|none|Changes to the index are collected: corrected, amended and new entries for the new material, so the changed index lines also index this list (deletions usually not shown).
