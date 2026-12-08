@@ -1,0 +1,196 @@
+concept	scheme	code	match	found	authority_reads
+ace-now	msc2020	60G40	broadMatch	yes	Stopping times; optimal stopping problems; gambling theory
+ace-now	msc2020	91A60	relatedMatch	yes	Probabilistic games; gambling
+ace-now	msc2020	00A08	relatedMatch	yes	Recreational mathematics
+ace-now	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+ace-now	wikidata	Q7098950	relatedMatch	yes	optimal stopping (enwiki 'Optimal stopping'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+ace-now	wikipedia	en:Optimal stopping	relatedMatch	yes	enwiki sitelink of Q7098950 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+almost-surely	msc2020	05D40	relatedMatch	yes	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+almost-surely	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+almost-surely	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+almost-surely	wikidata	Q19600404	closeMatch	yes	with high probability (enwiki 'With high probability'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+almost-surely	wikipedia	en:With high probability	closeMatch	yes	enwiki sitelink of Q19600404 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+almost-surely	wikidata	Q1434353	relatedMatch	yes	almost surely (enwiki 'Almost surely'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+almost-surely	wikipedia	en:Almost surely	relatedMatch	yes	enwiki sitelink of Q1434353 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+cantelli-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+cantelli-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+cantelli-inequality	wikidata	Q3711841	exactMatch	yes	Cantelli's inequality (enwiki 'Cantelli's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+cantelli-inequality	wikipedia	en:Cantelli's inequality	exactMatch	yes	enwiki sitelink of Q3711841 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+chebyshevs-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+chebyshevs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+chebyshevs-inequality	wikidata	Q249514	exactMatch	yes	Chebyshev's inequality (enwiki 'Chebyshev's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+chebyshevs-inequality	wikipedia	en:Chebyshev's inequality	exactMatch	yes	enwiki sitelink of Q249514 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+combinatorial-nullstellensatz	msc2020	05D40	broadMatch	yes	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+combinatorial-nullstellensatz	msc2020	05E40	relatedMatch	yes	Combinatorial aspects of commutative algebra
+combinatorial-nullstellensatz	msc2020	11C08	relatedMatch	yes	Polynomials in number theory
+combinatorial-nullstellensatz	acm-ccs-2012	10002950.10003624.10003625	broadMatch	yes	Mathematics of computing → Discrete mathematics → Combinatorics
+conditional-expectation	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+conditional-expectation	msc2020	60G42	relatedMatch	yes	Martingales with discrete parameter
+conditional-expectation	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+conditional-expectation	wikidata	Q772232	closeMatch	yes	conditional expectation (enwiki 'Conditional expectation'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+conditional-expectation	wikipedia	en:Conditional expectation	closeMatch	yes	enwiki sitelink of Q772232 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+conditional-expectation-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+conditional-expectation-inequality	msc2020	05D40	relatedMatch	yes	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+conditional-expectation-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+conditional-expectation-inequality	wikidata	Q7443739	relatedMatch	yes	second moment method (enwiki 'Second moment method'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+conditional-probability	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+conditional-probability	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+conditional-probability	wikidata	Q327069	exactMatch	yes	conditional probability (enwiki 'Conditional probability'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+conditional-probability	wikipedia	en:Conditional probability	exactMatch	yes	enwiki sitelink of Q327069 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+coupling-of-random-variables	msc2020	60E15	relatedMatch	yes	Inequalities; stochastic orderings
+coupling-of-random-variables	msc2020	60J10	relatedMatch	yes	Markov chains (discrete-time Markov processes on discrete state spaces)
+coupling-of-random-variables	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+coupling-of-random-variables	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+coupling-of-random-variables	acm-ccs-2012	10002950.10003648.10003670.10003677	relatedMatch	yes	Mathematics of computing → Probability and statistics → Probabilistic reasoning algorithms → Markov-chain Monte Carlo methods
+coupling-of-random-variables	wikidata	Q1784133	exactMatch	yes	coupling (enwiki 'Coupling (probability)'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+coupling-of-random-variables	wikipedia	en:Coupling (probability)	exactMatch	yes	enwiki sitelink of Q1784133 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+coupling-of-random-variables	wikidata	Q5178037	narrowMatch	yes	Coupling from the past (enwiki 'Coupling from the past'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+coupling-of-random-variables	wikipedia	en:Coupling from the past	narrowMatch	yes	enwiki sitelink of Q5178037 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+doob-martingale	msc2020	60G42	broadMatch	yes	Martingales with discrete parameter
+doob-martingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+doob-martingale	wikidata	Q1972209	exactMatch	yes	Doob martingale (enwiki 'Doob martingale'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+doob-martingale	wikipedia	en:Doob martingale	exactMatch	yes	enwiki sitelink of Q1972209 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+fair-sequence	msc2020	60G42	broadMatch	yes	Martingales with discrete parameter
+fair-sequence	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+fair-sequence	wikidata	Q3707378	exactMatch	yes	Martingale difference sequence (enwiki 'Martingale difference sequence'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+fair-sequence	wikipedia	en:Martingale difference sequence	exactMatch	yes	enwiki sitelink of Q3707378 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+first-moment-principle	msc2020	05D40	broadMatch	yes	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+first-moment-principle	msc2020	60E15	relatedMatch	yes	Inequalities; stochastic orderings
+first-moment-principle	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	yes	Mathematics of computing → Discrete mathematics → Combinatorics
+first-moment-principle	wikidata	Q3333679	broadMatch	yes	probabilistic method (enwiki 'Probabilistic method'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+first-moment-principle	wikipedia	en:Probabilistic method	broadMatch	yes	enwiki sitelink of Q3333679 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+fkg-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+fkg-inequality	msc2020	06D99	relatedMatch	yes	Distributive lattices
+fkg-inequality	msc2020	05D40	relatedMatch	yes	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+fkg-inequality	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	yes	Mathematics of computing → Discrete mathematics → Combinatorics
+fkg-inequality	wikidata	Q1784730	exactMatch	yes	FKG inequality (enwiki 'FKG inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+fkg-inequality	wikipedia	en:FKG inequality	exactMatch	yes	enwiki sitelink of Q1784730 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+four-functions-theorem	msc2020	05A20	broadMatch	yes	Combinatorial inequalities
+four-functions-theorem	msc2020	06D99	relatedMatch	yes	Distributive lattices
+four-functions-theorem	msc2020	60E15	relatedMatch	yes	Inequalities; stochastic orderings
+four-functions-theorem	acm-ccs-2012	10002950.10003624.10003625	broadMatch	yes	Mathematics of computing → Discrete mathematics → Combinatorics
+four-functions-theorem	wikidata	Q4695203	exactMatch	yes	Ahlswede–Daykin inequality (enwiki 'Ahlswede–Daykin inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+four-functions-theorem	wikipedia	en:Ahlswede–Daykin inequality	exactMatch	yes	enwiki sitelink of Q4695203 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+hoeffding-azuma-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+hoeffding-azuma-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+hoeffding-azuma-inequality	wikidata	Q2410467	closeMatch	yes	Azuma's inequality (enwiki 'Azuma's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+hoeffding-azuma-inequality	wikipedia	en:Azuma's inequality	closeMatch	yes	enwiki sitelink of Q2410467 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+hoeffding-azuma-inequality	msc2020	60G42	relatedMatch	yes	Martingales with discrete parameter
+hoeffding-azuma-inequality	wikidata	Q1622794	relatedMatch	yes	Hoeffding's inequality (enwiki 'Hoeffding's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+hoeffding-azuma-inequality	wikipedia	en:Hoeffding's inequality	relatedMatch	yes	enwiki sitelink of Q1622794 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+hoeffding-azuma-inequality	wikidata	Q5158328	broadMatch	yes	concentration inequality (enwiki 'Concentration inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+importance-sampling	msc2020	65C05	broadMatch	yes	Monte Carlo methods
+importance-sampling	msc2020	62D05	relatedMatch	yes	Sampling theory, sample surveys
+importance-sampling	msc2020	94A17	relatedMatch	yes	Measures of information, entropy
+importance-sampling	acm-ccs-2012	10002950.10003648.10003671	broadMatch	yes	Mathematics of computing → Probability and statistics → Probabilistic algorithms
+importance-sampling	wikidata	Q1539564	exactMatch	yes	importance sampling (enwiki 'Importance sampling'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+importance-sampling	wikipedia	en:Importance sampling	exactMatch	yes	enwiki sitelink of Q1539564 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+jensens-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+jensens-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+jensens-inequality	wikidata	Q518131	exactMatch	yes	Jensen's inequality (enwiki 'Jensen's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+jensens-inequality	wikipedia	en:Jensen's inequality	exactMatch	yes	enwiki sitelink of Q518131 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+jensens-inequality	msc2020	26A51	relatedMatch	yes	Convexity of real functions in one variable, generalizations
+k-wise-independence	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+k-wise-independence	msc2020	68W20	relatedMatch	yes	Randomized algorithms
+k-wise-independence	acm-ccs-2012	10003752.10010061.10010062	relatedMatch	yes	Theory of computation → Randomness, geometry and discrete structures → Pseudorandomness and derandomization
+k-wise-independence	wikidata	Q625303	broadMatch	yes	independent events (enwiki 'Independence (probability theory)'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+k-wise-independence	wikipedia	en:Independence (probability theory)	broadMatch	yes	enwiki sitelink of Q625303 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+k-wise-independence	wikidata	Q17104952	narrowMatch	yes	pairwise independence (enwiki 'Pairwise independence'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+k-wise-independence	wikipedia	en:Pairwise independence	narrowMatch	yes	enwiki sitelink of Q17104952 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+kolmogorovs-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+kolmogorovs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+kolmogorovs-inequality	wikidata	Q1747439	exactMatch	yes	Kolmogorov's inequality (enwiki 'Kolmogorov's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+kolmogorovs-inequality	wikipedia	en:Kolmogorov's inequality	exactMatch	yes	enwiki sitelink of Q1747439 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+kolmogorovs-inequality	msc2020	60G50	relatedMatch	yes	Sums of independent random variables; random walks
+markovs-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+markovs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+markovs-inequality	wikidata	Q842436	exactMatch	yes	Markov's inequality (enwiki 'Markov's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+markovs-inequality	wikipedia	en:Markov's inequality	exactMatch	yes	enwiki sitelink of Q842436 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+martingale	msc2020	60G42	broadMatch	yes	Martingales with discrete parameter
+martingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+martingale	wikidata	Q534112	closeMatch	yes	martingale (enwiki 'Martingale (probability theory)'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+martingale	wikipedia	en:Martingale (probability theory)	closeMatch	yes	enwiki sitelink of Q534112 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+maximal-inequality	msc2020	60G42	broadMatch	yes	Martingales with discrete parameter
+maximal-inequality	msc2020	60E15	relatedMatch	yes	Inequalities; stochastic orderings
+maximal-inequality	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+maximal-inequality	wikidata	Q1242402	closeMatch	yes	Doob's martingale inequality (enwiki 'Doob's martingale inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+maximal-inequality	wikipedia	en:Doob's martingale inequality	closeMatch	yes	enwiki sitelink of Q1242402 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+method-of-bounded-differences	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+method-of-bounded-differences	msc2020	60G42	relatedMatch	yes	Martingales with discrete parameter
+method-of-bounded-differences	msc2020	68W40	relatedMatch	yes	Analysis of algorithms
+method-of-bounded-differences	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+method-of-bounded-differences	wikidata	Q113127691	closeMatch	yes	McDiarmid's inequality (enwiki 'McDiarmid's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+method-of-bounded-differences	wikipedia	en:McDiarmid's inequality	closeMatch	yes	enwiki sitelink of Q113127691 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+minwise-independent-permutations	msc2020	68W20	broadMatch	yes	Randomized algorithms
+minwise-independent-permutations	msc2020	68P20	relatedMatch	yes	Information storage and retrieval of data
+minwise-independent-permutations	msc2020	05A05	relatedMatch	yes	Permutations, words, matrices
+minwise-independent-permutations	acm-ccs-2012	10003752.10003809.10010055.10010057	broadMatch	yes	Theory of computation → Design and analysis of algorithms → Streaming, sublinear and near linear time algorithms → Sketching and sampling
+minwise-independent-permutations	acm-ccs-2012	10002951.10003317.10003338.10003342	relatedMatch	yes	Information systems → Information retrieval → Retrieval models and ranking → Similarity measures
+minwise-independent-permutations	wikidata	Q11091745	closeMatch	yes	MinHash (enwiki 'MinHash'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+minwise-independent-permutations	wikipedia	en:MinHash	closeMatch	yes	enwiki sitelink of Q11091745 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+minwise-independent-permutations	wikidata	Q865360	relatedMatch	yes	Jaccard index (enwiki 'Jaccard index'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+minwise-independent-permutations	wikipedia	en:Jaccard index	relatedMatch	yes	enwiki sitelink of Q865360 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+nontransitive-dice	msc2020	60C05	broadMatch	yes	Combinatorial probability
+nontransitive-dice	msc2020	00A08	relatedMatch	yes	Recreational mathematics
+nontransitive-dice	msc2020	91A60	relatedMatch	yes	Probabilistic games; gambling
+nontransitive-dice	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+nontransitive-dice	wikidata	Q591254	exactMatch	yes	intransitive dice (enwiki 'Intransitive dice'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+nontransitive-dice	wikipedia	en:Intransitive dice	exactMatch	yes	enwiki sitelink of Q591254 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+optional-stopping-principle	msc2020	60G40	broadMatch	yes	Stopping times; optimal stopping problems; gambling theory
+optional-stopping-principle	msc2020	60G42	relatedMatch	yes	Martingales with discrete parameter
+optional-stopping-principle	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+optional-stopping-principle	wikidata	Q2027347	closeMatch	yes	optional stopping theorem (enwiki 'Optional stopping theorem'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+optional-stopping-principle	wikipedia	en:Optional stopping theorem	closeMatch	yes	enwiki sitelink of Q2027347 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+paley-zygmund-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+paley-zygmund-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+paley-zygmund-inequality	wikidata	Q2718608	exactMatch	yes	Paley–Zygmund inequality (enwiki 'Paley–Zygmund inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+paley-zygmund-inequality	wikipedia	en:Paley–Zygmund inequality	exactMatch	yes	enwiki sitelink of Q2718608 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+polya-urn-model	msc2020	60G42	broadMatch	yes	Martingales with discrete parameter
+polya-urn-model	msc2020	60C05	relatedMatch	yes	Combinatorial probability
+polya-urn-model	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+polya-urn-model	wikidata	Q2120628	exactMatch	yes	Pólya urn model (enwiki 'Pólya urn model'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+polya-urn-model	wikipedia	en:Pólya urn model	exactMatch	yes	enwiki sitelink of Q2120628 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+polya-urn-model	wikidata	Q36938	broadMatch	yes	urn problem (enwiki 'Urn problem'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+probability-space	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+probability-space	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+probability-space	wikidata	Q623472	closeMatch	yes	probability space (enwiki 'Probability space'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+probability-space	wikipedia	en:Probability space	closeMatch	yes	enwiki sitelink of Q623472 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+quite-surely	msc2020	05D40	relatedMatch	yes	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+quite-surely	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+quite-surely	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+quite-surely	wikidata	Q19600404	relatedMatch	yes	with high probability (enwiki 'With high probability'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+quite-surely	wikipedia	en:With high probability	relatedMatch	yes	enwiki sitelink of Q19600404 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+random-variable	msc2020	60A05	broadMatch	yes	Axioms; other general questions in probability
+random-variable	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+random-variable	wikidata	Q176623	closeMatch	yes	random variable (enwiki 'Random variable'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+random-variable	wikipedia	en:Random variable	closeMatch	yes	enwiki sitelink of Q176623 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+relative-entropy	msc2020	94A17	broadMatch	yes	Measures of information, entropy
+relative-entropy	msc2020	62B10	relatedMatch	yes	Statistical aspects of information-theoretic topics
+relative-entropy	acm-ccs-2012	10002950.10003712	broadMatch	yes	Mathematics of computing → Information theory
+relative-entropy	wikidata	Q255166	exactMatch	yes	Kullback–Leibler divergence (enwiki 'Kullback–Leibler divergence'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+relative-entropy	wikipedia	en:Kullback–Leibler divergence	exactMatch	yes	enwiki sitelink of Q255166 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+relative-entropy	wikidata	Q1425564	relatedMatch	yes	Gibbs' inequality (enwiki 'Gibbs' inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+second-moment-principle	msc2020	05D40	broadMatch	yes	Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)
+second-moment-principle	msc2020	60E15	relatedMatch	yes	Inequalities; stochastic orderings
+second-moment-principle	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	yes	Mathematics of computing → Discrete mathematics → Combinatorics
+second-moment-principle	wikidata	Q7443739	closeMatch	yes	second moment method (enwiki 'Second moment method'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+second-moment-principle	wikipedia	en:Second moment method	closeMatch	yes	enwiki sitelink of Q7443739 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+stopping-rule	msc2020	60G40	broadMatch	yes	Stopping times; optimal stopping problems; gambling theory
+stopping-rule	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+stopping-rule	wikidata	Q1288707	closeMatch	yes	stopping time (enwiki 'Stopping time'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+stopping-rule	wikipedia	en:Stopping time	closeMatch	yes	enwiki sitelink of Q1288707 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+submartingale	msc2020	60G42	broadMatch	yes	Martingales with discrete parameter
+submartingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+submartingale	msc2020	60G48	relatedMatch	yes	Generalizations of martingales
+submartingale	wikidata	Q534112	broadMatch	yes	martingale (enwiki 'Martingale (probability theory)'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+submartingale	wikipedia	en:Martingale (probability theory)	broadMatch	yes	enwiki sitelink of Q534112 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+union-inequality	msc2020	60E15	broadMatch	yes	Inequalities; stochastic orderings
+union-inequality	acm-ccs-2012	10002950.10003648	broadMatch	yes	Mathematics of computing → Probability and statistics
+union-inequality	wikidata	Q517378	exactMatch	yes	Boole's inequality (enwiki 'Boole's inequality'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+union-inequality	wikipedia	en:Boole's inequality	exactMatch	yes	enwiki sitelink of Q517378 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+union-inequality	msc2020	60A05	relatedMatch	yes	Axioms; other general questions in probability
+wald-equation	msc2020	60G50	broadMatch	yes	Sums of independent random variables; random walks
+wald-equation	msc2020	60G40	relatedMatch	yes	Stopping times; optimal stopping problems; gambling theory
+wald-equation	acm-ccs-2012	10002950.10003648.10003700	broadMatch	yes	Mathematics of computing → Probability and statistics → Stochastic processes
+wald-equation	wikidata	Q937458	exactMatch	yes	Wald's equation (enwiki 'Wald's equation'; research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)
+wald-equation	wikipedia	en:Wald's equation	exactMatch	yes	enwiki sitelink of Q937458 (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json)

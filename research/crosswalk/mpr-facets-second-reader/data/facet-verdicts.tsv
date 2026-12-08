@@ -1,0 +1,196 @@
+concept	scheme	code	match	verdict	new_match	page	note
+ace-now	msc2020	60G40	broadMatch	agree		p.8	Ace Now is a card game with a stopping rule, and every strategy breaks even
+ace-now	msc2020	91A60	relatedMatch	agree		p.8	Ace Now is a card game with a stopping rule, and every strategy breaks even
+ace-now	msc2020	00A08	relatedMatch	agree		p.8	Ace Now is a card game with a stopping rule, and every strategy breaks even
+ace-now	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.8	Ace Now is a card game with a stopping rule, and every strategy breaks even
+ace-now	wikidata	Q7098950	relatedMatch	agree		p.8	Ace Now is a stopping problem; this reader's answer has no item for the game
+ace-now	wikipedia	en:Optimal stopping	relatedMatch	agree		p.8	Ace Now is a card game with a stopping rule, and every strategy breaks even
+almost-surely	msc2020	05D40	relatedMatch	agree		p.11	'An a.s.' means lim Pr(An) = 1 as n -> infinity, the asymptotic sense
+almost-surely	msc2020	60A05	broadMatch	agree		p.11	'An a.s.' means lim Pr(An) = 1 as n -> infinity, the asymptotic sense
+almost-surely	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.11	'An a.s.' means lim Pr(An) = 1 as n -> infinity, the asymptotic sense
+almost-surely	wikidata	Q19600404	closeMatch	agree		p.11	'An a.s.' means lim Pr(An) = 1 as n -> infinity, the asymptotic sense
+almost-surely	wikipedia	en:With high probability	closeMatch	agree		p.11	'An a.s.' means lim Pr(An) = 1 as n -> infinity, the asymptotic sense
+almost-surely	wikidata	Q1434353	relatedMatch	agree		p.11	'An a.s.' means lim Pr(An) = 1 as n -> infinity, the asymptotic sense
+almost-surely	wikipedia	en:Almost surely	relatedMatch	agree		p.11	'An a.s.' means lim Pr(An) = 1 as n -> infinity, the asymptotic sense
+cantelli-inequality	msc2020	60E15	broadMatch	agree		p.34	answer 48 names Cantelli's inequality Pr(X >= E X + a) <= var(X)/(var(X) + a^2)
+cantelli-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.34	answer 48 names Cantelli's inequality Pr(X >= E X + a) <= var(X)/(var(X) + a^2)
+cantelli-inequality	wikidata	Q3711841	exactMatch	agree		p.34	answer 48 names Cantelli's inequality Pr(X >= E X + a) <= var(X)/(var(X) + a^2)
+cantelli-inequality	wikipedia	en:Cantelli's inequality	exactMatch	agree		p.34	answer 48 names Cantelli's inequality Pr(X >= E X + a) <= var(X)/(var(X) + a^2)
+chebyshevs-inequality	msc2020	60E15	broadMatch	agree		p.4	Chebyshev's inequality as Markov's with f = (x - E X)^2
+chebyshevs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.4	Chebyshev's inequality as Markov's with f = (x - E X)^2
+chebyshevs-inequality	wikidata	Q249514	exactMatch	agree		p.4	Chebyshev's inequality as Markov's with f = (x - E X)^2
+chebyshevs-inequality	wikipedia	en:Chebyshev's inequality	exactMatch	agree		p.4	Chebyshev's inequality as Markov's with f = (x - E X)^2
+combinatorial-nullstellensatz	msc2020	05D40	broadMatch	agree		p.23	exercise 114 states the 'combinatorial nullstellensatz' for a polynomial with a nonzero top-degree coefficient over grid sets Sj
+combinatorial-nullstellensatz	msc2020	05E40	relatedMatch	agree		p.23	exercise 114 states the 'combinatorial nullstellensatz' for a polynomial with a nonzero top-degree coefficient over grid sets Sj
+combinatorial-nullstellensatz	msc2020	11C08	relatedMatch	hold		p.23	the first reader's basis (Cauchy-Davenport-type applications) is not on pp.23-24 or answers pp.44-45, whose application (answer 116, p.45) is a graph theorem mod p
+combinatorial-nullstellensatz	acm-ccs-2012	10002950.10003624.10003625	broadMatch	agree		p.23	exercise 114 states the 'combinatorial nullstellensatz' for a polynomial with a nonzero top-degree coefficient over grid sets Sj
+conditional-expectation	msc2020	60A05	broadMatch	agree		p.2	defines E(X | A) and E(X | Y) on a discrete space; p.6 uses them to define martingales
+conditional-expectation	msc2020	60G42	relatedMatch	agree		p.2	defines E(X | A) and E(X | Y) on a discrete space; p.6 uses them to define martingales
+conditional-expectation	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.2	defines E(X | A) and E(X | Y) on a discrete space; p.6 uses them to define martingales
+conditional-expectation	wikidata	Q772232	closeMatch	agree		p.2	defines E(X | A) and E(X | Y) on a discrete space; p.6 uses them to define martingales
+conditional-expectation	wikipedia	en:Conditional expectation	closeMatch	agree		p.2	defines E(X | A) and E(X | Y) on a discrete space; p.6 uses them to define martingales
+conditional-expectation-inequality	msc2020	60E15	broadMatch	agree		p.5	Ross's conditional expectation inequality as a lower bound on Pr(X > 0), compared with the second moment principle
+conditional-expectation-inequality	msc2020	05D40	relatedMatch	agree		p.5	Ross's conditional expectation inequality as a lower bound on Pr(X > 0), compared with the second moment principle
+conditional-expectation-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.5	Ross's conditional expectation inequality as a lower bound on Pr(X > 0), compared with the second moment principle
+conditional-expectation-inequality	wikidata	Q7443739	relatedMatch	agree		p.5	Ross's conditional expectation inequality as a lower bound on Pr(X > 0), compared with the second moment principle
+conditional-probability	msc2020	60A05	broadMatch	agree		p.2	Pr(A | B) = Pr(A and B)/Pr(B)
+conditional-probability	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.2	Pr(A | B) = Pr(A and B)/Pr(B)
+conditional-probability	wikidata	Q327069	exactMatch	agree		p.2	Pr(A | B) = Pr(A and B)/Pr(B)
+conditional-probability	wikipedia	en:Conditional probability	exactMatch	agree		p.2	Pr(A | B) = Pr(A and B)/Pr(B)
+coupling-of-random-variables	msc2020	60E15	relatedMatch	agree		p.22	'coupling' redefines X and Y on a common space keeping their distributions
+coupling-of-random-variables	msc2020	60J10	relatedMatch	agree		p.42	answer 101 uses coupling from the past on a three-state chain, with monotone Monte Carlo
+coupling-of-random-variables	msc2020	60A05	broadMatch	agree		p.22	'coupling' redefines X and Y on a common space keeping their distributions
+coupling-of-random-variables	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.22	'coupling' redefines X and Y on a common space keeping their distributions
+coupling-of-random-variables	acm-ccs-2012	10002950.10003648.10003670.10003677	relatedMatch	agree		p.42	answer 101 uses coupling from the past, with monotone Monte Carlo
+coupling-of-random-variables	wikidata	Q1784133	exactMatch	agree		p.22	'coupling' redefines X and Y on a common space keeping their distributions
+coupling-of-random-variables	wikipedia	en:Coupling (probability)	exactMatch	agree		p.22	'coupling' redefines X and Y on a common space keeping their distributions
+coupling-of-random-variables	wikidata	Q5178037	narrowMatch	agree		p.42	coupling from the past is named in answer 101
+coupling-of-random-variables	wikipedia	en:Coupling from the past	narrowMatch	agree		p.42	coupling from the past is named in answer 101
+doob-martingale	msc2020	60G42	broadMatch	agree		p.10	Zn = E(Q | X0..Xn), named the Doob martingale
+doob-martingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.10	Zn = E(Q | X0..Xn), named the Doob martingale
+doob-martingale	wikidata	Q1972209	exactMatch	agree		p.10	Zn = E(Q | X0..Xn), named the Doob martingale
+doob-martingale	wikipedia	en:Doob martingale	exactMatch	agree		p.10	Zn = E(Q | X0..Xn), named the Doob martingale
+fair-sequence	msc2020	60G42	broadMatch	agree		p.7	fair sequences, with the margin entry 'martingale differences, see fair sequences'
+fair-sequence	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.7	fair sequences, with the margin entry 'martingale differences, see fair sequences'
+fair-sequence	wikidata	Q3707378	exactMatch	agree		p.7	fair sequences, with the margin entry 'martingale differences, see fair sequences'
+fair-sequence	wikipedia	en:Martingale difference sequence	exactMatch	agree		p.7	fair sequences, with the margin entry 'martingale differences, see fair sequences'
+first-moment-principle	msc2020	05D40	broadMatch	agree		p.4	'the first moment principle' Pr(X > 0) <= E X for nonnegative integer X
+first-moment-principle	msc2020	60E15	relatedMatch	agree		p.4	'the first moment principle' Pr(X > 0) <= E X for nonnegative integer X
+first-moment-principle	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	agree		p.4	'the first moment principle' Pr(X > 0) <= E X for nonnegative integer X
+first-moment-principle	wikidata	Q3333679	broadMatch	agree		p.4	'the first moment principle' Pr(X > 0) <= E X for nonnegative integer X
+first-moment-principle	wikipedia	en:Probabilistic method	broadMatch	agree		p.4	'the first moment principle' Pr(X > 0) <= E X for nonnegative integer X
+fkg-inequality	msc2020	60E15	broadMatch	agree		p.5	named among expectation inequalities, 'the most significant' for the book
+fkg-inequality	msc2020	06D99	relatedMatch	agree		p.17	the FKG inequality (Fortuin, Kasteleyn, Ginibre) for set functions, from the four functions theorem; p.5 calls it the book's most significant expectation inequality
+fkg-inequality	msc2020	05D40	relatedMatch	agree		p.17	the FKG inequality (Fortuin, Kasteleyn, Ginibre) for set functions, from the four functions theorem; p.5 calls it the book's most significant expectation inequality
+fkg-inequality	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	agree		p.17	the FKG inequality (Fortuin, Kasteleyn, Ginibre) for set functions, from the four functions theorem; p.5 calls it the book's most significant expectation inequality
+fkg-inequality	wikidata	Q1784730	exactMatch	agree		p.17	the FKG inequality (Fortuin, Kasteleyn, Ginibre) for set functions, from the four functions theorem; p.5 calls it the book's most significant expectation inequality
+fkg-inequality	wikipedia	en:FKG inequality	exactMatch	agree		p.17	the FKG inequality (Fortuin, Kasteleyn, Ginibre) for set functions, from the four functions theorem; p.5 calls it the book's most significant expectation inequality
+four-functions-theorem	msc2020	05A20	broadMatch	agree		p.17	exercise 59 'The four functions theorem' on four nonnegative sequences; answer p.35 credits Ahlswede and Daykin
+four-functions-theorem	msc2020	06D99	relatedMatch	agree		p.17	exercise 59 'The four functions theorem' on four nonnegative sequences; answer p.35 credits Ahlswede and Daykin
+four-functions-theorem	msc2020	60E15	relatedMatch	agree		p.17	exercise 59 'The four functions theorem' on four nonnegative sequences; answer p.35 credits Ahlswede and Daykin
+four-functions-theorem	acm-ccs-2012	10002950.10003624.10003625	broadMatch	agree		p.17	exercise 59 'The four functions theorem' on four nonnegative sequences; answer p.35 credits Ahlswede and Daykin
+four-functions-theorem	wikidata	Q4695203	exactMatch	agree		p.35	answer 59 credits the result to R. Ahlswede and D. E. Daykin (1978)
+four-functions-theorem	wikipedia	en:Ahlswede–Daykin inequality	exactMatch	agree		p.35	answer 59 credits the result to R. Ahlswede and D. E. Daykin (1978)
+hoeffding-azuma-inequality	msc2020	60E15	broadMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+hoeffding-azuma-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+hoeffding-azuma-inequality	wikidata	Q2410467	closeMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+hoeffding-azuma-inequality	wikipedia	en:Azuma's inequality	closeMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+hoeffding-azuma-inequality	msc2020	60G42	relatedMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+hoeffding-azuma-inequality	wikidata	Q1622794	relatedMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+hoeffding-azuma-inequality	wikipedia	en:Hoeffding's inequality	relatedMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+hoeffding-azuma-inequality	wikidata	Q5158328	broadMatch	agree		p.9	the 'Hoeffding-Azuma inequality' for a fair sequence with an <= Yn <= bn given the past
+importance-sampling	msc2020	65C05	broadMatch	agree		p.25	importance sampling, with sample size governed by D(y||x) (exercise 124)
+importance-sampling	msc2020	62D05	relatedMatch	agree		p.25	importance sampling, with sample size governed by D(y||x) (exercise 124)
+importance-sampling	msc2020	94A17	relatedMatch	agree		p.25	importance sampling, with sample size governed by D(y||x) (exercise 124)
+importance-sampling	acm-ccs-2012	10002950.10003648.10003671	broadMatch	agree		p.25	importance sampling, with sample size governed by D(y||x) (exercise 124)
+importance-sampling	wikidata	Q1539564	exactMatch	agree		p.25	importance sampling, with sample size governed by D(y||x) (exercise 124)
+importance-sampling	wikipedia	en:Importance sampling	exactMatch	agree		p.25	importance sampling, with sample size governed by D(y||x) (exercise 124)
+jensens-inequality	msc2020	60E15	broadMatch	agree		p.4	Jensen's inequality f(E X) <= E f(X) for convex f
+jensens-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.4	Jensen's inequality f(E X) <= E f(X) for convex f
+jensens-inequality	wikidata	Q518131	exactMatch	agree		p.4	Jensen's inequality f(E X) <= E f(X) for convex f
+jensens-inequality	wikipedia	en:Jensen's inequality	exactMatch	agree		p.4	Jensen's inequality f(E X) <= E f(X) for convex f
+jensens-inequality	msc2020	26A51	relatedMatch	agree		p.4	Jensen's inequality f(E X) <= E f(X) for convex f
+k-wise-independence	msc2020	60A05	broadMatch	agree		p.1	independent, k-wise independent and pairwise independent random variables
+k-wise-independence	msc2020	68W20	relatedMatch	hold		p.1	pf5a's pages define k-wise independence but nowhere tie it to randomized algorithms or derandomisation
+k-wise-independence	acm-ccs-2012	10003752.10010061.10010062	relatedMatch	hold		p.1	pf5a's pages define k-wise independence but nowhere tie it to derandomisation
+k-wise-independence	wikidata	Q625303	broadMatch	agree		p.1	independent, k-wise independent and pairwise independent random variables
+k-wise-independence	wikipedia	en:Independence (probability theory)	broadMatch	agree		p.1	independent, k-wise independent and pairwise independent random variables
+k-wise-independence	wikidata	Q17104952	narrowMatch	agree		p.1	independent, k-wise independent and pairwise independent random variables
+k-wise-independence	wikipedia	en:Pairwise independence	narrowMatch	agree		p.1	independent, k-wise independent and pairwise independent random variables
+kolmogorovs-inequality	msc2020	60E15	broadMatch	agree		p.9	Kolmogorov's inequality for partial sums of independent zero-mean variables
+kolmogorovs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.9	Kolmogorov's inequality for partial sums of independent zero-mean variables
+kolmogorovs-inequality	wikidata	Q1747439	exactMatch	agree		p.9	Kolmogorov's inequality for partial sums of independent zero-mean variables
+kolmogorovs-inequality	wikipedia	en:Kolmogorov's inequality	exactMatch	agree		p.9	Kolmogorov's inequality for partial sums of independent zero-mean variables
+kolmogorovs-inequality	msc2020	60G50	relatedMatch	agree		p.9	Kolmogorov's inequality for partial sums of independent zero-mean variables
+markovs-inequality	msc2020	60E15	broadMatch	agree		p.4	Markov's inequality Pr(X in S) <= E f(X)/s
+markovs-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.4	Markov's inequality Pr(X in S) <= E f(X)/s
+markovs-inequality	wikidata	Q842436	exactMatch	agree		p.4	Markov's inequality Pr(X in S) <= E f(X)/s
+markovs-inequality	wikipedia	en:Markov's inequality	exactMatch	agree		p.4	Markov's inequality Pr(X in S) <= E f(X)/s
+martingale	msc2020	60G42	broadMatch	agree		p.6	martingales with discrete index n, defined by conditional expectations
+martingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.6	martingales with discrete index n, defined by conditional expectations
+martingale	wikidata	Q534112	closeMatch	agree		p.6	martingales with discrete index n, defined by conditional expectations
+martingale	wikipedia	en:Martingale (probability theory)	closeMatch	agree		p.6	martingales with discrete index n, defined by conditional expectations
+maximal-inequality	msc2020	60G42	broadMatch	agree		p.8	the maximal inequality for nonnegative submartingales
+maximal-inequality	msc2020	60E15	relatedMatch	agree		p.8	the maximal inequality for nonnegative submartingales
+maximal-inequality	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.8	the maximal inequality for nonnegative submartingales
+maximal-inequality	wikidata	Q1242402	closeMatch	agree		p.8	the maximal inequality for nonnegative submartingales
+maximal-inequality	wikipedia	en:Doob's martingale inequality	closeMatch	agree		p.8	the maximal inequality for nonnegative submartingales
+method-of-bounded-differences	msc2020	60E15	broadMatch	agree		p.10	the method of bounded differences through the Doob martingale, with McDiarmid's example and a Lipschitz condition
+method-of-bounded-differences	msc2020	60G42	relatedMatch	agree		p.10	the method of bounded differences through the Doob martingale, with McDiarmid's example and a Lipschitz condition
+method-of-bounded-differences	msc2020	68W40	relatedMatch	agree		p.10	the method of bounded differences through the Doob martingale, with McDiarmid's example and a Lipschitz condition
+method-of-bounded-differences	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.10	the method of bounded differences through the Doob martingale, with McDiarmid's example and a Lipschitz condition
+method-of-bounded-differences	wikidata	Q113127691	closeMatch	agree		p.10	the method of bounded differences through the Doob martingale, with McDiarmid's example and a Lipschitz condition
+method-of-bounded-differences	wikipedia	en:McDiarmid's inequality	closeMatch	agree		p.10	the method of bounded differences through the Doob martingale, with McDiarmid's example and a Lipschitz condition
+minwise-independent-permutations	msc2020	68W20	broadMatch	agree		p.23	exercise 111 defines minwise independent families and sketches; answer p.44 gives Broder's web-page Jaccard estimate and minhash
+minwise-independent-permutations	msc2020	68P20	relatedMatch	agree		p.44	answer 111: minwise independence introduced by Broder to compare web pages
+minwise-independent-permutations	msc2020	05A05	relatedMatch	agree		p.23	exercise 111 defines minwise independent families and sketches; answer p.44 gives Broder's web-page Jaccard estimate and minhash
+minwise-independent-permutations	acm-ccs-2012	10003752.10003809.10010055.10010057	broadMatch	agree		p.23	exercise 111 defines minwise independent families and sketches; answer p.44 gives Broder's web-page Jaccard estimate and minhash
+minwise-independent-permutations	acm-ccs-2012	10002951.10003317.10003338.10003342	relatedMatch	agree		p.44	answer 111: the sketches estimate the Jaccard index of two web pages
+minwise-independent-permutations	wikidata	Q11091745	closeMatch	agree		p.44	answer 111 names approximate 'minhash' algorithms
+minwise-independent-permutations	wikipedia	en:MinHash	closeMatch	agree		p.44	answer 111 names approximate 'minhash' algorithms
+minwise-independent-permutations	wikidata	Q865360	relatedMatch	agree		p.44	answer 111 names the Jaccard index
+minwise-independent-permutations	wikipedia	en:Jaccard index	relatedMatch	agree		p.44	answer 111 names the Jaccard index
+nontransitive-dice	msc2020	60C05	broadMatch	agree		p.12	nontransitive dice A, B, C each beating the next
+nontransitive-dice	msc2020	00A08	relatedMatch	agree		p.12	nontransitive dice A, B, C each beating the next
+nontransitive-dice	msc2020	91A60	relatedMatch	agree		p.12	nontransitive dice A, B, C each beating the next
+nontransitive-dice	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.12	nontransitive dice A, B, C each beating the next
+nontransitive-dice	wikidata	Q591254	exactMatch	agree		p.12	nontransitive dice A, B, C each beating the next
+nontransitive-dice	wikipedia	en:Intransitive dice	exactMatch	agree		p.12	nontransitive dice A, B, C each beating the next
+optional-stopping-principle	msc2020	60G40	broadMatch	agree		p.8	the optional stopping principle for stopping rules that stop within m steps
+optional-stopping-principle	msc2020	60G42	relatedMatch	agree		p.8	the optional stopping principle for stopping rules that stop within m steps
+optional-stopping-principle	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.8	the optional stopping principle for stopping rules that stop within m steps
+optional-stopping-principle	wikidata	Q2027347	closeMatch	agree		p.8	the optional stopping principle for stopping rules that stop within m steps
+optional-stopping-principle	wikipedia	en:Optional stopping theorem	closeMatch	agree		p.8	the optional stopping principle for stopping rules that stop within m steps
+paley-zygmund-inequality	msc2020	60E15	broadMatch	agree		p.24	exercise 118 proves the Paley-Zygmund inequality from the second moment principle
+paley-zygmund-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.24	exercise 118 proves the Paley-Zygmund inequality from the second moment principle
+paley-zygmund-inequality	wikidata	Q2718608	exactMatch	agree		p.24	exercise 118 proves the Paley-Zygmund inequality from the second moment principle
+paley-zygmund-inequality	wikipedia	en:Paley–Zygmund inequality	exactMatch	agree		p.24	exercise 118 proves the Paley-Zygmund inequality from the second moment principle
+polya-urn-model	msc2020	60G42	broadMatch	agree		p.6	the Eggenberger-Polya urn whose red fraction is a martingale
+polya-urn-model	msc2020	60C05	relatedMatch	agree		p.6	the Eggenberger-Polya urn whose red fraction is a martingale
+polya-urn-model	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.6	the Eggenberger-Polya urn whose red fraction is a martingale
+polya-urn-model	wikidata	Q2120628	exactMatch	agree		p.6	the Eggenberger-Polya urn whose red fraction is a martingale
+polya-urn-model	wikipedia	en:Pólya urn model	exactMatch	agree		p.6	the Eggenberger-Polya urn whose red fraction is a martingale
+polya-urn-model	wikidata	Q36938	broadMatch	agree		p.6	the Eggenberger-Polya urn whose red fraction is a martingale
+probability-space	msc2020	60A05	broadMatch	agree		p.1	a finite or countably infinite set of atomic events with probabilities summing to 1, called a probability space
+probability-space	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.1	a finite or countably infinite set of atomic events with probabilities summing to 1, called a probability space
+probability-space	wikidata	Q623472	closeMatch	agree		p.1	a finite or countably infinite set of atomic events with probabilities summing to 1, called a probability space
+probability-space	wikipedia	en:Probability space	closeMatch	agree		p.1	a finite or countably infinite set of atomic events with probabilities summing to 1, called a probability space
+quite-surely	msc2020	05D40	relatedMatch	agree		p.12	'quite surely' (q.s.) for superpolynomially small failure probability
+quite-surely	msc2020	60A05	broadMatch	agree		p.12	'quite surely' (q.s.) for superpolynomially small failure probability
+quite-surely	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.12	'quite surely' (q.s.) for superpolynomially small failure probability
+quite-surely	wikidata	Q19600404	relatedMatch	agree		p.12	'quite surely' (q.s.) for superpolynomially small failure probability
+quite-surely	wikipedia	en:With high probability	relatedMatch	agree		p.12	'quite surely' (q.s.) for superpolynomially small failure probability
+random-variable	msc2020	60A05	broadMatch	agree		p.1	'A random variable is a function that assigns a value to every atomic event'
+random-variable	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.1	'A random variable is a function that assigns a value to every atomic event'
+random-variable	wikidata	Q176623	closeMatch	agree		p.1	'A random variable is a function that assigns a value to every atomic event'
+random-variable	wikipedia	en:Random variable	closeMatch	agree		p.1	'A random variable is a function that assigns a value to every atomic event'
+relative-entropy	msc2020	94A17	broadMatch	agree		p.24	exercise 121 defines relative entropy, 'also called the Kullback-Leibler divergence', and part (b) proves D(y||x) >= 0
+relative-entropy	msc2020	62B10	relatedMatch	agree		p.24	exercise 121 defines relative entropy, 'also called the Kullback-Leibler divergence', and part (b) proves D(y||x) >= 0
+relative-entropy	acm-ccs-2012	10002950.10003712	broadMatch	agree		p.24	exercise 121 defines relative entropy, 'also called the Kullback-Leibler divergence', and part (b) proves D(y||x) >= 0
+relative-entropy	wikidata	Q255166	exactMatch	agree		p.24	exercise 121 defines relative entropy, 'also called the Kullback-Leibler divergence', and part (b) proves D(y||x) >= 0
+relative-entropy	wikipedia	en:Kullback–Leibler divergence	exactMatch	agree		p.24	exercise 121 defines relative entropy, 'also called the Kullback-Leibler divergence', and part (b) proves D(y||x) >= 0
+relative-entropy	wikidata	Q1425564	relatedMatch	agree		p.24	exercise 121 defines relative entropy, 'also called the Kullback-Leibler divergence', and part (b) proves D(y||x) >= 0
+second-moment-principle	msc2020	05D40	broadMatch	agree		p.4	'the second moment principle' Pr(X > 0) >= (E X)^2/E X^2
+second-moment-principle	msc2020	60E15	relatedMatch	agree		p.4	'the second moment principle' Pr(X > 0) >= (E X)^2/E X^2
+second-moment-principle	acm-ccs-2012	10002950.10003624.10003625	relatedMatch	agree		p.4	'the second moment principle' Pr(X > 0) >= (E X)^2/E X^2
+second-moment-principle	wikidata	Q7443739	closeMatch	agree		p.4	'the second moment principle' Pr(X > 0) >= (E X)^2/E X^2
+second-moment-principle	wikipedia	en:Second moment method	closeMatch	agree		p.4	'the second moment principle' Pr(X > 0) >= (E X)^2/E X^2
+stopping-rule	msc2020	60G40	broadMatch	agree		p.7	stopping rules as 0-1 functions Nn of the past
+stopping-rule	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.7	stopping rules as 0-1 functions Nn of the past
+stopping-rule	wikidata	Q1288707	closeMatch	agree		p.7	stopping rules as 0-1 functions Nn of the past
+stopping-rule	wikipedia	en:Stopping time	closeMatch	agree		p.7	stopping rules as 0-1 functions Nn of the past
+submartingale	msc2020	60G42	broadMatch	agree		p.8	submartingales and supermartingales with discrete index
+submartingale	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.8	submartingales and supermartingales with discrete index
+submartingale	msc2020	60G48	relatedMatch	agree		p.8	submartingales and supermartingales with discrete index
+submartingale	wikidata	Q534112	broadMatch	disagree	relatedMatch	p.8	every martingale is a submartingale (p.8), so the martingale item is narrower, not broader; the article treats sub- and supermartingales, hence relatedMatch; this reader's entity search finds no labelled item for submartingale or supermartingale
+submartingale	wikipedia	en:Martingale (probability theory)	broadMatch	disagree	relatedMatch	p.8	as for the Wikidata facet: martingale is the narrower notion
+union-inequality	msc2020	60E15	broadMatch	agree		p.14	exercise 22 'union inequality' Pr(A1 or ... or An) <= sum Pr(Aj)
+union-inequality	acm-ccs-2012	10002950.10003648	broadMatch	agree		p.14	exercise 22 'union inequality' Pr(A1 or ... or An) <= sum Pr(Aj)
+union-inequality	wikidata	Q517378	exactMatch	agree		p.14	exercise 22 'union inequality' Pr(A1 or ... or An) <= sum Pr(Aj)
+union-inequality	wikipedia	en:Boole's inequality	exactMatch	agree		p.14	exercise 22 'union inequality' Pr(A1 or ... or An) <= sum Pr(Aj)
+union-inequality	msc2020	60A05	relatedMatch	agree		p.14	exercise 22 'union inequality' Pr(A1 or ... or An) <= sum Pr(Aj)
+wald-equation	msc2020	60G50	broadMatch	agree		p.20	exercise 83: 'Wald's equation' E S_N = (E N)(E X1) for independent nonnegative Xn and a stopping rule
+wald-equation	msc2020	60G40	relatedMatch	agree		p.20	exercise 83: 'Wald's equation' E S_N = (E N)(E X1) for independent nonnegative Xn and a stopping rule
+wald-equation	acm-ccs-2012	10002950.10003648.10003700	broadMatch	agree		p.20	exercise 83: 'Wald's equation' E S_N = (E N)(E X1) for independent nonnegative Xn and a stopping rule
+wald-equation	wikidata	Q937458	exactMatch	agree		p.20	exercise 83: 'Wald's equation' E S_N = (E N)(E X1) for independent nonnegative Xn and a stopping rule
+wald-equation	wikipedia	en:Wald's equation	exactMatch	agree		p.20	exercise 83: 'Wald's equation' E S_N = (E N)(E X1) for independent nonnegative Xn and a stopping rule

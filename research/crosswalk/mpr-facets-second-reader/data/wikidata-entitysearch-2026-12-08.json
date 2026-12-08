@@ -1,0 +1,34 @@
+{
+  "head" : {
+    "vars" : [ "search", "item", "itemLabel", "itemDescription", "enwiki" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "search" : {
+        "type" : "literal",
+        "value" : "supermartingale"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62046699"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q62046699"
+      }
+    }, {
+      "search" : {
+        "type" : "literal",
+        "value" : "supermartingale"
+      },
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62046719"
+      },
+      "itemLabel" : {
+        "type" : "literal",
+        "value" : "Q62046719"
+      }
+    } ]
+  }
+}
