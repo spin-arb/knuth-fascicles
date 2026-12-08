@@ -1,10 +1,13 @@
 """Migrate unit records' `incorporated_into` to the frozen lineage rule (LOG.md, R1-R5).
 
 Edits only the `incorporated_into = ...` line of each listed record, keeping every other byte.
-Writes data/migration.tsv (unit, old line, new line, basis).
+With --write, edits the records and writes data/migration.tsv (unit, file, old line, new line).
+Without it, a dry run: prints what would change and writes nothing. It never replaces an existing
+table with an empty one, so a re-run after migration keeps the evidence of the first.
 
 Usage: python3 -I research/ontology/unit-lineage/tools/migrate.py [--write]
 """
+import datetime as dt
 import re
 import sys
 import tomllib
@@ -108,16 +111,26 @@ def plan():
 def main(argv):
     rows = plan()
     write = "--write" in argv
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    with OUT.open("w", encoding="utf-8") as fh:
-        fh.write("unit\tfile\told_line\tnew_line\n")
-        for f, uid, oldline, newline, m in rows:
-            fh.write(f"{uid}\t{f.relative_to(ROOT)}\t{oldline}\t{newline}\n")
-            if write:
-                text = f.read_text(encoding="utf-8")
-                assert text.count(oldline) == 1, f
-                f.write_text(text.replace(oldline, newline), encoding="utf-8")
-    print(f"{len(rows)} records {'migrated' if write else 'to migrate'}; table {OUT.relative_to(ROOT)}")
+    table = "unit\tfile\told_line\tnew_line\n" + "".join(
+        f"{uid}\t{f.relative_to(ROOT)}\t{oldline}\t{newline}\n" for f, uid, oldline, newline, m in rows)
+    if not write:
+        sys.stdout.write(table)
+        print(f"{len(rows)} records to migrate (dry run; nothing written)", file=sys.stderr)
+        return
+    if not rows:
+        print(f"0 records to migrate; {OUT.relative_to(ROOT)} left as it is")
+        return
+    for f, uid, oldline, newline, m in rows:
+        text = f.read_text(encoding="utf-8")
+        assert text.count(oldline) == 1, f
+        f.write_text(text.replace(oldline, newline), encoding="utf-8")
+    if OUT.exists():  # a later run: keep the first table, add a dated one beside it
+        out = OUT.with_name(f"migration-{dt.date.today().isoformat()}.tsv")
+    else:
+        out = OUT
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(table, encoding="utf-8")
+    print(f"{len(rows)} records migrated; table {out.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
