@@ -22,6 +22,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **definition** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): Duality: if x1...x2n is a solution so is its dual -x^R = (-x2n)...(-x1); breaking this symmetry halves the search.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.6, 8
+- **definition** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 1 (draft pagination); observed): Chapter 7 opens with the problem: place 1,1,...,n,n in a row with exactly k entries between the two k's; it illustrates the five basic questions of combinatorics (existence, construction, enumeration, generation, optimization).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.1
 - **assumption** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 27 (draft pagination); observed): In Algorithm 7.2.2L the negative sign on a second copy is what records that the entry was forced; dropping the signs breaks the retreat step L5.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 17 p.27; answer p.37
 
@@ -29,9 +31,13 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 - **method** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 28 (draft pagination); observed): Symmetry breaking between a solution and its dual -x^R: for odd n, the value n sits in the first half (xk = n for some k \<= floor(n/2)) of exactly one of the two; for even n the same test applies to n - 1. Built into Algorithm 7.2.2L with forced placements so that exactly one of each dual pair is visited.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 21 p.28; answer p.38
+- **method** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 2 (draft pagination); observed): Polynomial algebra counts L_n in O(4^n n) operations (exercise 6), far faster than generate-and-count by dancing links (about 3200 mems per solution at n = 16).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.2
 
 ### Results
 
+- **theorem** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 2 (draft pagination); observed): Parity: the two copies of an odd value occupy slots of equal parity and of an even value slots of opposite parity, so solutions exist only when n = 4m-1 or 4m; Roy O. Davies gave a construction for those n (exercise 1).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.2
 - **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): Permutation form: find permutations x1...x2n of {1..n} union {-1..-n} such that xj = k implies xj+k+1 = -k (1 \<= j \<= 2n, 1 \<= k \<= n); the negative entry marks the second copy.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.6
 - **formula** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 7 (draft pagination); observed): Forced placement: k can be placed at position l only if l + k + 1 \<= 2n, so k must appear among x1..x(2n-k-1); e.g. for n = 4 the value 4 must lie in {x1, x2, x3}.
@@ -43,23 +49,29 @@ Statements in the inventory's own words and notation, each located on a page of 
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) pp.7-8
 - **data** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2, exercises](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/exercises/), p. 28 (draft pagination); observed): Loose Langford pairs (the two copies of k separated by floor(3k/2) - 1 entries instead of k): 1, 1, 0, 2, 4, 20, 0, 156, 516, 2008, 0, 52536, 297800, 1767792, 0, 75678864 solutions for n = 1..16; none when n mod 4 = 3 by a parity argument; n = 15 was also shown impossible by search (397 million nodes, 9.93 gigamems).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) exercise 22 p.28; answer p.38
+- **data** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 2 (draft pagination); observed): Counts up to reversal: L3 = 1, L4 = 1, L7 = 26, L8 = 150, L11 = 17,792, L12 = 108,144, L15 = 39,809,640, L16 = 326,721,800, L19 = 256,814,891,280, L20 = 2,636,337,861,200, L23 and L24 (Krajecki, Jaillet, Bui 2004-05); a heuristic suggests L_n is roughly of order (4n/e^3)^(n+1/2) when nonzero (exercise 5).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.2; L_n for n = 3..8 and 11 recomputed by exhaustive search in [`research/inventory/pf0a-concepts/data/checks-run.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/inventory/pf0a-concepts/data/checks-run.txt)
 
 ### Examples
 
 - **example** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): n = 4 has exactly two solutions, 2 3 4 -2 1 -3 -1 -4 and 4 1 3 -1 2 -4 -3 -2, which are duals of each other.
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.6
+- **example** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 2 (draft pagination); observed): Optimization variants: a balanced arrangement of order 16 of minimum width 7, the maximum of the sum of k a_k (5268, attained by 12,016 pairings), and the lexicographically smallest and largest pairings for n = 24.
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) pp.2-3 (read, not recomputed)
 
 ### History
 
-- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, not among the pinned free sources here).
+- **history** ([pf5b](https://spin-arb.github.io/knuth-fascicles/works/pf5b/) [§7.2.2](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/), p. 6 (draft pagination); observed): Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, now pinned as pre-fascicle 0a: pf0a:7 pp.1-3).
   Evidence: [fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz) p.6
+- **history** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 8 (draft pagination); observed): Skolem used Langford sequences to build Steiner triple systems (1958); E. J. Groth applied them to multiplier circuit design in the 1960s.
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.8
 
 ## Where it is treated
 
 | How | Section |
 |---|---|
+| defined | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | occurs | pf5b [§7.2.2 Backtrack programming](https://spin-arb.github.io/knuth-fascicles/works/pf5b/7.2.2/) |
-| defines (unit record) | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | uses (unit record) | pf5c [§7.2.2.1 Dancing links](https://spin-arb.github.io/knuth-fascicles/works/pf5c/7.2.2.1/) |
 
 ## Neighbourhood
@@ -93,6 +105,7 @@ Investigations whose working records this concept's record cites as evidence: th
 | Investigation | Record | Findings | Tools |
 |---|---|---|---|
 | [concepts-backtracking](https://spin-arb.github.io/knuth-fascicles/research/inventory/concepts-backtracking/) | `research/inventory/concepts-backtracking/` | 2 observation, 1 operation, 1 obstruction, 1 conjecture | – |
+| [pf0a-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-concepts/) | `research/inventory/pf0a-concepts/` | 5 observation, 1 handoff | 3 |
 
 ## Classifications
 

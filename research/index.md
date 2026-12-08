@@ -1,15 +1,15 @@
 # Research
 
-> The inventory's 107 investigations: their recorded findings (500), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 108 investigations: their recorded findings (506), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 107
-- **Recorded findings**: 500
-- **Tool files**: 280
-- **Cited by concept records**: 37
+- **Investigations**: 108
+- **Recorded findings**: 506
+- **Tool files**: 283
+- **Cited by concept records**: 38
 
 ## classification-crosswalk
 
@@ -85,6 +85,7 @@ The canonical records cite the investigations that established them. Each invest
 | [initial-research-surface](https://spin-arb.github.io/knuth-fascicles/research/inventory/initial-research-surface/) | 23 observation, 5 operation, 4 oracle, 4 counterexample, 3 conjecture, 2 obstruction, 1 unknown | 5 | 6 |
 | [nim-field-operative](https://spin-arb.github.io/knuth-fascicles/research/inventory/nim-field-operative/) | 1 observation, 1 obstruction, 1 operation, 1 conjecture | 1 | 2 |
 | [pf0a-combinatorial-intro](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-combinatorial-intro/) | 5 observation | 1 | – |
+| [pf0a-concepts](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-concepts/) | 5 observation, 1 handoff | 3 | 11 |
 | [pf0b-boolean-basics](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0b-boolean-basics/) | 6 observation, 4 next, 2 operation | 12 | 20 |
 | [pf0c-boolean-evaluation](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0c-boolean-evaluation/) | 5 observation, 3 next, 1 finding, 1 disagreement | 14 | 13 |
 | [pf1a-bitwise](https://spin-arb.github.io/knuth-fascicles/research/inventory/pf1a-bitwise/) | 6 observation, 3 next, 1 obstruction | 9 | 30 |

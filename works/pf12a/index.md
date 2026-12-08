@@ -29,6 +29,7 @@ Source page: https://spin-arb.github.io/knuth-fascicles/works/pf12a/
 - [Connected component (of a graph)](https://spin-arb.github.io/knuth-fascicles/concepts/connected-component/)
 - [Corollary 7.4.1.2S (strong components as forest pieces)](https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-4-1-2s/)
 - [Depth-first search](https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/)
+- [Graph (simple undirected graph)](https://spin-arb.github.io/knuth-fascicles/concepts/graph/)
 - [Digraph search (visiting every vertex and arc)](https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/)
 - [Lemma 7.4.1.2S (structure of the unsettled vertices)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2s/)
 - [Lemma 7.4.1.2W (weak connectivity by cuts)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/)

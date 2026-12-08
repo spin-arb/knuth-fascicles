@@ -15,4 +15,10 @@ Citation: Donald E. Knuth, The Art of Computer Programming, Pre-fascicle 12a (dr
 
 Chapter-level heading for Section 7.4 (printed in capitals); 7.4.1 and 7.4.1.1 begin on the same page. No exercises at this level.
 
+## Concepts
+
+- **Concept records locating it here**: [Graph (simple undirected graph)](https://spin-arb.github.io/knuth-fascicles/concepts/graph/)
+
+Basis of the list: concept records: research/inventory/concepts-graph-traversal-matching; heading only: nothing defined at this level
+
 [pf12a contents](@works/pf12a/#contents) · [§7.4.1 Components and traversal](@works/pf12a/7.4.1/) →

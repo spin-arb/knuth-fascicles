@@ -25,7 +25,7 @@ A graph whose edge ends each carry an orientation; 7.2.2.4 defines Hamiltonian c
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
-| → generalises | `directed-graph` (no concept record yet) | (provisional) | pf8a:7.2.2.4 p.30 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz)) our reading: digraphs are the special case used by SSDIHAM |
+| → generalises | [Directed graph (digraph)](https://spin-arb.github.io/knuth-fascicles/concepts/directed-graph/) | (provisional) | pf8a:7.2.2.4 p.30 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz)) our reading: digraphs are the special case used by SSDIHAM |
 | ← approached by | [Algorithm 7.2.2.4B (All directed or bidirected Hamiltonian cycles)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-4b/) | (observed) | pf8a:7.2.2.4 p.30 ([fasc8a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc8a-ps-gz)) subsection 'Directed and bidirected graphs' |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.

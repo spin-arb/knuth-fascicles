@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "3e60d9d9c37d263314b64a1d501841ff55b4ab2f",
+ "generated_from": "c8dbd381128f24e526c6f8f3be02d0c14c5bc769",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -81632,7 +81632,23 @@
     "langford-pairs",
     "exact-cover-problem",
     "hamiltonian-cycle-problem",
-    "majorization"
+    "majorization",
+    "graph",
+    "directed-graph",
+    "orthogonal-latin-squares",
+    "sgb-word-graph",
+    "stanford-graphbase",
+    "graph-coloring",
+    "bipartite-graph",
+    "theorem-7b",
+    "algorithm-7b",
+    "graph-algebra",
+    "graphical-degree-sequence",
+    "algorithm-7h",
+    "lemma-7m",
+    "corollary-7h",
+    "hypergraph",
+    "independent-set"
    ],
    "uses": [
     "dancing-links",
@@ -81669,7 +81685,8 @@
    "standing": "observed",
    "evidence": [
     "sources/registry.tsv:fasc0a.ps.gz",
-    "research/inventory/pf0a-combinatorial-intro/LOG.md"
+    "research/inventory/pf0a-combinatorial-intro/LOG.md",
+    "research/inventory/pf0a-concepts/LOG.md"
    ],
    "notes": "Pre-fascicle 0a (2008 draft) of the opening of Chapter 7: the five basic questions (existence, construction, enumeration, generation, optimization) on Langford pairs; orthogonal latin squares from Ozanam and Euler to Parker's transversal method and its exact-cover reformulation; the 5757 SGB five-letter words and the graphs words(n,l,t,s); a primer of graph theory (subgraphs, isomorphism, automorphisms, distance, girth, diameter, components, Hamiltonian paths, k-coloring and Theorem B, digraphs, walks, adjacency matrices and their powers); the SGB data structures (vertex and arc nodes, ARCS/NEXT/TIP, utility fields); Algorithm B; SGB generators (roget, book, plane_miles, plane_lisa, raman, random_graph, subsets, parts, simplex, board, miles, econ, games, risc); graph algebra (complement, line graph, union, direct sum, join, Cartesian, direct, strong, odd and lexicographic products); graphical degree sequences (Havel's method as Algorithm H, majorization, Lemma M, Corollary H); networks; hypergraphs, incidence matrices, duals and r-uniform hypergraphs; covers and independent sets, independence, chromatic and clique numbers; the exact cover problem defined. The front matter also carries a draft Preface to Volume 4 (pp.v-ix); the back matter is an Index and Glossary (pp.67-74).",
    "_url": "https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/",
@@ -148451,6 +148468,179 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-5-1h/"
   },
   {
+   "id": "algorithm-7b",
+   "label": "Algorithm 7B (Bipartiteness testing)",
+   "aliases": [
+    "Algorithm B (Section 7)",
+    "two-colouring by graph traversal"
+   ],
+   "type": "algorithm",
+   "summary": "Given a graph in SGB format, either 2-colours its vertices or stops when no 2-colouring exists, in O(m + n) time: it scans vertices from the top, seeds each uncoloured one with colour 0 and propagates opposite colours through a stack of coloured vertices whose neighbours remain to be examined, a variant of depth-first search.",
+   "defined_in": [
+    "pf0a:7:alg-B"
+   ],
+   "occurs_in": [
+    "pf0a:7:ex-70",
+    "pf0a:7:ex-71",
+    "pf0a:7:ex-72"
+   ],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input: a graph in SGB format with vertex nodes v0+k, 0 <= k < n. Output: COLOR(v) in {0,1} with adjacent vertices differently coloured, or unsuccessful termination if impossible. Uses utility fields COLOR and LINK (a stack link).",
+     "at": "pf0a:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.22-23"
+    },
+    {
+     "kind": "method",
+     "text": "Steps B1-B8: mark all vertices uncoloured; for w from the last vertex down, if w is uncoloured colour it 0 and push it; pop a vertex u and run through its arc list, colouring and pushing each uncoloured neighbour with 1 - COLOR(u), and failing if a neighbour already has u's colour; repeat until the stack is empty, then continue with the next w.",
+     "at": "pf0a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.23"
+    },
+    {
+     "kind": "invariant",
+     "text": "At step B2 every vertex at or above w is coloured, and so is every neighbour of a coloured vertex whose arcs have been examined.",
+     "at": "pf0a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.23"
+    },
+    {
+     "kind": "cost",
+     "text": "O(m + n) for m arcs and n vertices (exercise 70); an unlettered MMIX program in answer 71; a modification outputs an odd cycle on failure (exercise 72).",
+     "at": "pf0a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.23"
+    },
+    {
+     "kind": "data",
+     "text": "Implemented from the printed steps and run on every labelled graph of order <= 6 (33,867 graphs): it succeeds exactly when there is no odd cycle and its colourings are proper.",
+     "at": "pf0a:p23",
+     "standing": "observed",
+     "evidence": "research/inventory/pf0a-concepts/data/checks-run.txt"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "implements",
+     "to": "theorem-7b",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.22: converts the proof of Theorem B into a procedure (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "variant-of",
+     "to": "depth-first-search",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.23 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "stanford-graphbase",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.22-23 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C85",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graph algorithms (graph-theoretic aspects)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R10",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7b/"
+  },
+  {
+   "id": "algorithm-7h",
+   "label": "Algorithm 7H (Graph generator for specified degrees)",
+   "aliases": [
+    "Algorithm H (Section 7)",
+    "Havel's algorithm",
+    "Havel-Hakimi construction"
+   ],
+   "type": "algorithm",
+   "summary": "Given d1 >= ... >= dn, builds a graph on {1..n} with those degrees, or stops if the sequence is not graphical, by repeatedly joining the last vertex to the highest-degree vertices; column counts of the degree tableau let each edge be chosen in constant time.",
+   "defined_in": [
+    "pf0a:7:alg-H"
+   ],
+   "occurs_in": [
+    "pf0a:7:ex-103",
+    "pf0a:7:ex-104"
+   ],
+   "content": [
+    {
+     "kind": "contract",
+     "text": "Input d1 >= ... >= dn >= d_{n+1} = 0. Output: edges giving vertex k exactly dk neighbours, or unsuccessful termination exactly when the sequence is not graphical (Corollary H). Auxiliary array c1 ... c_{d1}.",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30"
+    },
+    {
+     "kind": "method",
+     "text": "H1 builds the column counts c_j; H2 takes n = c1 as the last vertex with positive degree, succeeding if none remain and failing if d1 >= n; H3-H4 run j from dn down to 1, each time taking the bottom row k of the current top-degree block, creating k -- n, lowering dk and the block's column count, and moving to the next block when the current one is exhausted.",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30"
+    },
+    {
+     "kind": "cost",
+     "text": "Time roughly proportional to the number of edges, up to order n^2 (p.31).",
+     "at": "pf0a:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.31"
+    },
+    {
+     "kind": "data",
+     "text": "Implemented from steps H1-H4: reproduces the printed edges for 55544322 and agrees with the Erdos-Gallai test on all 33,089 sequences with n <= 9; one guard was needed when the block pointer reaches a row of degree 0 (no edge depends on it).",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "research/inventory/pf0a-concepts/data/alg-h-run.txt; reading of H1-H4 from the p.30 render"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "solves",
+     "to": "graphical-degree-sequence",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:vaclav-havel-mathematician",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.29 cites V. Havel, Casopis pro Pestovani Matematiky 80 (1955) (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C07",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C85",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graph algorithms (graph-theoretic aspects)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7h/"
+  },
+  {
    "id": "almost-surely",
    "label": "Almost surely (a.s.)",
    "aliases": [
@@ -150940,6 +151130,88 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/binomial-tree/"
+  },
+  {
+   "id": "bipartite-graph",
+   "label": "Bipartite graph",
+   "aliases": [
+    "bigraph",
+    "2-colorable graph",
+    "complete bipartite graph K_{m,n}",
+    "complete k-partite graph",
+    "star graph"
+   ],
+   "type": "mathematical-object",
+   "summary": "A graph whose vertices split into two parts with every edge crossing between them; by Theorem 7B exactly the graphs with no odd cycle, and testable in linear time by Algorithm 7B. Section 7 also defines the complete bipartite and complete k-partite graphs and the star.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [
+    "pf0a:7:thm-B",
+    "pf0a:7:alg-B"
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Bipartite (bigraph) = 2-partite: each edge has one endpoint in each part.",
+     "at": "pf0a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.17"
+    },
+    {
+     "kind": "definition",
+     "text": "K_{m,n}: vertices 1..m+n with u -- v whenever u <= m < v; mn edges. Complete k-partite K_{n1,...,nk}: all edges between different parts. K_{1,n} is the star of order n+1, a free tree.",
+     "at": "pf0a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.17"
+    },
+    {
+     "kind": "formula",
+     "text": "The direct sum K_m + K_n is isomorphic to the complement of K_{m,n} (38); more generally K_{n1} + ... + K_{nk} is the complement of K_{n1,...,nk} for k >= 2 (39), which fails for k = 1 because K_n does not denote a complete 1-partite graph, a notational inconsistency the text remarks on; K_n = K_{1,1,...,1} is complete n-partite (48).",
+     "at": "pf0a:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.26-27 (read on the page renders)"
+    },
+    {
+     "kind": "definition",
+     "text": "A hypergraph is equivalent to a bipartite graph on V union E with v -- e when v is in e (its incidence bigraph).",
+     "at": "pf0a:p33",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.33"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "specialises",
+     "to": "graph-coloring",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.17 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "specialises",
+     "to": "graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.17 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C38",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Paths and cycles'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/bipartite-graph/"
   },
   {
    "id": "bipartite-matching",
@@ -154805,6 +155077,62 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7-5-1k/"
   },
   {
+   "id": "corollary-7h",
+   "label": "Corollary 7H (Algorithm H succeeds on every graphical sequence)",
+   "aliases": [
+    "Corollary H (Section 7)"
+   ],
+   "type": "theorem",
+   "summary": "Algorithm 7H never fails on a graphical sequence: the reduced sequence it leaves is majorized by the reduced sequence of any graph realising the input, so Lemma 7M keeps it graphical and induction on n finishes.",
+   "defined_in": [
+    "pf0a:7:cor-H"
+   ],
+   "occurs_in": [
+    "pf0a:7:alg-H"
+   ],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "Algorithm H succeeds whenever d1...dn is graphical.",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30"
+    },
+    {
+     "kind": "proof",
+     "text": "Removing vertex n from any realisation lowers dn of the other entries; H3-H4 lower the largest dn entries, giving a sequence majorized by every such reduction, hence graphical by Lemma M; induct on n.",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30-31"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "proves",
+     "to": "algorithm-7h",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.30-31 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "lemma-7m",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.30-31 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C07",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/corollary-7h/"
+  },
+  {
    "id": "cost-seven-s-box",
    "label": "4 x 4-bit S-boxes whose coordinates all have cost 7",
    "aliases": [
@@ -156394,6 +156722,109 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/depth-first-search/"
+  },
+  {
+   "id": "directed-graph",
+   "label": "Directed graph (digraph)",
+   "aliases": [
+    "digraph",
+    "D = (V, A)",
+    "multidigraph",
+    "walk in a digraph",
+    "adjacency matrix"
+   ],
+   "type": "mathematical-object",
+   "summary": "A set of vertices with a multiset of ordered pairs (arcs), loops and parallel arcs allowed; simple if the arcs form a set. Section 7 defines in- and out-degree, sources and sinks, the transitive tournament, oriented path and cycle, the complete digraph J_n, walks and directed distance, and the adjacency matrix whose k-th power counts walks of length k.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [
+    "pf0a:7:fig-3"
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "D = (V, A): A is a multiset of ordered pairs (u,v), u -> v; tip = final vertex; out-degree d+(v), in-degree d-(v); in-degree 0 is a source, out-degree 0 a sink; the out-degrees and in-degrees each sum to the number of arcs.",
+     "at": "pf0a:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.18"
+    },
+    {
+     "kind": "definition",
+     "text": "Directed analogues of K_n, P_n, C_n: the transitive tournament, the oriented path, the oriented cycle; the complete digraph J_n has all n^2 arcs including loops.",
+     "at": "pf0a:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.18"
+    },
+    {
+     "kind": "definition",
+     "text": "Walk = sequence of consecutive arcs (tip of one = initial vertex of the next); oriented path if its vertices are distinct, oriented cycle if distinct except the ends; directed distance may be asymmetric but obeys the triangle inequality.",
+     "at": "pf0a:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.19"
+    },
+    {
+     "kind": "definition",
+     "text": "A graph is a digraph with each edge replaced by a pair of opposite arcs (its mates); degrees and distances are preserved. Connectivity of a digraph treats arcs as edges.",
+     "at": "pf0a:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.18-19"
+    },
+    {
+     "kind": "example",
+     "text": "Fig. 3: the berth-alibi digraph of order 17 and size 18 from Murder on the Orient Express, with six connected components.",
+     "at": "pf0a:p18",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.18-19 (read, not recomputed)"
+    },
+    {
+     "kind": "definition",
+     "text": "Adjacency matrix A = (a_uv), a_uv = number of arcs u -> v; relabelling vertices gives P A P^T for a permutation matrix P.",
+     "at": "pf0a:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.19-20"
+    },
+    {
+     "kind": "theorem",
+     "text": "(A^k)_uv is the number of walks of length k from u to v.",
+     "at": "pf0a:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.20"
+    },
+    {
+     "kind": "data",
+     "text": "For the multigraph (26) with A = (2 1 0 / 1 0 2 / 0 2 4): A^2 = (5 2 2 / 2 5 8 / 2 8 20), A^3 = (12 9 12 / 9 18 42 / 12 42 96), and exactly 6 matrices arise under relabelling.",
+     "at": "pf0a:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.19-20; recomputed in research/inventory/pf0a-concepts/data/checks-run.txt"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.19: every graph is a digraph with paired arcs (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C20",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Directed graphs (digraphs), tournaments'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C50",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graphs and linear algebra (matrices, eigenvalues, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/directed-graph/"
   },
   {
    "id": "discrete-dissection",
@@ -158652,6 +159083,179 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/gospers-hack/"
   },
   {
+   "id": "graph-algebra",
+   "label": "Graph algebra: complements, line graphs, sums, joins and products",
+   "aliases": [
+    "complement of a graph",
+    "line graph L(G)",
+    "direct sum",
+    "join of graphs",
+    "Cartesian product",
+    "direct product",
+    "strong product",
+    "odd product",
+    "lexicographic product",
+    "k-cube",
+    "grid, cylinder, torus graphs"
+   ],
+   "type": "technique",
+   "summary": "Operations that build graphs from graphs, with matching operations on adjacency matrices: complement, line graph, union, direct sum (juxtaposition), join and directed join, and five products on ordered pairs (Cartesian, direct, strong, odd, lexicographic) that extend to k factors by a simple rule on how many coordinates are adjacent or equal.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [
+    "pf0a:7:ex-82"
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Complement: u -- v in the complement iff u != v and u, v are not adjacent; adjacency matrices satisfy A + A' = J - I.",
+     "at": "pf0a:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.26"
+    },
+    {
+     "kind": "definition",
+     "text": "Line graph L(G): vertices are the edges of G, adjacent when they share a vertex; L(K_n) is regular of degree 2n-4 for n >= 2.",
+     "at": "pf0a:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.26; the degree recomputed for n = 3..7 in research/inventory/pf0a-concepts/data/checks-run.txt"
+    },
+    {
+     "kind": "definition",
+     "text": "Union of graphs on vertex sets U, V; for disjoint vertex sets this is the direct sum G + H (block-diagonal adjacency matrix); join adds all edges between U and V; directed join adds only arcs from U to V. These are associative and related by complementation (42)-(46).",
+     "at": "pf0a:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.26-27"
+    },
+    {
+     "kind": "formula",
+     "text": "K_m + K_n is isomorphic to the complement of K_{m,n} (38), and K_{n1} + ... + K_{nk} to the complement of K_{n1,...,nk} for k >= 2 (39); with (42) and (44) this gives K_{n1,...,nk} as the join of the edgeless graphs on n1, ..., nk vertices (47); K_n is the join of n copies of K_1 and the transitive tournament the directed join of n copies (48).",
+     "at": "pf0a:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.26-27 (read on the page renders)"
+    },
+    {
+     "kind": "definition",
+     "text": "Products on ordered pairs (u,v): Cartesian (move in exactly one coordinate), direct or categorical (adjacent in both), strong (Cartesian or direct), odd (adjacent in exactly one of G, H), lexicographic or composition (adjacent in G, or equal in G and adjacent in H). P_m x P_n is the grid, P_m x C_n the cylinder, C_m x C_n the torus; the k-cube is the k-fold Cartesian power of K_2.",
+     "at": "pf0a:p27",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.27-28"
+    },
+    {
+     "kind": "formula",
+     "text": "For k-tuples with a coordinates adjacent and b equal: Cartesian iff a = 1, b = k-1; direct iff a = k; strong iff a + b = k and a > 0; odd iff a is odd; lexicographic: adjacent at the first differing coordinate.",
+     "at": "pf0a:p28",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.28; the four symmetric rules checked against iterated binary products for k = 3 in research/inventory/pf0a-concepts/data/checks-run.txt"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.26-28 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "bipartite-graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.26-27 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C76",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graph operations (line graphs, products, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/graph-algebra/"
+  },
+  {
+   "id": "graph-coloring",
+   "label": "Graph coloring",
+   "aliases": [
+    "k-colorable",
+    "k-partite",
+    "chromatic number chi(G)",
+    "Four Color Theorem",
+    "k-edge-colorable"
+   ],
+   "type": "problem",
+   "summary": "Assigning one of k colours to each vertex so that adjacent vertices differ; a graph is k-colorable (k-partite) if possible. The least such k is the chromatic number, equal to the least number of independent sets covering the vertices. Section 7 states the Four Color Theorem and defines edge colouring through the line graph.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "k-partite or k-colorable: the vertices split into at most k parts with every edge between different parts; equivalently a k-colouring with adjacent vertices coloured differently.",
+     "at": "pf0a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.17"
+    },
+    {
+     "kind": "history",
+     "text": "Four Color Theorem: every planar graph is 4-colorable (Guthrie 1852; Appel, Haken and Koch 1977, computer-aided); a quadratic-time 4-colouring (Robertson, Sanders, Seymour, Thomas 1996).",
+     "at": "pf0a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.17"
+    },
+    {
+     "kind": "definition",
+     "text": "k-edge-colorable: the line graph L(G) is k-colorable.",
+     "at": "pf0a:p26",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.26"
+    },
+    {
+     "kind": "definition",
+     "text": "Chromatic number chi(H) = min{k : H is k-colorable} (64), for graphs and hypergraphs; chi equals the minimum number of independent sets covering the vertices; the chromatic number of the complement of G is the minimum number of cliques in a clique cover of G.",
+     "at": "pf0a:p35",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.35"
+    },
+    {
+     "kind": "definition",
+     "text": "For a hypergraph, a k-colouring leaves no edge monochromatic.",
+     "at": "pf0a:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.32"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "bipartite-graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.17: bipartite = 2-colorable (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "independent-set",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.35 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/graph-coloring/"
+  },
+  {
    "id": "graph-search",
    "label": "Digraph search (visiting every vertex and arc)",
    "aliases": [
@@ -158697,6 +159301,225 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/graph-search/"
+  },
+  {
+   "id": "graph",
+   "label": "Graph (simple undirected graph)",
+   "aliases": [
+    "undirected graph",
+    "G = (V, E)",
+    "order and size of a graph"
+   ],
+   "type": "mathematical-object",
+   "summary": "A finite set of vertices with a set of edges, each an unordered pair of distinct vertices. Section 7 fixes the book's graph vocabulary: adjacency, subgraphs (spanning, induced), isomorphism and automorphisms, order and size, the families K_n, P_n, C_n, degree and regularity, planarity, Hamiltonian paths, girth, distance, diameter, connectivity and components, free and Steiner trees, and multigraphs.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [
+    "pf0a:7:fig-2",
+    "pf12a:7.4"
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "G = (V, E) with E a set of 2-element subsets of V; u -- v means {u,v} in E (neighbours, adjacent); no vertex is adjacent to itself. Finite unless stated.",
+     "at": "pf0a:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.13"
+    },
+    {
+     "kind": "definition",
+     "text": "Subgraph (V' in V, E' in E); spanning if V' = V; induced if E' holds every edge of G inside V', written G|V'; G\\v and G\\e delete a vertex or an edge.",
+     "at": "pf0a:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.13"
+    },
+    {
+     "kind": "definition",
+     "text": "Order n = |V|, size e = |E|. K_n has all n(n-1)/2 edges, P_n the n-1 edges v -- v+1, C_n the n edges v -- (v mod n)+1 (a graph only for n = 0 or n >= 3).",
+     "at": "pf0a:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.13"
+    },
+    {
+     "kind": "definition",
+     "text": "Isomorphism: a bijection of vertex sets preserving adjacency both ways; an automorphism is an isomorphism of G with itself. Symmetry can speed an algorithm by up to the number of automorphisms.",
+     "at": "pf0a:p13",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.13-15"
+    },
+    {
+     "kind": "data",
+     "text": "Fig. 2: P5, C5, K5, the 3-cube, the Petersen graph and Chvatal's graph have 5, 5, 5, 8, 10, 12 vertices and 4, 5, 10, 12, 15, 24 edges; girths are infinite, 5, 3, 4, 5, 4; the 3-cube has 48 automorphisms and the Petersen graph 120.",
+     "at": "pf0a:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.14-15; all values except Chvatal's graph recomputed in research/inventory/pf0a-concepts/data/checks-run.txt"
+    },
+    {
+     "kind": "definition",
+     "text": "Degree of a vertex = number of neighbours; regular if all degrees agree (degree 3: cubic or trivalent); planar if it can be drawn without crossings (K5 cannot, exercise 46).",
+     "at": "pf0a:p14",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.14"
+    },
+    {
+     "kind": "definition",
+     "text": "Hamiltonian path/cycle = spanning path/cycle; a graph is Hamiltonian if it has a Hamiltonian cycle. Girth = length of a shortest cycle (infinite if acyclic). The Petersen graph is the smallest 3-regular graph neither planar nor Hamiltonian.",
+     "at": "pf0a:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.15"
+    },
+    {
+     "kind": "theorem",
+     "text": "A graph of minimum degree k and girth 5 has at least k^2 + 1 vertices, with equality only for k = 2 (C5), 3 (Petersen), 7, or possibly 57 (exercises 63, 65).",
+     "at": "pf0a:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.15; exercises 63, 65 (not checked here)"
+    },
+    {
+     "kind": "definition",
+     "text": "Distance d(u,v) = length of a shortest path (infinite if none), symmetric and satisfying the triangle inequality (18); diameter = max distance; connected iff the diameter is finite; connected components partition the vertices.",
+     "at": "pf0a:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.16"
+    },
+    {
+     "kind": "definition",
+     "text": "Generalised distance d(v1,...,vk) = fewest edges of a connected subgraph containing all vi; an optimal subgraph is a free tree, called a Steiner tree (Steiner 1835; earlier solved by Heinen 1834, extended by Gauss 1836).",
+     "at": "pf0a:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.16-17"
+    },
+    {
+     "kind": "definition",
+     "text": "Multigraph: edges form a multiset of pairs, loops {v,v} allowed; a loop adds 2 to its vertex's degree.",
+     "at": "pf0a:p19",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.19"
+    },
+    {
+     "kind": "data",
+     "text": "There are more than 2^(n(n-1)/2)/n! graphs of order n for n > 1, and almost all need Omega(n^2) bits; real graphs are usually sparse, which favours linked over matrix representations.",
+     "at": "pf0a:p20",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.20 (read, not recomputed)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "bipartite-graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.13, 17: bipartite graphs are the 2-colorable graphs (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "specialises",
+     "to": "hypergraph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.32: a 2-uniform hypergraph is an ordinary graph (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C12",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Distance in graphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C40",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Connectivity'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R10",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/graph/"
+  },
+  {
+   "id": "graphical-degree-sequence",
+   "label": "Graphical degree sequence",
+   "aliases": [
+    "graphic sequence",
+    "degree sequence",
+    "Havel's method"
+   ],
+   "type": "problem",
+   "summary": "A sequence d1 >= ... >= dn of nonnegative integers is graphical if some graph on {1..n} gives vertex k degree dk. Section 7 decides and constructs by Havel's 1955 method (Algorithm 7H), justified by majorization (Lemma 7M, Corollary 7H), and points to an O(n) test in exercise 105.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [
+    "pf0a:7:alg-H",
+    "pf0a:7:lemma-M",
+    "pf0a:7:cor-H",
+    "pf0a:7:ex-103",
+    "pf0a:7:ex-105"
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "d1 ... dn (nonincreasing) is graphical if some simple graph on {1..n} has deg(k) = dk; necessary: d1 < n and the sum even; 3311 shows these do not suffice.",
+     "at": "pf0a:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.29"
+    },
+    {
+     "kind": "method",
+     "text": "Havel's tableau: row k has dk slots; column counts c_j = #{k : dk >= j}; vertex n is joined to the dn vertices of highest remaining degree, taking the lowest row of each top block so the slots keep a tableau shape; recurse on n-1.",
+     "at": "pf0a:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.29-30"
+    },
+    {
+     "kind": "example",
+     "text": "55544322: the first steps create 8-3, 8-2, then 7-1, 7-5, then 6-4, 6-3, 6-2, leaving 43333 with c1...c4 = 5551.",
+     "at": "pf0a:p29",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.29-30; reproduced by research/inventory/pf0a-concepts/tools/alg_h.py (data/alg-h-run.txt)"
+    },
+    {
+     "kind": "data",
+     "text": "Checked: the printed Algorithm H succeeds exactly on the sequences satisfying the Erdos-Gallai inequalities, over all 33,089 nonincreasing sequences with n <= 9 (6,058 graphical).",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "research/inventory/pf0a-concepts/data/alg-h-run.txt (Erdos-Gallai is our independent oracle, not cited by the text)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "majorization",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.29 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C07",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/graphical-degree-sequence/"
   },
   {
    "id": "gray-binary-code",
@@ -159152,9 +159975,26 @@
    "type": "problem",
    "summary": "Find, list or count paths or cycles that visit every vertex of a graph exactly once; the subject of Section 7.2.2.4.",
    "defined_in": [
+    "pf0a:7",
     "pf8a:7.2.2.4"
    ],
    "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Section 7 defines a Hamiltonian path or cycle as a spanning path or cycle, and a Hamiltonian graph as one with a Hamiltonian cycle; named for Hamilton's 1859 dodecahedron puzzle, studied earlier for polyhedra by Kirkman (1858), and in knight's-tour form going back to ninth-century India (Section 7.3.3).",
+     "at": "pf0a:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.15"
+    },
+    {
+     "kind": "example",
+     "text": "The Petersen graph is the smallest 3-regular graph that is neither planar nor Hamiltonian (de Polignac 1899).",
+     "at": "pf0a:p15",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.15"
+    }
+   ],
    "relations": [
     {
      "rel": "reduces-to",
@@ -159493,6 +160333,86 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/horn-function/"
   },
   {
+   "id": "hypergraph",
+   "label": "Hypergraph",
+   "aliases": [
+    "set system",
+    "family of sets",
+    "r-uniform hypergraph",
+    "triple system",
+    "incidence matrix",
+    "dual hypergraph"
+   ],
+   "type": "mathematical-object",
+   "summary": "A vertex set with edges that are arbitrary subsets. Section 7 shows its many equivalent guises: a family of sets, a 0-1 incidence matrix, a bipartite incidence graph, and (without repeated edges) a Boolean function, and defines uniformity, induced subhypergraphs, complements, colourings, connectivity, cycles and the dual.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "H = (V, E) with edges arbitrary subsets of V; r-uniform if every edge has r vertices (2-uniform = graph); K_n^(r) has all C(n,r) r-subsets; a 3-uniform hypergraph is a triple system.",
+     "at": "pf0a:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.32"
+    },
+    {
+     "kind": "definition",
+     "text": "Induced subhypergraph H|U keeps the edges inside U; the complement of an r-uniform H takes the other r-subsets; a k-colouring has no monochromatic edge.",
+     "at": "pf0a:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.32"
+    },
+    {
+     "kind": "definition",
+     "text": "Incidence matrix B with b_ve = [v in e]; incidence bigraph on V union E; H is connected iff that bigraph is; a cycle of length k in H is a cycle of length 2k in it; the dual H^T transposes B (the dual of an r-regular graph is r-uniform).",
+     "at": "pf0a:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.32-33"
+    },
+    {
+     "kind": "example",
+     "text": "Vertices the seven nonzero binary triples, edges [b] = {v : v.b = 0 mod 2}: a 3-uniform, 3-regular hypergraph (56) with 28 cycles of length 3; equivalently a Boolean formula (60).",
+     "at": "pf0a:p32",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.32-33; uniformity, regularity, edge [001] and the 28 cycles recomputed in research/inventory/pf0a-concepts/data/checks-run.txt"
+    },
+    {
+     "kind": "definition",
+     "text": "Without repeated edges, H is described by the Boolean function h(x) = [{j : xj = 1} in E] (59).",
+     "at": "pf0a:p33",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.33"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "generalises",
+     "to": "graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.32 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "bipartite-graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.33 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C65",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/hypergraph/"
+  },
+  {
    "id": "implication-digraph",
    "label": "Implication digraph of 2SAT clauses",
    "aliases": [
@@ -159641,6 +160561,87 @@
    "facets": [],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/importance-sampling/"
+  },
+  {
+   "id": "independent-set",
+   "label": "Independent sets, vertex covers and cliques",
+   "aliases": [
+    "stable set",
+    "vertex cover",
+    "independence number alpha(H)",
+    "stability number",
+    "clique number omega(G)",
+    "clique cover",
+    "minimal vs minimum"
+   ],
+   "type": "mathematical-object",
+   "summary": "In a graph or hypergraph, a cover meets every edge and an independent set contains no edge; the two are complements of each other (Berge). Section 7 defines minimal versus minimum and maximal versus maximum, the independence number alpha, the chromatic number chi and the clique number omega with omega(G) = alpha of the complement, and sets up exact covers.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "U covers H if every edge meets U; W is independent (stable) if no edge lies inside W; U covers iff V \\ U is independent (Berge 1957). In the incidence matrix a cover is a set of rows whose sum is nonzero in every column; in a graph an independent set is a set of mutually orthogonal rows.",
+     "at": "pf0a:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.34"
+    },
+    {
+     "kind": "definition",
+     "text": "Minimal/maximal mean no single-element change improves (local); minimum/maximum mean globally best. The text adopts this '-al' versus '-um' convention throughout.",
+     "at": "pf0a:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.34-35"
+    },
+    {
+     "kind": "example",
+     "text": "On the 49-vertex US graph (17): a minimal cover of 38 with a maximal independent set of 11 (61), against a minimum cover of 30 and a maximum independent set of 19 (62).",
+     "at": "pf0a:p34",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.34 (read, not recomputed: the adjacency of (17) was not transcribed)"
+    },
+    {
+     "kind": "definition",
+     "text": "alpha(H) = max size of an independent set (63); chi(H) = min k with H k-colorable (64), the least number of independent sets covering V; omega(G) = max clique size (65), and omega(G) = alpha(complement of G) (66).",
+     "at": "pf0a:p35",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.35"
+    },
+    {
+     "kind": "limitation",
+     "text": "Maximum independent set is NP-complete (Section 7.9), but minimum vertex cover is easy in bipartite graphs and in duals of graphs (Section 7.5.1), and maximum matching is a maximum independent set of the line graph (Section 7.5.5).",
+     "at": "pf0a:p35",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.35"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "applied-to",
+     "to": "hypergraph",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.34-35 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "graph-coloring",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.35 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C69",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/independent-set/"
   },
   {
    "id": "integer-partition",
@@ -160246,14 +161247,16 @@
    ],
    "type": "problem",
    "summary": "Arrange two copies of each of 1..n in a row of 2n so that the two k's have exactly k entries between them. In 7.2.2 it is recast as a permutation problem on {1..n} union {-1..-n} and solved by Algorithm 7.2.2L, whose list-undo step is the germ of dancing links.",
-   "defined_in": [],
+   "defined_in": [
+    "pf0a:7"
+   ],
    "occurs_in": [
     "pf5b:7.2.2"
    ],
    "content": [
     {
      "kind": "history",
-     "text": "Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, not among the pinned free sources here).",
+     "text": "Section 7.2.2 says the problem was discussed at the very beginning of Chapter 7 (the Chapter 7 introduction, now pinned as pre-fascicle 0a: pf0a:7 pp.1-3).",
      "at": "pf5b:p6",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz p.6"
@@ -160313,6 +161316,48 @@
      "at": "pf5b:p27",
      "standing": "observed",
      "evidence": "sources/registry.tsv:fasc5b.ps.gz exercise 17 p.27; answer p.37"
+    },
+    {
+     "kind": "definition",
+     "text": "Chapter 7 opens with the problem: place 1,1,...,n,n in a row with exactly k entries between the two k's; it illustrates the five basic questions of combinatorics (existence, construction, enumeration, generation, optimization).",
+     "at": "pf0a:p1",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.1"
+    },
+    {
+     "kind": "theorem",
+     "text": "Parity: the two copies of an odd value occupy slots of equal parity and of an even value slots of opposite parity, so solutions exist only when n = 4m-1 or 4m; Roy O. Davies gave a construction for those n (exercise 1).",
+     "at": "pf0a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.2"
+    },
+    {
+     "kind": "data",
+     "text": "Counts up to reversal: L3 = 1, L4 = 1, L7 = 26, L8 = 150, L11 = 17,792, L12 = 108,144, L15 = 39,809,640, L16 = 326,721,800, L19 = 256,814,891,280, L20 = 2,636,337,861,200, L23 and L24 (Krajecki, Jaillet, Bui 2004-05); a heuristic suggests L_n is roughly of order (4n/e^3)^(n+1/2) when nonzero (exercise 5).",
+     "at": "pf0a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.2; L_n for n = 3..8 and 11 recomputed by exhaustive search in research/inventory/pf0a-concepts/data/checks-run.txt"
+    },
+    {
+     "kind": "method",
+     "text": "Polynomial algebra counts L_n in O(4^n n) operations (exercise 6), far faster than generate-and-count by dancing links (about 3200 mems per solution at n = 16).",
+     "at": "pf0a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.2"
+    },
+    {
+     "kind": "example",
+     "text": "Optimization variants: a balanced arrangement of order 16 of minimum width 7, the maximum of the sum of k a_k (5268, attained by 12,016 pairings), and the lexicographically smallest and largest pairings for n = 24.",
+     "at": "pf0a:p2",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.2-3 (read, not recomputed)"
+    },
+    {
+     "kind": "history",
+     "text": "Skolem used Langford sequences to build Steiner triple systems (1958); E. J. Groth applied them to multiplier circuit design in the 1960s.",
+     "at": "pf0a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.8"
     }
    ],
    "relations": [
@@ -160903,6 +161948,62 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7-4-1-2w/"
   },
   {
+   "id": "lemma-7m",
+   "label": "Lemma 7M (majorized degree sequences stay graphical)",
+   "aliases": [
+    "Lemma M (Section 7)"
+   ],
+   "type": "theorem",
+   "summary": "If a degree sequence is graphical, so is every partition of the same sum that it majorizes; proved by reducing to a single unit transfer between two entries and swapping one edge.",
+   "defined_in": [
+    "pf0a:7:lemma-M"
+   ],
+   "occurs_in": [
+    "pf0a:7:cor-H"
+   ],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "If d1...dn is graphical and majorizes d'1...d'n, then d'1...d'n is graphical.",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30"
+    },
+    {
+     "kind": "proof",
+     "text": "It suffices to move one unit from entry i to entry j > i (55); then d_i > d_j, so some vertex v is adjacent to i but not to j; replacing edge v -- i by v -- j gives the new sequence.",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "majorization",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "graphical-degree-sequence",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.30 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C07",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7m/"
+  },
+  {
    "id": "levialdi-shrinking",
    "label": "Levialdi shrinking transformation",
    "aliases": [
@@ -161452,10 +162553,13 @@
    "type": "mathematical-object",
    "summary": "The partial order on partitions of n in which alpha majorizes beta when every prefix sum of alpha is at least the corresponding prefix sum of beta; it forms a lattice (Fig. 32 draws it for n = 12) and underlies the Gale-Ryser and Muirhead theorems. In pf3b it is introduced and developed entirely in exercises 54-58 and their answers (pp.22-24, 59-62).",
    "defined_in": [
+    "pf0a:7",
     "v4f3:7.2.1.4",
     "pf3b:7.2.1.4"
    ],
    "occurs_in": [
+    "pf0a:7:lemma-M",
+    "pf0a:7:cor-H",
     "pf3b:7.2.1.4:ex-54",
     "pf3b:7.2.1.4:ex-55",
     "pf3b:7.2.1.4:ex-56",
@@ -161465,6 +162569,12 @@
     "pf3b:7.2.1.4:fig-32"
    ],
    "relations": [
+    {
+     "rel": "applied-to",
+     "to": "graphical-degree-sequence",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.30, Lemma M (sources/registry.tsv:fasc0a.ps.gz)"
+    },
     {
      "rel": "requires",
      "to": "integer-partition",
@@ -161479,6 +162589,20 @@
     }
    ],
    "content": [
+    {
+     "kind": "definition",
+     "text": "Section 7 introduces majorization for degree sequences: d majorizes d' when both are partitions of the same integer and every prefix sum of d is at least that of d'; any majorized sequence is reachable by unit transfers from an earlier to a later entry (55).",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30"
+    },
+    {
+     "kind": "theorem",
+     "text": "Used there to prove that majorized degree sequences stay graphical (Lemma 7M) and that Algorithm 7H is complete (Corollary 7H).",
+     "at": "pf0a:p30",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.30-31"
+    },
     {
      "kind": "definition",
      "text": "alpha = a1 a2 ... majorizes beta = b1 b2 ... (partitions of the same n) when a1 + ... + ak >= b1 + ... + bk for all k >= 0.",
@@ -165509,6 +166633,109 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/oriented-forest/"
+  },
+  {
+   "id": "orthogonal-latin-squares",
+   "label": "Orthogonal latin squares",
+   "aliases": [
+    "Graeco-Latin square",
+    "Euler square",
+    "latin square",
+    "transversal of a latin square",
+    "orthogonal mate"
+   ],
+   "type": "mathematical-object",
+   "summary": "Two n x n latin squares are orthogonal when superimposing them yields every ordered pair of symbols exactly once. Section 7 tells the story from Ozanam's card puzzle and Euler's 36 officers to Bose, Shrikhande and Parker, and uses Parker's transversal method to show how factoring a search into two exact-cover phases turns a product of costs into a sum.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [
+    "pf0a:7:fig-1",
+    "pf0a:7:ex-17"
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Latin square: an n x n array on n symbols with no symbol repeated in a row or a column; two are orthogonal if no (first, second) pair of symbols occurs in more than one cell when they are superimposed; orthogonality is symmetric.",
+     "at": "pf0a:p4",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.4-5"
+    },
+    {
+     "kind": "history",
+     "text": "Ozanam's 1725 card puzzle (Fig. 1) and Euler's 36 officers (1779); Euler built solutions for n not congruent to 2 mod 4 and conjectured none exist for n = 6, 10, 14, ...; n = 6 was settled negatively (Clausen, unpublished 1842; Tarry 1901); Bose, Shrikhande and Parker (1959-60) constructed orthogonal pairs for all n > 6.",
+     "at": "pf0a:p3",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.3-5"
+    },
+    {
+     "kind": "definition",
+     "text": "Transversal of a latin square L: one cell in each row and each column, covering each symbol once. An orthogonal mate of L corresponds to a partition of L's cells into n disjoint transversals.",
+     "at": "pf0a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.6-7"
+    },
+    {
+     "kind": "method",
+     "text": "Parker's approach (after Euler): first list all transversals, then solve the exact cover problem of choosing n disjoint ones; the naive row-by-row fill of Paige and Tompkins instead traverses an estimated 2.5 x 10^18-node tree.",
+     "at": "pf0a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.6-7"
+    },
+    {
+     "kind": "data",
+     "text": "The Paige-Tompkins 10 x 10 square L of (6) has exactly 808 transversals, (79, 96, 76, 87, 70, 84, 83, 75, 95, 63) through the leftmost-column cell holding k = 0..9, and exactly one orthogonal mate, printed in (7).",
+     "at": "pf0a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.6-7; recomputed in research/inventory/pf0a-concepts/data/checks-run.txt"
+    },
+    {
+     "kind": "cost",
+     "text": "Reported costs: about 5 million mems to find the transversals and 1.7 x 10^8 mems for dancing links to combine them, against about 2 x 10^20 for the naive search and 1.3 x 10^11 for a direct exact-cover encoding (exercise 17).",
+     "at": "pf0a:p6",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.6-7 (read, not recomputed)"
+    },
+    {
+     "kind": "example",
+     "text": "Applications: experimental design (Crette de Palluel's 1788 sheep trial), coding and cryptography (exercises 18-24).",
+     "at": "pf0a:p8",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.8"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "reduces-to",
+     "to": "exact-cover-problem",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.7: combining transversals is an exact cover problem (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "dancing-links",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.7 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05B15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Orthogonal arrays, Latin squares, Room squares'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/orthogonal-latin-squares/"
   },
   {
    "id": "packing-and-unpacking",
@@ -170503,6 +171730,99 @@
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/set-partition/"
   },
   {
+   "id": "sgb-word-graph",
+   "label": "SGB five-letter words and the graphs words(n,l,t,s)",
+   "aliases": [
+    "WORDS(n)",
+    "sgb-words.txt",
+    "words(5757,0,0,0)",
+    "word ladder graph",
+    "Doublets"
+   ],
+   "type": "mathematical-object",
+   "summary": "Knuth's frozen list of 5757 common five-letter English words, ranked by frequency, and the Stanford GraphBase graphs on them in which two words are adjacent when they differ in exactly one position (Lewis Carroll's Doublets). Used throughout Volume 4 as realistic test data.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "The SGB word list: 5757 five-letter words collected 1972-1992 and frozen; file sgb-words.txt lists them by frequency from 'which' to 'pupal'; WORDS(n) = the n most common.",
+     "at": "pf0a:p9",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.9-10"
+    },
+    {
+     "kind": "data",
+     "text": "Words of rank 1000, 2000, 3000, 4000, 5000 are ditch, galls, visas, faker, pismo.",
+     "at": "pf0a:p10",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.10; recomputed from sgb-words.txt in research/inventory/pf0a-concepts/data/words-run.txt"
+    },
+    {
+     "kind": "definition",
+     "text": "words(n,l,t,s): the SGB graph on n words (weights l, threshold t, seed s for tie-breaking) with edges between words at Hamming distance 1; words(n,0,0,0) is Carroll's graph on WORDS(n); every such graph is an induced subgraph of words(5757,0,0,0).",
+     "at": "pf0a:p12",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.12-13"
+    },
+    {
+     "kind": "data",
+     "text": "words(5757,0,0,0) has 671 isolated words, 103 components of order 2 and a giant component of order 4493.",
+     "at": "pf0a:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.16; recomputed in research/inventory/pf0a-concepts/data/words-run.txt"
+    },
+    {
+     "kind": "data",
+     "text": "Giant components of words(n,0,0,0) for n = 5000, 4000, 3000, 2000, 1000 have orders 3825, 2986, 2056, 1186, 224; words(500,0,0,0) has 327 components, none of order 15 or more. The draft prints 1198 for n = 2000, a misprint corrected by erratum all4a-pre.ps.gz:31.",
+     "at": "pf0a:p16",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.16; recomputed in research/inventory/pf0a-concepts/data/words-run.txt; inventory/errata/all4a-pre.ps.gz/pv-280.tsv row 28"
+    },
+    {
+     "kind": "example",
+     "text": "Other derived structures: word squares and symmetric word cubes (three from WORDS(3000), 83,576 from all 5757 words), edge rules by shared 4-letter subwords or dot products, and a digraph in which a word points to words containing its last four letters.",
+     "at": "pf0a:p11",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.11-12 (read, not recomputed)"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "exemplifies",
+     "to": "graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.11-16 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "requires",
+     "to": "stanford-graphbase",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.9-12 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68R10",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "00A08",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Recreational mathematics'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/sgb-word-graph/"
+  },
+  {
    "id": "shadow",
    "label": "Shadow (and upper shadow) of a set of combinations",
    "aliases": [
@@ -171406,6 +172726,96 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/squine/"
+  },
+  {
+   "id": "stanford-graphbase",
+   "label": "Stanford GraphBase (SGB) representation and generators",
+   "aliases": [
+    "SGB",
+    "SGB format",
+    "vertex node / arc node",
+    "ARCS, NEXT, TIP",
+    "utility fields"
+   ],
+   "type": "data-structure",
+   "summary": "Knuth's library of graph data and generators and its linked representation of digraphs: a sequential array of vertex nodes, each pointing to a singly linked list of arc nodes (TIP, NEXT), with standard and utility fields; undirected edges are pairs of mate arcs. The algorithms of Volume 4 are written against this representation.",
+   "defined_in": [
+    "pf0a:7"
+   ],
+   "occurs_in": [
+    "pf0a:7:alg-B",
+    "pf0a:7:fig-4",
+    "pf0a:7:fig-5"
+   ],
+   "content": [
+    {
+     "kind": "definition",
+     "text": "Vertex node: standard fields NAME and ARCS (head of the list of d+(v) outgoing arcs); arc node: TIP (target vertex) and NEXT (next arc from the same vertex); a graph node holds M, N, VERTICES and ID; other fields are utility fields reused by algorithms.",
+     "at": "pf0a:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.21-22"
+    },
+    {
+     "kind": "method",
+     "text": "An undirected edge u -- v is stored as two arc nodes u -> v and v -> u, called mates; allocating them consecutively at aligned addresses lets MATE be computed from an address instead of stored (33).",
+     "at": "pf0a:p21",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.21-22"
+    },
+    {
+     "kind": "assumption",
+     "text": "Algorithms in the book make no assumption about node sizes; a+k denotes the k-th arc node after a (34).",
+     "at": "pf0a:p22",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.22"
+    },
+    {
+     "kind": "example",
+     "text": "Generators described: roget, book and bi_book, plane_miles, plane_lisa and bi_lisa, raman, random_graph, subsets, parts, simplex, board (Fig. 5), gunion; networks miles, econ, games and risc (a dag of gates).",
+     "at": "pf0a:p23",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.23-32"
+    },
+    {
+     "kind": "definition",
+     "text": "Network: a graph or digraph whose vertices or arcs carry additional data; dag: a digraph with no oriented cycles.",
+     "at": "pf0a:p31",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.31-32"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "requires",
+     "to": "directed-graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.20-21 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "applied-to",
+     "to": "graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 pp.20-25 (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "68P05",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Data structures'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "68R10",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Graph theory (including graph drawing) in computer science'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/stanford-graphbase/"
   },
   {
    "id": "stanley-lattice",
@@ -176274,6 +177684,78 @@
    ],
    "merged_into": "",
    "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7-5-1h/"
+  },
+  {
+   "id": "theorem-7b",
+   "label": "Theorem 7B (a graph is bipartite iff it has no odd cycle)",
+   "aliases": [
+    "Theorem B (Section 7)",
+    "Konig's bipartite criterion"
+   ],
+   "type": "theorem",
+   "summary": "A graph is bipartite exactly when it contains no cycle of odd length (Konig 1916). The constructive half colours vertices greedily from arbitrary seeds, giving each newly reached neighbour the opposite colour; Algorithm 7B turns this proof into a procedure.",
+   "defined_in": [
+    "pf0a:7:thm-B"
+   ],
+   "occurs_in": [
+    "pf0a:7:alg-B",
+    "pf0a:7:ex-48"
+   ],
+   "content": [
+    {
+     "kind": "theorem",
+     "text": "G is bipartite if and only if G has no cycle of odd length.",
+     "at": "pf0a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.17"
+    },
+    {
+     "kind": "proof",
+     "text": "Necessity: subgraphs of k-partite graphs are k-partite and C_n is bipartite only for even n. Sufficiency: repeatedly colour an uncoloured vertex 0 when no coloured vertex has an uncoloured neighbour, otherwise give such a neighbour the colour opposite to its coloured neighbour; exercise 48 shows the result is valid when no odd cycle exists.",
+     "at": "pf0a:p17",
+     "standing": "observed",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz p.17"
+    },
+    {
+     "kind": "data",
+     "text": "Checked: Algorithm 7B as printed succeeds exactly on the graphs without odd cycles among all 33,867 labelled graphs of order at most 6, and every colouring it returns is proper.",
+     "at": "pf0a:p17",
+     "standing": "observed",
+     "evidence": "research/inventory/pf0a-concepts/data/checks-run.txt"
+    }
+   ],
+   "relations": [
+    {
+     "rel": "proves",
+     "to": "bipartite-graph",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.17 (sources/registry.tsv:fasc0a.ps.gz)"
+    },
+    {
+     "rel": "attributed-to",
+     "to": "person:denes-konig",
+     "standing": "observed",
+     "evidence": "pf0a:7 p.17 cites D. Konig, Math. Annalen 77 (1916) (sources/registry.tsv:fasc0a.ps.gz)"
+    }
+   ],
+   "facets": [
+    {
+     "scheme": "msc2020",
+     "code": "05C15",
+     "match": "broadMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Coloring of graphs and hypergraphs'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    },
+    {
+     "scheme": "msc2020",
+     "code": "05C38",
+     "match": "relatedMatch",
+     "standing": "provisional",
+     "evidence": "MSC2020 'Paths and cycles'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement"
+    }
+   ],
+   "merged_into": "",
+   "_url": "https://spin-arb.github.io/knuth-fascicles/concepts/theorem-7b/"
   },
   {
    "id": "threshold-function",
@@ -225712,6 +227194,56 @@
     "research/inventory/pf0a-combinatorial-intro/tools/build_unit.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-combinatorial-intro/"
+  },
+  {
+   "path": "research/inventory/pf0a-concepts/",
+   "programme": "fascicle-inventory",
+   "title": "Investigation log: fascicle-inventory--pf0a-concepts",
+   "log": "research/inventory/pf0a-concepts/LOG.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Pre-fascicle 0a defines 16 concepts that had no record (graph, directed graph, orthogonal latin squares, SGB word graph, Stanford GraphBase, graph coloring, bipartite graph, Theorem 7B, Algorithm 7B, graph algebra, graphical degree sequence, Algorithm 7H, Lemma 7M, Corollary 7H, hypergraph, independent set); records written with located content, relations and MSC2020 facets",
+     "evidence": "inventory/concepts/*.toml (this investigation's declared paths); sources/registry.tsv:fasc0a.ps.gz pp.1-35",
+     "assumptions": "none"
+    },
+    {
+     "kind": "observation",
+     "statement": "30 of 30 printed values tested were recomputed exactly (Langford counts to n = 11, Paige-Tompkins transversals 808 and unique mate, Algorithm B vs Theorem B on all graphs n <= 6, Fig. 2 parameters, automorphism counts, walk-count matrices, line graph degrees, hypergraph (56) cycles, product adjacency rules)",
+     "evidence": "research/inventory/pf0a-concepts/data/checks-run.txt",
+     "assumptions": "our transcription of square L from the text layer (its recomputed mate equals the printed (7), a strong cross-check)"
+    },
+    {
+     "kind": "observation",
+     "statement": "Algorithm H as printed (steps H1-H4, p.30) succeeds exactly on the graphical sequences (Erdos-Gallai) for all 33,089 nonincreasing sequences with n <= 9 and reproduces the printed edges for 55544322",
+     "evidence": "research/inventory/pf0a-concepts/data/alg-h-run.txt",
+     "assumptions": "reading of the H1-H4 subscripts from the p.30 render; a guard for t = 0 that creates no edge"
+    },
+    {
+     "kind": "observation",
+     "statement": "The draft's giant-component order 1198 for words(2000,0,0,0) (p.16) is a misprint for 1186; Knuth's erratum all4a-pre.ps.gz:31 (v4a p.16 l.29) makes the same correction, independently confirmed from sgb-words.txt",
+     "evidence": "research/inventory/pf0a-concepts/data/words-run.txt; inventory/errata/all4a-pre.ps.gz/pv-280.tsv row 28",
+     "assumptions": "sgb-words.txt (sha256 52a04f4f...) is the word list the text describes (5757 words, first which, last pupal, ranks 1000-5000 as printed)"
+    },
+    {
+     "kind": "observation",
+     "statement": "That erratum's annotation calls the corrected numbers \"word-pair counts\"; they are giant-component orders of words(n,0,0,0) (pf0a p.16)",
+     "evidence": "inventory/errata/all4a-pre.ps.gz/pv-280.tsv row 28; sources/registry.tsv:fasc0a.ps.gz p.16",
+     "assumptions": "none"
+    },
+    {
+     "kind": "handoff",
+     "statement": "exact-cover-problem should gain defined_in pf0a:7 with the hypergraph-incidence-matrix definition (p.35: a set of rows of the incidence matrix summing to the all-ones vector; Langford pairs and transversal combining as instances, pp.2, 7); not written because classification-crosswalk--pf5c-facets-second-reader held the file",
+     "evidence": "sources/registry.tsv:fasc0a.ps.gz pp.2, 7, 35",
+     "assumptions": "none"
+    }
+   ],
+   "tools": [
+    "research/inventory/pf0a-concepts/tools/alg_h.py",
+    "research/inventory/pf0a-concepts/tools/checks.py",
+    "research/inventory/pf0a-concepts/tools/words.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/inventory/pf0a-concepts/"
   },
   {
    "path": "research/inventory/pf0b-boolean-basics/",

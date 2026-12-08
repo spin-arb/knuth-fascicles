@@ -20,6 +20,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### What it is
 
+- **definition** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 30 (draft pagination); observed): Section 7 introduces majorization for degree sequences: d majorizes d' when both are partitions of the same integer and every prefix sum of d is at least that of d'; any majorized sequence is reachable by unit transfers from an earlier to a later entry (55).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.30
 - **definition** ([pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) [§7.2.1.4](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/), p. 22 (draft pagination); observed): alpha = a1 a2 ... majorizes beta = b1 b2 ... (partitions of the same n) when a1 + ... + ak \>= b1 + ... + bk for all k \>= 0.
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.22 (exercise 54)
 
@@ -32,6 +34,8 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 ### Results
 
+- **theorem** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 30 (draft pagination); observed): Used there to prove that majorized degree sequences stay graphical (Lemma 7M) and that Algorithm 7H is complete (Corollary 7H).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.30-31
 - **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/), p. 59 (draft pagination); observed): Majorization implies lexicographic order, and alpha majorizes beta iff beta^T majorizes alpha^T.
   Evidence: [fasc3b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc3b-ps-gz) p.59 (answer 54(a),(b))
 - **theorem** ([pf3b](https://spin-arb.github.io/knuth-fascicles/works/pf3b/) [§7.2.1.4, answers](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/exercises/), p. 59 (draft pagination); observed): alpha covers beta iff beta arises from alpha by moving one dot from row l to row l+1 (b_k = a_k - \[k=l\] + \[k=l+1\]) or the conjugates are so related; on rim bit strings these are the rewrites 01 1^q 10 -\> 10 1^q 01 and 01 0^q 10 -\> 10 0^q 01.
@@ -64,8 +68,11 @@ Statements in the inventory's own words and notation, each located on a page of 
 
 | How | Section |
 |---|---|
+| defined | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | defined | v4f3 [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/v4f3/7.2.1.4/) |
 | defined | pf3b [§7.2.1.4 Generating all partitions](https://spin-arb.github.io/knuth-fascicles/works/pf3b/7.2.1.4/) |
+| occurs | `pf0a:7:lemma-M` (no unit record yet) |
+| occurs | `pf0a:7:cor-H` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:ex-54` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:ex-55` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:ex-56` (no unit record yet) |
@@ -73,14 +80,16 @@ Statements in the inventory's own words and notation, each located on a page of 
 | occurs | `pf3b:7.2.1.4:ex-58` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:ex-63` (no unit record yet) |
 | occurs | `pf3b:7.2.1.4:fig-32` (no unit record yet) |
-| defines (unit record) | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 
 ## Neighbourhood
 
 | Relation | Concept | Standing | Evidence |
 |---|---|---|---|
+| → applied-to | [Graphical degree sequence](https://spin-arb.github.io/knuth-fascicles/concepts/graphical-degree-sequence/) | (observed) | pf0a:7 p.30, Lemma M ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 | → requires | [Partition of an integer](https://spin-arb.github.io/knuth-fascicles/concepts/integer-partition/) | (observed) | pf3b p.22, exercise 54: defined on partitions alpha = a1 a2 ... |
 | → requires | [Conjugate of a partition](https://spin-arb.github.io/knuth-fascicles/concepts/conjugate-partition/) | (observed) | pf3b p.59, answer 54(b),(d): conjugation reverses the order and gives the join |
+| ← required by | [Graphical degree sequence](https://spin-arb.github.io/knuth-fascicles/concepts/graphical-degree-sequence/) | (observed) | pf0a:7 p.30 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
+| ← required by | [Lemma 7M (majorized degree sequences stay graphical)](https://spin-arb.github.io/knuth-fascicles/concepts/lemma-7m/) | (observed) | pf0a:7 p.30 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 

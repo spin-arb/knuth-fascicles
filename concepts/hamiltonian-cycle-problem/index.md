@@ -14,12 +14,26 @@ Find, list or count paths or cycles that visit every vertex of a graph exactly o
 - **Type**: problem
 - **Aliases**: Hamiltonian circuit, spanning cycle, HC, HP
 
+## Content
+
+Statements in the inventory's own words and notation, each located on a page of its source and carrying its standing and evidence. Formulas and numbers are stated exactly; prose, steps and exercises are summarised, never transcribed.
+
+### What it is
+
+- **definition** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 15 (draft pagination); observed): Section 7 defines a Hamiltonian path or cycle as a spanning path or cycle, and a Hamiltonian graph as one with a Hamiltonian cycle; named for Hamilton's 1859 dodecahedron puzzle, studied earlier for polyhedra by Kirkman (1858), and in knight's-tour form going back to ninth-century India (Section 7.3.3).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.15
+
+### Examples
+
+- **example** ([pf0a](https://spin-arb.github.io/knuth-fascicles/works/pf0a/) [§7](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/), p. 15 (draft pagination); observed): The Petersen graph is the smallest 3-regular graph that is neither planar nor Hamiltonian (de Polignac 1899).
+  Evidence: [fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz) p.15
+
 ## Where it is treated
 
 | How | Section |
 |---|---|
+| defined | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | defined | pf8a [§7.2.2.4 Hamiltonian paths and cycles](https://spin-arb.github.io/knuth-fascicles/works/pf8a/7.2.2.4/) |
-| defines (unit record) | pf0a [§7 Introduction to combinatorial searching](https://spin-arb.github.io/knuth-fascicles/works/pf0a/7/) |
 | uses (unit record) | pf4a [§7.2.1.6 Generating all trees](https://spin-arb.github.io/knuth-fascicles/works/pf4a/7.2.1.6/) |
 
 ## Neighbourhood

@@ -82,6 +82,7 @@ Statements in the inventory's own words and notation, each located on a page of 
 | ← implemented by | [Algorithm 7.2.2.2A (Satisfiability by backtracking)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2-2a/) | (provisional) | judgement: doubly linked lists with deletion and reinstatement 'based on our experience with exact cover problems' (pf6a p.28) |
 | ← implemented by | [Algorithm 7.2.2L (Langford pairs)](https://spin-arb.github.io/knuth-fascicles/concepts/algorithm-7-2-2l/) | (observed) | pf5b:7.2.2 p.7: the undo pj <- k is 'the germ of an idea called dancing links' ([fasc5b.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc5b-ps-gz)) |
 | ← has variant | [Dancing cells](https://spin-arb.github.io/knuth-fascicles/concepts/dancing-cells/) | (observed) | pf7a p.61 (sparse sets in place of doubly linked lists) ([fasc7a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc7a-ps-gz)) |
+| ← approached by | [Orthogonal latin squares](https://spin-arb.github.io/knuth-fascicles/concepts/orthogonal-latin-squares/) | (observed) | pf0a:7 p.7 ([fasc0a.ps.gz](https://spin-arb.github.io/knuth-fascicles/sources/#src-fasc0a-ps-gz)) |
 
 Outgoing relations (→) are recorded in this concept's record; incoming ones (←) in the other concept's. Dashed lines in the diagram are provisional.
 
