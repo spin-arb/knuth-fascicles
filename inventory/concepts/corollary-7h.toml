@@ -14,6 +14,6 @@ relations = [
   { rel = "requires", to = "lemma-7m", standing = "observed", evidence = "pf0a:7 pp.30-31 (sources/registry.tsv:fasc0a.ps.gz)" },
 ]
 facets = [
-  { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Vertex degrees'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C07", match = "broadMatch", standing = "observed", evidence = "code and label 'Vertex degrees' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.30, p.31: states that Algorithm H succeeds on every graphical degree sequence, proved by majorization of reduced sequences; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""

@@ -1,0 +1,29 @@
+concept	scheme	code	match	verdict	new_match	page	note
+algorithm-7b	msc2020	05C85	broadMatch	agree		p.22, p.23	a step-by-step graph procedure (steps B1-B8) that 2-colours a graph or reports that none exists, in O(m + n) time
+algorithm-7b	msc2020	68R10	relatedMatch	agree		p.22, p.23	works on the SGB computer representation of a graph (ARCS, TIP, NEXT, utility fields COLOR and LINK)
+algorithm-7h	msc2020	05C07	broadMatch	agree		p.29, p.30	builds a graph with a prescribed degree sequence or reports that the sequence is not graphical (Havel's method)
+algorithm-7h	msc2020	05C85	relatedMatch	agree		p.30, p.31	a graph-generating algorithm (steps H1-H4) whose running time is about proportional to the number of edges generated
+bipartite-graph	msc2020	05C15	broadMatch	agree		p.17	a bipartite graph ('bigraph') is defined as a 2-partite, that is 2-colourable, graph
+bipartite-graph	msc2020	05C38	relatedMatch	agree		p.17	characterised by Theorem B as having no cycle of odd length
+corollary-7h	msc2020	05C07	broadMatch	agree		p.30, p.31	states that Algorithm H succeeds on every graphical degree sequence, proved by majorization of reduced sequences
+directed-graph	msc2020	05C20	broadMatch	agree		p.18	digraphs defined with arcs, multisets of ordered pairs, in- and out-degrees, sources and sinks, transitive tournaments
+directed-graph	msc2020	05C50	relatedMatch	agree		p.19, p.20	represented by adjacency matrices whose powers count walks of each length
+graph-algebra	msc2020	05C76	broadMatch	agree		p.26, p.27, p.28	complement, line graph, union, direct sum, join and five graph products, each with its adjacency-matrix counterpart
+graph-coloring	msc2020	05C15	broadMatch	agree		p.17, p.35	k-colourable (k-partite) graphs defined on p.17; chromatic number defined on p.35 for hypergraphs and graphs
+graph	msc2020	05C12	relatedMatch	agree		p.16	distance, triangle inequality and diameter defined for graphs
+graph	msc2020	05C40	relatedMatch	agree		p.16	connected graphs and connected components defined through finite distance
+graph	msc2020	68R10	broadMatch	agree		p.13, p.20	the graph vocabulary fixed for a book of combinatorial algorithms, with computer representations discussed from p.20
+graphical-degree-sequence	msc2020	05C07	broadMatch	agree		p.29	a sequence is graphical when some graph on 1..n has those vertex degrees
+hamiltonian-cycle-problem	wikidata	Q987652	closeMatch	agree		p.15	the task of finding a spanning path or cycle (Hamiltonian path, Hamiltonian cycle); the item is the decision problem while the record also covers listing and counting (pf8a), so close rather than exact
+hypergraph	msc2020	05C65	broadMatch	agree		p.32, p.33	hypergraphs defined as vertex sets with arbitrary subsets as edges, with incidence matrices, bipartite incidence graphs and duals
+independent-set	msc2020	05C69	broadMatch	agree		p.34, p.35	covering and independent sets in graphs and hypergraphs, independence number and clique number
+langford-pairs	wikidata	Q3503249	exactMatch	agree		p.1, p.2	arrangements of two copies of each of 1..n with k numbers between the two k's; the pinned item is 'Langford pairing' with enwiki 'Langford pairing', the same arrangement
+lemma-7m	msc2020	05C07	broadMatch	agree		p.30	a lemma that graphical degree sequences stay graphical under majorization
+orthogonal-latin-squares	msc2020	05B15	broadMatch	agree		p.4	latin squares and their orthogonality (Graeco-Latin squares) defined in Euler's terms
+orthogonal-latin-squares	msc2020	00A08	relatedMatch	agree		p.3	introduced through Ozanam's card puzzle and Euler's 36-officers puzzle
+sgb-word-graph	msc2020	68R10	broadMatch	agree		p.11, p.12, p.16	graphs words(n,l,t,s) on SGB five-letter words, adjacent at Hamming distance 1, used for distance and connectivity examples
+sgb-word-graph	msc2020	00A08	relatedMatch	agree		p.11, p.12	descends from Lewis Carroll's Doublets word game, whose shortest transformations are shortest paths in this graph
+stanford-graphbase	msc2020	68P05	broadMatch	agree		p.21, p.22	the SGB linked representation of digraphs: sequential vertex nodes, linked arc nodes, standard and utility fields, implicit mates
+stanford-graphbase	msc2020	68R10	relatedMatch	agree		p.9, p.23	a library of graph data and generators prepared for experiments with combinatorial (graph) algorithms
+theorem-7b	msc2020	05C15	broadMatch	agree		p.17	Theorem B: a graph is bipartite (2-colourable) if and only if it has no odd cycle
+theorem-7b	msc2020	05C38	relatedMatch	agree		p.17	the characterisation is in terms of odd-length cycles

@@ -1,0 +1,17 @@
+{
+ "endpoint": "https://www.wikidata.org/wiki/Special:EntityData/Q3503249.json",
+ "fetched": "2026-12-08T01:50:37Z",
+ "items": {
+  "Q3503249": {
+   "aliases": [],
+   "description": "Sequence of integers",
+   "enwiki": "Langford pairing",
+   "id": "Q3503249",
+   "label": "Langford pairing",
+   "lastrevid": 2336042988,
+   "modified": "2025-04-08T22:08:54Z"
+  }
+ },
+ "raw_bytes": 4728,
+ "raw_sha256": "63dd2e0a6319f523b4d0c3eb81e54089cc3c10338548a248be40571aee160dfe"
+}

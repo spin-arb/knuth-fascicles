@@ -19,7 +19,7 @@ relations = [
   { rel = "generalises", to = "graph", standing = "observed", evidence = "pf0a:7 p.19: every graph is a digraph with paired arcs (sources/registry.tsv:fasc0a.ps.gz)" },
 ]
 facets = [
-  { scheme = "msc2020", code = "05C20", match = "broadMatch", standing = "provisional", evidence = "MSC2020 'Directed graphs (digraphs), tournaments'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
-  { scheme = "msc2020", code = "05C50", match = "relatedMatch", standing = "provisional", evidence = "MSC2020 'Graphs and linear algebra (matrices, eigenvalues, etc.)'; MSC2020 file (sha256 f7c88935...; inventory/vocabularies/msc2020/README.md) checked 2026-12-08; placement is our judgement" },
+  { scheme = "msc2020", code = "05C20", match = "broadMatch", standing = "observed", evidence = "code and label 'Directed graphs (digraphs), tournaments' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.18: digraphs defined with arcs, multisets of ordered pairs, in- and out-degrees, sources and sinks, transitive tournaments; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
+  { scheme = "msc2020", code = "05C50", match = "relatedMatch", standing = "observed", evidence = "code and label 'Graphs and linear algebra (matrices, eigenvalues, etc.)' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf0a (sources/registry.tsv:fasc0a.ps.gz, sha256 3fc8eac4…) p.19, p.20: represented by adjacency matrices whose powers count walks of each length; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf0a-facets-second-reader)" },
 ]
 merged_into = ""

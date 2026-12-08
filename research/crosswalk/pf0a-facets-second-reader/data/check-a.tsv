@@ -1,0 +1,29 @@
+concept	scheme	code	match	found	authority_reads
+algorithm-7b	msc2020	05C85	broadMatch	yes	Graph algorithms (graph-theoretic aspects)
+algorithm-7b	msc2020	68R10	relatedMatch	yes	Graph theory (including graph drawing) in computer science
+algorithm-7h	msc2020	05C07	broadMatch	yes	Vertex degrees
+algorithm-7h	msc2020	05C85	relatedMatch	yes	Graph algorithms (graph-theoretic aspects)
+bipartite-graph	msc2020	05C15	broadMatch	yes	Coloring of graphs and hypergraphs
+bipartite-graph	msc2020	05C38	relatedMatch	yes	Paths and cycles
+corollary-7h	msc2020	05C07	broadMatch	yes	Vertex degrees
+directed-graph	msc2020	05C20	broadMatch	yes	Directed graphs (digraphs), tournaments
+directed-graph	msc2020	05C50	relatedMatch	yes	Graphs and linear algebra (matrices, eigenvalues, etc.)
+graph-algebra	msc2020	05C76	broadMatch	yes	Graph operations (line graphs, products, etc.)
+graph-coloring	msc2020	05C15	broadMatch	yes	Coloring of graphs and hypergraphs
+graph	msc2020	05C12	relatedMatch	yes	Distance in graphs
+graph	msc2020	05C40	relatedMatch	yes	Connectivity
+graph	msc2020	68R10	broadMatch	yes	Graph theory (including graph drawing) in computer science
+graphical-degree-sequence	msc2020	05C07	broadMatch	yes	Vertex degrees
+hamiltonian-cycle-problem	wikidata	Q987652	closeMatch	yes	Hamiltonian path problem (enwiki 'Hamiltonian path problem'; research/crosswalk/facetless-first-placements/data/wikidata-enwiki-titles-2026-12-07.json)
+hypergraph	msc2020	05C65	broadMatch	yes	Hypergraphs
+independent-set	msc2020	05C69	broadMatch	yes	Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)
+langford-pairs	wikidata	Q3503249	exactMatch	yes	Langford pairing (enwiki 'Langford pairing'; research/crosswalk/pf0a-facets-second-reader/data/items-Q3503249.json)
+lemma-7m	msc2020	05C07	broadMatch	yes	Vertex degrees
+orthogonal-latin-squares	msc2020	05B15	broadMatch	yes	Orthogonal arrays, Latin squares, Room squares
+orthogonal-latin-squares	msc2020	00A08	relatedMatch	yes	Recreational mathematics
+sgb-word-graph	msc2020	68R10	broadMatch	yes	Graph theory (including graph drawing) in computer science
+sgb-word-graph	msc2020	00A08	relatedMatch	yes	Recreational mathematics
+stanford-graphbase	msc2020	68P05	broadMatch	yes	Data structures
+stanford-graphbase	msc2020	68R10	relatedMatch	yes	Graph theory (including graph drawing) in computer science
+theorem-7b	msc2020	05C15	broadMatch	yes	Coloring of graphs and hypergraphs
+theorem-7b	msc2020	05C38	relatedMatch	yes	Paths and cycles
