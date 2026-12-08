@@ -1,0 +1,20 @@
+BMAX=24 LIMIT=8000000 cases=26736397 normalized=21172676
+max h-q normalized: even b 2, odd b 3; unnormalized 23
+h=q+3 cases 12911; of which literal v_1=(b-1)/2 also holds: 3927
+h=q+3 by radix: b=3:10890 b=5:1550 b=7:147 b=9:324
+cases meeting all three conditions: 198455, of which h=q+3: 12911 (conditions necessary, not sufficient)
+definition: 0<=q<=b-1, 0<=r<v                                            ok (0)
+formula: h = floor(u/(a b^(n-1)))                                        ok (0)
+theorem A shape: q <= h (a>0 only)                                       ok (0)
+proof: h < q+1+(q+1)/a                                                   ok (0)
+method: capped subtract-and-correct ends at q, r                         ok (0)
+cost: <=3 corrections (normalized)                                       ok (0)
+cost: <=2 corrections, b even                                            ok (0)
+theorem B: h <= q+3                                                      ok (0)
+theorem B: b even => h <= q+2                                            ok (0)
+theorem B (leading digit): h=q+3 only if b odd, q=b-1, v_{n-1}=(b-1)/2   ok (0)
+D3: h=b+2 => b odd and q=b-1                                             ok (0)
+b even => h <= b+1                                                       ok (0)
+(3): H-1 <= q <= H (normalized)                                          ok (0)
+two-digit method: one correction                                         ok (0)
+proof: H=floor(u/(dC)), d>=b                                             ok (0)
