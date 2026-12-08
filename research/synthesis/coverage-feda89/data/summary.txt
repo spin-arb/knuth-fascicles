@@ -1,0 +1,9 @@
+units 271; pages unknown 14; without concepts 235
+named items 1668; page unknown 13
+exercise rows 9055; page unknown 5; answer page unknown 54; semantics 72
+concepts 543; msc2020 placed 538 (obs 485); acm-ccs-2012 placed 227 (obs 208); wikidata placed 362 (obs 275); oeis placed 65 (obs 64); wikipedia placed 352 (obs 264); none of msc/ccs/wikidata 0; unlocated in print 369
+errata rows 3045; sources without any row set 7 of 38 registered; unit_unknown 0; unit_no_record 19; item_unknown 2; item_page_only 1034; not_observed 364; no_concepts 2382; incorporated_unknown 1103
+unlocated in print: 316 with a printed counterpart of their draft unit, 50 only in unprinted drafts, 3 with no locator
+units with empty defines/uses that concept records name: 18 (228 concept references)
+dangling 50: unit.parent(draft-parent) 21, erratum.unit 19, concept.relation 8, unit.uses 2
+missing terms 48 (48 without record)

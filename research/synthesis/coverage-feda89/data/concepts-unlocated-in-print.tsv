@@ -1,0 +1,370 @@
+concept	draft_units	printed_counterparts
+lookahead-sat-solving	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7-2-2-3v	pf7a:7.2.2.3	v4f7:7.2.2.3
+near-unanimity-operation	pf7a:7.2.2.3	v4f7:7.2.2.3
+guo-hall-thinning	pf1a:7.1.3	v4a:7.1.3
+polyomino	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+algorithm-7-4-1-2d	pf12a:7.4.1.2	-
+nim-multiplication	pf1a:7.1.3	v4a:7.1.3
+theorem-7-1-4w	pf1b:7.1.4	v4a:7.1.4
+nim-sum	pf1a:7.1.3	v4a:7.1.3
+zero-byte-test	pf1a:7.1.3	v4a:7.1.3
+optimum-bst-monotone-roots	-	-
+biconnected-component	pf12a:7.4.1.2	-
+algorithm-7-2-2-3s	pf7a:7.2.2.3	v4f7:7.2.2.3
+polya-urn-model	pf5a:mpr	v4b:mpr v4f5:mpr
+backtrack-tree	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+optional-stopping-principle	pf5a:mpr	v4b:mpr v4f5:mpr
+lemma-7m	pf0a:7	v4a:7
+stanford-graphbase	pf0a:7	v4a:7
+corollary-7-4-1-2s	pf12a:7.4.1.2	-
+maltsev-operation	pf7a:7.2.2.3	v4f7:7.2.2.3
+csp-support-encoding	pf7a:7.2.2.3	v4f7:7.2.2.3
+self-dual-boolean-function	pf0b:7.1.1	v4a:7.1.1
+two-sat	pf0b:7.1.1 pf6a:7.2.2.2	v4a:7.1.1 v4b:7.2.2.2 v4f6:7.2.2.2
+conditional-expectation	pf5a:mpr	v4b:mpr v4f5:mpr
+orthogonal-latin-squares	pf0a:7	v4a:7
+random-k-sat	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+fair-sequence	pf5a:mpr	v4b:mpr v4f5:mpr
+theorem-7-2-2-2s	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+horn-function	pf0b:7.1.1	v4a:7.1.1
+theorem-7-1-3p-prime	pf1a:7.1.3	v4a:7.1.3
+quite-surely	pf5a:mpr	v4b:mpr v4f5:mpr
+algorithm-7-2-2w	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+median-algebra	pf0b:7.1.1	v4a:7.1.1
+delta-tree	pf9b:7.2.2.8	-
+definition-7-2-2-3v	pf7a:7.2.2.3	v4f7:7.2.2.3
+algorithm-7-2-2-4h	pf8a:7.2.2.4	-
+master-profile-chart	pf1b:7.1.4	v4a:7.1.4
+reachability-problem	pf1a:7.1.3	v4a:7.1.3
+autarky	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+magic-masks	pf1a:7.1.3	v4a:7.1.3
+hoeffding-azuma-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+packing-and-unpacking	pf1a:7.1.3	v4a:7.1.3
+csp-indicator-problem	pf7a:7.2.2.3	v4f7:7.2.2.3
+bdd-synthesis-recursion	pf1b:7.1.4	v4a:7.1.4
+trace-monoid	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+tic-tac-toe-boolean-player	pf0c:7.1.2	v4a:7.1.2
+watched-literals	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+ruler-function	pf1a:7.1.3	v4a:7.1.3
+theorem-7-2-2-2r	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+nontransitive-dice	pf5a:mpr	v4b:mpr v4f5:mpr
+pentagrid	pf1a:7.1.3	v4a:7.1.3
+subcube	pf0b:7.1.1	v4a:7.1.1
+n-queens-problem	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+theorem-7-1-4x	pf1b:7.1.4	v4a:7.1.4
+cegar	pf8a:7.2.2.4	-
+method-of-bounded-differences	pf5a:mpr	v4b:mpr v4f5:mpr
+csp-polymorphism	pf7a:7.2.2.3	v4f7:7.2.2.3
+theorem-7-1-1g	pf0b:7.1.1	v4a:7.1.1
+algorithm-7-1-1e	pf0b:7.1.1	v4a:7.1.1
+mrv-heuristic	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+paley-zygmund-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+surroundedness-tree	pf1a:7.1.3	v4a:7.1.3
+survey-propagation	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+prime-implicant	pf0b:7.1.1 pf1b:7.1.4	v4a:7.1.1 v4a:7.1.4
+algorithm-7-1-3r	pf1a:7.1.3	v4a:7.1.3
+swar	pf1a:7.1.3	v4a:7.1.3
+directed-graph	pf0a:7	v4a:7
+theorem-7-1-4u	pf1b:7.1.4	v4a:7.1.4
+corollary-7-1-4s	pf1b:7.1.4	v4a:7.1.4
+lemma-7-1-3b	pf1a:7.1.3	v4a:7.1.3
+theorem-7-1-4s	pf1b:7.1.4	v4a:7.1.4
+family-algebra	pf1b:7.1.4	v4a:7.1.4
+csp-order-encoding	pf7a:7.2.2.3	v4f7:7.2.2.3
+algorithm-7-5-1h	pf14a:7.5.1	-
+algorithm-7-2-2-2p	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+theorem-7-1-1t	pf0b:7.1.1	v4a:7.1.1
+negafibonacci-number-system	pf1a:7.1.3	v4a:7.1.3
+word-rectangle	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+reluctant-doubling	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+corollary-7h	pf0a:7	v4a:7
+cyclic-redundancy-check	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-2-2e	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+unit-propagation	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7-2-2-1n	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+truth-table-bead	pf1b:7.1.4	v4a:7.1.4
+minimum-memory-computation	pf0c:7.1.2	v4a:7.1.2
+nim	pf1a:7.1.3	v4a:7.1.3
+kolmogorovs-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+theorem-7-1-4a	pf1b:7.1.4	v4a:7.1.4
+algorithm-7-1-3v	pf1a:7.1.3	v4a:7.1.3
+theorem-7-1-1s	pf0b:7.1.1	v4a:7.1.1
+algorithm-7-4-1-2q	pf12a:7.4.1.2	-
+scattered-accumulator	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-2-2l	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+sudoku	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+coupling-of-random-variables	pf5a:mpr	v4b:mpr v4f5:mpr
+probabilistic-method	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+theorem-7-2-2-2j	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+halls-marriage-theorem	pf14a:7.5.1	-
+algorithm-7-2-2-4c	pf8a:7.2.2.4	-
+commafree-code	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+algorithm-7-2-2-4f	pf8a:7.2.2.4	-
+algorithm-7-1-4s	pf1b:7.1.4	v4a:7.1.4
+simpath	-	-
+rup-certificate	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+footprint-heuristic	pf0c:7.1.2	v4a:7.1.2
+optimum-bst-dynamic-programming	-	-
+theorem-7-1-1f	pf0b:7.1.1	v4a:7.1.1
+corollary-7-1-1c	pf0b:7.1.1	v4a:7.1.1
+theorem-7-2-2-2m	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+bit-reversal	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-1-4u	pf1b:7.1.4	v4a:7.1.4
+algorithm-7-4-1-2t	pf12a:7.4.1.2	-
+lemma-7-2-2-3m	pf7a:7.2.2.3	v4f7:7.2.2.3
+union-find	pf12a:7.4.1.1 pf9b:7.2.2.8	-
+lemma-7-2-2-1d	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+delta-swap	pf1a:7.1.3	v4a:7.1.3
+progress-report	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+stratified-tree	pf9c:7.2.2.9	-
+knights-tour	pf8a:7.2.2.4	-
+fkg-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+fredman-willard-msb	pf1a:7.1.3	v4a:7.1.3
+branchless-computation	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-1-3b	pf1a:7.1.3	v4a:7.1.3
+union-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+functional-decomposition	pf0c:7.1.2	v4a:7.1.2
+sideways-addition	pf1a:7.1.3	v4a:7.1.3
+graph	pf0a:7 pf12a:7.4	v4a:7
+algorithm-7-2-2-2x	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7-1-2l	pf0c:7.1.2	v4a:7.1.2
+theorem-7-2-2-2c	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+minwise-independent-permutations	pf5a:mpr	v4b:mpr v4f5:mpr
+corollary-7-1-3l	pf1a:7.1.3	v4a:7.1.3
+rightmost-bit-operations	pf1a:7.1.3	v4a:7.1.3
+first-moment-principle	pf5a:mpr	v4b:mpr v4f5:mpr
+theorem-7-2-2-9v	pf9c:7.2.2.9	-
+multilinear-representation	pf0b:7.1.1	v4a:7.1.1
+permutation-network	pf1a:7.1.3	v4a:7.1.3
+theorem-7-2-2-3r	pf7a:7.2.2.3	v4f7:7.2.2.3
+quasi-bdd	pf1b:7.1.4	v4a:7.1.4
+algorithm-7-2-2-3c	pf7a:7.2.2.3	v4f7:7.2.2.3
+submask-enumeration	pf1a:7.1.3	v4a:7.1.3
+implicational-constraint	pf7a:7.2.2.3	v4f7:7.2.2.3
+corollary-7-1-3w	pf1a:7.1.3	v4a:7.1.3
+broadword-chain	pf1a:7.1.3	v4a:7.1.3
+stopping-rule	pf5a:mpr	v4b:mpr v4f5:mpr
+dpll-procedure	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+fullswap	pf9b:7.2.2.8	-
+connected-component	pf12a:7.4.1.1 pf12a:7.4.1.2	-
+conflict-driven-clause-learning	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+xcc-supports	pf7a:7.2.2.3	v4f7:7.2.2.3
+jensens-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+bipartite-graph	pf0a:7	v4a:7
+bit-extraction-by-delta-shifts	pf1a:7.1.3	v4a:7.1.3
+mor-mxor-instructions	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-2-2-4w	pf8a:7.2.2.4	-
+minimal-excludant	pf1a:7.1.3	v4a:7.1.3
+sparse-set	pf7a:7.2.2.3 pf8a:7.2.2.4	v4f7:7.2.2.3
+lemma-7-1-3a	pf1a:7.1.3	v4a:7.1.3
+partial-boolean-function	pf0c:7.1.2	v4a:7.1.2
+boolean-chain	pf0c:7.1.2	v4a:7.1.2
+bdd-functional-composition	pf1b:7.1.4	v4a:7.1.4
+hidden-weighted-bit-function	pf1b:7.1.4	v4a:7.1.4
+martingale	pf5a:mpr	v4b:mpr v4f5:mpr
+constraint-satisfaction-problem	pf7a:7.2.2.3	v4f7:7.2.2.3
+mcc-problem	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+algorithm-7-1-1h	pf0b:7.1.1	v4a:7.1.1
+algorithm-7-2-2-9p	pf9c:7.2.2.9	-
+corollary-7-1-3m	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-1-3t	pf1a:7.1.3	v4a:7.1.3
+hamiltonian-cycle-problem	pf0a:7 pf8a:7.2.2.4	v4a:7
+theorem-7-1-2l	pf0c:7.1.2	v4a:7.1.2
+primary-and-secondary-items	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+local-equivalence	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+sat-restarts	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+corollary-7-2-2-2w	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+theorem-7-2-2-3p	pf7a:7.2.2.3	v4f7:7.2.2.3
+theorem-7-2-2-3i	pf7a:7.2.2.3	v4f7:7.2.2.3
+theorem-7-1-1h	pf0b:7.1.1	v4a:7.1.1
+multiplexer-function	pf1b:7.1.4	v4a:7.1.4
+importance-sampling	pf5a:mpr	v4b:mpr v4f5:mpr
+algorithm-7-2-2-4b	pf8a:7.2.2.4	-
+boolean-normal-forms	pf0b:7.1.1	v4a:7.1.1
+augmenting-path	pf14a:7.5.1	-
+chebyshevs-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+theorem-7-1-4b	pf1b:7.1.4	v4a:7.1.4
+theorem-7-1-1c	pf0b:7.1.1	v4a:7.1.1
+unique-table	pf1b:7.1.4	v4a:7.1.4
+corollary-7-1-3i	pf1a:7.1.3	v4a:7.1.3
+range-minimum-query	pf1a:7.1.3	v4a:7.1.3
+strong-component	pf12a:7.4.1.2	-
+pixel-algebra	pf1a:7.1.3	v4a:7.1.3
+pattern-01r-detection	pf1a:7.1.3	v4a:7.1.3
+theorem-7-1-3r	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-2-2-3d	pf7a:7.2.2.3	v4f7:7.2.2.3
+markovs-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+galois-connection	pf7a:7.2.2.3	v4f7:7.2.2.3
+cellular-automaton-3x3	pf1a:7.1.3	v4a:7.1.3
+csp-sat-translation	pf7a:7.2.2.3	v4f7:7.2.2.3
+weak-component	pf12a:7.4.1.2	-
+lukasiewicz-three-valued-logic	pf1a:7.1.3	v4a:7.1.3
+sideways-heap	pf1a:7.1.3	v4a:7.1.3
+option-preprocessing	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+color-coding	pf8a:7.2.2.4	-
+polycube	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+theorem-7-2-2-1s	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+graph-coloring	pf0a:7	v4a:7
+graph-search	pf12a:7.4.1.2	-
+bdd-level-swap	pf1b:7.1.4	v4a:7.1.4
+mcc-sparse-set-method	pf7a:7.2.2.3	v4f7:7.2.2.3
+bit-mapping-by-cyclic-delta-shifts	pf1a:7.1.3	v4a:7.1.3
+submartingale	pf5a:mpr	v4b:mpr v4f5:mpr
+bdd-semiring-evaluation	pf1b:7.1.4	v4a:7.1.4
+backtrack-cost-estimation	pf5b:7.2.2 pf9c:7.2.2.9	v4b:7.2.2 v4f5:7.2.2
+bytewise-comparison	pf1a:7.1.3	v4a:7.1.3
+binary-decoder	pf0c:7.1.2	v4a:7.1.2
+boolean-complexity-lower-bounds	pf0c:7.1.2	v4a:7.1.2
+moody-hollis-maximal-cliques	pf1a:7.1.3	v4a:7.1.3
+second-moment-principle	pf5a:mpr	v4b:mpr v4f5:mpr
+theorem-7-1-2s	pf0c:7.1.2	v4a:7.1.2
+lemma-7-2-2-3r	pf7a:7.2.2.3	v4f7:7.2.2.3
+literal-block-distance	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+graph-algebra	pf0a:7	v4a:7
+theorem-7-4-1-2d	pf12a:7.4.1.2	-
+nearest-common-ancestor-problem	pf1a:7.1.3	v4a:7.1.3
+dynamic-variable-ordering	pf5b:7.2.2 pf7a:7.2.2.3	v4b:7.2.2 v4f5:7.2.2 v4f7:7.2.2.3
+sheep-and-goats-operation	pf1a:7.1.3	v4a:7.1.3
+conditional-expectation-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+symmetric-boolean-function	pf0b:7.1.1	v4a:7.1.1
+langford-pairs	pf0a:7 pf5b:7.2.2	v4a:7 v4b:7.2.2 v4f5:7.2.2
+csp-log-encoding	pf7a:7.2.2.3	v4f7:7.2.2.3
+ternary-to-two-bit-encoding	pf1a:7.1.3	v4a:7.1.3
+theorem-7-2-2-2u	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+bit-permutation-by-delta-swaps	pf1a:7.1.3	v4a:7.1.3
+read-once-function	pf1b:7.1.4	v4a:7.1.4
+wald-equation	pf5a:mpr	v4b:mpr v4f5:mpr
+sweet-boolean-function	pf1b:7.1.4	v4a:7.1.4
+theorem-7-1-1p	pf0b:7.1.1	v4a:7.1.1
+memo-cache	pf1b:7.1.4	v4a:7.1.4
+endianness	pf1a:7.1.3	v4a:7.1.3
+theorem-7-2-2-2f	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+lemma-7-4-1-2s	pf12a:7.4.1.2	-
+bdd-profile	pf1b:7.1.4	v4a:7.1.4
+algorithm-7-1-4b	pf1b:7.1.4	v4a:7.1.4
+depth-first-search	pf12a:7.4.1.2	-
+generalized-arc-consistency	pf7a:7.2.2.3	v4f7:7.2.2.3
+theorem-7-1-4j-plus	pf1b:7.1.4	v4a:7.1.4
+bombe	pf9b:7.2.2.8	-
+lemma-7-4-1-2w	pf12a:7.4.1.2	-
+lemma-7-2-2-3n	pf7a:7.2.2.3	v4f7:7.2.2.3
+algorithm-7-1-1c	pf0b:7.1.1	v4a:7.1.1
+algorithm-7-2-2-9c	pf9c:7.2.2.9	-
+random-variable	pf5a:mpr	v4b:mpr v4f5:mpr
+krom-function	pf0b:7.1.1	v4a:7.1.1
+edge-parity-filling	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-2-2-3n	pf7a:7.2.2.3	v4f7:7.2.2.3
+top-down-bottom-up-chain-search	pf0c:7.1.2	v4a:7.1.2
+algorithm-7-2-2-4e	pf8a:7.2.2.4	-
+connected-row-convex-constraint	pf7a:7.2.2.3	v4f7:7.2.2.3
+discrete-dissection	pf9b:7.2.2.8	-
+probability-space	pf5a:mpr	v4b:mpr v4f5:mpr
+cost-seven-s-box	pf0c:7.1.2	v4a:7.1.2
+gospers-hack	pf1a:7.1.3	v4a:7.1.3
+csp-direct-encoding	pf7a:7.2.2.3	v4f7:7.2.2.3
+maximal-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+bdd-ternary-operations	pf1b:7.1.4	v4a:7.1.4
+boolean-function-classification	pf0b:7.1.1	v4a:7.1.1
+perfect-shuffle	pf1a:7.1.3	v4a:7.1.3
+independent-set	pf0a:7	v4a:7
+domain-filtering	pf7a:7.2.2.3	v4f7:7.2.2.3
+transfer-matrix-method	pf8a:7.2.2.4	-
+boolean-programming-problem	pf1b:7.1.4	v4a:7.1.4
+theorem-7-5-1h	pf14a:7.5.1	-
+pentomino	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+reversible-memory-stack	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+theorem-7-1-4j-minus	pf1b:7.1.4	v4a:7.1.4
+full-adder	pf0c:7.1.2	v4a:7.1.2
+hypergraph	pf0a:7	v4a:7
+resolution-refutation	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7-2-2-1x-dollar	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+combinatorial-nullstellensatz	pf5a:mpr	v4b:mpr v4f5:mpr
+basic-ram	pf1a:7.1.3	v4a:7.1.3
+path-consistency	pf7a:7.2.2.3	v4f7:7.2.2.3
+cycle-cover	pf8a:7.2.2.4	-
+conditional-probability	pf5a:mpr	v4b:mpr v4f5:mpr
+theorem-7-2-2-2b	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+theorem-7-4-1-2t	pf12a:7.4.1.2	-
+two-adic-integers	pf1a:7.1.3	v4a:7.1.3
+sgb-word-graph	pf0a:7	v4a:7
+algorithm-7-2-2c	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+theorem-7-1-4m	pf1b:7.1.4	v4a:7.1.4
+corollary-7-1-1f	pf0b:7.1.1	v4a:7.1.1
+cantelli-inequality	pf5a:mpr	v4b:mpr v4f5:mpr
+lemma-7-1-1m	pf0b:7.1.1	v4a:7.1.1
+rookwise-connectivity	pf9b:7.2.2.8	-
+sat-threshold	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+max-closed-constraint	pf7a:7.2.2.3	v4f7:7.2.2.3
+lemma-7-2-2-2l	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7-4-1-2w	pf12a:7.4.1.2	-
+mobius-polynomial-of-graph	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7h	pf0a:7	v4a:7
+bidirected-graph	pf8a:7.2.2.4	-
+reliability-polynomial	pf1b:7.1.4	v4a:7.1.4
+theorem-7-2-2-2g	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+xcc-problem	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+boolean-quantification	pf1b:7.1.4	v4a:7.1.4
+ace-now	pf5a:mpr	v4b:mpr v4f5:mpr
+algorithm-7-2-2-2y	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+bitwise-boolean-operations	pf1a:7.1.3	v4a:7.1.3
+theorem-7-1-1k	pf0b:7.1.1	v4a:7.1.1
+theorem-7-2-2-2k	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7-2-2-2m	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+resolution-rule	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+corollary-7-1-4y	pf1b:7.1.4	v4a:7.1.4
+skeleton-multiplication-puzzle	pf9b:7.2.2.8	-
+clone-of-operations	pf7a:7.2.2.3	v4f7:7.2.2.3
+pure-literal	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+bipartite-matching	pf14a:7.5.1	-
+squine	pf1a:7.1.3	v4a:7.1.3
+bdd-melding	pf1b:7.1.4	v4a:7.1.4
+dom-wdeg-heuristic	pf7a:7.2.2.3	v4f7:7.2.2.3
+clause-learning	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+navigation-pile	pf1a:7.1.3	v4a:7.1.3
+monotone-function-function	pf1b:7.1.4	v4a:7.1.4
+theorem-7-2-2e	pf5b:7.2.2	v4b:7.2.2 v4f5:7.2.2
+min-cost-exact-cover	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+graphical-degree-sequence	pf0a:7	v4a:7
+lemma-7-2-2-2b	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+relative-entropy	pf5a:mpr	v4b:mpr v4f5:mpr
+zead	pf1b:7.1.4	v4a:7.1.4
+theorem-7-2-2-2l	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+corollary-7-1-1q	pf0b:7.1.1	v4a:7.1.1
+levialdi-shrinking	pf1a:7.1.3	v4a:7.1.3
+algorithm-7-1-4r	pf1b:7.1.4	v4a:7.1.4
+theorem-7-1-1q	pf0b:7.1.1	v4a:7.1.1
+algorithm-7-2-2-8p	pf9b:7.2.2.8	-
+theorem-7b	pf0a:7	v4a:7
+algorithm-7-1-4j	pf1b:7.1.4	v4a:7.1.4
+theorem-7-2-2-3d	pf7a:7.2.2.3	v4f7:7.2.2.3
+algorithm-7-2-2-2i	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+bdd-base	pf1b:7.1.4	v4a:7.1.4
+theorem-7-2-2-1e	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+perfect-digital-invariant	pf9b:7.2.2.8	-
+algorithm-7b	pf0a:7	v4a:7
+corollary-7-5-1k	pf14a:7.5.1	-
+algorithm-7-2-2-4e-plus	pf8a:7.2.2.4	-
+enigma-machine	pf9b:7.2.2.8	-
+shift-and-save-or-bump-digraph	pf8a:7.2.2.4	-
+corollary-7-2-2-9v	pf9c:7.2.2.9	-
+almost-surely	pf5a:mpr	v4b:mpr v4f5:mpr
+dancing-cells	pf7a:7.2.2.3	v4f7:7.2.2.3
+doob-martingale	pf5a:mpr	v4b:mpr v4f5:mpr
+broadword-computing	pf1a:7.1.3	v4a:7.1.3
+k-wise-independence	pf5a:mpr	v4b:mpr v4f5:mpr
+binary-logarithm-function	pf1a:7.1.3	v4a:7.1.3
+implication-digraph	pf0b:7.1.1 pf6a:7.2.2.2	v4a:7.1.1 v4b:7.2.2.2 v4f6:7.2.2.2
+algorithm-7-2-2-1p	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+theorem-7-1-4y	pf1b:7.1.4	v4a:7.1.4
+algorithm-7-1-4c	pf1b:7.1.4	v4a:7.1.4
+theorem-7-1-4k	pf1b:7.1.4	v4a:7.1.4
+theorem-7-1-3p	pf1a:7.1.3	v4a:7.1.3
+theorem-7-2-2-3f	pf7a:7.2.2.3	v4f7:7.2.2.3
+clause-purging	pf6a:7.2.2.2	v4b:7.2.2.2 v4f6:7.2.2.2
+factoring-an-exact-cover-problem	pf5c:7.2.2.1	v4b:7.2.2.1 v4f5:7.2.2.1
+potent-relation-set	pf7a:7.2.2.3	v4f7:7.2.2.3
+four-functions-theorem	pf5a:mpr	v4b:mpr v4f5:mpr
+threshold-function	pf0b:7.1.1	v4a:7.1.1
+median-graph	pf0b:7.1.1	v4a:7.1.1
+theorem-7-1-3r-prime	pf1a:7.1.3	v4a:7.1.3
