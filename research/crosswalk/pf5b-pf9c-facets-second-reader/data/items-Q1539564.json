@@ -1,0 +1,17 @@
+{
+ "endpoint": "https://www.wikidata.org/wiki/Special:EntityData/Q1539564.json",
+ "fetched": "2026-12-08T01:36:00Z",
+ "items": {
+  "Q1539564": {
+   "aliases": [],
+   "description": "distribution estimation technique",
+   "enwiki": "Importance sampling",
+   "id": "Q1539564",
+   "label": "importance sampling",
+   "lastrevid": 2572547608,
+   "modified": "2026-11-20T10:02:00Z"
+  }
+ },
+ "raw_bytes": 8101,
+ "raw_sha256": "1f878ca4227a3b2f86fbd14373cf645d162f8d2bb01f5963dc1aa60b43bca7a8"
+}
