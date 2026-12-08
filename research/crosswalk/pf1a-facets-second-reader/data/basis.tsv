@@ -1,0 +1,66 @@
+algorithm-7-1-3b	p.22	Algorithm B computes lambda x = floor(lg x) with n-bit broadword steps (scale down, replicate into fields, compare all fields, compress), an algorithm whose cost in steps is the point
+algorithm-7-1-3r	p.27	Algorithm R computes the set of vertices reachable from Q in a simple digraph given by successor sets, a graph algorithm
+algorithm-7-1-3t	p.46	Algorithm T decides how to digitize a portion of a conic section by creating horizontal and vertical pixel edges, i.e. rasterizes a curve
+algorithm-7-1-3v	p.34	Algorithm V computes the nearest common ancestor of two vertices of an oriented forest from precomputed tables, a constant-time query on a preprocessed tree structure
+basic-ram	p.26	the basic RAM is introduced as an abstract reduced-instruction-set computer, a model of computation used to carry the broadword-chain lower bounds over to programs
+binary-logarithm-function	p.10, p.11	the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11)
+bit-extraction-by-delta-shifts	p.16, p.17	extracting and compressing the bits selected by a mask with delta-shifts, a word-level bit-manipulation method
+bit-mapping-by-cyclic-delta-shifts	p.17	Chung and Wong's cyclic delta-shifts applying an arbitrary mapping of bit positions, a word-level bit-manipulation method
+bit-permutation-by-delta-swaps	p.13	'Bit permutation in general': the delta-swap methods extend to any permutation of the bits of a register, with masks from a permutation network
+bit-reversal	p.12, p.13	reversing the bits of a word, x^R, by divide-and-conquer swaps and by delta-swaps (p.13 'an astonishing way to reverse 64 bits')
+bitwise-boolean-operations	p.2	AND, OR and XOR applied bitwise to integers (EDSAC collate, Manchester Mark I), the section's subject
+branchless-computation	p.48, p.49	'Branchless computation': replacing conditional branches by conditional-set instructions and masks, motivated by pipelined machines
+broadword-chain	p.23, p.24	2-adic chains and n-bit broadword chains, straight-line programs of bitwise and arithmetic steps, the model in which the section proves its lower bounds
+broadword-computing	p.21	'Broadword computing': Ramshaw's term for n-bit computation on wide words, and the methods that are 2-adic
+bytewise-comparison	p.21	the zero-byte tests reread as tests for bytes less than a constant, comparing all eight bytes of a word at once
+cellular-automaton-3x3	p.40	bitmaps updated by a rule on each pixel's 3x3 neighbourhood (cellular automaton), with Conway's Life as an instance
+corollary-7-1-3i	p.24	Corollary I: functions that no 2-adic chain can compute, a statement of computational impossibility
+corollary-7-1-3l	p.25	Corollary L: computing floor(lg x) needs Omega(log log n) non-shift broadword steps, a lower bound
+corollary-7-1-3m	p.26	Corollary M: multiplication by certain constants modulo 2^n requires Omega(log n) broadword steps, a lower bound
+corollary-7-1-3w	p.24	Corollary W: which n-bit functions have shift-free broadword chains, a characterization of computability by bitwise and additive steps
+cyclic-redundancy-check	p.51	cyclic redundancy checking: bytes as polynomials, a 16-bit remainder modulo p(x) = x^16 + x^15 + x^2 + 1 appended to detect transmission errors, sped up with MXOR
+delta-swap	p.13	delta-swaps exchange masked bit pairs a distance delta apart; they compose into bit permutations
+edge-parity-filling	p.44, p.45	filling contours by working with the edges between pixels rather than the pixels, with the Jordan curve theorem cited for inside and outside
+endianness	p.6, p.7	big-endian versus little-endian conventions for numbering bits and bytes
+fredman-willard-msb	p.22	Fredman and Willard's constant-step broadword computation of floor(lg x), with its step count analysed
+gospers-hack	p.54	Gosper's hack: the next larger integer with the same number of 1 bits, stepping through combinations
+guo-hall-thinning	p.41	Guo and Hall's 3x3 automaton thinning an image while preserving its connectivity structure
+lemma-7-1-3a	p.24	Lemma A: which input bits an output bit of a chain can depend on, the basis of the lower bounds
+lemma-7-1-3b	p.25	Lemma B: few output bit patterns when input windows are zero, the principal lower-bound tool
+levialdi-shrinking	p.42	Levialdi's shrinking transformation of bitmaps, a digital-topology image method
+lukasiewicz-three-valued-logic	p.31	Lukasiewicz's three-valued logic of false, maybe and true, whose operations the two-bit encodings evaluate
+magic-masks	p.9	the magic masks mu_k, constants of alternating blocks of 0s and 1s used by the bitwise divide-and-conquer methods
+minimal-excludant	p.52	mex, the minimal excludant, in exercise 8 with nim sums (the Sprague-Grundy rule)
+moody-hollis-maximal-cliques	p.62, p.63	exercise 132 (Moody and Hollis): bitwise computation of all maximal cliques of a graph from its adjacency matrix
+mor-mxor-instructions	p.50	MMIX's MOR and MXOR, 8x8 Boolean matrix multiplication instructions; XOR and MXOR implement addition and multiplication in a finite field of 2^k elements, k <= 8
+navigation-pile	p.35	the navigation pile, a priority-queue data structure on a sideways heap
+nearest-common-ancestor-problem	p.33	the nearest common ancestor of two vertices of an oriented forest (tree)
+negafibonacci-number-system	p.36, p.37	the negaFibonacci number system, representing every integer by non-consecutive negaFibonacci numbers
+nim-multiplication	p.52	Conway's nim multiplication and the field it gives (exercises on p.52, answers pp.71-73)
+nim-sum	p.2	nim sum, the bitwise XOR named after the game Nim
+nim	p.52	the game Nim and its second-order variant in the exercises
+packing-and-unpacking	p.4, p.5	packing several small fields into a word and unpacking them with shifts and masks
+pattern-01r-detection	p.22, p.23	Paterson and Knuth's broadword detection of all occurrences of 0 followed by r 1s in a bit string
+pentagrid	p.38	the pentagrid (right-angled regular pentagons tiling the hyperbolic plane), its cells coded by negaFibonacci codes
+perfect-shuffle	p.16	the zipper function x zip y interleaving the bits of x and y (perfect shuffle), useful for 2-dimensional data
+permutation-network	p.13	permutation networks (Duguid-Le Corre, Slepian-Benes) supplying the delta-swap masks for any bit permutation
+pixel-algebra	p.39, p.40	Boolean algebra on bitmaps with one-pixel shifts X^N, X^W, X^E, X^S, expressing local image operations such as 'custering'
+range-minimum-query	p.64	exercise 150 defines the range minimum query problem and shows that Algorithm V solves it after O(n) preprocessing (answer p.95 via a Cartesian-tree construction)
+reachability-problem	p.27	finding the elements reachable from a given set of vertices in a directed graph
+rightmost-bit-operations	p.8	operations on the rightmost 1 bit of a 2-adic integer, such as x & -x which extracts it
+ruler-function	p.8	the ruler function rho x, the number of trailing zeros of x
+scattered-accumulator	p.18, p.19	arithmetic on numbers whose bits are scattered under a mask
+sheep-and-goats-operation	p.17, p.18	the sheep-and-goats operation that separates the bits selected by a mask, a bit permutation primitive
+sideways-addition	p.11	sideways addition nu x, the number of 1 bits, computed by divide and conquer
+sideways-heap	p.32, p.33	the sideways heap, an implicit binary tree on the positive integers
+squine	p.48	squines, piecewise conics called quadratic Bezier splines, defining outlines such as Fig. 19
+submask-enumeration	p.18	visiting all subsets of a masked set and all members of a subcube
+surroundedness-tree	p.41, p.43	the surroundedness tree of the black and white components of a bitmap
+swar	p.20	'SIMD Within A Register' (Fisher and Dietz): arithmetic on all bytes of a word at once
+ternary-to-two-bit-encoding	p.29, p.31	choosing two-bit encodings of three-valued data so that the needed Boolean operations are cheapest
+theorem-7-1-3p-prime	p.27	Theorem P': a lower bound on the steps a basic RAM needs to reverse bits
+theorem-7-1-3p	p.25	Theorem P: bit reversal needs Omega(log n) non-shift broadword steps, a lower bound
+theorem-7-1-3r-prime	p.26	Theorem R': a lower bound on the steps a basic RAM needs for the ruler function
+theorem-7-1-3r	p.25	Theorem R: the ruler function needs Omega(log log n) non-shift broadword steps, a lower bound
+two-adic-integers	p.2	2-adic integers, infinite binary strings, as the domain of the bitwise operations
+zero-byte-test	p.20	Mycroft's test whether a word contains a zero byte, used to search a string for the first appearance of a byte value

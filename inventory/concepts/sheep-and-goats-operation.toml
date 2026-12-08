@@ -13,6 +13,6 @@ relations = [
   { rel = "generalises", to = "bit-extraction-by-delta-shifts", standing = "observed", evidence = "pf1a p.17 (extends (78)) (sources/registry.tsv:fasc1a.ps.gz)" }
 ]
 facets = [
-  { scheme = "msc2020", code = "05A05", match = "relatedMatch", standing = "provisional", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
+  { scheme = "msc2020", code = "05A05", match = "relatedMatch", standing = "observed", evidence = "code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.17, p.18: the sheep-and-goats operation that separates the bits selected by a mask, a bit permutation primitive; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Permutations, words, matrices' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
