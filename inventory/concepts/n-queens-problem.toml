@@ -4,7 +4,7 @@ aliases = ["eight queens problem", "8 queens puzzle", "Q(n)"]
 type = "problem"
 summary = """Place n queens on an n x n board with no two in the same row, column or diagonal; count or list the placements. Section 7.2.2's running example for backtracking, data structures, Walker's bitwise method and Monte Carlo tree-size estimation."""
 defined_in = ["pf5b:7.2.2"]
-occurs_in = []
+occurs_in = ["pf5c:7.2.2.1", "pf9c:7.2.2.9"]
 content = [
   { kind = "formula", text = "Encoding: one queen per row, xk = column of the queen in row k, Dk = {1..n}; Pn(x1..xn) holds iff xj != xk and |xk - xj| != k - j for all 1 <= j < k <= n. Pl is the same restricted to k <= l, so testing Pl given Pl-1 needs only k = l. Equivalently the numbers xk, xk + k and xk - k are each distinct.", at = "pf5b:p3", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.3-4" },
   { kind = "data", text = "Q(n) for n = 0..16: 1, 1, 0, 0, 2, 10, 4, 40, 92, 352, 724, 2680, 14200, 73712, 365596, 2279184, 14772512. Q(27) = 234,907,967,154,122,528 (Preusser and Engelhardt, 2016).", at = "pf5b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc5b.ps.gz pp.5-6; agrees with OEIS A000170 terms 0-16 (research/inventory/concepts-backtracking/authorities.tsv)" },
@@ -36,3 +36,4 @@ facets = [
 ]
 merged_into = ""
 # targets not (yet) recorded as concepts: oeis:A000170 (sequences are cited by OEIS id, not as concept records)
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

@@ -84,7 +84,7 @@ tables = [
   { id = "v4a:7.1.4:table-2", page = "248", draft_item = "pf1b:7.1.4:table-2", standing = "provisional", evidence = "draft pf1b:7.1.4:table-2 folio 46; inside segment 7.1.4:text:1 (offset +202, observed, 21 anchors); research/inventory/v4a-printed-units/data/items.tsv" },
 ]
 exercises = { count = "unknown", ranges = ["1-264"], sidecar = "inventory/units/v4a/7.1.4.exercises.tsv", note = "draft pf1b has 264; the errata name exercises/answers up to 262; every named one with a draft counterpart lies in its section's page span and in draft order (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by errata-named numbers; provisional
-defines = []  # concepts are recorded against the draft unit pf1b:7.1.4; not restated here
+defines = ["binary-decision-diagram", "zero-suppressed-decision-diagram"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

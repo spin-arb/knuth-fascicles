@@ -3,7 +3,7 @@ label = "Sideways heap"
 aliases = ["Harel's sideways heap", "implicit inorder tree"]
 type = "data-structure"
 summary = """Harel's implicit binary tree on the positive integers, with node j at height rho j and inorder equal to numeric order; parents, children, ancestors and nearest common ancestors come from a few bitwise operations."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "An implicit binary tree on the positive integers (D. Harel 1980): leaves are the odd numbers, their parents the odd multiples of 2, grandparents odd multiples of 4, so node j stands at height rho j and the inorder (symmetric order) is 1, 2, 3, ... (pf1a p.32-33, Fig. (133) for n = 10, where reaching a parent may exceed n, e.g. 10 -> 12 -> 8). The n = 1 case has infinitely many leaves and no root.", at = "pf1a:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.32-33" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Implicit_data_structure", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q16707838 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: an implicit tree; the item is implicit data structures in general; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Implicit_data_structure re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1a p.32, pf1a p.33 (data/probe.txt); match judged agree (note: the record's 'implicit binary tree' (pf1a pp.32-33) could license broadMatch to implicit data structures, but the sideways heap is a numbering of an infinite tree rather than stored data, so relatedMatch stands); match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

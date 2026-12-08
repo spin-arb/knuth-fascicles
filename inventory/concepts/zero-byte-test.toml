@@ -3,7 +3,7 @@ label = "Zero-byte test (Mycroft)"
 aliases = ["haszero", "Mycroft's trick", "find zero byte"]
 type = "technique"
 summary = """Mycroft's three-operation test h & (x - l) & ~x for a zero byte in a word, with a four-operation exact variant that flags every zero byte."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Decide whether any byte of a word is zero, e.g. to find the end of a 0-terminated string 8 bytes at a time (pf1a p.20). With h = #80...80 and l = #01...01: t = h & (x - l) & ~x is zero iff every byte is nonzero (eq. (90), Mycroft 1987, three operations): for x_j != 0, (x_j - 1) & ~x_j = 2^(rho x_j) - 1 < #80; for the rightmost zero byte the subtraction yields #ff there. rho t = 8j + 7 locates the rightmost zero byte, but t does not determine the leftmost (exercise 94).", at = "pf1a:p20", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.20" },
@@ -22,3 +22,4 @@ facets = [
   { scheme = "msc2020", code = "68P10", match = "relatedMatch", standing = "observed", evidence = "code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.20: the test serves to search a long string for the first appearance of a byte value; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: code and label 'Searching and sorting' read in MSC_2020.csv (msc2020.org, sha256 f7c889354c20…, 2026-12-04); match strength is a classification judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

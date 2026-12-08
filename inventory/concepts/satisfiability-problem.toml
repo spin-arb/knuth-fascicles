@@ -4,7 +4,7 @@ aliases = ["Satisfiability", "SAT"]
 type = "problem"
 summary = """Decide whether a set of clauses (a Boolean formula in conjunctive normal form) has a satisfying assignment; the subject of Section 7.2.2.2."""
 defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2", "v4f6:7.2.2.2"]
-occurs_in = ["pf8a:7.2.2.4", "pf9b:7.2.2.8"]
+occurs_in = ["pf8a:7.2.2.4", "pf9b:7.2.2.8", "pf0b:7.1.1", "pf5b:7.2.2", "pf7a:7.2.2.3"]
 content = [
   { kind = "definition", text = "Conditioning: for a set of clauses F and a literal l, F|l ('F given l') deletes every clause containing l and deletes ~l from every clause containing ~l. It commutes: F|l|l' = F|l'|l when l' != ~l; for a set L = {l1,...,lk} of strictly distinct literals, F|L = F|l1|...|lk.", at = "pf6a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.27" },
   { kind = "theorem", text = "F is satisfiable iff F|L is the empty set of clauses for some set L of strictly distinct literals; such an L satisfies every clause of F. An instance containing the empty clause is unsatisfiable; the empty instance is trivially satisfiable.", at = "pf6a:p27", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.27" },
@@ -25,3 +25,4 @@ facets = [
   { scheme = "wikidata", code = "Q875276", match = "exactMatch", standing = "observed", evidence = "Wikidata item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink en:Boolean_satisfiability_problem, fetched from Special:EntityData rev 2572851062 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Boolean_satisfiability_problem facet (exactMatch); second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): item 'boolean satisfiability problem' (problem of determining if a Boolean formula could be made true), enwiki sitelink Boolean satisfiability problem, not a redirect, re-read through the Wikidata Query Service 2026-12-08 (research/crosswalk/prefascicle-facets-second-reader/data/wqs.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

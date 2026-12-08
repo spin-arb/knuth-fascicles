@@ -3,7 +3,7 @@ label = "Binary logarithm lambda x = floor(lg x)"
 aliases = ["lambda", "floor lg", "most significant bit position", "clz complement"]
 type = "mathematical-object"
 summary = """lambda x = floor(lg x), the position of the leftmost 1, computed by floating-point conversion, binary reduction, smearing or broadword methods; Lynch's test decides lambda x = lambda y in two operations."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "lambda x = floor(lg x), the position of the leftmost 1, defined for positive integers (pf1a p.10; 4.6.3-(6)). Recurrence lambda 1 = 0, lambda(2x) = lambda(2x+1) = lambda(x) + 1 (eq. (54)). For a bit set X it gives max X.", at = "pf1a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.10" },
@@ -28,3 +28,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_logarithm", match = "relatedMatch", standing = "observed", evidence = "'Binary logarithm' is the enwiki sitelink of Q581168 in the Wikidata wbgetentities answer of 2026-12-08 (research/crosswalk/pf1a-facets-second-reader/data/wd-0.json) (the Wikipedia API refused this run); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.10, p.11: the binary logarithm lambda x = floor(lg x), the position of the leftmost 1 bit, computed by de Bruijn-style decoding (p.10) and by smearing right (p.11); match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

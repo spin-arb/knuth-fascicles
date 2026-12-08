@@ -52,7 +52,7 @@ figures = [
 tables = [
 ]
 exercises = { count = "unknown", ranges = ["1-112"], sidecar = "inventory/units/v4f2/7.2.1.2.exercises.tsv", note = "draft has 112; err4f2 names exercises up to 112 and answers up to 112, each matched at the page the draft numbering predicts, so the printed numbering agrees with the draft over that range; the printed total is not read" }  # ranges: draft numbering, provisional
-defines = []  # concepts are recorded against the draft unit pf2b:7.2.1.2; not restated here
+defines = ["algorithm-7-2-1-2c", "algorithm-7-2-1-2e", "algorithm-7-2-1-2g", "algorithm-7-2-1-2h", "algorithm-7-2-1-2l", "algorithm-7-2-1-2p", "algorithm-7-2-1-2t", "algorithm-7-2-1-2v", "algorithm-7-2-1-2x", "alphametic", "cayley-graph", "plain-changes", "sims-table", "universal-cycle-of-permutations"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

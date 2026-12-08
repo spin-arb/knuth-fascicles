@@ -3,7 +3,7 @@ label = "Theorem S (characterisation of sweet functions)"
 aliases = []
 type = "theorem"
 summary = """A function depending on x1 is sweet iff its prime implicants are P union (x1 join Q) with P and Q sweet and independent of x1 and every member of P absorbed by some member of Q."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "A Boolean function that depends on x1 is sweet iff PI(f) = P union (x1 join Q), where P and Q are sweet families independent of x1 and every member of P is absorbed by some member of Q.", at = "pf1b:p54", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.54" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: characterises functions whose BDD equals a ZDD; the item is the data structure; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.54 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

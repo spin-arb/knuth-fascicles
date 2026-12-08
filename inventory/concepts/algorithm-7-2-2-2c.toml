@@ -3,8 +3,8 @@ label = "Algorithm 7.2.2.2C (Satisfiability by CDCL)"
 aliases = ["Algorithm 7.2.2.2C (conflict-driven clause learning SAT solver)", "Algorithm C (7.2.2.2)"]
 type = "algorithm"
 summary = """A MiniSAT-style CDCL solver: two watched literals, activity-ordered decisions in a heap, phase saving, conflict analysis with backjumping, and periodic purging of learned clauses and flushing of the trail."""
-defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2"]
-occurs_in = []
+defined_in = ["pf6a:7.2.2.2", "v4b:7.2.2.2", "v4f6:7.2.2.2"]
+occurs_in = ["pf5b:7.2.2"]
 content = [
   { kind = "contract", text = "Input: clauses on x1...xn. Output: a solution L0...L(n-1) iff the clauses are satisfiable; meanwhile M clauses implied by the originals are learned. After M_p learned clauses it purges some and resets M_p; after M_f it flushes part of the trail and resets M_f.", at = "pf6a:p68", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.68" },
   { kind = "construction", text = "MEM holds every clause of length k > 1 at a position c: literals MEM[c+j], size MEM[c-1], watched literals l0 and l1, the next links of their watch lists in MEM[c-2] and MEM[c-3], purging data in MEM[c-4], MEM[c-5]; learned clauses occupy MINL <= c < MAXL; unit clauses live on level 0 of the trail, not in MEM (after Biere, J. Satisfiability, Boolean Modeling and Comp. 4 (2008), 75-97).", at = "pf6a:p66", standing = "observed", evidence = "sources/registry.tsv:fasc6a.ps.gz p.66" },
@@ -35,3 +35,4 @@ facets = [
   { scheme = "wikidata", code = "Q17008878", match = "closeMatch", standing = "observed", evidence = "Wikidata item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink en:Conflict-driven_clause_learning, fetched from Special:EntityData rev 2565970888 2026-12-08T00:39:59Z (research/crosswalk/wikidata-oeis-7-2-2-backtracking/data/items-20261208.json); match strength is a classification judgement: item of the record's en:Conflict-driven_clause_learning facet (closeMatch); second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): item 'Conflict Driven Clause Learning' (SAT solving algorithm), enwiki sitelink Conflict-driven clause learning, not a redirect, re-read through the Wikidata Query Service 2026-12-08 (research/crosswalk/prefascicle-facets-second-reader/data/wqs.json); match judged agree with a note: a specific CDCL solver; broadMatch would also be defensible (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

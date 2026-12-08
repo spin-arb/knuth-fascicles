@@ -3,7 +3,7 @@ label = "Bottom-up BDD evaluation over a distributive algebra (fully elaborated 
 aliases = ["sweeping generalization", "fully elaborated truth table", "semiring evaluation on a BDD"]
 type = "technique"
 summary = """Knuth's 'sweeping generalization': any algebra with two associative operators o and * where * distributes over o assigns a value to the fully elaborated truth table of f, and that value is computed bottom-up on the BDD; counting (+, x), maximum weight (max, +) and reliability are instances."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "assumption", text = "Two associative binary operators o and * with both distributive laws alpha * (beta o gamma) = (alpha * beta) o (alpha * gamma) and (beta o gamma) * alpha = (beta * alpha) o (gamma * alpha) (eq. (22)).", at = "pf1b:p10", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.10" },
@@ -23,3 +23,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Semiring", match = "relatedMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Semiring' is an article, not a redirect, with wikibase_item=Q1333055 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

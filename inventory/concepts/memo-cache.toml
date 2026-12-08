@@ -3,7 +3,7 @@ label = "Memo cache (computed table) for BDD operations"
 aliases = ["computed table", "operation cache", "memo cache"]
 type = "data-structure"
 summary = """A direct-mapped, lossy hash table of results 'f op g = r' consulted by recursive BDD operations: each key is looked up in one slot only and collisions overwrite, which is safe because forgotten results can be recomputed while unique-table entries cannot be lost."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Hash the key (f, op, g) to a single position p and keep only the most recent memo there, ignoring collisions; adequate in practice when the table is large enough (named by analogy with hardware caches).", at = "pf1b:p24", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.24" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Memoization", match = "broadMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Memoization' is an article, not a redirect, with wikibase_item=Q1376168 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

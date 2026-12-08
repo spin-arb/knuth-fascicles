@@ -3,7 +3,7 @@ label = "Łukasiewicz three-valued logic (bitwise encoding)"
 aliases = ["Lukasiewicz logic", "three-valued logic"]
 type = "mathematical-object"
 summary = """Łukasiewicz's logic of true, false and maybe, whose conjunction and disjunction become plain bitwise AND and OR under the code 0 -> 00, maybe -> 01, 1 -> 11."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Values false 0, maybe *, true 1 with Łukasiewicz's 1917 conjunction (min), disjunction (max) and implication tables (pf1a p.31, eq. (127)). Encoding 0 -> 00, * -> 01, 1 -> 11 (eq. (128)) makes conjunction and disjunction componentwise AND and OR of the two bit planes and implication a three-operation formula (eq. (129)); with vectors stored as two bit planes (eq. (130)) a whole vector of ternary values is processed per instruction.", at = "pf1a:p31", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.31" }
@@ -19,3 +19,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Three-valued_logic", match = "broadMatch", standing = "observed", evidence = "'Three-valued logic' is the enwiki sitelink of Q185443 in the Wikidata wbgetentities answer of 2026-12-08 (research/crosswalk/pf1a-facets-second-reader/data/wd-0.json) (the Wikipedia API refused this run); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.31: Lukasiewicz's three-valued logic of false, maybe and true, whose operations the two-bit encodings evaluate; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

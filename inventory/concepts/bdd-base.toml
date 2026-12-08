@@ -3,7 +3,7 @@ label = "BDD base (shared BDD)"
 aliases = ["shared BDD", "multi-rooted BDD", "BDD base"]
 type = "data-structure"
 summary = """A single reduced dag holding the BDDs of several functions f1..fm on the same variables, one node per bead occurring in any of their truth tables, with a root pointer Fj per function; equal subfunctions are the same node, so equality is a pointer test."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "The base for {f1, ..., fm} contains one node for every bead of any fj's truth table and m root pointers Fj; the BDD of fj is everything reachable from Fj; Fj is reachable from Fi iff fj is a subfunction of fi. Because the base is reduced, two functions or subfunctions are equal iff they are the same node (p.23).", at = "pf1b:p13", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.13" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "broadMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD base is a shared, multi-rooted BDD; the item is binary decision diagrams in general; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.13 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

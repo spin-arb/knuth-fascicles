@@ -3,7 +3,7 @@ label = "Corollary 7.1.3L (binary logarithm needs Omega(log log n) steps)"
 aliases = ["Corollary L (7.1.3)"]
 type = "theorem"
 summary = """Computing floor(lg x) with n-bit broadword chains, n = d 2^d > 2, needs more than lg d steps that are not shifts."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "Statement (pf1a p.25): if n = d 2^d > 2, every n-bit broadword chain that computes lambda x for 0 < x < 2^n has more than lg d steps that are not shifts; the proof of Theorem R carries over. Brodal's Algorithm B (O(log log n) steps) shows the order is right.", at = "pf1a:p25", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.25" }
@@ -18,3 +18,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_logarithm", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q581168 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a lower bound for computing floor(lg x), the binary logarithm; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_logarithm re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1a p.22 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

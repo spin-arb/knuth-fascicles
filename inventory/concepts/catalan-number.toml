@@ -4,7 +4,7 @@ aliases = ["C_n", "Catalan sequence"]
 type = "sequence"
 summary = """C_n = binom(2n,n)/(n+1), the number of n-node forests, n-node binary trees and nested strings of n parenthesis pairs; 7.2.1.6 recalls its generating function and asymptotics and uses them to analyse every generator in the section."""
 defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
-occurs_in = []
+occurs_in = ["pf4b:7.2.1.7"]
 content = [
   { kind = "formula", text = "C_n = binom(2n,n)/(n+1) = binom(2n,n) - binom(2n,n-1); values 1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862, 16796, 58786, 208012, 742900 for n = 0..13 (proved earlier as Eq. 2.3.4.4-(14)).", at = "pf4a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.10; eq. (15)" },
   { kind = "formula", text = "C_n = 4^n/(sqrt(pi) n^{3/2}) (1 - 9/(8n) + 145/(128n^2) - 1155/(1024n^3) + 36939/(32768n^4) + O(n^-5)); hence C_{n-k}/C_n = 4^-k (1 + 3k/(2n) + O(k^2/n^2)) for |k| <= n/2, and C_{n-1}/C_n = (n+1)/(4n-2) exactly.", at = "pf4a:p10", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.10; eqs. (16)-(17); R: remainder times n^5 stays near -1.13 for n = 50, 100, 1000" },
@@ -28,3 +28,4 @@ facets = [
 ]
 merged_into = ""
 # printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

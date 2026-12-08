@@ -20,7 +20,7 @@ figures = [
 tables = []
 exercises = { count = 7, ranges = ["1-7"], numbering_gaps = 0, recommended = 2, sets = [{ set = 1, page = "72", first = 1 }], sidecar = "inventory/units/v1f1/1.4.2´.exercises.tsv" }
 defines = ["coroutine"]
-uses = ["subroutine", "mmix-register-stack", "mmixal"]
+uses = ["subroutine", "mmix-register-stack", "mmixal", "mmix-computer", "mmix-timing-model"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = ["chapter 10", "chapter 8", "section 1.4.1´", "section 2.2.5"]
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc1.ps.gz", "research/inventory/v1f1-mmix-draft/LOG.md"]

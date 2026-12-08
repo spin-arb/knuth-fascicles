@@ -4,7 +4,7 @@ aliases = ["discrete probability space", "atomic events"]
 type = "mathematical-object"
 summary = """A finite or countably infinite set of atomic events together with a probability for each, nonnegative and summing to 1; events are subsets and their probability is the sum over their atomic events. MPR's foundation for every probabilistic argument in Volume 4B."""
 defined_in = ["pf5a:mpr"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "definition", text = "A set Omega of atomic events w with 0 <= Pr(w) <= 1 and sum Pr(w) = 1; an event A is a subset of Omega, with Pr(A) = sum over w in A of Pr(w) = sum over Omega of Pr(w)[w in A].", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
   { kind = "example", text = "All shuffles of a 52-card pack, each with probability 1/52!; the event 'the top card is an ace' has probability 1/13.", at = "pf5a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.1" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Probability space", match = "closeMatch", standing = "observed", evidence = "article title confirmed as the enwiki sitelink of Q623472 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q623472 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.1: a finite or countably infinite set of atomic events with probabilities summing to 1, called a probability space; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

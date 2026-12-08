@@ -3,7 +3,7 @@ label = "Quasi-BDD (QDD)"
 aliases = ["QDD"]
 type = "data-structure"
 summary = """A reduced decision diagram in which every root-to-sink path tests all n variables in order: the root branches on x1, every level-k node points to two level-(k+1) nodes (LO = HI allowed), and no two nodes share (LO, HI); its nodes are the distinct subtables of the truth table."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Every function has a unique QDD: root at x1, each node on level k < n branches to two nodes on level k+1, LO and HI may coincide, but distinct nodes have distinct (LO, HI); V fields are redundant and need not be stored. The QDD of <x1x2x3> has 8 nodes, two more than its BDD (eq. (82)).", at = "pf1b:p32", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.32; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'QDD size of <x1x2x3>')" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a QDD is the unreduced-level variant of a BDD, not a subclass of it; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.32 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

@@ -3,7 +3,7 @@ label = "Cyclic redundancy check (CRC-16) by MXOR"
 aliases = ["CRC", "cyclic redundancy check"]
 type = "algorithm"
 summary = """The 16-bit CRC remainder modulo x^16 + x^15 + x^2 + 1 over GF(2), computed a byte at a time with a table or eight bytes at a time with two MXOR matrix products."""
-defined_in = ["pf1a:7.1.3"]
+defined_in = ["pf1a:7.1.3", "v4f1:7.1.3"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Problem (pf1a p.51): append a 16-bit check to n bytes alpha_{n-1}..alpha_0 so that common transmission errors are detected (Peterson and Brown 1961). Read each byte as a polynomial alpha(x) = a7 x^7 + ... + a0 over GF(2) (eq. (179)) and take beta = (alpha_{n-1}(x) x^(8(n-1)) + ... + alpha_0(x)) x^16 mod p(x) with p(x) = x^16 + x^15 + x^2 + 1, as in MP3 (eq. (180)).", at = "pf1a:p51", standing = "observed", evidence = "sources/registry.tsv:fasc1a.ps.gz p.51" },
@@ -20,3 +20,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Cyclic_redundancy_check", match = "broadMatch", standing = "observed", evidence = "'Cyclic redundancy check' is the enwiki sitelink of Q245471 in the Wikidata wbgetentities answer of 2026-12-08 (research/crosswalk/pf1a-facets-second-reader/data/wd-0.json) (the Wikipedia API refused this run); basis read on pf1a (sources/registry.tsv:fasc1a.ps.gz, sha256 9c86bfde…) p.51: cyclic redundancy checking: bytes as polynomials, a 16-bit remainder modulo p(x) = x^16 + x^15 + x^2 + 1 appended to detect transmission errors, sped up with MXOR; match strength is a classification judgement, agreed by a second reader (second reading 2026-12-08, research/crosswalk/pf1a-facets-second-reader); first reading: article title confirmed to exist by the same query (research/inventory/pf1a-bitwise/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

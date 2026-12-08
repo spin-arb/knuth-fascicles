@@ -3,7 +3,7 @@ label = "Read-once function"
 aliases = ["read-once formula", "fanout-free function"]
 type = "mathematical-object"
 summary = """A Boolean function given by a formula using each variable exactly once (x1 alone, or g(x1..xk) o h(x(k+1)..xn) for a binary operator o and read-once g, h); BDD sizes obey exact recurrences and an optimum variable order is found in O(n) steps."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "f is read-once if n = 1 and f = x1, or f = g(x1..xk) o h(x(k+1)..xn) with o one of AND, OR, NAND, NOR, the four implication-type operators, XOR, EQUIV, and g, h read-once (operators read on the page image).", at = "pf1b:p44", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.44" },
@@ -21,3 +21,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Read-once_function", match = "exactMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Read-once function' is an article, not a redirect, with wikibase_item=Q25305410 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

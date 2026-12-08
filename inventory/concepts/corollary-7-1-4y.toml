@@ -3,7 +3,7 @@ label = "Corollary Y (BDD base of all product bits)"
 aliases = []
 type = "theorem"
 summary = """For m <= n, the BDD base of all m + n bits of an m-bit by n-bit product has fewer than 3(m + n) 2^(m + (n+1)/2) nodes, far below the 2^(m+n)-order size typical of m + n random functions of m + n variables."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "theorem", text = "If m <= n, B(Z^(1)_{m,n}, ..., Z^(m+n)_{m,n}) < 3(m + n) 2^(m + (n+1)/2).", at = "pf1b:p47", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.47" },
@@ -19,3 +19,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: a BDD-base size bound; the item is the data structure; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.47 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

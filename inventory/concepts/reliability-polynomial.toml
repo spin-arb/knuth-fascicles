@@ -3,7 +3,7 @@ label = "Reliability polynomial (multilinear representation)"
 aliases = ["multilinear representation", "network reliability polynomial", "Boole's law of development"]
 type = "mathematical-object"
 summary = """The unique multilinear integer polynomial F(x1..xn) agreeing with f on 0-1 inputs; evaluated at probabilities it is the probability that f = 1 when each xj is independently 1 with probability pj, and it is computed from the BDD bottom-up by Boole's law of development in O(B(f)) steps."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "Every Boolean f has a unique polynomial F with F = f on {0,1}^n and degree at most 1 in each variable; F has integer coefficients (exercise 7.1.1-12).", at = "pf1b:p9", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.9" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Pseudo-Boolean_function", match = "relatedMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Pseudo-Boolean function' is an article, not a redirect, with wikibase_item=Q7254398 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree with a note: the multilinear representation is a pseudo-Boolean function, so broadMatch would also be defensible (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

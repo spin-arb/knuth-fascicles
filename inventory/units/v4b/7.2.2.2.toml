@@ -141,7 +141,7 @@ tables = [
   { id = "v4b:7.2.2.2:table-7", page = "306", draft_item = "pf6a:7.2.2.2:table-7", standing = "provisional", evidence = "draft pf6a:7.2.2.2:table-7 folio 122; inside segment 7.2.2.2:text:1 (offset +184, observed, 12 anchors); research/inventory/v4b-printed-units/data/items.tsv" },
 ]
 exercises = { count = "unknown", ranges = ["1-526"], sidecar = "inventory/units/v4b/7.2.2.2.exercises.tsv", note = "draft pf6a has 526; err4b names exercises/answers up to 521; every one with a draft counterpart lies on the page the draft numbering predicts (data/anchors.tsv), so the printed numbering agrees with the draft's over the named range; the printed total is not read" }  # range: draft numbering extended by err4b-named numbers; provisional
-defines = []  # concepts are recorded against the draft unit pf6a:7.2.2.2; not restated here
+defines = ["algorithm-7-2-2-2a", "algorithm-7-2-2-2b", "algorithm-7-2-2-2c", "algorithm-7-2-2-2d", "algorithm-7-2-2-2l", "algorithm-7-2-2-2s", "algorithm-7-2-2-2w", "satisfiability-problem"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 uses = []
 cross_refs = []
 standing = "provisional"

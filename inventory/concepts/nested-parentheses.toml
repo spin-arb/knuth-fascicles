@@ -4,7 +4,7 @@ aliases = ["properly nested parentheses", "Dyck words", "balanced parentheses", 
 type = "mathematical-object"
 summary = """A string a1...a2n with n left and n right parentheses in which the kth '(' precedes the kth ')'; 7.2.1.6 uses it as the master encoding of forests and binary trees and gives five equivalent integer encodings (d, z, p, c and matchings) that all run through C_n values."""
 defined_in = ["pf4a:7.2.1.6", "v4f4:7.2.1.6", "v4a:7.2.1.6"]
-occurs_in = []
+occurs_in = ["pf4b:7.2.1.7"]
 content = [
   { kind = "definition", text = "a1...a2n is properly nested iff it has n of each parenthesis and the kth '(' precedes the kth ')' for 1 <= k <= n; with ')' < '(' the lexicographic listing is Algorithm P's order.", at = "pf4a:p2", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.2" },
   { kind = "construction", text = "Forest view: a worm crawling round the forest's periphery writes '(' on passing a node's left edge and ')' on its right edge, so the nodes are the matched pairs, preorder sorts pairs by their '(' and postorder by their ')'.", at = "pf4a:p1", standing = "observed", evidence = "sources/registry.tsv:fasc4a.ps.gz p.1; eqs. (1)-(3)" },
@@ -28,3 +28,4 @@ facets = [
 ]
 merged_into = ""
 # printed v4f4/v4a locators added 2026-12-08 from the draft item alignment and observed page offsets, not a reading of the printed text; standing and basis per locator: research/inventory/printed-v4f4-concept-locators/data/locators.tsv
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

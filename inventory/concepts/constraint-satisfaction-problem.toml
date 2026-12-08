@@ -4,7 +4,7 @@ aliases = ["CSP", "Constraint satisfaction"]
 type = "problem"
 summary = """Find values for variables, each drawn from its own finite domain, so that every constraint (a relation on a subset of the variables, its scope) is satisfied; the subject of Section 7.2.2.3."""
 defined_in = ["pf7a:7.2.2.3", "v4f7:7.2.2.3"]
-occurs_in = []
+occurs_in = ["pf5c:7.2.2.1"]
 content = [
   { kind = "method", text = "Knuth's four general routes to a new CSP: (1) a tailored standalone backtrack program (Algorithm 7.2.2B remains the method of choice for simple or unstructured tasks; refinements such as backmarking, exercise 306); (2) formulate it as an XCC problem and use Section 7.2.2.1's solvers (exercises 4, 44, 69; car sequencing as MCC, exercise 20); (3) formulate it as SAT and use Section 7.2.2.2's solvers, often best when one solution suffices; (4) use a purpose-built CSP solver.", at = "pf7a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.38" },
   { kind = "history", text = "Knuth notes in a footnote that he still turns to Algorithm 7.2.2B about once a month, customising it, after some 60 years of experience.", at = "pf7a:p38", standing = "observed", evidence = "sources/registry.tsv:fasc7a.ps.gz p.38" },
@@ -32,3 +32,4 @@ facets = [
 ]
 merged_into = ""
 # printed v4f7 locator added 2026-12-08 from the printed unit's draft-item alignment or the observed pf7a = v4f7 page identity, not a reading of the printed text; standing and basis per locator: research/inventory/printed-pf7a-concept-locators/data/locators.tsv
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

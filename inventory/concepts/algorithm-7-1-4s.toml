@@ -3,7 +3,7 @@ label = "Algorithm S (Breadth-first synthesis of BDDs)"
 aliases = ["breadth-first BDD synthesis", "BDD calculator engine"]
 type = "algorithm"
 summary = """Replaces the top two BDDs f, g on a sequential stack by the BDD of f op g for any of the 16 binary operators, building meld templates level by level with a small per-level hash table and then reducing them bottom-up in place, using about sixteen bytes per node of the meld."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Pool layout: f in [f0..g0), g in [g0..NTOP), free space above, templates (L, H, LEFT, RIGHT; two node-widths each) growing down from POOLSIZE. op is the operator's 4-bit truth table (op = 6 gives XOR, op = 1 AND). Result: the BDD of f op g in [f0..NTOP). Inputs have s = B+(f) and s' = B+(g) instructions, where B+(f) = B(f) + [f identically 1] (eq. (40)), and V of both sinks is vmax + 1 (eq. (42)).", at = "pf1b:p18", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.18" },
@@ -26,3 +26,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: synthesises BDDs; the item is the data structure; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.18 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

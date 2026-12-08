@@ -20,7 +20,7 @@ figures = []
 tables = []
 exercises = { count = 0, ranges = [] }  # none printed at this level
 defines = []  # concept records: research/inventory/concepts-graph-traversal-matching; heading only: nothing defined at this level
-uses = []
+uses = ["graph"]  # derived from and checked against the concept records (research/inventory/unit-concept-backfill/)
 cross_refs = []
 standing = "observed"
 evidence = ["sources/registry.tsv:fasc12a.ps.gz", "research/inventory/prefascicles-8b-9c-12a-14a/LOG.md"]

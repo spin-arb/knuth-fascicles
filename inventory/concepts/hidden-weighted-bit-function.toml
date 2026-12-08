@@ -3,7 +3,7 @@ label = "Hidden weighted bit function h_n"
 aliases = ["HWB", "h_n", "hidden weighted bit"]
 type = "mathematical-object"
 summary = """Bryant's 'navel-gazing' multiplexer h_n(x) = x_{nu x} (with x0 = 0), whose BDD is exponential under every variable ordering (Theorem B) yet only about 2^(0.2029n) under the best known one; in the standard order B(h_n) grows like the plastic constant to the n."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "h_n(x1..xn) = x_{x1+...+xn} = x_{nu x}, with x0 = 0 (eq. (88)); h4 has truth table 0000 0111 1001 1011.", at = "pf1b:p33", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.33; recomputed by research/inventory/pf1b-bdd/tools/verify_numbers.py (line 'truth table of h4')" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Plastic_ratio", match = "relatedMatch", standing = "observed", evidence = "article title confirmed to exist by the same query (research/inventory/pf1b-bdd/data/wikidata-enwiki-titles-2026-12-04.json); match strength is a judgement; match strength is a classification judgement; second reading 2026-12-08 (classification-crosswalk--prefascicle-facets-second-reader): page 'Plastic ratio' is an article, not a redirect, with wikibase_item=Q2345603 (Wikipedia pageprops 2026-12-08, research/crosswalk/prefascicle-facets-second-reader/data/wp-0.json); match judged agree (research/crosswalk/prefascicle-facets-second-reader/data/judgements.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

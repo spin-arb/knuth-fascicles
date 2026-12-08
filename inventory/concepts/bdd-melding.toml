@@ -3,7 +3,7 @@ label = "Melding of BDDs"
 aliases = ["meld", "product of BDDs", "apply operation (product construction)"]
 type = "technique"
 summary = """The product of two decision diagrams: the meld of nodes (v,l,h) and (v',l',h') branches on min(v, v') and melds the corresponding children; the melded diagram represents the ordered pair (f, g), and mapping its four sinks to constants and reducing yields any binary Boolean combination of f and g."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "definition", text = "For nodes alpha = (v,l,h), alpha' = (v',l',h') not both sinks: alpha meld alpha' = (v, l meld l', h meld h') if v = v'; (v, l meld alpha', h meld alpha') if v < v'; (v', alpha meld l', alpha meld h') if v > v' (eq. (37)).", at = "pf1b:p16", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.16" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: the product construction of BDDs; the item is the data structure; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.16 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

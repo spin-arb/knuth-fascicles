@@ -3,7 +3,7 @@ label = "Algorithm B (Solutions of maximum weight)"
 aliases = ["BDD max-weight solution"]
 type = "algorithm"
 summary = """Solves the linear Boolean programming problem on a BDD bottom-up: the best weight below each node is the better of its LO child and its HI child plus the branching variable's weight, with the positive weights of skipped variables added in; then reads off an optimal x top-down."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: BDD instructions I(s-1)..I0 for f (s > 1) and integer weights w1..wn. Output: x with f(x) = 1 maximising w1x1 + ... + wnxn. Uses m1..m(s-1), W1..W(n+1) and bits t2..t(s-1).", at = "pf1b:p7", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.7" },
@@ -24,3 +24,4 @@ facets = [
   { scheme = "wikipedia", code = "en:Binary_decision_diagram", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q864155 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: an algorithm on a BDD; the item is the data structure; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:Binary_decision_diagram re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.7 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

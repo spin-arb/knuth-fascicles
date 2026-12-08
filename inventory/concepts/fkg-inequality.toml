@@ -4,7 +4,7 @@ aliases = ["Fortuin-Kasteleyn-Ginibre inequality", "positive correlation of mono
 type = "theorem"
 summary = """For a distribution mu on subsets with mu(S) mu(T) <= mu(S union T) mu(S intersect T), any two set functions that both increase (or both decrease) under inclusion are nonnegatively correlated, and one increasing with one decreasing are nonpositively correlated. MPR names it the most significant expectation inequality for the book and proves it from the four functions theorem."""
 defined_in = ["pf5a:mpr"]
-occurs_in = []
+occurs_in = ["pf6a:7.2.2.2"]
 content = [
   { kind = "theorem", text = "If mu(S) >= 0, mu(S) mu(T) <= mu(S union T) mu(S intersect T) for all S, T, and the union of the supported sets is finite, then f and g both monotone increasing under inclusion imply E(fg) >= (E f)(E g); both decreasing gives the same; one increasing and one decreasing reverses it.", at = "pf5a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 61(a),(b))" },
   { kind = "theorem", text = "The lattice condition need only be checked on neighbouring sets R + s, R + t, provided the supported sets are closed under union and intersection and connected by single-element chains.", at = "pf5a:p17", standing = "observed", evidence = "sources/registry.tsv:fasc5a.ps.gz p.17 (exercise 61(c), continuing on p.18)" },
@@ -29,3 +29,4 @@ facets = [
   { scheme = "wikipedia", code = "en:FKG inequality", match = "exactMatch", standing = "observed", evidence = "article title confirmed as the enwiki sitelink of Q1784730 by the Wikidata Query Service, 2026-12-08 (research/crosswalk/mpr-first-placements/data/wikidata-enwiki-titles-2026-12-08.json); match strength is a judgement: as for the Wikidata facet; second reading 2026-12-08, research/crosswalk/mpr-facets-second-reader: title confirmed as the enwiki sitelink of Q1784730 in this reader's Wikidata Query Service answer (research/crosswalk/mpr-facets-second-reader/data/wikidata-items-2026-12-08.json); read on pf5a (sources/registry.tsv:fasc5a.ps.gz, sha256 81293c62…, fetched afresh, digest checked) p.17: the FKG inequality (Fortuin, Kasteleyn, Ginibre) for set functions, from the four functions theorem; p.5 calls it the book's most significant expectation inequality; match judged agree (match strength remains a classification judgement)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv

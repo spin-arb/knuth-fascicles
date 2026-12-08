@@ -3,7 +3,7 @@ label = "Algorithm C (Count solutions)"
 aliases = ["BDD model counting", "#SAT on a BDD"]
 type = "algorithm"
 summary = """Counts the solutions of f(x) = 1 from its BDD in sequential form, bottom-up: ck, the number of 1s in node k's bead, is the sum of its children's counts scaled by powers of 2 for skipped variables."""
-defined_in = ["pf1b:7.1.4"]
+defined_in = ["pf1b:7.1.4", "v4f1:7.1.4"]
 occurs_in = []
 content = [
   { kind = "contract", text = "Input: the BDD of f as instructions I(s-1)..I0. Output: |f|, the number of x with f(x) = 1, and c0..c(s-1), ck the number of 1s in the bead of Ik.", at = "pf1b:p5", standing = "observed", evidence = "sources/registry.tsv:fasc1b.ps.gz p.5" },
@@ -26,3 +26,4 @@ facets = [
   { scheme = "wikipedia", code = "en:♯SAT", match = "relatedMatch", standing = "observed", evidence = "enwiki sitelink of Wikidata Q7490283 (research/crosswalk/wikidata-oeis-7-1-boolean/data/items-20261208.json); same match as the item: counts the solutions of f(x) = 1 from a BDD, the #SAT problem for a BDD-represented function; second reading 2026-12-08 (classification-crosswalk--wikidata-oeis-7-1-boolean-second-reader): title en:♯SAT re-read as the enwiki sitelink of the paired item in this reader's Wikidata Query Service answer of 2026-12-08 (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/wikidata-items-2026-12-08.json); pages read: pf1b p.5 (data/probe.txt); match judged agree; match strength is a classification judgement (research/crosswalk/wikidata-oeis-7-1-boolean-second-reader/data/facet-verdicts.tsv)" }
 ]
 merged_into = ""
+# locators mirrored 2026-12-08 from unit records' defines/uses lists, not a new reading; standing and basis per locator: research/inventory/unit-concept-backfill/data/mirrored.tsv
