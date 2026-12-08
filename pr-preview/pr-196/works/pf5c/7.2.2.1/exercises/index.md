@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | ▸ [1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-1) | 60 | `M25` | 120 | attribution-wanted | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.60; answer p.120 |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-148) | 79 | `24` | 162 | attribution-wanted | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.79; answer p.162 |
 | [149](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-149) | 79 | `M22` | 162 |  | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.79; answer p.162 |
 | [150](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-150) | 79 | `23` | 162 |  | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.79; answer p.162 |
+
+## Exercises 151–300
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | ▸ [151](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-151) | 79 | `30` | 163 |  | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.79; answer p.163 |
 | [152](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-152) | 79 | `30` | 163 | unsolved-in-answer;attribution-wanted | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.79; answer p.163 |
 | [153](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-153) | 80 | `25` | 164 |  | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.80; answer p.164 |
@@ -308,6 +315,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | ▸ [298](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-298) | 95 | `22` | 198 |  | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.95; answer p.198 |
 | [299](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-299) | 95 | `39` | 198 |  | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.95; answer p.198 |
 | ▸ [300](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-300) | 95 | `23` | 198 | attribution-wanted | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.95; answer p.198 |
+
+## Exercises 301–450
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [301](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-301) | 96 | `25` | 199 | attribution-wanted | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.96; answer p.199 |
 | [302](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-302) | 96 | `26` | 200 |  | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.96; answer p.200 |
 | ▸ [303](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf5c/7.2.2.1/exercises/#ex-303) | 96 | `HM35` | 200 | attribution-wanted(d) | (observed) | [fasc5c.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc5c-ps-gz) p.96; answer p.200 |

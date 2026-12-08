@@ -21,4 +21,10 @@ Title, parent and printed span from the Volume 2 contents pages (scan pinned as 
 |---|---|
 | pf1a [§7.1.3 Bitwise tricks and techniques](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/pf1a/7.1.3/) | section 3.3 |
 
+## Errata
+
+| Erratum | Kind | Date | Item | Nature | Summary | Standing |
+|---|---|---|---|---|---|---|
+| [`all2-prepre.ps.gz:33`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all2-prepre-ps-gz-33) Page 41 line 14 (21 Jan 2009) | amendment | 2009-01-21 | v2:p41:l14 | history | Donald C. Rehkopf is credited alongside the fictional Dr. I. J. Matrix. | (provisional) |
+
 ← [§3.2.2 Other Methods](@works/v2/3.2.2/) · [v2 contents](@works/v2/#contents) · [§3.3.1 General Test Procedures for Studying Random Data](@works/v2/3.3.1/) →

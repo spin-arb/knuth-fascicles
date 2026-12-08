@@ -20,5 +20,8 @@ Title, parent and printed span from the Volume 2 contents pages (scan pinned as 
 | Erratum | Kind | Date | Item | Nature | Summary | Standing |
 |---|---|---|---|---|---|---|
 | [`all2-pre.ps.gz:17`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all2-pre-ps-gz-17) Page 24 in the line before (4) (14 May 2016) | amendment | 2016-05-14 | v2:p24 | math | Just before display (4) on potency, the integer s is the least positive integer with the property. | (observed) |
+| [`all2-prepre.ps.gz:24`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all2-prepre-ps-gz-24) Page 24 between lines 1 and 2 (13 Jan 1998) | improvement | 1998-01-13 | v2:p24 | typo | A spurious dot near the left margin between lines 1 and 2 is removed. | (observed) |
+| [`all2-prepre.ps.gz:25`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all2-prepre-ps-gz-25) Page 26 new copy for exercise 8 (27 Feb 2004) | amendment | 2004-02-27 | v2:3.2.1.3:ex-8 | exercise | Exercise 8's description is rewritten: Y_n = floor(20 X_n / 2^35), triples of consecutive values should cover all 8000 possibilities nearly uniformly, but in a million trials many never occurred. | (observed) |
+| [`all2-prepre.ps.gz:359`](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/errata/#all2-prepre-ps-gz-359) Page 551 replacement for line 2 (27 Feb 2004) | amendment | 2004-02-27 | v2:p551 | answer | Line 2 of p.551 is replaced by an approximate recurrence for Y_{n+2} mod 20 with error terms, matching the rewritten exercise 3.2.1.3-8 of the same day. | (provisional) |
 
 ← [§3.2.1.2 Choice of multiplier](@works/v2/3.2.1.2/) · [v2 contents](@works/v2/#contents) · [§3.2.2 Other Methods](@works/v2/3.2.2/) →

@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | [1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/exercises/#ex-1) | 259 | – | 621 |  | (provisional) | ex folio 57 +202 (7.1.4:text:1); ans folio 79 +542 (7.1.4:answers:1); data/items.tsv |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/exercises/#ex-148) | 269 | – | 648-649 |  | (provisional) | ex folio 67 +202 (7.1.4:text:1); ans folio 106, between 7.1.4:answers:2 and 7.1.4:answers:3, bracketed; data/items.tsv |
 | [149](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/exercises/#ex-149) | 269 | – | 648-649 |  | (provisional) | ex folio 67 +202 (7.1.4:text:1); ans folio 106, between 7.1.4:answers:2 and 7.1.4:answers:3, bracketed; data/items.tsv |
 | [150](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/exercises/#ex-150) | 269 | – | 648-649 |  | (provisional) | ex folio 67 +202 (7.1.4:text:1); ans folio 106, between 7.1.4:answers:2 and 7.1.4:answers:3, bracketed; data/items.tsv |
+
+## Exercises 151–264
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [151](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/exercises/#ex-151) | 269 | – | 648-649 |  | (provisional) | ex folio 67 +202 (7.1.4:text:1); ans folio 106, between 7.1.4:answers:2 and 7.1.4:answers:3, bracketed; data/items.tsv |
 | [152](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/exercises/#ex-152) | 269 | – | 648-650 |  | (provisional) | ex folio 67 +202 (7.1.4:text:1); ans folio 106, between 7.1.4:answers:2 and 7.1.4:answers:3, bracketed; data/items.tsv |
 | [153](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4a/7.1.4/exercises/#ex-153) | 269 | – | 649-650 |  | (provisional) | ex folio 67 +202 (7.1.4:text:1); ans folio 107, between 7.1.4:answers:2 and 7.1.4:answers:3, bracketed; data/items.tsv |

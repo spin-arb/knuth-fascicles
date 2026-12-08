@@ -6,6 +6,8 @@ Source page: https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/
 
 Locators only: page, rating and answer page. The exercises' text and answers are Knuth's and are not reproduced; read them in [the source](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/#exercises) cited below. Ratings are Knuth's: the number is difficulty (00 immediate to 50 unsolved research), M marks mathematical and HM higher-mathematical exercises. ▸ marks Knuth's recommended exercises.
 
+## Exercises 1–150
+
 | No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
 |---|---|---|---|---|---|---|
 | ▸ [1](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/exercises/#ex-1) | 52 | `15` | 149 |  | (provisional) | pf1a:7.1.3:ex-1 [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc1a-ps-gz) p.52 + 0; answer p.71 + 78 |
@@ -158,6 +160,11 @@ Locators only: page, rating and answer page. The exercises' text and answers are
 | [148](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/exercises/#ex-148) | 64 | `M21` | 172 |  | (provisional) | pf1a:7.1.3:ex-148 [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc1a-ps-gz) p.64 + 0; answer p.94 + 78 |
 | ▸ [149](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/exercises/#ex-149) | 64 | `23` | 172 |  | (provisional) | pf1a:7.1.3:ex-149 [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc1a-ps-gz) p.64 + 0; answer p.94 + 78 |
 | ▸ [150](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/exercises/#ex-150) | 64 | `25` | 173 |  | (provisional) | pf1a:7.1.3:ex-150 [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc1a-ps-gz) p.64 + 0; answer p.95 + 78 |
+
+## Exercises 151–218
+
+| No. | Page | Rating | Answer p. | Marks | Standing | Evidence |
+|---|---|---|---|---|---|---|
 | [151](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/exercises/#ex-151) | 64 | `22` | 173 |  | (provisional) | pf1a:7.1.3:ex-151 [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc1a-ps-gz) p.64 + 0; answer p.95 + 78 |
 | [152](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/exercises/#ex-152) | 64 | `M21` | 173 |  | (provisional) | pf1a:7.1.3:ex-152 [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc1a-ps-gz) p.64 + 0; answer p.95 + 78 |
 | ▸ [153](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/works/v4f1/7.1.3/exercises/#ex-153) | 64 | `M20` | 173 |  | (provisional) | pf1a:7.1.3:ex-153 [fasc1a.ps.gz](https://spin-arb.github.io/knuth-fascicles/pr-preview/pr-196/sources/#src-fasc1a-ps-gz) p.64 + 0; answer p.95 + 78 |
