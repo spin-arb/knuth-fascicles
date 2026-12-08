@@ -18,6 +18,7 @@ err3-1e resolved 8 December (research/errata/err3-1e-resolution: 705 of 705 rows
 err1-2e resolved 8 December (research/errata/err1-2e-resolution: 507 of 507 rows in v1e2 units by named anchors; only 7 anchors, so 280 rows at work level). All three archival files are resolved; remaining: the four current-edition lists.
 err1-2e placed by section 8 December (research/errata/err1-2e-answer-pairing): a free 2nd-edition contents scan (HeBIS, registry v1e2-contents-scan) places the text rows; 141 of 217 answer rows paired or sandwiched into sections. err3-1e may yield to the same route if a 1st-edition Volume 3 contents scan exists.
 all2-pre resolved 8 December (research/errata/all2-pre-resolution: 165 of 165 rows, 128 observed, 37 provisional; 54 Volume 2 answer anchors). Remaining: all2-prepre, all3-prepre, all3-pre.
+err2-2e incorporation 8 December (research/errata/v2e2-v3e1-incorporation: 704 bugs and amendments in the 3rd edition by Knuth's catalogue note, tested against Appendix C; err3-1e left unknown, its Appendix C test failed on one answer algorithm).
 """
 why = """
 Volumes 2 and 3 have only their post-2021 errata resolved, so fifteen years of changes to two whole volumes are invisible to the inventory.
