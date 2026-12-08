@@ -11,4 +11,4 @@ question = "Mirror the printed locators added by printed-mcr-concept-locators in
 draws_on = ["research/inventory/unit-concept-backfill@86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"]
 checkpoint = "claude/project-thread-ayj41j"
 base = "86af5b65311fc5bdc5ea2c9ac3f74ce5f8f115bb"
-released = false
+released = true
