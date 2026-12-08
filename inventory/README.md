@@ -273,6 +273,22 @@ knowledge:
 A second participant may raise `provisional` to `observed` only by checking the primary source,
 and records who did so in its delta, not in the record.
 
+**A placement readers reject is withdrawn, not kept with a weaker standing.** There is no
+`withdrawn` or `rejected` standing: an export consumer reading `provisional` would still take the
+placement as a candidate. When two readers, in separate readings, each judge a facet's code outside
+the concept's subject (no SKOS match holds, `relatedMatch` included, against the authority's own
+label and scope note and the record's located content), the participant settling it removes the
+facet from `facets`. Before removing it, the investigation that withdraws it copies the facet line
+verbatim, with the reason, into its own append-only record (a `withdrawals.tsv`), and its delta
+names each withdrawal, so the history lives with the other evidence rather than in the export.
+One reader's objection is not enough: the facet stays `provisional` with the objection in its
+evidence. An objection that a later reader answers on the merits (for example a containment
+objection against a `relatedMatch`, which asserts only association) is recorded and the facet
+kept. A correction to another code or match is an ordinary edit with the replacement read in the
+pinned authority. Re-adding a withdrawn placement needs a new reading that answers the recorded
+objection and cites the withdrawal. First applied by `research/crosswalk/contested-placements/`
+(8 December 2026).
+
 ## Errata records: `errata/<errata-source>/<page-range>.tsv`
 
 Knuth's errata TeX files (`sources/knuth/errata/*.textxt`, vendored unmodified, as their headers

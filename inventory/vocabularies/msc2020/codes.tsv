@@ -18,7 +18,7 @@ code	text	concepts_using
 05A15	Exact enumeration problems, generating functions	algorithm-7-1-4c,algorithm-7-2-1-6p,algorithm-7-2-1-6u,algorithm-7-2-2-1n,algorithm-7-2-2-4e,ballot-number,boolean-function-classification,catalan-number,indecomposable-set-partition,mobius-polynomial-of-graph,morse-code-sequence,multiset-combination,n-queens-problem,nested-parentheses,schroder-tree,theorem-7-2-1-3n,theorem-7-2-2-2f,trace-monoid,transfer-matrix-method,zero-suppressed-decision-diagram
 05A16	Asymptotic enumeration	catalan-number,theorem-7-2-1-4e,worm-walk
 05A17	Combinatorial aspects of partitions of integers	algorithm-7-2-1-4p,algorithm-7-2-1-7n,boscovich-partition-algorithm,conjugate-partition,ferrers-diagram,integer-partition,majorization,multiset-combination,multiset-partition,partition-function,partition-gray-code,partition-into-m-parts,theorem-7-2-1-4c,theorem-7-2-1-4s,wallis-factorization-algorithm
-05A18	Partitions of sets	algorithm-7-2-1-5h,family-algebra,genji-ko,indecomposable-set-partition,kreweras-lattice,multiset-partition,random-set-partition,restricted-growth-string,set-partition,set-partition-gray-code,wallis-factorization-algorithm
+05A18	Partitions of sets	algorithm-7-2-1-5h,genji-ko,indecomposable-set-partition,kreweras-lattice,multiset-partition,random-set-partition,restricted-growth-string,set-partition,set-partition-gray-code,wallis-factorization-algorithm
 05A19	Combinatorial identities, bijective combinatorics	raney-cycle-lemma,theorem-7-2-2-2f
 05A20	Combinatorial inequalities	four-functions-theorem
 05A30	\(q\)-calculus and related topics	theorem-7-2-1-4c
@@ -72,8 +72,6 @@ code	text	concepts_using
 11B73	Bell and Stirling numbers	bell-number,stirling-subset-number
 11B83	Special sequences and polynomials	catalan-number
 11C08	Polynomials in number theory	combinatorial-nullstellensatz
-11D88	\(p\)-adic and power series fields	two-adic-integers
-11E95	\(p\)-adic theory	two-adic-integers
 11F20	Dedekind eta function, Dedekind sums	theorem-7-2-1-4d
 11K45	Pseudo-random numbers; Monte Carlo methods	lagged-generator-stream-separation,ran-array-generator,subtractive-lagged-fibonacci-generator
 11P81	Elementary theory of partitions	integer-partition
@@ -110,7 +108,7 @@ code	text	concepts_using
 65C10	Random number generation in numerical analysis	lagged-generator-stream-separation,ran-array-generator,subtractive-lagged-fibonacci-generator
 65D17	Computer-aided design (modeling of curves and surfaces)	squine
 65G50	Roundoff error	floating-point-rounding,online-mean-and-variance
-65Y04	Numerical algorithms for computer arithmetic, etc.	floating-point-rounding
+65Y04	Numerical algorithms for computer arithmetic, etc.	floating-point-rounding,leading-digit-quotient-estimate,multiple-precision-division,theorem-4-3-1b,two-leading-digit-quotient-estimate
 68M01	General theory of computer systems	mmix-computer
 68M07	Mathematical problems of computer architecture	branchless-computation,endianness,mmix-computer,mmix-interrupts,mmix-register-stack,mmix-simulator,mor-mxor-instructions,permutation-network
 68M20	Performance evaluation, queueing, and scheduling in the context of computer systems	mmix-timing-model

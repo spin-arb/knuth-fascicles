@@ -1,0 +1,5 @@
+SELECT ?item ?itemLabel ?itemDescription ?title WHERE {
+  VALUES ?item { wd:Q11091745 wd:Q113127691 wd:Q1242402 wd:Q1288707 wd:Q1425564 wd:Q1434353 wd:Q1539564 wd:Q1622794 wd:Q17104952 wd:Q1747439 wd:Q176623 wd:Q1784133 wd:Q1784730 wd:Q19600404 wd:Q1972209 wd:Q2027347 wd:Q2120628 wd:Q2410467 wd:Q249514 wd:Q255166 wd:Q2718608 wd:Q327069 wd:Q3333679 wd:Q36938 wd:Q3707378 wd:Q3711841 wd:Q4695203 wd:Q5158328 wd:Q517378 wd:Q5178037 wd:Q518131 wd:Q534112 wd:Q591254 wd:Q623472 wd:Q625303 wd:Q7098950 wd:Q7443739 wd:Q772232 wd:Q842436 wd:Q865360 wd:Q937458 }
+  OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}

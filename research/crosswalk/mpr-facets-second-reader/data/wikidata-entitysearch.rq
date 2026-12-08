@@ -1,0 +1,10 @@
+SELECT ?search ?item ?itemLabel ?itemDescription ?enwiki WHERE {
+  VALUES ?search { "submartingale" "supermartingale" }
+  SERVICE wikibase:mwapi {
+    bd:serviceParam wikibase:endpoint "www.wikidata.org"; wikibase:api "EntitySearch";
+                    mwapi:search ?search; mwapi:language "en".
+    ?item wikibase:apiOutputItem mwapi:item.
+  }
+  OPTIONAL { ?enwiki schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
