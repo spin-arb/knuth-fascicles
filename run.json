@@ -5,11 +5,11 @@
   "custodian": "7f43cbeecfec0b55",
   "custody_deadline": "2026-12-09T04:18:29Z",
   "mode": "swarm",
-  "reason": "pref swarm 8 active: peers 2 (#212 merged e8b37684), 5 (#213 merged 00178df5), 1 (durable handoff PR #215 at 52b5201c + wait ref 572ef9a1), and 3 (durable handoff PR #211 at b2caf64f + wait ref 2b574a0d) retired after hold release, own-clone depart exit 0, and physical kill; 4 peers still active; native archives=0; verified terminal retirements=4 (own-clone physical retirement); outstanding custody=4",
+  "reason": "pref swarm 8 active: peers 2 (#212 merged e8b37684), 5 (#213 merged 00178df5), 1 (handoff PR #215 at 52b5201c + wait 572ef9a1), 3 (handoff PR #211 at b2caf64f + wait 2b574a0d), and 6 (handoff PR #214 at 7d3f4227 + wait 410cc495, incident 2026-12-09T030100Z-a7c4e2.md) retired after hold release, own-clone depart exit 0, and physical kill; 3 peers still active; native archives=0; verified terminal retirements=5 (own-clone physical retirement); outstanding custody=3",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-09T02:18:29Z",
   "state": "active",
   "unarchived": 8,
-  "updated_at": "2026-12-09T03:00:57Z"
+  "updated_at": "2026-12-09T03:03:54Z"
 }
