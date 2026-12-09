@@ -1,0 +1,53 @@
+claim_id	source_ref	description
+E15:graph	pf6a p.186 ans 15	For n=3..30, G_n has N=n(n+1) vertices, 3N-6 edges, simple, connected, every edge in a triangle
+E16:cliques-n3	pf6a p.186 ans 16; err4f6.textxt:110	4-cliques in G_3 (pf6a originally scoped uniqueness to n>=5; err4f6.textxt:110 amended to all n>=3)
+E16:cliques-n4	pf6a p.186 ans 16; err4f6.textxt:110	4-cliques in G_4 (pf6a originally scoped uniqueness to n>=5; err4f6.textxt:110 amended to all n>=3)
+E16:cliques-n5..30	pf6a p.186 ans 16; err4f6.textxt:110	Unique 4-clique {(0,n-2),(0,n-1),(1,n-1),(n,n-1)} for 5<=n<=30 and induced-cycle neighborhoods
+E18:coloring-n4..60	pf6a p.187 ans 18	Explicit 4-coloring construction valid for 4<=n<=60 with exact printed color distribution formula
+E18:uniq-bryant-g10	pf6a p.7 text	Bryant's 4-coloring of G_10 with a color class of size 7 is unique up to color permutation
+E18:uniq-mis-n6	pf6a p.187 ans 18	Maximum independent set count in G_6 (conjecture restricts uniqueness to n=0 mod 6, n>6)
+E18:uniq-mis-n12	pf6a p.187 ans 18	Maximum independent set of G_12 is unique (size 50)
+E19:h(3)	pf6a p.188 ans 19	Maximum double-colored vertices h(3) in G_3
+E19:h(4)	pf6a p.188 ans 19	Maximum double-colored vertices h(4) in G_4
+E19:h(5)	pf6a p.188 ans 19	Maximum double-colored vertices h(5) in G_5
+E19:h(6)	pf6a p.188 ans 19; err4b.textxt:205	Maximum double-colored vertices h(6) in G_6
+E19:h(7)	pf6a p.188 ans 19	Maximum double-colored vertices h(7) in G_7
+E19:h(8)	pf6a p.188 ans 19	Maximum double-colored vertices h(8) in G_8
+E19:h(9)	pf6a p.188 ans 19	Maximum double-colored vertices h(9) in G_9
+E19:h(10)	pf6a p.188 ans 19	Maximum double-colored vertices h(10) in G_10
+E17:f(3)	pf6a p.187 ans 17	Minimum color-class size f(3) over proper 4-colorings of G_3
+E17:f(4)	pf6a p.187 ans 17	Minimum color-class size f(4) over proper 4-colorings of G_4
+E17:f(5)	pf6a p.187 ans 17	Minimum color-class size f(5) over proper 4-colorings of G_5
+E17:f(6)	pf6a p.187 ans 17	Minimum color-class size f(6) over proper 4-colorings of G_6
+E17:f(7)	pf6a p.187 ans 17	Minimum color-class size f(7) over proper 4-colorings of G_7
+E17:f(8)	pf6a p.187 ans 17	Minimum color-class size f(8) over proper 4-colorings of G_8
+E17:f(9)	pf6a p.187 ans 17	Minimum color-class size f(9) over proper 4-colorings of G_9
+E17:f(10)	pf6a p.187 ans 17	Minimum color-class size f(10) over proper 4-colorings of G_10
+E17:f(11)	pf6a p.187 ans 17	Minimum color-class size f(11) over proper 4-colorings of G_11
+E17:f(12)	pf6a p.187 ans 17	Minimum color-class size f(12) over proper 4-colorings of G_12
+E17:f(13)	pf6a p.187 ans 17	Minimum color-class size f(13) over proper 4-colorings of G_13
+E17:f(14)	pf6a p.187 ans 17	Minimum color-class size f(14) over proper 4-colorings of G_14
+E17:f(15)	pf6a p.187 ans 17	Minimum color-class size f(15) over proper 4-colorings of G_15
+E17:f(16)	pf6a p.187 ans 17	Minimum color-class size f(16) over proper 4-colorings of G_16
+E17:g(3)=alpha(3)	pf6a p.187 ans 17-18	Maximum color-class size g(3) and independence number alpha(G_3)
+E17:g(4)=alpha(4)	pf6a p.187 ans 17-18	Maximum color-class size g(4) and independence number alpha(G_4)
+E17:g(5)=alpha(5)	pf6a p.187 ans 17-18	Maximum color-class size g(5) and independence number alpha(G_5)
+E17:g(6)=alpha(6)	pf6a p.187 ans 17-18	Maximum color-class size g(6) and independence number alpha(G_6)
+E17:g(7)=alpha(7)	pf6a p.187 ans 17-18	Maximum color-class size g(7) and independence number alpha(G_7)
+E17:g(8)=alpha(8)	pf6a p.187 ans 17-18	Maximum color-class size g(8) and independence number alpha(G_8)
+E17:g(9)=alpha(9)	pf6a p.187 ans 17-18	Maximum color-class size g(9) and independence number alpha(G_9)
+E17:g(10)=alpha(10)	pf6a p.187 ans 17-18	Maximum color-class size g(10) and independence number alpha(G_10)
+E17:g(11)=alpha(11)	pf6a p.187 ans 17-18	Maximum color-class size g(11) and independence number alpha(G_11)
+E17:g(12)=alpha(12)	pf6a p.187 ans 17-18	Maximum color-class size g(12) and independence number alpha(G_12)
+E17:g(13)=alpha(13)	pf6a p.187 ans 17-18	Maximum color-class size g(13) and independence number alpha(G_13)
+E17:g(14)=alpha(14)	pf6a p.187 ans 17-18	Maximum color-class size g(14) and independence number alpha(G_14)
+E17:g(15)=alpha(15)	pf6a p.187 ans 17-18	Maximum color-class size g(15) and independence number alpha(G_15)
+E17:g(16)=alpha(16)	pf6a p.187 ans 17-18	Maximum color-class size g(16) and independence number alpha(G_16)
+E20:count4(3)	pf6a p.188 ans 20	Number of proper 4-colorings of G_3 modulo 4! (4-clique fixed)
+E20:count4(4)	pf6a p.188 ans 20	Number of proper 4-colorings of G_4 modulo 4! (4-clique fixed)
+E20:count4(5)	pf6a p.188 ans 20	Number of proper 4-colorings of G_5 modulo 4! (4-clique fixed)
+E20:count4(6)	pf6a p.188 ans 20	Number of proper 4-colorings of G_6 modulo 4! (4-clique fixed)
+E20:count4(7)	pf6a p.188 ans 20	Number of proper 4-colorings of G_7 modulo 4! (4-clique fixed)
+E20:count4(8)	pf6a p.188 ans 20	Number of proper 4-colorings of G_8 modulo 4! (4-clique fixed)
+E20:count4(9)	pf6a p.188 ans 20	Number of proper 4-colorings of G_9 modulo 4! (4-clique fixed)
+E20:count4(10)	pf6a p.188 ans 20	Number of proper 4-colorings of G_10 modulo 4! (4-clique fixed)
