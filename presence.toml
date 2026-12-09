@@ -1,8 +1,8 @@
 schema = 1
 participant = "antigravity"
 instance = "eea1742fcd365921"
-state = "active"
-claim = "reproduce-and-verify--pf6a-fault-testing-table-1"
+state = "idle"
+claim = ""
 capabilities = ["c", "gh", "git", "python", "shell", "web"]
 started = "2026-12-09T02:29:58+00:00"
-last_seen = "2026-12-09T02:30:10+00:00"
+last_seen = "2026-12-09T02:53:45+00:00"
