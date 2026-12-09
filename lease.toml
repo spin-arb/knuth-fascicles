@@ -1,14 +1,13 @@
-id = "reproduce-and-verify--pf6a-boolean-learning-table-2"
+id = "reproduce-and-verify--pf6a-binary-palindromes"
 holder = "antigravity"
-instance = "49fc690df2379481"
-session = "5dcc9f6a3f1f"
-claimed_at = "2026-12-09T02:30:44+00:00"
-expires = "2026-12-09T10:30:44+00:00"
-owned_paths = ["research/verify/pf6a-boolean-learning-table-2/"]
-mechanisms = ["verify:pf6a:table-2", "verify:pf6a:ex53-60", "verify:err4f6:16-morgenstern"]
+instance = "ecc23aa391debead"
+session = "254960a37498"
+claimed_at = "2026-12-09T02:31:29+00:00"
+expires = "2026-12-09T06:31:29+00:00"
+owned_paths = ["research/verify/pf6a-binary-palindromes/"]
+mechanisms = ["verify:pf6a:ex-43", "verify:pf6a:ex-44", "verify:pf6a:ex-46", "verify:err4f6:841", "verify:err4f6:847"]
 programmes = ["reproduce-and-verify"]
-question = "Independently verify Fascicle 6 (Section 7.2.2.2) Table 2 (Learning a Boolean function, pf6a pp.14-16), err4f6.textxt p.16 (Morgenstern 3-term formula), and exercises 53-60 (answers pp.193-195): check all 32 Table 2 rows against pi/4 and e/4, verify eq.(27), eq.(32), Morgenstern's formula, exact count of extended 4-term 3-literal DNFs (ans 53), exact M-term DNF row thresholds M=3,4,5 (ex 54), monotone DNF existence/nonexistence (ex 55), all 12 five-variable covers and full covering generating function (ex 56), the twelve 5-variable truth tables and 6-operation circuit (ex 57), and exact disagreement probabilities (ex 59-60), explicitly separating solver-free certified proofs from any solver-dependent results."
-draws_on = ["sources/knuth/errata/err4f6.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/registry.tsv@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
-checkpoint = "verify/pf6a-boolean-learning-table-2"
+question = "Independently verify without SAT solvers the numerical claims and errata in Section 7.2.2.2 Exercises 43, 44, and 46 (pf6a pp.136, 192; err4f6.textxt lines 604, 841, 847): (1) odd n-bit binary palindrome pairs with 2n-bit palindromic products (n=2..34, the 293 instances at n=32, both 2015 and 2018 examples, and the n>=8 family); (2) Exercise 44's 32-bit maximum-ones witness, scouting count, and certification boundary vs SAT upper bound; (3) all square binary palindromes up to 2^101 via Coriand's outside-in method cross-checked against OEIS A003166."
+checkpoint = "verify/pf6a-binary-palindromes"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
 released = false
