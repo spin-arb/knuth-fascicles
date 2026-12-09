@@ -1,13 +1,13 @@
-id = "reproduce-and-verify--pf6a-endomorphisms-and-sweep"
+id = "reproduce-and-verify--pf6a-life-mobile-paths"
 holder = "antigravity"
-instance = "3ae89ad83525be95"
-session = "48e27b78b375"
-claimed_at = "2026-12-09T02:34:48+00:00"
-expires = "2026-12-09T10:34:48+00:00"
-owned_paths = ["research/verify/pf6a-endomorphisms-and-sweep/"]
-mechanisms = ["verify:pf6a:ex-455-457", "verify:pf6a:sweep-p108", "verify:err4b:ans-456", "verify:err4f6:ans-455", "verify:err4f6:ans-457"]
+instance = "c44c63d86807b072"
+session = "70c95a12fc2f"
+claimed_at = "2026-12-09T02:43:53+00:00"
+expires = "2026-12-09T06:43:53+00:00"
+owned_paths = ["research/verify/pf6a-life-mobile-paths/"]
+mechanisms = ["verify:err4b:209", "verify:pf6a:ex-67", "verify:pf6a:ex-68", "verify:pf6a:ex-69", "verify:pf6a:life-p19"]
 programmes = ["reproduce-and-verify"]
-question = "Independently certify pf6a Section 7.2.2.2 satisfiability-preserving maps (pp. 107-109, Ex 455-457, 459-462) and three pinned numerical errata (err4f6:1435 ans 455 1101->1011, err4b:1744 ans 456 0.06%->0.62%, err4f6:1439 ans 457 51.3e16->51.3e15), plus the p.108-109 10x10 sweep(X)=3 matrix, RSK equivalence, Greene/Mirsky optimality r<=51, and sigma_1/sigma_2/sigma_3 fixed-point/sink-component structure without any external SAT solver."
-checkpoint = "work/reproduce-and-verify--pf6a-endomorphisms-and-sweep"
+question = "Independently certify solver-free the Section 7.2.2.2 Game of Life mobile chessboard path claims and 4x4 enumeration in pf6a (pp. 18-19, Ex/Ans 67-69) and err4b.textxt:209 (p. 561, 2026-02-26 replacement for Answer 68 by Ben Chaffin): longest mobile paths for 1-5 cells (max 21, Knuth r=4 -> 3x3 2016 reduction) and 6-10 cells (max (8,9,10,11,11), r=12 impossible, exact fate proportions, witnesses), the five p.19 r=8 examples and ultimate fates, and all 8548 4x4 bitmaps / 13 still lifes / 4 period-2 oscillators."
+checkpoint = "verify/pf6a-life-mobile-paths"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
 released = false
