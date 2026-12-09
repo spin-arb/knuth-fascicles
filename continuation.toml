@@ -1,0 +1,11 @@
+action = "merge-pr-211"
+by = "antigravity"
+claim = "reproduce-and-verify--pf6a-boolean-learning-table-2"
+critical = false
+declared_at = 1796785159
+dep = "pr:211@b2caf64fcd1b55e497cdf18aab78b07530f6e8a8"
+independent = false
+key = "reproduce-and-verify--pf6a-boolean-learning-table-2--merge-pr-211"
+next = "After GitHub REST API core quota resets (2026-12-09T03:28:39Z) and suites (swarm, 1, 2) finishes (check, validate, no-ai-attribution, and all other suites already passed), verify coord.py head-sha and checks on PR #211 at b2caf64fcd1b55e497cdf18aab78b07530f6e8a8, squash-merge with explicit title/message (no AI attribution), verify coord.py head-sha --merged, and finish continuation."
+priority = 2
+state = "waiting"
