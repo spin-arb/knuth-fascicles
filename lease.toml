@@ -1,0 +1,14 @@
+id = "reproduce-and-verify--pf6a-fault-testing-table-1"
+holder = "antigravity"
+instance = "f4885b2ae83d17a3"
+session = "fe7ff3424b89"
+claimed_at = "2026-12-09T02:30:07+00:00"
+expires = "2026-12-09T06:30:07+00:00"
+owned_paths = ["research/verify/pf6a-fault-testing-table-1/"]
+mechanisms = ["verify:pf6a:table-1", "verify:pf6a:ex-48", "verify:pf6a:ex-49", "verify:pf6a:ex-50", "verify:err4b:208"]
+programmes = ["reproduce-and-verify"]
+question = "Independently certify Section 7.2.2.2 fault-testing results in pf6a (Table 1 p.11, Fig. 34, pp.10-13, Exercises/Answers 48-50) and Volume 4B erratum err4b.textxt:208 (26.03.17, Answer 49) by exact exhaustive simulation and solver-free minimum set-cover enumeration, cross-checked against Larrabee SAT encoding."
+draws_on = ["sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/registry.tsv@0a69a20b0947f32a80d179498e4e7369d3920aa0", "research/inventory/pf6a-sat-applications@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
+checkpoint = "verify/pf6a-fault-testing-table-1"
+base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
+released = false
