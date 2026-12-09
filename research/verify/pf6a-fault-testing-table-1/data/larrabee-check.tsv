@@ -1,0 +1,4 @@
+example	direct_sim_patterns	larrabee_sat_patterns	exact_match
+q_stuck_0	15	15	True
+x2^1_stuck_1_corrected_z5#	8,9,12,13,16,17,20,21,24,25,28,29	8,9,12,13,16,17,20,21,24,25,28,29	True
+x2^1_stuck_1_draft_literal_z5	8,9,12,13,16,17,20,21,24,25,28,29	8,9,12,13,16,17,20,21,24,25,28,29	True
