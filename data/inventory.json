@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "0a69a20b0947f32a80d179498e4e7369d3920aa0",
+ "generated_from": "e8b37684404b37cc2164b2e491c444ff52b91161",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -320415,6 +320415,39 @@
     "research/verify/pf5-pf6-concept-locators-second-reader/tools/check.py"
    ],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/pf5-pf6-concept-locators-second-reader/"
+  },
+  {
+   "path": "research/verify/pf6a-endomorphisms-and-sweep/",
+   "programme": "reproduce-and-verify",
+   "title": "reproduce-and-verify--pf6a-endomorphisms-and-sweep",
+   "log": "research/verify/pf6a-endomorphisms-and-sweep/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "Three pinned errata in Section 7.2.2.2's endomorphism exercises (err4f6.textxt:1435 ans 455(a) 1101->1011; err4b.textxt:1744 ans 456 0.06%->0.62%; err4f6.textxt:1439 ans 457 51.3x10^16->51.3x10^15) are all confirmed independently without any SAT solver: C=(~x1 v x2 v ~x4) falsifies {1001,1011} and preserves (187) on all 405 compatible functions (whereas 1101 breaks invariance via 1111->1101); 405/65536 = 0.617981% ~= 0.62%; and min_{0<=K<=16} K^K 16^{16-K} = 6^6 * 16^10 = 51,298,814,505,517,056 ~= 51.30 x 10^15.",
+     "evidence": "research/verify/pf6a-endomorphisms-and-sweep/data/verdicts.tsv; research/verify/pf6a-endomorphisms-and-sweep/data/ex455-456.tsv; research/verify/pf6a-endomorphisms-and-sweep/data/ex457-n4.tsv; research/verify/pf6a-endomorphisms-and-sweep/tools/verify_endomorphisms.py; research/verify/pf6a-endomorphisms-and-sweep/tools/independent_check.c; fasc6a.ps.gz pp.108,177,275 (sha256 a2004921...)",
+     "assumptions": "digraph (187) read from 300-dpi Ghostscript render of fasc6a.ps.gz p.108"
+    },
+    {
+     "kind": "observation",
+     "statement": "All numerical claims for Knuth's p.108-109 10x10 sweep(X) example and Exercises/Answers 459, 462-464 are certified solver-free: the p.108 matrix has r=51, sweep(X)=3 (exact SE-chain DAG = DP recurrence = Stanley RSK row count), 0 applicable positions for tau_1 and tau_2, 8 applicable 2x2 submatrices for tau_3, and max weight 3*(10+10-3)=51 (certifying r=52 impossible without SAT); across all 2,237,642 binary matrices of 20 shapes up to 4x5 and 5x4, Stanley's RSK row count, tau_1/tau_2 monotonicity, tau_3 exact sweep invariance, fixed-point characterization (count C(m+n,m)), max weight k(m+n-k), and Answer 464 hold with 0 exceptions.",
+     "evidence": "research/verify/pf6a-endomorphisms-and-sweep/data/p108-matrix-check.tsv; research/verify/pf6a-endomorphisms-and-sweep/data/sweep-exhaustive-c.tsv; research/verify/pf6a-endomorphisms-and-sweep/tools/verify_sweep.py; research/verify/pf6a-endomorphisms-and-sweep/tools/independent_check.c; fasc6a.ps.gz pp.108-109,177,275-276",
+     "assumptions": "10x10 matrix read from 300-dpi Ghostscript render of fasc6a.ps.gz p.108; exhaustive check covers 20 shapes up to 4x5 and 5x4 while general proofs cover all (m,n)"
+    },
+    {
+     "kind": "counterexample",
+     "statement": "Four formula/notation slips occur in pf6a (23 Sep 2015 draft) p.276 Answers 460-463 and have no entry in err4f6.textxt or err4b.textxt: (1) Ans 460 omits ~s^0_{(i-1)(j-1)} and ~s^k_{ij} instead of ~s^{-1}_{(i-1)(j-1)} and positive s^k_{ij} (minimal 2x2 k=1 counterexamples 00/01 and 10/01); (2) Ans 461 prints bigvee instead of bigwedge (minimal 2x2 counterexample 10/00); (3) Ans 462 prints sweep(X~'_{(i+1)(j+1)}) = 1 + sweep(X~_{(i+2)(j+1)}) instead of (i+2)(j+2) (minimal 3x2 counterexample 11/10/01; 471,558 failures across 20 shapes vs 0 for (i+2)(j+2)); (4) Ans 463 prints i < n instead of i < m for row index i. Whether each was corrected before v4f6/v4b went to press is unknown from freely available sources.",
+     "evidence": "research/verify/pf6a-endomorphisms-and-sweep/data/ans460-461-encoding-check.tsv; research/verify/pf6a-endomorphisms-and-sweep/data/sweep-exhaustive-c.tsv; research/verify/pf6a-endomorphisms-and-sweep/tools/verify_sweep.py; research/verify/pf6a-endomorphisms-and-sweep/tools/independent_check.c; fasc6a.ps.gz p.276 (PDF p.284)",
+     "assumptions": "printed v4f6 and v4b are not freely available, so survival past the Sep 2015 alpha draft is unknown"
+    }
+   ],
+   "tools": [
+    "research/verify/pf6a-endomorphisms-and-sweep/tools/README.md",
+    "research/verify/pf6a-endomorphisms-and-sweep/tools/independent_check.c",
+    "research/verify/pf6a-endomorphisms-and-sweep/tools/verify_endomorphisms.py",
+    "research/verify/pf6a-endomorphisms-and-sweep/tools/verify_sweep.py"
+   ],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-endomorphisms-and-sweep/"
   },
   {
    "path": "research/verify/pf7a-concept-locators-second-reader/",
