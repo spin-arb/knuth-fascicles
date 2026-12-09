@@ -10,4 +10,4 @@ programmes = ["reproduce-and-verify"]
 question = "Independently verify without SAT solvers the numerical claims and errata in Section 7.2.2.2 Exercises 43, 44, and 46 (pf6a pp.136, 192; err4f6.textxt lines 604, 841, 847): (1) odd n-bit binary palindrome pairs with 2n-bit palindromic products (n=2..34, the 293 instances at n=32, both 2015 and 2018 examples, and the n>=8 family); (2) Exercise 44's 32-bit maximum-ones witness, scouting count, and certification boundary vs SAT upper bound; (3) all square binary palindromes up to 2^101 via Coriand's outside-in method cross-checked against OEIS A003166."
 checkpoint = "verify/pf6a-binary-palindromes"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
-released = false
+released = true
