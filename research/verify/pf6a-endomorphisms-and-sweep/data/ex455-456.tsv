@@ -1,0 +1,5 @@
+part	clause	falsified_assignments	equisatisfiable_all_405	preserves_tau187_all_405	example_counterexample
+a	~1 2 ~4	1001,1011	True	True	
+b	2 ~3 ~4	0011,1011	False	False	equisat_ce=0011
+c	1 2 3	0000,0001	True	False	endo_ce=0000,0011,1101
+d	1 ~3 4	0010,0110	True	False	endo_ce=0101,0110,1010
