@@ -1,0 +1,7 @@
+# Tools for `reproduce-and-verify--pf6a-fault-testing-table-1`
+
+All scripts are self-contained and require zero external SAT solvers.
+
+- `extract_table1.py FASC6A_PS_GZ data/printed-table-1.tsv` — parses `%%Page: 11 19` directly from `fasc6a.ps.gz` (sha256 `a200492143d9717988041b83cbc1ceab9ee837d8c8f2e393b91d9dbe9e634cbf`), collapses Knuth's 100 three-pass poor-man's-bold diagonal overstrikes, and writes the 50 × 101 printed bit matrix to `data/printed-table-1.tsv`.
+- `verify_m1.py data/printed-table-1.tsv data/` — Method M1 (Python): independent wire-by-wire circuit simulator for Fig. 34 and Exercise 48, exact brute-force subset enumeration over all $\sum_{k=1}^5 \binom{32}{k} = 243{,}312$ subsets (Fig. 34) and $\sum_{k=1}^4 \binom{8}{k}$ subsets (Ex. 48), and exact solver-free Larrabee CNF projection checker for `q=0` (p. 13) and `x2^1=1` (Answer 50). Writes `data/fig34-fault-matrix.tsv`, `data/fig34-min-covers.tsv`, `data/ex48-detections.tsv`, `data/larrabee-check.tsv`, and `data/m1-summary.json`.
+- `verify_m2.c` — Method M2 (compiled C, `gcc -O2 -Wall -Wextra -Werror`): completely independent word-parallel bitwise simulator (101-bit pair for Table 1, 32-bit word for all 32 inputs of Fig. 34, 8-bit word for Ex. 48), independent C brute-force cover enumerator directly checking all 99 fault masks, and independent C Larrabee CNF sharp-variable enumerator. Run `./verify_m2 data/printed-table-1.tsv` to reproduce `data/m2-summary.txt`.
