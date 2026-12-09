@@ -5,11 +5,11 @@
   "custodian": "7f43cbeecfec0b55",
   "custody_deadline": "2026-12-09T04:18:29Z",
   "mode": "swarm",
-  "reason": "pref swarm 8 launched (owner preference: independent verification of #210 and nearby Fascicle 6 numerical results, starting with Z(13,22)=70 vs 80); own-clone preflight verified on peer 1 (single worktree at 0a69a20, depart exit 0); peers 2-8 admitted concurrently, 0 refusals; native archives=0; verified terminal retirements=0; outstanding custody=8",
+  "reason": "pref swarm 8 active: peer 2 retired after PR #212 merged (e8b37684), hold released, own-clone depart exit 0, physical kill confirmed; 7 peers still active; native archives=0; verified terminal retirements=1 (own-clone physical retirement); outstanding custody=7",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-09T02:18:29Z",
   "state": "active",
   "unarchived": 8,
-  "updated_at": "2026-12-09T02:20:13Z"
+  "updated_at": "2026-12-09T02:54:27Z"
 }
