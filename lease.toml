@@ -1,14 +1,14 @@
-id = "reproduce-and-verify--pf6a-mcgregor-colorings"
+id = "reproduce-and-verify--pf6a-fault-testing-table-1"
 holder = "antigravity"
-instance = "52ca7554ad2983d9"
-session = "06151d25ac1d"
-claimed_at = "2026-12-09T02:28:51+00:00"
-expires = "2026-12-09T10:28:51+00:00"
-owned_paths = ["research/verify/pf6a-mcgregor-colorings/"]
-mechanisms = ["verify:err4b:205", "verify:err4f6:110", "verify:pf6a:ex15-20"]
+instance = "f4885b2ae83d17a3"
+session = "fe7ff3424b89"
+claimed_at = "2026-12-09T02:30:07+00:00"
+expires = "2026-12-09T06:30:07+00:00"
+owned_paths = ["research/verify/pf6a-fault-testing-table-1/"]
+mechanisms = ["verify:pf6a:table-1", "verify:pf6a:ex-48", "verify:pf6a:ex-49", "verify:pf6a:ex-50", "verify:err4b:208"]
 programmes = ["reproduce-and-verify"]
-question = "Independently verify McGregor graph numerical results in Section 7.2.2.2 exercises 15-20 (pf6a pp.134, 186-188), starting with the disputed double-coloring entry h(6)=7 vs printed 8 (err4b.textxt:205) and unique 4-clique n>=3 (err4f6.textxt:110), plus f(n), g(n), alpha(G_n), explicit coloring (ex 18), h(3..10), and 4-coloring counts (ex 20), separating solver-free certified results from solver-dependent ones."
-draws_on = ["sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/knuth/errata/err4f6.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/registry.tsv@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
-checkpoint = "verify/pf6a-mcgregor-colorings"
+question = "Independently certify Section 7.2.2.2 fault-testing results in pf6a (Table 1 p.11, Fig. 34, pp.10-13, Exercises/Answers 48-50) and Volume 4B erratum err4b.textxt:208 (26.03.17, Answer 49) by exact exhaustive simulation and solver-free minimum set-cover enumeration, cross-checked against Larrabee SAT encoding."
+draws_on = ["sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/registry.tsv@0a69a20b0947f32a80d179498e4e7369d3920aa0", "research/inventory/pf6a-sat-applications@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
+checkpoint = "verify/pf6a-fault-testing-table-1"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
 released = false
