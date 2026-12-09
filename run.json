@@ -1,15 +1,15 @@
 {
   "archived": 0,
   "attempts": 0,
-  "blocked": 0,
+  "blocked": 2,
   "custodian": "7f43cbeecfec0b55",
   "custody_deadline": "2026-12-09T04:18:29Z",
   "mode": "swarm",
-  "reason": "pref swarm 8 active: 6 peers retired (2: #212 merged e8b37684; 5: #213 merged 00178df5; 1: handoff #215 52b5201c; 3: handoff #211 b2caf64f; 6: handoff #214 7d3f4227; 8: handoff #216 23abf613, incident 2026-12-09T030440Z-c7e3b1.md) after hold release, own-clone depart exit 0, and physical kill; 2 peers still active (4, 7); native archives=0; verified terminal retirements=6 (own-clone physical retirement); outstanding custody=2",
+  "reason": "pref swarm 8 closed (owner preference: independent verification of #210 and nearby Fascicle 6 numerical results, starting with Z(13,22)=70 vs 80). Merged (2): peer 2 PR #212 (e8b37684, pf6a endomorphisms/sweep), peer 5 PR #213 (00178df5, pf6a fault-testing Table 1). Durably handed off for merge after REST core quota reset at 03:28:39Z (4): peer 1 PR #215 (52b5201c + wait 572ef9a1, #210 Zarankiewicz Table 5 second-reader), peer 3 PR #211 (b2caf64f + wait 2b574a0d, pf6a Boolean learning Table 2), peer 6 PR #214 (7d3f4227 + wait 410cc495, pf6a McGregor colorings, incident 2026-12-09T030100Z-a7c4e2.md), peer 8 PR #216 (23abf613, pf6a binary palindromes, incident 2026-12-09T030440Z-c7e3b1.md). All 6 retired after hold release, own-clone depart exit 0, and idle physical kill (clones intact). Unresolved exceptions (2, stopped by harness environment restart ~03:08Z, state unspecified, incident 2026-12-09T031100Z-f4b2c9.md, holds not revoked, peers not retired, clones preserved on disk): peer 7 PR #217 pushed at d9a34cdb (depart exit 0, hold pf6a-zarankiewicz-exercises live to 10:27:46Z); peer 4 mid-run (depart exit 1, 9 untracked files in local clone, hold pf6a-life-mobile-paths live to 06:43:53Z). native archives=0; verified terminal retirements=6 (own-clone physical retirement); outstanding custody=2 (peers 4, 7); no refill or successor",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-09T02:18:29Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 8,
-  "updated_at": "2026-12-09T03:06:51Z"
+  "updated_at": "2026-12-09T03:11:41Z"
 }
