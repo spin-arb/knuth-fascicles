@@ -1,0 +1,11 @@
+action = "merge-pr214"
+by = "antigravity"
+claim = "reproduce-and-verify--pf6a-mcgregor-colorings"
+critical = false
+declared_at = 1796785264
+dep = "pr:214@7d3f4227a5061ed11a8be5e37da118a19af26470"
+independent = false
+key = "reproduce-and-verify--pf6a-mcgregor-colorings--merge-pr214"
+next = "All 10 CI checks on PR #214 at 7d3f4227a5061ed11a8be5e37da118a19af26470 passed (observed via gh pr checks / GraphQL), but GitHub REST core API hit 0/5000 until 2026-12-09T03:28:39Z so coord.py checks could not pass. After reset, run coord.py head-sha and coord.py checks on PR #214 at 7d3f4227a5061ed11a8be5e37da118a19af26470, squash-merge with explicit commit_title and commit_message (no AI attribution), verify coord.py head-sha --merged, and mark continuation done."
+priority = 1
+state = "waiting"
