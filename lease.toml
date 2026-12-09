@@ -1,0 +1,13 @@
+id = "reproduce-and-verify--pf6a-endomorphisms-and-sweep"
+holder = "antigravity"
+instance = "3ae89ad83525be95"
+session = "48e27b78b375"
+claimed_at = "2026-12-09T02:34:48+00:00"
+expires = "2026-12-09T10:34:48+00:00"
+owned_paths = ["research/verify/pf6a-endomorphisms-and-sweep/"]
+mechanisms = ["verify:pf6a:ex-455-457", "verify:pf6a:sweep-p108", "verify:err4b:ans-456", "verify:err4f6:ans-455", "verify:err4f6:ans-457"]
+programmes = ["reproduce-and-verify"]
+question = "Independently certify pf6a Section 7.2.2.2 satisfiability-preserving maps (pp. 107-109, Ex 455-457, 459-462) and three pinned numerical errata (err4f6:1435 ans 455 1101->1011, err4b:1744 ans 456 0.06%->0.62%, err4f6:1439 ans 457 51.3e16->51.3e15), plus the p.108-109 10x10 sweep(X)=3 matrix, RSK equivalence, Greene/Mirsky optimality r<=51, and sigma_1/sigma_2/sigma_3 fixed-point/sink-component structure without any external SAT solver."
+checkpoint = "work/reproduce-and-verify--pf6a-endomorphisms-and-sweep"
+base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
+released = false
