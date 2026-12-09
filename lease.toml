@@ -1,13 +1,13 @@
-id = "reproduce-and-verify--pf6a-binary-palindromes"
+id = "reproduce-and-verify--pf6a-endomorphisms-and-sweep"
 holder = "antigravity"
-instance = "ecc23aa391debead"
-session = "254960a37498"
-claimed_at = "2026-12-09T02:31:29+00:00"
-expires = "2026-12-09T06:31:29+00:00"
-owned_paths = ["research/verify/pf6a-binary-palindromes/"]
-mechanisms = ["verify:pf6a:ex-43", "verify:pf6a:ex-44", "verify:pf6a:ex-46", "verify:err4f6:841", "verify:err4f6:847"]
+instance = "3ae89ad83525be95"
+session = "48e27b78b375"
+claimed_at = "2026-12-09T02:34:48+00:00"
+expires = "2026-12-09T10:34:48+00:00"
+owned_paths = ["research/verify/pf6a-endomorphisms-and-sweep/"]
+mechanisms = ["verify:pf6a:ex-455-457", "verify:pf6a:sweep-p108", "verify:err4b:ans-456", "verify:err4f6:ans-455", "verify:err4f6:ans-457"]
 programmes = ["reproduce-and-verify"]
-question = "Independently verify without SAT solvers the numerical claims and errata in Section 7.2.2.2 Exercises 43, 44, and 46 (pf6a pp.136, 192; err4f6.textxt lines 604, 841, 847): (1) odd n-bit binary palindrome pairs with 2n-bit palindromic products (n=2..34, the 293 instances at n=32, both 2015 and 2018 examples, and the n>=8 family); (2) Exercise 44's 32-bit maximum-ones witness, scouting count, and certification boundary vs SAT upper bound; (3) all square binary palindromes up to 2^101 via Coriand's outside-in method cross-checked against OEIS A003166."
-checkpoint = "verify/pf6a-binary-palindromes"
+question = "Independently certify pf6a Section 7.2.2.2 satisfiability-preserving maps (pp. 107-109, Ex 455-457, 459-462) and three pinned numerical errata (err4f6:1435 ans 455 1101->1011, err4b:1744 ans 456 0.06%->0.62%, err4f6:1439 ans 457 51.3e16->51.3e15), plus the p.108-109 10x10 sweep(X)=3 matrix, RSK equivalence, Greene/Mirsky optimality r<=51, and sigma_1/sigma_2/sigma_3 fixed-point/sink-component structure without any external SAT solver."
+checkpoint = "work/reproduce-and-verify--pf6a-endomorphisms-and-sweep"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
 released = false
