@@ -11,4 +11,4 @@ question = "Independent verification of PR #210 (reproduce-and-verify--zarankiew
 draws_on = ["reproduce-and-verify--zarankiewicz-table-5@51913f976110d9c44030c1058b8147cc8bf378a7", "sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "research/verify/zarankiewicz-table-5@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
 checkpoint = "verify/zarankiewicz-table-5-second-reader"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
-released = false
+released = true
