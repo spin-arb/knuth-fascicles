@@ -5,11 +5,11 @@
   "custodian": "7f43cbeecfec0b55",
   "custody_deadline": "2026-12-09T04:18:29Z",
   "mode": "swarm",
-  "reason": "pref swarm 8 active: peers 2 (#212, e8b37684) and 5 (#213, 00178df5) retired after merge, hold release, own-clone depart exit 0, and physical kill; 6 peers still active; native archives=0; verified terminal retirements=2 (own-clone physical retirement); outstanding custody=6",
+  "reason": "pref swarm 8 active: peers 2 (#212 merged e8b37684), 5 (#213 merged 00178df5), and 1 (durable handoff PR #215 at 52b5201c + wait ref 572ef9a1, GitHub REST quota hit during CI) retired after hold release, own-clone depart exit 0, and physical kill; 5 peers still active; native archives=0; verified terminal retirements=3 (own-clone physical retirement); outstanding custody=5",
   "requested": 8,
   "started": 8,
   "started_at": "2026-12-09T02:18:29Z",
   "state": "active",
   "unarchived": 8,
-  "updated_at": "2026-12-09T02:55:57Z"
+  "updated_at": "2026-12-09T02:59:48Z"
 }
