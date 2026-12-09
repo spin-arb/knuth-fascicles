@@ -11,4 +11,4 @@ question = "Independently certify Section 7.2.2.2 fault-testing results in pf6a 
 draws_on = ["sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/registry.tsv@0a69a20b0947f32a80d179498e4e7369d3920aa0", "research/inventory/pf6a-sat-applications@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
 checkpoint = "verify/pf6a-fault-testing-table-1"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
-released = false
+released = true
