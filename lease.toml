@@ -1,14 +1,14 @@
-id = "reproduce-and-verify--zarankiewicz-table-5-second-reader"
+id = "reproduce-and-verify--pf6a-zarankiewicz-exercises"
 holder = "antigravity"
-instance = "029a56aa3f0056ce"
-session = "db6ef4167d35"
-claimed_at = "2026-12-09T02:21:31+00:00"
-expires = "2026-12-09T10:21:31+00:00"
-owned_paths = ["research/verify/zarankiewicz-table-5-second-reader/"]
-mechanisms = ["verify:second-reader:reproduce-and-verify--zarankiewicz-table-5"]
+instance = "2ab94e55b88c51d4"
+session = "7cb062d2cace"
+claimed_at = "2026-12-09T02:27:46+00:00"
+expires = "2026-12-09T10:27:46+00:00"
+owned_paths = ["research/verify/pf6a-zarankiewicz-exercises/"]
+mechanisms = ["verify:pf6a:ex-447", "verify:pf6a:ex-448", "verify:pf6a:ex-449", "verify:pf6a:ex-450", "verify:pf6a:ex-451", "verify:pf6a:ex-497", "verify:err4f6:ex-448"]
 programmes = ["reproduce-and-verify"]
-question = "Independent verification of PR #210 (reproduce-and-verify--zarankiewicz-table-5): verify err4b.textxt:83 and Z(13,22)=70 vs printed 80 (pinned erratum, solver-free witness check, independent upper-bound proof and counting lemma), re-verify all 390 lower-bound witnesses and solver-free upper bounds without original code, audit symmetry breaking and classify every entry by certified vs solver-dependent standing, and independently certify or re-check SAT-dependent bounds where feasible."
-draws_on = ["reproduce-and-verify--zarankiewicz-table-5@51913f976110d9c44030c1058b8147cc8bf378a7", "sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "research/verify/zarankiewicz-table-5@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
-checkpoint = "verify/zarankiewicz-table-5-second-reader"
+question = "Independent solver-free verification of Section 7.2.2.2 Zarankiewicz and lex-symmetry numerical exercises in pf6a (ex 447 girth-8 K_{8,8}, ex 448 + err4f6 Horsley formula, ex 449 9 printed matrices and symmetric-existence claims for n=8..16, ex 450 uniqueness of 10x10 quad-free with 34 ones, ex 451 10x10 3-coloring nonchromatic rectangle claims, ex 497 8x8 lex-ordered matrix generating function and Polya count), recording certified vs solver-dependent standing for every claim."
+draws_on = ["sources/knuth/errata/err4f6.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "reproduce-and-verify--zarankiewicz-table-5@51913f976110d9c44030c1058b8147cc8bf378a7"]
+checkpoint = "verify/pf6a-zarankiewicz-exercises"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
 released = false
