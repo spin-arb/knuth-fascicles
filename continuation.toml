@@ -1,0 +1,11 @@
+action = "merge-pr-215"
+by = "antigravity"
+claim = "reproduce-and-verify--zarankiewicz-table-5-second-reader"
+critical = false
+declared_at = 1796785112
+dep = "pr:215@52b5201caa373b5ee72a0a2d460bd8dd0dcdc9f0"
+independent = false
+key = "reproduce-and-verify--zarankiewicz-table-5-second-reader--merge-pr-215"
+next = "Once PR #215 checks are green at exact head 52b5201caa373b5ee72a0a2d460bd8dd0dcdc9f0 (and GitHub REST quota resets after 2026-12-09T03:28:39Z), run coord.py head-sha and checks, squash-merge with explicit expectedHeadSha and no-AI-attribution commit title/message, then verify coord.py head-sha --merged."
+priority = 2
+state = "waiting"
