@@ -1,0 +1,963 @@
+{
+  "C449.1_printed_matrices": {
+    "8": {
+      "n": 8,
+      "ones": 24,
+      "expected_ones": 24,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": true,
+      "top_row_ones": 3,
+      "row_weights": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "lex_violations": []
+    },
+    "9": {
+      "n": 9,
+      "ones": 29,
+      "expected_ones": 29,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": false,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "lex_violations": []
+    },
+    "10": {
+      "n": 10,
+      "ones": 34,
+      "expected_ones": 34,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": true,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4
+      ],
+      "lex_violations": []
+    },
+    "11": {
+      "n": 11,
+      "ones": 39,
+      "expected_ones": 39,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": true,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        4
+      ],
+      "lex_violations": []
+    },
+    "12": {
+      "n": 12,
+      "ones": 45,
+      "expected_ones": 45,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": false,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      "lex_violations": []
+    },
+    "13": {
+      "n": 13,
+      "ones": 52,
+      "expected_ones": 52,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": false,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "lex_violations": []
+    },
+    "14": {
+      "n": 14,
+      "ones": 56,
+      "expected_ones": 56,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": false,
+      "col_lex_186": false,
+      "leading4_lex": true,
+      "symmetric": true,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "lex_violations": [
+        {
+          "row_1idx": 5,
+          "row_a": "01000100001001",
+          "row_b": "01001001000100"
+        }
+      ]
+    },
+    "15": {
+      "n": 15,
+      "ones": 61,
+      "expected_ones": 61,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": true,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4
+      ],
+      "lex_violations": []
+    },
+    "16": {
+      "n": 16,
+      "ones": 67,
+      "expected_ones": 67,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": true,
+      "col_lex_186": true,
+      "leading4_lex": true,
+      "symmetric": true,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4
+      ],
+      "lex_violations": []
+    }
+  },
+  "C449.2_brute_force_crosschecks": [
+    {
+      "n": 2,
+      "max_R_sym_lex": 3,
+      "checked_R_range": [
+        1,
+        4
+      ],
+      "exact_match": true
+    },
+    {
+      "n": 3,
+      "max_R_sym_lex": 6,
+      "checked_R_range": [
+        1,
+        7
+      ],
+      "exact_match": true
+    },
+    {
+      "n": 4,
+      "max_R_sym_lex": 9,
+      "checked_R_range": [
+        1,
+        10
+      ],
+      "exact_match": true
+    },
+    {
+      "n": 5,
+      "max_R_sym_lex": 12,
+      "checked_R_range": [
+        1,
+        13
+      ],
+      "exact_match": true
+    },
+    {
+      "n": 6,
+      "checked_R": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "exact_match": true
+    }
+  ],
+  "C449.2_sym_lex_certification": [
+    {
+      "N": 8,
+      "R": 24,
+      "only_k": 0,
+      "solutions": 9,
+      "nodes": 235,
+      "witness": [
+        "11100000",
+        "10011100",
+        "10000011",
+        "01010010",
+        "01001001",
+        "01000100",
+        "00110001",
+        "00101010"
+      ],
+      "witness_check": {
+        "n": 8,
+        "ones": 24,
+        "expected_ones": 24,
+        "ones_match": true,
+        "quads": 0,
+        "row_lex_185": true,
+        "col_lex_186": true,
+        "leading4_lex": true,
+        "symmetric": true,
+        "top_row_ones": 3,
+        "row_weights": [
+          3,
+          4,
+          3,
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        "lex_violations": []
+      }
+    },
+    {
+      "N": 9,
+      "R": 29,
+      "only_k": 0,
+      "solutions": 0,
+      "nodes": 263,
+      "witness": null
+    },
+    {
+      "N": 10,
+      "R": 34,
+      "only_k": 0,
+      "solutions": 2,
+      "nodes": 902,
+      "witness": [
+        "1111000000",
+        "1000110000",
+        "1000001100",
+        "1000000011",
+        "0100101010",
+        "0100000101",
+        "0010100100",
+        "0010011001",
+        "0001100001",
+        "0001010110"
+      ],
+      "witness_check": {
+        "n": 10,
+        "ones": 34,
+        "expected_ones": 34,
+        "ones_match": true,
+        "quads": 0,
+        "row_lex_185": true,
+        "col_lex_186": true,
+        "leading4_lex": true,
+        "symmetric": true,
+        "top_row_ones": 4,
+        "row_weights": [
+          4,
+          3,
+          3,
+          3,
+          4,
+          3,
+          3,
+          4,
+          3,
+          4
+        ],
+        "lex_violations": []
+      }
+    },
+    {
+      "N": 11,
+      "R": 39,
+      "only_k": 0,
+      "solutions": 2,
+      "nodes": 5782,
+      "witness": [
+        "11110000000",
+        "10001100000",
+        "10000011100",
+        "10000000011",
+        "01001010010",
+        "01000001001",
+        "00101001000",
+        "00100110001",
+        "00100000110",
+        "00011000101",
+        "00010101010"
+      ],
+      "witness_check": {
+        "n": 11,
+        "ones": 39,
+        "expected_ones": 39,
+        "ones_match": true,
+        "quads": 0,
+        "row_lex_185": true,
+        "col_lex_186": true,
+        "leading4_lex": true,
+        "symmetric": true,
+        "top_row_ones": 4,
+        "row_weights": [
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          3,
+          4,
+          3,
+          4,
+          4
+        ],
+        "lex_violations": []
+      }
+    },
+    {
+      "N": 12,
+      "R": 45,
+      "only_k": 0,
+      "solutions": 0,
+      "nodes": 3719,
+      "witness": null
+    },
+    {
+      "N": 13,
+      "R": 52,
+      "only_k": 0,
+      "solutions": 0,
+      "nodes": 208,
+      "witness": null
+    },
+    {
+      "N": 14,
+      "R": 56,
+      "only_k": 0,
+      "solutions": 1,
+      "nodes": 23775,
+      "witness": [
+        "11110000000000",
+        "10001110000000",
+        "10000001110000",
+        "10000000001110",
+        "01001001001000",
+        "01000100100100",
+        "01000000010011",
+        "00101000100010",
+        "00100101000001",
+        "00100010010100",
+        "00011000000101",
+        "00010100011000",
+        "00010011000010",
+        "00000010101001"
+      ],
+      "witness_check": {
+        "n": 14,
+        "ones": 56,
+        "expected_ones": 56,
+        "ones_match": true,
+        "quads": 0,
+        "row_lex_185": true,
+        "col_lex_186": true,
+        "leading4_lex": true,
+        "symmetric": true,
+        "top_row_ones": 4,
+        "row_weights": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "lex_violations": []
+      }
+    },
+    {
+      "N": 15,
+      "R": 61,
+      "only_k": 0,
+      "solutions": 1,
+      "nodes": 341964,
+      "witness": [
+        "111100000000000",
+        "100011100000000",
+        "100000011110000",
+        "100000000001110",
+        "010010010001000",
+        "010001001000100",
+        "010000000100011",
+        "001010001000010",
+        "001001010000001",
+        "001000100100100",
+        "001000000011000",
+        "000110000010101",
+        "000101000101000",
+        "000100110000010",
+        "000000101001001"
+      ],
+      "witness_check": {
+        "n": 15,
+        "ones": 61,
+        "expected_ones": 61,
+        "ones_match": true,
+        "quads": 0,
+        "row_lex_185": true,
+        "col_lex_186": true,
+        "leading4_lex": true,
+        "symmetric": true,
+        "top_row_ones": 4,
+        "row_weights": [
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          5,
+          4,
+          4,
+          4
+        ],
+        "lex_violations": []
+      }
+    },
+    {
+      "N": 15,
+      "R": 61,
+      "only_k": 5,
+      "solutions": 0,
+      "nodes": 86620,
+      "witness": null
+    },
+    {
+      "N": 16,
+      "R": 67,
+      "only_k": 0,
+      "solutions": 1,
+      "nodes": 589500,
+      "witness": [
+        "1111000000000000",
+        "1000111100000000",
+        "1000000011110000",
+        "1000000000001111",
+        "0100100010001000",
+        "0100010001000100",
+        "0100001000100010",
+        "0100000100010001",
+        "0010100001000010",
+        "0010010010000001",
+        "0010001000011000",
+        "0010000100100100",
+        "0001100000100001",
+        "0001010000010010",
+        "0001001010000100",
+        "0001000101001000"
+      ],
+      "witness_check": {
+        "n": 16,
+        "ones": 67,
+        "expected_ones": 67,
+        "ones_match": true,
+        "quads": 0,
+        "row_lex_185": true,
+        "col_lex_186": true,
+        "leading4_lex": true,
+        "symmetric": true,
+        "top_row_ones": 4,
+        "row_weights": [
+          4,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "lex_violations": []
+      }
+    },
+    {
+      "N": 16,
+      "R": 67,
+      "only_k": 5,
+      "solutions": 18,
+      "nodes": 986166,
+      "witness": [
+        "1111100000000000",
+        "1000011100000000",
+        "1000000011100000",
+        "1000000000011100",
+        "1000000000000011",
+        "0100010010010000",
+        "0100001001001000",
+        "0100000000100110",
+        "0010010001000101",
+        "0010001010000010",
+        "0010000100101000",
+        "0001010000001010",
+        "0001001000110001",
+        "0001000110000100",
+        "0000100101010010",
+        "0000100010001001"
+      ],
+      "witness_check": {
+        "n": 16,
+        "ones": 67,
+        "expected_ones": 67,
+        "ones_match": true,
+        "quads": 0,
+        "row_lex_185": true,
+        "col_lex_186": true,
+        "leading4_lex": true,
+        "symmetric": true,
+        "top_row_ones": 5,
+        "row_weights": [
+          5,
+          4,
+          4,
+          4,
+          3,
+          4,
+          4,
+          4,
+          5,
+          4,
+          4,
+          4,
+          5,
+          4,
+          5,
+          4
+        ],
+        "lex_violations": []
+      }
+    }
+  ],
+  "C449.2_independent_crosscheck": [
+    {
+      "N": 8,
+      "R": 24,
+      "only_k": 0,
+      "sols": 9,
+      "nodes": 1182,
+      "match": true
+    },
+    {
+      "N": 9,
+      "R": 29,
+      "only_k": 0,
+      "sols": 0,
+      "nodes": 3563,
+      "match": true
+    },
+    {
+      "N": 10,
+      "R": 34,
+      "only_k": 0,
+      "sols": 2,
+      "nodes": 14909,
+      "match": true
+    },
+    {
+      "N": 11,
+      "R": 39,
+      "only_k": 0,
+      "sols": 2,
+      "nodes": 94009,
+      "match": true
+    },
+    {
+      "N": 12,
+      "R": 45,
+      "only_k": 0,
+      "sols": 0,
+      "nodes": 151870,
+      "match": true
+    },
+    {
+      "N": 13,
+      "R": 52,
+      "only_k": 0,
+      "sols": 0,
+      "nodes": 9,
+      "match": true
+    }
+  ],
+  "C449.2_nonlex_symmetric_witnesses": {
+    "9": {
+      "matrix": [
+        "000111000",
+        "001100011",
+        "011001000",
+        "110100000",
+        "100001001",
+        "101010100",
+        "000001110",
+        "010000101",
+        "010010010"
+      ],
+      "n": 9,
+      "ones": 29,
+      "expected_ones": 29,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": false,
+      "col_lex_186": false,
+      "leading4_lex": false,
+      "symmetric": true,
+      "top_row_ones": 3,
+      "row_weights": [
+        3,
+        4,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      "lex_violations": [
+        {
+          "row_1idx": 1,
+          "row_a": "000111000",
+          "row_b": "001100011"
+        },
+        {
+          "row_1idx": 2,
+          "row_a": "001100011",
+          "row_b": "011001000"
+        },
+        {
+          "row_1idx": 3,
+          "row_a": "011001000",
+          "row_b": "110100000"
+        },
+        {
+          "row_1idx": 5,
+          "row_a": "100001001",
+          "row_b": "101010100"
+        },
+        {
+          "row_1idx": 7,
+          "row_a": "000001110",
+          "row_b": "010000101"
+        },
+        {
+          "row_1idx": 8,
+          "row_a": "010000101",
+          "row_b": "010010010"
+        }
+      ]
+    },
+    "12": {
+      "matrix": [
+        "011000000100",
+        "101000001010",
+        "110100010000",
+        "001001110000",
+        "000000010111",
+        "000100100010",
+        "000101001100",
+        "001110000001",
+        "010000101001",
+        "100010100100",
+        "010011000010",
+        "000010011000"
+      ],
+      "n": 12,
+      "ones": 45,
+      "expected_ones": 45,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": false,
+      "col_lex_186": false,
+      "leading4_lex": false,
+      "symmetric": true,
+      "top_row_ones": 3,
+      "row_weights": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "lex_violations": [
+        {
+          "row_1idx": 1,
+          "row_a": "011000000100",
+          "row_b": "101000001010"
+        },
+        {
+          "row_1idx": 2,
+          "row_a": "101000001010",
+          "row_b": "110100010000"
+        },
+        {
+          "row_1idx": 5,
+          "row_a": "000000010111",
+          "row_b": "000100100010"
+        },
+        {
+          "row_1idx": 6,
+          "row_a": "000100100010",
+          "row_b": "000101001100"
+        },
+        {
+          "row_1idx": 7,
+          "row_a": "000101001100",
+          "row_b": "001110000001"
+        },
+        {
+          "row_1idx": 8,
+          "row_a": "001110000001",
+          "row_b": "010000101001"
+        },
+        {
+          "row_1idx": 9,
+          "row_a": "010000101001",
+          "row_b": "100010100100"
+        }
+      ]
+    },
+    "13": {
+      "matrix": [
+        "1101000001000",
+        "1010000010001",
+        "0100000100011",
+        "1000001000110",
+        "0000010001101",
+        "0000100011010",
+        "0001000110100",
+        "0010001101000",
+        "0100011010000",
+        "1000110100000",
+        "0001101000001",
+        "0011010000010",
+        "0110100000100"
+      ],
+      "n": 13,
+      "ones": 52,
+      "expected_ones": 52,
+      "ones_match": true,
+      "quads": 0,
+      "row_lex_185": false,
+      "col_lex_186": false,
+      "leading4_lex": false,
+      "symmetric": true,
+      "top_row_ones": 4,
+      "row_weights": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "lex_violations": [
+        {
+          "row_1idx": 3,
+          "row_a": "0100000100011",
+          "row_b": "1000001000110"
+        },
+        {
+          "row_1idx": 5,
+          "row_a": "0000010001101",
+          "row_b": "0000100011010"
+        },
+        {
+          "row_1idx": 6,
+          "row_a": "0000100011010",
+          "row_b": "0001000110100"
+        },
+        {
+          "row_1idx": 7,
+          "row_a": "0001000110100",
+          "row_b": "0010001101000"
+        },
+        {
+          "row_1idx": 8,
+          "row_a": "0010001101000",
+          "row_b": "0100011010000"
+        },
+        {
+          "row_1idx": 9,
+          "row_a": "0100011010000",
+          "row_b": "1000110100000"
+        },
+        {
+          "row_1idx": 11,
+          "row_a": "0001101000001",
+          "row_b": "0011010000010"
+        },
+        {
+          "row_1idx": 12,
+          "row_a": "0011010000010",
+          "row_b": "0110100000100"
+        }
+      ]
+    }
+  },
+  "C449.3_n13_pg23_verified": true
+}

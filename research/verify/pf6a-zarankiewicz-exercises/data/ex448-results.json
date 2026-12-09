@@ -1,0 +1,161 @@
+{
+  "C448.1_odd_sts": [
+    {
+      "m": 3,
+      "n": 1,
+      "ones": 3,
+      "pairs_covered": 3,
+      "total_pairs": 3,
+      "block_size_counts": {
+        "3": 1
+      },
+      "quad_free": true,
+      "formula_Z": 4,
+      "certified_Z": 4
+    },
+    {
+      "m": 7,
+      "n": 7,
+      "ones": 21,
+      "pairs_covered": 21,
+      "total_pairs": 21,
+      "block_size_counts": {
+        "3": 7
+      },
+      "quad_free": true,
+      "formula_Z": 22,
+      "certified_Z": 22
+    },
+    {
+      "m": 9,
+      "n": 12,
+      "ones": 36,
+      "pairs_covered": 36,
+      "total_pairs": 36,
+      "block_size_counts": {
+        "3": 12
+      },
+      "quad_free": true,
+      "formula_Z": 37,
+      "certified_Z": 37
+    },
+    {
+      "m": 13,
+      "n": 26,
+      "ones": 78,
+      "pairs_covered": 78,
+      "total_pairs": 78,
+      "block_size_counts": {
+        "3": 26
+      },
+      "quad_free": true,
+      "formula_Z": 79,
+      "certified_Z": 79
+    },
+    {
+      "m": 15,
+      "n": 35,
+      "ones": 105,
+      "pairs_covered": 105,
+      "total_pairs": 105,
+      "block_size_counts": {
+        "3": 35
+      },
+      "quad_free": true,
+      "formula_Z": 106,
+      "certified_Z": 106
+    }
+  ],
+  "C448.2_even_horsley_algebra": {
+    "h_values_minus5_to_5": {
+      "-5": -72,
+      "-4": -44,
+      "-3": -24,
+      "-2": -10,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": -14,
+      "3": -24,
+      "4": -52,
+      "5": -72
+    },
+    "all_d_in_minus100_to_100_nonpositive": true,
+    "ceiling_floor_identity_checked_even_m_up_to_1000": true
+  },
+  "C448.2_even_horsley_cases": [
+    {
+      "m": 4,
+      "n": 2,
+      "ones": 5,
+      "pairs_covered": 4,
+      "total_pairs": 6,
+      "block_size_counts": {
+        "2": 1,
+        "3": 1
+      },
+      "quad_free": true,
+      "formula_Z": 6,
+      "certified_Z": 6
+    },
+    {
+      "m": 6,
+      "n": 5,
+      "ones": 14,
+      "pairs_covered": 13,
+      "total_pairs": 15,
+      "block_size_counts": {
+        "2": 1,
+        "3": 4
+      },
+      "quad_free": true,
+      "formula_Z": 15,
+      "certified_Z": 15
+    },
+    {
+      "m": 10,
+      "n": 15,
+      "ones": 44,
+      "pairs_covered": 45,
+      "total_pairs": 45,
+      "block_size_counts": {
+        "2": 3,
+        "3": 10,
+        "4": 2
+      },
+      "quad_free": true,
+      "formula_Z": 45,
+      "certified_Z": 45
+    },
+    {
+      "m": 12,
+      "n": 22,
+      "ones": 65,
+      "pairs_covered": 66,
+      "total_pairs": 66,
+      "block_size_counts": {
+        "2": 3,
+        "3": 17,
+        "4": 2
+      },
+      "quad_free": true,
+      "formula_Z": 66,
+      "certified_Z": 66
+    },
+    {
+      "m": 16,
+      "n": 40,
+      "ones": 118,
+      "pairs_covered": 120,
+      "total_pairs": 120,
+      "block_size_counts": {
+        "2": 6,
+        "3": 30,
+        "4": 4
+      },
+      "quad_free": true,
+      "formula_Z": 119,
+      "certified_Z": 119
+    }
+  ]
+}
