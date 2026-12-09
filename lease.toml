@@ -11,4 +11,4 @@ question = "Independently verify Fascicle 6 (Section 7.2.2.2) Table 2 (Learning 
 draws_on = ["sources/knuth/errata/err4f6.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/registry.tsv@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
 checkpoint = "verify/pf6a-boolean-learning-table-2"
 base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
-released = false
+released = true
