@@ -9,5 +9,5 @@ mechanisms = ["pf6a-zarankiewicz-exercises"]
 programmes = ["reproduce-and-verify"]
 question = "Independently review and integrate preserved PR #217 at its exact head, keeping finite witnesses separate from general equality."
 base = "61ed678c1e5c5bb555870b9f0c97f514f7ef92ee"
-released = false
+released = true
 checkpoint = "verify/pf6a-zarankiewicz-exercises"
