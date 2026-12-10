@@ -5,11 +5,11 @@
   "custodian": "ed247517665209a4",
   "custody_deadline": "2026-12-10T11:19:31Z",
   "mode": "swarm",
-  "reason": "Preference: independent exact-head review and integration of preserved Fascicle 6a handoffs, reusing #218. Target 8 capped at 6 available native peer slots. First-peer preflight underway; bounded join; native archives=0; verified terminal retirements=0; outstanding custody=1.",
+  "reason": "Launched finite preference swarm: configured target 8, actual native peer headroom 6, started 6, refused 0. First independent clone, GitHub access and atomic acquisition verified. Bounded join; native archives=0; verified terminal retirements=0; outstanding custody=6.",
   "requested": 8,
-  "started": 1,
+  "started": 6,
   "started_at": "2026-12-10T09:19:31Z",
-  "state": "launching",
-  "unarchived": 1,
-  "updated_at": "2026-12-10T09:19:45Z"
+  "state": "active",
+  "unarchived": 6,
+  "updated_at": "2026-12-10T09:21:34Z"
 }
