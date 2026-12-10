@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "ed247517665209a4",
   "custody_deadline": "2026-12-10T11:19:31Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "Preference: independent exact-head review and integration of preserved Fascicle 6a handoffs, reusing #218. Target 8 capped at 6 available native peer slots. First-peer preflight underway; bounded join; native archives=0; verified terminal retirements=0; outstanding custody=1.",
   "requested": 8,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-10T09:19:31Z",
   "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-10T09:19:31Z"
+  "unarchived": 1,
+  "updated_at": "2026-12-10T09:19:45Z"
 }
