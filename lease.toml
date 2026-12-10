@@ -9,5 +9,5 @@ mechanisms = ["pf6a-boolean-learning-table-2"]
 programmes = ["reproduce-and-verify"]
 question = "Independently review and integrate the preserved exact-head Table 2 handoff #211 under its original finite budget."
 base = "61ed678c1e5c5bb555870b9f0c97f514f7ef92ee"
-released = false
+released = true
 checkpoint = "review/pf6a-table2"
