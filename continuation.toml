@@ -1,0 +1,11 @@
+action = "integration-review"
+by = "codex"
+claim = "reproduce-and-verify--pf6a-boolean-learning-table-2"
+critical = false
+declared_at = 1796894771
+dep = "pr:211@e335c7a1880067444939b4893408a35ae17e87a0"
+independent = false
+key = "reproduce-and-verify--pf6a-boolean-learning-table-2--integration-review"
+next = "Reacquire the programme investigation if released; verify the hold and exact PR head, require all checks, squash merge #211 with expected head, verify merged head and release. Independent review and all checker reruns are preserved in the README appendix and 2026-12-10 review delta."
+priority = 1
+state = "waiting"
