@@ -1,0 +1,11 @@
+action = "merge-reviewed-head"
+by = "codex"
+claim = "reproduce-and-verify--zarankiewicz-table-5-second-reader"
+critical = false
+declared_at = 1796895110
+dep = "pr:215@b585e05ec031f37abecf1413da96b409717aafb3"
+independent = false
+key = "reproduce-and-verify--zarankiewicz-table-5-second-reader--merge-reviewed-head"
+next = "Apply exact-head merge gates to PR #215, merge reviewed certification and replay record, verify merged head, release investigation."
+priority = 1
+state = "waiting"
