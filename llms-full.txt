@@ -103369,15 +103369,15 @@ Each row locates one of Knuth's errata heads in a section and item, classifies i
 
 # Research
 
-> The inventory's 192 investigations: their recorded findings (834), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 195 investigations: their recorded findings (846), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 192
-- **Recorded findings**: 834
-- **Tool files**: 548
+- **Investigations**: 195
+- **Recorded findings**: 846
+- **Tool files**: 562
 - **Cited by concept records**: 67
 
 ## classification-crosswalk
@@ -103584,9 +103584,11 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1b-bdd-optima-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1b-bdd-optima-second-reader/) | 4 observation, 1 operation, 1 next | 6 | – |
 | [pf2a-debruijn-computed](https://spin-arb.github.io/knuth-fascicles/research/verify/pf2a-debruijn-computed/) | 4 observation | 6 | 7 |
 | [pf5-pf6-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf5-pf6-concept-locators-second-reader/) | 2 observation, 1 method | 1 | – |
+| [pf6a-binary-palindromes](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-binary-palindromes/) | 3 observation, 1 capability | 4 | – |
 | [pf6a-boolean-learning-table-2](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-boolean-learning-table-2/) | 4 observation, 1 capability | 4 | – |
 | [pf6a-endomorphisms-and-sweep](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-endomorphisms-and-sweep/) | 2 observation, 1 counterexample | 4 | – |
 | [pf6a-fault-testing-table-1](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-fault-testing-table-1/) | 4 observation, 1 capability | 4 | – |
+| [pf6a-mcgregor-colorings](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-mcgregor-colorings/) | 3 observation, 1 capability | 6 | – |
 | [pf7a-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf7a-concept-locators-second-reader/) | 2 observation, 1 method | 2 | – |
 | [pf8a-knight-tours-4x8](https://spin-arb.github.io/knuth-fascicles/research/verify/pf8a-knight-tours-4x8/) | 3 observation | 4 | – |
 | [v2-arithmetic-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-arithmetic-second-reader/) | 4 observation | 5 | – |
@@ -103597,6 +103599,7 @@ The canonical records cite the investigations that established them. Each invest
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |
 | [wikidata-7-2-1-second-reader: second reading of the #89 Wikidata facets](https://spin-arb.github.io/knuth-fascicles/research/verify/wikidata-7-2-1-second-reader/) | 3 observation | 1 | – |
 | [zarankiewicz-table-5](https://spin-arb.github.io/knuth-fascicles/research/verify/zarankiewicz-table-5/) | 3 observation, 1 capability | 9 | – |
+| [zarankiewicz-table-5-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/zarankiewicz-table-5-second-reader/) | 2 observation, 1 operation, 1 counterexample | 4 | – |
 
 ## research/synthesis/
 
@@ -110513,6 +110516,46 @@ Executable checks and constructions kept with the investigation; each runs from 
 
 ---
 
+# pf6a-binary-palindromes
+
+> Investigation research/verify/pf6a-binary-palindromes/ of the knuth-fascicles inventory: 4 recorded findings, 4 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-binary-palindromes/
+
+Investigation `research/verify/pf6a-binary-palindromes/`.
+
+# pf6a-binary-palindromes
+
+- **Record**: [`research/verify/pf6a-binary-palindromes/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/verify/pf6a-binary-palindromes/)
+- **Programme**: `reproduce-and-verify`
+- **Log**: [`research/verify/pf6a-binary-palindromes/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/README.md)
+- **Data files**: 8
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/verify/pf6a-binary-palindromes/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | All numerical claims and errata in Section 7.2.2.2 Exercises 43, 44, and 46 (pf6a pp.136, 192; err4f6.textxt lines 604, 841, 847) are independently certified without any SAT solver and agree 100%: Exercise 43 has exactly 293 unordered odd 32-bit binary palindrome pairs with 64-bit palindromic products (586 ordered, 0 squares, 0 of 63 bits; both the 2015 example 0xC0600603*0xE0018007 and the 2018 erratum 0xC4466223*0xE26E7647 are valid, and the n>=8 family xy=21*2^{2n-5}+63*2^{n-3}+21 is proved algebraically); Exercise 44 has exact maximum nu(x)+nu(y)+nu(xy)=112 (16 zeros); Exercise 46 has 31 square binary palindromes up to 2^95 (counting 0), two 97-bit solutions <2^100 (285000288617375^2 and 301429589329949^2), none of 98-100 bits, and next 1178448744881657^2 (101 bits), matching OEIS A003166 rev 74 identically. | [`research/verify/pf6a-binary-palindromes/data/results.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/results.tsv); [`research/verify/pf6a-binary-palindromes/data/ex43-counts.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/ex43-counts.tsv); [`research/verify/pf6a-binary-palindromes/data/ex44-certify32.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/ex44-certify32.txt); [`research/verify/pf6a-binary-palindromes/data/ex46-square-pals.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/ex46-square-pals.tsv); [`research/verify/pf6a-binary-palindromes/data/oeis-pin.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/oeis-pin.tsv) — Assumes: exactness of Sinclair's 7 deterministic 64-bit Miller-Rabin bases (2011) for primality in Case 1 of ex44_certify32.c; every composite factorization verified by exact multiplication back to z |
+| [2](#finding-2) | observation | Exercise 44's 32x32 upper bound (no pair with <=15 total zeros), originally proved by Knuth with a SAT solver (Algorithm L), is certified without any SAT solver by a three-way exhaustive split: z_x=0 forces z_{xy}=32 via (2^32-1)y=(y-1)2^32+~(y-1); all 632,183 integers z<=(2^32-1)^2 with <=4 zeros factor into 22,342 valid 32-bit pairs (0 with <=15 zeros, 5 with 16 zeros, including (4290637759, 4290904001) with zero split (4,10,2) outside Knuth's <=6-zero scouting box); and all 91,964,756,644 pairs with 1<=z_x<=z_y and z_x+z_y<=10 yield 0 hits with <=16 zeros. | [`research/verify/pf6a-binary-palindromes/tools/ex44_certify32.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex44_certify32.c); [`research/verify/pf6a-binary-palindromes/data/ex44-certify32.txt`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/ex44-certify32.txt); [`research/verify/pf6a-binary-palindromes/data/ex44-small-n.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/ex44-small-n.tsv) — Assumes: none beyond standard 64-bit integer arithmetic and deterministic 64-bit Miller-Rabin |
+| [3](#finding-3) | observation | For odd n-bit binary palindromes x, y with 2<=n<=34 (Exercise 43), zero pairs produce a (2n-1)-bit palindromic product, and for 3<=n<=34 zero pairs have x=y (only n=2, x=y=3 is a square). The unordered 2n-bit solution count sequence for n=2..34 is 1,0,0,0,0,0,1,1,1,1,2,2,5,4,7,7,11,12,19,19,28,30,47,49,80,77,114,115,191,187,293,287,487 (not currently in OEIS as of 2026-12-09). | [`research/verify/pf6a-binary-palindromes/data/ex43-counts.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/data/ex43-counts.tsv); [`research/verify/pf6a-binary-palindromes/tools/ex43_enum.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex43_enum.c) — Assumes: none beyond the definition |
+| [4](#finding-4) | capability | Solver-free exact C verification tools for binary-multiplication palindrome and Hamming-weight problems: (1) exhaustive odd-palindrome product counter up to n=34 (ex43_enum.c, 20s CPU); (2) factorization + zero-budget split certifier for maximum-ones multiplication bounds (ex44_certify32.c, 2m9s CPU for 32x32, self-tested against brute force for n=4..12); (3) exact O(2^{L/4}) outside-in square binary palindrome enumerator via Coriand's principle using u128 exact integer square roots (ex46_square_pals.c, 19s CPU for L<=101, supports up to L=124). | [`research/verify/pf6a-binary-palindromes/tools/ex43_enum.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex43_enum.c); [`research/verify/pf6a-binary-palindromes/tools/ex44_certify32.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex44_certify32.c); [`research/verify/pf6a-binary-palindromes/tools/ex46_square_pals.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex46_square_pals.c); [`research/verify/pf6a-binary-palindromes/tools/verify_all.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/verify_all.py) — Assumes: x86_64 GCC with __uint128_t and pthreads |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/ex43_enum.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex43_enum.c)
+- [`tools/ex44_certify32.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex44_certify32.c)
+- [`tools/ex46_square_pals.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/ex46_square_pals.c)
+- [`tools/verify_all.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-binary-palindromes/tools/verify_all.py)
+
+
+---
+
 # pf6a-boolean-learning-table-2
 
 > Investigation research/verify/pf6a-boolean-learning-table-2/ of the knuth-fascicles inventory: 5 recorded findings, 4 tool files, and the records that cite it. Independent research, not a canonical record.
@@ -110630,6 +110673,48 @@ Executable checks and constructions kept with the investigation; each runs from 
 - [`tools/extract_table1.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-fault-testing-table-1/tools/extract_table1.py)
 - [`tools/verify_m1.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-fault-testing-table-1/tools/verify_m1.py)
 - [`tools/verify_m2.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-fault-testing-table-1/tools/verify_m2.c)
+
+
+---
+
+# pf6a-mcgregor-colorings
+
+> Investigation research/verify/pf6a-mcgregor-colorings/ of the knuth-fascicles inventory: 4 recorded findings, 6 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-mcgregor-colorings/
+
+Investigation `research/verify/pf6a-mcgregor-colorings/`.
+
+# pf6a-mcgregor-colorings
+
+- **Record**: [`research/verify/pf6a-mcgregor-colorings/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/verify/pf6a-mcgregor-colorings/)
+- **Programme**: `reproduce-and-verify`
+- **Log**: [`research/verify/pf6a-mcgregor-colorings/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/README.md)
+- **Data files**: 3
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/verify/pf6a-mcgregor-colorings/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | Section 7.2.2.2 answer 19's disputed McGregor double-coloring entry h(6) is 7, not the 8 printed in pf6a (p.188, draft 23 Sep 2015), confirming err4b.textxt:205 (24 May 2024, v4b p.552). All six values h(3..8) = (1, 3, 4, 7, 9, 13) are double-certified by non-SAT branch-and-bound (tools/exact_nosat.c, 0.010s / 4458 nodes for h(6)<=7) and by raw-CNF (no kernel clauses) LRAT proofs independently checked by tools/cert_check.c; h(9) = 18 and h(10) = 23 are LRAT-certified using the proved 4-clique and kernel-extension lemmas, and all eight lower witnesses are verified solver-free. | [`research/verify/pf6a-mcgregor-colorings/data/results.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/data/results.tsv); [`research/verify/pf6a-mcgregor-colorings/data/witnesses.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/data/witnesses.tsv); sources/knuth/errata/err4b.textxt:1597-1600; fasc6a.ps.gz p.188 (sha256 a2004921...) — Assumes: none beyond the graph definition for h(3..8) (M1); small CNF encoder + standalone LRAT verifier cert_check.c for M2 and h(9..10) |
+| [2](#finding-2) | observation | err4f6.textxt:110 (5 Apr 2021, also all4f6.ps.gz p.10), which amended pf6a answer 16's unique 4-clique claim from "when n >= 5" to "for all n >= 3", is mathematically false at n = 3 and n = 4 under both pf6a answer 15 and Knuth's mcgregor-graph.w (SATexamples.tgz, sha256 8c2effe2...). Both G_3 and G_4 have two 4-cliques: the standard {(0,n-2),(0,n-1),(1,n-1),(n,n-1)} and a second 4-clique {(0,0),(1,0),(n,floor(n/2)),(n,n-1)} (visible directly in the G_3 diagram on pf6a p.134); the second 4-clique exists iff floor(n/2) = n - 2 (n in {3,4}), and the original 2015 condition n >= 5 is exact. err4b.textxt (through 17 Apr 2026) has no entry reverting err4f6.textxt:110; whether printed v4b p.551 carries the amendment is unknown without the printed volume (candidate outward report to Knuth is an owner decision). | [`research/verify/pf6a-mcgregor-colorings/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/README.md); [`research/verify/pf6a-mcgregor-colorings/tools/mcgregor.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/mcgregor.py); [`research/verify/pf6a-mcgregor-colorings/tools/exact_nosat.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/exact_nosat.c); sources/knuth/errata/err4f6.textxt:812-814; fasc6a.ps.gz pp.134, 186 — Assumes: graph definition matches pf6a answer 15 and Knuth's mcgregor-graph.w; printed v4b text not read directly |
+| [3](#finding-3) | observation | All 14 printed values of f(3..16) = (2,2,3,4,5,7,7,7,8,9,10,12,12,12) and g(3..16) = alpha(G_n) = (4,6,10,13,17,23,28,35,42,50,58,68,77,88) in pf6a answer 17 (p.187), Answer 18's explicit 4-coloring construction and distribution formula (tested n=4..60), Bryant's uniqueness claim for G_10 with color class 7 (p.7), Answer 18's unique-MIS conjecture at n=12 (1 MIS of size 50 vs 21 MIS of size 13 at n=6), and Exercise 20's 4-coloring counts for n=3..9 (6, 99, 1814, 107907, 9351764, 2035931737, 847019915170) agree exactly with independent certified computations; Exercise 20 n=10 (898,431,907,970,211) is infeasible within our 8 GB hash-table budget. | [`research/verify/pf6a-mcgregor-colorings/data/results.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/data/results.tsv); [`research/verify/pf6a-mcgregor-colorings/data/witnesses.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/data/witnesses.tsv); [`research/verify/pf6a-mcgregor-colorings/tools/count_4col.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/count_4col.c); fasc6a.ps.gz pp.7, 187-188 — Assumes: small CNF encoder + standalone LRAT verifier cert_check.c for f(3..16), alpha(13..16), Bryant uniqueness; zero solver code for witnesses, alpha(3..12), MIS counts, Answer 18, and E20 n=3..9 |
+| [4](#finding-4) | capability | Standalone zero-dependency text-LRAT proof verifier in C (tools/cert_check.c, supporting deletions, RUP, and full-soundness RAT checks) plus triangulation bipartite-neighborhood branch-and-bound (tools/exact_nosat.c) and exact frontier DP (tools/count_4col.c), enabling solver-independent certification of SAT-derived upper bounds across TAOCP Section 7.2.2.2 exercises without trusting CaDiCaL. | [`research/verify/pf6a-mcgregor-colorings/tools/cert_check.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/cert_check.c); [`research/verify/pf6a-mcgregor-colorings/tools/exact_nosat.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/exact_nosat.c); [`research/verify/pf6a-mcgregor-colorings/tools/count_4col.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/count_4col.c) — Assumes: requires CaDiCaL --lrat --no-binary (or any text LRAT producer) for proof-certified mode |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/cert_check.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/cert_check.c)
+- [`tools/count_4col.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/count_4col.c)
+- [`tools/exact_nosat.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/exact_nosat.c)
+- [`tools/mcgregor.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/mcgregor.py)
+- [`tools/reverify_witnesses.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/reverify_witnesses.py)
+- [`tools/verify_sat_and_cert.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/pf6a-mcgregor-colorings/tools/verify_sat_and_cert.py)
 
 
 ---
@@ -111030,6 +111115,46 @@ Executable checks and constructions kept with the investigation; each runs from 
 - [`tools/zcols.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5/tools/zcols.py)
 - [`tools/zsat.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5/tools/zsat.py)
 - [`tools/ztypes.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5/tools/ztypes.py)
+
+
+---
+
+# zarankiewicz-table-5-second-reader
+
+> Investigation research/verify/zarankiewicz-table-5-second-reader/ of the knuth-fascicles inventory: 4 recorded findings, 4 tool files, and the records that cite it. Independent research, not a canonical record.
+
+Source page: https://spin-arb.github.io/knuth-fascicles/research/verify/zarankiewicz-table-5-second-reader/
+
+Investigation `research/verify/zarankiewicz-table-5-second-reader/`.
+
+# zarankiewicz-table-5-second-reader
+
+- **Record**: [`research/verify/zarankiewicz-table-5-second-reader/`](https://github.com/spin-arb/knuth-fascicles/tree/master/research/verify/zarankiewicz-table-5-second-reader/)
+- **Programme**: `reproduce-and-verify`
+- **Log**: [`research/verify/zarankiewicz-table-5-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/README.md)
+- **Data files**: 4
+
+An investigation's working record: independent research, distinct from Knuth's text and from the canonical inventory records, which adopt a finding only with their own standing and evidence. Findings are shown as the investigation recorded them.
+
+## Findings
+
+An investigation's own kinds: observation, operation (an executed check), counterexample, obstruction, conjecture, oracle, theorem, derivation, gap, next (a stated next step) and others as written. From [`research/verify/zarankiewicz-table-5-second-reader/findings.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/findings.tsv); each row has a permalink (`#finding-1`).
+
+| No. | Kind | Finding | Evidence |
+|---|---|---|---|
+| [1](#finding-1) | observation | Independent second-reader verification confirms all 390 numerical values of PR #210 (pf6a p.107 Table 5, fasc6a.ps.gz sha256 a2004921... PS page 115, 390/390 match data/printed-pf6a.tsv; err4b.textxt sha256 bb2ae47e... line 615 confirms Z(13,22)=70 vs printed 80) and upgrades upper-bound certification from 308/390 certified (82 uncertified CaDiCaL 1.5.3 verdicts) to 390/390 certified (0 uncertified solver verdicts): 305 counting, 1 purely algebraic (Z(13,22)), 26 solver-free row-type-empty (19 direct + 7 transpose), and 58 LRAT-certified (46 canonical + 12 transpose; 533 required + 5 cross-check cases, 1,766,773 RUP steps, 0 RAT steps, verified by standalone C checker tools/lrat_check.c in 111.5s wall). | [`research/verify/zarankiewicz-table-5-second-reader/data/certification-ledger.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/data/certification-ledger.tsv); [`research/verify/zarankiewicz-table-5-second-reader/data/lrat-certification.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/data/lrat-certification.json); [`research/verify/zarankiewicz-table-5-second-reader/data/independent-audit.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/data/independent-audit.json); [`research/verify/zarankiewicz-table-5-second-reader/tools/lrat_check.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/lrat_check.c) — Assumes: TCB for the 58 LRAT entries is column-size/row-type splitting, block-wise doubly-lexical symmetry breaking, clean-room Sinz CNF generator (certify_lrat.py), and 310-line C LRAT checker (lrat_check.c); CaDiCaL 1.7.3 is outside the TCB |
+| [2](#finding-2) | observation | Z(13,22) = 70 has a completely search-free algebraic upper-bound proof (strengthening PR #210's tools/e83_lemma.py): C(c,2)-(3c-6)=(c-3)(c-4)/2>=0 forces column sizes 4^4 3^18 with exact pair coverage 78=C(13,2); row parity 3a_i+2b_i=12 forces even degree in the four 4-columns; and for any four 4-subsets pairwise meeting in <=1 point in any ground set, subtracting twice n_2+3n_3+6n_4<=6 from n_1+2n_2+3n_3+4n_4=16 forces n_1>=4+3n_3+8n_4>=4 (at least 4 odd-degree points, matching exhaustive enumeration over all 3,273,760 4-packings fixing B_1={0,1,2,3}). Both recorded 69-one witnesses (M2 col-hist 4^3 3^19, M3 col-hist 4^4 3^17 2^1) are strictly verified and non-isomorphic. | [`research/verify/zarankiewicz-table-5-second-reader/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/README.md); [`research/verify/zarankiewicz-table-5-second-reader/data/independent-audit.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/data/independent-audit.json); [`research/verify/zarankiewicz-table-5-second-reader/tools/verify_independent.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/verify_independent.py) — Assumes: none beyond the definition of quad-free 0-1 matrices |
+| [3](#finding-3) | operation | Defect-conservation row-type pruning (sum_{i=1}^m ((m-1) - sum_s t_{i,s}(s-1)) = 2*(C(m,2) - sum_j C(c_j,2)) = 2*slack) plus clean-room Sinz sequential-counter CNF + CaDiCaL --lrat + standalone C LRAT verifier (tools/lrat_check.c) certifies exact Zarankiewicz upper bounds up to 16x27 in seconds per entry with zero trust in the SAT solver, and rules out 26 of 85 non-counting Table 5 entries with zero SAT calls (24 more than PR #210 identified). | [`research/verify/zarankiewicz-table-5-second-reader/tools/verify_independent.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/verify_independent.py); [`research/verify/zarankiewicz-table-5-second-reader/tools/certify_lrat.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/certify_lrat.py); [`research/verify/zarankiewicz-table-5-second-reader/tools/lrat_check.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/lrat_check.c) — Assumes: high-slack (>4) entries with many column-size multisets still need hybrid col-size/row-type splitting |
+| [4](#finding-4) | counterexample | PR #210 (research/verify/zarankiewicz-table-5/) has three record/schema defects and one minor validator gap (all leaving the 390 mathematical values intact): (1) tools/final.py writes 12 data columns (inserting lower_by) under an 11-column header in data/results.tsv, shifting 6 columns under header-driven TSV parsers; (2) README.md:32 states 388 M2+M3 / 1 M2-only / 1 M3-only vs results.tsv's actual 389 M2+M3 / 0 M2-only / 1 M3-only; (3) README.md:42 states A376167 covers n+k<=14 and overlaps Table 5 with A001197 in 88 entries, whereas A376167's 78 terms cover n+k<=15 (including (7,7)), giving 78+15-6=87 distinct entries; (4) tools/compare.py:quad_free_ones checks only len(rows[0]) and not all row lengths or strict binary alphabet. | [`research/verify/zarankiewicz-table-5-second-reader/data/independent-audit.json`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/data/independent-audit.json); [`research/verify/zarankiewicz-table-5/tools/final.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5/tools/final.py); [`research/verify/zarankiewicz-table-5/data/results.tsv`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5/data/results.tsv); [`research/verify/zarankiewicz-table-5/README.md`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5/README.md) — Assumes: PR #210's frozen directory is left unmodified; downstream readers of data/results.tsv must not rely on its 11-column header |
+
+## Tools
+
+Executable checks and constructions kept with the investigation; each runs from the repository as its log describes.
+
+- [`tools/build_ledger.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/build_ledger.py)
+- [`tools/certify_lrat.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/certify_lrat.py)
+- [`tools/lrat_check.c`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/lrat_check.c)
+- [`tools/verify_independent.py`](https://github.com/spin-arb/knuth-fascicles/blob/master/research/verify/zarankiewicz-table-5-second-reader/tools/verify_independent.py)
 
 
 ---

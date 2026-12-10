@@ -1,14 +1,14 @@
 # Research
 
-> The inventory's 192 investigations: their recorded findings (834), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 195 investigations: their recorded findings (846), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 192
-- **Recorded findings**: 834
-- **Tool files**: 548
+- **Investigations**: 195
+- **Recorded findings**: 846
+- **Tool files**: 562
 - **Cited by concept records**: 67
 
 ## classification-crosswalk
@@ -215,9 +215,11 @@ The canonical records cite the investigations that established them. Each invest
 | [pf1b-bdd-optima-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf1b-bdd-optima-second-reader/) | 4 observation, 1 operation, 1 next | 6 | – |
 | [pf2a-debruijn-computed](https://spin-arb.github.io/knuth-fascicles/research/verify/pf2a-debruijn-computed/) | 4 observation | 6 | 7 |
 | [pf5-pf6-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf5-pf6-concept-locators-second-reader/) | 2 observation, 1 method | 1 | – |
+| [pf6a-binary-palindromes](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-binary-palindromes/) | 3 observation, 1 capability | 4 | – |
 | [pf6a-boolean-learning-table-2](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-boolean-learning-table-2/) | 4 observation, 1 capability | 4 | – |
 | [pf6a-endomorphisms-and-sweep](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-endomorphisms-and-sweep/) | 2 observation, 1 counterexample | 4 | – |
 | [pf6a-fault-testing-table-1](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-fault-testing-table-1/) | 4 observation, 1 capability | 4 | – |
+| [pf6a-mcgregor-colorings](https://spin-arb.github.io/knuth-fascicles/research/verify/pf6a-mcgregor-colorings/) | 3 observation, 1 capability | 6 | – |
 | [pf7a-concept-locators-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/pf7a-concept-locators-second-reader/) | 2 observation, 1 method | 2 | – |
 | [pf8a-knight-tours-4x8](https://spin-arb.github.io/knuth-fascicles/research/verify/pf8a-knight-tours-4x8/) | 3 observation | 4 | – |
 | [v2-arithmetic-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/v2-arithmetic-second-reader/) | 4 observation | 5 | – |
@@ -228,6 +230,7 @@ The canonical records cite the investigations that established them. Each invest
 | [v4b-units-second-reader: second reading of the printed Volume 4B unit records](https://spin-arb.github.io/knuth-fascicles/research/verify/v4b-units-second-reader/) | 3 observation | 4 | – |
 | [wikidata-7-2-1-second-reader: second reading of the #89 Wikidata facets](https://spin-arb.github.io/knuth-fascicles/research/verify/wikidata-7-2-1-second-reader/) | 3 observation | 1 | – |
 | [zarankiewicz-table-5](https://spin-arb.github.io/knuth-fascicles/research/verify/zarankiewicz-table-5/) | 3 observation, 1 capability | 9 | – |
+| [zarankiewicz-table-5-second-reader](https://spin-arb.github.io/knuth-fascicles/research/verify/zarankiewicz-table-5-second-reader/) | 2 observation, 1 operation, 1 counterexample | 4 | – |
 
 ## research/synthesis/
 
