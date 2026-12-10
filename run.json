@@ -5,11 +5,11 @@
   "custodian": "bead2f8c739124db",
   "custody_deadline": "2026-12-10T10:19:59Z",
   "mode": "swarm",
-  "reason": "Owner bound 1; preference second reading err4f6:1430 only in #217 if unclaimed. Native headroom 6; one own-clone independent peer launched, no refill. Bounded join; native archives=0; verified terminal retirements=0; outstanding custody=1.",
+  "reason": "Original peer resumed after usage-limit interruption under owner continue instruction; no new launch. Own clone independently checked: work preserved, clean, no stashes, one worktree. PR #218 exists; integration and release still to verify. native archives=0; verified terminal retirements=0; outstanding custody=1.",
   "requested": 8,
   "started": 1,
   "started_at": "2026-12-10T08:19:59Z",
   "state": "active",
   "unarchived": 1,
-  "updated_at": "2026-12-10T08:20:11Z"
+  "updated_at": "2026-12-10T08:57:41Z"
 }
