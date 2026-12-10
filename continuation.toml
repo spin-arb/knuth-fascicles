@@ -9,3 +9,6 @@ key = "reproduce-and-verify--pf6a-boolean-learning-table-2--integration-review"
 next = "Reacquire the programme investigation if released; verify the hold and exact PR head, require all checks, squash merge #211 with expected head, verify merged head and release. Independent review and all checker reruns are preserved in the README appendix and 2026-12-10 review delta."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "fc5148123657"
+waiter_until = 1796895674
