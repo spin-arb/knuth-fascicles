@@ -1,0 +1,45 @@
+=== C449.1: Checking all 9 printed matrices (pf6a p. 274) ===
+  n= 8: ones=24/24 quads=0 (185)=True (186)=True lead4=True sym=True top_k=3 [OK]
+  n= 9: ones=29/29 quads=0 (185)=True (186)=True lead4=True sym=False top_k=4 [OK]
+  n=10: ones=34/34 quads=0 (185)=True (186)=True lead4=True sym=True top_k=4 [OK]
+  n=11: ones=39/39 quads=0 (185)=True (186)=True lead4=True sym=True top_k=4 [OK]
+  n=12: ones=45/45 quads=0 (185)=True (186)=True lead4=True sym=False top_k=4 [OK]
+  n=13: ones=52/52 quads=0 (185)=True (186)=True lead4=True sym=False top_k=4 [OK]
+  n=14: ones=56/56 quads=0 (185)=False (186)=False lead4=True sym=True top_k=4 [LEX VIOLATION!]
+  n=15: ones=61/61 quads=0 (185)=True (186)=True lead4=True sym=True top_k=4 [OK]
+  n=16: ones=67/67 quads=0 (185)=True (186)=True lead4=True sym=True top_k=4 [OK]
+
+=== C449.3: n=13 printed matrix verified as PG(2, 3) (4 pts/line, 4 lines/pt, every pair meets in 1) ===
+
+=== Brute-force cross-check of ex449_sym_certify.c (n = 2..5 all R, n = 6 max R) ===
+  n=2: exact solution-count match with brute force for all R in 1..4
+  n=3: exact solution-count match with brute force for all R in 1..7
+  n=4: exact solution-count match with brute force for all R in 1..10
+  n=5: exact solution-count match with brute force for all R in 1..13
+  n=6: exact solution-count match with brute force for R in [14,15,16,17] (counts=[33, 13, 1, 0])
+
+=== C449.2: Certifying symmetric (185)-(186) existence for n = 8..16 and k=5 (n=15,16) ===
+  n= 8 R=24 only_k=0: EXISTS     (solutions=9, nodes=235)
+  n= 9 R=29 only_k=0: IMPOSSIBLE (solutions=0, nodes=263)
+  n=10 R=34 only_k=0: EXISTS     (solutions=2, nodes=902)
+  n=11 R=39 only_k=0: EXISTS     (solutions=2, nodes=5782)
+  n=12 R=45 only_k=0: IMPOSSIBLE (solutions=0, nodes=3719)
+  n=13 R=52 only_k=0: IMPOSSIBLE (solutions=0, nodes=208)
+  n=14 R=56 only_k=0: EXISTS     (solutions=1, nodes=23775)
+  n=15 R=61 only_k=0: EXISTS     (solutions=1, nodes=341964)
+  n=15 R=61 only_k=5: IMPOSSIBLE (solutions=0, nodes=86620)
+  n=16 R=67 only_k=0: EXISTS     (solutions=1, nodes=589500)
+  n=16 R=67 only_k=5: EXISTS     (solutions=18, nodes=986166)
+
+=== Independent C cross-check (ex449_sym_crosscheck.c) ===
+  n= 8 R=24 only_k=0: sols=9 (EXACT MATCH, nodes=1182)
+  n= 9 R=29 only_k=0: sols=0 (EXACT MATCH, nodes=3563)
+  n=10 R=34 only_k=0: sols=2 (EXACT MATCH, nodes=14909)
+  n=11 R=39 only_k=0: sols=2 (EXACT MATCH, nodes=94009)
+  n=12 R=45 only_k=0: sols=0 (EXACT MATCH, nodes=151870)
+  n=13 R=52 only_k=0: sols=0 (EXACT MATCH, nodes=9)
+
+=== Non-lex symmetric (x_{ij}=x_{ji} WITHOUT (185)-(186)) witnesses for n = 9, 12, 13 ===
+  n= 9 R=29: symmetric=True quads=0 (185)=False -> EXISTS without (185)-(186)!
+  n=12 R=45: symmetric=True quads=0 (185)=False -> EXISTS without (185)-(186)!
+  n=13 R=52: symmetric=True quads=0 (185)=False -> EXISTS without (185)-(186)!

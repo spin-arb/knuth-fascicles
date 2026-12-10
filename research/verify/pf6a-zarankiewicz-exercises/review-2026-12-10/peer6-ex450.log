@@ -1,0 +1,18 @@
+=== Exercise 450 ===
+C450.1: Knuth 10x10 witness satisfies (184)+(185)+(186)+sum=34 with x_15=0
+        => adding (bar x_15) is SATISFIABLE (DISAGREES with pf6a p.274 printed text);
+        => adding (x_15) is UNSATISFIABLE (proved algebraically in C450.2).
+C450.2: No line >= 5 certified algebraically (25-c1 > 9+C(10-c1,2) for c1=5..10).
+        Z(9,10)=32 certified algebraically (4^2 3^8 parity contradiction) + 31-one witness.
+C450.3: Printed AC={a,c,ad} intersects A in ['a', 'ad'] (QUAD! DISAGREES with pf6a p.274).
+        Exhaustive uniqueness certified: 2880 4-line configs, all (1^4 2^6); 1 unique completion; isomorphic to Knuth's 10x10 matrix.
+
+=== Exercise 451 ===
+C451.1: Printed MetaPost boards v4b.1701 (34,34,32) and v4b.1702 (33,33,33 + 1 hole) PASSED (0 quads).
+C451.2: Exhaustive C certification of all 2-colorings of 66 remaining cells:
+        nodes_visited=436827
+        c1=32 c2=34 count=12
+        c1=34 c2=32 count=12
+        total_valid_2colorings=24
+        odd_c1_total=0
+C451.3: All 100 single-cell deletions verified to admit a valid (33,33,33) 3-coloring.
