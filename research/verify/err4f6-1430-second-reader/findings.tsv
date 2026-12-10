@@ -1,0 +1,3 @@
+kind	statement	evidence	assumptions
+observation	err4f6:1430 preserves the draft formula and updates its attribution; general upper bound checks, equality checks for m=4,6,10,12,16 only.	README.md; results.json; PR #217@d9a34cdbd462ab6e00aba93f14f916615462a275	Z is the forced-quad threshold; even m and C(m,2)=3n.
+unknown	General equality for all admissible even m is not proved by the existing finite witness certificate.	README.md	No claim that Horsley's theorem is false.

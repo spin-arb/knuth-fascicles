@@ -1,0 +1,47 @@
+{
+  "pin": "d9a34cdbd462ab6e00aba93f14f916615462a275",
+  "certificate_sha256": "16d7a101fcfcba45f481b65903b6e0c4c102369f2d7bb83b7c52b6d9f6c767be",
+  "even_cases": [
+    {
+      "m": 4,
+      "n": 2,
+      "ones": 5,
+      "uncovered_pairs": 2,
+      "Z": 6,
+      "quad_free": true
+    },
+    {
+      "m": 6,
+      "n": 5,
+      "ones": 14,
+      "uncovered_pairs": 2,
+      "Z": 15,
+      "quad_free": true
+    },
+    {
+      "m": 10,
+      "n": 15,
+      "ones": 44,
+      "uncovered_pairs": 0,
+      "Z": 45,
+      "quad_free": true
+    },
+    {
+      "m": 12,
+      "n": 22,
+      "ones": 65,
+      "uncovered_pairs": 0,
+      "Z": 66,
+      "quad_free": true
+    },
+    {
+      "m": 16,
+      "n": 40,
+      "ones": 118,
+      "uncovered_pairs": 0,
+      "Z": 119,
+      "quad_free": true
+    }
+  ],
+  "general_equality": "not certified by finite witnesses"
+}
