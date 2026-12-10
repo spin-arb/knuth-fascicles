@@ -5,11 +5,11 @@
   "custodian": "ed247517665209a4",
   "custody_deadline": "2026-12-10T11:19:31Z",
   "mode": "swarm",
-  "reason": "#211 merged at verified exact head; hold released and clean clone independently verified. One no-work departure also verified. Bounded join; native archives=0; verified terminal retirements=2; outstanding custody=4.",
+  "reason": "#211 and #214 merged; #217 review preserved with exact integration continuation after bounded CI timeout; one no-work departure. Each finished clone and release independently verified. Bounded join; native archives=0; verified terminal retirements=4; outstanding custody=2.",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-10T09:19:31Z",
   "state": "active",
   "unarchived": 6,
-  "updated_at": "2026-12-10T09:27:36Z"
+  "updated_at": "2026-12-10T09:31:49Z"
 }
