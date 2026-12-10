@@ -1,0 +1,19 @@
+Small brute-force checks PASSED: [(1, 1, 2), (2, 2, 7), (2, 3, 14), (3, 2, 14), (3, 3, 45), (3, 4, 130), (4, 3, 130), (4, 4, 650)]
+DP1 (col-by-col <=): 0.123s; DP2 (row-by-row >=): 0.128s; total: 0.316s
+  total     : printed=   818230288201  computed=   818230288201  match=True
+  a_0       : printed=              1  computed=              1  match=True
+  a_1       : printed=              1  computed=              1  match=True
+  a_2       : printed=              3  computed=              3  match=True
+  a_3       : printed=              8  computed=              8  match=True
+  a_4       : printed=             25  computed=             25  match=True
+  a_24      : printed=    21472125415  computed=    21472125415  match=True
+  a_25      : printed=    31108610146  computed=    31108610146  match=True
+  a_39      : printed=    10268721131  computed=    10268721131  match=True
+  a_40      : printed=     6152836518  computed=     6152836518  match=True
+  a_60      : printed=             24  computed=             24  match=True
+  a_61      : printed=              8  computed=              8  match=True
+  a_62      : printed=              3  computed=              3  match=True
+  a_63      : printed=              1  computed=              1  match=True
+  a_64      : printed=              1  computed=              1  match=True
+  polya_8x8 : printed=    14685630688  computed=    14685630688  match=True
+ALL 16 PRINTED INTEGERS IN ANSWER 497 MATCH: True
