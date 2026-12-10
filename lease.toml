@@ -1,13 +1,12 @@
-id = "reproduce-and-verify--pf6a-life-mobile-paths"
-holder = "antigravity"
-instance = "c44c63d86807b072"
-session = "70c95a12fc2f"
-claimed_at = "2026-12-09T02:43:53+00:00"
-expires = "2026-12-09T06:43:53+00:00"
-owned_paths = ["research/verify/pf6a-life-mobile-paths/"]
-mechanisms = ["verify:err4b:209", "verify:pf6a:ex-67", "verify:pf6a:ex-68", "verify:pf6a:ex-69", "verify:pf6a:life-p19"]
+id = "reproduce-and-verify--err4f6-1430-second-reader"
+holder = "codex"
+instance = "d2ce55360ffeb430"
+session = "e96349301e04"
+claimed_at = "2026-12-10T08:20:46+00:00"
+expires = "2026-12-10T16:20:46+00:00"
+owned_paths = ["research/verify/err4f6-1430-second-reader/"]
+mechanisms = ["verify:err4f6:1430:second-reader"]
 programmes = ["reproduce-and-verify"]
-question = "Independently certify solver-free the Section 7.2.2.2 Game of Life mobile chessboard path claims and 4x4 enumeration in pf6a (pp. 18-19, Ex/Ans 67-69) and err4b.textxt:209 (p. 561, 2026-02-26 replacement for Answer 68 by Ben Chaffin): longest mobile paths for 1-5 cells (max 21, Knuth r=4 -> 3x3 2016 reduction) and 6-10 cells (max (8,9,10,11,11), r=12 impossible, exact fate proportions, witnesses), the five p.19 r=8 examples and ultimate fates, and all 8548 4x4 bitmaps / 13 still lifes / 4 period-2 oscillators."
-checkpoint = "verify/pf6a-life-mobile-paths"
-base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
+question = "Does the err4f6:1430 correction in PR #217 follow from the pinned draft and existing solver-free certificate? Only that correction; no other exercises."
+base = "00178df5b2126e0e0ba155ffd58e391cd58977fe"
 released = false
