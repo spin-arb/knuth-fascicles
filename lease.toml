@@ -1,14 +1,12 @@
 id = "reproduce-and-verify--zarankiewicz-table-5-second-reader"
-holder = "antigravity"
-instance = "029a56aa3f0056ce"
-session = "db6ef4167d35"
-claimed_at = "2026-12-09T02:21:31+00:00"
-expires = "2026-12-09T10:21:31+00:00"
+holder = "codex"
+instance = "bd17472e4c74f39b"
+session = "135786e836ba"
+claimed_at = "2026-12-10T09:22:25+00:00"
+expires = "2026-12-10T17:22:25+00:00"
 owned_paths = ["research/verify/zarankiewicz-table-5-second-reader/"]
 mechanisms = ["verify:second-reader:reproduce-and-verify--zarankiewicz-table-5"]
 programmes = ["reproduce-and-verify"]
-question = "Independent verification of PR #210 (reproduce-and-verify--zarankiewicz-table-5): verify err4b.textxt:83 and Z(13,22)=70 vs printed 80 (pinned erratum, solver-free witness check, independent upper-bound proof and counting lemma), re-verify all 390 lower-bound witnesses and solver-free upper bounds without original code, audit symmetry breaking and classify every entry by certified vs solver-dependent standing, and independently certify or re-check SAT-dependent bounds where feasible."
-draws_on = ["reproduce-and-verify--zarankiewicz-table-5@51913f976110d9c44030c1058b8147cc8bf378a7", "sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "research/verify/zarankiewicz-table-5@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
-checkpoint = "verify/zarankiewicz-table-5-second-reader"
-base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
-released = true
+question = "Independently review and integrate preserved PR #215 at its exact head, retaining finite witness and proof standing boundaries."
+base = "61ed678c1e5c5bb555870b9f0c97f514f7ef92ee"
+released = false
