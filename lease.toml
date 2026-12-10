@@ -1,0 +1,12 @@
+id = "reproduce-and-verify--err4f6-1430-second-reader"
+holder = "codex"
+instance = "d2ce55360ffeb430"
+session = "e96349301e04"
+claimed_at = "2026-12-10T08:20:46+00:00"
+expires = "2026-12-10T16:20:46+00:00"
+owned_paths = ["research/verify/err4f6-1430-second-reader/"]
+mechanisms = ["verify:err4f6:1430:second-reader"]
+programmes = ["reproduce-and-verify"]
+question = "Does the err4f6:1430 correction in PR #217 follow from the pinned draft and existing solver-free certificate? Only that correction; no other exercises."
+base = "00178df5b2126e0e0ba155ffd58e391cd58977fe"
+released = false
