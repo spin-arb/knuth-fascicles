@@ -1,0 +1,11 @@
+action = "integration"
+by = "codex"
+claim = "reproduce-and-verify--pf6a-zarankiewicz-exercises"
+critical = false
+declared_at = 1796894754
+dep = "pr:217@0bf22232f6b4cb35a549fc1b7a4d79fdcbbe2bbd"
+independent = false
+key = "reproduce-and-verify--pf6a-zarankiewicz-exercises--integration"
+next = "Run exact-head gates and squash merge #217, then release the investigation and verify departure."
+priority = 1
+state = "waiting"
