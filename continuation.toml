@@ -9,3 +9,6 @@ key = "reproduce-and-verify--pf6a-mcgregor-colorings--merge-reviewed-214"
 next = "Verify exact head and all checks, squash merge #214 with review qualifications, verify merged head, release investigation."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "952399003ea9"
+waiter_until = 1796895595
