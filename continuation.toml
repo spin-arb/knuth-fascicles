@@ -9,3 +9,6 @@ key = "reproduce-and-verify--zarankiewicz-table-5-second-reader--merge-reviewed-
 next = "Apply exact-head merge gates to PR #215, merge reviewed certification and replay record, verify merged head, release investigation."
 priority = 1
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "4360be9e8dcc"
+waiter_until = 1796896012
