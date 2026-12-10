@@ -79,3 +79,43 @@ Both discrepancies were re-verified directly against 400-DPI PNG renderings of `
 ## Budget
 
 Under 10 minutes wall time total (all C and Python verifications combined ran in under 45 seconds CPU on 1 core, well under the frozen 45-minute / 4-core / 8 GB budget).
+
+
+## Independent integration review (2026-12-10)
+
+Reviewed preserved PR #211 at `b2caf64fcd1b55e497cdf18aab78b07530f6e8a8`.
+The ordinary programme investigation was reacquired with its original scope and
+budget; there is no standalone claim card to admit. This review adds no source
+reading and leaves the frozen rule, original verdicts and data unchanged.
+
+Both Python programs and both C programs were rerun. Core, forensic and C6
+output match the preserved files byte for byte; C4 matches after removing only
+elapsed-time fields. All ten original SHA256SUMS entries pass. Code review
+checked the cube closure's monotone-invalid pruning, canonical enumeration,
+maximal-set reduction, uncovered-element branching, and the finite truth-table
+supports used for exact probabilities. The C3 search finds no solution with
+fewer than four coverage masks, so exclusion of duplicate masks and zero-hit
+terms does not omit a four-term solution for this instance. This supports the
+three reported, pairwise distinct functions and the 402/2048 discrepancy for
+the transcribed formula; persistence into printed editions remains unknown.
+
+Scope qualifications: the capability row's broad “<=64 bit-vectors” wording
+is a mathematical reduction, not a supported input contract for this executable.
+The executable is fixed to 20 coordinates, arrays of 40 rows, solution storage
+of 16 terms, and the six recorded (M,R) instances. No general performance or
+arbitrary-size implementation claim is certified here. The arctangent helper's
+“floor” docstring is imprecise: repeated integer divisions accumulate rounding
+error. For the actual 40,000-bit call, fewer than 10,000 terms per series and
+less than two scaled units per term bound the weighted error below 500,000,
+far below the checked 2^32 boundary margin. Thus this wording does not undermine
+the recorded bits. It is not an unrestricted exact-floor API.
+
+Finite prefix agreement with the pi/e sample stream does not prove equality to
+an infinite-stream target. Exhaustion of all assignments to every variable in
+a pair of Boolean formulas does establish their finite Boolean truth-table
+identity or disagreement probability, which is the scope of C8.
+
+The completed reading in #218 (master `61ed678c1e5c5bb555870b9f0c97f514f7ef92ee`,
+`research/verify/err4f6-1430-second-reader/README.md`) was reused as context,
+not rerun. Its general upper bound and five even-m witnesses remain separate
+from general equality; it is unrelated to the Table 2 numerical discrepancies.
