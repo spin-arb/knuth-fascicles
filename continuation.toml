@@ -9,6 +9,3 @@ key = "reproduce-and-verify--pf6a-zarankiewicz-exercises--integration"
 next = "Run exact-head gates and squash merge #217, then release the investigation and verify departure."
 priority = 1
 state = "waiting"
-waiter_holder = "codex"
-waiter_session = "615121726903"
-waiter_until = 1796895656
