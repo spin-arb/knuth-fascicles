@@ -5,11 +5,11 @@
   "custodian": "bead2f8c739124db",
   "custody_deadline": "2026-12-10T10:19:59Z",
   "mode": "swarm",
-  "reason": "Original peer resumed after usage-limit interruption under owner continue instruction; no new launch. Own clone independently checked: work preserved, clean, no stashes, one worktree. PR #218 exists; integration and release still to verify. native archives=0; verified terminal retirements=0; outstanding custody=1.",
+  "reason": "One requested reader completed. PR #218 independently confirmed merged at 61ed678c1e5c5bb555870b9f0c97f514f7ef92ee; origin lease released=true. Native terminal turn observed; no active worker processes; independent depart confirms work preserved, clean checkout, zero stashes, one worktree. native archives=0; verified terminal retirements=1; outstanding custody=0. Clone retained; no refill.",
   "requested": 8,
   "started": 1,
   "started_at": "2026-12-10T08:19:59Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 1,
-  "updated_at": "2026-12-10T08:57:41Z"
+  "updated_at": "2026-12-10T08:58:50Z"
 }
