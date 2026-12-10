@@ -1,14 +1,12 @@
 id = "reproduce-and-verify--pf6a-mcgregor-colorings"
-holder = "antigravity"
-instance = "52ca7554ad2983d9"
-session = "06151d25ac1d"
-claimed_at = "2026-12-09T02:28:51+00:00"
-expires = "2026-12-09T10:28:51+00:00"
+holder = "codex"
+instance = "39876ecbe341f6c3"
+session = "e6db34da62da"
+claimed_at = "2026-12-10T09:21:39+00:00"
+expires = "2026-12-10T17:21:39+00:00"
 owned_paths = ["research/verify/pf6a-mcgregor-colorings/"]
-mechanisms = ["verify:err4b:205", "verify:err4f6:110", "verify:pf6a:ex15-20"]
+mechanisms = ["pf6a-mcgregor-colorings"]
 programmes = ["reproduce-and-verify"]
-question = "Independently verify McGregor graph numerical results in Section 7.2.2.2 exercises 15-20 (pf6a pp.134, 186-188), starting with the disputed double-coloring entry h(6)=7 vs printed 8 (err4b.textxt:205) and unique 4-clique n>=3 (err4f6.textxt:110), plus f(n), g(n), alpha(G_n), explicit coloring (ex 18), h(3..10), and 4-coloring counts (ex 20), separating solver-free certified results from solver-dependent ones."
-draws_on = ["sources/knuth/errata/err4b.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/knuth/errata/err4f6.textxt@0a69a20b0947f32a80d179498e4e7369d3920aa0", "sources/registry.tsv@0a69a20b0947f32a80d179498e4e7369d3920aa0"]
-checkpoint = "verify/pf6a-mcgregor-colorings"
-base = "0a69a20b0947f32a80d179498e4e7369d3920aa0"
-released = true
+question = "Independently review and integrate preserved PR #214 at its exact head, retaining the frozen scope and finite budget."
+base = "61ed678c1e5c5bb555870b9f0c97f514f7ef92ee"
+released = false
