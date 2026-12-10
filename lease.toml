@@ -9,5 +9,5 @@ mechanisms = ["verify:err4f6:1430:second-reader"]
 programmes = ["reproduce-and-verify"]
 question = "Does the err4f6:1430 correction in PR #217 follow from the pinned draft and existing solver-free certificate? Only that correction; no other exercises."
 base = "00178df5b2126e0e0ba155ffd58e391cd58977fe"
-released = false
+released = true
 checkpoint = "verify/err4f6-1430-second-reader"
