@@ -9,4 +9,4 @@ mechanisms = ["pf6a-zarankiewicz-exercises"]
 programmes = ["reproduce-and-verify"]
 question = "Complete the preserved exact-head integration continuation for PR #217 without reopening research."
 base = "7596f53bf4e2e99f963fa4cc18de5c04b7483713"
-released = false
+released = true
