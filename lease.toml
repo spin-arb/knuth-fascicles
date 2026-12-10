@@ -9,5 +9,5 @@ mechanisms = ["verify:second-reader:reproduce-and-verify--zarankiewicz-table-5"]
 programmes = ["reproduce-and-verify"]
 question = "Independently review and integrate preserved PR #215 at its exact head, retaining finite witness and proof standing boundaries."
 base = "61ed678c1e5c5bb555870b9f0c97f514f7ef92ee"
-released = false
+released = true
 checkpoint = "review-215"
