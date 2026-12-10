@@ -1,6 +1,6 @@
 {
  "about": "knuth-fascicles inventory export: generated from the canonical TOML/TSV records; every assertion keeps its standing and evidence.",
- "generated_from": "00178df5b2126e0e0ba155ffd58e391cd58977fe",
+ "generated_from": "61ed678c1e5c5bb555870b9f0c97f514f7ef92ee",
  "schema": "https://github.com/spin-arb/knuth-fascicles/blob/master/inventory/README.md",
  "works": [
   {
@@ -319915,6 +319915,28 @@
    "findings": [],
    "tools": [],
    "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/"
+  },
+  {
+   "path": "research/verify/err4f6-1430-second-reader/",
+   "programme": "reproduce-and-verify",
+   "title": "Second reading: err4f6:1430 only",
+   "log": "research/verify/err4f6-1430-second-reader/README.md",
+   "findings": [
+    {
+     "kind": "observation",
+     "statement": "err4f6:1430 preserves the draft formula and updates its attribution; general upper bound checks, equality checks for m=4,6,10,12,16 only.",
+     "evidence": "README.md; results.json; PR #217@d9a34cdbd462ab6e00aba93f14f916615462a275",
+     "assumptions": "Z is the forced-quad threshold; even m and C(m,2)=3n."
+    },
+    {
+     "kind": "unknown",
+     "statement": "General equality for all admissible even m is not proved by the existing finite witness certificate.",
+     "evidence": "README.md",
+     "assumptions": "No claim that Horsley's theorem is false."
+    }
+   ],
+   "tools": [],
+   "_url": "https://spin-arb.github.io/knuth-fascicles/research/verify/err4f6-1430-second-reader/"
   },
   {
    "path": "research/verify/facetless-placements-second-reader/",

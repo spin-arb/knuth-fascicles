@@ -1,13 +1,13 @@
 # Research
 
-> The inventory's 190 investigations: their recorded findings (827), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
+> The inventory's 191 investigations: their recorded findings (829), executed checks and tools, and the records that cite them. Independent research, kept apart from Knuth's text and the canonical records.
 
 Source page: https://spin-arb.github.io/knuth-fascicles/research/
 
 The canonical records cite the investigations that established them. Each investigation keeps an append-only log, a findings table and, often, executable tools that recompute or check what the records state. Those working records are shown here as they are: independent research with their own kinds of finding, not records of Knuth's text and not classifications. A finding is not a canonical assertion until a record adopts it with a standing.
 
-- **Investigations**: 190
-- **Recorded findings**: 827
+- **Investigations**: 191
+- **Recorded findings**: 829
 - **Tool files**: 544
 - **Cited by concept records**: 67
 
@@ -201,6 +201,7 @@ The canonical records cite the investigations that established them. Each invest
 | [err1-second-reader: second reading of the err1 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err1-second-reader/) | – | 3 | – |
 | [err4b-second-reader: second reading of the err4b errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4b-second-reader/) | 2 observation, 1 operation | 2 | – |
 | [err4f2-second-reader: second reading of the err4f2 errata rows](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f2-second-reader/) | – | – | – |
+| [Second reading: err4f6:1430 only](https://spin-arb.github.io/knuth-fascicles/research/verify/err4f6-1430-second-reader/) | 1 observation, 1 unknown | – | – |
 | [facetless-placements-second-reader: log](https://spin-arb.github.io/knuth-fascicles/research/verify/facetless-placements-second-reader/) | 3 observation | 4 | 2 |
 | [Verify err4f7 heads 24-25: graceful digraphs (v4f7 pp.25-26)](https://spin-arb.github.io/knuth-fascicles/research/verify/graceful-digraphs-err4f7/) | 4 observation, 1 oracle, 1 operation | 4 | – |
 | [ibwt-pointer-jumping-census](https://spin-arb.github.io/knuth-fascicles/research/verify/ibwt-pointer-jumping-census/) | 4 observation, 2 operation, 1 unknown | 2 | – |
