@@ -5,11 +5,11 @@
   "custodian": "ed247517665209a4",
   "custody_deadline": "2026-12-10T11:19:31Z",
   "mode": "swarm",
-  "reason": "Launched finite preference swarm: configured target 8, actual native peer headroom 6, started 6, refused 0. First independent clone, GitHub access and atomic acquisition verified. Bounded join; native archives=0; verified terminal retirements=0; outstanding custody=6.",
+  "reason": "All five preferred handoffs independently acquired by distinct peers. Sixth peer completed no-work departure; independent preservation check passed, no hold or active process. Bounded join; native archives=0; verified terminal retirements=1; outstanding custody=5.",
   "requested": 8,
   "started": 6,
   "started_at": "2026-12-10T09:19:31Z",
   "state": "active",
   "unarchived": 6,
-  "updated_at": "2026-12-10T09:21:34Z"
+  "updated_at": "2026-12-10T09:23:21Z"
 }
