@@ -1,0 +1,11 @@
+action = "integrate-pr216"
+by = "codex"
+claim = "reproduce-and-verify--pf6a-binary-palindromes"
+critical = false
+declared_at = 1796895184
+dep = "pr:216@e6f301462c423b2b63e9475b2cfaf139ca7c6063"
+independent = false
+key = "reproduce-and-verify--pf6a-binary-palindromes--integrate-pr216"
+next = "Reacquire the same investigation if needed; verify ownership; rerun exact-head and all checks gates, squash merge #216 with expected e6f301462c423b2b63e9475b2cfaf139ca7c6063, verify merged head and release. Read review-2026-12-10.md; no new source work."
+priority = 1
+state = "waiting"
