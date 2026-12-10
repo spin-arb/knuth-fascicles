@@ -1,0 +1,13 @@
+Loaded 40 rows of (u_k, v_k) from pi-e-blocks.tsv
+  [crosscheck] Naive 2^16 subset enumeration matches canonical closure EXACTLY (806 valid subsets, 93 maximal)
+[C4] M=3, R=16: closed_valid=562, maximal=93, max_cube_cov=7, sc_nodes=4, time=0.0271s -> SAT (exists M-term DNF)
+  witness (3 terms): ~x4x10~x12 | ~x6~x10~x12 | ~x1x9x11~x18
+  [crosscheck] Naive 2^17 subset enumeration matches canonical closure EXACTLY (949 valid subsets, 119 maximal)
+[C4] M=3, R=17: closed_valid=677, maximal=119, max_cube_cov=7, sc_nodes=464, time=0.0246s -> UNSAT (CERTIFIED NO M-term DNF of ANY length)
+  [crosscheck] Naive 2^20 subset enumeration matches canonical closure EXACTLY (1552 valid subsets, 180 maximal)
+[C4] M=4, R=20: closed_valid=993, maximal=180, max_cube_cov=7, sc_nodes=22, time=0.1199s -> SAT (exists M-term DNF)
+  witness (4 terms): ~x6x7~x10 | ~x7~x12~x15 | x5~x6x14x15 | ~x11~x13~x18
+[C4] M=4, R=21: closed_valid=1087, maximal=208, max_cube_cov=7, sc_nodes=15557, time=0.0210s -> UNSAT (CERTIFIED NO M-term DNF of ANY length)
+[C4] M=5, R=28: closed_valid=2078, maximal=399, max_cube_cov=8, sc_nodes=462064, time=0.0445s -> SAT (exists M-term DNF)
+  witness (5 terms): ~x6~x13x15~x16x20 | x13x14~x16 | ~x4x8~x13~x15 | ~x6~x9~x12x16 | ~x1~x5~x12x17
+[C4] M=5, R=29: closed_valid=2241, maximal=458, max_cube_cov=7, sc_nodes=287816, time=0.0214s -> UNSAT (CERTIFIED NO M-term DNF of ANY length)

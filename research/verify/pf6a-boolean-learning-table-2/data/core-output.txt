@@ -1,0 +1,45 @@
+[C1] Table 2 left matches pi/4: 16/16
+[C1] Table 2 right matches e/4: 16/16
+[C1] Clauses (29)-(31) for M=4,N=20,P=16,Q=16: vars=224 (printed 224), clauses=1360 (printed 1360), total_len=3904 (printed 3904)
+[C2/C4/C5] eq(27)                : u_prefix=22, v_prefix=20, paired_rows=20; P(f=1)=113/256 (0.441406); first-2000 u_acc=872/2000, v_acc=1119/2000
+[C2/C4/C5] err4f6.16 Morgenstern : u_prefix=16, v_prefix=19, paired_rows=16; P(f=1)=11/32 (0.343750); first-2000 u_acc=724/2000, v_acc=1318/2000
+[C2/C4/C5] ans 54(a)             : u_prefix=16, v_prefix=19, paired_rows=16; P(f=1)=19/64 (0.296875); first-2000 u_acc=630/2000, v_acc=1414/2000
+[C2/C4/C5] ans 54(c)             : u_prefix=28, v_prefix=33, paired_rows=28; P(f=1)=349/1024 (0.340820); first-2000 u_acc=679/2000, v_acc=1325/2000
+[C2/C4/C5] ans 55 monotone-dec   : u_prefix=16, v_prefix=18, paired_rows=16; P(f=1)=823/2048 (0.401855); first-2000 u_acc=823/2000, v_acc=1189/2000
+[C2] Extended rows 17..23 (1-based) for eq(27) vs Morgenstern:
+  k=17: u_k -> eq27=1, morg=0; v_k -> eq27=0, morg=0
+  k=18: u_k -> eq27=1, morg=0; v_k -> eq27=0, morg=0
+  k=19: u_k -> eq27=1, morg=0; v_k -> eq27=0, morg=0
+  k=20: u_k -> eq27=1, morg=1; v_k -> eq27=0, morg=1
+  k=21: u_k -> eq27=1, morg=1; v_k -> eq27=1, morg=1
+  k=22: u_k -> eq27=1, morg=0; v_k -> eq27=1, morg=1
+  k=23: u_k -> eq27=0, morg=0; v_k -> eq27=0, morg=0
+[C3] Total 3-literal terms = 9120; avoiding v_1..v_20 with >=1 u_1..u_22 hit = 537
+[C3] Distinct covering cov-mask sets of size <= 4: 3
+[C3] Total exact <=4-term 3-literal DNFs matching u_1..u_22 and v_1..v_20: 3
+  sol 1: ~x6~x10~x12 | ~x8x10~x12 | x8~x13~x15 | ~x2~x3~x10
+  sol 2: ~x6~x10~x12 | ~x8x10~x12 | x8~x13~x15 | ~x2~x10x17
+  sol 3: x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | x6x10~x20
+  sol 1 == sol 2 semantically? False
+  sol 1 == sol 3 semantically? False
+  sol 2 == sol 3 semantically? False
+[C5] Monotone INCREASING: valid_subsets=59, maximal=13, EXACT min terms = 7
+  inc witness term (4 u's): x5x7x11x15
+  inc witness term (1 u's): x1x2x4x8x11x13x16
+  inc witness term (3 u's): x6x9x17
+  inc witness term (3 u's): x7x8x19
+  inc witness term (3 u's): x2x13x14x18
+  inc witness term (2 u's): x2x5x10x19
+  inc witness term (2 u's): x2x3x9x13x15
+[C5] Monotone DECREASING: valid_subsets=467, maximal=44, EXACT min terms = 4
+  dec witness term (5 u's): ~x6~x17~x18
+  dec witness term (6 u's): ~x4~x6~x12
+  dec witness term (4 u's): ~x2~x10~x16
+  dec witness term (4 u's): ~x4~x12~x15~x20
+[C7] 12 truth tables match printed (col-major): 12/12
+[C7] 12 truth tables match printed (row-major): 2/12
+[C7] 6-op circuit matches Table 2 left=True, right=True, 10th truth table=True
+[C8-59] Exact XOR formula matches on all 256 inputs: True; disagree = 7/256 = 0.02734375 (printed 7/256 = .02734375)
+[C8-60a] 32-sample: nvars=18, disagree=102752/2^18 = 3211/8192 (0.39196777) (printed 102752/2^18 = 0.39196777)
+[C8-60b] 64-sample: nvars=11, disagree=402/2^11 = 201/1024 (0.19628906) (printed 404/2^11 = 0.19726562)
+[C2-extra] eq(27) vs Morgenstern: nvars=11, disagree=644/2^11 = 161/512 (0.314453)

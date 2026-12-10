@@ -1,0 +1,95 @@
+[CROSSCHECK] All 40 blocks of pi/4 and e/4 match between integer Machin/Gauss and Decimal!
+=================================================================
+FORENSIC CHECK 1: Answer 53 (pf6a p.193)
+=================================================================
+  u1..u20, v1..v20 (==3 lits): valid_terms=525, solutions=7
+    sol 1 (4 terms, 9 vars, f(u23)=0, f(v21)=1): ~x6x7~x10 | x2~x6~x12 | ~x2~x8~x12 | ~x4~x11~x15
+    sol 2 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | ~x2~x3~x10 | x8~x13~x15
+    sol 3 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | ~x2~x10x17 | x8~x13~x15
+    sol 4 (4 terms, 9 vars, f(u23)=0, f(v21)=1): x2~x6~x12 | x7x8~x10 | ~x2~x8~x12 | ~x4~x11~x15
+    sol 5 (4 terms, 7 vars, f(u23)=1, f(v21)=1): x2~x6~x12 | x7x8~x10 | ~x2~x8~x12 | x6x10~x20
+    sol 6 (4 terms, 8 vars, f(u23)=0, f(v21)=1): x2~x6~x12 | x7x8~x10 | ~x2~x8~x12 | ~x11~x12~x15
+    sol 7 (4 terms, 9 vars, f(u23)=0, f(v21)=1): x2~x6~x12 | x7x8~x10 | ~x2~x8~x12 | ~x11~x15~x20
+  u1..u21, v1..v20 (==3 lits): valid_terms=533, solutions=7
+    sol 1 (4 terms, 9 vars, f(u23)=0, f(v21)=1): ~x6x7~x10 | x2~x6~x12 | ~x2~x8~x12 | ~x4~x11~x15
+    sol 2 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | ~x2~x3~x10 | x8~x13~x15
+    sol 3 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | ~x2~x10x17 | x8~x13~x15
+    sol 4 (4 terms, 9 vars, f(u23)=0, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | ~x4~x11~x15
+    sol 5 (4 terms, 7 vars, f(u23)=1, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | x6x10~x20
+    sol 6 (4 terms, 8 vars, f(u23)=0, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | ~x11~x12~x15
+    sol 7 (4 terms, 9 vars, f(u23)=0, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | ~x11~x15~x20
+  u1..u22, v1..v20 (==3 lits) [Knuth ans 53]: valid_terms=537, solutions=3
+    sol 1 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | x8~x13~x15 | ~x2~x3~x10
+    sol 2 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | x8~x13~x15 | ~x2~x10x17
+    sol 3 (4 terms, 7 vars, f(u23)=1, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | x6x10~x20
+  u1..u22, v1..v20 (<=3 lits): valid_terms=537, solutions=3
+    sol 1 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | x8~x13~x15 | ~x2~x3~x10
+    sol 2 (4 terms, 8 vars, f(u23)=0, f(v21)=1): ~x6~x10~x12 | ~x8x10~x12 | x8~x13~x15 | ~x2~x10x17
+    sol 3 (4 terms, 7 vars, f(u23)=1, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | x6x10~x20
+  u1..u23, v1..v20 (==3 lits): valid_terms=541, solutions=1
+    sol 1 (4 terms, 7 vars, f(u23)=1, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x6x10~x20 | x7x8~x10
+  u1..u23, v1..v20 (<=3 lits): valid_terms=541, solutions=1
+    sol 1 (4 terms, 7 vars, f(u23)=1, f(v21)=1): x2~x6~x12 | ~x2~x8~x12 | x6x10~x20 | x7x8~x10
+
+  Explicit verification of sol3 = x2~x6~x12 | ~x2~x8~x12 | x7x8~x10 | x6x10~x20:
+    u_ 1 = 11001001000011111101 -> hits terms [1] -> f=1
+    u_ 2 = 10101010001000100001 -> hits terms [2] -> f=1
+    u_ 3 = 01101000110000100011 -> hits terms [1] -> f=1
+    u_ 4 = 01001100010011000110 -> hits terms [4] -> f=1
+    u_ 5 = 01100010100010111000 -> hits terms [1] -> f=1
+    u_ 6 = 00001101110000011100 -> hits terms [4] -> f=1
+    u_ 7 = 11010001001010010000 -> hits terms [1] -> f=1
+    u_ 8 = 00100100111000001000 -> hits terms [2, 4] -> f=1
+    u_ 9 = 10001010011001111100 -> hits terms [2] -> f=1
+    u_10 = 11000111010000000010 -> hits terms [4] -> f=1
+    u_11 = 00001011101111101010 -> hits terms [3] -> f=1
+    u_12 = 01100011101100010011 -> hits terms [3] -> f=1
+    u_13 = 10011011001000100101 -> hits terms [3] -> f=1
+    u_14 = 00010100101000001000 -> hits terms [2] -> f=1
+    u_15 = 01111001100011100011 -> hits terms [1] -> f=1
+    u_16 = 01000000010011011101 -> hits terms [1] -> f=1
+    u_17 = 11101111100101010001 -> hits terms [3] -> f=1
+    u_18 = 10011011001111001101 -> hits terms [3] -> f=1
+    u_19 = 00111010010000110001 -> hits terms [2] -> f=1
+    u_20 = 10110011000000101011 -> hits terms [3] -> f=1
+    u_21 = 00001010011011011111 -> hits terms [2] -> f=1
+    u_22 = 00100101111100010100 -> hits terms [4] -> f=1
+    u_23 = 00110111010011111110 -> hits terms [4] -> f=1
+    u_24 = 00010011010101101101 -> hits terms [] -> f=0
+    v_ 1 = 10101101111110000101 -> hits terms [] -> f=0
+    v_ 2 = 01000101100010100010 -> hits terms [] -> f=0
+    v_ 3 = 10111011010010101001 -> hits terms [] -> f=0
+    v_ 4 = 10101010111111011100 -> hits terms [] -> f=0
+    v_ 5 = 01010110001000000010 -> hits terms [] -> f=0
+    v_ 6 = 01110011110100111100 -> hits terms [] -> f=0
+    v_ 7 = 11110001110110001011 -> hits terms [] -> f=0
+    v_ 8 = 10011100010110000011 -> hits terms [] -> f=0
+    v_ 9 = 11001110001011010011 -> hits terms [] -> f=0
+    v_10 = 01101001010110101001 -> hits terms [] -> f=0
+    v_11 = 11100001001101100100 -> hits terms [] -> f=0
+    v_12 = 00010001010001100100 -> hits terms [] -> f=0
+    v_13 = 00110011111110111100 -> hits terms [] -> f=0
+    v_14 = 11001001001110011101 -> hits terms [] -> f=0
+    v_15 = 11001110001001001001 -> hits terms [] -> f=0
+    v_16 = 10110011111011111001 -> hits terms [] -> f=0
+    v_17 = 01111101001011111110 -> hits terms [] -> f=0
+    v_18 = 00110110001101100011 -> hits terms [] -> f=0
+    v_19 = 00001100011101011101 -> hits terms [] -> f=0
+    v_20 = 10001111011010000001 -> hits terms [] -> f=0
+    v_21 = 10110010000000101010 -> hits terms [2] -> f=1
+
+=================================================================
+FORENSIC CHECK 2: Answer 60 (pf6a p.195) 64-sample formula
+=================================================================
+  Case 1 (x10=0, x19=1): 132 (hand: 3 * 44 = 132)
+  Case 1 (x10=0, x19=0): 126 (hand: 3 * 42 = 126)
+  Case 2a (x10=1, x8=0): 32 (hand: 32)
+  Case 2b (x10=1, x8=1): 112 (hand: 112)
+  TOTAL disagreements  : 402 / 2^11 = 201/1024 = 0.1962890625
+
+=================================================================
+FORENSIC CHECK 3: Answer 56 (pf6a p.194) Bailleux-Boufkhad (20)-(21)
+=================================================================
+  256 covering clauses: count=256, len=2554
+  Bailleux-Boufkhad (n=20, r=5): aux_vars=55, clauses=140, len=340
+  TOTAL: vars=75 (printed 75), clauses=396 (printed 396), len=2894 (printed 2894)

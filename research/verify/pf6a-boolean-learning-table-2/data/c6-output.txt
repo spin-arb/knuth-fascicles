@@ -1,0 +1,43 @@
+[C6] u_1 XOR v_1 = 01100100111101111000 (printed 01100100111101111000)
+[C6] Prefix k=10 collision: u_1 and v_14 agree in first 10 bits
+[C6] Prefix k=11 separates all 256 (u_a, v_b) pairs (0 collisions)
+[C6] Prefix k=12 separates all 256 (u_a, v_b) pairs (0 collisions)
+[C6] Right-column 12-bit prefix agreement: v_9 and v_15
+[C6] Exhaustive 2^20 enumeration and independent SOS-DP cross-check AGREE on all 21 coefficients!
+[C6] Full generating function G(z) = sum_{k=0}^{20} c_k z^k:
+  k= 0: 0
+  k= 1: 0
+  k= 2: 0
+  k= 3: 0
+  k= 4: 0
+  k= 5: 12
+  k= 6: 994
+  k= 7: 13503
+  k= 8: 55560
+  k= 9: 114932
+  k=10: 155340
+  k=11: 155468
+  k=12: 121892
+  k=13: 76522
+  k=14: 38587
+  k=15: 15485
+  k=16: 4844
+  k=17: 1140
+  k=18: 190
+  k=19: 20
+  k=20: 1
+[C6] Total covering sets = 754490 (out of 1048576)
+[C6] All 12 size-5 covers (in lexicographic variable order):
+   1: {1, 4, 15, 17, 20}
+   2: {1, 10, 15, 17, 20}
+   3: {1, 15, 17, 18, 20}
+   4: {4, 6, 7, 10, 12}
+   5: {4, 6, 9, 10, 12}
+   6: {4, 6, 10, 12, 19}
+   7: {4, 10, 12, 15, 19}
+   8: {5, 7, 11, 12, 15}
+   9: {6, 7, 8, 10, 12}
+  10: {6, 8, 9, 10, 12}
+  11: {7, 10, 12, 15, 20}
+  12: {8, 15, 17, 18, 20}
+[C6] 256 covering clauses alone have total length = 2554
