@@ -1,0 +1,5 @@
+=== Ex. 44 Exact Certification for 32x32 (target: zero pairs with total_zeros <= 15) ===
+Threads: 2
+Case 1 (z_xy <= 4): z_checked=632183 valid_32bit_factorizations=22342 hits_le_15=0 hits_eq_16=5 min_zeros=16 (x=4290637759, y=4290904001)
+Case 2 (1 <= z_x <= z_y, z_x + z_y <= 10): pairs_checked=91964756644 (expected=91964756644) hits_le_15=0 hits_eq_16=0 min_zeros=999 (x=0, y=0)
+OVERALL hits_le_15 = 0 -> CERTIFIED: max(nu(x)+nu(y)+nu(xy)) <= 112 (equality 112 via witness)

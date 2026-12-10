@@ -1,0 +1,11 @@
+Running self-test of Case 1 + Case 2 split against naive brute force (n=4..12):
+n	min_zeros_brute	max_ones_brute	best_x	best_y	split_agrees
+4	4	12	15	15	OK
+5	5	15	31	31	OK
+6	6	18	63	63	OK
+7	7	21	45	91	OK
+8	7	25	151	217	OK
+9	8	28	239	497	OK
+10	9	31	439	1017	OK
+11	9	35	991	2017	OK
+12	9	39	2799	2997	OK
